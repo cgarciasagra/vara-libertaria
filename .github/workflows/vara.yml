@@ -77,7 +77,7 @@ jobs:
             placa)          python -m vl.placas producir ;;
             publicar)       python -m vl.publicar publicar; python -m vl.placas publicar ;;
             medir)          python -m vl.medir; python -m vl.placas medir ;;
-            comentarios)    python -m vl.comentarios ;;
+            comentarios)    python -m vl.comentarios; python -m vl.medir; python -m vl.placas medir ;;
             *)              python -m vl.diagnostico ;;
           esac
       - name: Avisar si algo falló
