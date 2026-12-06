@@ -509,7 +509,7 @@
   },
   "20261206-180756-milei-critica-a-lula-tras-dife": {
    "id": "20261206-180756-milei-critica-a-lula-tras-dife",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-06T18:09:44-03:00",
    "programado": "2026-12-06T18:30:00-03:00",
    "hora": "18:30",
@@ -627,7 +627,8 @@
     ]
    ],
    "prueba": false,
-   "issue": 7
+   "issue": 7,
+   "motivo_descarte": "guion de plantilla (la IA no tenía cupo); desde ahora estos no se producen"
   }
  },
  "brazos": {
@@ -646,7 +647,7 @@
    },
    "corto": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 3
    },
    "medio": {
@@ -668,7 +669,7 @@
    },
    "dato_frio": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 3
    },
    "relato_suspenso": {
@@ -700,7 +701,7 @@
    },
    "spoiler": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    }
   },
@@ -712,7 +713,7 @@
    },
    "eleccion_binaria": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "desafio_dato": {
@@ -734,7 +735,7 @@
    },
    "neon": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "pizarra": {
@@ -751,7 +752,7 @@
    },
    "politica": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 4
    }
   },
@@ -778,7 +779,7 @@
    },
    "18:30": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1
    }
   },
@@ -795,7 +796,7 @@
    },
    "gemini:Puck": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1
    },
    "gemini:Charon": {
