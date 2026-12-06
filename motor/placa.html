@@ -12,6 +12,10 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 .t-neon{--bg1:#0d0018;--bg2:#2b0047;--ac:#3DFF6E;--ac2:#FF2BD6;--ink:#0d0018;--soft:rgba(61,255,110,.07)}
 .t-pizarra{--bg1:#0c1f16;--bg2:#1d3b2b;--ac:#FFF27A;--ac2:#FF8A5B;--ink:#0c1f16;--soft:rgba(255,255,255,.05)}
 #bg{position:absolute;inset:0;background:radial-gradient(1000px 800px at 50% 30%,var(--bg2),var(--bg1) 72%);z-index:-2}
+#foto{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-2;filter:saturate(1.1) contrast(1.05)}
+#foto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.35) 40%,rgba(0,0,0,.85))}
+.frase{font-family:Anton;text-transform:uppercase;line-height:1.02;font-size:130px;text-shadow:0 8px 0 rgba(0,0,0,.45)}
+.frase b{color:var(--ac);font-weight:400}
 #rayas{position:absolute;inset:-300px;background:repeating-linear-gradient(115deg,var(--soft) 0 40px,transparent 40px 120px);z-index:-1}
 #top{display:flex;align-items:center;justify-content:space-between}
 #marca{display:flex;align-items:center;gap:16px;font-family:Anton;font-size:40px;letter-spacing:2px}
@@ -39,7 +43,7 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 #pie{display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:700;opacity:.85}
 #pie .te{font-family:Anton;font-size:34px;letter-spacing:2px;background:#fff;color:var(--ink);padding:8px 26px;border-radius:40px;opacity:1}
 </style></head>
-<body><div id="P"><div id="bg"></div><div id="rayas"></div>
+<body><div id="P"><div id="bg"></div><div id="foto"></div><div id="rayas"></div>
 <div id="top"><div id="marca"><div id="logo">VL</div><span id="marcaT"></span></div><div id="tag"></div></div>
 <div id="cuerpo"></div>
 <div id="pie"><span id="fuente"></span><span class="te">TE LEO ↓</span></div>
@@ -51,6 +55,7 @@ P.className='t-'+(S.tema||'leon');
 document.getElementById('marcaT').textContent=S.marca||'VARA LIBERTARIA';
 document.getElementById('tag').textContent=S.tag||'¿VOS QUÉ DECÍS?';
 document.getElementById('fuente').textContent=(S.fuente?'Fuente: '+S.fuente:'')+(S.usuario?'  ·  '+S.usuario:'');
+if(S.foto){const f=document.getElementById('foto');f.style.backgroundImage='url('+S.foto+')';document.getElementById('rayas').style.opacity=.25}
 const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const acento=s=>esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>');
 function h(cls,html){const e=document.createElement('div');e.className=cls;e.innerHTML=html;C.appendChild(e);return e}
@@ -68,6 +73,9 @@ if(S.tipo==='versus'){
   if(S.titulo)AJ.push([h('tit',acento(S.titulo)),950,260,80,46]);
   const w=h('vs','');[[S.izq,''],[S.der,' d']].forEach(([x,d])=>{const l=document.createElement('div');l.className='lado'+d;l.innerHTML='<div class="lt">'+esc(x.titulo)+'</div><div class="lv">'+esc(x.valor)+'</div>';w.appendChild(l);AJ.push([l.querySelector('.lv'),380,170,110,50]);AJ.push([l.querySelector('.lt'),380,150,52,28])});
   const v=document.createElement('div');v.className='circ';v.textContent='VS';w.appendChild(v);
+} else if(S.tipo==='frase'){
+  if(S.titulo)AJ.push([h('tit',acento(S.titulo)),950,200,64,40]);
+  AJ.push([h('frase',acento(S.frase||S.titulo)),960,560,130,60]);
 } else {
   const p=h('papel','<div class="cab">'+esc(S.medio||'Diario')+'<span>HOY</span></div><div class="h"><mark>'+esc(S.titular||S.titulo)+'</mark></div>');
   AJ.push([p.querySelector('.h'),880,520,76,40]);
