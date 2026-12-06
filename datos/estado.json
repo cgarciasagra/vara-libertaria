@@ -967,8 +967,8 @@
   }
  },
  "fotos_informe": {
-  "actualizado": "2026-12-06T19:28:23-03:00",
-  "total_fotos": 106,
+  "actualizado": "2026-12-06T20:49:08-03:00",
+  "total_fotos": 120,
   "filas": [
    {
     "nombre": "Congreso (fachada o recinto)",
@@ -993,28 +993,6 @@
     "persona": true
    },
    {
-    "nombre": "Marcha / piquete",
-    "clave": "marcha",
-    "menciones": 4,
-    "fotos": 0,
-    "faltan": [],
-    "nivel": "urgente",
-    "persona": false
-   },
-   {
-    "nombre": "Sergio Massa",
-    "clave": "massa",
-    "menciones": 2,
-    "fotos": 0,
-    "faltan": [
-     "contento / festejando",
-     "enojado / serio",
-     "pensativo / preocupado"
-    ],
-    "nivel": "urgente",
-    "persona": true
-   },
-   {
     "nombre": "Cristina Kirchner",
     "clave": "cristina-kirchner",
     "menciones": 8,
@@ -1025,37 +1003,13 @@
     ],
     "nivel": "sumaria",
     "persona": true
-   },
-   {
-    "nombre": "Ricardo Quintela",
-    "clave": "quintela",
-    "menciones": 1,
-    "fotos": 0,
-    "faltan": [
-     "contento / festejando",
-     "enojado / serio",
-     "pensativo / preocupado"
-    ],
-    "nivel": "pronto",
-    "persona": true
-   },
-   {
-    "nombre": "Supermercado / precios",
-    "clave": "supermercado",
-    "menciones": 1,
-    "fotos": 0,
-    "faltan": [],
-    "nivel": "pronto",
-    "persona": false
    }
   ],
   "pedidos": []
  },
  "fotos_avisados": [
   "Congreso (fachada o recinto)",
-  "Lula da Silva",
-  "Marcha / piquete",
-  "Sergio Massa"
+  "Lula da Silva"
  ],
  "respuestas_dia": {
   "fecha": "2026-12-06",
