@@ -33,6 +33,9 @@ def _cobertura(img):
     return 1 - sum(h[:16]) / float(img.width * img.height)
 
 
+ES_FONDO = re.compile(r"^(fondo|marcha|piquete|supermercado|gondola|congreso|casa-rosada|dolar|billete|calle|ciudad|paisaje)")
+
+
 def _rembg():
     """Devuelve una función que recorta. Carga el modelo UNA sola vez (si no, tarda muchísimo por foto)."""
     try:
@@ -74,7 +77,9 @@ def preparar():
         img.thumbnail((1400, 1400))
         tipo, salida = "fondo", ruta
         recorte = None
-        if img.mode in ("RGBA", "LA") and _cobertura(img.convert("RGBA")) < 0.9:
+        if ES_FONDO.match(nom):
+            pass   # lugares y escenas (marchas, góndolas, Congreso…): siempre de fondo, sin recortar
+        elif img.mode in ("RGBA", "LA") and _cobertura(img.convert("RGBA")) < 0.9:
             recorte = img.convert("RGBA")
         else:
             remove = remove or _rembg()
