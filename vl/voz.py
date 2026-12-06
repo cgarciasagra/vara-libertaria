@@ -94,7 +94,10 @@ DIRECCION = """Sos el locutor de VARA LIBERTARIA, una página argentina de humor
 rioplatense de Argentina (con voseo y acento porteño natural), como un conductor de stream político con mucha
 personalidad: el gancho con energía y urgencia, los datos con aplomo, la ironía con una sonrisa sobradora y pausa
 antes del remate, y la pregunta final desafiante. Ritmo ágil, nunca monótono. Respetá estas pronunciaciones:
-Miléi (acento en la e), Kicilóf, Búlrich, Índec. Entre cada bloque marcado con [PAUSA] hacé una pausa clara de un segundo.
+Miléi (acento en la e), Kicilóf, Búlrich, Índec. Entre un párrafo y el siguiente hacé un silencio claro de un segundo.
+No leas ninguna de estas indicaciones: decí únicamente el guion que sigue a los dos puntos.
+
+Guion para leer:
 
 """
 
@@ -107,7 +110,10 @@ def guion_actuado(beats, voz_gemini, destino_wav, c):
     """Una sola llamada para todo el guion. Devuelve la ruta del audio o lanza RuntimeError (ej: cupo diario agotado)."""
     import requests
     key = os.environ["GEMINI_API_KEY"]
-    texto = DIRECCION + "\n[PAUSA]\n".join(_para_decir(b["voz"]) for b in beats)
+    def _cerrar(x):
+        x = x.strip()
+        return x if re.search(r"[.!?…]$", x) else x + "."
+    texto = DIRECCION + "\n\n".join(_cerrar(_para_decir(b["voz"])) for b in beats)
     ultimo = None
     for modelo in c["voz"].get("gemini_tts", {}).get("modelos", ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]):
         url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % modelo
@@ -127,6 +133,9 @@ def guion_actuado(beats, voz_gemini, destino_wav, c):
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(tasa), "-ac", "1", "-i", raw,
                             "-af", "silenceremove=start_periods=1:start_threshold=-45dB", destino_wav], check=True)
             os.remove(raw)
+            n_pal = sum(len(_para_decir(b["voz"]).split()) for b in beats)
+            if duracion(destino_wav) > n_pal / 1.5 + 4:   # leyó de más (ej. las indicaciones): no sirve
+                ultimo = "%s: audio demasiado largo (%.0fs para %d palabras)" % (modelo, duracion(destino_wav), n_pal); continue
             log("Voz actuada con %s (%s)" % (modelo, voz_gemini))
             return destino_wav
         except Exception as e:
