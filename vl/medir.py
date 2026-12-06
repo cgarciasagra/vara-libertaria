@@ -50,6 +50,11 @@ def main():
             k = "metricas_" + etapa
             if h >= horas and k not in r:
                 r[k] = meta.metricas(r["media_id"], tok)
+                if r.get("facebook_id"):
+                    try:
+                        r["fb_" + etapa] = meta.metricas_facebook(r["facebook_id"], tok)
+                    except Exception as e:
+                        log("Facebook métricas:", e)
                 if r.get("youtube_id") and youtube.activo():
                     try:
                         r["youtube_" + etapa] = youtube.metricas(r["youtube_id"])
@@ -58,6 +63,13 @@ def main():
                 log("Métricas %s de %s: %s" % (etapa, r["id"], r[k]))
                 if etapa in ("24h", "72h"):
                     log("Puntaje %s: %.2f" % (etapa, aprender.acreditar(est, r, etapa)))
+        if h < 168 and not r.get("metricas_7d"):
+            try:
+                r["vivo"] = {"ig": meta.metricas(r["media_id"], tok), "t": iso()}
+                if r.get("facebook_id"):
+                    r["vivo"]["fb"] = meta.metricas_facebook(r["facebook_id"], tok)
+            except Exception as e:
+                log("Métricas en vivo:", e)
     aprender.reacreditar_pendientes(est)
     ajustar_frecuencia(c, est)
     guardar_estado(est)

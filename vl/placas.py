@@ -286,9 +286,15 @@ def medir():
         return
     tok = meta.token_pagina()
     for x in pub:
+        if (ahora() - desde_iso(x["publicado"])).total_seconds() < 7 * 86400:
+            try:
+                x["vivo"] = {"ig": meta.metricas(x["media_id"], tok), "t": iso()}
+            except Exception:
+                pass
         if "metricas_24h" in x or (ahora() - desde_iso(x["publicado"])).total_seconds() < 24 * 3600:
             continue
-        x["metricas_24h"] = meta.interacciones_basicas(x["media_id"], tok)
+        x["metricas_24h"] = dict(meta.metricas(x["media_id"], tok)) or meta.interacciones_basicas(x["media_id"], tok)
+        x["metricas_24h"].setdefault("comments", meta.interacciones_basicas(x["media_id"], tok).get("comments", 0))
         hist = [y["metricas_24h"]["comments"] for y in pub if y is not x and y.get("metricas_24h")]
         if len(hist) >= 3:
             v = x["metricas_24h"]["comments"]
