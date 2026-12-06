@@ -506,6 +506,128 @@
    ],
    "prueba": false,
    "issue": 6
+  },
+  "20261206-180756-milei-critica-a-lula-tras-dife": {
+   "id": "20261206-180756-milei-critica-a-lula-tras-dife",
+   "estado": "pendiente",
+   "creado": "2026-12-06T18:09:44-03:00",
+   "programado": "2026-12-06T18:30:00-03:00",
+   "hora": "18:30",
+   "noticia": {
+    "id": "b1ef1bb891",
+    "titulo": "Milei critica a Lula tras diferencias en la cumbre del Mercosur",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "La Nación",
+     "Clarín",
+     "Ambito",
+     "Ámbito",
+     "El Cronista",
+     "DW.com",
+     "Diario Río Negro",
+     "InfoVeloz.com",
+     "qpasó",
+     "» Cholila Online",
+     "Diario Neuquino",
+     "AmericaEconomica.com",
+     "BAE Negocios",
+     "Canal26",
+     "El Esquiu"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/06/milei-volvio-a-criticar-a-lula-tras-la-tension-por-el-mercosur-se-abrazo-con-los-que-nos-pusieron-dos-bombas-en-argentina/",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "SPOILER: ESTO NO LE VA A GUSTAR A LA CASTA.",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Spoiler: esto no le va a gustar a la casta."
+     },
+     {
+      "visual": "titular",
+      "voz": "Milei critica a Lula tras diferencias en la cumbre del Mercosur. Lo publicó Infobae.",
+      "titular": "Milei critica a Lula tras diferencias en la cumbre del Mercosur"
+     },
+     {
+      "visual": "lista",
+      "voz": "Y no lo dice un solo diario: lo levantaron 9 medios.",
+      "items": [
+       "Infobae",
+       "La Nación",
+       "Clarín"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "La casta tiene miedo. Y se nota.",
+      "pantalla": "MIENTRAS TANTO…",
+      "sello": "CHAN"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "Motosierra o volver al pasado. ¿Vos de qué lado estás?",
+      "pantalla": "¿MOTOSIERRA O PASADO?"
+     }
+    ],
+    "caption": "Milei critica a Lula tras diferencias en la cumbre del Mercosur 👀\n\nY pensar que hace poco nadie daba dos pesos por esto.\n\nMotosierra o volver al pasado. ¿Vos de qué lado estás? 👇",
+    "hashtags": [],
+    "titulo_youtube": "Milei critica a Lula tras diferencias en la cumbre del Mercosur",
+    "_plantilla": true
+   },
+   "estilo": {
+    "tono": "dato_frio",
+    "gancho": "spoiler",
+    "cierre": "eleccion_binaria",
+    "duracion": "extendido",
+    "imagenes": "sin"
+   },
+   "motor_guion": "plantilla",
+   "voz": "gemini:Puck",
+   "tema_visual": "neon",
+   "duracion": 21.65,
+   "caption": "Milei critica a Lula tras diferencias en la cumbre del Mercosur 👀\n\nY pensar que hace poco nadie daba dos pesos por esto.\n\nMotosierra o volver al pasado. ¿Vos de qué lado estás? 👇\n\n📰 Fuente: Infobae, La Nación, Clarín\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia #kirchnerismo #peronismo #humorpolitico",
+   "titulo_youtube": "Milei critica a Lula tras diferencias en la cumbre del Mercosur",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "dato_frio"
+    ],
+    [
+     "gancho_tipo",
+     "spoiler"
+    ],
+    [
+     "cierre",
+     "eleccion_binaria"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "18:30"
+    ],
+    [
+     "voz",
+     "gemini:Puck"
+    ],
+    [
+     "tema_visual",
+     "neon"
+    ]
+   ],
+   "prueba": false,
+   "issue": 7
   }
  },
  "brazos": {
@@ -525,7 +647,7 @@
    "corto": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "medio": {
     "ok": 0.0,
@@ -547,7 +669,7 @@
    "dato_frio": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "relato_suspenso": {
     "ok": 0.0,
@@ -579,7 +701,7 @@
    "spoiler": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "cierre": {
@@ -591,7 +713,7 @@
    "eleccion_binaria": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "desafio_dato": {
     "ok": 0.0,
@@ -613,7 +735,7 @@
    "neon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "pizarra": {
     "ok": 0.0,
@@ -630,7 +752,7 @@
    "politica": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    }
   },
   "hora": {
@@ -653,6 +775,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "18:30": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -669,7 +796,7 @@
    "gemini:Puck": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "gemini:Charon": {
     "ok": 0.0,
@@ -683,7 +810,11 @@
    }
   }
  },
- "frecuencia": {},
+ "frecuencia": {
+  "por_dia": 3
+ },
  "avisos": [],
- "usadas": []
+ "usadas": [
+  "b1ef1bb891"
+ ]
 }
