@@ -268,7 +268,7 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
     elif prueba and not os.environ.get("GEMINI_API_KEY"):
         g, n, info = guion.plantilla(cands[0], elec), cands[0], {"motor": "plantilla"}
     else:
-        g, n, info = guion.escribir(est, cands, elec, c)
+        g, n, info = guion.escribir(est, cands, elec, c, permitir_plantilla=prueba or muestra)
     rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + slug(n["titulo"], 30)
     os.makedirs(SALIDA, exist_ok=True)
     from . import voz as _voz
@@ -334,7 +334,14 @@ def main():
             log("No hay horarios libres en las próximas horas."); return None
         if (dt - ahora()).total_seconds() > 3 * 3600:
             log("El próximo horario (%s) está lejos: lo produzco más tarde, con noticias más frescas." % dt.strftime("%d/%m %H:%M")); return None
-    rid = producir_uno(c, est, hora, dt, prueba=(arg == "prueba"), muestra=(arg == "muestra"))
+    try:
+        rid = producir_uno(c, est, hora, dt, prueba=(arg == "prueba"), muestra=(arg == "muestra"))
+    except guion.SinIA as e:
+        log("La IA de guiones no respondió (%s). No publico un reel de plantilla: se reintenta en el próximo turno." % e)
+        est.setdefault("avisos", []).append({"fecha": iso(), "tipo": "sin_ia", "detalle": str(e)[:300]})
+        est["avisos"] = est["avisos"][-50:]
+        guardar_estado(est)
+        return None
     guardar_estado(est)
     return rid
 

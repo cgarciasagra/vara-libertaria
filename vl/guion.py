@@ -153,8 +153,9 @@ def _gemini(prompt, c, sistema=None):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise RuntimeError("sin GEMINI_API_KEY")
-    ultimo = None
+    errores = []
     for modelo in c["ia"]["modelos_gemini"]:
+      for vuelta in range(2):   # si el modelo está saturado (503/500) se reintenta una vez
         url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % modelo
         body = {"systemInstruction": {"parts": [{"text": sistema or SISTEMA}]},
                 "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -162,17 +163,20 @@ def _gemini(prompt, c, sistema=None):
         try:
             r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=120)
             if r.status_code in (404, 400) and "model" in r.text.lower():
-                ultimo = "%s no disponible" % modelo; continue
+                errores.append("%s no existe" % modelo); break
             if r.status_code == 429:
-                ultimo = "%s: límite gratis alcanzado" % modelo; continue
+                errores.append("%s: cupo gratis agotado" % modelo); break
+            if r.status_code in (500, 502, 503) and vuelta == 0:
+                errores.append("%s: saturado (%d), reintento" % (modelo, r.status_code))
+                import time; time.sleep(20); continue
             r.raise_for_status()
             partes = r.json()["candidates"][0]["content"]["parts"]
             txt = "".join(p.get("text", "") for p in partes if not p.get("thought"))
             txt = re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()
             return json.loads(txt), modelo
         except Exception as e:
-            ultimo = "%s: %s" % (modelo, str(e)[:200])
-    raise RuntimeError(ultimo or "Gemini no respondió")
+            errores.append("%s: %s" % (modelo, str(e)[:160])); break
+    raise RuntimeError(" | ".join(errores) or "Gemini no respondió")
 
 
 def _aprendido_para_prompt(est):
@@ -290,8 +294,13 @@ def elegir_estilo(est, c, forzar=None):
     return e
 
 
-def escribir(est, cands, elec, c=None):
-    """Devuelve (guion, noticia, info). Nunca falla: si no hay IA usa plantilla."""
+class SinIA(RuntimeError):
+    pass
+
+
+def escribir(est, cands, elec, c=None, permitir_plantilla=True):
+    """Devuelve (guion, noticia, info). Si no hay IA: plantilla, o SinIA si no se permite (en producción
+    un reel de plantilla rinde poco: es mejor esperar al próximo turno)."""
     c = c or cfg()
     if not cands:
         raise RuntimeError("No hay noticias candidatas (¿corrió el radar?)")
@@ -300,6 +309,8 @@ def escribir(est, cands, elec, c=None):
         try:
             g, modelo = _gemini(_prompt(cands, elec, est, problemas, previo), c)
         except RuntimeError as e:
+            if not permitir_plantilla:
+                raise SinIA(str(e))
             log("IA no disponible (%s): uso plantilla" % e)
             break
         idx = g.get("elegida", 0)
@@ -312,6 +323,8 @@ def escribir(est, cands, elec, c=None):
             return g, n, {"motor": modelo, "intentos": intento + 1}
         log("Verificador rechazó el guion (intento %d): %s" % (intento + 1, "; ".join(problemas[:4])))
         previo = g
+    if not permitir_plantilla:
+        raise SinIA("el verificador rechazó los 3 guiones de la IA")
     n = cands[0]
     g = plantilla(n, elec)
     pr = [p for p in verificar(g, n, elec["duracion"], c) if "palabras" not in p]

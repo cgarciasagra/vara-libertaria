@@ -199,7 +199,7 @@ def main():
             log("Respondí (%s, %s): %s" % (cm["red"], x.get("tipo"), resp))
             guardar_estado(est)
             time.sleep(random.uniform(*R["pausa_segundos"]))
-    est["comentarios_vistos"] = est["comentarios_vistos"][-6000:]
+    est["comentarios_vistos"] = est.get("comentarios_vistos", [])[-6000:]
     guardar_estado(est)
     if ensayo and informe:
         github.avisar_o_sumar("🧪 Ensayo de respuestas a comentarios",
