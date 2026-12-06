@@ -21,8 +21,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 /* barra superior */
 #prog{position:absolute;left:0;top:0;height:12px;width:0;background:var(--ac);box-shadow:0 0 18px var(--ac)}
 #top{position:absolute;left:60px;right:60px;top:150px;display:flex;align-items:center;justify-content:space-between}
-#marca{display:flex;align-items:center;gap:18px;font-family:Anton;font-size:44px;letter-spacing:2px}
-#logo{width:78px;height:78px;border-radius:50%;background:var(--ac);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:40px;box-shadow:0 0 0 6px rgba(0,0,0,.35)}
+#marca{display:flex;align-items:center;gap:16px;font-family:Anton;font-size:34px;letter-spacing:1px;opacity:.92}
+#logo{width:130px;height:130px;border-radius:50%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
 #fuente{font-size:28px;font-weight:700;opacity:.85;background:rgba(0,0,0,.45);padding:10px 20px;border-radius:40px;max-width:520px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* bloques */
 .beat{position:absolute;left:0;right:0;top:300px;height:900px;display:none}
@@ -82,7 +82,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 <div id="escena"></div>
 <div id="subs"></div>
 <div id="prog"></div>
-<div id="top"><div id="marca"><div id="logo">VL</div><span id="marcaT"></span></div><div id="fuente"></div></div>
+<div id="top"><div id="marca"><img id="logo" src="logo.png" alt=""><span id="marcaT"></span></div><div id="fuente"></div></div>
 <div id="brillo"></div><div class="onda" id="onda"></div><div id="flash"></div>
 </div>
 <script src="spec/__ID__.js"></script>
@@ -90,7 +90,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 (function(){
 const S = window.SPEC, R = document.getElementById('R'), E = document.getElementById('escena');
 R.className = 't-' + (S.tema || 'leon');
-document.getElementById('marcaT').textContent = S.marca || 'VARA LIBERTARIA';
+document.getElementById('marcaT').textContent = S.usuario || '@varalibertaria';
 document.getElementById('fuente').textContent = S.fuente ? 'Fuente: ' + S.fuente : '';
 const cl = (x,a,b)=>Math.max(a,Math.min(b,x));
 const ease = x=>1-Math.pow(1-cl(x,0,1),3);
