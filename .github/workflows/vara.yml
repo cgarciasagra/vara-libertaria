@@ -1,0 +1,91 @@
+name: Vara Libertaria
+on:
+  schedule:
+    - cron: "40 9,13,18,21 * * *"     # 06:40 10:40 15:40 18:40 Argentina · radar de noticias
+    - cron: "15 10,20,23 * * *"       # 07:15 17:15 20:15 · producir (para 08:30, 18:30 y 21:30)
+    - cron: "45 14,17 * * *"          # 11:45 14:45 · producir (para 13:00 y 16:00)
+    - cron: "32 11,21,0 * * *"        # 08:32 18:32 21:32 · publicar
+    - cron: "2 16,19 * * *"           # 13:02 16:02 · publicar
+    - cron: "2 12,22,1 * * *"         # repaso 30 min después (por si GitHub se atrasó)
+    - cron: "32 16,19 * * *"          # repaso de las 13:00 y 16:00
+    - cron: "30 12 * * *"             # 09:30 · producir placa (sale 10:30)
+    - cron: "0 22 * * *"              # 19:00 · producir placa (sale 20:00)
+    - cron: "32 13 * * *"             # 10:32 · publicar placa
+    - cron: "2 23 * * *"              # 20:02 · publicar placa
+    - cron: "13 6 * * *"              # 03:13 · medir y aprender
+    - cron: "50 12,15,18,21,0,2 * * *" # 09:50 12:50 15:50 18:50 21:50 23:50 · responder comentarios
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [diagnostico, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios]
+        default: diagnostico
+concurrency: { group: vara, cancel-in-progress: false }
+jobs:
+  tarea:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+      META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Elegir tarea
+        id: t
+        run: |
+          T="${{ github.event.inputs.tarea }}"
+          case "${{ github.event.schedule }}" in
+            "40 9,13,18,21 * * *") T=radar ;;
+            "15 10,20,23 * * *"|"45 14,17 * * *") T=producir ;;
+            "32 11,21,0 * * *"|"2 16,19 * * *"|"2 12,22,1 * * *"|"32 16,19 * * *") T=publicar ;;
+            "30 12 * * *"|"0 22 * * *") T=placa ;;
+            "32 13 * * *"|"2 23 * * *") T=publicar ;;
+            "13 6 * * *") T=medir ;;
+            "50 12,15,18,21,0,2 * * *") T=comentarios ;;
+          esac
+          echo "tarea=$T" >> $GITHUB_OUTPUT
+          echo "Tarea: $T"
+      - name: Instalar herramientas
+        run: |
+          case "${{ steps.t.outputs.tarea }}" in
+            producir*|placa|diagnostico)
+              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+              pip install -q -r requirements.txt ;;
+            *) pip install -q requests cryptography ;;
+          esac
+      - name: Ejecutar
+        run: |
+          case "${{ steps.t.outputs.tarea }}" in
+            radar)          python -m vl.noticias ;;
+            termometro)     python -m vl.termometro ;;
+            producir)       python -m vl.producir && python -m vl.publicar subir ;;
+            producir-ahora) python -m vl.producir ahora && python -m vl.publicar subir ;;
+            placa)          python -m vl.placas producir ;;
+            publicar)       python -m vl.publicar publicar; python -m vl.placas publicar ;;
+            medir)          python -m vl.medir; python -m vl.placas medir ;;
+            comentarios)    python -m vl.comentarios ;;
+            *)              python -m vl.diagnostico ;;
+          esac
+      - name: Avisar si algo falló
+        if: failure()
+        run: python -c "from vl import github; github.avisar_o_sumar('⚠️ Falló la tarea ${{ steps.t.outputs.tarea }}', 'Mirá el detalle en ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}')" || true
+      - name: Guardar memoria del sistema
+        if: always()
+        run: |
+          git config user.name "vara-libertaria"
+          git config user.email "vara-libertaria@users.noreply.github.com"
+          git add datos/ || true
+          git diff --cached --quiet || (git commit -m "Memoria $(date -u '+%F %H:%M')" && git pull --rebase && git push)
