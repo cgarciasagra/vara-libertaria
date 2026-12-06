@@ -66,7 +66,8 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  ],
  "caption": "<texto de la publicación: 2 a 4 líneas con emojis, termina con la pregunta. Sin hashtags>",
  "hashtags": ["#...", "... máximo 5, específicos de la noticia"],
- "titulo_youtube": "<título para YouTube Shorts, máximo 80 caracteres>"
+ "titulo_youtube": "<título para YouTube Shorts, máximo 80 caracteres>",
+ "foto_que_falta": "<persona y gesto (o lugar) cuya foto le hubiera sumado a ESTE video y no está en IMÁGENES DISPONIBLES, ej. 'Adorni riéndose'. Vacío si no hace falta>"
 }
 Si hay IMÁGENES DISPONIBLES, podés agregar "imagen": "<nombre>" a cualquier bloque (exactamente como figura en la lista).
 Usá entre 4 y 8 beats (hasta 12 si la duración pide más de 200 palabras; en ese caso desarrollá contexto, antecedentes y un segundo remate, sin relleno). El primero siempre 'gancho' y el último siempre 'pregunta'. 'dato' y 'comparacion' solo si la noticia trae los números.
@@ -320,6 +321,11 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
         imagenes.validar(g, imagenes.catalogo() if elec.get("imagenes") == "con" else {})
         if not problemas:
             log("Guion aprobado por el verificador (%s, intento %d)" % (modelo, intento + 1))
+            try:
+                from . import fotos
+                fotos.registrar_pedido(est, g.get("foto_que_falta"))
+            except Exception as e:
+                log("Pedido de foto no registrado:", e)
             return g, n, {"motor": modelo, "intentos": intento + 1}
         log("Verificador rechazó el guion (intento %d): %s" % (intento + 1, "; ".join(problemas[:4])))
         previo = g
