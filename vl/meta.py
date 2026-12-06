@@ -96,6 +96,17 @@ def token_pagina():
     user = os.environ.get("META_USER_TOKEN", "")
     if not user:
         raise ErrorMeta("Falta el secret META_USER_TOKEN y no hay token de página guardado")
+    # si el token es corto (1 hora), se cambia solo por uno largo: así no hace falta el "Depurador de token"
+    sec = os.environ.get("META_APP_SECRET", "")
+    if c.get("app_id") and sec:
+        try:
+            ex = llamar("GET", "oauth/access_token", user, {"grant_type": "fb_exchange_token", "client_id": c["app_id"],
+                                                             "client_secret": sec, "fb_exchange_token": user}, intentos=1)
+            if ex.get("access_token"):
+                user = ex["access_token"]
+                log("Token de Meta extendido automáticamente")
+        except ErrorMeta as e:
+            log("No pude extender el token (sigo con el que hay):", e)
     j = llamar("GET", c["pagina_id"], user, {"fields": "access_token,name"})
     tok = j.get("access_token")
     if not tok:
