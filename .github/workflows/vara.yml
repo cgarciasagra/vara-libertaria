@@ -19,7 +19,7 @@ on:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, muestra, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios]
+        options: [diagnostico, muestra, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos]
         default: diagnostico
 concurrency: { group: vara, cancel-in-progress: false }
 jobs:
@@ -61,7 +61,7 @@ jobs:
       - name: Instalar herramientas
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            producir*|placa|muestra|diagnostico)
+            producir*|placa|muestra|diagnostico|fotos)
               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
               pip install -q -r requirements.txt ;;
             *) pip install -q requests cryptography ;;
@@ -69,7 +69,8 @@ jobs:
       - name: Ejecutar
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            radar)          python -m vl.noticias ;;
+            radar)          python -m vl.noticias && python -m vl.fotos informe ;;
+            fotos)          python -m vl.fotos preparar ;;
             termometro)     python -m vl.termometro ;;
             producir)       python -m vl.producir && python -m vl.publicar subir ;;
             producir-ahora) python -m vl.producir ahora && python -m vl.publicar subir ;;
