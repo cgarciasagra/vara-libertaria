@@ -183,11 +183,11 @@ def foto_en_gancho(g, cat):
     b0 = beats[0]
     if b0.get("imagen") in cat:
         return
-    from .fotos import PERSONAS
+    from .fotos import PERSONAS, LUGARES
     texto = norm(" ".join(str(x) for x in (b0.get("voz"), g.get("gancho_pantalla"),
                                            beats[1].get("voz") if len(beats) > 1 else "")))
     elegida = None
-    for nombre, (clave, pats) in PERSONAS.items():
+    for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items()):
         if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat):
             elegida = clave; break
     if not elegida:

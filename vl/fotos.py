@@ -47,7 +47,9 @@ PERSONAS = {
     "Sergio Massa": ("massa", [r"\bmassa\b"]),
     "Alberto Fernández": ("alberto-fernandez", [r"\balberto fern[aá]ndez\b"]),
     "Juan Grabois": ("grabois", [r"\bgrabois\b"]),
-    "Pablo Moyano": ("moyano", [r"\bmoyano\b"]),
+    "Hugo Moyano": ("hugo-moyano", [r"\bhugo moyano\b", r"(?<!pablo )\bmoyano\b"]),
+    "Pablo Moyano": ("pablo-moyano", [r"\bpablo moyano\b"]),
+    "Roberto Baradel": ("baradel", [r"\bbaradel\b"]),
     "José Mayans": ("mayans", [r"\bmayans\b"]),
     "Germán Martínez": ("german-martinez", [r"\bgerm[aá]n mart[ií]nez\b"]),
     "Jorge Taiana": ("taiana", [r"\btaiana\b"]),
@@ -62,6 +64,7 @@ PERSONAS = {
 }
 LUGARES = {
     "Casa Rosada": ("casa-rosada", [r"\bcasa rosada\b"]),
+    "Dirigentes de la CGT": ("cgt", [r"\bcgt\b"]),
     "Congreso (fachada o recinto)": ("congreso", [r"\bcongreso\b", r"\bdiputados\b", r"\bsenado\b"]),
     "Marcha / piquete": ("marcha", [r"\bmarcha\b", r"\bpiquete\b", r"\bparo\b", r"\bmovilizaci[oó]n\b"]),
     "Billetes / dólar": ("dolar", [r"\bd[oó]lar\b", r"\bbilletes?\b"]),
