@@ -48,6 +48,7 @@ button:disabled{opacity:.4;cursor:not-allowed}
 <section><h2>Últimas publicaciones <span style="text-transform:none;letter-spacing:0;font-weight:400">· las vistas se actualizan 6 veces por día</span></h2><div style="overflow:auto"><table id="pub"></table></div></section>
 <section class="s6"><h2>Lo que aprendió</h2><div id="apr"></div></section>
 <section class="s6"><h2>Noticias calientes ahora (radar)</h2><div id="news"></div></section>
+<section><h2>📸 Fotos que necesito</h2><div id="fotos"></div></section>
 </main><div id="msg"></div>
 <script>
 const REPO='cgarciasagra/vara-libertaria',API='https://api.github.com/repos/'+REPO,RAW='https://raw.githubusercontent.com/'+REPO+'/main/';
@@ -73,7 +74,7 @@ async function cargar(){
     const [cfg,est,news]=await Promise.all([leer('config.json'),leer('datos/estado.json'),leer('datos/noticias.json')]);
     CFG=cfg;EST=est||{reels:{},placas:{},brazos:{},frecuencia:{}};ORIG=JSON.stringify(CFG);
     if(TOK){try{const m=await api('GET','/contents/config.json');CFGSHA=m.sha}catch(e){aviso('El token no sirve: '+e.message)}}
-    pintarCabecera();pintarKpis();pintarPend();pintarCtl();pintarPub();pintarApr();pintarNews(news);pintarTareas();runs();
+    pintarCabecera();pintarKpis();pintarPend();pintarCtl();pintarPub();pintarApr();pintarNews(news);pintarFotos();pintarTareas();runs();
   }catch(e){aviso('No pude cargar: '+e.message)}
 }
 function pintarCabecera(){
@@ -150,10 +151,16 @@ function pintarApr(){
   if(!g.length){$('apr').innerHTML='<p style="color:var(--mut);margin:0">Aprende a partir de las primeras publicaciones medidas (24 h después de publicar).</p>';return}
   $('apr').innerHTML=g.map(k=>{const it=Object.entries(b[k]).map(([o,v])=>[o,(v.ok+1)/(v.ok+v.mal+2),v.usos]).sort((a,c)=>c[1]-a[1]);
     return '<div class="grp"><h3>'+NOMBRES[k]+'</h3>'+it.map(([o,t,u])=>'<div class="it"><span>'+esc(o)+'</span><div class="bar"><i style="width:'+Math.round(t*100)+'%"></i></div><span>'+Math.round(t*100)+'% · '+u+'</span></div>').join('')+'</div>'}).join('')}
+function pintarFotos(){
+  const f=EST.fotos_informe;if(!f){$('fotos').innerHTML='<p style="color:var(--mut);margin:0">Se calcula después del próximo radar.</p>';return}
+  const ic={urgente:'🔴',sumaria:'🟡',pronto:'⚪'};
+  $('fotos').innerHTML='<p style="color:var(--mut);font-size:13px;margin:0 0 8px">'+f.total_fotos+' fotos cargadas · subí más en la carpeta <a target="_blank" href="https://github.com/'+REPO+'/upload/main/fotos">fotos</a> (nombre = quién + gesto)</p>'+
+   (f.filas.length?'<table>'+f.filas.map(x=>'<tr><td>'+ic[x.nivel]+'</td><td><b>'+esc(x.nombre)+'</b><br><span style="color:var(--mut);font-size:12px">'+x.menciones+' noticias · '+x.fotos+' fotos'+(x.faltan.length&&x.fotos?' · faltan: '+esc(x.faltan.join(', ')):'')+'</span></td></tr>').join('')+'</table>':'<p>No falta nada por ahora 👌</p>')+
+   (f.pedidos&&f.pedidos.length?'<p style="margin:10px 0 4px"><b>🤖 La IA hubiera usado:</b> '+f.pedidos.map(p=>esc(p.texto)+' ('+p.n+')').join(' · ')+'</p>':'')}
 function pintarNews(n){
   const it=(n&&n.items||[]).slice(0,10);$('news').innerHTML=it.length?'<table>'+it.map(x=>'<tr><td class="n">'+x.puntaje.toFixed(2)+'</td><td><a target="_blank" href="'+esc(x.link)+'">'+esc(x.titulo)+'</a><br><span style="color:var(--mut);font-size:12px">'+esc(x.tema)+' · '+x.fuentes.length+' diarios'+(x.calor?' · 🔥 '+x.calor.toFixed(2):'')+'</span></td></tr>').join('')+'</table>':'<p style="color:var(--mut)">El radar todavía no corrió.</p>'}
 function pintarTareas(){
-  const t=[['muestra','🧪 Muestra'],['producir-ahora','🎬 Reel ahora'],['placa','🖼️ Placa'],['radar','📰 Radar'],['comentarios','💬 Comentarios'],['medir','📊 Medir'],['diagnostico','🩺 Diagnóstico']];
+  const t=[['muestra','🧪 Muestra'],['producir-ahora','🎬 Reel ahora'],['placa','🖼️ Placa'],['radar','📰 Radar'],['comentarios','💬 Comentarios'],['medir','📊 Medir'],['fotos','📸 Procesar fotos'],['diagnostico','🩺 Diagnóstico']];
   $('tareas').innerHTML=t.map(([k,n])=>'<button '+(TOK?'':'disabled')+' onclick="correr(\''+k+'\')">'+n+'</button>').join('')}
 async function correr(t){
   if(t==='producir-ahora'&&!confirm('Esto arma un reel que se publica con el modo de aprobación actual. ¿Seguir?'))return;
