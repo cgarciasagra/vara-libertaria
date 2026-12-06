@@ -45,7 +45,7 @@ button:disabled{opacity:.4;cursor:not-allowed}
 <section class="s6"><h2>Esperando tu OK</h2><div id="pend"></div></section>
 <section class="s6"><h2>Controles</h2><div class="ctl" id="ctl"></div><div class="row" style="margin-top:12px"><button class="p" id="bSave" onclick="guardarCfg()">Guardar cambios</button><span id="dirty" style="color:var(--warn);font-size:13px"></span></div></section>
 
-<section><h2>Últimas publicaciones</h2><div style="overflow:auto"><table id="pub"></table></div></section>
+<section><h2>Últimas publicaciones <span style="text-transform:none;letter-spacing:0;font-weight:400">· las vistas se actualizan 6 veces por día</span></h2><div style="overflow:auto"><table id="pub"></table></div></section>
 <section class="s6"><h2>Lo que aprendió</h2><div id="apr"></div></section>
 <section class="s6"><h2>Noticias calientes ahora (radar)</h2><div id="news"></div></section>
 </main><div id="msg"></div>
@@ -83,12 +83,15 @@ async function runs(){try{const r=await fetch(API+'/actions/runs?per_page=1',{he
   const ok=x.conclusion==='success',run=x.status!=='completed';$('run').className='pill '+(run?'warn':ok?'ok':'bad');
   $('run').innerHTML='<a style="color:inherit;text-decoration:none" target="_blank" href="'+x.html_url+'">Última tarea: '+(run?'corriendo…':ok?'✓ bien':'✗ falló')+' · '+fecha(x.created_at)+'</a>'}catch(e){}}
 function todos(){return [...Object.values(EST.reels||{}).map(r=>Object.assign({_k:'reel'},r)),...Object.values(EST.placas||{}).map(r=>Object.assign({_k:'placa'},r))]}
-function met(r){return r.metricas_72h||r.metricas_24h||r.metricas_7d||{}}
+function met(r){return r.metricas_7d||r.metricas_72h||r.metricas_24h||(r.vivo&&r.vivo.ig)||{}}
+function vIG(r){const a=(r.vivo&&r.vivo.ig&&r.vivo.ig.views)||0,b=met(r).views||0;return Math.max(a,b)}
+function vFB(r){const a=(r.vivo&&r.vivo.fb&&r.vivo.fb.views)||0,b=((r.fb_7d||r.fb_72h||r.fb_24h)||{}).views||0;return Math.max(a,b)}
 function pintarKpis(){
   const all=todos(),pub=all.filter(r=>r.estado==='publicado'),h=Date.now()-7*864e5;
   const sem=pub.filter(r=>new Date(r.publicado)>h),sum=k=>sem.reduce((a,r)=>a+(met(r)[k]||0),0);
   const prox=all.filter(r=>['pendiente','aprobado'].includes(r.estado)).length;
-  $('kpis').innerHTML=[['Publicados (7 días)',sem.length],['Alcance (7 días)',fmt(sum('reach'))],['Comentarios (7 días)',fmt(sum('comments'))],['Compartidos (7 días)',fmt(sum('shares'))],['En cola',prox],['Reels por día',EST.frecuencia?.por_dia||CFG.frecuencia.inicial]]
+  const vi=sem.reduce((a,r)=>a+vIG(r),0),vf=sem.reduce((a,r)=>a+vFB(r),0);
+  $('kpis').innerHTML=[['Visualizaciones (7 días)',fmt(vi+vf)],['Vistas Instagram',fmt(vi)],['Vistas Facebook',fmt(vf)],['Publicados (7 días)',sem.length],['Alcance (7 días)',fmt(sum('reach'))],['Comentarios (7 días)',fmt(sum('comments'))],['Compartidos (7 días)',fmt(sum('shares'))],['En cola',prox],['Reels por día',EST.frecuencia?.por_dia||CFG.frecuencia.inicial]]
    .map(([t,v])=>'<div class="kpi"><b>'+v+'</b><span>'+t+'</span></div>').join('')}
 function pintarPend(){
   const p=todos().filter(r=>['pendiente','aprobado','muestra'].includes(r.estado)&&r.issue).sort((a,b)=>(a.programado||'').localeCompare(b.programado||''));
@@ -138,9 +141,9 @@ async function guardarCfg(){
   catch(e){aviso('No se pudo guardar: '+e.message)}}
 function pintarPub(){
   const p=todos().filter(r=>r.estado==='publicado').sort((a,b)=>b.publicado.localeCompare(a.publicado)).slice(0,25);
-  $('pub').innerHTML='<tr><th>Fecha</th><th>Tipo</th><th>Gancho / pregunta</th><th class="n">Alcance</th><th class="n">Coment.</th><th class="n">Compart.</th><th class="n">Puntaje</th><th></th></tr>'+
+  $('pub').innerHTML='<tr><th>Fecha</th><th>Tipo</th><th>Gancho / pregunta</th><th class="n">Vistas IG</th><th class="n">Vistas FB</th><th class="n">Alcance</th><th class="n">Coment.</th><th class="n">Compart.</th><th class="n">Puntaje</th><th></th></tr>'+
    (p.length?p.map(r=>{const m=met(r);const g=r.guion?r.guion.beats[0].voz:(r.placa&&(r.placa.pregunta||r.placa.frase))||'';
-    return '<tr><td>'+fecha(r.publicado)+'</td><td>'+(r._k==='reel'?'Reel '+Math.round(r.duracion||0)+'s':'Placa '+(r.tipo||''))+'</td><td>'+esc(g)+'</td><td class="n">'+fmt(m.reach)+'</td><td class="n">'+fmt(m.comments)+'</td><td class="n">'+fmt(m.shares)+'</td><td class="n">'+(r.puntaje!=null?r.puntaje.toFixed(2):'–')+'</td><td>'+(r.permalink?'<a target="_blank" href="'+r.permalink+'">ver</a>':'')+'</td></tr>'}).join(''):'<tr><td colspan="8" style="color:var(--mut)">Todavía no hay publicaciones.</td></tr>')}
+    return '<tr><td>'+fecha(r.publicado)+'</td><td>'+(r._k==='reel'?'Reel '+Math.round(r.duracion||0)+'s':'Placa '+(r.tipo||''))+'</td><td>'+esc(g)+'</td><td class="n">'+fmt(vIG(r))+'</td><td class="n">'+fmt(vFB(r))+'</td><td class="n">'+fmt(m.reach)+'</td><td class="n">'+fmt(m.comments)+'</td><td class="n">'+fmt(m.shares)+'</td><td class="n">'+(r.puntaje!=null?r.puntaje.toFixed(2):'–')+'</td><td>'+(r.permalink?'<a target="_blank" href="'+r.permalink+'">ver</a>':'')+'</td></tr>'}).join(''):'<tr><td colspan="10" style="color:var(--mut)">Todavía no hay publicaciones.</td></tr>')}
 const NOMBRES={tema:'Temas',tono:'Tono',gancho_tipo:'Tipo de gancho',cierre:'Cierre',duracion:'Duración',hora:'Horarios',voz:'Voz',tema_visual:'Estilo visual',placa_tipo:'Tipo de placa',placa_fondo:'Placas: con o sin foto',placa_dia:'Placas: semana o finde'};
 function pintarApr(){
   const b=EST.brazos||{},g=Object.keys(NOMBRES).filter(k=>b[k]);
