@@ -133,6 +133,18 @@ def recolectar(c=None, solo_probar=False):
     return notas, estado
 
 
+GRANDES = ["Infobae", "La Nación", "LA NACION", "Clarín", "Perfil", "Ámbito", "El Cronista", "TN", "Todo Noticias", "La Gaceta",
+           "Página 12", "Página|12", "La Derecha Diario", "Noticias Argentinas", "Télam", "Chequeado", "El Destape", "Infocielo", "MDZ", "Los Andes", "La Voz"]
+
+
+def _peso_medio(f):
+    f2 = norm(f)
+    for i, g in enumerate(GRANDES):
+        if norm(g) in f2:
+            return len(GRANDES) - i
+    return 0
+
+
 def agrupar(notas, c, aprendido=None, termo=None):
     """Une las notas del mismo tema y les pone puntaje."""
     lim = ahora() - datetime.timedelta(hours=c["noticias"]["horas_maximas"])
@@ -147,6 +159,8 @@ def agrupar(notas, c, aprendido=None, termo=None):
                 if n["fuente"] not in g["fuentes"]:
                     g["fuentes"].append(n["fuente"])
                     g["otros_titulos"].append(n["titulo"])
+                    if _peso_medio(n["fuente"]) > _peso_medio(g["fuente"]):   # la fuente que se muestra: el diario más conocido
+                        g.update({"fuente": n["fuente"], "link": n["link"]})
                 if not g["resumen"] and n["resumen"]:
                     g["resumen"] = n["resumen"]
                 break
@@ -155,6 +169,7 @@ def agrupar(notas, c, aprendido=None, termo=None):
                            "fecha": (n["fecha"] or ahora()).astimezone(ahora().tzinfo).isoformat(timespec="seconds"),
                            "fuentes": [n["fuente"]], "otros_titulos": []})
     for g in grupos:
+        g["fuentes"].sort(key=lambda f: -_peso_medio(f))
         txt = g["titulo"] + " " + g["resumen"] + " " + " ".join(g["otros_titulos"])
         g["id"] = hashlib.sha1(norm(g["titulo"]).encode()).hexdigest()[:10]
         g["tema"] = tema_de(txt, c)

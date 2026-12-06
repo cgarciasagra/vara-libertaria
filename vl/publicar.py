@@ -50,7 +50,7 @@ def subir_pendientes():
             github.subir_asset(jpg)
         if r["estado"] == "muestra":
             iss = github.crear_issue("🧪 MUESTRA (no se publica) · " + r["noticia"]["titulo"][:70],
-                                     "**Esto es una muestra: no se publica nunca.**\n\n" + _cuerpo(r, a["browser_download_url"]), ["aviso"])
+                                     "**Esto es una muestra: no se publica nunca.**\n\n" + _cuerpo(r, a["browser_download_url"]).split("\n---\n")[0], ["aviso"])
             r["issue"] = iss["number"]; guardar_estado(est); log("Muestra subida: aviso #%s" % iss["number"]); continue
         titulo = "%s %s · %s" % ("✅" if r["estado"] == "aprobado" else "🕐", desde_iso(r["programado"]).strftime("%d/%m %H:%M"), r["noticia"]["titulo"][:70])
         iss = github.crear_issue(titulo, _cuerpo(r, a["browser_download_url"]), ["pendiente"])
