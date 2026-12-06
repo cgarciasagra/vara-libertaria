@@ -1,0 +1,251 @@
+{
+ "reels": {
+  "20261206-143517-maximo-kirchner-sobre-la-inter": {
+   "id": "20261206-143517-maximo-kirchner-sobre-la-inter",
+   "estado": "muestra",
+   "creado": "2026-12-06T14:36:39-03:00",
+   "programado": "2026-12-06T14:39:04-03:00",
+   "hora": "14:34",
+   "noticia": {
+    "id": "d55ca3ed92",
+    "titulo": "Máximo Kirchner sobre la interna del peronismo: \"No alcanza con que Milei no sea más presidente",
+    "fuente": "La Noticia 1",
+    "fuentes": [
+     "La Noticia 1",
+     "El Intransigente",
+     "Flipr.news",
+     "Impacto Castex",
+     "Diario El Día de La Plata",
+     "La Señal FM - 97.7",
+     "Clarin.com",
+     "Clarín"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkNXdHJaOXp1QUl0WVJQeUh5alk3T3lBOV9yVEpMS19kQlhIZmVvOENOQS1JcXJqc1QwMkt1QUMyUDF6T2pxeWVKaHZYaFg2U3ZHZlhGNkpsUzc4WlBqb3dFNUY1UlpqeUJGOFlvZXFTdGZ6c09sYV9fTVFfekNJdlloeGw5UTVYMjlsQ0hIVUViN0EzOURyMS1EWVREaVQ1aFdqd1ZtRTRTLS1odVduM2dhS1o0dGFtNUdsaXZabjNxc2UzeVFR?oc=5",
+    "tema": "kirchnerismo"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "MÁXIMO ADMITIÓ LA VERDAD",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "¿Te acordás cuando decían que la oposición tenía todo resuelto?"
+     },
+     {
+      "visual": "titular",
+      "voz": "Máximo Kirchner habló bajo el balcón de Cristina frente a dirigentes gremiales y sociales.",
+      "titular": "Máximo Kirchner calentó la interna bajo el balcón de Cristina"
+     },
+     {
+      "visual": "titular",
+      "voz": "Reconoció que no alcanza con sacar a Milei y exigió que digan qué van a hacer.",
+      "titular": "Admitió que no alcanza con que Milei no sea más presidente"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Se dieron cuenta abajo del balcón de que les faltaba tener un proyecto.",
+      "pantalla": "Se acordaron tarde del proyecto",
+      "sello": "CONFESIÓN"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Llegarán a definir qué van a hacer antes de la próxima elección?",
+      "pantalla": "¿Qué plan tienen para mostrar?"
+     }
+    ],
+    "caption": "Máximo Kirchner habló bajo el balcón de Cristina y reconoció que no alcanza con que Javier Milei deje el poder si no tienen una propuesta clara. ¿Llegarán a definir qué van a hacer antes de la próxima elección?",
+    "hashtags": [
+     "#MaximoKirchner",
+     "#CristinaKirchner",
+     "#JavierMilei",
+     "#Peronismo",
+     "#PoliticaArgentina"
+    ],
+    "titulo_youtube": "Máximo Kirchner admitió la interna bajo el balcón de Cristina"
+   },
+   "estilo": {
+    "tono": "dato_frio",
+    "gancho": "te_acordas",
+    "cierre": "pregunta_directa",
+    "duracion": "corto"
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "es-AR-ElenaNeural",
+   "tema_visual": "neon",
+   "duracion": 23.33,
+   "caption": "Máximo Kirchner habló bajo el balcón de Cristina y reconoció que no alcanza con que Javier Milei deje el poder si no tienen una propuesta clara. ¿Llegarán a definir qué van a hacer antes de la próxima elección?\n\n📰 Fuente: La Noticia 1, El Intransigente, Flipr.news\n\n#MaximoKirchner #CristinaKirchner #JavierMilei #Peronismo #PoliticaArgentina #Milei #Argentina #libertarios #noticias",
+   "titulo_youtube": "Máximo Kirchner admitió la interna bajo el balcón de Cristina",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tono",
+     "dato_frio"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "pregunta_directa"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "14:34"
+    ],
+    [
+     "voz",
+     "es-AR-ElenaNeural"
+    ],
+    [
+     "tema_visual",
+     "neon"
+    ]
+   ],
+   "prueba": false,
+   "issue": 1
+  }
+ },
+ "brazos": {
+  "duracion": {
+   "largo": {
+    "ok": 3.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "extendido": {
+    "ok": 2.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "corto": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "tono": {
+   "ironia_seca": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "burla_exagerada": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "dato_frio": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "relato_suspenso": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "gancho_tipo": {
+   "pregunta_incomoda": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "dato_shock": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "mientras_tanto": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "te_acordas": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "spoiler": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "cierre": {
+   "pregunta_directa": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "eleccion_binaria": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "desafio_dato": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "tema_visual": {
+   "leon": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "diario": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "neon": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "pizarra": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "tema": {
+   "kirchnerismo": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "hora": {
+   "14:34": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  },
+  "voz": {
+   "es-AR-ElenaNeural": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
+  }
+ },
+ "frecuencia": {},
+ "avisos": [],
+ "usadas": []
+}
