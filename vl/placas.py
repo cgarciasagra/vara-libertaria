@@ -27,7 +27,10 @@ TIPOS_FINDE = ["versus", "frase", "dato"]                         # sábado y do
 TAGS = ["¿VOS QUÉ DECÍS?", "ELEGÍ", "DEBATE", "OPINÁ SIN MIEDO", "¿DE QUÉ LADO ESTÁS?"]
 
 SISTEMA_P = guion.SISTEMA.replace("Escribís reels verticales", "Diseñás placas (imágenes) para redes y antes escribías reels verticales") + """
-PARA PLACAS: el texto se lee en 3 segundos. Frases cortísimas. La pregunta tiene que obligar a elegir o a opinar, sin decir 'comentá'."""
+PARA PLACAS: el texto se lee en 3 segundos. Frases cortísimas. La pregunta tiene que obligar a elegir o a opinar, sin decir 'comentá'.
+NUNCA tono neutral de agencia de noticias ("de acuerdo con reportes", "genera posturas diversas"): la placa tiene postura, ironía y picante.
+El título no describe la noticia: dice la ironía o la contradicción (ej. con un HECHO HISTÓRICO VERIFICADO).
+Un 'dato' solo si el número pega solo y se entiende sin leer la noticia; si no, usá 'frase' o 'titular'."""
 
 FORMATO_P = """Devolvé SOLO un JSON:
 {
@@ -55,6 +58,10 @@ def verificar(p, n, c):
     prob = [x for x in guion.verificar(g, n, "medio", c) if "palabras" not in x]
     if not p.get("pregunta"):
         prob.append("Falta la pregunta.")
+    todo = " ".join(str(p.get(k, "")) for k in ("titulo", "titular", "frase", "pregunta", "caption", "etiqueta")).lower()
+    for tibio in ("de acuerdo con", "según reportes", "posturas diversas", "genera debate", "genera posturas", "qué impacto tendrá", "diversas opiniones"):
+        if tibio in todo:
+            prob.append("Texto neutro de agencia ('%s'): la placa tiene que tener postura e ironía." % tibio)
     t = p.get("tipo")
     if t == "versus" and not (p.get("opcion_a") and p.get("opcion_b")):
         prob.append("Un 'versus' necesita opcion_a y opcion_b.")
@@ -81,6 +88,8 @@ def escribir(est, cands, tipo, c):
         partes = ["NOTICIAS (elegí la que más debate genere):"]
         for i, n in enumerate(cands):
             partes.append("[%d] %s · %s · Bajada: %s · Otros títulos: %s" % (i, n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+        if c["ia"].get("hechos_historicos"):
+            partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (para marcar contradicciones; usalos tal cual):"] + ["- " + h for h in c["ia"]["hechos_historicos"]]
         from . import termometro
         tm = termometro.para_el_guion()
         if tm:
@@ -103,19 +112,30 @@ def escribir(est, cands, tipo, c):
     return plantilla(cands[0]), cands[0], "plantilla"
 
 
-def elegir_foto(est, n):
-    """Foto propia de fondo (carpeta fotos/). El aprendizaje decide si conviene usar foto o no."""
-    import glob
-    d = os.path.join(os.path.dirname(MOTOR), "fotos")
-    fotos = [f for f in glob.glob(os.path.join(d, "*")) if f.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
-    if not fotos or aprender.elegir(est, "placa_fondo", ["diseno", "foto"]) != "foto":
+def elegir_foto(est, n, p=None):
+    """Foto de fondo SOLO si es del protagonista de la noticia (persona o lugar que se nombra).
+    Si no hay foto que corresponda, va sin foto: nunca una cara al azar."""
+    from . import imagenes
+    cat = imagenes.catalogo()
+    if not cat or aprender.elegir(est, "placa_fondo", ["diseno", "foto"]) != "foto":
         return None
-    pal = set(noticias._palabras(n["titulo"] + " " + n.get("tema", "")))
-    mejor = max(fotos, key=lambda f: (len(pal & set(noticias._palabras(os.path.basename(f).replace("-", " ")))), random.random()))
-    import shutil
+    p = p or {}
+    textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("titulo", "titular", "frase", "pregunta", "opcion_a", "opcion_b")])
+    g = {"gancho_pantalla": "", "beats": [{"visual": "gancho", "voz": textos}]}
+    imagenes.foto_en_gancho(g, cat, solo_si_nombra=True)
+    elegida = g["beats"][0].get("imagen")
+    if not elegida:
+        log("Placa sin foto: ninguna foto corresponde a esta noticia")
+        return None
+    import glob, shutil
+    d = os.path.join(os.path.dirname(MOTOR), "fotos")
+    orig = [f for f in glob.glob(os.path.join(d, elegida + ".*"))]
+    if not orig:
+        return None
     os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
-    dest = os.path.join(MOTOR, "spec", "fondo" + os.path.splitext(mejor)[1].lower())
-    shutil.copy(mejor, dest)
+    dest = os.path.join(MOTOR, "spec", "fondo" + os.path.splitext(orig[0])[1].lower())
+    shutil.copy(orig[0], dest)
+    log("Placa con foto de", elegida)
     return "spec/" + os.path.basename(dest)
 
 
@@ -174,7 +194,7 @@ def producir(prueba=False):
         p, motor = json.load(open(os.environ["VL_PLACA_JSON"], encoding="utf-8")), "ejemplo"
         log("Verificador:", verificar(p, n, c) or "OK")
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
-    foto, fondo = elegir_foto(est, n), "diseno"
+    foto, fondo = elegir_foto(est, n, p), "diseno"
     if foto:
         fondo = "foto"
     otros = len(n.get("fuentes", [])) - 1

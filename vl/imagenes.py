@@ -175,7 +175,7 @@ def _fotos_de(clave, cat):
     return [k for k in cat if all(p in k.split("-") for p in partes) and not (clave == "javier-milei" and "karina" in k)]
 
 
-def foto_en_gancho(g, cat):
+def foto_en_gancho(g, cat, solo_si_nombra=False):
     """Si el primer bloque no trae foto, le pone la del protagonista que nombra (con un gesto acorde)."""
     beats = g.get("beats") or []
     if not beats or not cat:
@@ -190,7 +190,7 @@ def foto_en_gancho(g, cat):
     for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items()):
         if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat):
             elegida = clave; break
-    if not elegida:
+    if not elegida and not solo_si_nombra:
         if re.search(r"\bk\b|kirchner|cristina|cfk|peronis|kuka", texto) and _fotos_de("cristina-kirchner", cat):
             elegida = "cristina-kirchner"
         elif _fotos_de("javier-milei", cat):
