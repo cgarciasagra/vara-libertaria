@@ -241,6 +241,138 @@
     ]
    ],
    "prueba": false
+  },
+  "20261206-152716-milei-cerro-en-rosario-un-acto": {
+   "id": "20261206-152716-milei-cerro-en-rosario-un-acto",
+   "estado": "muestra",
+   "creado": "2026-12-06T15:32:22-03:00",
+   "programado": "2026-12-06T15:28:19-03:00",
+   "hora": "15:23",
+   "noticia": {
+    "id": "29c7255b2d",
+    "titulo": "Milei cerró en Rosario un acto de la juventud libertaria con tono de campaña y críticas al kirchnerismo",
+    "fuente": "Identidad Correntina",
+    "fuentes": [
+     "Identidad Correntina",
+     "HOY ROJAS",
+     "Mendoza Post",
+     "Diario El Norte - San Nicolás",
+     "estas informado",
+     "» Cholila Online",
+     "La Voz del Interior",
+     "Agencia Noticias Argentinas"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObmh4Q2tVSUFaMVdpN0F0RHJmdDltci1qSi1ESFZwYmEwOEUyUGpZMkJ4RlRUaE5Gc1ZHa1NDbGV1TXpVU3JTclpVY3RaY3c3TWZYMUJuV3ZDUVl4VVE1dmZ5YUJjNlFuRnZOOEhlakg4YllRR25mcy1BQ0NiV0RpXzlHRl9GSHFkUzV3a2NwTlhHUzZxbXNld0puUk5ERUpGZVZIem1ZNnhXTWpPYzhpSVdaYWp4Z1k2TV9MdjladElpX0ZIOVAwZ0c2MTF3Z0xqd3lnd0ZlVXlKVFRyaTRnZnZJZGtWZWNJcHJXLTB3?oc=5",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 7,
+    "gancho_pantalla": "¿TE ACORDÁS CUANDO DECÍAN ESTO?",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "¿Te acordás cuando decían que la juventud era exclusivamente militante del kirchnerismo?"
+     },
+     {
+      "visual": "titular",
+      "voz": "Llegó el momento del drama novelesco para la oposición tradicional porque Javier Milei encabezó en Rosario el Congreso de la Juventud de La Libertad Avanza con duras críticas.",
+      "titular": "Milei cerró en Rosario el congreso juvenil libertario"
+     },
+     {
+      "visual": "dato",
+      "voz": "La cifra que encendió todas las alarmas en el tablero político: ante nueve mil personas reunidas en el acto, el oficialismo mostró un marco multitudinario.",
+      "valor": "9 mil",
+      "etiqueta": "personas en Rosario",
+      "direccion": "sube"
+     },
+     {
+      "visual": "ironia",
+      "voz": "En las oficinas del viejo relato esto se vive como un dramón de la tarde. Pensaban que el entusiasmo se apagaba y se toparon con una multitud que no para de crecer. Para sumar tensión al culebrón, el mandatario apuntó directo a la oposición y avisó que la meta es ganar en primera vuelta, con una clara proyección hacia 2031.",
+      "pantalla": "DRAMA OPOSITOR POR EL ACTO EN ROSARIO",
+      "sello": "SORPRESA"
+     },
+     {
+      "visual": "lista",
+      "voz": "Los tres ejes del acto que descolocaron por completo al kirchnerismo:",
+      "items": [
+       "9 mil personas presentes",
+       "Críticas directas al kirchnerismo",
+       "Proyección política a 2031"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Todo un baldazo de agua fría para los nostálgicos que juraban que esto se terminaba rápido.",
+      "pantalla": "UN BALDAZO PARA LA CASTA",
+      "sello": "FINAL"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Qué decís: proyección libertaria hasta 2031 o regreso del kirchnerismo?",
+      "pantalla": "¿PROYECCIÓN A 2031 O REGRESO KIRCHNERISTA?"
+     }
+    ],
+    "caption": "Multitudinaria convocatoria en Rosario y duro mensaje contra la oposición política 🔥 Nueve mil personas acompañaron el congreso juvenil libertario. ¿Proyección libertaria hasta 2031 o regreso del kirchnerismo?",
+    "hashtags": [
+     "#Milei",
+     "#Rosario",
+     "#LaLibertadAvanza",
+     "#JuventudLibertaria",
+     "#PoliticaArgentina"
+    ],
+    "titulo_youtube": "Milei copó Rosario ante 9 mil jóvenes con críticas al kirchnerismo"
+   },
+   "estilo": {
+    "tono": "burla_exagerada",
+    "gancho": "te_acordas",
+    "cierre": "eleccion_binaria",
+    "duracion": "largo",
+    "imagenes": "sin"
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "gemini:Charon",
+   "tema_visual": "diario",
+   "duracion": 88.93,
+   "caption": "Multitudinaria convocatoria en Rosario y duro mensaje contra la oposición política 🔥 Nueve mil personas acompañaron el congreso juvenil libertario. ¿Proyección libertaria hasta 2031 o regreso del kirchnerismo?\n\n📰 Fuente: Identidad Correntina, HOY ROJAS, Mendoza Post\n\n#Milei #Rosario #LaLibertadAvanza #JuventudLibertaria #PoliticaArgentina #Argentina #libertarios #noticias #economia",
+   "titulo_youtube": "Milei copó Rosario ante 9 mil jóvenes con críticas al kirchnerismo",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "burla_exagerada"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "eleccion_binaria"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "hora",
+     "15:23"
+    ],
+    [
+     "voz",
+     "gemini:Charon"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "prueba": false,
+   "issue": 3
   }
  },
  "brazos": {
@@ -254,7 +386,7 @@
    "extendido": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 1,
+    "usos": 2,
     "sembrado": true
    },
    "corto": {
@@ -277,7 +409,7 @@
    "burla_exagerada": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "dato_frio": {
     "ok": 0.0,
@@ -309,7 +441,7 @@
    "te_acordas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "spoiler": {
     "ok": 0.0,
@@ -326,7 +458,7 @@
    "eleccion_binaria": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "desafio_dato": {
     "ok": 0.0,
@@ -343,7 +475,7 @@
    "diario": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "neon": {
     "ok": 0.0,
@@ -365,7 +497,7 @@
    "politica": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "hora": {
@@ -375,6 +507,11 @@
     "usos": 1
    },
    "15:09": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "15:23": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -399,7 +536,7 @@
    "gemini:Charon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "gemini:Orus": {
     "ok": 0.0,
