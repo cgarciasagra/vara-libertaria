@@ -26,8 +26,8 @@
       "Perfil": "https://www.perfil.com/feed/politica",
       "Ámbito": "https://www.ambito.com/rss/pages/politica.xml",
       "El Cronista": "https://www.cronista.com/files/rss/economia-politica.xml",
-      "La Gaceta": "https://www.lagaceta.com.ar/rss/politica.xml",
-      "Página 12": "https://www.pagina12.com.ar/rss/secciones/el-pais/notas",
+      "La Gaceta": "https://www.lagaceta.com.ar/rss/",
+      "Página 12": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/",
       "La Derecha Diario": "https://derechadiario.com.ar/rss"
     },
     "medios_partidarios": ["La Derecha Diario", "Página 12"],
@@ -48,14 +48,15 @@
     "horas": 36,
     "afines": {
       "Agarrá la Pala": "UCnejI42HK6cKapzJRWZXCbQ",
-      "Carajo": "@CarajoOk",
-      "Neura": "@NeuraMedia",
-      "La Derecha Diario TV": "@LaDerechaDiario"
+      "Carajo": "UC4mdhKZXjrKoq5aVG6juHEg",
+      "Neura": "UC-40U87JsevMIMn7PMw4jPw",
+      "La Derecha Diario TV": "UCicmqOz0mgEUY_NqgEbWy1A",
+      "La Derecha Diario": "UCONsn2mRB7JypSlCZ451gaA"
     },
     "opositores": {
-      "Gelatina": "@Gelatina",
-      "Blender": "@blenderok",
-      "C5N": "@c5n"
+      "Gelatina": "UCWSfXECGo1qK_H7SXRaUSMg",
+      "Blender": "UC6pJGaMdx5Ter_8zYbLoRgA",
+      "C5N": "UCFgk2Q2mVO1BklRQhSv6p0w"
     },
     "_explicacion": "canales de YouTube que se leen para saber de qué se habla hoy (gratis, sin clave). Podés poner el @usuario o el ID que empieza con UC. Si un @ está mal, el diagnóstico lo marca con ✗: buscá el canal en YouTube y copiá su @."
   },
