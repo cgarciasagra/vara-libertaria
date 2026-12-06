@@ -113,6 +113,134 @@
    ],
    "prueba": false,
    "issue": 1
+  },
+  "20261206-151311-milei-apunto-contra-el-kirchne": {
+   "id": "20261206-151311-milei-apunto-contra-el-kirchne",
+   "estado": "muestra",
+   "creado": "2026-12-06T15:17:06-03:00",
+   "programado": "2026-12-06T15:14:17-03:00",
+   "hora": "15:09",
+   "noticia": {
+    "id": "c728bae441",
+    "titulo": "Milei apuntó contra el kirchnerismo al compartir un video de un peluquero brasileño",
+    "fuente": "El Intransigente",
+    "fuentes": [
+     "El Intransigente",
+     "El Esquiu",
+     "Análisis Digital",
+     "Infobae",
+     "Los Andes",
+     "Flipr.news",
+     "Perfil",
+     "Diario Panorama",
+     "La Nación",
+     "La Gaceta",
+     "MejorInformado.com"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWxCUUlSQ3pmVW12VTFVaUljbzNGME9SUlBSNnJobDVQRm9UZG1DMUZ5LTVJZEpRbXJqb1ZMT1JEM3hfcW85cGdydHJtQ1JCYTRwRWE1UWpPRGJOMjZHcHpzOTdnWTFZZlpUTlViaFYxcUtlQkg5Q0puanZaMUN2S0JVbjNTSVJHMTVSaFVlZUxydUtVWHF3Sk9INFRLemtUOTZ1TlRXZjlnUTBa?oc=5",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "MILEI PROYECTÓ EL ESCENARIO ELECTORAL",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Según consignaron Infobae y El Intransigente, Javier Milei encabezó un acto partidario en Rosario."
+     },
+     {
+      "visual": "titular",
+      "voz": "Durante el cierre del Congreso de la Juventud de La Libertad Avanza en el Parque España, el mandatario proyectó los objetivos electorales de su espacio hacia dos mil veintisiete. De acuerdo con las publicaciones periodísticas, el discurso tuvo un marcado tono de campaña política.",
+      "titular": "Milei cerró el congreso libertario con proyecciones hacia 2027"
+     },
+     {
+      "visual": "dato",
+      "voz": "En cuanto a la concurrencia, fuentes periodísticas reportaron la presencia de más de cinco mil militantes en el lugar.",
+      "valor": "5.000",
+      "etiqueta": "militantes presentes según medios",
+      "direccion": "igual"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Los diarios señalan que el jefe de Estado afirmó que buscarán asegurar un triunfo en primera vuelta para enterrar lo que definió como el pasado decadente, al tiempo que planteó extender la disputa política hasta dos mil treinta y uno.",
+      "pantalla": "Metas electorales expresadas en el discurso",
+      "sello": "DISCURSO"
+     },
+     {
+      "visual": "lista",
+      "voz": "Por otro lado, coberturas como las de Telefe Rosario y Filo News señalaron que durante su exposición también defendió la gestión económica, reconoció límites al crecimiento y cuestionó con dureza las gestiones kirchneristas anteriores en un clima de debate interno.",
+      "items": [
+       "Defensa de la gestión económica",
+       "Límites al crecimiento",
+       "Críticas al kirchnerismo"
+      ]
+     },
+     {
+      "visual": "pregunta",
+      "voz": "Ante estas declaraciones en Santa Fe, ¿cómo evalúa la dirigencia política y la sociedad esta temprana proyección electoral de cara a dos mil veintisiete?",
+      "pantalla": "¿Qué impacto tiene esta proyección electoral?"
+     }
+    ],
+    "caption": "De acuerdo con reportes de Infobae, El Intransigente y medios locales, Javier Milei encabezó un acto en Rosario donde delineó los objetivos de su espacio hacia las elecciones de 2027 y analizó la coyuntura política y económica frente a la oposición. ¿Cómo influyen estos pronunciamientos en el escenario político actual?",
+    "hashtags": [
+     "#PoliticaArgentina",
+     "#Milei",
+     "#Rosario",
+     "#Elecciones2027",
+     "#LaLibertadAvanza"
+    ],
+    "titulo_youtube": "Milei proyectó los objetivos electorales hacia 2027 en Rosario"
+   },
+   "estilo": {
+    "tono": "dato_frio",
+    "gancho": "te_acordas",
+    "cierre": "pregunta_directa",
+    "duracion": "largo",
+    "imagenes": "sin"
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "gemini:Charon",
+   "tema_visual": "diario",
+   "duracion": 88.76,
+   "caption": "De acuerdo con reportes de Infobae, El Intransigente y medios locales, Javier Milei encabezó un acto en Rosario donde delineó los objetivos de su espacio hacia las elecciones de 2027 y analizó la coyuntura política y económica frente a la oposición. ¿Cómo influyen estos pronunciamientos en el escenario político actual?\n\n📰 Fuente: El Intransigente, El Esquiu, Análisis Digital\n\n#PoliticaArgentina #Milei #Rosario #Elecciones2027 #LaLibertadAvanza #Argentina #libertarios #noticias #economia",
+   "titulo_youtube": "Milei proyectó los objetivos electorales hacia 2027 en Rosario",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "dato_frio"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "pregunta_directa"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "hora",
+     "15:09"
+    ],
+    [
+     "voz",
+     "gemini:Charon"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "prueba": false
   }
  },
  "brazos": {
@@ -126,13 +254,18 @@
    "extendido": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 0,
+    "usos": 1,
     "sembrado": true
    },
    "corto": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "medio": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "tono": {
@@ -149,7 +282,7 @@
    "dato_frio": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "relato_suspenso": {
     "ok": 0.0,
@@ -176,7 +309,7 @@
    "te_acordas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "spoiler": {
     "ok": 0.0,
@@ -188,7 +321,7 @@
    "pregunta_directa": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "eleccion_binaria": {
     "ok": 0.0,
@@ -210,7 +343,7 @@
    "diario": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "neon": {
     "ok": 0.0,
@@ -228,10 +361,20 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "politica": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "hora": {
    "14:34": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "15:09": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -242,6 +385,26 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "gemini:Fenrir": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "gemini:Puck": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "gemini:Charon": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "gemini:Orus": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },
