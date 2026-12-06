@@ -1,0 +1,308 @@
+# -*- coding: utf-8 -*-
+"""
+PRODUCIR · arma el reel del próximo horario
+===========================================
+1. Busca el próximo horario libre (y si conviene usarlo: la frecuencia se aprende).
+2. Si el radar tiene más de 3 horas, lo actualiza.
+3. El guionista elige la noticia y escribe el guion (verificado).
+4. Graba la voz frase por frase (gratis), suma música suave, efectos de sonido y normaliza el volumen.
+5. Renderiza el video 1080×1920 con animaciones (motor/vara.html) y la portada.
+6. Lo deja pendiente de aprobación (o aprobado, en modo automático).
+Uso:  python -m vl.producir            → el próximo horario
+      python -m vl.producir ahora      → uno para ya (pruebas)
+      python -m vl.producir prueba     → uno sin internet (noticia y voz de ejemplo), para ver cómo queda
+"""
+import os, sys, json, random, subprocess, time, glob, datetime
+from .comun import RAIZ, MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, ahora, iso, desde_iso, duracion, slug, log
+from . import aprender, guion, noticias
+
+FPS = 30
+TAGS = ["ÚLTIMO MOMENTO", "ATENCIÓN", "OJO CON ESTO", "LO QUE NO TE CUENTAN", "AHORA"]
+
+
+# ---------------------------------------------------------------------------
+# HORARIOS
+# ---------------------------------------------------------------------------
+def horarios_activos(c, est):
+    """Cuántos reels por día (aprendido) y cuáles horarios usar: los que mejor rinden."""
+    por_dia = est["frecuencia"].setdefault("por_dia", c["frecuencia"]["inicial"])
+    hs = list(c["horarios"])
+    if por_dia >= len(hs):
+        return hs
+    b = est["brazos"].get("hora", {})
+    tasa = lambda h: (b.get(h, {}).get("ok", 0) + 1) / (b.get(h, {}).get("ok", 0) + b.get(h, {}).get("mal", 0) + 2)
+    return sorted(sorted(hs, key=tasa, reverse=True)[:por_dia])
+
+
+def proximo_horario(c, est):
+    ocupados = {r["programado"][:16] for r in est["reels"].values() if r["estado"] in ("pendiente", "aprobado", "publicado")}
+    base = ahora() + datetime.timedelta(minutes=25)
+    for dias in range(2):
+        d = (ahora() + datetime.timedelta(days=dias)).date()
+        for h in horarios_activos(c, est):
+            hh, mm = map(int, h.split(":"))
+            dt = datetime.datetime(d.year, d.month, d.day, hh, mm, tzinfo=ahora().tzinfo)
+            if dt >= base and iso(dt)[:16] not in ocupados:
+                return h, dt
+    return None, None
+
+
+# ---------------------------------------------------------------------------
+# AUDIO
+# ---------------------------------------------------------------------------
+def efectos():
+    """Efectos de sonido propios (generados con ffmpeg: sin derechos de autor)."""
+    d = os.path.join(RAIZ, "sfx")
+    os.makedirs(d, exist_ok=True)
+    fx = {
+        "whoosh": "anoisesrc=d=0.45:c=pink:a=0.9,highpass=f=600,lowpass=f=6000,afade=t=in:d=0.18,afade=t=out:st=0.18:d=0.27",
+        "golpe": "sine=f=58:d=0.6,volume=2.2,afade=t=out:st=0.03:d=0.57",
+        "pop": "sine=f=880:d=0.09,afade=t=out:st=0.01:d=0.08",
+    }
+    out = {}
+    for k, f in fx.items():
+        p = os.path.join(d, k + ".wav")
+        if not os.path.exists(p):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f, "-ar", "48000", "-ac", "1", p], check=True)
+        out[k] = p
+    return out
+
+
+def armar_audio(partes, eventos, fin, destino, c):
+    """partes: [(mp3, inicio)] de la voz · eventos: [(efecto, momento)] · música de fondo con 'ducking'."""
+    ins, flt = [], []
+    for i, (a, t) in enumerate(partes):
+        ins += ["-i", a]
+        ms = int(t * 1000)
+        flt.append("[%d:a]aresample=48000,aformat=channel_layouts=mono,adelay=%d|%d[a%d]" % (i, ms, ms, i))
+    n = len(partes)
+    flt.append("".join("[a%d]" % i for i in range(n)) + "amix=inputs=%d:normalize=0,apad[voz]" % n)
+    capas = ["voz"]
+    if c["video"].get("efectos", True) and eventos:
+        fx = efectos()
+        for j, (k, t) in enumerate(eventos):
+            ins += ["-i", fx[k]]
+            ms = int(max(0, t) * 1000)
+            vol = {"whoosh": 0.35, "golpe": 0.55, "pop": 0.25}[k]
+            flt.append("[%d:a]aresample=48000,aformat=channel_layouts=mono,volume=%.2f,adelay=%d|%d[e%d]" % (n + j, vol, ms, ms, j))
+        flt.append("".join("[e%d]" % j for j in range(len(eventos))) + "amix=inputs=%d:normalize=0,apad[fx]" % len(eventos))
+        flt.append("[voz][fx]amix=inputs=2:normalize=0:duration=first[vozfx]")
+        capas = ["vozfx"]
+    k = len(ins) // 2
+    musicas = glob.glob(os.path.join(RAIZ, "musica", "*.mp3"))
+    musica = None
+    if musicas and c["video"].get("musica"):
+        musica = random.choice(musicas)
+        largo = duracion(musica)
+        desde = random.uniform(2, max(2, largo - fin - 3)) if largo > fin + 6 else 0
+        ins += ["-ss", "%.2f" % desde, "-stream_loop", "-1", "-i", musica]
+        flt.append("[%s]asplit=2[v1][vk]" % capas[0])
+        flt.append("[%d:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=%s:TP=-8:LRA=7,afade=t=in:d=0.5,afade=t=out:st=%.2f:d=1.0[m0]"
+                   % (k, c["video"].get("musica_lufs", -30), max(0, fin - 1.1)))
+        flt.append("[m0][vk]sidechaincompress=threshold=0.015:ratio=5:attack=12:release=350:makeup=1[md]")
+        flt.append("[v1]aformat=channel_layouts=stereo[v2]")
+        flt.append("[v2][md]amix=inputs=2:normalize=0:duration=first[mx]")
+        ult = "mx"
+    else:
+        ult = capas[0]
+    flt.append("[%s]loudnorm=I=-14:TP=-1.5:LRA=11[o]" % ult)
+    subprocess.run(["ffmpeg", "-v", "error", "-y"] + ins + ["-filter_complex", ";".join(flt), "-map", "[o]", "-t", "%.2f" % fin,
+                    "-ar", "48000", "-c:a", "aac", "-b:a", "160k", destino], check=True)
+    return os.path.basename(musica) if musica else None
+
+
+def grabar(g, voz_id, rid, c, sin_voz=False):
+    """Graba cada beat. Devuelve (partes, palabras, tiempos_de_beats, fin)."""
+    from . import voz
+    t = c["video"]["inicio"]
+    gap = c["video"]["pausa_entre_frases"]
+    partes, palabras, tiempos = [], [], []
+    for i, b in enumerate(g["beats"]):
+        mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
+        if sin_voz:   # modo prueba sin internet: silencio del largo aproximado de la frase
+            d = max(1.2, len(b["voz"].split()) / 2.7)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", "%.2f" % d, mp3], check=True)
+            pal = voz.tiempos_palabras(b["voz"], [], d)
+        else:
+            d, pal = voz.frase(b["voz"], voz_id, mp3, c)
+        partes.append((mp3, t))
+        palabras += [{"w": w, "a": round(t + a, 3), "b": round(t + z, 3)} for w, a, z in pal]
+        tiempos.append((t, d))
+        t += d + gap
+    fin = t - gap + c["video"]["final"]
+    return partes, palabras, tiempos, round(fin, 2)
+
+
+# ---------------------------------------------------------------------------
+# VIDEO
+# ---------------------------------------------------------------------------
+def armar_spec(rid, g, noticia, tiempos, palabras, fin, tema, c):
+    beats = []
+    for i, (b, (t0, d)) in enumerate(zip(g["beats"], tiempos)):
+        x = dict(b)
+        x["t0"] = -1 if i == 0 else round(t0 - 0.06, 3)   # el gancho ya está en pantalla en el cuadro 0
+        x["t1"] = round(tiempos[i + 1][0] if i + 1 < len(tiempos) else fin, 3)
+        if i == 0:
+            x["t0r"] = 0
+            x["pantalla"] = g.get("gancho_pantalla") or b.get("voz")
+            x["tag"] = random.choice(TAGS)
+        if x["visual"] == "titular":
+            x["medio"] = noticia["fuente"]
+        beats.append(x)
+    # el bloque 0 empieza "antes" del video: para el motor usa t0 = -1 pero mostramos sus animaciones como ya hechas
+    otros = len(noticia.get("fuentes", [])) - 1
+    fuente = noticia["fuente"] + (" y %d más" % otros if otros > 0 else "")
+    return {"id": rid, "dur": fin, "tema": tema, "marca": c["marca"], "fuente": fuente, "gancho_pantalla": g.get("gancho_pantalla", ""),
+            "words": palabras, "beats": beats}
+
+
+def eventos_sonido(spec):
+    ev = []
+    for b in spec["beats"][1:]:
+        ev.append(("whoosh", b["t0"] - 0.12))
+        if b.get("visual") == "ironia" and b.get("sello"):
+            d = max(.5, b["t1"] - b["t0"])
+            ev.append(("golpe", b["t0"] + min(d * .55, 1.4)))
+        if b.get("visual") == "lista":
+            n = len(b.get("items", [])[:4]); d = max(.5, b["t1"] - b["t0"])
+            ev += [("pop", b["t0"] + i * min(.7, d * .8 / max(1, n))) for i in range(n)]
+    return ev
+
+
+def render(rid, spec, audio, destino):
+    from playwright.sync_api import sync_playwright
+    os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+    with open(os.path.join(MOTOR, "spec", rid + ".js"), "w", encoding="utf-8") as f:
+        f.write("window.SPEC=" + json.dumps(spec, ensure_ascii=False) + ";")
+    pagina = os.path.join(MOTOR, "_%s.html" % rid)
+    open(pagina, "w", encoding="utf-8").write(open(os.path.join(MOTOR, "vara.html"), encoding="utf-8").read().replace("__ID__", rid))
+    chrome = os.environ.get("CHROME", "/usr/bin/google-chrome")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-"]
+    cmd += (["-i", audio, "-map", "0:v", "-map", "1:a", "-c:a", "copy", "-shortest"] if audio else [])
+    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "6000k", "-bufsize", "12000k",
+            "-pix_fmt", "yuv420p", "-r", str(FPS), "-movflags", "+faststart", destino]
+    errores = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=chrome if os.path.exists(chrome) else None, args=["--allow-file-access-from-files"])
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        pg.on("pageerror", lambda e: errores.append(str(e)))
+        pg.goto(__import__("pathlib").Path(pagina).resolve().as_uri())
+        pg.wait_for_function("window.__ready === true", timeout=30000)
+        if errores:
+            b.close()
+            raise RuntimeError("Error en el motor: %s" % errores[:3])
+        ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        for i in range(int(spec["dur"] * FPS) + 1):
+            pg.evaluate("render(%f)" % (i / FPS))
+            ff.stdin.write(pg.screenshot(type="jpeg", quality=90))
+        pg.evaluate("render(0.4)")
+        pg.screenshot(path=destino.replace(".mp4", ".jpg"), type="jpeg", quality=88)
+        ff.stdin.close(); ff.wait()
+        b.close()
+    os.remove(pagina)
+    if errores:
+        raise RuntimeError("Error en el motor: %s" % errores[:3])
+    if ff.returncode:
+        raise RuntimeError("ffmpeg falló al armar el video")
+
+
+# ---------------------------------------------------------------------------
+def caption(g, noticia, c):
+    tags = []
+    for t in (g.get("hashtags") or []) + c["hashtags"]:
+        t = "#" + t.lstrip("#").replace(" ", "")
+        if t.lower() not in [x.lower() for x in tags]:
+            tags.append(t)
+    otros = [f for f in noticia.get("fuentes", []) if f != noticia["fuente"]][:2]
+    fuente = noticia["fuente"] + (", " + ", ".join(otros) if otros else "")
+    return "\n".join([g.get("caption", "").strip(), "", "📰 Fuente: " + fuente, "", " ".join(tags[:9])])
+
+
+def noticia_prueba():
+    return [{"id": "prueba", "titulo": "La inflación de noviembre fue de 1,9% y acumula 24,8% en el año, la más baja desde 2017",
+             "resumen": "El INDEC informó que el índice de precios al consumidor subió 1,9% en noviembre. La CGT y el kirchnerismo cuestionaron el dato.",
+             "fuente": "Infobae", "fuentes": ["Infobae", "La Nación", "Clarín", "Ámbito", "Perfil"], "link": "https://www.infobae.com",
+             "fecha": iso(), "tema": "economia", "otros_titulos": ["Inflación: 1,9% en noviembre según el INDEC"], "puntaje": 0.9}]
+
+
+def producir_uno(c, est, hora, programado, prueba=False):
+    if prueba:
+        cands = noticia_prueba()
+    else:
+        datos = leer_json(NOTICIAS, {"items": []})
+        if not datos.get("actualizado") or (ahora() - desde_iso(datos["actualizado"])).total_seconds() > 3 * 3600:
+            noticias.main()
+        cands = noticias.candidatas(est)
+    elec = guion.elegir_estilo(est, c)
+    if prueba and os.environ.get("VL_GUION_JSON"):      # guion de ejemplo para ver todas las animaciones
+        g = json.load(open(os.environ["VL_GUION_JSON"], encoding="utf-8"))
+        n, info = cands[0], {"motor": "ejemplo"}
+        pr = guion.verificar(g, n, elec["duracion"], c)
+        log("Verificador del ejemplo:", pr or "OK")
+    elif prueba and not os.environ.get("GEMINI_API_KEY"):
+        g, n, info = guion.plantilla(cands[0], elec), cands[0], {"motor": "plantilla"}
+    else:
+        g, n, info = guion.escribir(est, cands, elec, c)
+    rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + slug(n["titulo"], 30)
+    os.makedirs(SALIDA, exist_ok=True)
+    voces = c["voz"]["voces"]
+    voz_id = aprender.elegir(est, "voz", voces) if len(voces) > 1 else voces[0]
+    tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
+    partes, palabras, tiempos, fin = grabar(g, voz_id, rid, c, sin_voz=prueba and not _hay_tts())
+    spec = armar_spec(rid, g, n, tiempos, palabras, fin, tema, c)
+    audio = os.path.join(SALIDA, rid + ".m4a")
+    musica = armar_audio(partes, eventos_sonido(spec), fin, audio, c)
+    video = os.path.join(SALIDA, rid + ".mp4")
+    t0 = time.time()
+    render(rid, spec, audio, video)
+    for p, _ in partes:
+        os.remove(p)
+    os.remove(audio)
+    dur_real = aprender.bucket_duracion(fin, c)
+    brazos = [["tema", n["tema"]], ["tono", elec["tono"]], ["gancho_tipo", elec["gancho"]], ["cierre", elec["cierre"]],
+              ["duracion", dur_real], ["hora", hora], ["voz", voz_id], ["tema_visual", tema]]
+    for gr, k in brazos:
+        aprender.marcar_uso(est, gr, k)
+    trial = c["trial_reels"]["activo"] and random.random() < c["trial_reels"]["proporcion"]
+    modo = c["aprobacion"]["modo"]
+    est["reels"][rid] = {
+        "id": rid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(programado),
+        "hora": hora, "noticia": {k: n.get(k) for k in ("id", "titulo", "fuente", "fuentes", "link", "tema")},
+        "guion": g, "estilo": elec, "motor_guion": info.get("motor"), "voz": voz_id, "tema_visual": tema, "duracion": fin,
+        "caption": caption(g, n, c), "titulo_youtube": (g.get("titulo_youtube") or n["titulo"])[:95], "trial": trial,
+        "musica": musica, "brazos": brazos, "prueba": prueba,
+    }
+    if n.get("id"):
+        est["usadas"] = (est.get("usadas", []) + [n["id"]])[-300:]
+    log("Reel %s listo (%.1f s, render %d s, guion: %s) para las %s · %s" % (rid, fin, time.time() - t0, info.get("motor"), hora, n["titulo"][:80]))
+    return rid
+
+
+def _hay_tts():
+    try:
+        import edge_tts  # noqa
+        return True
+    except ImportError:
+        return False
+
+
+def main():
+    c, est = cfg(), leer_estado()
+    arg = sys.argv[1] if len(sys.argv) > 1 else ""
+    if c.get("pausado") and arg != "prueba":
+        log("Sistema en pausa (config.json → \"pausado\": true)."); return None
+    if arg in ("ahora", "prueba"):
+        hora, dt = ahora().strftime("%H:%M"), ahora() + datetime.timedelta(minutes=5)
+    else:
+        hora, dt = proximo_horario(c, est)
+        if not hora:
+            log("No hay horarios libres en las próximas horas."); return None
+        if (dt - ahora()).total_seconds() > 3 * 3600:
+            log("El próximo horario (%s) está lejos: lo produzco más tarde, con noticias más frescas." % dt.strftime("%d/%m %H:%M")); return None
+    rid = producir_uno(c, est, hora, dt, prueba=(arg == "prueba"))
+    guardar_estado(est)
+    return rid
+
+
+if __name__ == "__main__":
+    main()
