@@ -9,6 +9,11 @@ Tipos (el sistema aprende cuál trae más comentarios):
   dato         un número de la noticia, gigante, con una pregunta
   comparacion  antes / ahora (solo con números que estén en la noticia)
   titular      el titular del diario con una pregunta que divide
+  frase        una frase propia de la página, filosa, con el dato de fondo (nunca una cita inventada)
+"¿A o B?" (versus) sale solo sábados y domingos.
+FOTOS: si subís fotos PROPIAS (o que tengas derecho a usar) a la carpeta fotos/ del repositorio, el sistema las usa de
+fondo en algunas placas y aprende si rinden más con foto o sin foto. El nombre del archivo ayuda a elegirla
+(ej: "casa-rosada.jpg", "motosierra.jpg"). No usa fotos de diarios: tienen derechos de autor y Meta castiga el contenido ajeno.
 Pasa por el mismo verificador (números y citas solo de la noticia, sin insultos) y por la misma aprobación que los reels.
 Uso:  python -m vl.placas producir   ·   python -m vl.placas publicar   ·   python -m vl.placas prueba
 """
@@ -16,7 +21,9 @@ import os, sys, json, random, re, datetime
 from .comun import MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, ahora, iso, desde_iso, slug, log
 from . import guion, noticias, aprender, github, meta
 
-TIPOS = ["versus", "dato", "comparacion", "titular"]
+TIPOS = ["versus", "dato", "comparacion", "titular", "frase"]
+TIPOS_SEMANA = ["dato", "comparacion", "titular", "frase"]     # lunes a viernes
+TIPOS_FINDE = ["versus", "frase", "dato"]                         # sábado y domingo: "¿A o B?" + los que más rinden
 TAGS = ["¿VOS QUÉ DECÍS?", "ELEGÍ", "DEBATE", "OPINÁ SIN MIEDO", "¿DE QUÉ LADO ESTÁS?"]
 
 SISTEMA_P = guion.SISTEMA.replace("Escribís reels verticales", "Diseñás placas (imágenes) para redes y antes escribías reels verticales") + """
@@ -31,6 +38,7 @@ FORMATO_P = """Devolvé SOLO un JSON:
  "valor": "<solo dato: el número tal cual está en la noticia>", "etiqueta": "<solo dato: 2 a 5 palabras>",
  "izq": {"titulo": "...", "valor": "..."}, "der": {"titulo": "...", "valor": "..."},
  "titular": "<solo titular: la noticia en 8 a 14 palabras>",
+ "frase": "<solo frase: una frase PROPIA de la página, 6 a 16 palabras, filosa; marcá 1 o 2 palabras con *asteriscos*. Nunca entre comillas ni atribuida a nadie>",
  "pregunta": "<4 a 12 palabras, la pregunta que divide>",
  "caption": "<2 a 3 líneas con emojis; termina repitiendo la pregunta. Sin hashtags>"
 }
@@ -40,7 +48,7 @@ Usá el tipo indicado. 'dato' y 'comparacion' SOLO si la noticia trae los númer
 def verificar(p, n, c):
     g = {"gancho_pantalla": p.get("titulo", ""), "beats": [
         {"visual": "gancho", "voz": "x " * 50},
-        {"visual": "ironia", "voz": " ".join(str(p.get(k, "")) for k in ("pregunta", "opcion_a", "opcion_b", "titular", "caption")),
+        {"visual": "ironia", "voz": " ".join(str(p.get(k, "")) for k in ("pregunta", "opcion_a", "opcion_b", "titular", "frase", "caption")),
          "valor": p.get("valor", ""), "etiqueta": p.get("etiqueta", ""), "izq": p.get("izq") if isinstance(p.get("izq"), dict) else None,
          "der": p.get("der") if isinstance(p.get("der"), dict) else None},
         {"visual": "pregunta", "voz": "x " * 30}]}
@@ -52,6 +60,10 @@ def verificar(p, n, c):
         prob.append("Un 'versus' necesita opcion_a y opcion_b.")
     if t == "dato" and not p.get("valor"):
         prob.append("Un 'dato' necesita valor.")
+    if t == "frase" and not p.get("frase"):
+        prob.append("Una 'frase' necesita el campo frase.")
+    if t == "versus" and (ahora().weekday() < 5) and not os.environ.get("VL_PLACA_TIPO"):
+        prob.append("'versus' (¿A o B?) solo se usa sábados y domingos: elegí otro tipo.")
     if t == "comparacion" and not (isinstance(p.get("izq"), dict) and isinstance(p.get("der"), dict)):
         prob.append("Una 'comparacion' necesita izq y der.")
     return prob
@@ -89,6 +101,22 @@ def escribir(est, cands, tipo, c):
         log("Placa rechazada (intento %d): %s" % (intento + 1, "; ".join(prob[:3])))
         previo = p
     return plantilla(cands[0]), cands[0], "plantilla"
+
+
+def elegir_foto(est, n):
+    """Foto propia de fondo (carpeta fotos/). El aprendizaje decide si conviene usar foto o no."""
+    import glob
+    d = os.path.join(os.path.dirname(MOTOR), "fotos")
+    fotos = [f for f in glob.glob(os.path.join(d, "*")) if f.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
+    if not fotos or aprender.elegir(est, "placa_fondo", ["diseno", "foto"]) != "foto":
+        return None
+    pal = set(noticias._palabras(n["titulo"] + " " + n.get("tema", "")))
+    mejor = max(fotos, key=lambda f: (len(pal & set(noticias._palabras(os.path.basename(f).replace("-", " ")))), random.random()))
+    import shutil
+    os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+    dest = os.path.join(MOTOR, "spec", "fondo" + os.path.splitext(mejor)[1].lower())
+    shutil.copy(mejor, dest)
+    return "spec/" + os.path.basename(dest)
 
 
 def render(pid, spec, destino):
@@ -139,14 +167,18 @@ def producir(prueba=False):
         cands = noticias.candidatas(est)
     if not cands:
         log("No hay noticias para la placa."); return None
-    tipo = aprender.elegir(est, "placa_tipo", TIPOS)
+    finde = (dt or ahora()).weekday() >= 5
+    tipo = os.environ.get("VL_PLACA_TIPO") or aprender.elegir(est, "placa_tipo", TIPOS_FINDE if finde else TIPOS_SEMANA)
     p, n, motor = (plantilla(cands[0]), cands[0], "plantilla") if prueba and not os.environ.get("GEMINI_API_KEY") else escribir(est, cands, tipo, c)
     if prueba and os.environ.get("VL_PLACA_JSON"):
         p, motor = json.load(open(os.environ["VL_PLACA_JSON"], encoding="utf-8")), "ejemplo"
         log("Verificador:", verificar(p, n, c) or "OK")
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
+    foto, fondo = elegir_foto(est, n), "diseno"
+    if foto:
+        fondo = "foto"
     otros = len(n.get("fuentes", [])) - 1
-    spec = dict(p, tema=tema, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
+    spec = dict(p, tema=tema, foto=foto, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
                 fuente=n["fuente"] + (" y %d más" % otros if otros > 0 else ""))
     pid = "placa-" + ahora().strftime("%Y%m%d-%H%M%S") + "-" + slug(n["titulo"], 24)
     os.makedirs(SALIDA, exist_ok=True)
@@ -158,7 +190,8 @@ def producir(prueba=False):
     est["placas"][pid] = {"id": pid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(dt),
                           "hora": hora, "tipo": p.get("tipo", tipo), "motor": motor, "placa": p, "caption": cap, "prueba": prueba,
                           "noticia": {k: n.get(k) for k in ("id", "titulo", "fuente", "fuentes", "link", "tema")},
-                          "brazos": [["placa_tipo", p.get("tipo", tipo)], ["tema", n["tema"]], ["tema_visual", tema]]}
+                          "brazos": [["placa_tipo", p.get("tipo", tipo)], ["placa_fondo", fondo], ["placa_dia", "finde" if finde else "semana"],
+                                     ["tema", n["tema"]], ["tema_visual", tema]], "fondo": fondo}
     if n.get("id"):
         est["usadas"] = (est.get("usadas", []) + [n["id"]])[-300:]
     aprender.marcar_uso(est, "placa_tipo", p.get("tipo", tipo))

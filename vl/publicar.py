@@ -39,7 +39,7 @@ def subir_pendientes():
         log("Sin GitHub: los videos quedan en la carpeta salida/"); return
     github.asegurar_etiquetas()
     for r in est["reels"].values():
-        if r.get("issue") or r["estado"] not in ("pendiente", "aprobado"):
+        if r.get("issue") or r["estado"] not in ("pendiente", "aprobado", "muestra"):
             continue
         mp4 = os.path.join(SALIDA, r["id"] + ".mp4")
         if not os.path.exists(mp4):
@@ -48,6 +48,10 @@ def subir_pendientes():
         jpg = mp4.replace(".mp4", ".jpg")
         if os.path.exists(jpg):
             github.subir_asset(jpg)
+        if r["estado"] == "muestra":
+            iss = github.crear_issue("🧪 MUESTRA (no se publica) · " + r["noticia"]["titulo"][:70],
+                                     "**Esto es una muestra: no se publica nunca.**\n\n" + _cuerpo(r, a["browser_download_url"]), ["aviso"])
+            r["issue"] = iss["number"]; guardar_estado(est); log("Muestra subida: aviso #%s" % iss["number"]); continue
         titulo = "%s %s · %s" % ("✅" if r["estado"] == "aprobado" else "🕐", desde_iso(r["programado"]).strftime("%d/%m %H:%M"), r["noticia"]["titulo"][:70])
         iss = github.crear_issue(titulo, _cuerpo(r, a["browser_download_url"]), ["pendiente"])
         r["issue"] = iss["number"]

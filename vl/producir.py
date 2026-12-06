@@ -10,6 +10,7 @@ PRODUCIR · arma el reel del próximo horario
 6. Lo deja pendiente de aprobación (o aprobado, en modo automático).
 Uso:  python -m vl.producir            → el próximo horario
       python -m vl.producir ahora      → uno para ya (pruebas)
+      python -m vl.producir muestra    → uno real (noticia, IA y voz reales) que NUNCA se publica: para ver cómo sale
       python -m vl.producir prueba     → uno sin internet (noticia y voz de ejemplo), para ver cómo queda
 """
 import os, sys, json, random, subprocess, time, glob, datetime
@@ -225,7 +226,7 @@ def noticia_prueba():
              "fecha": iso(), "tema": "economia", "otros_titulos": ["Inflación: 1,9% en noviembre según el INDEC"], "puntaje": 0.9}]
 
 
-def producir_uno(c, est, hora, programado, prueba=False):
+def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
     if prueba:
         cands = noticia_prueba()
     else:
@@ -266,13 +267,13 @@ def producir_uno(c, est, hora, programado, prueba=False):
     trial = c["trial_reels"]["activo"] and random.random() < c["trial_reels"]["proporcion"]
     modo = c["aprobacion"]["modo"]
     est["reels"][rid] = {
-        "id": rid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(programado),
+        "id": rid, "estado": "muestra" if muestra else ("aprobado" if modo == "automatico" else "pendiente"), "creado": iso(), "programado": iso(programado),
         "hora": hora, "noticia": {k: n.get(k) for k in ("id", "titulo", "fuente", "fuentes", "link", "tema")},
         "guion": g, "estilo": elec, "motor_guion": info.get("motor"), "voz": voz_id, "tema_visual": tema, "duracion": fin,
         "caption": caption(g, n, c), "titulo_youtube": (g.get("titulo_youtube") or n["titulo"])[:95], "trial": trial,
         "musica": musica, "brazos": brazos, "prueba": prueba,
     }
-    if n.get("id"):
+    if n.get("id") and not muestra:
         est["usadas"] = (est.get("usadas", []) + [n["id"]])[-300:]
     log("Reel %s listo (%.1f s, render %d s, guion: %s) para las %s · %s" % (rid, fin, time.time() - t0, info.get("motor"), hora, n["titulo"][:80]))
     return rid
@@ -291,7 +292,7 @@ def main():
     arg = sys.argv[1] if len(sys.argv) > 1 else ""
     if c.get("pausado") and arg != "prueba":
         log("Sistema en pausa (config.json → \"pausado\": true)."); return None
-    if arg in ("ahora", "prueba"):
+    if arg in ("ahora", "prueba", "muestra"):
         hora, dt = ahora().strftime("%H:%M"), ahora() + datetime.timedelta(minutes=5)
     else:
         hora, dt = proximo_horario(c, est)
@@ -299,7 +300,7 @@ def main():
             log("No hay horarios libres en las próximas horas."); return None
         if (dt - ahora()).total_seconds() > 3 * 3600:
             log("El próximo horario (%s) está lejos: lo produzco más tarde, con noticias más frescas." % dt.strftime("%d/%m %H:%M")); return None
-    rid = producir_uno(c, est, hora, dt, prueba=(arg == "prueba"))
+    rid = producir_uno(c, est, hora, dt, prueba=(arg == "prueba"), muestra=(arg == "muestra"))
     guardar_estado(est)
     return rid
 
