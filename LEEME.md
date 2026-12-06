@@ -53,6 +53,19 @@ con la misma base que el sistema de NexSal (que ya sabés que funciona).
   Si respondés `descartar: muy largo` o `descartar: el chiste no se entiende`, lo tiene en cuenta en los siguientes.
 - Arranca con 3 reels por día (21:30, 13:00 y 18:30) y cada 14 días ajusta entre 2 y 5 según el alcance de cada reel. Si sube, suma las 16:00 y las 08:30. Todo lo aprendido queda en castellano en `datos/RESUMEN.md`.
 
+## Fotos e imágenes
+
+Subí fotos a la carpeta `fotos/` del repositorio, con o sin fondo. El sistema les saca el fondo solo a personas y objetos
+y las anima como stickers; los lugares van de fondo con zoom. El nombre del archivo dice qué es
+(`milei-sonriendo.jpg`, `kicillof-enojado.jpg`, `casa-rosada.jpg`). Aprende si los reels rinden más con imágenes o sin.
+Usá fotos tuyas o que tengas derecho a usar.
+
+## Voz
+
+Usa la **voz actuada de Google** (Gemini TTS, gratis con unas 10 grabaciones por día: cada reel se graba de una vez):
+lee con ironía, pausas y remates, en rioplatense. Si se agota el cupo del día, usa la voz de Microsoft con
+entonación distinta para cada tipo de frase. Los nombres se pronuncian bien: Miléi, Kicilóf, Búlrich, Índec.
+
 ## Duración y ganancias
 
 - `corto` (20-30 s) y `medio` (31-48 s): los que más se terminan de ver en Instagram → crecimiento de seguidores.

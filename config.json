@@ -71,7 +71,13 @@
   "voz": {
     "voces": ["es-AR-TomasNeural", "es-AR-ElenaNeural"],
     "velocidad": "+12%",
-    "tono": "+0Hz"
+    "tono": "+0Hz",
+    "gemini_tts": {
+      "activo": true,
+      "voces": ["Fenrir", "Puck", "Charon", "Orus"],
+      "modelos": ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+      "_explicacion": "voz actuada de Google (gratis, ~10 grabaciones por día: alcanza porque cada reel se graba de una vez). Si se agota, usa la voz de Microsoft."
+    }
   },
 
   "video": {
