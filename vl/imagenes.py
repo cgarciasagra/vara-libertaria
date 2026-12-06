@@ -13,7 +13,7 @@ Subí fotos a la carpeta fotos/ del repositorio (con o sin fondo, da igual). Nom
 - El aprendizaje mide si los reels rinden más con imágenes o sin imágenes.
 Usá fotos tuyas o que tengas derecho a usar: las de los diarios tienen derechos de autor y Meta castiga el contenido ajeno.
 """
-import os, json, re, subprocess, sys, shutil
+import os, json, re, subprocess, sys, shutil, random
 from .comun import RAIZ, MOTOR, log, norm
 
 FOTOS = os.path.join(RAIZ, "fotos")
@@ -34,17 +34,18 @@ def _cobertura(img):
 
 
 def _rembg():
+    """Devuelve una función que recorta. Carga el modelo UNA sola vez (si no, tarda muchísimo por foto)."""
     try:
-        from rembg import remove  # noqa
-        return remove
+        from rembg import remove, new_session  # noqa
     except ImportError:
         log("Instalando el recortador de fondos (una sola vez por tanda)…")
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "rembg", "onnxruntime"], check=False)
         try:
-            from rembg import remove
-            return remove
+            from rembg import remove, new_session
         except ImportError:
             return None
+    sesion = new_session("u2net")
+    return lambda img: remove(img, session=sesion)
 
 
 def preparar():
@@ -55,14 +56,19 @@ def preparar():
     os.makedirs(RECORTES, exist_ok=True)
     indice = json.load(open(INDICE, encoding="utf-8")) if os.path.exists(INDICE) else {}
     archivos = [f for f in os.listdir(FOTOS) if f.lower().endswith(EXT)]
-    vigentes = set()
+    vigentes = {_nombre(f) for f in archivos}
     remove = None
+    import time
+    limite = time.time() + float(os.environ.get("VL_FOTOS_SEG", 480))   # el resto queda para la próxima corrida
+    pendientes = 0
     for f in archivos:
         nom = _nombre(f)
-        vigentes.add(nom)
         ruta = os.path.join(FOTOS, f)
         firma = "%s:%d" % (f, os.path.getsize(ruta))
         if nom in indice and indice[nom].get("firma") == firma:
+            continue
+        if time.time() > limite:
+            pendientes += 1
             continue
         img = Image.open(ruta)
         img.thumbnail((1400, 1400))
@@ -90,7 +96,10 @@ def preparar():
             salida = os.path.join(RECORTES, nom + ".jpg")
             img.convert("RGB").save(salida, quality=88)
         indice[nom] = {"firma": firma, "tipo": tipo, "archivo": os.path.relpath(salida, RAIZ)}
+        json.dump(indice, open(INDICE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)   # guarda de a una
         log("Imagen lista: %s (%s)" % (nom, tipo))
+    if pendientes:
+        log("Quedan %d fotos por recortar: siguen en la próxima corrida." % pendientes)
     for nom in list(indice):
         if nom not in vigentes:
             indice.pop(nom)
@@ -144,3 +153,47 @@ def copiar_al_motor(rid, g, cat):
 
 if __name__ == "__main__":
     print(json.dumps(preparar(), ensure_ascii=False, indent=1))
+
+
+# ---------------------------------------------------------------------------
+# PRIMER SEGUNDO: el gancho siempre arranca con la cara del protagonista
+# ---------------------------------------------------------------------------
+OFICIALISMO = ("javier-milei", "karina-milei", "caputo", "bullrich", "adorni", "sturzenegger", "francos", "pettovello",
+               "santilli", "quirno", "monteoliva", "presti", "lugones", "petri", "martin-menem", "cuneo-libarona",
+               "espert", "horacio-marin", "trump", "bukele")
+GESTO_GANA = r"sonr|content|bravo|guin|pulgar|feliz|brazo|arenga|risa|balcon|canchero"
+GESTO_PIERDE = r"enoj|decepcion|llor|serio|seria|diciendo-no|asco|frunc|pensativ|corazon|callar"
+
+
+def _fotos_de(clave, cat):
+    partes = clave.split("-")
+    return [k for k in cat if all(p in k.split("-") for p in partes) and not (clave == "javier-milei" and "karina" in k)]
+
+
+def foto_en_gancho(g, cat):
+    """Si el primer bloque no trae foto, le pone la del protagonista que nombra (con un gesto acorde)."""
+    beats = g.get("beats") or []
+    if not beats or not cat:
+        return
+    b0 = beats[0]
+    if b0.get("imagen") in cat:
+        return
+    from .fotos import PERSONAS
+    texto = norm(" ".join(str(x) for x in (b0.get("voz"), g.get("gancho_pantalla"),
+                                           beats[1].get("voz") if len(beats) > 1 else "")))
+    elegida = None
+    for nombre, (clave, pats) in PERSONAS.items():
+        if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat):
+            elegida = clave; break
+    if not elegida:
+        if re.search(r"\bk\b|kirchner|cristina|cfk|peronis|kuka", texto) and _fotos_de("cristina-kirchner", cat):
+            elegida = "cristina-kirchner"
+        elif _fotos_de("javier-milei", cat):
+            elegida = "javier-milei"
+    if not elegida:
+        return
+    opciones = _fotos_de(elegida, cat)
+    patron = GESTO_GANA if elegida in OFICIALISMO else GESTO_PIERDE
+    con_gesto = [k for k in opciones if re.search(patron, k)]
+    pool = [k for k in (con_gesto or opciones) if cat[k]["tipo"] == "recorte"] or (con_gesto or opciones)
+    b0["imagen"] = random.choice(pool)

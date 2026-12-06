@@ -260,6 +260,13 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
         log("Imágenes no disponibles:", e); cat = {}
     elec = guion.elegir_estilo(est, c)
     elec["imagenes"] = aprender.elegir(est, "imagenes", ["con", "sin"]) if cat else "sin"
+    # día flojo de noticias: en vez de un reel tibio, humor (cuentito o chiste sobre un condenado K)
+    if not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35):
+        elec["angulo"] = "cuento"
+        log("Noticias flojas: este reel va de humor (cuento/chiste)")
+        if not cands:
+            cands = [{"id": "humor-" + ahora().strftime("%Y%m%d%H"), "titulo": "Humor político", "fuente": "Vara Libertaria",
+                      "fuentes": ["Vara Libertaria"], "tema": "kirchnerismo", "resumen": "", "otros_titulos": [], "link": "", "puntaje": 0}]
     if prueba and os.environ.get("VL_GUION_JSON"):      # guion de ejemplo para ver todas las animaciones
         g = json.load(open(os.environ["VL_GUION_JSON"], encoding="utf-8"))
         n, info = cands[0], {"motor": "ejemplo"}
@@ -293,7 +300,8 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
     os.remove(audio)
     dur_real = aprender.bucket_duracion(fin, c)
     brazos = [["tema", n["tema"]], ["tono", elec["tono"]], ["gancho_tipo", elec["gancho"]], ["cierre", elec["cierre"]],
-              ["duracion", dur_real], ["hora", hora], ["voz", voz_id], ["tema_visual", tema]]
+              ["duracion", dur_real], ["hora", hora], ["voz", voz_id], ["tema_visual", tema],
+              ["angulo", elec.get("angulo", "noticia")]]
     if cat:
         brazos.append(["imagenes", "con" if rutas else "sin"])
     for gr, k in brazos:

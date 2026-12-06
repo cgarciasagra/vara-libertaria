@@ -22,6 +22,17 @@ TONOS = {
     "burla_exagerada": "burla exagerada y teatral, dramatizando la reacción del kirchnerismo como si fuera una telenovela",
     "dato_frio": "datos fríos primero y una sola frase irónica letal al final de cada bloque",
     "relato_suspenso": "relato con suspenso, como un tráiler de película, con giros y remate irónico",
+    "cargada_futbolera": "cargada de cancha, sobradora y jugada, como el hincha que ganó el clásico y se lo refriega al rival (sin insultos)",
+}
+ANGULOS = {
+    "noticia": "contá la noticia más fuerte del día dejando bien parado al gobierno o en offside al kirchnerismo, al peronismo o a la izquierda",
+    "contradiccion": ("buscá la CONTRADICCIÓN: elegí preferentemente una noticia marcada [OPOSITOR] (medios K que critican al gobierno) "
+                      "donde critiquen algo que el kirchnerismo también hizo, defendió o empeoró. Burlate del doble discurso: "
+                      "'critican X… los mismos que hicieron X'. Lo que hicieron antes SOLO puede salir de HECHOS HISTÓRICOS VERIFICADOS"),
+    "cuento": ("HUMOR: contá un cuentito corto, absurdo y muy gracioso ('Había una vez…', fábula, parte policial exagerado o chiste político) "
+               "sobre un dirigente kirchnerista CONDENADO de HECHOS HISTÓRICOS VERIFICADOS, si podés atado a una noticia de hoy. "
+               "La parte seria (la condena, la causa) tiene que ser textual de esa lista; lo inventado tiene que ser OBVIAMENTE exagerado "
+               "y absurdo para que nadie lo tome como un hecho real. Nunca le inventes delitos nuevos ni metas a familiares"),
 }
 GANCHOS = {
     "pregunta_incomoda": "una pregunta incómoda dirigida a los peronistas o kirchneristas",
@@ -43,12 +54,18 @@ Escribís reels verticales en castellano rioplatense (voseo), con ironía filosa
 Tu objetivo: que los que piensan distinto no puedan evitar responder en los comentarios, y que los libertarios lo compartan.
 
 REGLAS QUE NUNCA SE ROMPEN (si se rompen, el reel se descarta):
-1. SOLO hechos que estén en las noticias que te paso. Cero datos, cifras, fechas, nombres o hechos inventados. Si un número no está en la noticia, no lo uses.
+1. SOLO hechos que estén en las noticias que te paso o en HECHOS HISTÓRICOS VERIFICADOS. Cero datos, cifras, fechas o hechos inventados presentados como reales.
+   Única excepción: en los cuentos de HUMOR lo inventado tiene que ser tan absurdo que nadie lo pueda creer.
 2. Nada de citas textuales entre comillas salvo que la frase esté LITERAL en la noticia. Nunca pongas palabras en boca de una persona real.
 3. La burla es contra ideas, políticos y dirigentes públicos: JAMÁS contra gente común, pobres, trabajadores, por su aspecto, origen, religión, género o barrio. Nada de insultos ni groserías: la ironía pega más que el insulto.
 4. Nada de amenazas, violencia ni pedidos de acosar a nadie.
 5. No pidas 'comentá', 'dale like', 'compartí' ni 'etiquetá' (Meta castiga eso). La pregunta final tiene que dar ganas de opinar por sí sola.
 6. Frases cortas, para decirse en voz alta. Números escritos como se leen en la noticia (ej: "2,1%" o "300 mil").
+7. PRIMER SEGUNDO: la primera frase nombra a un protagonista que la gente reconoce al instante (Milei, el gobierno, Cristina,
+   los K, el peronismo, la izquierda, Kicillof…) y pega con lo más jugado del video. Nada de introducciones: arrancá en el golpe.
+   El primer bloque lleva SIEMPRE "imagen" con la foto de ese protagonista si está en IMÁGENES DISPONIBLES.
+8. Jugate: provocá, cargá, exagerá con humor. Lo que no podés es mentir: la exageración es evidente (humor) y los hechos son reales.
+9. Datos históricos (lo que hicieron antes) SOLO de la lista HECHOS HISTÓRICOS VERIFICADOS, con sus números exactos.
 """
 
 FORMATO = """Devolvé SOLO un JSON con esta forma:
@@ -67,6 +84,7 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  "caption": "<texto de la publicación: 2 a 4 líneas con emojis, termina con la pregunta. Sin hashtags>",
  "hashtags": ["#...", "... máximo 5, específicos de la noticia"],
  "titulo_youtube": "<título para YouTube Shorts, máximo 80 caracteres>",
+ "es_humor": <true si es cuento/chiste con partes inventadas; false si es noticia>,
  "foto_que_falta": "<persona y gesto (o lugar) cuya foto le hubiera sumado a ESTE video y no está en IMÁGENES DISPONIBLES, ej. 'Adorni riéndose'. Vacío si no hace falta>"
 }
 Si hay IMÁGENES DISPONIBLES, podés agregar "imagen": "<nombre>" a cualquier bloque (exactamente como figura en la lista).
@@ -78,6 +96,9 @@ La última frase tiene que poder conectar con la primera (así la gente lo mira 
 # VERIFICADOR
 # ---------------------------------------------------------------------------
 NUM = re.compile(r"\d+(?:[.,]\d+)*")
+PROTAGONISTAS = (r"\b(milei|javier|karina|gobierno|presidente|casa rosada|libertari|motosierra|caputo|bullrich|adorni|"
+                 r"cristina|cfk|kirchner|kirchneris|\bk\b|los k|peronis|kicillof|massa|alberto|grabois|izquierda|zurd|"
+                 r"cgt|sindical|casta|macri|villarruel|trump|lula)")
 
 
 def _numeros(t):
@@ -111,7 +132,11 @@ def verificar(g, noticia, dur_tipo, c):
     if beats[-1].get("visual") != "pregunta":
         prob.append("El último beat tiene que ser 'pregunta'.")
     fuente = " ".join([noticia["titulo"], noticia.get("resumen", "")] + noticia.get("otros_titulos", []))
-    nums_fuente = {_num_norm(n) for n in _numeros(fuente)}
+    hechos = " ".join(c["ia"].get("hechos_historicos", []))
+    nums_fuente = {_num_norm(n) for n in _numeros(fuente + " " + hechos)}
+    g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
+    if not re.search(PROTAGONISTAS, g0):
+        prob.append("La primera frase tiene que nombrar a un protagonista conocido (Milei, el gobierno, Cristina, los K, el peronismo, la izquierda, Kicillof…).")
     textos = textos_del_guion(g)
     todo = " ".join(textos)
     for m in NUM.finditer(todo):
@@ -120,7 +145,7 @@ def verificar(g, noticia, dur_tipo, c):
         if _num_norm(n) not in nums_fuente and not suelto:   # 0-9 sueltos se permiten ("3 cosas", "1 de cada 2")
             prob.append("El número '%s' no está en la noticia: sacalo o usá uno que esté." % n)
     for cita in re.findall(r"[\"“«]([^\"”»]{8,})[\"”»]", todo):
-        if norm(cita) not in norm(fuente):
+        if norm(cita) not in norm(fuente + " " + hechos):
             prob.append("La cita \"%s\" no está literal en la noticia: no uses comillas." % cita[:60])
     t = " " + norm(todo) + " "
     for p in c["ia"]["palabras_prohibidas"]:
@@ -200,17 +225,25 @@ def _aprendido_para_prompt(est):
 
 def _prompt(cands, elec, est, problemas=None, previo=None):
     lo, hi = DUR_PALABRAS[elec["duracion"]]
-    partes = ["NOTICIAS DE HOY (elegí la que más debate va a generar y que mejor deje parado al gobierno o peor parado al kirchnerismo):"]
+    from .comun import cfg as _cfg
+    c = _cfg()
+    opos = set(c["noticias"].get("medios_opositores", []))
+    partes = ["ÁNGULO DE ESTE REEL: " + ANGULOS[elec.get("angulo", "noticia")], "",
+              "NOTICIAS DE HOY (elegí la que más debate va a generar; las de temas EN AUGE del termómetro valen doble):"]
     for i, n in enumerate(cands):
-        partes.append("[%d] %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
-            i, n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+        marca = " [OPOSITOR]" if any(f in opos for f in n["fuentes"]) else ""
+        partes.append("[%d]%s %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
+            i, marca, n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+    if c["ia"].get("hechos_historicos"):
+        partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (los únicos datos del pasado que podés usar, tal cual):"]
+        partes += ["- " + h for h in c["ia"]["hechos_historicos"]]
     partes += ["",
                "ESTILO PARA ESTE REEL (lo eligió el sistema según lo que viene funcionando):",
                "- Tono: " + TONOS[elec["tono"]],
                "- Gancho: " + GANCHOS[elec["gancho"]],
                "- Cierre: " + CIERRES[elec["cierre"]],
                "- Duración: entre %d y %d palabras de voz en total." % (lo, hi), ""]
-    if elec.get("imagenes") == "con":
+    if True:   # el primer bloque siempre lleva foto: el catálogo va en todos los guiones
         from . import imagenes
         bl = imagenes.para_el_guion(imagenes.catalogo())
         if bl:
@@ -290,7 +323,8 @@ def elegir_estilo(est, c, forzar=None):
     e = {"tono": aprender.elegir(est, "tono", list(TONOS)),
          "gancho": aprender.elegir(est, "gancho_tipo", list(GANCHOS)),
          "cierre": aprender.elegir(est, "cierre", list(CIERRES)),
-         "duracion": aprender.elegir(est, "duracion", durs)}
+         "duracion": aprender.elegir(est, "duracion", durs),
+         "angulo": aprender.elegir(est, "angulo", list(ANGULOS))}
     e.update(forzar or {})
     return e
 
@@ -318,7 +352,14 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
         n = cands[idx] if isinstance(idx, int) and 0 <= idx < len(cands) else cands[0]
         problemas = verificar(g, n, elec["duracion"], c)
         from . import imagenes
-        imagenes.validar(g, imagenes.catalogo() if elec.get("imagenes") == "con" else {})
+        _cat = imagenes.catalogo()
+        imagenes.validar(g, _cat if elec.get("imagenes") == "con" else {})
+        imagenes.foto_en_gancho(g, _cat)
+        if g.get("es_humor") or elec.get("angulo") == "cuento":
+            g["es_humor"] = True
+            g["beats"][0]["tag"] = "HUMOR"
+            if not str(g.get("caption", "")).startswith("😂"):
+                g["caption"] = "😂 Humor político · " + str(g.get("caption", ""))
         if not problemas:
             log("Guion aprobado por el verificador (%s, intento %d)" % (modelo, intento + 1))
             try:
