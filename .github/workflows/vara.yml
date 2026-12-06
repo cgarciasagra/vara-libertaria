@@ -89,4 +89,5 @@ jobs:
           git config user.name "vara-libertaria"
           git config user.email "vara-libertaria@users.noreply.github.com"
           git add datos/ || true
+          git add fotos/_recortes/ 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Memoria $(date -u '+%F %H:%M')" && git pull --rebase && git push)
