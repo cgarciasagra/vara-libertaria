@@ -373,6 +373,139 @@
    ],
    "prueba": false,
    "issue": 3
+  },
+  "20261206-175807-milei-en-rosario-vamos-a-ganar": {
+   "id": "20261206-175807-milei-en-rosario-vamos-a-ganar",
+   "estado": "muestra",
+   "creado": "2026-12-06T17:59:43-03:00",
+   "programado": "2026-12-06T18:03:01-03:00",
+   "hora": "17:58",
+   "noticia": {
+    "id": "c725320ef2",
+    "titulo": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta”",
+    "fuente": "Clarin.com",
+    "fuentes": [
+     "Clarin.com",
+     "Clarín",
+     "El Cronista",
+     "La Gaceta",
+     "La Voz del Interior",
+     "Cba24n",
+     "7PAGINAS",
+     "Mirador Provincial",
+     "Diario 13 San Juan",
+     "Revista Códigos",
+     "El Marplatense",
+     "La Brújula 24",
+     "Radio Mitre",
+     "Diario Mendoza Today",
+     "Diario Neuquino",
+     "BAE Negocios",
+     "Diario El Día de La Plata",
+     "Diagonales",
+     "La Señal FM - 97.7",
+     "Tendencia de Noticias",
+     "El Observador Argentina",
+     "Los Primeros TV",
+     "El Tribuno",
+     "eldoce",
+     "LV12",
+     "qpasó",
+     "El Litoral"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHc4WUhqdE1lR2JDSlV6aDlYeVYxZ3dZazlKLTdoeWhsU2xiNnQ3bGJUaUJUOHpRWV9hTk9wVl9UVDFqNHQ2NGx1bjhzN2VYaGJod2txdFE4MjJYcHhVS25TWjBBWk1JckY4OEh6NTRsVjVaODVxZV9vOFdMSWVjdXpIX2I1Q3ZPT00zYjZiSFVXd0txZWRfdkVaR3lnTjdaWnVwNXhvMXQyQnpjM3hVWlVTNGRCX196Wms2LQ?oc=5",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "SPOILER: ESTO NO LE VA A GUSTAR A LA CASTA.",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Spoiler: esto no le va a gustar a la casta."
+     },
+     {
+      "visual": "titular",
+      "voz": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta”. Lo publicó Clarin.com.",
+      "titular": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta”"
+     },
+     {
+      "visual": "lista",
+      "voz": "Y no lo dice un solo diario: lo levantaron 9 medios.",
+      "items": [
+       "Clarin.com",
+       "Clarín",
+       "El Cronista"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Mientras unos gobiernan, otros hacen comunicados.",
+      "pantalla": "MIENTRAS TANTO…",
+      "sello": "CHAN"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "Si tenés un dato que diga lo contrario, te leo.",
+      "pantalla": "¿TENÉS UN DATO MEJOR?"
+     }
+    ],
+    "caption": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta” 👀\n\nLa casta tiene miedo. Y se nota.\n\nSi tenés un dato que diga lo contrario, te leo. 👇",
+    "hashtags": [],
+    "titulo_youtube": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta”",
+    "_plantilla": true
+   },
+   "estilo": {
+    "tono": "relato_suspenso",
+    "gancho": "spoiler",
+    "cierre": "desafio_dato",
+    "duracion": "largo",
+    "imagenes": "sin"
+   },
+   "motor_guion": "plantilla",
+   "voz": "gemini:Charon",
+   "tema_visual": "leon",
+   "duracion": 21.6,
+   "caption": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta” 👀\n\nLa casta tiene miedo. Y se nota.\n\nSi tenés un dato que diga lo contrario, te leo. 👇\n\n📰 Fuente: Clarin.com, Clarín, El Cronista\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia #kirchnerismo #peronismo #humorpolitico",
+   "titulo_youtube": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta”",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "relato_suspenso"
+    ],
+    [
+     "gancho_tipo",
+     "spoiler"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "17:58"
+    ],
+    [
+     "voz",
+     "gemini:Charon"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ]
+   ],
+   "prueba": false,
+   "issue": 6
   }
  },
  "brazos": {
@@ -392,7 +525,7 @@
    "corto": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "medio": {
     "ok": 0.0,
@@ -419,7 +552,7 @@
    "relato_suspenso": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "gancho_tipo": {
@@ -446,7 +579,7 @@
    "spoiler": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "cierre": {
@@ -463,14 +596,14 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "tema_visual": {
    "leon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "diario": {
     "ok": 0.0,
@@ -497,7 +630,7 @@
    "politica": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   },
   "hora": {
@@ -512,6 +645,11 @@
     "usos": 1
    },
    "15:23": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "17:58": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -536,7 +674,7 @@
    "gemini:Charon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "gemini:Orus": {
     "ok": 0.0,
