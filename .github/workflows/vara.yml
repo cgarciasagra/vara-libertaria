@@ -70,7 +70,7 @@ jobs:
         run: |
           case "${{ steps.t.outputs.tarea }}" in
             radar)          python -m vl.noticias && python -m vl.fotos informe ;;
-            fotos)          python -m vl.fotos preparar ;;
+            fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
             termometro)     python -m vl.termometro ;;
             producir)       python -m vl.producir && python -m vl.publicar subir ;;
             producir-ahora) python -m vl.producir ahora && python -m vl.publicar subir ;;
