@@ -842,10 +842,40 @@
    "226c30f159": "2026-12-06",
    "7a1d5029eb": "2026-12-06",
    "0a23cb1538": "2026-12-06",
-   "4f441b2e2a": "2026-12-06"
+   "4f441b2e2a": "2026-12-06",
+   "0b3b657aa1": "2026-12-06",
+   "7cd116860f": "2026-12-06",
+   "52165a29a5": "2026-12-06",
+   "430fcdd95e": "2026-12-06",
+   "e5887d2106": "2026-12-06",
+   "29c7255b2d": "2026-12-06",
+   "4751e764e0": "2026-12-06",
+   "9c3d6982df": "2026-12-06",
+   "c277fd4f90": "2026-12-06",
+   "399458d767": "2026-12-06",
+   "a158a5c7dd": "2026-12-06",
+   "e0144658e4": "2026-12-06",
+   "55dda7cf21": "2026-12-06",
+   "99123abac0": "2026-12-06",
+   "13f950d3d8": "2026-12-06",
+   "189bbf254e": "2026-12-06",
+   "5bab55c4bc": "2026-12-06",
+   "4f2aa47f27": "2026-12-06",
+   "5e2b15248d": "2026-12-06",
+   "a8c7ee8cee": "2026-12-06",
+   "5113e0da5f": "2026-12-06",
+   "f72c8c8bf5": "2026-12-06",
+   "579e737963": "2026-12-06",
+   "626455d56e": "2026-12-06"
   },
   "Lula da Silva": {
-   "b1ef1bb891": "2026-12-06"
+   "b1ef1bb891": "2026-12-06",
+   "52165a29a5": "2026-12-06",
+   "430fcdd95e": "2026-12-06",
+   "9c3d6982df": "2026-12-06",
+   "399458d767": "2026-12-06",
+   "55dda7cf21": "2026-12-06",
+   "5113e0da5f": "2026-12-06"
   },
   "Cristina Kirchner": {
    "44df72bf28": "2026-12-06",
@@ -853,7 +883,9 @@
    "d55ca3ed92": "2026-12-06",
    "e7e49bde19": "2026-12-06",
    "5e17ae3652": "2026-12-06",
-   "322a39b891": "2026-12-06"
+   "322a39b891": "2026-12-06",
+   "7d1f7e365c": "2026-12-06",
+   "9c3d6982df": "2026-12-06"
   },
   "Axel Kicillof": {
    "44df72bf28": "2026-12-06",
@@ -867,7 +899,8 @@
    "db045143f8": "2026-12-06",
    "a38f937a82": "2026-12-06",
    "8ad95f59b6": "2026-12-06",
-   "9611149bec": "2026-12-06"
+   "9611149bec": "2026-12-06",
+   "9c3d6982df": "2026-12-06"
   },
   "Congreso (fachada o recinto)": {
    "4749d73e4d": "2026-12-06",
@@ -876,64 +909,103 @@
    "db1fa258ba": "2026-12-06",
    "f17c0ae939": "2026-12-06",
    "226c30f159": "2026-12-06",
-   "0a23cb1538": "2026-12-06"
+   "0a23cb1538": "2026-12-06",
+   "e5887d2106": "2026-12-06",
+   "29c7255b2d": "2026-12-06",
+   "c277fd4f90": "2026-12-06"
   },
   "Marcha / piquete": {
-   "e0144658e4": "2026-12-06"
+   "e0144658e4": "2026-12-06",
+   "0b3b657aa1": "2026-12-06",
+   "5e2b15248d": "2026-12-06",
+   "eeb400db0a": "2026-12-06"
   },
   "Máximo Kirchner": {
    "d55ca3ed92": "2026-12-06",
-   "5e17ae3652": "2026-12-06"
+   "5e17ae3652": "2026-12-06",
+   "7d1f7e365c": "2026-12-06",
+   "99123abac0": "2026-12-06"
   },
   "Luis Caputo": {
-   "96f3fda440": "2026-12-06"
+   "96f3fda440": "2026-12-06",
+   "a158a5c7dd": "2026-12-06"
   },
   "Supermercado / precios": {
    "e7a2094eed": "2026-12-06"
   },
   "Sergio Massa": {
-   "24921afa8d": "2026-12-06"
+   "24921afa8d": "2026-12-06",
+   "9c3d6982df": "2026-12-06"
   },
   "Ricardo Quintela": {
    "e6c7e81e26": "2026-12-06"
+  },
+  "Karina Milei": {
+   "5bab55c4bc": "2026-12-06",
+   "4f2aa47f27": "2026-12-06"
+  },
+  "Mauricio Macri": {
+   "a8c7ee8cee": "2026-12-06"
   }
  },
  "fotos_informe": {
-  "actualizado": "2026-12-06T18:42:22-03:00",
+  "actualizado": "2026-12-06T19:28:23-03:00",
   "total_fotos": 106,
   "filas": [
    {
     "nombre": "Congreso (fachada o recinto)",
     "clave": "congreso",
-    "menciones": 7,
+    "menciones": 10,
     "fotos": 0,
     "faltan": [],
     "nivel": "urgente",
     "persona": false
    },
    {
-    "nombre": "Cristina Kirchner",
-    "clave": "cristina-kirchner",
-    "menciones": 6,
-    "fotos": 13,
-    "faltan": [
-     "pensativo / preocupado",
-     "sorprendido"
-    ],
-    "nivel": "sumaria",
-    "persona": true
-   },
-   {
-    "nombre": "Sergio Massa",
-    "clave": "massa",
-    "menciones": 1,
+    "nombre": "Lula da Silva",
+    "clave": "lula",
+    "menciones": 7,
     "fotos": 0,
     "faltan": [
      "contento / festejando",
      "enojado / serio",
      "pensativo / preocupado"
     ],
-    "nivel": "pronto",
+    "nivel": "urgente",
+    "persona": true
+   },
+   {
+    "nombre": "Marcha / piquete",
+    "clave": "marcha",
+    "menciones": 4,
+    "fotos": 0,
+    "faltan": [],
+    "nivel": "urgente",
+    "persona": false
+   },
+   {
+    "nombre": "Sergio Massa",
+    "clave": "massa",
+    "menciones": 2,
+    "fotos": 0,
+    "faltan": [
+     "contento / festejando",
+     "enojado / serio",
+     "pensativo / preocupado"
+    ],
+    "nivel": "urgente",
+    "persona": true
+   },
+   {
+    "nombre": "Cristina Kirchner",
+    "clave": "cristina-kirchner",
+    "menciones": 8,
+    "fotos": 13,
+    "faltan": [
+     "pensativo / preocupado",
+     "sorprendido"
+    ],
+    "nivel": "sumaria",
     "persona": true
    },
    {
@@ -950,28 +1022,6 @@
     "persona": true
    },
    {
-    "nombre": "Lula da Silva",
-    "clave": "lula",
-    "menciones": 1,
-    "fotos": 0,
-    "faltan": [
-     "contento / festejando",
-     "enojado / serio",
-     "pensativo / preocupado"
-    ],
-    "nivel": "pronto",
-    "persona": true
-   },
-   {
-    "nombre": "Marcha / piquete",
-    "clave": "marcha",
-    "menciones": 1,
-    "fotos": 0,
-    "faltan": [],
-    "nivel": "pronto",
-    "persona": false
-   },
-   {
     "nombre": "Supermercado / precios",
     "clave": "supermercado",
     "menciones": 1,
@@ -984,6 +1034,9 @@
   "pedidos": []
  },
  "fotos_avisados": [
-  "Congreso (fachada o recinto)"
+  "Congreso (fachada o recinto)",
+  "Lula da Silva",
+  "Marcha / piquete",
+  "Sergio Massa"
  ]
 }
