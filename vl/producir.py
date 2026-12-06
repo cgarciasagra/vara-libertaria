@@ -118,6 +118,25 @@ def grabar(g, voz_id, rid, c, sin_voz=False):
     t = c["video"]["inicio"]
     gap = c["video"]["pausa_entre_frases"]
     partes, palabras, tiempos = [], [], []
+    if voz_id.startswith("gemini:") and not sin_voz:
+        try:
+            wav = voz.guion_actuado(g["beats"], voz_id.split(":", 1)[1], os.path.join(SALIDA, rid + "-voz.wav"), c)
+            for i, (b, (a, z)) in enumerate(zip(g["beats"], voz.cortar_en_bloques(wav, g["beats"]))):
+                mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.3f" % max(0, a - 0.04), "-to", "%.3f" % (z + 0.06), "-i", wav,
+                                "-ar", "48000", mp3], check=True)
+                d = duracion(mp3)
+                pal = voz.tiempos_palabras(b["voz"], [], d)
+                partes.append((mp3, t))
+                palabras += [{"w": w, "a": round(t + x, 3), "b": round(t + y, 3)} for w, x, y in pal]
+                tiempos.append((t, d))
+                t += d + gap
+            os.remove(wav)
+            return partes, palabras, tiempos, round(t - gap + c["video"]["final"], 2)
+        except Exception as e:
+            log("Voz actuada no disponible (%s): uso la voz de Microsoft" % str(e)[:200])
+            voz_id = c["voz"]["voces"][0]
+            partes, palabras, tiempos, t = [], [], [], c["video"]["inicio"]
     for i, b in enumerate(g["beats"]):
         mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
         if sin_voz:   # modo prueba sin internet: silencio del largo aproximado de la frase
@@ -125,7 +144,7 @@ def grabar(g, voz_id, rid, c, sin_voz=False):
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", "%.2f" % d, mp3], check=True)
             pal = voz.tiempos_palabras(b["voz"], [], d)
         else:
-            d, pal = voz.frase(b["voz"], voz_id, mp3, c)
+            d, pal = voz.frase(b["voz"], voz_id, mp3, c, visual=b.get("visual"))
         partes.append((mp3, t))
         palabras += [{"w": w, "a": round(t + a, 3), "b": round(t + z, 3)} for w, a, z in pal]
         tiempos.append((t, d))
@@ -234,7 +253,13 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
         if not datos.get("actualizado") or (ahora() - desde_iso(datos["actualizado"])).total_seconds() > 3 * 3600:
             noticias.main()
         cands = noticias.candidatas(est)
+    from . import imagenes
+    try:
+        cat = imagenes.preparar()
+    except Exception as e:
+        log("Imágenes no disponibles:", e); cat = {}
     elec = guion.elegir_estilo(est, c)
+    elec["imagenes"] = aprender.elegir(est, "imagenes", ["con", "sin"]) if cat else "sin"
     if prueba and os.environ.get("VL_GUION_JSON"):      # guion de ejemplo para ver todas las animaciones
         g = json.load(open(os.environ["VL_GUION_JSON"], encoding="utf-8"))
         n, info = cands[0], {"motor": "ejemplo"}
@@ -246,11 +271,18 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
         g, n, info = guion.escribir(est, cands, elec, c)
     rid = ahora().strftime("%Y%m%d-%H%M%S") + "-" + slug(n["titulo"], 30)
     os.makedirs(SALIDA, exist_ok=True)
-    voces = c["voz"]["voces"]
+    from . import voz as _voz
+    voces = list(c["voz"]["voces"])
+    if _voz.gemini_disponible(c) and not prueba:
+        voces = ["gemini:" + v for v in c["voz"]["gemini_tts"].get("voces", [])] or voces
     voz_id = aprender.elegir(est, "voz", voces) if len(voces) > 1 else voces[0]
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
     partes, palabras, tiempos, fin = grabar(g, voz_id, rid, c, sin_voz=prueba and not _hay_tts())
     spec = armar_spec(rid, g, n, tiempos, palabras, fin, tema, c)
+    rutas = imagenes.copiar_al_motor(rid, g, cat) if cat else {}
+    for b in spec["beats"]:
+        if b.get("imagen") in rutas:
+            b["img"], b["img_tipo"] = rutas[b["imagen"]], cat[b["imagen"]]["tipo"]
     audio = os.path.join(SALIDA, rid + ".m4a")
     musica = armar_audio(partes, eventos_sonido(spec), fin, audio, c)
     video = os.path.join(SALIDA, rid + ".mp4")
@@ -262,6 +294,8 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
     dur_real = aprender.bucket_duracion(fin, c)
     brazos = [["tema", n["tema"]], ["tono", elec["tono"]], ["gancho_tipo", elec["gancho"]], ["cierre", elec["cierre"]],
               ["duracion", dur_real], ["hora", hora], ["voz", voz_id], ["tema_visual", tema]]
+    if cat:
+        brazos.append(["imagenes", "con" if rutas else "sin"])
     for gr, k in brazos:
         aprender.marcar_uso(est, gr, k)
     trial = c["trial_reels"]["activo"] and random.random() < c["trial_reels"]["proporcion"]

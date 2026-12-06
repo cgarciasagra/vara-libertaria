@@ -68,6 +68,7 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  "hashtags": ["#...", "... máximo 5, específicos de la noticia"],
  "titulo_youtube": "<título para YouTube Shorts, máximo 80 caracteres>"
 }
+Si hay IMÁGENES DISPONIBLES, podés agregar "imagen": "<nombre>" a cualquier bloque (exactamente como figura en la lista).
 Usá entre 4 y 8 beats (hasta 12 si la duración pide más de 200 palabras; en ese caso desarrollá contexto, antecedentes y un segundo remate, sin relleno). El primero siempre 'gancho' y el último siempre 'pregunta'. 'dato' y 'comparacion' solo si la noticia trae los números.
 La última frase tiene que poder conectar con la primera (así la gente lo mira dos veces)."""
 
@@ -204,6 +205,11 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
                "- Gancho: " + GANCHOS[elec["gancho"]],
                "- Cierre: " + CIERRES[elec["cierre"]],
                "- Duración: entre %d y %d palabras de voz en total." % (lo, hi), ""]
+    if elec.get("imagenes") == "con":
+        from . import imagenes
+        bl = imagenes.para_el_guion(imagenes.catalogo())
+        if bl:
+            partes += [bl, ""]
     from . import termometro
     tm = termometro.para_el_guion()
     if tm:
@@ -299,6 +305,8 @@ def escribir(est, cands, elec, c=None):
         idx = g.get("elegida", 0)
         n = cands[idx] if isinstance(idx, int) and 0 <= idx < len(cands) else cands[0]
         problemas = verificar(g, n, elec["duracion"], c)
+        from . import imagenes
+        imagenes.validar(g, imagenes.catalogo() if elec.get("imagenes") == "con" else {})
         if not problemas:
             log("Guion aprobado por el verificador (%s, intento %d)" % (modelo, intento + 1))
             return g, n, {"motor": modelo, "intentos": intento + 1}

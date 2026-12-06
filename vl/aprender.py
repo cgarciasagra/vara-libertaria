@@ -21,7 +21,7 @@ Además, los mejores y peores ganchos (y los motivos de tus descartes) se le pas
 """
 import random, math
 
-FOCO = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz")
+FOCO = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "imagenes")
 PESOS = {"comments": 0.25, "shares": 0.20, "visto": 0.15, "no_salteo": 0.15, "reach": 0.10, "likes": 0.10, "saved": 0.05}
 
 

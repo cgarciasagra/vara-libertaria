@@ -6,23 +6,36 @@ VOZ EN OFF GRATIS · voces neuronales argentinas de Microsoft (edge-tts, sin cla
 - Genera cada frase por separado y saca el momento exacto de cada palabra: con eso se hacen
   los subtítulos "karaoke" (la palabra que se dice se ilumina), que es lo que más retiene.
 """
-import asyncio, os, re
+import asyncio, os, re, base64, subprocess, json
 from .comun import duracion, log
 
-# arreglos de pronunciación que no cambian la cantidad de palabras
-PRONUNCIA = {"K": "ka", "UxP": "unión-por-la-patria", "LLA": "La-Libertad-Avanza", "FMI": "efe-eme-i"}
+# Cómo se dicen los nombres (se escribe con tilde donde va el acento: "Miléi", no "Mílei")
+PRONUNCIA = {
+    r"\bMilei\b": "Miléi", r"\bKicillof\b": "Kicilóf", r"\bSturzenegger\b": "Sturzenéguer", r"\bBullrich\b": "Búlrich",
+    r"\bINDEC\b": "Índec", r"\bCGT\b": "ce ge té", r"\bLLA\b": "La Libertad Avanza", r"\bUxP\b": "Unión por la Patria",
+    r"\bFMI\b": "efe eme i", r"\bBCRA\b": "Banco Central", r"\bDNU\b": "de ene u", r"\bK\b": "ka", r"\bAdorni\b": "Adórni",
+    r"\bCaputo\b": "Capúto", r"\bGrabois\b": "Grabóis", r"\bKarina\b": "Karína", r"\bAFA\b": "AFA", r"\bPBA\b": "provincia de Buenos Aires",
+}
+# Cómo "actúa" cada tipo de frase con la voz de Microsoft (velocidad, tono, volumen)
+ACTUACION = {
+    "gancho": ("+18%", "+6Hz", "+15%"), "titular": ("+10%", "+0Hz", "+0%"), "dato": ("+4%", "-2Hz", "+10%"),
+    "comparacion": ("+8%", "+0Hz", "+0%"), "lista": ("+12%", "+2Hz", "+0%"), "ironia": ("-4%", "-6Hz", "+0%"),
+    "pregunta": ("+6%", "+8Hz", "+10%"),
+}
 
 
 def _para_decir(texto):
-    return " ".join(PRONUNCIA.get(w, w) for w in texto.split())
+    for k, v in PRONUNCIA.items():
+        texto = re.sub(k, v, texto)
+    return texto
 
 
-async def _sintetizar(texto, voz, velocidad, tono, destino):
+async def _sintetizar(texto, voz, velocidad, tono, destino, volumen="+0%"):
     import edge_tts
     try:
-        com = edge_tts.Communicate(texto, voz, rate=velocidad, pitch=tono, boundary="WordBoundary")
+        com = edge_tts.Communicate(texto, voz, rate=velocidad, pitch=tono, volume=volumen, boundary="WordBoundary")
     except TypeError:          # versiones viejas de edge-tts no tienen 'boundary' (ya mandan palabras)
-        com = edge_tts.Communicate(texto, voz, rate=velocidad, pitch=tono)
+        com = edge_tts.Communicate(texto, voz, rate=velocidad, pitch=tono, volume=volumen)
     palabras = []
     with open(destino, "wb") as f:
         async for ch in com.stream():
@@ -50,13 +63,19 @@ def tiempos_palabras(texto, frontera, dur):
     return out
 
 
-def frase(texto, voz, destino, c, intentos=4):
-    """Graba una frase. Devuelve (duración, [(palabra, inicio, fin), ...])."""
+def _suma(a, b, unidad):
+    return "%+d%s" % (int(re.sub(r"[^-\d]", "", a) or 0) + int(re.sub(r"[^-\d]", "", b) or 0), unidad)
+
+
+def frase(texto, voz, destino, c, intentos=4, visual=None):
+    """Graba una frase con la voz de Microsoft. Devuelve (duración, [(palabra, inicio, fin), ...])."""
     v = c["voz"]
+    r, p, vol = ACTUACION.get(visual, ("+0%", "+0Hz", "+0%"))
+    vel, ton = _suma(v.get("velocidad", "+10%"), r, "%"), _suma(v.get("tono", "+0Hz"), p, "Hz")
     ultimo = None
     for i in range(intentos):
         try:
-            fr = asyncio.run(_sintetizar(_para_decir(texto), voz, v.get("velocidad", "+10%"), v.get("tono", "+0Hz"), destino))
+            fr = asyncio.run(_sintetizar(_para_decir(texto), voz, vel, ton, destino, vol))
             if os.path.getsize(destino) < 2000:
                 raise RuntimeError("audio vacío")
             d = duracion(destino)
@@ -66,3 +85,76 @@ def frase(texto, voz, destino, c, intentos=4):
             log("Voz: reintento %d (%s)" % (i + 1, str(e)[:120]))
             import time; time.sleep(4 * (i + 1))
     raise RuntimeError("No pude generar la voz: %s" % ultimo)
+
+
+# ---------------------------------------------------------------------------
+# VOZ ACTUADA (Gemini TTS, gratis con límite diario): lee TODO el guion de una vez, con intención
+# ---------------------------------------------------------------------------
+DIRECCION = """Sos el locutor de VARA LIBERTARIA, una página argentina de humor político. Leé este guion en castellano
+rioplatense de Argentina (con voseo y acento porteño natural), como un conductor de stream político con mucha
+personalidad: el gancho con energía y urgencia, los datos con aplomo, la ironía con una sonrisa sobradora y pausa
+antes del remate, y la pregunta final desafiante. Ritmo ágil, nunca monótono. Respetá estas pronunciaciones:
+Miléi (acento en la e), Kicilóf, Búlrich, Índec. Entre cada bloque marcado con [PAUSA] hacé una pausa clara de un segundo.
+
+"""
+
+
+def gemini_disponible(c):
+    return bool(os.environ.get("GEMINI_API_KEY")) and c["voz"].get("gemini_tts", {}).get("activo", True)
+
+
+def guion_actuado(beats, voz_gemini, destino_wav, c):
+    """Una sola llamada para todo el guion. Devuelve la ruta del audio o lanza RuntimeError (ej: cupo diario agotado)."""
+    import requests
+    key = os.environ["GEMINI_API_KEY"]
+    texto = DIRECCION + "\n[PAUSA]\n".join(_para_decir(b["voz"]) for b in beats)
+    ultimo = None
+    for modelo in c["voz"].get("gemini_tts", {}).get("modelos", ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]):
+        url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % modelo
+        body = {"contents": [{"parts": [{"text": texto}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"],
+                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz_gemini}}}}}
+        try:
+            r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=180)
+            if r.status_code in (400, 404, 429):
+                ultimo = "%s: %s" % (modelo, r.text[:160]); continue
+            r.raise_for_status()
+            parte = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+            pcm = base64.b64decode(parte["data"])
+            tasa = int((re.search(r"rate=(\d+)", parte.get("mimeType", "")) or [0, 24000])[1])
+            raw = destino_wav + ".pcm"
+            open(raw, "wb").write(pcm)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(tasa), "-ac", "1", "-i", raw,
+                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB", destino_wav], check=True)
+            os.remove(raw)
+            log("Voz actuada con %s (%s)" % (modelo, voz_gemini))
+            return destino_wav
+        except Exception as e:
+            ultimo = "%s: %s" % (modelo, str(e)[:160])
+    raise RuntimeError(ultimo or "Gemini TTS no respondió")
+
+
+def cortar_en_bloques(wav, beats):
+    """Encuentra las pausas entre bloques. Devuelve [(inicio, fin)] de cada bloque dentro del audio."""
+    d = duracion(wav)
+    out = subprocess.run(["ffmpeg", "-i", wav, "-af", "silencedetect=noise=-38dB:d=0.22", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
+    fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
+    sil = [(a, b) for a, b in zip(ini, fin) if 0.3 < a < d - 0.3]
+    n = len(beats)
+    if len(sil) >= n - 1:
+        # las n-1 pausas más largas, en orden
+        cortes = sorted(sorted(sil, key=lambda x: -(x[1] - x[0]))[: n - 1])
+    else:
+        # no se detectaron todas: se reparte por largo del texto
+        tot = sum(len(b["voz"]) for b in beats)
+        cortes, acc = [], 0
+        for b in beats[:-1]:
+            acc += len(b["voz"]) / tot * d
+            cortes.append((acc - 0.15, acc + 0.15))
+    bordes, t = [], 0.0
+    for a, b in cortes:
+        bordes.append((t, a)); t = b
+    bordes.append((t, d))
+    return bordes
