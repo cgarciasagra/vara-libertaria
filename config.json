@@ -36,7 +36,11 @@
       "kirchnerismo",
       "CGT paro",
       "superávit fiscal",
-      "Sturzenegger desregulación"
+      "Sturzenegger desregulación",
+      "site:eldestapeweb.com Milei",
+      "site:c5n.com Milei",
+      "site:pagina12.com.ar Milei",
+      "site:tiempoar.com.ar Milei"
     ],
     "feeds_directos": {
       "Infobae": "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",
@@ -54,7 +58,19 @@
       "Página 12"
     ],
     "horas_maximas": 20,
-    "candidatas_para_la_ia": 10
+    "candidatas_para_la_ia": 10,
+    "medios_opositores": [
+      "Página 12",
+      "Página|12",
+      "El Destape",
+      "C5N",
+      "Tiempo Argentino",
+      "Radio 10",
+      "El Cohete a la Luna",
+      "AM750",
+      "Diario Registrado"
+    ],
+    "puntaje_minimo_noticia": 0.35
   },
   "temas": {
     "economia": [
@@ -180,7 +196,20 @@
       "fusilar",
       "colgar"
     ],
-    "_explicacion": "Si no cargás GEMINI_API_KEY, el sistema usa plantillas fijas (funciona igual, pero los guiones son menos creativos)."
+    "_explicacion": "Si no cargás GEMINI_API_KEY, el sistema usa plantillas fijas (funciona igual, pero los guiones son menos creativos).",
+    "hechos_historicos": [
+      "La inflación de 2023, el último año del gobierno de Alberto Fernández con Sergio Massa como ministro de Economía, fue de 211,4% anual según el INDEC.",
+      "La pobreza en el segundo semestre de 2023 fue de 41,7% según el INDEC.",
+      "Cristina Fernández de Kirchner fue condenada a 6 años de prisión e inhabilitación perpetua para ejercer cargos públicos en la causa Vialidad; la Corte Suprema confirmó la condena en junio de 2025 y cumple prisión domiciliaria en su departamento de San José 1111.",
+      "En junio de 2016 José López, secretario de Obras Públicas del kirchnerismo, fue detenido mientras revoleaba bolsos con casi 9 millones de dólares por encima del muro de un convento en General Rodríguez.",
+      "Amado Boudou, vicepresidente de Cristina Kirchner, fue condenado en la causa Ciccone por quedarse con la imprenta que fabricaba los billetes.",
+      "Julio De Vido, ministro de Planificación del kirchnerismo, fue condenado por la tragedia de Once.",
+      "Ricardo Jaime, secretario de Transporte del kirchnerismo, fue condenado en varias causas, entre ellas la tragedia de Once.",
+      "Lázaro Báez, empresario amigo de los Kirchner, fue condenado por lavado de dinero en la causa conocida como la ruta del dinero K.",
+      "En 2021 estalló el escándalo del vacunatorio VIP: amigos del poder se vacunaban contra el covid antes que el resto y el ministro de Salud Ginés González García tuvo que renunciar.",
+      "En julio de 2020, en plena cuarentena obligatoria, se festejó el cumpleaños de Fabiola Yáñez en la Quinta de Olivos (la fiesta de Olivos).",
+      "En 2019 el gobierno de Alberto Fernández volvió a poner el cepo cambiario y se multiplicaron los tipos de dólar (oficial, tarjeta, MEP, blue)."
+    ]
   },
   "voz": {
     "voces": [
