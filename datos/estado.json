@@ -809,6 +809,23 @@
     "mal": 0.0,
     "usos": 0
    }
+  },
+  "placa_tipo": {
+   "versus": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "frase": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "dato": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
   }
  },
  "frecuencia": {
@@ -816,7 +833,8 @@
  },
  "avisos": [],
  "usadas": [
-  "b1ef1bb891"
+  "b1ef1bb891",
+  "e0144658e4"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -1043,5 +1061,71 @@
   "fecha": "2026-12-06",
   "n": 0
  },
- "comentarios_vistos": []
+ "comentarios_vistos": [],
+ "placas": {
+  "placa-20261206-193920-la-cgt-defendio-el-paro-": {
+   "id": "placa-20261206-193920-la-cgt-defendio-el-paro-",
+   "estado": "pendiente",
+   "creado": "2026-12-06T19:39:22-03:00",
+   "programado": "2026-12-06T20:00:00-03:00",
+   "hora": "20:00",
+   "tipo": "dato",
+   "motor": "gemini-3.7-flash",
+   "placa": {
+    "elegida": 9,
+    "tipo": "dato",
+    "titulo": "La *CGT* define la duración de la medida",
+    "opcion_a": null,
+    "opcion_b": null,
+    "valor": "4 horas",
+    "etiqueta": "duración del paro de la CGT",
+    "izq": null,
+    "der": null,
+    "titular": "Según medios como El Patagónico, la CGT confirmó una medida de fuerza de cuatro horas",
+    "frase": "Reportes de prensa señalan que la central obrera convocó a una jornada de *cuatro horas*",
+    "pregunta": "¿Qué impacto tendrá la medida de fuerza convocada por la central sindical?",
+    "caption": "De acuerdo con reportes de El Patagónico y otros medios, la CGT defendió la convocatoria a un paro de cuatro horas previsto para el 21 de diciembre en rechazo a las políticas gubernamentales. La decisión genera posturas diversas respecto a la efectividad de las medidas de protesta gremial. ¿Qué impacto tendrá la medida de fuerza convocada por la central sindical?"
+   },
+   "caption": "De acuerdo con reportes de El Patagónico y otros medios, la CGT defendió la convocatoria a un paro de cuatro horas previsto para el 21 de diciembre en rechazo a las políticas gubernamentales. La decisión genera posturas diversas respecto a la efectividad de las medidas de protesta gremial. ¿Qué impacto tendrá la medida de fuerza convocada por la central sindical?\n\n📰 Fuente: Flipr.news, El Patagónico, La Nota San Juan\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia",
+   "prueba": false,
+   "noticia": {
+    "id": "e0144658e4",
+    "titulo": "La CGT defendió el paro de cuatro horas del 21 de diciembre",
+    "fuente": "Flipr.news",
+    "fuentes": [
+     "Flipr.news",
+     "El Patagónico",
+     "La Nota San Juan",
+     "Diario Mendoza Today",
+     "La Licuadora"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0dQSmZwVzMyZ2Naemtxd3hWUG9BQTNnRFg4R0Y3cVNGLVpfdlJzc2MyTDNtZEZ6dWdnY1hGYTZpZHhfa2hPdjM3T1BFcjNLRDBJNktzWVJQQ2toRHRhSi0ybXVaNTVRdzBZSVBsd0VNdjBJanEzbmxqSkhZTHJPd3BWaUprclhKaGgzTlI0ZDU4RzBhSW9QRUpBZ0RPWS1tcG5EVQ?oc=5",
+    "tema": "gremios"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "dato"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "finde"
+    ],
+    [
+     "tema",
+     "gremios"
+    ],
+    [
+     "tema_visual",
+     "pizarra"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 9
+  }
+ }
 }
