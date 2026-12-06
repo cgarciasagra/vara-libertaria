@@ -1,0 +1,120 @@
+# Vara Libertaria · fábrica de reels autónoma
+
+Cada día recorre los diarios, elige la noticia más caliente, escribe un guion irónico **con datos verificados**, le pone voz, lo anima,
+lo publica en Instagram, Facebook (y YouTube Shorts si lo activás), mide cómo le fue y **aprende**. Corre gratis en GitHub Actions,
+con la misma base que el sistema de NexSal (que ya sabés que funciona).
+
+## ⚠️ Antes de empezar: lo que te puede costar plata o alcance
+
+> **1. Minutos de GitHub.** Este sistema usa unos **1.100 minutos por mes**. Si lo ponés en la **misma cuenta** que NexSal Reels
+> (unos 600) y los dos repositorios son **privados**, te acercás al límite gratis de 2.000. **Solución: creá este repositorio como
+> público** (los repositorios públicos tienen minutos ilimitados gratis; las claves quedan igual de protegidas en "Secrets").
+> Si preferís privado, poné `"frecuencia": {"inicial": 2 ...}`. Dejá el límite de gasto de GitHub en $0 (viene así) y nunca te cobra.
+>
+> **2. Gemini (la IA que escribe).** Usá **solo el plan gratis**: **no vincules una tarjeta** al proyecto de Google AI Studio, porque
+> ahí sí empieza a cobrar. En el plan gratis Google puede usar los textos para mejorar sus productos (son noticias públicas, no hay problema).
+>
+> **3. No promociones ("impulsar") estos reels sin autorización.** En Meta, los anuncios sobre política o temas sociales exigen
+> verificar identidad y el aviso "Pagado por". Sin eso te los rechazan y pueden restringir la cuenta publicitaria.
+>
+> **4. Lo que baja el alcance o la monetización:** pedir "comentá / dale like / compartí" (Meta lo castiga como *engagement bait*),
+> insultos o discurso de odio, y datos falsos. El sistema ya lo evita solo: verifica cada número y cada cita contra la noticia y
+> bloquea insultos. **No le saques esas protecciones**: además de alcance, te cuidan de una denuncia por injurias.
+>
+> **5. Revisá los primeros reels.** Arranca en modo `silencio`: si no respondés en 50 minutos, sale solo. La primera semana mirá cada aviso.
+
+## Qué hace cada día (hora argentina)
+
+| Hora | Qué pasa |
+|---|---|
+| 06:40 · 10:40 · 15:40 · 18:40 | **Radar**: lee Google Noticias (todos los diarios) + Infobae, La Nación, Clarín, Perfil, Ámbito, El Cronista, La Gaceta, Página 12 y La Derecha Diario. Une las notas del mismo tema y puntúa: frescura, cuántos diarios la cubren, qué tan polémica es, qué temas vienen rindiendo y el **termómetro** (abajo). |
+| (con el radar) | **Termómetro**: lee los últimos videos de canales de YouTube afines (Agarrá la Pala, Carajo, Neura, La Derecha Diario TV) y opositores (Gelatina, Blender, C5N), y las búsquedas en tendencia de Google Argentina. Sube el puntaje de las noticias de las que más se habla y le da ideas de ángulo a la IA. Los datos siempre salen de los diarios. |
+| 07:15 · 11:45 · 14:45 · 17:15 · 20:15 | **Producir**: la IA elige la noticia y escribe el guion → el verificador lo revisa → voz → animación → te llega un aviso al celular con el video, el guion y el link de la nota. |
+| 08:30 · 13:00 · 16:00 · 18:30 · 21:30 | **Publicar** en Instagram y Facebook (y YouTube). Un reel que no salió a tiempo se descarta solo: noticia vieja no sirve. |
+| 10:30 · 20:00 | **Placas**: imágenes propias tipo encuesta ("¿A o B?", un dato gigante, antes/ahora o el titular con una pregunta que divide). Diseño propio y datos verificados: copiar publicaciones de otros hace que Meta corte la monetización. Se aprueban igual que los reels. |
+| 03:13 | **Medir y aprender**: lee las métricas de cada reel a las 24 h, 72 h y 7 días. |
+
+## Cómo retiene (lo que hay dentro de cada video)
+
+- **Primer cuadro con el gancho gigante** y un cartel ("ÚLTIMO MOMENTO", "OJO CON ESTO"): nadie ve una pantalla vacía.
+- **Subtítulos karaoke**: la palabra que se dice se ilumina (sincronizada con la voz palabra por palabra).
+- **Barra de progreso arriba** (la gente termina lo que ve avanzar), **cortes con flash y zoom** cada 3-6 segundos, **efectos de sonido** propios (whoosh, golpe, pop: sin derechos de autor).
+- **Escenas animadas**: titular de diario con marcador, número que cuenta hacia arriba, "VS" comparativo, lista con tildes, sello irónico que cae con temblor, pregunta final que rebota.
+- **Final que conecta con el principio** para que lo vuelvan a mirar, y **pregunta que divide** (sin pedir comentarios) para que los que piensan distinto respondan.
+- 4 estilos visuales (león amarillo, diario, neón, pizarra) y 2 voces argentinas (Tomás y Elena): el sistema aprende cuál rinde más.
+
+## Cómo aprende y mejora
+
+- Prueba distintos **tonos** (ironía seca, burla exagerada, dato frío, suspenso), **tipos de gancho** (pregunta incómoda, dato shock,
+  "mientras tanto", "¿te acordás?", spoiler), **cierres**, **duraciones**, **horarios**, **voces**, **estilos** y **temas**
+  (economía, kirchnerismo, gremios, Estado, seguridad, política) y usa cada vez más lo que funciona.
+- Puntaje de cada reel: comentarios 25 % · compartidos 20 % · tiempo visto 15 % · no lo pasaron de largo 15 % · alcance 10 % · me gusta 10 % · guardados 5 %.
+- **La IA lee su propio historial**: en cada guion recibe los 5 ganchos que mejor funcionaron, los 3 peores y **los motivos de tus descartes**.
+  Si respondés `descartar: muy largo` o `descartar: el chiste no se entiende`, lo tiene en cuenta en los siguientes.
+- Arranca con 3 reels por día (21:30, 13:00 y 18:30) y cada 14 días ajusta entre 2 y 5 según el alcance de cada reel. Si sube, suma las 16:00 y las 08:30. Todo lo aprendido queda en castellano en `datos/RESUMEN.md`.
+
+## Duración y ganancias
+
+- `corto` (20-30 s) y `medio` (31-48 s): los que más se terminan de ver en Instagram → crecimiento de seguidores.
+- `largo` (más de 1 minuto): el que cuenta para monetizar en **TikTok** (programa de creadores, videos de más de 1 minuto) y suma a YouTube.
+- `extendido` (1:30 a 2 minutos): en Facebook, los videos de más de 1 minuto pueden llevar anuncios en el medio. El sistema arranca dándoles ventaja a `largo` y `extendido`.
+- El sistema prueba las cuatro y aprende cuál te conviene. Si querés forzar más largos, sacá `corto` de `video.duraciones`.
+- **TikTok** no permite publicar automático sin aprobación de su API: bajá el video desde el aviso de GitHub y subilo a mano (1 minuto).
+
+## Instalación (una vez, unos 30 minutos)
+
+1. **Página e Instagram.** Instagram de Vara Libertaria como cuenta **profesional**, vinculado a una **página de Facebook**.
+2. **App de Meta.** En developers.facebook.com creá una app (tipo Empresa) igual que la de NexSal, con los permisos
+   `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`, `pages_show_list`, `pages_read_engagement`,
+   `pages_manage_posts`, y para responder comentarios `instagram_manage_comments`, `pages_read_user_content` y `pages_manage_engagement`. Generá el token en el Explorador de la API Graph, extendelo en el Depurador de token. Anotá el
+   **ID de la página** y el **ID de Instagram** y ponelos en `config.json` → `meta`.
+3. **Clave gratis de Gemini.** En aistudio.google.com → **Get API key** → **Create API key**. **No actives facturación.**
+4. **Repositorio.** En GitHub creá `vara-libertaria` (**público**, ver ⚠️1). Subí todo el contenido de esta carpeta
+   (`vl`, `motor`, `datos`, `musica`, `INSTALAR` y los archivos sueltos). Para el reloj: **Add file → Create new file** →
+   nombre `.github/workflows/vara.yml` → pegá el contenido de `INSTALAR\vara.yml` → **Commit**.
+5. **Secrets** (Settings → Secrets and variables → Actions → New repository secret):
+   `GEMINI_API_KEY`, `META_APP_SECRET`, `META_USER_TOKEN`.
+6. **Música** (opcional): copiá a `musica/` los mp3 de `F:\NexSal\Reels\sistema\musica` o bajá otros "sin atribución" de la Biblioteca de audio de YouTube.
+7. **Avisos al celular:** app GitHub → el repositorio → **Watch → All activity**.
+8. **Probar:** Actions → Vara Libertaria → Run workflow → `diagnostico` (tiene que terminar en ✅). Después `producir-ahora`:
+   en ~6 minutos te llega el primer reel. Respondé `ahora` y corré `publicar`.
+
+### YouTube Shorts (opcional)
+> ⚠️ **YouTube deja en PRIVADO los videos subidos por programas que no pasaron su auditoría.** La auditoría es gratis:
+> se pide con el formulario *YouTube API Services - Audit and Quota Extension Form*, con el número del proyecto de Google Cloud
+> (paso 1). Pedila primero y activá YouTube cuando esté aprobada. Si igual lo activás antes, el sistema detecta el bloqueo,
+> deja de subir y te avisa: no te llena el canal de videos ocultos.
+
+1. console.cloud.google.com → proyecto nuevo → habilitá **YouTube Data API v3** → **Pantalla de consentimiento** (Externo) y
+   **publicala** ("En producción"; si queda "En prueba", el permiso vence cada 7 días) → **Credenciales → ID de cliente OAuth → App de escritorio**.
+2. En tu PC, dentro de esta carpeta: `python -m vl.youtube_token TU_CLIENT_ID TU_CLIENT_SECRET` → aceptá con la cuenta del canal.
+3. Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. En `config.json` → `"youtube": {"activo": true}`.
+
+## Respuestas a comentarios (6 veces por día)
+
+Contesta con educación e ironía suave, y siempre termina con una pregunta concreta para que el que comentó vuelva a escribir.
+Prioriza los comentarios con más "me gusta". **No contesta** insultos, amenazas, spam ni odio. A una misma persona le sigue la charla
+2 veces como máximo; además tiene un tope de 6 respuestas por reel y 30 por día, con pausas entre una y otra.
+Cada respuesta pasa por el verificador (sin insultos, sin datos inventados, con pregunta).
+**Arranca en ENSAYO:** no publica nada y te muestra en un aviso de GitHub lo que habría respondido. Cuando te convenza,
+cambiá `"ensayo": false` en `config.json → respuestas`.
+
+## Cómo aprobar desde el celular
+
+En el aviso: mirá el video y **revisá que el dato sea correcto**. Respondé `publicar`, `ahora` o `descartar: motivo`.
+Modos (`config.json → aprobacion.modo`): `aprobar` (nada sale sin tu OK) · `silencio` (sale solo si no respondés en 50 min) · `automatico`.
+Para frenar todo: `"pausado": true`.
+
+## Probar en tu PC sin publicar nada
+
+```
+pip install -r requirements.txt     (y tener ffmpeg instalado: winget install ffmpeg)
+python -m vl.noticias          (muestra las noticias más calientes de ahora)
+python -m vl.producir prueba   (arma un reel de ejemplo en la carpeta salida)
+```
+En Windows, si el render no encuentra Chrome: `set CHROME=C:\Program Files\Google\Chrome\Application\chrome.exe`.
+
+## Si algo falla
+El sistema abre un aviso en GitHub con el detalle. Lo más común: Meta invalida el token (por ejemplo, si cambiás la contraseña de
+Facebook) → generá uno nuevo y pegalo en `META_USER_TOKEN`. Si un diario cambia su RSS, el radar lo marca con ✗ en el diagnóstico
+y sigue con los demás (Google Noticias cubre a todos igual).

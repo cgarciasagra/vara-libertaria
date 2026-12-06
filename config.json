@@ -1,0 +1,127 @@
+{
+  "pausado": false,
+  "marca": "VARA LIBERTARIA",
+  "usuario_instagram": "@varalibertaria",
+
+  "aprobacion": {
+    "modo": "silencio",
+    "minutos_silencio": 50,
+    "_explicacion": "aprobar = nada sale sin tu OK · silencio = si no respondés en 'minutos_silencio', sale solo · automatico = sale sin preguntar"
+  },
+
+  "horarios": ["21:30", "13:00", "18:30", "16:00", "08:30"],
+  "_horarios": "ordenados por prioridad: si el sistema decide publicar menos por día, saca primero los del final de la lista",
+  "frecuencia": { "inicial": 3, "minimo": 2, "maximo": 5, "dias_para_evaluar": 14 },
+
+  "noticias": {
+    "busquedas_google_news": [
+      "Milei", "gobierno nacional Milei", "Caputo economía", "Adorni", "Bullrich",
+      "La Libertad Avanza", "inflación INDEC", "riesgo país", "Kicillof", "Cristina Kirchner",
+      "kirchnerismo", "CGT paro", "superávit fiscal", "Sturzenegger desregulación"
+    ],
+    "feeds_directos": {
+      "Infobae": "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",
+      "La Nación": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/politica/?outputType=xml",
+      "Clarín": "https://www.clarin.com/rss/politica/",
+      "Perfil": "https://www.perfil.com/feed/politica",
+      "Ámbito": "https://www.ambito.com/rss/pages/politica.xml",
+      "El Cronista": "https://www.cronista.com/files/rss/economia-politica.xml",
+      "La Gaceta": "https://www.lagaceta.com.ar/rss/politica.xml",
+      "Página 12": "https://www.pagina12.com.ar/rss/secciones/el-pais/notas",
+      "La Derecha Diario": "https://derechadiario.com.ar/rss"
+    },
+    "medios_partidarios": ["La Derecha Diario", "Página 12"],
+    "horas_maximas": 20,
+    "candidatas_para_la_ia": 10
+  },
+
+  "temas": {
+    "economia": ["inflación", "inflacion", "indec", "dólar", "dolar", "riesgo país", "riesgo pais", "superávit", "superavit", "reservas", "bcra", "salarios", "pobreza", "caputo", "tasas", "bonos", "fmi", "privatiz"],
+    "kirchnerismo": ["cristina", "kirchner", "kicillof", "massa", "peronismo", "peronista", "pj ", "unión por la patria", "union por la patria", "la cámpora", "la campora", "grabois"],
+    "gremios": ["cgt", "paro", "sindicato", "gremio", "moyano", "ate ", "huelga", "marcha"],
+    "estado": ["despidos", "ministerio", "organismo", "motosierra", "desregul", "sturzenegger", "empleados públicos", "empleados publicos", "decreto", "dnu", "ley "],
+    "seguridad": ["bullrich", "seguridad", "piquete", "protocolo", "narco", "delito"],
+    "politica": ["gobierno", "casa rosada", "milei", "adorni", "karina", "libertad avanza", "lla", "congreso", "senado", "diputados", "elecciones", "encuesta", "gobernador"]
+  },
+
+  "termometro": {
+    "horas": 36,
+    "afines": {
+      "Agarrá la Pala": "UCnejI42HK6cKapzJRWZXCbQ",
+      "Carajo": "@CarajoOk",
+      "Neura": "@NeuraMedia",
+      "La Derecha Diario TV": "@LaDerechaDiario"
+    },
+    "opositores": {
+      "Gelatina": "@Gelatina",
+      "Blender": "@blenderok",
+      "C5N": "@c5n"
+    },
+    "_explicacion": "canales de YouTube que se leen para saber de qué se habla hoy (gratis, sin clave). Podés poner el @usuario o el ID que empieza con UC. Si un @ está mal, el diagnóstico lo marca con ✗: buscá el canal en YouTube y copiá su @."
+  },
+
+  "ia": {
+    "modelos_gemini": ["gemini-3.7-flash", "gemini-3.5-flash", "gemini-2.5-flash"],
+    "temperatura": 0.95,
+    "palabras_prohibidas": ["choriplanero", "planero", "negro", "villero", "parásito", "parasito", "rata", "basura", "lacra", "mugre", "zurdo de mierda", "matar", "fusilar", "colgar"],
+    "_explicacion": "Si no cargás GEMINI_API_KEY, el sistema usa plantillas fijas (funciona igual, pero los guiones son menos creativos)."
+  },
+
+  "voz": {
+    "voces": ["es-AR-TomasNeural", "es-AR-ElenaNeural"],
+    "velocidad": "+12%",
+    "tono": "+0Hz"
+  },
+
+  "video": {
+    "inicio": 0.15,
+    "pausa_entre_frases": 0.10,
+    "final": 0.8,
+    "musica": true,
+    "musica_lufs": -30,
+    "efectos": true,
+    "temas_visuales": ["leon", "diario", "neon", "pizarra"],
+    "duraciones": {
+      "corto": [20, 30],
+      "medio": [31, 48],
+      "largo": [61, 80],
+      "extendido": [90, 120]
+    },
+    "ventaja_inicial": { "largo": 3, "extendido": 2 },
+    "_ventaja": "arranca dándole ventaja a los videos de más de 1 minuto (Facebook les puede poner anuncios en el medio). Si después rinden peor, el aprendizaje igual los baja.",
+    "_duraciones": "segundos aproximados de cada tipo. 'largo' (más de 1 minuto) es el que suma para la monetización de TikTok y de YouTube."
+  },
+
+  "meta": {
+    "version": "v27.0",
+    "app_id": "",
+    "pagina_id": "1041857249014458",
+    "instagram_id": "17841439383572063",
+    "publicar_en_facebook": true,
+    "marcar_como_ia": true
+  },
+  "respuestas": {
+    "activo": true,
+    "ensayo": true,
+    "max_por_reel": 6,
+    "max_por_dia": 30,
+    "max_por_hilo": 2,
+    "horas": 72,
+    "pausa_segundos": [8, 18],
+    "_explicacion": "ensayo=true: no publica, te muestra en GitHub lo que respondería. max_por_hilo: cuántas veces le seguimos la charla a una misma persona."
+  },
+  "placas": {
+    "activo": true,
+    "horarios": ["10:30", "20:00"],
+    "_explicacion": "imágenes propias tipo encuesta (¿A o B?, dato, comparación, titular) que generan debate. Se aprueban igual que los reels."
+  },
+  "trial_reels": { "activo": true, "proporcion": 0.25 },
+
+  "youtube": {
+    "activo": false,
+    "privacidad": "public",
+    "categoria": "25"
+  },
+
+  "hashtags": ["#Milei", "#Argentina", "#politicaargentina", "#libertarios", "#noticias", "#economia", "#kirchnerismo", "#peronismo", "#humorpolitico", "#VaraLibertaria"]
+}
