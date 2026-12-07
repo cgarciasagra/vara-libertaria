@@ -14,12 +14,14 @@ on:
     - cron: "2 23 * * *"              # 20:02 · publicar placa
     - cron: "13 6 * * *"              # 03:13 · medir y aprender
     - cron: "50 12,15,18,21,0,2 * * *" # 09:50 12:50 15:50 18:50 21:50 23:50 · responder comentarios
+    - cron: "7 11-23/2,1 * * *"       # 08:07 a 22:07 cada 2 h · modo ola (si un referente se dispara, reel YA)
+    - cron: "0 23 * * 0"              # domingo 20:00 · resumen semanal
   workflow_dispatch:
     inputs:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, muestra, radar, estudio, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
+        options: [diagnostico, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Solo para 'borrar': número de issue o id de la publicación"
@@ -61,13 +63,15 @@ jobs:
             "32 13 * * *"|"2 23 * * *") T=publicar ;;
             "13 6 * * *") T=medir ;;
             "50 12,15,18,21,0,2 * * *") T=comentarios ;;
+            "7 11-23/2,1 * * *") T=ola ;;
+            "0 23 * * 0") T=semanal ;;
           esac
           echo "tarea=$T" >> $GITHUB_OUTPUT
           echo "Tarea: $T"
       - name: Instalar herramientas
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            producir*|placa|muestra|diagnostico|fotos|clips)
+            producir*|placa|muestra|diagnostico|fotos|clips|semanal)
               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
               pip install -q -r requirements.txt ;;
             *) pip install -q requests cryptography ;;
@@ -85,7 +89,9 @@ jobs:
             muestra)        python -m vl.placas muestra; python -m vl.producir muestra && python -m vl.publicar subir ;;
             borrar)         VL_OBJETIVO="${{ github.event.inputs.objetivo }}" python -m vl.borrar ;;
             placa)          python -m vl.placas producir ;;
-            publicar)       python -m vl.publicar publicar; python -m vl.placas publicar ;;
+            publicar)       python -m vl.publicar publicar; python -m vl.placas publicar; python -m vl.comentarios || true ;;
+            ola)            python -m vl.ola ;;
+            semanal)        python -m vl.semanal ;;
             medir)          python -m vl.medir; python -m vl.placas medir ;;
             comentarios)    python -m vl.comentarios; python -m vl.medir; python -m vl.placas medir ;;
             *)              python -m vl.diagnostico ;;
