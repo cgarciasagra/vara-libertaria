@@ -1103,6 +1103,181 @@
    ],
    "prueba": false,
    "issue": 14
+  },
+  "20261206-222159-represion-en-rosario-durante-l": {
+   "id": "20261206-222159-represion-en-rosario-durante-l",
+   "estado": "muestra",
+   "creado": "2026-12-06T22:31:27-03:00",
+   "programado": "2026-12-06T22:23:17-03:00",
+   "hora": "22:18",
+   "noticia": {
+    "id": "0b3b657aa1",
+    "titulo": "Represión en Rosario durante la marcha contra Milei",
+    "fuente": "Cuestión Entrerriana",
+    "fuentes": [
+     "Cuestión Entrerriana",
+     "El Ciudadano",
+     "La Capital",
+     "11 Noticias",
+     "Hoy Día Córdoba",
+     "El Submarino Jujuy",
+     "https://epicarosario.com.ar/",
+     "El Ocho",
+     "Que Pasa Salta",
+     "Flipr.news"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTEFHSm9pclhCTktwaV9kM1NHVXBHbk5xZ0RCM0I0dHhYdWRGLURLYkhndjZFZ0NMenFUazI0aWd0UGZ5WG53dERqd05HT2pKcVM4MkxTeVJyOURnY21nSTVMcWNQNzJBZ2VyUGluMXczdUplTG1hQmlnNzIzOGQ0MWxwRi01UmpYVEQ4MzNiS2d0REpnZlFQLTVGT2k0blB1VEZmYjNtOHFXaHBqSnRPbUl3RGRGZUpiZkNzbVg5UGVYMHhoclRfRHh1Yw?oc=5",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "GREMIOS K MARCHAN EN ROSARIO",
+    "beats": [
+     {
+      "visual": "gancho",
+      "imagen": "cgt-dirigentes-haciendo-la-v",
+      "voz": "Los gremios K marcharon a Rosario a llorarle a Milei y denunciar represión en la calle."
+     },
+     {
+      "visual": "titular",
+      "titular": "Gremios denuncian represión durante la marcha contra Milei en Rosario",
+      "voz": "Los dirigentes sindicales armaron una marcha contra la presencia de Milei en Rosario y salieron corriendo a hacer la denuncia judicial."
+     },
+     {
+      "visual": "ironia",
+      "pantalla": "QUÉ MEMORIA TAN SELECTIVA",
+      "imagen": "roberto-baradel-discurso",
+      "voz": "Qué memoria tan selectiva tienen estos muchachos cuando se trata de indignarse y copar la calle."
+     },
+     {
+      "visual": "comparacion",
+      "izq": {
+       "titulo": "Paros a Alberto",
+       "valor": "0 paros"
+      },
+      "der": {
+       "titulo": "Paro a Milei",
+       "valor": "A los 45 días"
+      },
+      "imagen": "alberto-fernandez-banda-presidencial",
+      "voz": "Recordemos que durante todo el gobierno de Alberto Fernández la CGT no le hizo ni un solo paro general."
+     },
+     {
+      "visual": "dato",
+      "valor": "211,4%",
+      "etiqueta": "Inflación anual 2023",
+      "direccion": "sube",
+      "imagen": "sergio-massa-discurso-microfono",
+      "voz": "Se comieron doblada una inflación del 211,4% anual en 2023 con Sergio Massa en Economía."
+     },
+     {
+      "visual": "dato",
+      "valor": "41,7%",
+      "etiqueta": "Pobreza fin del K-ismo",
+      "direccion": "sube",
+      "imagen": "cristina-kirchner-cara-decepcion",
+      "voz": "Se quedaron bien calladitos mientras la pobreza alcanzaba el 41,7% en el segundo semestre de ese mismo año."
+     },
+     {
+      "visual": "ironia",
+      "pantalla": "FIESTA DE OLIVOS Y SILENCIO",
+      "sello": "CARADURAS",
+      "imagen": "alberto-fernandez-pensativo",
+      "voz": "No marcharon por la fiesta de Olivos en plena cuarentena, ni cuando vacunaban a los amigos del poder en el vacunatorio VIP."
+     },
+     {
+      "visual": "ironia",
+      "pantalla": "SE LES ACABÓ LA JODA",
+      "sello": "SE NOTA",
+      "imagen": "javier-milei-brazo-arriba-arenga",
+      "voz": "Ah, pero asume Milei y a los 45 días exactos ya le estaban organizando el primer paro nacional de la gestión."
+     },
+     {
+      "visual": "ironia",
+      "pantalla": "NUNCA FUE POR EL PUEBLO",
+      "sello": "KIRCHNERISMO",
+      "imagen": "hugo-moyano-serio-discurso",
+      "voz": "Quedó clarísimo que nunca les importó la gente ni los salarios: les dolía perder los privilegios de la casta."
+     },
+     {
+      "visual": "pregunta",
+      "pantalla": "¿Alguien les cree el relato a los gremios?",
+      "imagen": "javier-milei-sonriendo-retrato",
+      "voz": "¿Todavía queda alguien en Argentina que le crea la indignación a los dirigentes sindicales?"
+     }
+    ],
+    "caption": "Los mismos gremios que militaron el 211,4% de inflación y se durmieron durante 4 años ahora marchan indignados a Rosario. 🎭🤡 ¿Todavía queda alguien en Argentina que le crea la indignación a los dirigentes sindicales?",
+    "hashtags": [
+     "#VaraLibertaria",
+     "#MileiRosario",
+     "#SindicatosK",
+     "#CastaSindical",
+     "#LaLibertadAvanza"
+    ],
+    "titulo_youtube": "Los gremios K y su increíble amnesia selectiva en Rosario 🎭",
+    "es_humor": false,
+    "foto_que_falta": "Sindicato marcha bandera de protesta"
+   },
+   "estilo": {
+    "tono": "cargada_futbolera",
+    "gancho": "dato_shock",
+    "cierre": "pregunta_directa",
+    "duracion": "largo",
+    "angulo": "contradiccion",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Charon",
+   "tema_visual": "leon",
+   "duracion": 95.01,
+   "caption": "Los mismos gremios que militaron el 211,4% de inflación y se durmieron durante 4 años ahora marchan indignados a Rosario. 🎭🤡 ¿Todavía queda alguien en Argentina que le crea la indignación a los dirigentes sindicales?\n\n📰 Fuente: Cuestión Entrerriana, El Ciudadano, La Capital\n\n#VaraLibertaria #MileiRosario #SindicatosK #CastaSindical #LaLibertadAvanza #Milei #Argentina #politicaargentina #libertarios",
+   "titulo_youtube": "Los gremios K y su increíble amnesia selectiva en Rosario 🎭",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "cargada_futbolera"
+    ],
+    [
+     "gancho_tipo",
+     "dato_shock"
+    ],
+    [
+     "cierre",
+     "pregunta_directa"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "hora",
+     "22:18"
+    ],
+    [
+     "voz",
+     "gemini:Charon"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ],
+    [
+     "angulo",
+     "contradiccion"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "issue": 16
   }
  },
  "brazos": {
@@ -1116,7 +1291,7 @@
    "extendido": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 4,
+    "usos": 5,
     "sembrado": true
    },
    "corto": {
@@ -1154,7 +1329,7 @@
    "cargada_futbolera": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "gancho_tipo": {
@@ -1166,7 +1341,7 @@
    "dato_shock": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "mientras_tanto": {
     "ok": 0.0,
@@ -1188,7 +1363,7 @@
    "pregunta_directa": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "eleccion_binaria": {
     "ok": 0.0,
@@ -1205,7 +1380,7 @@
    "leon": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 3
+    "usos": 4
    },
    "diario": {
     "ok": 0.0,
@@ -1232,7 +1407,7 @@
    "politica": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "gremios": {
     "ok": 0.0,
@@ -1280,6 +1455,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "22:18": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -1301,7 +1481,7 @@
    "gemini:Charon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 5
+    "usos": 6
    },
    "gemini:Orus": {
     "ok": 0.0,
@@ -1335,7 +1515,7 @@
    "contradiccion": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 3
+    "usos": 4
    },
    "cuento": {
     "ok": 0.0,
@@ -1347,7 +1527,7 @@
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 3
+    "usos": 4
    },
    "sin": {
     "ok": 0.0,
@@ -1781,6 +1961,77 @@
    ],
    "fondo": "diseno",
    "issue": 13
+  },
+  "placa-20261206-221756-se-abrazo-con-los-que-no": {
+   "id": "placa-20261206-221756-se-abrazo-con-los-que-no",
+   "estado": "muestra",
+   "creado": "2026-12-06T22:18:15-03:00",
+   "programado": "2026-12-06T22:15:07-03:00",
+   "hora": "22:15",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 1,
+    "tipo": "frase",
+    "contexto": "Milei criticó a Lula por su reunión con el presidente de Irán",
+    "titulo": "La *diplomacia* del gobierno brasileño",
+    "opcion_a": "",
+    "opcion_b": "",
+    "valor": "",
+    "etiqueta": "",
+    "izq": null,
+    "der": null,
+    "titular": "Milei criticó a Lula da Silva por reunirse con el presidente de Irán",
+    "frase": "Priorizar la foto con el régimen iraní después de las *dos bombas* daña a la región",
+    "pregunta": "¿Creés que estuvo bien Milei al cruzar públicamente a Lula por este tema?",
+    "buscar_imagen": "Lula da Silva",
+    "caption": "Javier Milei volvió a cruzar a Lula da Silva por su cercanía con el gobierno de Irán, recordando las dos bombas que azotaron a la Argentina.\n\n¿Qué opinás de la postura del presidente?"
+   },
+   "caption": "Javier Milei volvió a cruzar a Lula da Silva por su cercanía con el gobierno de Irán, recordando las dos bombas que azotaron a la Argentina.\n\n¿Qué opinás de la postura del presidente?\n\n📰 Fuente: Infobae, Perfil, El Cronista\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia",
+   "prueba": false,
+   "noticia": {
+    "id": "52165a29a5",
+    "titulo": "“Se abrazó con los que nos pusieron dos bombas”: Milei apuntó contra Lula por Irán",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Perfil",
+     "El Cronista",
+     "Agencia Noticias Argentinas",
+     "Los Andes",
+     "RedBoing",
+     "Diario Nuevo Día",
+     "La Nueva Provincia",
+     "puntal.com.ar",
+     "Radiofonica 100.7"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/06/milei-volvio-a-criticar-a-lula-tras-la-tension-por-el-mercosur-se-abrazo-con-los-que-nos-pusieron-dos-bombas-en-argentina/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "finde"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "neon"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 15
   }
  },
  "fotos_pedidas": {
@@ -1798,6 +2049,11 @@
    "texto": "Guillermo Michel hablando",
    "n": 1,
    "ultima": "2026-12-06T22:01:55-03:00"
+  },
+  "sindicato marcha bandera de protesta": {
+   "texto": "Sindicato marcha bandera de protesta",
+   "n": 1,
+   "ultima": "2026-12-06T22:21:59-03:00"
   }
  }
 }
