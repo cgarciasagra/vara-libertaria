@@ -134,6 +134,10 @@ def elegir_foto(est, n, p=None):
     textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("contexto", "titulo", "titular", "frase", "pregunta", "opcion_a", "opcion_b")])
     g = {"gancho_pantalla": "", "beats": [{"visual": "gancho", "voz": textos}]}
     imagenes.foto_en_gancho(g, cat, solo_si_nombra=True)
+    try:
+        cat = imagenes.mejorar(g, cat)
+    except Exception as e:
+        log("Comparación de fotos no disponible:", e)
     elegida = g["beats"][0].get("imagen")
     if not elegida and p.get("buscar_imagen"):
         try:

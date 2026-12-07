@@ -226,3 +226,81 @@ def foto_en_gancho(g, cat, solo_si_nombra=False):
     con_gesto = [k for k in opciones if re.search(patron, k)]
     pool = [k for k in (con_gesto or opciones) if cat[k]["tipo"] == "recorte"] or (con_gesto or opciones)
     b0["imagen"] = random.choice(pool)
+
+
+# ---------------------------------------------------------------------------
+# CALIDAD: se compara cada foto propia con la mejor del banco libre y se usa la mejor
+# ---------------------------------------------------------------------------
+CALIDAD = os.path.join(RECORTES, "calidad.json")
+
+
+def puntaje_img(im):
+    """Nota de calidad 0-100: resolución, nitidez, contraste y exposición."""
+    from PIL import ImageFilter, ImageStat, Image
+    w, h = im.size
+    if im.mode in ("RGBA", "LA"):
+        fondo = Image.new("RGB", im.size, (128, 128, 128))
+        fondo.paste(im.convert("RGBA"), mask=im.convert("RGBA").getchannel("A"))
+        im = fondo
+    g = im.convert("L")
+    g.thumbnail((512, 512))
+    bordes = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).stddev[0]
+    st = ImageStat.Stat(g)
+    media, contraste = st.mean[0], st.stddev[0]
+    p = 35 * min(1, min(w, h) / 1000.0) + 40 * min(1, bordes / 40.0) + 15 * min(1, contraste / 60.0)
+    if not 40 <= media <= 215:
+        p -= 10
+    return round(max(0, p), 1)
+
+
+def calidad(nombre, cat):
+    """Nota de calidad de una foto del catálogo (se calcula una vez y se guarda)."""
+    v = cat.get(nombre) or {}
+    ruta = os.path.join(RAIZ, v.get("archivo", "-"))
+    if not os.path.exists(ruta):
+        return 0
+    try:
+        memo = json.load(open(CALIDAD, encoding="utf-8"))
+    except Exception:
+        memo = {}
+    firma = "%s:%d" % (v["archivo"], os.path.getsize(ruta))
+    if firma not in memo:
+        from PIL import Image
+        try:
+            memo[firma] = puntaje_img(Image.open(ruta))
+        except Exception:
+            memo[firma] = 0
+        os.makedirs(RECORTES, exist_ok=True)
+        json.dump(memo, open(CALIDAD, "w", encoding="utf-8"), indent=0)
+    return memo[firma] + (10 if v.get("tipo") == "recorte" else 0)   # la figura recortada se anima mejor
+
+
+def mejorar(g, cat):
+    """Para cada bloque con la foto de una persona, la compara con la mejor foto libre de esa persona
+    (Wikimedia Commons) y usa la de mejor calidad. Una foto propia con el gesto justo tiene ventaja,
+    porque el gesto le da contexto al chiste."""
+    from .fotos import PERSONAS
+    try:
+        from . import bancos
+    except Exception:
+        return cat
+    for b in g.get("beats", []):
+        im = b.get("imagen")
+        if not im or im not in cat or im.startswith("auto-"):
+            continue
+        persona = next((n for n, (clave, _) in PERSONAS.items() if all(p in im.split("-") for p in clave.split("-"))), None)
+        if not persona:
+            continue
+        try:
+            alt = bancos.buscar(persona.split(" (")[0])
+        except Exception:
+            alt = None
+        if not alt:
+            continue
+        cat[alt] = bancos.catalogo()[alt]
+        propia = calidad(im, cat) + (15 if re.search(GESTO_GANA + "|" + GESTO_PIERDE, im) else 0)
+        libre = calidad(alt, cat)
+        if libre > propia + 5:
+            log("📸 Foto mejorada: %s (%.0f) → %s (%.0f)" % (im, propia, alt, libre))
+            b["imagen"] = alt
+    return cat

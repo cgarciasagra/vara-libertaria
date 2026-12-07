@@ -470,6 +470,11 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
             for _b in g.get("beats", []):
                 _b.pop("buscar_imagen", None)
         imagenes.foto_en_gancho(g, _cat)
+        if elec.get("imagenes") == "con":
+            try:
+                _cat = imagenes.mejorar(g, _cat)
+            except Exception as e:
+                log("Comparación de fotos no disponible:", e)
         if g.get("es_humor") or elec.get("angulo") == "cuento":
             g["es_humor"] = True
             g["beats"][0]["tag"] = "HUMOR"

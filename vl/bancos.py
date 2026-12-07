@@ -49,6 +49,7 @@ def _commons(q):
     j = requests.get(url, params=params, headers=UA, timeout=30).json()
     pags = sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     palabras = [w for w in norm(q).split() if len(w) > 2]
+    out = []
     for p in pags:
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata") or {}
@@ -63,9 +64,11 @@ def _commons(q):
         if palabras and not any(x in norm(titulo) for x in palabras):
             continue
         autor = _limpiar((meta.get("Artist") or {}).get("value", ""), 40) or "autor desconocido"
-        return {"url": ii.get("thumburl") or ii.get("url"), "pagina": ii.get("descriptionurl"),
-                "credito": "Foto: %s · Wikimedia Commons (%s)" % (autor, lic)}
-    return None
+        out.append({"url": ii.get("thumburl") or ii.get("url"), "pagina": ii.get("descriptionurl"),
+                    "credito": "Foto: %s · Wikimedia Commons (%s)" % (autor, lic)})
+        if len(out) >= 4:
+            break
+    return out or None
 
 
 def _pexels(q):
@@ -76,11 +79,9 @@ def _pexels(q):
                      headers={"Authorization": key}, timeout=30)
     if r.status_code != 200:
         return None
-    for f in r.json().get("photos", []):
-        src = f.get("src", {})
-        return {"url": src.get("large2x") or src.get("large"), "pagina": f.get("url"),
-                "credito": "Foto: %s · Pexels" % _limpiar(f.get("photographer", ""), 40)}
-    return None
+    out = [{"url": f.get("src", {}).get("large2x") or f.get("src", {}).get("large"), "pagina": f.get("url"),
+            "credito": "Foto: %s · Pexels" % _limpiar(f.get("photographer", ""), 40)} for f in r.json().get("photos", [])[:3]]
+    return out or None
 
 
 def buscar(q):
@@ -105,22 +106,31 @@ def buscar(q):
                 break
         if hallado:
             break
-    if not hallado or not hallado.get("url"):
+    if not hallado:
         log("Sin foto libre para: %s" % q)
         return None
-    try:
-        from PIL import Image
-        from io import BytesIO
-        r = requests.get(hallado["url"], headers=UA, timeout=60)
-        r.raise_for_status()
-        im = Image.open(BytesIO(r.content)).convert("RGB")
-        im.thumbnail((1400, 1400))
-        os.makedirs(AUTO, exist_ok=True)
-        dest = os.path.join(AUTO, nombre + ".jpg")
-        im.save(dest, quality=86)
-    except Exception as e:
-        log("No pude bajar la foto de apoyo (%s): %s" % (q, e))
+    # se bajan las candidatas y se queda la de mejor calidad (nitidez, resolución, contraste)
+    from PIL import Image
+    from io import BytesIO
+    from .imagenes import puntaje_img
+    mejor, nota = None, -1
+    for cand in hallado:
+        try:
+            r = requests.get(cand["url"], headers=UA, timeout=60)
+            r.raise_for_status()
+            im = Image.open(BytesIO(r.content)).convert("RGB")
+            im.thumbnail((1400, 1400))
+            p = puntaje_img(im)
+            if p > nota:
+                mejor, nota, hallado1 = im, p, cand
+        except Exception as e:
+            log("No pude bajar una foto candidata (%s): %s" % (q, str(e)[:80]))
+    if mejor is None:
         return None
+    hallado = hallado1
+    os.makedirs(AUTO, exist_ok=True)
+    dest = os.path.join(AUTO, nombre + ".jpg")
+    mejor.save(dest, quality=88)
     ind[nombre] = {"tipo": "fondo", "archivo": os.path.relpath(dest, RAIZ), "credito": hallado["credito"],
                    "pagina": hallado.get("pagina"), "busqueda": q}
     _guardar(ind)
