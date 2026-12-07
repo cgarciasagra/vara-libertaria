@@ -1281,7 +1281,7 @@
   },
   "20261207-144943-la-cgt-salio-en-defensa-de-la-": {
    "id": "20261207-144943-la-cgt-salio-en-defensa-de-la-",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-07T14:55:40-03:00",
    "programado": "2026-12-07T16:00:00-03:00",
    "hora": "16:00",
@@ -1431,7 +1431,9 @@
     ]
    ],
    "prueba": false,
-   "issue": 17
+   "issue": 17,
+   "aprobado_por_silencio": true,
+   "intentos": 1
   }
  },
  "brazos": {
