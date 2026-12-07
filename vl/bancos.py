@@ -93,11 +93,16 @@ def buscar(q):
     if nombre in ind and os.path.exists(os.path.join(RAIZ, ind[nombre]["archivo"])):
         return nombre
     hallado = None
-    for motor in (_commons, _pexels):
-        try:
-            hallado = motor(q)
-        except Exception as e:
-            log("Banco de imágenes (%s) falló: %s" % (motor.__name__, e))
+    palabras = q.split()
+    intentos = [q] + ([" ".join(palabras[:3])] if len(palabras) > 3 else []) + ([" ".join(palabras[:2])] if len(palabras) > 2 else [])
+    for consulta in intentos:   # si la búsqueda es muy específica, se prueba más corta
+        for motor in (_commons, _pexels):
+            try:
+                hallado = motor(consulta)
+            except Exception as e:
+                log("Banco de imágenes (%s) falló: %s" % (motor.__name__, e))
+            if hallado:
+                break
         if hallado:
             break
     if not hallado or not hallado.get("url"):
