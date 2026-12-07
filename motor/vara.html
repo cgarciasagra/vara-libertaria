@@ -70,6 +70,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .beat.consello .centro{top:120px}
 .beat.consello.conimg .centro{height:300px}
 .beat.consello .sello{top:-6px;font-size:70px;border-width:9px;padding:2px 24px}
+.cred{position:absolute;left:34px;bottom:4px;font-size:19px;font-weight:600;color:rgba(255,255,255,.72);background:rgba(0,0,0,.35);padding:4px 10px;border-radius:6px;max-width:700px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* subtítulos karaoke */
 #subs{position:absolute;left:60px;right:60px;top:1250px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center}
 #subs .s{display:inline-block;margin:0 .2em;font-weight:900;font-size:74px;line-height:1.08;text-transform:uppercase;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;margin:0 .14em}
@@ -121,6 +122,7 @@ const B = S.beats.map((b,i)=>{
   const el=h('div','beat'), c=h('div','centro'); el.appendChild(c); E.appendChild(el); el.style.display='block';
   const o={b,el,c,anims:[]};
   const v=b.visual;
+  if(b.credito){const cr=document.createElement('div');cr.className='cred';cr.textContent=b.credito;el.appendChild(cr)}
   if(b.img&&b.img_tipo==='recorte'){el.classList.add('conimg');const im=document.createElement('img');im.className='stk';im.src=b.img;el.appendChild(im);o.stk=im;o.lado=(i%2?1:-1)}
   if(b.img&&b.img_tipo!=='recorte'){const f=h('div','fondoimg');f.style.backgroundImage='url('+b.img+')';document.getElementById('fondos').appendChild(f);o.fondo=f}
   if(v==='gancho'){

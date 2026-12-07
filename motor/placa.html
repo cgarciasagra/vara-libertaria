@@ -42,6 +42,7 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 .lado .lv{font-family:Anton;font-size:110px;color:var(--ac)}
 .circ{position:absolute;left:50%;top:50%;width:140px;height:140px;margin:-70px 0 0 -70px;border-radius:50%;background:var(--ac2);font-family:Anton;font-size:58px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(0,0,0,.35)}
 .preg{width:100%;background:var(--ac);color:var(--ink);border-radius:26px;padding:34px 40px;font-family:Anton;font-size:76px;line-height:1.05;text-transform:uppercase;box-shadow:0 14px 0 rgba(0,0,0,.35)}
+#cred{position:absolute;right:64px;bottom:118px;font-size:18px;font-weight:600;color:rgba(255,255,255,.7);background:rgba(0,0,0,.4);padding:4px 10px;border-radius:6px}
 #pie{display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:700;opacity:.85}
 #pie .te{font-family:Anton;font-size:34px;letter-spacing:2px;background:#fff;color:var(--ink);padding:8px 26px;border-radius:40px;opacity:1}
 </style></head>
@@ -63,6 +64,7 @@ const acento=s=>esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>');
 function h(cls,html){const e=document.createElement('div');e.className=cls;e.innerHTML=html;C.appendChild(e);return e}
 function aj(el,maxW,maxH,ini,min){let f=ini;el.style.fontSize=f+'px';while(f>min&&(el.scrollHeight>maxH||el.scrollWidth>maxW)){f-=3;el.style.fontSize=f+'px'}}
 const AJ=[];
+if(S.credito){const cr=document.createElement('div');cr.id='cred';cr.textContent=S.credito;document.getElementById('P').appendChild(cr)}
 if(S.contexto)AJ.push([h('ctx',acento(S.contexto)),950,170,44,30]);
 if(S.tipo==='versus'){
   if(S.titulo)AJ.push([h('tit',acento(S.titulo)),950,250,100,50]);
