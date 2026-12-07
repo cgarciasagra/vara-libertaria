@@ -632,7 +632,7 @@
   },
   "20261206-210055-una-cumbre-que-si-el-abrazo-de": {
    "id": "20261206-210055-una-cumbre-que-si-el-abrazo-de",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-06T21:09:29-03:00",
    "programado": "2026-12-06T21:30:00-03:00",
    "hora": "21:30",
@@ -778,7 +778,8 @@
     ]
    ],
    "prueba": false,
-   "issue": 10
+   "issue": 10,
+   "motivo_descarte": "voz desincronizada con la pantalla (el gancho queda 30 s fijo) y una afirmación sin respaldo en la noticia (fondos públicos para viajar)"
   },
   "20261206-212534-marcharon-por-la-paz-y-encontr": {
    "id": "20261206-212534-marcharon-por-la-paz-y-encontr",
@@ -948,7 +949,7 @@
   "duracion": {
    "largo": {
     "ok": 3.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1,
     "sembrado": true
    },
@@ -987,7 +988,7 @@
    },
    "relato_suspenso": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 3
    },
    "cargada_futbolera": {
@@ -1019,7 +1020,7 @@
    },
    "spoiler": {
     "ok": 0.0,
-    "mal": 0.5,
+    "mal": 1.0,
     "usos": 3
    }
   },
@@ -1031,7 +1032,7 @@
    },
    "eleccion_binaria": {
     "ok": 0.0,
-    "mal": 0.5,
+    "mal": 1.0,
     "usos": 3
    },
    "desafio_dato": {
@@ -1043,7 +1044,7 @@
   "tema_visual": {
    "leon": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "diario": {
@@ -1065,7 +1066,7 @@
   "tema": {
    "kirchnerismo": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "politica": {
@@ -1107,7 +1108,7 @@
    },
    "21:30": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1
    },
    "21:23": {
@@ -1129,7 +1130,7 @@
    },
    "gemini:Puck": {
     "ok": 0.0,
-    "mal": 0.5,
+    "mal": 1.0,
     "usos": 2
    },
    "gemini:Charon": {
@@ -1168,7 +1169,7 @@
    },
    "contradiccion": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "cuento": {
@@ -1180,7 +1181,7 @@
   "imagenes": {
    "con": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "sin": {
