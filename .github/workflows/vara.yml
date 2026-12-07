@@ -19,7 +19,7 @@ on:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, muestra, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar]
+        options: [diagnostico, muestra, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Solo para 'borrar': número de issue o id de la publicación"
@@ -65,7 +65,7 @@ jobs:
       - name: Instalar herramientas
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            producir*|placa|muestra|diagnostico|fotos)
+            producir*|placa|muestra|diagnostico|fotos|clips)
               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
               pip install -q -r requirements.txt ;;
             *) pip install -q requests cryptography ;;
@@ -75,6 +75,7 @@ jobs:
           case "${{ steps.t.outputs.tarea }}" in
             radar)          python -m vl.noticias && python -m vl.fotos informe ;;
             fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
+            clips)          python -m vl.clips buscar ;;
             termometro)     python -m vl.termometro ;;
             producir)       python -m vl.producir && python -m vl.publicar subir ;;
             producir-ahora) python -m vl.producir ahora && python -m vl.publicar subir ;;
@@ -95,5 +96,5 @@ jobs:
           git config user.name "vara-libertaria"
           git config user.email "vara-libertaria@users.noreply.github.com"
           git add datos/ || true
-          git add fotos/_recortes/ fotos/_auto/ 2>/dev/null || true
+          git add fotos/_recortes/ fotos/_auto/ clips/_auto/ 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Memoria $(date -u '+%F %H:%M')" && git pull --rebase && git push)
