@@ -33,6 +33,9 @@ ANGULOS = {
              "y mostrá en un bloque 'cita' una frase TEXTUAL que esté en la noticia (copiada tal cual). Después respondela: "
              "si es de un opositor, rebatila con ironía y datos (o con su propia contradicción); si es de Milei o un aliado, "
              "remarcá por qué pega y a quién le duele. Elegí la frase más filosa de las noticias de hoy"),
+    "clip": ("AUDIO REAL: armá el reel alrededor de uno de los CLIPS DE AUDIO REALES DISPONIBLES. Gancho: '¿Escuchaste lo que dijo X?' "
+             "(o 'mirá lo que se dijo en <canal>' si no se sabe quién habla). Después el bloque 'clip' (suena la voz real) y "
+             "a continuación tu respuesta: si es un opositor, rebatilo con ironía y datos verificados; si es afín, remarcá por qué pega"),
     "cuento": ("HUMOR: contá un cuentito corto, absurdo y muy gracioso ('Había una vez…', fábula, parte policial exagerado o chiste político) "
                "sobre un dirigente kirchnerista CONDENADO de HECHOS HISTÓRICOS VERIFICADOS, si podés atado a una noticia de hoy. "
                "La parte seria (la condena, la causa) tiene que ser textual de esa lista; lo inventado tiene que ser OBVIAMENTE exagerado "
@@ -51,7 +54,7 @@ CIERRES = {
     "desafio_dato": "un desafío: 'Si tenés un dato que diga lo contrario, te leo'",
 }
 DUR_PALABRAS = {"corto": (45, 75), "medio": (80, 120), "largo": (150, 200), "extendido": (230, 300)}
-VISUALES = ["titular", "dato", "comparacion", "ironia", "lista", "cita"]
+VISUALES = ["titular", "dato", "comparacion", "ironia", "lista", "cita", "clip"]
 
 SISTEMA = """Sos el guionista de VARA LIBERTARIA, una página argentina de humor político a favor del gobierno de Javier Milei y de las ideas de la libertad.
 Escribís reels verticales en castellano rioplatense (voseo), con ironía filosa contra el kirchnerismo, el peronismo, los sindicalistas y "la casta".
@@ -165,6 +168,13 @@ def verificar(g, noticia, dur_tipo, c):
     if beats[-1].get("visual") != "pregunta":
         prob.append("El último beat tiene que ser 'pregunta'.")
     fuente = " ".join([noticia["titulo"], noticia.get("resumen", "")] + noticia.get("otros_titulos", []))
+    _cc = {}
+    try:
+        from . import clips as _cl
+        _cc = _cl.catalogo()
+        fuente += " " + " ".join(_cc[b["clip"]]["texto"] for b in beats if b.get("visual") == "clip" and b.get("clip") in _cc)
+    except Exception:
+        pass
     hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario()
     nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
@@ -190,11 +200,19 @@ def verificar(g, noticia, dur_tipo, c):
         if re.search(p, t):
             p = p.replace("\\b", "").replace("(me|lo)?", "")
             prob.append("No pidas '%s' (Meta baja el alcance de eso)." % p)
-    palabras = sum(len(str(b.get("voz", "")).split()) for b in beats)
+    palabras = sum(len(str(b.get("voz", "")).split()) for b in beats) + \
+        sum(int(2.4 * _cc.get(b.get("clip"), {}).get("dur", 0)) for b in beats if b.get("visual") == "clip")
     lo, hi = DUR_PALABRAS[dur_tipo]
     if palabras < lo * 0.75 or palabras > hi * 1.15:
         prob.append("La voz tiene %d palabras y para un reel '%s' tienen que ser entre %d y %d." % (palabras, dur_tipo, lo, hi))
+    from . import clips as _clips
+    _disp = _clips.catalogo()
     for b in beats:
+        if b.get("visual") == "clip":
+            if b.get("clip") not in _disp:
+                prob.append("El bloque 'clip' tiene que usar un id de CLIPS DISPONIBLES (este no existe: %s)." % b.get("clip"))
+            b["voz"] = ""
+            continue
         if b.get("visual") == "cita":
             cita = str(b.get("cita", "")).strip().strip('"“”«»')
             if len(cita.split()) < 3 or norm(cita) not in norm(fuente):
@@ -276,6 +294,9 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         marca = " [OPOSITOR]" if any(f in opos for f in n["fuentes"]) else ""
         partes.append("[%d]%s %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
             i, marca, n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+    if elec.get("angulo") == "clip":
+        from . import clips
+        partes += ["", clips.para_el_guion(clips.disponibles())]
     partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + calendario()]
     if c["ia"].get("hechos_historicos"):
         partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (los únicos datos del pasado que podés usar, tal cual):"]
@@ -357,6 +378,14 @@ def plantilla(n, elec):
 
 
 # ---------------------------------------------------------------------------
+def _hay_clips():
+    try:
+        from . import clips
+        return bool(clips.disponibles())
+    except Exception:
+        return False
+
+
 def elegir_estilo(est, c, forzar=None):
     durs = list(c["video"]["duraciones"])
     for k, v in c["video"].get("ventaja_inicial", {}).items():   # ventaja de arranque (una sola vez)
@@ -367,7 +396,7 @@ def elegir_estilo(est, c, forzar=None):
          "gancho": aprender.elegir(est, "gancho_tipo", list(GANCHOS)),
          "cierre": aprender.elegir(est, "cierre", list(CIERRES)),
          "duracion": aprender.elegir(est, "duracion", durs),
-         "angulo": aprender.elegir(est, "angulo", list(ANGULOS))}
+         "angulo": aprender.elegir(est, "angulo", [a for a in ANGULOS if a != "clip" or _hay_clips()])}
     e.update(forzar or {})
     return e
 

@@ -13,7 +13,7 @@ Uso:  python -m vl.producir            → el próximo horario
       python -m vl.producir muestra    → uno real (noticia, IA y voz reales) que NUNCA se publica: para ver cómo sale
       python -m vl.producir prueba     → uno sin internet (noticia y voz de ejemplo), para ver cómo queda
 """
-import os, sys, json, random, subprocess, time, glob, datetime
+import os, re, sys, json, random, subprocess, time, glob, datetime
 from .comun import RAIZ, MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, ahora, iso, desde_iso, duracion, slug, log
 from . import aprender, guion, noticias
 
@@ -112,16 +112,35 @@ def armar_audio(partes, eventos, fin, destino, c):
     return os.path.basename(musica) if musica else None
 
 
+def _parte_clip(b, rid, i, t):
+    """Bloque con audio REAL (clip): se normaliza el volumen y las palabras salen de la transcripción."""
+    from . import clips, voz
+    cl = clips.catalogo()[b["clip"]]
+    mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(RAIZ, cl["archivo"]), "-af", "loudnorm=I=-15:TP=-1.5",
+                    "-ar", "48000", mp3], check=True)
+    d = duracion(mp3)
+    pal = voz.tiempos_palabras(cl["texto"], [], d)
+    return mp3, d, [{"w": w, "a": round(t + x, 3), "b": round(t + y, 3)} for w, x, y in pal]
+
+
 def grabar(g, voz_id, rid, c, sin_voz=False):
-    """Graba cada beat. Devuelve (partes, palabras, tiempos_de_beats, fin)."""
+    """Graba cada beat. Devuelve (partes, palabras, tiempos_de_beats, fin). Los bloques 'clip' usan el audio real."""
     from . import voz
     t = c["video"]["inicio"]
     gap = c["video"]["pausa_entre_frases"]
     partes, palabras, tiempos = [], [], []
+    habla = [b for b in g["beats"] if b.get("visual") != "clip"]
     if voz_id.startswith("gemini:") and not sin_voz:
         try:
-            wav = voz.guion_actuado(g["beats"], voz_id.split(":", 1)[1], os.path.join(SALIDA, rid + "-voz.wav"), c)
-            for i, (b, (a, z)) in enumerate(zip(g["beats"], voz.cortar_en_bloques(wav, g["beats"]))):
+            wav = voz.guion_actuado(habla, voz_id.split(":", 1)[1], os.path.join(SALIDA, rid + "-voz.wav"), c)
+            cortes = iter(voz.cortar_en_bloques(wav, habla))
+            for i, b in enumerate(g["beats"]):
+                if b.get("visual") == "clip":
+                    mp3, d, pw = _parte_clip(b, rid, i, t)
+                    partes.append((mp3, t)); palabras += pw; tiempos.append((t, d)); t += d + gap
+                    continue
+                a, z = next(cortes)
                 mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.3f" % max(0, a - 0.04), "-to", "%.3f" % (z + 0.06), "-i", wav,
                                 "-ar", "48000", mp3], check=True)
@@ -138,6 +157,10 @@ def grabar(g, voz_id, rid, c, sin_voz=False):
             voz_id = c["voz"]["voces"][0]
             partes, palabras, tiempos, t = [], [], [], c["video"]["inicio"]
     for i, b in enumerate(g["beats"]):
+        if b.get("visual") == "clip":
+            mp3, d, pw = _parte_clip(b, rid, i, t)
+            partes.append((mp3, t)); palabras += pw; tiempos.append((t, d)); t += d + gap
+            continue
         mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
         if sin_voz:   # modo prueba sin internet: silencio del largo aproximado de la frase
             d = max(1.2, len(b["voz"].split()) / 2.7)
@@ -168,6 +191,11 @@ def armar_spec(rid, g, noticia, tiempos, palabras, fin, tema, c):
             x["tag"] = b.get("tag") or random.choice(TAGS)
         if x["visual"] == "titular":
             x["medio"] = noticia["fuente"]
+        if x["visual"] == "clip":
+            from . import clips
+            cl = clips.catalogo().get(b.get("clip"), {})
+            x.update(quien=cl.get("quien", ""), canal=cl.get("canal", ""), texto=cl.get("texto", ""),
+                     credito="Audio: %s%s" % (cl.get("canal") or "archivo propio", " (YouTube)" if cl.get("url") else ""))
         beats.append(x)
     # el bloque 0 empieza "antes" del video: para el motor usa t0 = -1 pero mostramos sus animaciones como ya hechas
     otros = len(noticia.get("fuentes", [])) - 1
@@ -235,7 +263,17 @@ def caption(g, noticia, c):
             tags.append(t)
     otros = [f for f in noticia.get("fuentes", []) if f != noticia["fuente"]][:2]
     fuente = noticia["fuente"] + (", " + ", ".join(otros) if otros else "")
-    return "\n".join([g.get("caption", "").strip(), "", "📰 Fuente: " + fuente, "", " ".join(tags[:9])])
+    audios = []
+    try:
+        from . import clips
+        cc = clips.catalogo()
+        for b in g.get("beats", []):
+            if b.get("visual") == "clip" and b.get("clip") in cc:
+                x = cc[b["clip"]]
+                audios.append("🎧 Audio: %s%s" % (x.get("canal") or "archivo", (" · " + x["url"]) if x.get("url") else ""))
+    except Exception:
+        pass
+    return "\n".join([g.get("caption", "").strip(), "", "📰 Fuente: " + fuente] + audios + ["", " ".join(tags[:9])])
 
 
 def noticia_prueba():
@@ -258,6 +296,13 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
         cat = imagenes.preparar()
     except Exception as e:
         log("Imágenes no disponibles:", e); cat = {}
+    try:
+        from . import clips
+        clips.propios(c)
+        if not prueba:
+            clips.buscar_nuevos(c, maximo=1, presupuesto_seg=240)
+    except Exception as e:
+        log("Clips no disponibles:", str(e)[:150])
     elec = guion.elegir_estilo(est, c)
     elec["imagenes"] = "con"   # decisión del dueño: siempre con imágenes de apoyo (propias o de bancos libres)
     # día flojo de noticias: en vez de un reel tibio, humor (cuentito o chiste sobre un condenado K)
@@ -293,6 +338,36 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
             b["img"], b["img_tipo"] = rutas[b["imagen"]], cat[b["imagen"]]["tipo"]
             if cat[b["imagen"]].get("credito"):
                 b["credito"] = cat[b["imagen"]]["credito"]
+    for b in spec["beats"]:
+        if b.get("visual") != "clip":
+            continue
+        nombres = []
+        if b.get("quien"):
+            from .fotos import PERSONAS
+            from .comun import norm as _n
+            for nom, (clave, pats) in PERSONAS.items():
+                if any(re.search(_n(p), _n(b["quien"])) for p in pats) or _n(nom) in _n(b["quien"]):
+                    nombres = imagenes._fotos_de(clave, cat)[:4]
+                    break
+            if not nombres:
+                try:
+                    from . import bancos
+                    n_b = bancos.buscar(b["quien"])
+                    if n_b:
+                        cat = imagenes.catalogo(); nombres = [n_b]
+                except Exception:
+                    pass
+        tmp = {"beats": [{"imagen": x} for x in nombres]}
+        r2 = imagenes.copiar_al_motor(rid, tmp, cat)
+        b["imgs"] = [r2[x] for x in nombres if x in r2]
+    if not prueba and not muestra:
+        try:
+            from . import clips
+            for b in g["beats"]:
+                if b.get("visual") == "clip":
+                    clips.marcar_usado(b.get("clip"))
+        except Exception:
+            pass
     audio = os.path.join(SALIDA, rid + ".m4a")
     musica = armar_audio(partes, eventos_sonido(spec), fin, audio, c)
     video = os.path.join(SALIDA, rid + ".mp4")
