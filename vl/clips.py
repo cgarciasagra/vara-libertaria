@@ -53,34 +53,15 @@ class Bloqueado(RuntimeError):
     pass
 
 
-CLIENTES = [None, "tv,web_safari", "ios,mweb"]
-
-
-def _cookies():
-    """Opcional: secreto YT_COOKIES (cookies de YouTube en formato Netscape, de una cuenta SECUNDARIA)."""
-    txt = os.environ.get("YT_COOKIES", "").strip()
-    if not txt:
-        return []
-    ruta = os.path.join(AUTO, ".cookies.txt")
-    os.makedirs(AUTO, exist_ok=True)
-    open(ruta, "w").write(txt + "\n")
-    return ["--cookies", ruta]
-
-
 def _ytdlp(args, timeout=240):
-    ultimo = ""
-    for cli in CLIENTES:
-        extra = (["--extractor-args", "youtube:player_client=" + cli] if cli else []) + _cookies()
-        r = subprocess.run([sys.executable, "-m", "yt_dlp", "--no-warnings", "--quiet"] + extra + args,
-                           capture_output=True, text=True, timeout=timeout)
-        if r.returncode == 0:
-            return r.stdout
-        ultimo = (r.stderr or r.stdout)[-300:]
-        if not re.search(r"not a bot|cookies|Sign in|429|403", ultimo, re.I):
-            break
-    if re.search(r"not a bot|cookies|Sign in", ultimo, re.I):
-        raise Bloqueado(ultimo)
-    raise RuntimeError(ultimo)
+    r = subprocess.run([sys.executable, "-m", "yt_dlp", "--no-warnings", "--quiet"] + args,
+                       capture_output=True, text=True, timeout=timeout)
+    if r.returncode == 0:
+        return r.stdout
+    err = (r.stderr or r.stdout)[-300:]
+    if re.search(r"not a bot|Sign in|cookies", err, re.I):
+        raise Bloqueado(err)   # YouTube pide verificación: no se intenta esquivar
+    raise RuntimeError(err)
 
 
 def _gemini_json(prompt, c):
@@ -162,7 +143,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     import time
     c = c or cfg()
     C = c.get("clips", {})
-    if not C.get("activo") or not os.environ.get("GEMINI_API_KEY"):
+    if not C.get("activo") or not C.get("youtube_auto") or not os.environ.get("GEMINI_API_KEY"):
         return 0
     est = leer_estado()
     vistos = set(est.get("clips_revisados", []))
@@ -220,8 +201,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 log("Clip nuevo: %s · %s: \"%s\"" % (f["nombre"], ind[cid]["quien"] or "—", texto[:90]))
                 break
             except Bloqueado:
-                log("Clips: YouTube bloquea las descargas desde el servidor (pide 'no soy un robot'). "
-                    "Solución: cargar el secreto YT_COOKIES o subir clips a la carpeta clips/.")
+                log("Clips: YouTube pide verificación 'no soy un robot' a este servidor; no se intenta esquivar. "
+                    "Usá la carpeta clips/ para subir audios.")
                 est["clips_bloqueado"] = iso()
                 guardar_estado(est)
                 return nuevos
