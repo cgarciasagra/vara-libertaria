@@ -70,13 +70,20 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .beat.consello .centro{top:120px}
 .beat.consello.conimg .centro{height:300px}
 .beat.consello .sello{top:-6px;font-size:70px;border-width:9px;padding:2px 24px}
-.cred{position:absolute;left:34px;bottom:4px;font-size:19px;font-weight:600;color:rgba(255,255,255,.72);background:rgba(0,0,0,.35);padding:4px 10px;border-radius:6px;max-width:700px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cred{position:absolute;z-index:6;left:34px;bottom:4px;font-size:19px;font-weight:600;color:rgba(255,255,255,.72);background:rgba(0,0,0,.35);padding:4px 10px;border-radius:6px;max-width:700px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .citabox{position:relative;background:#fbf8f1;color:#111;border-radius:22px;padding:34px 42px 26px;box-shadow:0 22px 44px rgba(0,0,0,.55);width:940px;box-sizing:border-box;transform-origin:50% 60%}
 .citabox .cq{position:absolute;left:14px;top:-70px;font-family:Bitter;font-size:210px;line-height:1;color:var(--ac2)}
 .beat.conimg .citabox .cq{top:-34px;left:-6px;font-size:130px}
 .gran.citat{font-family:Bitter;font-weight:800;font-style:italic;text-transform:none;text-shadow:none;line-height:1.16;letter-spacing:0}
 .gran.citat .w.ac,.gran.citat .w.hit{color:#c62828}
 .citabox .cautor{margin-top:14px;font-weight:900;font-size:34px;text-align:right;color:#555;text-transform:uppercase}
+.clipcab{display:flex;flex-direction:column;align-items:center;gap:12px}
+.onair{font-family:Anton;font-size:58px;letter-spacing:3px;background:var(--ac2);color:#fff;padding:6px 30px;border-radius:14px;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.cquien{font-family:Anton;font-size:84px;line-height:1;text-transform:uppercase;color:var(--ac);text-shadow:0 7px 0 rgba(0,0,0,.45);text-align:center}
+.ccanal{font-weight:900;font-size:34px;text-transform:uppercase;opacity:.9}
+.eq{display:flex;gap:9px;align-items:center;height:130px;margin-top:10px}
+.eq i{display:block;width:15px;height:30px;background:#fff;border-radius:8px;opacity:.9}
+.beat.esclip .stk{height:500px}
 /* subtítulos karaoke */
 #subs{position:absolute;left:60px;right:60px;top:1250px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center}
 #subs .s{display:inline-block;margin:0 .2em;font-weight:900;font-size:74px;line-height:1.08;text-transform:uppercase;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;margin:0 .14em}
@@ -158,6 +165,13 @@ const B = S.beats.map((b,i)=>{
   } else if(v==='ironia'){
     const g=h('div','gran',palabras(b.pantalla||b.voz,true)); c.appendChild(g); o.g=g; aj(g,940,b.img&&b.img_tipo==='recorte'?(b.sello?250:290):(b.sello?560:640),150,56);
     if(b.sello){o.sello=h('div','sello',esc(b.sello)); el.appendChild(o.sello); el.classList.add('consello')}
+  } else if(v==='clip'){
+    const quien=b.quien||('Lo que se dijo en '+(b.canal||''));
+    const cab=h('div','clipcab','<span class="onair">🎧 ESCUCHÁ</span><div class="cquien">'+esc(quien)+'</div>'+(b.quien&&b.canal?'<div class="ccanal">en '+esc(b.canal)+'</div>':''));
+    c.appendChild(cab);o.cab=cab;o.eq=h('div','eq',Array.from({length:22},()=>'<i></i>').join(''));c.appendChild(o.eq);
+    o.cimgs=(b.imgs||[]).map(src=>{const im=document.createElement('img');im.className='stk';im.src=src;im.style.opacity=0;el.appendChild(im);return im});
+    if(o.cimgs.length){el.classList.add('conimg');el.classList.add('esclip')}
+    aj(cab.querySelector('.cquien'),940,o.cimgs.length?180:300,84,44);
   } else if(v==='cita'){
     const ci=b.img&&b.img_tipo==='recorte';const k=h('div','citabox','<div class="cq">“</div>');const g=h('div','gran citat',palabras(b.cita||b.voz,false));
     k.appendChild(g);k.appendChild(h('div','cautor','— '+esc(b.autor||'')));c.appendChild(k);o.g=g;o.k=k;aj(g,900,ci?230:520,96,40);
@@ -243,6 +257,13 @@ function mostrar(o,t){
     o.g.style.transform='scale('+(1+pop(G.dh,.4,.05))+') rotate('+(G.k%2?1:-1)*Math.min(1,G.k)*1.2+'deg)';
     if(o.sello){const ts=b.t0+Math.min(d*.55,1.4),q=prog(t,ts,.16);o.sello.style.opacity=q>0?1:0;
       o.sello.style.transform='rotate(-12deg) scale('+(3-2*ease(q))+')';o.slam=ts}
+  } else if(v==='clip'){
+    const q=back(p(.4));o.cab.style.transform='scale('+(0.7+0.3*q)+')';o.cab.style.opacity=cl(p(.2),0,1);
+    o.cab.querySelector('.onair').style.transform='scale('+(1+0.06*Math.sin(t*8))+') rotate(-2deg)';
+    o.eq.querySelectorAll('i').forEach((bar,i)=>{bar.style.height=(16+(Math.abs(Math.sin(t*9.3+i*1.7))*0.55+Math.abs(Math.sin(t*5.1+i*0.9))*0.45)*104)+'px'});
+    const n=o.cimgs.length,per=2.3,tt=Math.max(0,t-b.t0),k=n?Math.floor(tt/per)%n:0,dt=tt%per;
+    o.cimgs.forEach((im,j)=>{const on=j===k;im.style.opacity=on?1:0;
+      im.style.transform='translateX(calc(-50% + '+((k%2?1:-1)*40)+'px)) translateY('+(on?(1-back(Math.min(1,dt/.35)))*160:0)+'px) rotate('+(k%2?3:-3)+'deg) scale('+(1+0.025*Math.sin(t*7))+')'});
   } else if(v==='cita'){
     const q=back(p(.45));o.k.style.opacity=cl(p(.25),0,1);
     o.k.style.transform='scale('+((0.8+0.2*q)*(1+pop(G.dh,.4,.04)))+') rotate('+(-1.5+(G.k%2?2.5:0)*Math.min(1,G.k))+'deg)';
