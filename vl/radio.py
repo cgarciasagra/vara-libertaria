@@ -73,10 +73,17 @@ def _hoy_a(hm):
 
 
 def empiezan_ahora(c):
-    """Programas que arrancan entre 15 min antes y 45 min después de este momento (GitHub a veces se atrasa)."""
+    """Programas que le tocan a esta corrida. GitHub a veces arranca los horarios con más de una hora de atraso:
+    si el programa ya empezó, igual se graba desde ahora hasta que termine (antes se perdía el día entero)."""
     t = hora_ar()
-    return [r for r in radios(c) if t.weekday() in r.get("dias", range(7))
-            and -15 * 60 <= (t - _hoy_a(r["desde"])).total_seconds() <= 45 * 60]
+    hoy = [r for r in radios(c) if t.weekday() in r.get("dias", range(7))]
+    cron = (os.environ.get("VL_CRON") or "").split()
+    if len(cron) >= 2 and cron[0].isdigit() and cron[1].isdigit():
+        # hora del horario programado (viene en UTC; Argentina es UTC-3): le tocan los programas que empiezan en la hora siguiente
+        prog = t.replace(hour=(int(cron[1]) - 3) % 24, minute=int(cron[0]), second=0, microsecond=0)
+        return [r for r in hoy if 0 <= (_hoy_a(r["desde"]) - prog).total_seconds() <= 70 * 60
+                and (_hoy_a(r["hasta"]) - t).total_seconds() > 10 * 60]
+    return [r for r in hoy if -15 * 60 <= (t - _hoy_a(r["desde"])).total_seconds() <= 45 * 60]
 
 
 def _directorio(nombre):
