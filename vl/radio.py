@@ -131,7 +131,11 @@ def _transcribir_largo(ruta):
         if _modelo is None:
             from faster_whisper import WhisperModel
             _modelo = WhisperModel(os.environ.get("VL_WHISPER", "base"), device="cpu", compute_type="int8")
-        segs, _ = _modelo.transcribe(ruta, language="es", vad_filter=True, beam_size=1)
+        # el audio se decodifica con ffmpeg (la lectura interna de faster-whisper choca con versiones nuevas de PyAV)
+        import numpy as np
+        crudo = subprocess.run(["ffmpeg", "-v", "error", "-i", ruta, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                               capture_output=True, check=True, stdin=subprocess.DEVNULL).stdout
+        segs, _ = _modelo.transcribe(np.frombuffer(crudo, dtype=np.float32), language="es", vad_filter=True, beam_size=1)
         return [(s.start, s.end, s.text.strip()) for s in segs if s.text.strip()]
 
 
