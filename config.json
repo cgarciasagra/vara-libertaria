@@ -274,6 +274,16 @@
     "_ventaja": "arranca dándole ventaja a los videos de más de 1 minuto (Facebook les puede poner anuncios en el medio). Si después rinden peor, el aprendizaje igual los baja.",
     "_duraciones": "segundos aproximados de cada tipo. 'largo' (más de 1 minuto) es el que suma para la monetización de TikTok y de YouTube."
   },
+  "largo": {
+    "activo": true,
+    "dias": [0, 1, 2, 3, 4],
+    "hora_publicacion": "20:30",
+    "palabras": [1450, 1950],
+    "historias": 5,
+    "facebook": true,
+    "youtube": false,
+    "_explicacion": "Episodio horizontal de 8 a 12 minutos (lunes a viernes), por ahora solo en Facebook (YouTube se suma cuando se conecte el canal). Se arma a las 7:30 con el cupo de la IA recién renovado y queda programado para salir a hora_publicacion (hora Argentina). dias: 0 = lunes … 6 = domingo."
+  },
   "meta": {
     "version": "v27.0",
     "app_id": "1152450827385363",
