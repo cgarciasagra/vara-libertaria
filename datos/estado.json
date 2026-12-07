@@ -1521,6 +1521,16 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "cita": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "antes_ahora": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "imagenes": {
@@ -1551,7 +1561,13 @@
  "frecuencia": {
   "por_dia": 3
  },
- "avisos": [],
+ "avisos": [
+  {
+   "fecha": "2026-12-07T11:18:53-03:00",
+   "tipo": "sin_ia",
+   "detalle": "gemini-3.7-flash: saturado (503), reintento | gemini-3.7-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent | gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti"
+  }
+ ],
  "usadas": [
   "b1ef1bb891",
   "e0144658e4",
