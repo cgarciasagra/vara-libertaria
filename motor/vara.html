@@ -71,6 +71,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .beat.consello.conimg .centro{height:300px}
 .beat.consello .sello{top:-6px;font-size:70px;border-width:9px;padding:2px 24px}
 .cred{position:absolute;left:34px;bottom:4px;font-size:19px;font-weight:600;color:rgba(255,255,255,.72);background:rgba(0,0,0,.35);padding:4px 10px;border-radius:6px;max-width:700px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.citabox{position:relative;background:#fbf8f1;color:#111;border-radius:22px;padding:34px 42px 26px;box-shadow:0 22px 44px rgba(0,0,0,.55);width:940px;box-sizing:border-box;transform-origin:50% 60%}
+.citabox .cq{position:absolute;left:14px;top:-70px;font-family:Bitter;font-size:210px;line-height:1;color:var(--ac2)}
+.beat.conimg .citabox .cq{top:-34px;left:-6px;font-size:130px}
+.gran.citat{font-family:Bitter;font-weight:800;font-style:italic;text-transform:none;text-shadow:none;line-height:1.16;letter-spacing:0}
+.gran.citat .w.ac,.gran.citat .w.hit{color:#c62828}
+.citabox .cautor{margin-top:14px;font-weight:900;font-size:34px;text-align:right;color:#555;text-transform:uppercase}
 /* subtítulos karaoke */
 #subs{position:absolute;left:60px;right:60px;top:1250px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center}
 #subs .s{display:inline-block;margin:0 .2em;font-weight:900;font-size:74px;line-height:1.08;text-transform:uppercase;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;margin:0 .14em}
@@ -152,6 +158,9 @@ const B = S.beats.map((b,i)=>{
   } else if(v==='ironia'){
     const g=h('div','gran',palabras(b.pantalla||b.voz,true)); c.appendChild(g); o.g=g; aj(g,940,b.img&&b.img_tipo==='recorte'?(b.sello?250:290):(b.sello?560:640),150,56);
     if(b.sello){o.sello=h('div','sello',esc(b.sello)); el.appendChild(o.sello); el.classList.add('consello')}
+  } else if(v==='cita'){
+    const ci=b.img&&b.img_tipo==='recorte';const k=h('div','citabox','<div class="cq">“</div>');const g=h('div','gran citat',palabras(b.cita||b.voz,false));
+    k.appendChild(g);k.appendChild(h('div','cautor','— '+esc(b.autor||'')));c.appendChild(k);o.g=g;o.k=k;aj(g,900,ci?230:520,96,40);
   } else if(v==='lista'){
     o.filas=(b.items||[]).slice(0,4).map(it=>{const f=h('div','fila','<div class="ok">✓</div><div>'+esc(it)+'</div>');c.appendChild(f);return f});
     const ci=b.img&&b.img_tipo==='recorte';if(ci){c.classList.add('lista-c');el.classList.add('eslista')}
@@ -234,6 +243,10 @@ function mostrar(o,t){
     o.g.style.transform='scale('+(1+pop(G.dh,.4,.05))+') rotate('+(G.k%2?1:-1)*Math.min(1,G.k)*1.2+'deg)';
     if(o.sello){const ts=b.t0+Math.min(d*.55,1.4),q=prog(t,ts,.16);o.sello.style.opacity=q>0?1:0;
       o.sello.style.transform='rotate(-12deg) scale('+(3-2*ease(q))+')';o.slam=ts}
+  } else if(v==='cita'){
+    const q=back(p(.45));o.k.style.opacity=cl(p(.25),0,1);
+    o.k.style.transform='scale('+((0.8+0.2*q)*(1+pop(G.dh,.4,.04)))+') rotate('+(-1.5+(G.k%2?2.5:0)*Math.min(1,G.k))+'deg)';
+    palabrasVivas(o,t);
   } else if(v==='lista'){
     const n=o.filas.length,paso=Math.min(2.2,d*.85/n);let ult=0;
     o.filas.forEach((f,i)=>{const ti=b.t0+i*paso,q=back(prog(t,ti,.35));if(t>=ti)ult=i;f.style.opacity=cl(q,0,1);f.style.transform='translateX('+(1-q)*-600+'px) scale('+(1+pop(t-ti,.4,.06))+')'});
