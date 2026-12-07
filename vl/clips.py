@@ -49,12 +49,38 @@ def marcar_usado(cid):
         _guardar(ind)
 
 
+class Bloqueado(RuntimeError):
+    pass
+
+
+CLIENTES = [None, "tv,web_safari", "ios,mweb"]
+
+
+def _cookies():
+    """Opcional: secreto YT_COOKIES (cookies de YouTube en formato Netscape, de una cuenta SECUNDARIA)."""
+    txt = os.environ.get("YT_COOKIES", "").strip()
+    if not txt:
+        return []
+    ruta = os.path.join(AUTO, ".cookies.txt")
+    os.makedirs(AUTO, exist_ok=True)
+    open(ruta, "w").write(txt + "\n")
+    return ["--cookies", ruta]
+
+
 def _ytdlp(args, timeout=240):
-    r = subprocess.run([sys.executable, "-m", "yt_dlp", "--no-warnings", "--quiet"] + args,
-                       capture_output=True, text=True, timeout=timeout)
-    if r.returncode != 0:
-        raise RuntimeError((r.stderr or r.stdout)[-300:])
-    return r.stdout
+    ultimo = ""
+    for cli in CLIENTES:
+        extra = (["--extractor-args", "youtube:player_client=" + cli] if cli else []) + _cookies()
+        r = subprocess.run([sys.executable, "-m", "yt_dlp", "--no-warnings", "--quiet"] + extra + args,
+                           capture_output=True, text=True, timeout=timeout)
+        if r.returncode == 0:
+            return r.stdout
+        ultimo = (r.stderr or r.stdout)[-300:]
+        if not re.search(r"not a bot|cookies|Sign in|429|403", ultimo, re.I):
+            break
+    if re.search(r"not a bot|cookies|Sign in", ultimo, re.I):
+        raise Bloqueado(ultimo)
+    raise RuntimeError(ultimo)
 
 
 def _gemini_json(prompt, c):
@@ -139,7 +165,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     if not C.get("activo") or not os.environ.get("GEMINI_API_KEY"):
         return 0
     est = leer_estado()
-    vistos = set(est.get("clips_vistos", []))
+    vistos = set(est.get("clips_revisados", []))
     ind, nuevos, t0 = catalogo(), 0, time.time()
     fuentes = list(C.get("fuentes", []))
     import random
@@ -155,10 +181,10 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
             vid = e.get("id")
             if not vid or vid in vistos:
                 continue
-            vistos.add(vid)
             url = "https://www.youtube.com/watch?v=" + vid
             try:
                 meta = json.loads(_ytdlp(["-J", "--skip-download", url], 90))
+                vistos.add(vid)
                 fecha = meta.get("timestamp") or 0
                 if fecha and (time.time() - fecha) > C.get("horas", 48) * 3600:
                     continue
@@ -193,9 +219,16 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 nuevos += 1
                 log("Clip nuevo: %s · %s: \"%s\"" % (f["nombre"], ind[cid]["quien"] or "—", texto[:90]))
                 break
+            except Bloqueado:
+                log("Clips: YouTube bloquea las descargas desde el servidor (pide 'no soy un robot'). "
+                    "Solución: cargar el secreto YT_COOKIES o subir clips a la carpeta clips/.")
+                est["clips_bloqueado"] = iso()
+                guardar_estado(est)
+                return nuevos
             except Exception as ex:
+                vistos.add(vid)
                 log("Clips: %s falló (%s)" % (vid, str(ex)[:150]))
-    est["clips_vistos"] = list(vistos)[-500:]
+    est["clips_revisados"] = list(vistos)[-500:]
     guardar_estado(est)
     return nuevos
 
