@@ -107,6 +107,13 @@ def escribir(est, cands, tipo, c):
         tm = termometro.para_el_guion()
         if tm:
             partes += ["", tm]
+        try:
+            from . import estudio
+            es = estudio.para_el_guion(c=c)
+            if es:
+                partes += ["", es]
+        except Exception:
+            pass
         partes += ["", FORMATO_P % tipo]
         if prob:
             partes += ["", "TU PLACA ANTERIOR FUE RECHAZADA. Corregí esto:"] + ["- " + x for x in prob] + [json.dumps(previo, ensure_ascii=False)[:2000]]
