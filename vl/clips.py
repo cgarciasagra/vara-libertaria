@@ -244,14 +244,23 @@ def propios(c=None):
     return n
 
 
+def partes(cl):
+    """En cuántas partes se corta un clip para el formato 'pausa y rebate' (una pausa cada ~14 s)."""
+    d = float(cl.get("dur", 0) or 0)
+    return 1 if d < 14 else min(4, int(-(-d // 14)))
+
+
 def para_el_guion(disp):
     if not disp:
         return ""
     lin = ["CLIPS DE AUDIO REALES DISPONIBLES (para el ángulo 'clip'; se escucha la voz real):"]
     for k, v in disp.items():
-        lin.append('- %s · %s%s (%.0f s): "%s"' % (k, (v["quien"] + " en ") if v.get("quien") else "lo que se dijo en ",
-                                                   v.get("canal") or "un audio", v.get("dur", 0), v["texto"][:400]))
-    lin.append("Para usarlo: un bloque {\"visual\": \"clip\", \"clip\": \"<id>\", \"voz\": \"\"} (suena el audio real). Antes, un bloque que lo "
+        lin.append('- %s · %s%s (%.0f s, %d parte%s): "%s"' % (k, (v["quien"] + " en ") if v.get("quien") else "lo que se dijo en ",
+                                                   v.get("canal") or "un audio", v.get("dur", 0), partes(v),
+                                                   "s" if partes(v) > 1 else "", v["texto"][:900]))
+    lin.append("Si el clip tiene 1 parte: un bloque {\"visual\": \"clip\", \"clip\": \"<id>\", \"voz\": \"\"}. Si tiene 2 o más partes, "
+               "usalas TODAS en orden ({\"visual\": \"clip\", \"clip\": \"<id>\", \"parte\": 1}, después \"parte\": 2, etc.) y entre cada una "
+               "un bloque tuyo corto que frena y rebate (sello 'ALTO AHÍ', 'PAUSA', 'ESPERÁ'): el audio no se recorta, se intercala. Antes, un bloque que lo "
                "presente ('¿Escuchaste lo que dijo X en Y? Escuchá.'); después, la respuesta irónica con datos. Si 'quien' está vacío, "
                "NO le atribuyas la frase a una persona: decí 'mirá lo que se dijo en <canal>'.")
     return "\n".join(lin)

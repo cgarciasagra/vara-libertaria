@@ -36,14 +36,16 @@ ANGULOS = {
     "clip": ("AUDIO REAL: armá el reel alrededor de uno de los CLIPS DE AUDIO REALES DISPONIBLES. Gancho: '¿Escuchaste lo que dijo X?' "
              "(o 'mirá lo que se dijo en <canal>' si no se sabe quién habla). Después el bloque 'clip' (suena la voz real) y "
              "a continuación tu respuesta: si es un opositor, rebatilo con ironía y datos verificados; si es afín, remarcá por qué pega. "
-             "FORMATO PREFERIDO si el clip dura 12 s o más: 'PAUSA Y REBATE' → gancho · clip parte 1 ({\"visual\": \"clip\", \"clip\": id, \"parte\": 1}) · "
-             "un bloque corto que lo frena (sello 'ALTO AHÍ' o 'PAUSA') con un dato o chicana · clip parte 2 (\"parte\": 2) · remate · pregunta. "
-             "El sistema corta el audio en la pausa natural del medio. El audio ajeno nunca puede ser más de un tercio del reel: "
-             "lo que manda es tu respuesta"),
+             "Si el clip tiene 2 o más partes: 'PAUSA Y REBATE' → gancho · clip parte 1 · bloque corto que lo frena (sello 'ALTO AHÍ' o 'PAUSA') "
+             "con un dato o chicana · clip parte 2 · otro freno · … · remate · pregunta. "
+             "El sistema corta el audio en sus pausas naturales: no se pierde nada de lo que se dijo. El audio ajeno nunca "
+             "puede durar más que tu respuesta: lo que manda es lo nuestro"),
     "antes_ahora": ("ANTES Y AHORA: tomá una noticia de hoy donde la oposición o un medio K se queje de la economía (o donde se hable de "
                     "dólar, inflación o riesgo país) y contestala con la comparación diciembre 2023 vs hoy de DATOS OFICIALES DEL DÍA, "
                     "usando bloques 'comparacion' (izq = 'Dic 2023 · con los K', der = 'Hoy') o 'dato'. Los números van EXACTOS como "
-                    "figuran en esa lista, con su fuente. Si un dato del día no te favorece, no lo uses ni lo distorsiones: elegí otro"),
+                    "figuran en esa lista, con su fuente. Con el DÓLAR no compares solo el precio de hoy: mostrá la TENDENCIA por gobierno "
+                    "(cuánto subió con Alberto Fernández de punta a punta y por mes, contra cuánto con Milei) y la brecha con el cepo vs hoy. "
+                    "Si un dato del día no te favorece, no lo uses ni lo distorsiones: elegí otro"),
     "cuento": ("HUMOR: contá un cuentito corto, absurdo y muy gracioso ('Había una vez…', fábula, parte policial exagerado o chiste político) "
                "sobre un dirigente kirchnerista CONDENADO de HECHOS HISTÓRICOS VERIFICADOS, si podés atado a una noticia de hoy. "
                "La parte seria (la condena, la causa) tiene que ser textual de esa lista; lo inventado tiene que ser OBVIAMENTE exagerado "
@@ -217,15 +219,21 @@ def verificar(g, noticia, dur_tipo, c):
         if re.search(p, t):
             p = p.replace("\\b", "").replace("(me|lo)?", "")
             prob.append("No pidas '%s' (Meta baja el alcance de eso)." % p)
-    _pal_clip = sum(int(2.4 * _cc.get(b.get("clip"), {}).get("dur", 0) * (0.5 if b.get("parte") in (1, 2) else 1))
-                    for b in beats if b.get("visual") == "clip")
-    palabras = sum(len(str(b.get("voz", "")).split()) for b in beats) + _pal_clip
-    if _pal_clip and _pal_clip > 0.4 * palabras:
-        prob.append("El audio ajeno ocupa demasiado del reel (más de un tercio): agregá más respuesta propia o usá solo una parte del clip.")
-    _partes = [(b.get("clip"), b.get("parte")) for b in beats if b.get("visual") == "clip"]
-    if len(_partes) != len(set(_partes)):
-        prob.append("Un mismo clip solo puede aparecer una vez, o en 'parte' 1 y 'parte' 2.")
+    _usados = {b.get("clip") for b in beats if b.get("visual") == "clip" and b.get("clip") in _cc}
+    _pal_clip = sum(int(2.4 * _cc[k].get("dur", 0)) for k in _usados)
+    palabras = sum(len(str(b.get("voz", "")).split()) for b in beats)       # solo nuestra voz
+    if _pal_clip and _pal_clip > palabras:
+        prob.append("El audio ajeno no puede durar más que nuestra respuesta: agregá más respuesta propia entre las partes.")
+    for k in _usados:
+        n = _cl.partes(_cc[k])
+        hay = [b.get("parte") for b in beats if b.get("visual") == "clip" and b.get("clip") == k]
+        if n > 1 and hay != list(range(1, n + 1)):
+            prob.append("El clip %s tiene %d partes: usalas todas en orden ('parte': 1 … %d), cada una en su bloque, con una respuesta tuya entre medio." % (k, n, n))
+        if n == 1 and len(hay) != 1:
+            prob.append("El clip %s va en un solo bloque, sin 'parte'." % k)
     lo, hi = DUR_PALABRAS[dur_tipo]
+    if _usados:   # con audio real el reel se estira lo que haga falta: no se corta lo bueno
+        hi = max(hi, int(_pal_clip * 1.3))
     if palabras < lo * 0.75 or palabras > hi * 1.15:
         prob.append("La voz tiene %d palabras y para un reel '%s' tienen que ser entre %d y %d." % (palabras, dur_tipo, lo, hi))
     from . import clips as _clips

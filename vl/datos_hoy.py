@@ -39,6 +39,30 @@ def _cerca(serie, fecha):
     return previos[-1] if previos else None
 
 
+def _por_gobierno(serie, nombre):
+    """El dólar al empezar y al terminar el gobierno de Alberto Fernández, y en el de Milei hasta hoy,
+    con la suba total y el ritmo promedio por mes: así se ve la tendencia, no solo el precio de hoy."""
+    a0, a1, hoy = _cerca(serie, "2019-12-10"), _cerca(serie, "2023-12-09"), serie[-1] if serie else None
+    if not (a0 and a1 and hoy):
+        return []
+
+    def meses(x, y):
+        dx, dy = datetime.date.fromisoformat(x["fecha"][:10]), datetime.date.fromisoformat(y["fecha"][:10])
+        return max(1, (dy.year - dx.year) * 12 + dy.month - dx.month)
+
+    def tramo(x, y):
+        tot = (y["venta"] / x["venta"] - 1) * 100
+        mens = ((y["venta"] / x["venta"]) ** (1 / meses(x, y)) - 1) * 100
+        return tot, mens
+
+    t1, m1 = tramo(a0, a1)
+    t2, m2 = tramo(a1, hoy)
+    return ["%s con Alberto Fernández: $%s al asumir (10/12/2019) y $%s al irse (9/12/2023): subió %s%% en %d meses, "
+            "un promedio de %s%% por mes" % (nombre.capitalize(), _fmt(a0["venta"]), _fmt(a1["venta"]), _fmt(t1), meses(a0, a1), _fmt(m1, 1)),
+            "%s con Milei: de $%s (9/12/2023) a $%s hoy: subió %s%% en %d meses, un promedio de %s%% por mes"
+            % (nombre.capitalize(), _fmt(a1["venta"]), _fmt(hoy["venta"]), _fmt(t2), meses(a1, hoy), _fmt(m2, 1))]
+
+
 def juntar():
     out = []
     try:
@@ -46,13 +70,21 @@ def juntar():
             if d.get("casa") in ("oficial", "blue", "bolsa") and d.get("venta"):
                 nombre = {"oficial": "dólar oficial", "blue": "dólar blue", "bolsa": "dólar MEP"}[d["casa"]]
                 out.append("%s hoy: $%s para la venta" % (nombre.capitalize(), _fmt(d["venta"])))
-        try:
-            b = _get("https://api.argentinadatos.com/v1/cotizaciones/dolares/blue")
-            p = _cerca(b, "2023-12-09")
-            if p:
-                out.append("Dólar blue el 9 de diciembre de 2023, antes de que asumiera Milei: $%s" % _fmt(p["venta"]))
-        except Exception:
-            pass
+        series = {}
+        for casa, nombre in (("blue", "dólar blue"), ("oficial", "dólar oficial")):
+            try:
+                series[casa] = _get("https://api.argentinadatos.com/v1/cotizaciones/dolares/" + casa)
+                out += _por_gobierno(series[casa], nombre)
+            except Exception:
+                pass
+        if len(series) == 2:   # la brecha: cuánto más caro el blue que el oficial (el cepo)
+            def brecha(f):
+                b, o = (_cerca(series["blue"], f), _cerca(series["oficial"], f)) if f else (series["blue"][-1], series["oficial"][-1])
+                return (b["venta"] / o["venta"] - 1) * 100 if b and o else None
+            b23, bhoy = brecha("2023-12-09"), brecha(None)
+            if b23 is not None and bhoy is not None:
+                out.append("Brecha entre el dólar blue y el oficial: %s%% el 9/12/2023 (con cepo, al irse Alberto Fernández) y %s%% hoy"
+                           % (_fmt(b23), _fmt(bhoy, 1)))
     except Exception as e:
         log("Datos: dólar no disponible (%s)" % str(e)[:80])
     try:

@@ -5,7 +5,7 @@ Es "grabar la pantalla", pero con la radio. Cuando empieza cada programa, el sis
 de punta a punta, en tramos de 30 minutos:
   1. graba el tramo de la transmisión pública en vivo (la misma que escucha cualquiera en la web),
   2. mientras graba el siguiente, pasa el anterior a texto con marcas de tiempo (en el servidor, sin gastar IA),
-  3. la IA lee el tramo y, si hay algo bueno de verdad (nota 7 o más sobre 10), elige 7 a 25 segundos,
+  3. la IA lee el tramo y, si hay algo bueno de verdad (nota 7 o más sobre 10), elige el fragmento entero (de 7 a 60 segundos, sin cortar la idea),
   4. lo recorta, lo transcribe bien para los subtítulos y lo deja en el catálogo al instante,
      así el reel siguiente ya lo puede usar ("¿Escuchaste lo que se dijo en…?" + respuesta irónica).
 Si un tramo es tanda, música o charla sin interés, se descarta y no se publica nada flojo.
@@ -99,7 +99,7 @@ def _grabar_url(url, seg, destino):
     try:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", "Mozilla/5.0", "-rw_timeout", "20000000",
                         "-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_delay_max", "10",
-                        "-i", url, "-t", str(seg), "-vn", "-ac", "1", "-ar", "16000", "-b:a", "32k", destino],
+                        "-i", url, "-t", str(seg), "-vn", "-ac", "1", "-ar", "44100", "-b:a", "96k", destino],
                        timeout=seg + 120, capture_output=True)
     except Exception:
         pass
@@ -144,8 +144,9 @@ Esto es media hora de %s, %s, al aire en vivo el %s. Línea editorial de la radi
 Abajo, la transcripción automática con el segundo de inicio de cada línea (puede tener errores de reconocimiento).
 Buscá EL mejor fragmento para un reel "¿Escuchaste lo que se dijo en…?": una frase política fuerte, polémica,
 graciosa o reveladora (un dato, una contradicción, una chicana, un anuncio, una confesión) sobre Milei, el gobierno,
-el kirchnerismo, la oposición, la economía o la CGT. Que se entienda sola, sin contexto previo, de 7 a 25 segundos,
-que empiece y termine en frase completa. Nada de tandas, publicidad, deportes, tránsito, clima ni música.
+el kirchnerismo, la oposición, la economía o la CGT. Que se entienda sola, sin contexto previo. NO CORTES LO BUENO:
+tomá la idea completa, de 7 a 60 segundos (lo que haga falta; si es largo, el reel lo intercala con nuestras respuestas),
+que empiece y termine en frase completa, sin relleno antes ni después. Nada de tandas, publicidad, deportes, tránsito, clima ni música.
 Si la radio es opositora, priorizá algo que se pueda rebatir con datos o ironía; si es afín, algo que pegue fuerte.
 Poné una nota del 1 al 10 de qué tan bueno es para el reel (7 o más = vale la pena; sé exigente).
 Si no hay nada que llegue a 7, devolvé {"nada": true}.
@@ -172,7 +173,7 @@ def procesar_tramo(r, ruta, n_tramo, c):
         fin_frase = [f for s, f, _ in segs if s <= b <= f + 0.5]
         if fin_frase:
             b = max(b, fin_frase[0])
-        if not (5 <= b - a <= 32):
+        if not (5 <= b - a <= 65):
             log("Radio %s tramo %d: fragmento de largo raro (%.0f s), descartado" % (r["radio"], n_tramo, b - a)); return None
         cid = "clip-%s-%s" % (r["id"], hora_ar().strftime("%Y%m%d-%H%M"))
         mp3 = os.path.join(clips.AUTO, cid + ".mp3")

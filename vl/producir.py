@@ -112,36 +112,48 @@ def armar_audio(partes, eventos, fin, destino, c):
     return os.path.basename(musica) if musica else None
 
 
-def _corte_clip(ruta):
-    """Pausa natural más cercana a la mitad del clip (para el formato 'pausa y rebate')."""
+def _cortes_clip(ruta, n, pal):
+    """n-1 puntos de corte en las pausas naturales, cerca de 1/n, 2/n… del clip (formato 'pausa y rebate')."""
     d = duracion(ruta)
+    if n <= 1:
+        return []
+    pausas = []
     for umbral, minimo in (("-35dB", 0.18), ("-30dB", 0.12), ("-26dB", 0.08)):
         r = subprocess.run(["ffmpeg", "-hide_banner", "-i", ruta, "-af", "silencedetect=n=%s:d=%s" % (umbral, minimo), "-f", "null", "-"],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=120)
         ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
         fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-        medios = [(a + z) / 2 for a, z in zip(ini, fin) if 0.3 * d <= (a + z) / 2 <= 0.7 * d]
-        if medios:
-            return min(medios, key=lambda x: abs(x - d / 2))
-    return None
+        pausas = [(a + z) / 2 for a, z in zip(ini, fin) if 1.5 < (a + z) / 2 < d - 1.5]
+        if len(pausas) >= n - 1:
+            break
+    finales = [y for _, _, y in pal]
+    cortes, prev = [], 0.0
+    for k in range(1, n):
+        meta, tol = k * d / n, 0.3 * d / n
+        cand = [x for x in pausas if abs(x - meta) <= tol and x > prev + 2]
+        x = min(cand, key=lambda x: abs(x - meta)) if cand else \
+            min((y for y in finales if y > prev + 2), key=lambda y: abs(y - meta), default=meta)   # entre dos palabras
+        cortes.append(x)
+        prev = x
+    return cortes
 
 
 def _parte_clip(b, rid, i, t):
     """Bloque con audio REAL (clip): se normaliza el volumen y las palabras salen de la transcripción.
-    Con 'parte' 1 o 2 se usa solo la primera o la segunda mitad, cortando en la pausa natural del medio."""
+    Con 'parte' k se usa solo ese pedazo; los cortes caen en las pausas naturales, así no se pierde nada."""
     from . import clips, voz
     cl = clips.catalogo()[b["clip"]]
     orig = os.path.join(RAIZ, cl["archivo"])
     dt = duracion(orig)
     pal = voz.tiempos_palabras(cl["texto"], [], dt)
     a, z = 0.0, dt
-    if b.get("parte") in (1, 2):
-        corte = _corte_clip(orig)
-        if corte is None:   # sin pausa clara: se corta entre dos palabras cerca de la mitad
-            corte = min((y for _, _, y in pal), key=lambda y: abs(y - dt / 2), default=dt / 2)
-        a, z = (0.0, corte) if b["parte"] == 1 else (corte, dt)
+    n = clips.partes(cl)
+    if b.get("parte") and n > 1:
+        lim = [0.0] + _cortes_clip(orig, n, pal) + [dt]
+        k = max(1, min(n, int(b["parte"])))
+        a, z = lim[k - 1], lim[k]
     mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
-    rango = (["-ss", "%.3f" % a] if a > 0 else []) + (["-to", "%.3f" % z] if z < dt - 0.05 else [])   # -to pasado el final cuelga ffmpeg
+    rango = (["-ss", "%.3f" % a] if a > 0 else []) + (["-to", "%.3f" % z] if z < dt - 0.05 else [])
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", orig] + rango + [   # recorte después de -i: con loudnorm, antes cuelga
                     "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000", mp3], check=True, stdin=subprocess.DEVNULL, timeout=120)
     d = duracion(mp3)
