@@ -259,7 +259,7 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
     except Exception as e:
         log("Imágenes no disponibles:", e); cat = {}
     elec = guion.elegir_estilo(est, c)
-    elec["imagenes"] = aprender.elegir(est, "imagenes", ["con", "sin"]) if cat else "sin"
+    elec["imagenes"] = "con"   # decisión del dueño: siempre con imágenes de apoyo (propias o de bancos libres)
     # día flojo de noticias: en vez de un reel tibio, humor (cuentito o chiste sobre un condenado K)
     if not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35):
         elec["angulo"] = "cuento"

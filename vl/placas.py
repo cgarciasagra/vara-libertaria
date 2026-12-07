@@ -122,8 +122,6 @@ def elegir_foto(est, n, p=None):
     Si no hay foto que corresponda, va sin foto: nunca una cara al azar."""
     from . import imagenes
     cat = imagenes.catalogo()
-    if aprender.elegir(est, "placa_fondo", ["diseno", "foto"]) != "foto":
-        return None, None
     p = p or {}
     textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("contexto", "titulo", "titular", "frase", "pregunta", "opcion_a", "opcion_b")])
     g = {"gancho_pantalla": "", "beats": [{"visual": "gancho", "voz": textos}]}

@@ -158,8 +158,9 @@ def verificar(g, noticia, dur_tipo, c):
     for p in c["ia"]["palabras_prohibidas"]:
         if re.search(r"\b%s(s|es)?\b" % re.escape(norm(p)), t):
             prob.append("Palabra prohibida: '%s'." % p)
-    for p in ("comenta", "comentame", "dale like", "compartilo", "comparti ", "etiqueta a", "segui la pagina", "seguinos"):
-        if p in t:
+    for p in (r"\bcomenta(me|lo)?\b", r"\bdale like\b", r"\bcompartilo\b", r"\bcomparti\b", r"\betiqueta a\b", r"\bsegui la pagina\b", r"\bseguinos\b"):
+        if re.search(p, t):
+            p = p.replace("\\b", "").replace("(me|lo)?", "")
             prob.append("No pidas '%s' (Meta baja el alcance de eso)." % p)
     palabras = sum(len(str(b.get("voz", "")).split()) for b in beats)
     lo, hi = DUR_PALABRAS[dur_tipo]
