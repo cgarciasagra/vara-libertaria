@@ -1566,6 +1566,11 @@
    "fecha": "2026-12-07T11:18:53-03:00",
    "tipo": "sin_ia",
    "detalle": "gemini-3.7-flash: saturado (503), reintento | gemini-3.7-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent | gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti"
+  },
+  {
+   "fecha": "2026-12-07T12:34:21-03:00",
+   "tipo": "sin_ia",
+   "detalle": "el verificador rechazó los 3 guiones de la IA"
   }
  ],
  "usadas": [
