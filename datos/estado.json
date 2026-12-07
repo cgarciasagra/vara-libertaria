@@ -1726,6 +1726,12 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "clip": {
+    "ok": 2.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
    }
   },
   "imagenes": {
@@ -1764,6 +1770,11 @@
   },
   {
    "fecha": "2026-12-07T12:34:21-03:00",
+   "tipo": "sin_ia",
+   "detalle": "el verificador rechazó los 3 guiones de la IA"
+  },
+  {
+   "fecha": "2026-12-07T20:57:32-03:00",
    "tipo": "sin_ia",
    "detalle": "el verificador rechazó los 3 guiones de la IA"
   }
