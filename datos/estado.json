@@ -779,6 +779,169 @@
    ],
    "prueba": false,
    "issue": 10
+  },
+  "20261206-212534-marcharon-por-la-paz-y-encontr": {
+   "id": "20261206-212534-marcharon-por-la-paz-y-encontr",
+   "estado": "muestra",
+   "creado": "2026-12-06T21:33:36-03:00",
+   "programado": "2026-12-06T21:28:00-03:00",
+   "hora": "21:23",
+   "noticia": {
+    "id": "4e67049f94",
+    "titulo": "Marcharon por la paz y encontraron palos",
+    "fuente": "Página 12",
+    "fuentes": [
+     "Página 12",
+     "Página|12"
+    ],
+    "link": "https://www.pagina12.com.ar/2026/12/06/marcharon-por-la-paz-y-encontraron-palos/",
+    "tema": "gremios"
+   },
+   "guion": {
+    "elegida": 8,
+    "gancho_pantalla": "DENUNCIAN REPRESIÓN EN ROSARIO",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Los dirigentes del kirchnerismo salieron a denunciar represión policial en Rosario durante el acto del presidente Javier Milei.",
+      "imagen": "cristina-kirchner-enojada-disertando"
+     },
+     {
+      "visual": "titular",
+      "voz": "Los diarios opositores publicaron que los manifestantes marchaban en paz y que las fuerzas de seguridad los recibieron con violencia.",
+      "titular": "Gremios opositores denuncian represión en la marcha contra Milei en Rosario",
+      "imagen": "marcha-piquete-gomas-quemadas"
+     },
+     {
+      "visual": "ironia",
+      "voz": "¿Te acordás cuando decían que ellos eran la patria, el amor al pueblo y los grandes defensores de los trabajadores?",
+      "pantalla": "¿LOS DEFENSORES DE LA PAZ?",
+      "sello": "MEMORIA"
+     },
+     {
+      "visual": "lista",
+      "voz": "Parece que sufren amnesia colectiva y se olvidaron del encierro brutal en cuarentena y la fiesta en Olivos en julio de 2020.",
+      "items": [
+       "Cuarentena estricta",
+       "Fiesta de Olivos",
+       "Julio de 2020"
+      ],
+      "imagen": "alberto-fernandez-banda-presidencial"
+     },
+     {
+      "visual": "lista",
+      "voz": "Tampoco recuerdan que los sindicalistas de la CGT le regalaron cuatro años de paz social a Alberto Fernández sin un solo paro general.",
+      "items": [
+       "Cero paros a Alberto",
+       "Cuatro años en silencio",
+       "Complicidad gremial"
+      ],
+      "imagen": "cgt-dirigentes-haciendo-la-v"
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Guardaron silencio complaciente frente al 211,4% de inflación anual y la pobreza que trepó al 41,7% en el segundo semestre de 2023.",
+      "izq": {
+       "titulo": "INFLACIÓN 2023",
+       "valor": "211,4%"
+      },
+      "der": {
+       "titulo": "POBREZA 2023",
+       "valor": "41,7%"
+      },
+      "imagen": "sergio-massa-enojado-senalando"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Pero ahora que el gobierno de Milei llena estadios con jóvenes en Rosario y pone orden, descubren la protesta pacífica y los derechos.",
+      "pantalla": "AHORA LES BROTA LA INDIGNACIÓN",
+      "sello": "CINISMO",
+      "imagen": "javier-milei-brazo-arriba-arenga"
+     },
+     {
+      "visual": "ironia",
+      "voz": "El nivel de cinismo es gigantesco. Cuando gobernaron ellos destruyeron el país en silencio, y ahora arman show porque se les acaba la caja.",
+      "pantalla": "DOBLE DISCURSO TOTAL",
+      "sello": "INSÓLITO"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Es dolor real por el pueblo o desesperación política porque perdieron el poder? Si tenés un dato que diga lo contrario, te leo.",
+      "pantalla": "¿DOLOR REAL O SE LES ACABÓ EL PODER?"
+     }
+    ],
+    "caption": "Denuncian represión en Rosario pero guardaron silencio complaciente ante el 211,4% de inflación y el 41,7% de pobreza en 2023. El cinismo de la casta no tiene límites. ¿Es dolor por el pueblo o desesperación política?",
+    "hashtags": [
+     "#Rosario",
+     "#Milei",
+     "#DobleDiscurso",
+     "#Kirchnerismo",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "El insólito doble discurso K tras el acto de Milei en Rosario",
+    "es_humor": false,
+    "foto_que_falta": "Emilio Pérsico marchando en la calle"
+   },
+   "estilo": {
+    "tono": "relato_suspenso",
+    "gancho": "te_acordas",
+    "cierre": "desafio_dato",
+    "duracion": "largo",
+    "angulo": "contradiccion",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Charon",
+   "tema_visual": "pizarra",
+   "duracion": 97.9,
+   "caption": "Denuncian represión en Rosario pero guardaron silencio complaciente ante el 211,4% de inflación y el 41,7% de pobreza en 2023. El cinismo de la casta no tiene límites. ¿Es dolor por el pueblo o desesperación política?\n\n📰 Fuente: Página 12, Página|12\n\n#Rosario #Milei #DobleDiscurso #Kirchnerismo #VaraLibertaria #Argentina #politicaargentina #libertarios #noticias",
+   "titulo_youtube": "El insólito doble discurso K tras el acto de Milei en Rosario",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "tema",
+     "gremios"
+    ],
+    [
+     "tono",
+     "relato_suspenso"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "hora",
+     "21:23"
+    ],
+    [
+     "voz",
+     "gemini:Charon"
+    ],
+    [
+     "tema_visual",
+     "pizarra"
+    ],
+    [
+     "angulo",
+     "contradiccion"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "issue": 12
   }
  },
  "brazos": {
@@ -792,7 +955,7 @@
    "extendido": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 2,
+    "usos": 3,
     "sembrado": true
    },
    "corto": {
@@ -825,7 +988,7 @@
    "relato_suspenso": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "cargada_futbolera": {
     "ok": 0.0,
@@ -852,7 +1015,7 @@
    "te_acordas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "spoiler": {
     "ok": 0.0,
@@ -874,7 +1037,7 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "tema_visual": {
@@ -896,7 +1059,7 @@
    "pizarra": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "tema": {
@@ -909,6 +1072,11 @@
     "ok": 0.0,
     "mal": 0.5,
     "usos": 4
+   },
+   "gremios": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "hora": {
@@ -941,6 +1109,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "21:23": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -962,7 +1135,7 @@
    "gemini:Charon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "gemini:Orus": {
     "ok": 0.0,
@@ -996,7 +1169,7 @@
    "contradiccion": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "cuento": {
     "ok": 0.0,
@@ -1008,7 +1181,24 @@
    "con": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
+   },
+   "sin": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "placa_fondo": {
+   "diseno": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "foto": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },
@@ -1276,6 +1466,72 @@
    "permalink": "https://www.instagram.com/p/DgoEOYTjVvq/",
    "facebook_id": "122134426994847642",
    "borrado_fb": "2026-12-06T21:09:54-03:00"
+  },
+  "placa-20261206-212242-milei-voy-a-dar-la-batal": {
+   "id": "placa-20261206-212242-milei-voy-a-dar-la-batal",
+   "estado": "muestra",
+   "creado": "2026-12-06T21:22:58-03:00",
+   "programado": "2026-12-06T21:14:36-03:00",
+   "hora": "21:14",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 3,
+    "tipo": "frase",
+    "contexto": "Milei relanzó la batalla cultural ante la juventud libertaria en Rosario",
+    "titulo": "La *pesadilla* K",
+    "opcion_a": null,
+    "opcion_b": null,
+    "valor": null,
+    "etiqueta": null,
+    "izq": null,
+    "der": null,
+    "titular": null,
+    "frase": "Milei avisó que dará la batalla *hasta 2031* y la casta tiembla",
+    "pregunta": "¿Te bancás ocho años más de profundas reformas libertarias?",
+    "caption": "🦁 Milei encabezó un acto colmado de jóvenes en Rosario y avisó que peleará hasta el último día de su eventual segundo mandato.\n🔥 El kirchnerismo ya empieza a sufrir el futuro.\n¿Te bancás ocho años más de profundas reformas libertarias?"
+   },
+   "caption": "🦁 Milei encabezó un acto colmado de jóvenes en Rosario y avisó que peleará hasta el último día de su eventual segundo mandato.\n🔥 El kirchnerismo ya empieza a sufrir el futuro.\n¿Te bancás ocho años más de profundas reformas libertarias?\n\n📰 Fuente: La Voz del Pueblo, La voz 90.1, 0221\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia",
+   "prueba": false,
+   "noticia": {
+    "id": "4751e764e0",
+    "titulo": "Milei :\"Voy a dar la batalla con ustedes hasta el último día de 2031\"",
+    "fuente": "La Voz del Pueblo",
+    "fuentes": [
+     "La Voz del Pueblo",
+     "La voz 90.1",
+     "0221",
+     "DataClave",
+     "La Plata 1",
+     "Neuquen Post"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONS1yY3cxc0YwVFRjY2NBczFhbjVjRlVSQkJiQjNwdFJiY2RtTWtTLWlGSU1oOHZFemU2dXhuRWVaZUJDWkVkd1ZuTi1KZFJfMnhHd0pzVDFOVmdQVC13c2hGeEJpRXVVOGJua3ctS1NQTFdtZXFkMUhPcmNtZXczRHpBVl81THdBQ21UNUNaUXowbmx1X3RyYWl6TkUtOExPTnc?oc=5",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "finde"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "pizarra"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 11
   }
  },
  "fotos_pedidas": {
@@ -1283,6 +1539,11 @@
    "texto": "Lula da Silva junto a Masoud Pezeshkian",
    "n": 1,
    "ultima": "2026-12-06T21:00:55-03:00"
+  },
+  "emilio persico marchando en la calle": {
+   "texto": "Emilio Pérsico marchando en la calle",
+   "n": 1,
+   "ultima": "2026-12-06T21:25:34-03:00"
   }
  }
 }
