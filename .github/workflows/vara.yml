@@ -16,12 +16,13 @@ on:
     - cron: "50 12,15,18,21,0,2 * * *" # 09:50 12:50 15:50 18:50 21:50 23:50 · responder comentarios
     - cron: "7 11-23/2,1 * * *"       # 08:07 a 22:07 cada 2 h · modo ola (si un referente se dispara, reel YA)
     - cron: "0 23 * * 0"              # domingo 20:00 · resumen semanal
+    - cron: "20,50 * * * *"           # cada 30 min · red de seguridad: publica lo pendiente y produce si un horario quedó sin reel
   workflow_dispatch:
     inputs:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
+        options: [diagnostico, auto, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Solo para 'borrar': número de issue o id de la publicación"
@@ -65,6 +66,7 @@ jobs:
             "50 12,15,18,21,0,2 * * *") T=comentarios ;;
             "7 11-23/2,1 * * *") T=ola ;;
             "0 23 * * 0") T=semanal ;;
+            "20,50 * * * *") T=auto ;;
           esac
           echo "tarea=$T" >> $GITHUB_OUTPUT
           echo "Tarea: $T"
@@ -91,6 +93,11 @@ jobs:
             placa)          python -m vl.placas producir ;;
             publicar)       python -m vl.publicar publicar; python -m vl.placas publicar; python -m vl.comentarios || true ;;
             ola)            python -m vl.ola ;;
+            auto)           python -m vl.publicar publicar; python -m vl.placas publicar
+                            if python -m vl.agenda; then
+                              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+                              pip install -q -r requirements.txt && python -m vl.producir && python -m vl.publicar subir
+                            fi ;;
             semanal)        python -m vl.semanal ;;
             medir)          python -m vl.medir; python -m vl.placas medir ;;
             comentarios)    python -m vl.comentarios; python -m vl.medir; python -m vl.placas medir ;;
