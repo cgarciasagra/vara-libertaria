@@ -159,7 +159,7 @@ const B = S.beats.map((b,i)=>{
   } else if(v==='pregunta'){
     const k=h('div','caja');const g=h('div','gran',palabras(b.pantalla||b.voz,false));g.style.textShadow='none';k.appendChild(g);c.appendChild(k);
     const ci=b.img&&b.img_tipo==='recorte';if(ci){k.style.padding='26px 34px'}
-    aj(g,860,ci?190:560,150,50); o.k=k; o.teleo=h('div','teleo','TE LEO ↓'); if(!(b.img&&b.img_tipo==='recorte'))c.appendChild(o.teleo);
+    aj(g,900,ci?250:560,150,58); o.k=k; o.teleo=h('div','teleo','TE LEO ↓'); if(!(b.img&&b.img_tipo==='recorte'))c.appendChild(o.teleo);
   }
   return o;
 });
