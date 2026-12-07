@@ -1278,6 +1278,160 @@
    ],
    "prueba": false,
    "issue": 16
+  },
+  "20261207-144943-la-cgt-salio-en-defensa-de-la-": {
+   "id": "20261207-144943-la-cgt-salio-en-defensa-de-la-",
+   "estado": "pendiente",
+   "creado": "2026-12-07T14:55:40-03:00",
+   "programado": "2026-12-07T16:00:00-03:00",
+   "hora": "16:00",
+   "noticia": {
+    "id": "92ae128e06",
+    "titulo": "La CGT salió en defensa de la UCA y cuestionó al Gobierno por la pobreza y los salarios reales",
+    "fuente": "La Gaceta",
+    "fuentes": [
+     "La Gaceta",
+     "Agencia Noticias Argentinas",
+     "Diario Democracia",
+     "Noticias de Bariloche",
+     "A24.com"
+    ],
+    "link": "https://www.lagaceta.com.ar/nota/1165946/politica/cgt-respaldo-informe-pobreza-uca-cuestiono-al-gobierno-negar-realidad-no-soluciona-problemas.html",
+    "tema": "economia"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "LA CGT SE ACORDÓ DE LA ECONOMÍA",
+    "beats": [
+     {
+      "visual": "gancho",
+      "imagen": "cgt-dirigentes-haciendo-la-v",
+      "voz": "La CGT volvió a opinar de economía, pero se olvidaron de mirar los datos."
+     },
+     {
+      "visual": "titular",
+      "imagen": "hugo-moyano-serio-discurso",
+      "titular": "La CGT cuestionó al Gobierno por los datos de la economía",
+      "voz": "La central obrera salió a cuestionar la situación social tras años de silencio cómplice."
+     },
+     {
+      "visual": "comparacion",
+      "izq": {
+       "titulo": "Dic 2023 · con los K",
+       "valor": "25,5%"
+      },
+      "der": {
+       "titulo": "Hoy",
+       "valor": "2,2%"
+      },
+      "voz": "En diciembre de 2023 nos dejaron 25,5% de inflación mensual. Hoy bajó al 2,2%."
+     },
+     {
+      "visual": "comparacion",
+      "izq": {
+       "titulo": "Dic 2023 · con los K",
+       "valor": "147% brecha"
+      },
+      "der": {
+       "titulo": "Hoy",
+       "valor": "0,9% brecha"
+      },
+      "voz": "La brecha del dólar explotaba en 147% con el cepo. Hoy cayó al 0,9%."
+     },
+     {
+      "visual": "dato",
+      "imagen": "alberto-fernandez-cara-decepcion",
+      "valor": "0 paros",
+      "etiqueta": "Paros de la CGT a Alberto Fernández",
+      "direccion": "igual",
+      "voz": "Con 211,4% de inflación en 2023, la CGT les hizo exactamente cero paros."
+     },
+     {
+      "visual": "ironia",
+      "imagen": "auto-javier-milei",
+      "pantalla": "MEMORIA SELECTIVA DE SINDICATOS",
+      "sello": "SORPRESA",
+      "voz": "Cuidaron el modelo que destruyó el salario y ahora se acuerdan de criticar."
+     },
+     {
+      "visual": "pregunta",
+      "pantalla": "¿Se acordaron tarde o extrañan la pauta?",
+      "voz": "Si tenés un dato que diga lo contrario, te leo."
+     }
+    ],
+    "caption": "La CGT sale a hablar de economía pero se le olvidan los números del desastre que militaron. 📈 En 2023 calladitos con 211% de inflación, hoy indignados con la economía ordenándose. ¿Te acordás de algún paro a Alberto?\n\nSi tenés un dato que diga lo contrario, te leo.",
+    "hashtags": [
+     "#LaCGT",
+     "#Milei",
+     "#VaraLibertaria",
+     "#EconomiaArgentina",
+     "#LaCasta"
+    ],
+    "titulo_youtube": "La CGT criticó la economía y los DATOS la dejaron en evidencia 📈",
+    "es_humor": false,
+    "foto_que_falta": "Hector Daer en conferencia de prensa"
+   },
+   "estilo": {
+    "tono": "cargada_futbolera",
+    "gancho": "dato_shock",
+    "cierre": "desafio_dato",
+    "duracion": "medio",
+    "angulo": "antes_ahora",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Puck",
+   "tema_visual": "neon",
+   "duracion": 38.53,
+   "potencial": 0.8099,
+   "caption": "La CGT sale a hablar de economía pero se le olvidan los números del desastre que militaron. 📈 En 2023 calladitos con 211% de inflación, hoy indignados con la economía ordenándose. ¿Te acordás de algún paro a Alberto?\n\nSi tenés un dato que diga lo contrario, te leo.\n\n📰 Fuente: La Gaceta, Agencia Noticias Argentinas, Diario Democracia\n\n#LaCGT #Milei #VaraLibertaria #EconomiaArgentina #LaCasta #Argentina #politicaargentina #libertarios #noticias",
+   "titulo_youtube": "La CGT criticó la economía y los DATOS la dejaron en evidencia 📈",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tono",
+     "cargada_futbolera"
+    ],
+    [
+     "gancho_tipo",
+     "dato_shock"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "16:00"
+    ],
+    [
+     "voz",
+     "gemini:Puck"
+    ],
+    [
+     "tema_visual",
+     "neon"
+    ],
+    [
+     "angulo",
+     "antes_ahora"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "issue": 17
   }
  },
  "brazos": {
@@ -1302,7 +1456,7 @@
    "medio": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "tono": {
@@ -1329,7 +1483,7 @@
    "cargada_futbolera": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "gancho_tipo": {
@@ -1341,7 +1495,7 @@
    "dato_shock": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "mientras_tanto": {
     "ok": 0.0,
@@ -1373,7 +1527,7 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    }
   },
   "tema_visual": {
@@ -1390,7 +1544,7 @@
    "neon": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    },
    "pizarra": {
     "ok": 0.0,
@@ -1410,6 +1564,11 @@
     "usos": 5
    },
    "gremios": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "economia": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
@@ -1460,6 +1619,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "16:00": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -1476,7 +1640,7 @@
    "gemini:Puck": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 2
+    "usos": 3
    },
    "gemini:Charon": {
     "ok": 0.0,
@@ -1530,14 +1694,14 @@
    "antes_ahora": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "imagenes": {
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "sin": {
     "ok": 0.0,
@@ -1576,7 +1740,8 @@
  "usadas": [
   "b1ef1bb891",
   "e0144658e4",
-  "9c3d6982df"
+  "9c3d6982df",
+  "92ae128e06"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -2202,6 +2367,11 @@
    "texto": "Sindicato marcha bandera de protesta",
    "n": 1,
    "ultima": "2026-12-06T22:21:59-03:00"
+  },
+  "hector daer en conferencia de prensa": {
+   "texto": "Hector Daer en conferencia de prensa",
+   "n": 1,
+   "ultima": "2026-12-07T14:49:43-03:00"
   }
  },
  "clips_vistos": [
