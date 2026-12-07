@@ -943,6 +943,166 @@
    ],
    "prueba": false,
    "issue": 12
+  },
+  "20261206-220155-guillermo-michel-volvio-a-pedi": {
+   "id": "20261206-220155-guillermo-michel-volvio-a-pedi",
+   "estado": "muestra",
+   "creado": "2026-12-06T22:12:17-03:00",
+   "programado": "2026-12-06T22:03:06-03:00",
+   "hora": "21:58",
+   "noticia": {
+    "id": "24921afa8d",
+    "titulo": "Guillermo Michel volvió a pedir una interna abierta para elegir el candidato del peronismo y resaltó la figura de Sergio Massa",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Diario Cuarto Poder"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/06/guillermo-michel-volvio-a-pedir-una-interna-abierta-para-elegir-el-candidato-del-peronismo-y-resalto-la-figura-de-sergio-massa/",
+    "tema": "kirchnerismo"
+   },
+   "guion": {
+    "elegida": 8,
+    "gancho_pantalla": "MASSA EL SALVADOR",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Sergio Massa reaparece en el relato peronista como el gran héroe que nos salvó.",
+      "imagen": "sergio-massa-enojado-senalando"
+     },
+     {
+      "visual": "titular",
+      "voz": "Dirigentes del kirchnerismo salieron a pedir internas abiertas proponiendo la figura del exministro de Economía para liderar el espacio, asegurando que evitó una caída anticipada del gobierno de Alberto Fernández.",
+      "titular": "Dirigentes K piden interna y destacan a Sergio Massa"
+     },
+     {
+      "visual": "dato",
+      "voz": "Pero mientras nos quieren vender una épica salvadora, la realidad oficial del INDEC muestra que durante su gestión la inflación anual de 2023 trepó al 211,4%.",
+      "valor": "211,4%",
+      "etiqueta": "Inflación anual 2023",
+      "direccion": "sube"
+     },
+     {
+      "visual": "dato",
+      "voz": "Además, en el segundo semestre de ese mismo año, la pobreza alcanzó un escalofriante 41,7% en toda la Argentina, dejando a millones de familias sumergidas en la vulnerabilidad.",
+      "valor": "41,7%",
+      "etiqueta": "Pobreza 2do sem 2023",
+      "direccion": "sube"
+     },
+     {
+      "visual": "lista",
+      "voz": "No conforme con eso, la gestión económica que pretenden homenajear nos heredó un cepo cambiario asfixiante, una maraña insostenible de tipos de dólar paralelos y una emisión monetaria descontrolada que destruyó la moneda.",
+      "items": [
+       "Cepo cambiario",
+       "Múltiples dólares",
+       "Emisión sin freno"
+      ]
+     },
+     {
+      "visual": "comparacion",
+      "voz": "La doble vara del sindicalismo también quedó al desnudo: la CGT pasó cuatro años enteros de complicidad y paz absoluta sin hacerle un solo paro general al gobierno de Alberto Fernández y Massa, pero le armaron la primera huelga a Javier Milei a tan solo cuarenta y cinco días de haber asumido el mandato.",
+      "izq": {
+       "titulo": "Paros a Alberto y Massa",
+       "valor": "0 paros"
+      },
+      "der": {
+       "titulo": "Paros a Milei",
+       "valor": "A los 45 días"
+      }
+     },
+     {
+      "visual": "lista",
+      "voz": "Y si de antecedentes se trata, el espacio que propone su vuelta viene de tener a Cristina Fernández de Kirchner condenada a seis años de prisión por Vialidad, a José López detenido revoleando bolsos con casi nueve millones de dólares en un convento, y a Ricardo Jaime condenado por la tragedia de Once.",
+      "items": [
+       "Condena a Cristina",
+       "Bolsos de López",
+       "Causa Ciccone y Once"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Intentar vender como salvador de la patria al ministro de Economía que duplicó los problemas y dejó récords de pobreza requiere un nivel de amnesia colectiva verdaderamente colosal.",
+      "pantalla": "El relato choca con la realidad",
+      "sello": "MEMORIA"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "Si tenés un dato verificado que diga lo contrario, te leo.",
+      "pantalla": "Si tenés un dato contrario, te leo"
+     }
+    ],
+    "caption": "El peronismo intenta revivir a Sergio Massa como el héroe que nos salvó, pero los números del INDEC no mienten: 211,4% de inflación y 41,7% de pobreza en 2023. 🇦🇷💥\n\n¿El relato le gana a los datos o la memoria es más fuerte? Si tenés un dato verificado que diga lo contrario, te leo.",
+    "hashtags": [
+     "#Massa",
+     "#Kirchnerismo",
+     "#Inflacion",
+     "#VaraLibertaria",
+     "#Milei"
+    ],
+    "titulo_youtube": "Quieren vender a Massa como el salvador: los datos desmienten el relato",
+    "es_humor": false,
+    "foto_que_falta": "Guillermo Michel hablando"
+   },
+   "estilo": {
+    "tono": "relato_suspenso",
+    "gancho": "mientras_tanto",
+    "cierre": "desafio_dato",
+    "duracion": "extendido",
+    "angulo": "contradiccion",
+    "imagenes": "sin"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Charon",
+   "tema_visual": "leon",
+   "duracion": 98.15,
+   "caption": "El peronismo intenta revivir a Sergio Massa como el héroe que nos salvó, pero los números del INDEC no mienten: 211,4% de inflación y 41,7% de pobreza en 2023. 🇦🇷💥\n\n¿El relato le gana a los datos o la memoria es más fuerte? Si tenés un dato verificado que diga lo contrario, te leo.\n\n📰 Fuente: Infobae, Diario Cuarto Poder\n\n#Massa #Kirchnerismo #Inflacion #VaraLibertaria #Milei #Argentina #politicaargentina #libertarios #noticias",
+   "titulo_youtube": "Quieren vender a Massa como el salvador: los datos desmienten el relato",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tono",
+     "relato_suspenso"
+    ],
+    [
+     "gancho_tipo",
+     "mientras_tanto"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "hora",
+     "21:58"
+    ],
+    [
+     "voz",
+     "gemini:Charon"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ],
+    [
+     "angulo",
+     "contradiccion"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "issue": 14
   }
  },
  "brazos": {
@@ -956,7 +1116,7 @@
    "extendido": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 3,
+    "usos": 4,
     "sembrado": true
    },
    "corto": {
@@ -989,7 +1149,7 @@
    "relato_suspenso": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 3
+    "usos": 4
    },
    "cargada_futbolera": {
     "ok": 0.0,
@@ -1011,7 +1171,7 @@
    "mientras_tanto": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "te_acordas": {
     "ok": 0.0,
@@ -1038,14 +1198,14 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   },
   "tema_visual": {
    "leon": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    },
    "diario": {
     "ok": 0.0,
@@ -1067,7 +1227,7 @@
    "kirchnerismo": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    },
    "politica": {
     "ok": 0.0,
@@ -1115,6 +1275,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "21:58": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -1136,7 +1301,7 @@
    "gemini:Charon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    },
    "gemini:Orus": {
     "ok": 0.0,
@@ -1170,7 +1335,7 @@
    "contradiccion": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    },
    "cuento": {
     "ok": 0.0,
@@ -1182,7 +1347,7 @@
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    },
    "sin": {
     "ok": 0.0,
@@ -1544,6 +1709,78 @@
    ],
    "fondo": "foto",
    "issue": 11
+  },
+  "placa-20261206-215755-juicio-por-hotesur-y-los": {
+   "id": "placa-20261206-215755-juicio-por-hotesur-y-los",
+   "estado": "muestra",
+   "creado": "2026-12-06T21:58:04-03:00",
+   "programado": "2026-12-06T21:54:50-03:00",
+   "hora": "21:54",
+   "tipo": "versus",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 4,
+    "tipo": "versus",
+    "contexto": "La Justicia postergó para 2027 las indagatorias a Cristina y Máximo Kirchner",
+    "titulo": "¿Justicia lenta o *impunidad* K?",
+    "opcion_a": "Justicia demorada",
+    "opcion_b": "Impunidad garantizada",
+    "valor": "",
+    "etiqueta": "",
+    "izq": {
+     "titulo": "",
+     "valor": ""
+    },
+    "der": {
+     "titulo": "",
+     "valor": ""
+    },
+    "titular": "",
+    "frase": "",
+    "pregunta": "¿Creés que la Justicia busca impunidad para el kirchnerismo?",
+    "buscar_imagen": "Cristina Kirchner tribunales",
+    "caption": "Postergan para febrero de 2027 las indagatorias a Cristina y Máximo Kirchner en la causa Hotesur-Los Sauces. Pasan los años y las causas de la casta se siguen pateando para adelante. ¿Creés que la Justicia busca impunidad para el kirchnerismo?"
+   },
+   "caption": "Postergan para febrero de 2027 las indagatorias a Cristina y Máximo Kirchner en la causa Hotesur-Los Sauces. Pasan los años y las causas de la casta se siguen pateando para adelante. ¿Creés que la Justicia busca impunidad para el kirchnerismo?\n\n📰 Fuente: Diario Nuevo Día, Radio Facundo Quiroga, DameNoticias\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia",
+   "prueba": false,
+   "noticia": {
+    "id": "7d1f7e365c",
+    "titulo": "Juicio por Hotesur y Los Sauces: las indagatorias a Cristina y Máximo Kirchner serán en febrero de 2027",
+    "fuente": "Diario Nuevo Día",
+    "fuentes": [
+     "Diario Nuevo Día",
+     "Radio Facundo Quiroga",
+     "DameNoticias",
+     "0264Noticias",
+     "VirasoroVirtual"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOXzcxTGowb2tBbmFCdUhheUQ1cmV5UjNpbWFwZkNPTGhSV2lvTFUwaDVBajViQnVUMXFkdS1SZHJqTW5BQmNURk0wNDFZUmZKcmo5RjRYVnpRQ1R5NlBEZ0dHRDdXc0l4Y1BBdWhGdW41ekFYYWtzd1BaQW1GVjhXdDNoMlY3UEdQbHlPYUtTUmRUTG9rUUZ3RDg5MW1ncEllTlVuQmdqMDBsSDFyai1HNnlqcXVjRWtkbEtmS0ZzaTFjNy1nR3JvVi0tQ2xjbWhxMFY3YjZRNnZmd0E1blU0eHFSc0lxYkk?oc=5",
+    "tema": "kirchnerismo"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "versus"
+    ],
+    [
+     "placa_fondo",
+     "diseno"
+    ],
+    [
+     "placa_dia",
+     "finde"
+    ],
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ]
+   ],
+   "fondo": "diseno",
+   "issue": 13
   }
  },
  "fotos_pedidas": {
@@ -1556,6 +1793,11 @@
    "texto": "Emilio Pérsico marchando en la calle",
    "n": 1,
    "ultima": "2026-12-06T21:25:34-03:00"
+  },
+  "guillermo michel hablando": {
+   "texto": "Guillermo Michel hablando",
+   "n": 1,
+   "ultima": "2026-12-06T22:01:55-03:00"
   }
  }
 }
