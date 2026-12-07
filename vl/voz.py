@@ -144,26 +144,37 @@ def guion_actuado(beats, voz_gemini, destino_wav, c):
 
 
 def cortar_en_bloques(wav, beats):
-    """Encuentra las pausas entre bloques. Devuelve [(inicio, fin)] de cada bloque dentro del audio."""
+    """Encuentra las pausas entre bloques. Devuelve [(inicio, fin)] de cada bloque dentro del audio.
+    Cada corte se busca CERCA de donde debería caer según el largo del texto (no 'las pausas más largas':
+    una pausa dramática dentro de una frase confundía el corte y desincronizaba voz y pantalla).
+    Si algún bloque queda muy desproporcionado, lanza error y se usa la voz de respaldo (sincronía exacta)."""
     d = duracion(wav)
-    out = subprocess.run(["ffmpeg", "-i", wav, "-af", "silencedetect=noise=-38dB:d=0.22", "-f", "null", "-"],
+    out = subprocess.run(["ffmpeg", "-i", wav, "-af", "silencedetect=noise=-38dB:d=0.18", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
     fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
     sil = [(a, b) for a, b in zip(ini, fin) if 0.3 < a < d - 0.3]
-    n = len(beats)
-    if len(sil) >= n - 1:
-        # las n-1 pausas más largas, en orden
-        cortes = sorted(sorted(sil, key=lambda x: -(x[1] - x[0]))[: n - 1])
-    else:
-        # no se detectaron todas: se reparte por largo del texto
-        tot = sum(len(b["voz"]) for b in beats)
-        cortes, acc = [], 0
-        for b in beats[:-1]:
-            acc += len(b["voz"]) / tot * d
-            cortes.append((acc - 0.15, acc + 0.15))
+    largos = [max(1, len(_para_decir(b["voz"]))) for b in beats]
+    tot = float(sum(largos))
+    esperado, acc = [], 0.0
+    for L in largos[:-1]:
+        acc += L / tot * d
+        esperado.append(acc)
+    prom = d / len(beats)
+    cortes, desde = [], 0.0
+    for e in esperado:
+        cand = [x for x in sil if x[0] > desde + 0.4 and abs((x[0] + x[1]) / 2 - e) < max(1.5, prom * 0.45)]
+        if cand:
+            x = min(cand, key=lambda x: abs((x[0] + x[1]) / 2 - e) - 1.5 * (x[1] - x[0]))
+        else:
+            x = (max(e - 0.1, desde + 0.4), max(e + 0.1, desde + 0.6))
+        cortes.append(x); desde = x[1]
     bordes, t = [], 0.0
     for a, b in cortes:
         bordes.append((t, a)); t = b
     bordes.append((t, d))
+    for (a, b), L in zip(bordes, largos):
+        esperado_b = L / tot * d
+        if b - a < 0.4 or not (0.45 < (b - a) / esperado_b < 2.2):
+            raise RuntimeError("corte de bloques desproporcionado (%.1fs vs %.1fs esperados)" % (b - a, esperado_b))
     return bordes
