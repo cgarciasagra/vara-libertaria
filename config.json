@@ -322,5 +322,62 @@
     "#peronismo",
     "#humorpolitico",
     "#VaraLibertaria"
-  ]
+  ],
+  "clips": {
+    "activo": true,
+    "horas": 48,
+    "fuentes": [
+      {
+        "nombre": "Casa Rosada",
+        "url": "https://www.youtube.com/@casarosada/videos",
+        "bando": "afin",
+        "licencia": "CC BY 2.5 AR"
+      },
+      {
+        "nombre": "Neura",
+        "url": "https://www.youtube.com/channel/UC-40U87JsevMIMn7PMw4jPw/videos",
+        "bando": "afin"
+      },
+      {
+        "nombre": "Carajo",
+        "url": "https://www.youtube.com/channel/UC4mdhKZXjrKoq5aVG6juHEg/videos",
+        "bando": "afin"
+      },
+      {
+        "nombre": "Agarrá la Pala",
+        "url": "https://www.youtube.com/channel/UCnejI42HK6cKapzJRWZXCbQ/videos",
+        "bando": "afin"
+      },
+      {
+        "nombre": "La Derecha Diario",
+        "url": "https://www.youtube.com/channel/UCONsn2mRB7JypSlCZ451gaA/videos",
+        "bando": "afin"
+      },
+      {
+        "nombre": "Mate con Mote",
+        "url": "https://www.youtube.com/@mateconmote/videos",
+        "bando": "afin"
+      },
+      {
+        "nombre": "Tipito Enojado",
+        "url": "https://www.youtube.com/channel/UCzmvTwRkUUsd-RguaMl2V1g/videos",
+        "bando": "afin"
+      },
+      {
+        "nombre": "C5N",
+        "url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/videos",
+        "bando": "opositor"
+      },
+      {
+        "nombre": "Gelatina",
+        "url": "https://www.youtube.com/channel/UCWSfXECGo1qK_H7SXRaUSMg/videos",
+        "bando": "opositor"
+      },
+      {
+        "nombre": "Blender",
+        "url": "https://www.youtube.com/channel/UC6pJGaMdx5Ter_8zYbLoRgA/videos",
+        "bando": "opositor"
+      }
+    ]
+  }
 }
