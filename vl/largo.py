@@ -88,8 +88,7 @@ LA RETENCIÓN ES TODO (YouTube paga por minuto visto):
   'titular' (qué pasó, clarísimo) → contexto → 'cita' (textual) y/o 'dato'/'comparacion' si hay números → 2 o 3 remates
   ('ironia' con sello) → un bloque PUENTE que adelanta la siguiente ("Pero eso no es nada al lado de lo que hizo Kicillof…").
 - Cada 60 a 90 segundos sembrá una nueva intriga ("en un minuto te muestro el número que escondieron").
-- Por la mitad, UNA línea natural invitando a seguir la página ("si llegaste recién: acá destrozamos las noticias todos los días, seguí la página").
-  Nunca pidas likes, compartir ni comentar.
+- Nunca pidas seguir la página, suscribirse, likes, compartir ni comentar (Meta le baja el alcance a eso).
 - Nunca dos bloques seguidos con el mismo visual. Cada bloque 1 a 3 frases cortas (12 a 40 palabras).
 - Nunca digas "en conclusión", "resumiendo", "eso es todo por hoy" (la gente se va). Cerrá con el desenlace del #1 y la 'pregunta' final.
 - Usá el TEXTO COMPLETO de las notas: detalles, nombres, números y citas hacen interesante un video largo. Nunca rellenes ni repitas.
