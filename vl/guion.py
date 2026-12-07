@@ -65,6 +65,8 @@ REGLAS QUE NUNCA SE ROMPEN (si se rompen, el reel se descarta):
    los K, el peronismo, la izquierda, Kicillof…) y pega con lo más jugado del video. Nada de introducciones: arrancá en el golpe.
    El primer bloque lleva SIEMPRE "imagen" con la foto de ese protagonista si está en IMÁGENES DISPONIBLES.
 8. Jugate: provocá, cargá, exagerá con humor. Lo que no podés es mentir: la exageración es evidente (humor) y los hechos son reales.
+10. CONTEXTO: en los primeros 5 segundos tiene que quedar claro QUÉ pasó (quién hizo qué, y si es 'otra vez', 'en la era Milei', etc.)
+   para alguien que no leyó la noticia. Nunca un número suelto sin explicar qué es.
 9. Datos históricos (lo que hicieron antes) SOLO de la lista HECHOS HISTÓRICOS VERIFICADOS, con sus números exactos.
 """
 

@@ -30,12 +30,14 @@ SISTEMA_P = guion.SISTEMA.replace("Escribís reels verticales", "Diseñás placa
 PARA PLACAS: el texto se lee en 3 segundos. Frases cortísimas. La pregunta tiene que obligar a elegir o a opinar, sin decir 'comentá'.
 NUNCA tono neutral de agencia de noticias ("de acuerdo con reportes", "genera posturas diversas"): la placa tiene postura, ironía y picante.
 El título no describe la noticia: dice la ironía o la contradicción (ej. con un HECHO HISTÓRICO VERIFICADO).
-Un 'dato' solo si el número pega solo y se entiende sin leer la noticia; si no, usá 'frase' o 'titular'."""
+Un 'dato' solo si el número pega solo y se entiende sin leer la noticia; si no, usá 'frase' o 'titular'.
+SIEMPRE con contexto: quien ve la placa 3 segundos tiene que entender qué pasó y por qué es noticia (ej. 'otra vez', 'en la era Milei', 'a los X días')."""
 
 FORMATO_P = """Devolvé SOLO un JSON:
 {
  "elegida": <número de la noticia>,
  "tipo": "%s",
+ "contexto": "<6 a 12 palabras que cuentan QUÉ PASÓ y le dan el marco, para alguien que no leyó la noticia; con postura. Ej: 'La CGT convoca *otra vez* a un paro en la era Milei'>",
  "titulo": "<3 a 9 palabras; marcá entre *asteriscos* 1 o 2 palabras clave>",
  "opcion_a": "<solo versus: 1 a 5 palabras>", "opcion_b": "<solo versus: 1 a 5 palabras>",
  "valor": "<solo dato: el número tal cual está en la noticia>", "etiqueta": "<solo dato: 2 a 5 palabras>",
@@ -58,6 +60,8 @@ def verificar(p, n, c):
     prob = [x for x in guion.verificar(g, n, "medio", c) if "palabras" not in x]
     if not p.get("pregunta"):
         prob.append("Falta la pregunta.")
+    if len(str(p.get("contexto", "")).split()) < 5:
+        prob.append("Falta 'contexto': 6 a 12 palabras que expliquen qué pasó (quién hizo qué) para alguien que no leyó la noticia.")
     todo = " ".join(str(p.get(k, "")) for k in ("titulo", "titular", "frase", "pregunta", "caption", "etiqueta")).lower()
     for tibio in ("de acuerdo con", "según reportes", "posturas diversas", "genera debate", "genera posturas", "qué impacto tendrá", "diversas opiniones"):
         if tibio in todo:
@@ -161,13 +165,19 @@ def render(pid, spec, destino):
         raise RuntimeError("Error en la placa: %s" % err[:2])
 
 
-def producir(prueba=False):
+def producir(prueba=False, muestra=False):
     c, est = cfg(), leer_estado()
     P = c.get("placas", {})
     if (c.get("pausado") or not P.get("activo", True)) and not prueba:
         log("Placas desactivadas."); return None
     est.setdefault("placas", {})
-    if prueba:
+    if muestra:
+        hora, dt = ahora().strftime("%H:%M"), ahora()
+        datos = leer_json(NOTICIAS, {"items": []})
+        if not datos.get("actualizado") or (ahora() - desde_iso(datos["actualizado"])).total_seconds() > 3 * 3600:
+            noticias.main()
+        cands = noticias.candidatas(est)
+    elif prueba:
         from .producir import noticia_prueba
         cands = noticia_prueba()
         hora, dt = ahora().strftime("%H:%M"), ahora()
@@ -207,14 +217,15 @@ def producir(prueba=False):
     tags = " ".join(c["hashtags"][:6])
     cap = "%s\n\n📰 Fuente: %s\n\n%s" % (p.get("caption", "").strip(), ", ".join(n.get("fuentes", [n["fuente"]])[:3]), tags)
     modo = c["aprobacion"]["modo"]
-    est["placas"][pid] = {"id": pid, "estado": "aprobado" if modo == "automatico" else "pendiente", "creado": iso(), "programado": iso(dt),
+    est["placas"][pid] = {"id": pid, "estado": "muestra" if muestra else ("aprobado" if modo == "automatico" else "pendiente"), "creado": iso(), "programado": iso(dt),
                           "hora": hora, "tipo": p.get("tipo", tipo), "motor": motor, "placa": p, "caption": cap, "prueba": prueba,
                           "noticia": {k: n.get(k) for k in ("id", "titulo", "fuente", "fuentes", "link", "tema")},
                           "brazos": [["placa_tipo", p.get("tipo", tipo)], ["placa_fondo", fondo], ["placa_dia", "finde" if finde else "semana"],
                                      ["tema", n["tema"]], ["tema_visual", tema]], "fondo": fondo}
-    if n.get("id"):
+    if n.get("id") and not muestra:
         est["usadas"] = (est.get("usadas", []) + [n["id"]])[-300:]
-    aprender.marcar_uso(est, "placa_tipo", p.get("tipo", tipo))
+    if not muestra:
+        aprender.marcar_uso(est, "placa_tipo", p.get("tipo", tipo))
     guardar_estado(est)
     log("Placa %s lista (%s, %s) para las %s" % (pid, p.get("tipo"), motor, hora))
     return pid
@@ -225,7 +236,7 @@ def subir():
     if not github.activo():
         return
     for x in est.get("placas", {}).values():
-        if x.get("issue") or x["estado"] not in ("pendiente", "aprobado"):
+        if x.get("issue") or x["estado"] not in ("pendiente", "aprobado", "muestra"):
             continue
         png = os.path.join(SALIDA, x["id"] + ".png")
         if not os.path.exists(png):
@@ -233,11 +244,16 @@ def subir():
         a = github.subir_asset(png)
         c = cfg()
         nota = "Si no respondés en %d minutos, se publica sola." % c["aprobacion"]["minutos_silencio"] if c["aprobacion"]["modo"] == "silencio" else ""
+        es_muestra = x["estado"] == "muestra"
+        if es_muestra:
+            nota = "Es una muestra: no se publica nunca."
         cuerpo = "\n".join(["![placa](%s)" % a["browser_download_url"], "",
                             "**Sale:** %s · **Tipo:** %s · **Noticia:** [%s](%s)" % (desde_iso(x["programado"]).strftime("%d/%m %H:%M"), x["tipo"],
                                                                               x["noticia"]["titulo"], x["noticia"].get("link") or "#"),
-                            "", "**Texto:**", "```", x["caption"], "```", "Respondé: `publicar` · `ahora` · `descartar: motivo`", "", "_%s_" % nota])
-        iss = github.crear_issue("🖼️ Placa %s · %s" % (desde_iso(x["programado"]).strftime("%d/%m %H:%M"), x["noticia"]["titulo"][:60]), cuerpo, ["pendiente"])
+                            "", "**Texto:**", "```", x["caption"], "```"] + ([] if es_muestra else ["Respondé: `publicar` · `ahora` · `descartar: motivo`"]) + ["", "_%s_" % nota])
+        titulo = ("🧪 MUESTRA placa (no se publica) · %s" % x["noticia"]["titulo"][:60]) if es_muestra else \
+                 ("🖼️ Placa %s · %s" % (desde_iso(x["programado"]).strftime("%d/%m %H:%M"), x["noticia"]["titulo"][:60]))
+        iss = github.crear_issue(titulo, cuerpo, ["aviso"] if es_muestra else ["pendiente"])
         x["issue"] = iss["number"]
         guardar_estado(est)
 
@@ -333,6 +349,10 @@ if __name__ == "__main__":
         producir() and subir()
     elif a == "prueba":
         producir(prueba=True)
+    elif a == "muestra":
+        producir(muestra=True) and subir()
+    elif a == "subir":
+        subir()
     elif a == "publicar":
         publicar()
     elif a == "medir":
