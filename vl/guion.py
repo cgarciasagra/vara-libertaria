@@ -320,11 +320,11 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
     c = _cfg()
     opos = set(c["noticias"].get("medios_opositores", []))
     partes = ["ÁNGULO DE ESTE REEL: " + ANGULOS[elec.get("angulo", "noticia")], "",
-              "NOTICIAS DE HOY (elegí la que más debate va a generar; las de temas EN AUGE del termómetro valen doble):"]
+              "NOTICIAS DE HOY. REGLA: elegí la de MAYOR POTENCIAL (el puntaje ya combina frescura, cuántos diarios la cubren, polémica, lo que está en auge y lo que indigna en los canales de referencia). Elegí otra SOLO si la de mayor potencial no da para un buen reel con datos:"]
     for i, n in enumerate(cands):
         marca = " [OPOSITOR]" if any(f in opos for f in n["fuentes"]) else ""
-        partes.append("[%d]%s %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
-            i, marca, n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+        partes.append("[%d]%s POTENCIAL %.2f · %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
+            i, marca, n.get("puntaje", 0), n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
         if n.get("pista_video"):
             partes.append("    VIDEO VIRAL SOBRE ESTE TEMA (lo miró nuestra IA; usalo SOLO para elegir el ángulo y el gancho, NO como fuente: "
                           "los datos y las citas salen de la noticia): " + n["pista_video"][:900])
