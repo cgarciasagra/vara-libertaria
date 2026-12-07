@@ -22,6 +22,8 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 #logo{width:118px;height:118px;border-radius:50%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
 #tag{background:var(--ac2);font-family:Anton;font-size:34px;letter-spacing:2px;padding:8px 22px;border-radius:10px;transform:rotate(-2deg)}
 #cuerpo{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:38px;padding:30px 0}
+.ctx{font-family:Mont;font-weight:900;text-transform:uppercase;font-size:44px;line-height:1.12;letter-spacing:.5px;background:rgba(0,0,0,.62);border-left:12px solid var(--ac2);padding:14px 26px;border-radius:8px;text-align:left;align-self:stretch}
+.ctx b{color:var(--ac);font-weight:900}
 .tit{font-family:Anton;text-transform:uppercase;line-height:1.04;font-size:96px;text-shadow:0 7px 0 rgba(0,0,0,.4)}
 .tit b{color:var(--ac);font-weight:400}
 .papel{width:100%;background:#fbf8f1;color:#111;border-radius:14px;padding:38px 44px 42px;text-align:left;transform:rotate(-1.5deg);box-shadow:0 26px 50px rgba(0,0,0,.5)}
@@ -61,6 +63,7 @@ const acento=s=>esc(s).replace(/\*([^*]+)\*/g,'<b>$1</b>');
 function h(cls,html){const e=document.createElement('div');e.className=cls;e.innerHTML=html;C.appendChild(e);return e}
 function aj(el,maxW,maxH,ini,min){let f=ini;el.style.fontSize=f+'px';while(f>min&&(el.scrollHeight>maxH||el.scrollWidth>maxW)){f-=3;el.style.fontSize=f+'px'}}
 const AJ=[];
+if(S.contexto)AJ.push([h('ctx',acento(S.contexto)),950,170,44,30]);
 if(S.tipo==='versus'){
   if(S.titulo)AJ.push([h('tit',acento(S.titulo)),950,250,100,50]);
   const w=h('vs','');[['A',S.opcion_a,''],['B',S.opcion_b,' d']].forEach(([k,t,d])=>{const l=document.createElement('div');l.className='lado'+d;l.innerHTML='<div class="k">'+k+'</div><div class="lt">'+esc(t)+'</div>';w.appendChild(l);AJ.push([l.querySelector('.lt'),370,260,64,30])});
