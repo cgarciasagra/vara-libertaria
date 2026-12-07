@@ -147,7 +147,7 @@ def validar(g, cat):
             b.pop("imagen", None); continue
         b["imagen"] = im
         texto = " ".join(str(b.get(k, "")) for k in ("voz", "pantalla", "titular"))
-        if cat[im]["tipo"] == "recorte" and re.search(r"[\"“«]", texto):
+        if cat[im]["tipo"] == "recorte" and b.get("visual") != "cita" and re.search(r"[\"“«]", texto):
             b.pop("imagen", None)
 
 

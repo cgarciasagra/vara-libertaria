@@ -57,6 +57,7 @@ PERSONAS = {
     "Ricardo Quintela": ("quintela", [r"\bquintela\b"]),
     "Myriam Bregman": ("bregman", [r"\bbregman\b"]),
     "Donald Trump": ("trump", [r"\btrump\b"]),
+    "Alejandro Fantino": ("fantino", [r"\bfantino\b"]),
     "Pedro Sánchez": ("pedro-sanchez", [r"\bpedro s[aá]nchez\b"]),
     "Lázaro Báez": ("lazaro-baez", [r"\bl[aá]zaro b[aá]ez\b", r"\bb[aá]ez\b"]),
     "José López": ("jose-lopez", [r"\bjos[eé] l[oó]pez\b"]),

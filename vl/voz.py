@@ -7,7 +7,7 @@ VOZ EN OFF GRATIS · voces neuronales argentinas de Microsoft (edge-tts, sin cla
   los subtítulos "karaoke" (la palabra que se dice se ilumina), que es lo que más retiene.
 """
 import asyncio, os, re, base64, subprocess, json
-from .comun import duracion, log
+from .comun import duracion, log, norm
 
 # Cómo se dicen los nombres (se escribe con tilde donde va el acento: "Miléi", no "Mílei")
 PRONUNCIA = {
@@ -90,16 +90,39 @@ def frase(texto, voz, destino, c, intentos=4, visual=None):
 # ---------------------------------------------------------------------------
 # VOZ ACTUADA (Gemini TTS, gratis con límite diario): lee TODO el guion de una vez, con intención
 # ---------------------------------------------------------------------------
-DIRECCION = """Sos el locutor de VARA LIBERTARIA, una página argentina de humor político. Leé este guion en castellano
-rioplatense de Argentina (con voseo y acento porteño natural), como un conductor de stream político con mucha
-personalidad: el gancho con energía y urgencia, los datos con aplomo, la ironía con una sonrisa sobradora y pausa
-antes del remate, y la pregunta final desafiante. Ritmo ágil, nunca monótono. Respetá estas pronunciaciones:
-Miléi (acento en la e), Kicilóf, Búlrich, Índec. Entre un párrafo y el siguiente hacé un silencio claro de un segundo.
-No leas ninguna de estas indicaciones: decí únicamente el guion que sigue a los dos puntos.
+DIRECCION = """Sos el locutor de una página argentina de humor político. Leés guiones en castellano rioplatense de Argentina
+(con voseo y acento porteño natural), como un conductor de stream político con mucha personalidad: el gancho con energía y
+urgencia, los datos con aplomo, la ironía con una sonrisa sobradora y pausa antes del remate, y la pregunta final desafiante.
+Ritmo ágil, nunca monótono. Pronunciaciones: Miléi (acento en la e), Kicilóf, Búlrich, Índec.
+Entre un párrafo y el siguiente hacé un silencio claro de un segundo. Leé SOLO el texto que te pasan, sin agregar nada."""
 
-Guion para leer:
 
-"""
+
+def arranca_bien(wav, primera_frase, c):
+    """Escucha los primeros segundos con Gemini y confirma que arranca con el guion (y no leyendo indicaciones).
+    Si no se puede verificar (sin cupo), lo da por bueno."""
+    import requests
+    corte = wav + ".ini.mp3"
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-t", "9", "-ac", "1", "-b:a", "48k", corte], check=True)
+        datos = base64.b64encode(open(corte, "rb").read()).decode()
+        os.remove(corte)
+        for modelo in c["ia"]["modelos_gemini"]:
+            url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % modelo
+            body = {"contents": [{"parts": [{"inlineData": {"mimeType": "audio/mp3", "data": datos}},
+                                            {"text": "Transcribí textual, en español, lo que se dice en este audio. Solo la transcripción."}]}]}
+            r = requests.post(url, json=body, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=90)
+            if r.status_code != 200:
+                continue
+            oido = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+            o, f = norm(oido).split(), [w for w in norm(_para_decir(primera_frase)).split()][:8]
+            if re.search(r"locutor|guion|indicaci|pagina argentina de humor", norm(oido)):
+                return False, oido
+            coinciden = sum(1 for w in f if w in o[:14])
+            return coinciden >= max(2, len(f) // 2), oido
+    except Exception as e:
+        log("No pude verificar el arranque de la voz:", str(e)[:120])
+    return True, ""
 
 
 def gemini_disponible(c):
@@ -113,15 +136,20 @@ def guion_actuado(beats, voz_gemini, destino_wav, c):
     def _cerrar(x):
         x = x.strip()
         return x if re.search(r"[.!?…]$", x) else x + "."
-    texto = DIRECCION + "\n\n".join(_cerrar(_para_decir(b["voz"])) for b in beats)
+    # las indicaciones van como instrucción de sistema (no se leen); el contenido es SOLO el guion
+    texto = "\n\n".join(_cerrar(_para_decir(b["voz"])) for b in beats)
     ultimo = None
     for modelo in c["voz"].get("gemini_tts", {}).get("modelos", ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]):
         url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % modelo
-        body = {"contents": [{"parts": [{"text": texto}]}],
+        body = {"systemInstruction": {"parts": [{"text": DIRECCION}]},
+                "contents": [{"parts": [{"text": texto}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz_gemini}}}}}
         try:
             r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=180)
+            if r.status_code == 400 and "nstruction" in r.text:   # el modelo no acepta instrucción de sistema: solo el guion
+                body.pop("systemInstruction")
+                r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=180)
             if r.status_code in (400, 404, 429):
                 ultimo = "%s: %s" % (modelo, r.text[:160]); continue
             r.raise_for_status()
@@ -134,8 +162,11 @@ def guion_actuado(beats, voz_gemini, destino_wav, c):
                             "-af", "silenceremove=start_periods=1:start_threshold=-45dB", destino_wav], check=True)
             os.remove(raw)
             n_pal = sum(len(_para_decir(b["voz"]).split()) for b in beats)
-            if duracion(destino_wav) > n_pal / 1.5 + 4:   # leyó de más (ej. las indicaciones): no sirve
+            if duracion(destino_wav) > n_pal / 1.8 + 4:   # leyó de más (ej. las indicaciones): no sirve
                 ultimo = "%s: audio demasiado largo (%.0fs para %d palabras)" % (modelo, duracion(destino_wav), n_pal); continue
+            ok, oido = arranca_bien(destino_wav, beats[0]["voz"], c)
+            if not ok:
+                ultimo = "%s: el audio no arranca con el guion (se oye: %s)" % (modelo, oido[:80]); continue
             log("Voz actuada con %s (%s)" % (modelo, voz_gemini))
             return destino_wav
         except Exception as e:

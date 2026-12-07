@@ -29,6 +29,10 @@ ANGULOS = {
     "contradiccion": ("buscá la CONTRADICCIÓN: elegí preferentemente una noticia marcada [OPOSITOR] (medios K que critican al gobierno) "
                       "donde critiquen algo que el kirchnerismo también hizo, defendió o empeoró. Burlate del doble discurso: "
                       "'critican X… los mismos que hicieron X'. Lo que hicieron antes SOLO puede salir de HECHOS HISTÓRICOS VERIFICADOS"),
+    "cita": ("FRASE: arrancá con '¿Escuchaste lo que dijo X?' (X = Milei, un aliado, un opositor, un periodista o un medio K) "
+             "y mostrá en un bloque 'cita' una frase TEXTUAL que esté en la noticia (copiada tal cual). Después respondela: "
+             "si es de un opositor, rebatila con ironía y datos (o con su propia contradicción); si es de Milei o un aliado, "
+             "remarcá por qué pega y a quién le duele. Elegí la frase más filosa de las noticias de hoy"),
     "cuento": ("HUMOR: contá un cuentito corto, absurdo y muy gracioso ('Había una vez…', fábula, parte policial exagerado o chiste político) "
                "sobre un dirigente kirchnerista CONDENADO de HECHOS HISTÓRICOS VERIFICADOS, si podés atado a una noticia de hoy. "
                "La parte seria (la condena, la causa) tiene que ser textual de esa lista; lo inventado tiene que ser OBVIAMENTE exagerado "
@@ -47,7 +51,7 @@ CIERRES = {
     "desafio_dato": "un desafío: 'Si tenés un dato que diga lo contrario, te leo'",
 }
 DUR_PALABRAS = {"corto": (45, 75), "medio": (80, 120), "largo": (150, 200), "extendido": (230, 300)}
-VISUALES = ["titular", "dato", "comparacion", "ironia", "lista"]
+VISUALES = ["titular", "dato", "comparacion", "ironia", "lista", "cita"]
 
 SISTEMA = """Sos el guionista de VARA LIBERTARIA, una página argentina de humor político a favor del gobierno de Javier Milei y de las ideas de la libertad.
 Escribís reels verticales en castellano rioplatense (voseo), con ironía filosa contra el kirchnerismo, el peronismo, los sindicalistas y "la casta".
@@ -77,6 +81,7 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  "beats": [
    {"visual": "gancho", "voz": "<primera frase: el gancho, máximo 14 palabras>"},
    {"visual": "titular", "voz": "<qué pasó, contado claro>", "titular": "<la noticia en 6 a 12 palabras>"},
+   {"visual": "cita", "voz": "<'Escuchá lo que dijo X:' + la frase>", "cita": "<frase TEXTUAL, copiada tal cual de la noticia, sin comillas>", "autor": "<quién la dijo>"},
    {"visual": "dato", "voz": "...", "valor": "<el número tal cual está en la noticia>", "etiqueta": "<qué es, 2 a 5 palabras>", "direccion": "sube|baja|igual"},
    {"visual": "comparacion", "voz": "...", "izq": {"titulo": "...", "valor": "..."}, "der": {"titulo": "...", "valor": "..."}},
    {"visual": "ironia", "voz": "<el remate irónico>", "pantalla": "<4 a 9 palabras>", "sello": "<1 a 2 palabras tipo sello: 'CHAN', 'SORPRESA', 'MOTOSIERRA'>"},
@@ -108,6 +113,27 @@ PROTAGONISTAS = (r"\b(milei|javier|karina|gobierno|presidente|casa rosada|libert
                  r"cgt|sindical|casta|macri|villarruel|trump|lula)")
 
 
+NUM_PALABRAS = {"dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9, "diez": 10,
+                "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "veinte": 20, "treinta": 30, "cuarenta": 40,
+                "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100, "doble": 2, "triple": 3}
+
+
+def _con_cifras(t):
+    """'ocho años' → '8 años': así los números escritos con letras también se verifican."""
+    return re.sub(r"\b(%s)\b" % "|".join(NUM_PALABRAS), lambda m: str(NUM_PALABRAS[m.group(1)]), norm(t or ""))
+
+
+def calendario():
+    """Fechas clave calculadas sobre HOY, para que la IA no haga cuentas de años a ojo."""
+    from .comun import ahora
+    h = ahora()
+    meses = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+    faltan = max(0, (2027 - h.year) * 12 + (12 - h.month))
+    return ("Hoy es %d de %s de %d. Milei asumió el 10 de diciembre de 2023 y su mandato actual termina el 10 de diciembre de 2027 "
+            "(le faltan unos %d meses). Las elecciones presidenciales son en 2027; un segundo mandato iría de 2027 a 2031 "
+            "(cuatro años más después de 2027)." % (h.day, meses[h.month - 1], h.year, faltan))
+
+
 def _numeros(t):
     return [n for n in NUM.findall(t or "")]
 
@@ -119,7 +145,7 @@ def _num_norm(n):
 def textos_del_guion(g):
     out = [g.get("gancho_pantalla", "")]
     for b in g.get("beats", []):
-        for k in ("voz", "pantalla", "titular", "valor", "etiqueta", "sello"):
+        for k in ("voz", "pantalla", "titular", "valor", "etiqueta", "sello", "autor"):
             out.append(str(b.get(k, "") or ""))
         for k in ("izq", "der"):
             if isinstance(b.get(k), dict):
@@ -139,18 +165,20 @@ def verificar(g, noticia, dur_tipo, c):
     if beats[-1].get("visual") != "pregunta":
         prob.append("El último beat tiene que ser 'pregunta'.")
     fuente = " ".join([noticia["titulo"], noticia.get("resumen", "")] + noticia.get("otros_titulos", []))
-    hechos = " ".join(c["ia"].get("hechos_historicos", []))
-    nums_fuente = {_num_norm(n) for n in _numeros(fuente + " " + hechos)}
+    hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario()
+    nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
     if not re.search(PROTAGONISTAS, g0):
         prob.append("La primera frase tiene que nombrar a un protagonista conocido (Milei, el gobierno, Cristina, los K, el peronismo, la izquierda, Kicillof…).")
     textos = textos_del_guion(g)
     todo = " ".join(textos)
-    for m in NUM.finditer(todo):
+    todo_cifras = _con_cifras(todo)
+    for m in NUM.finditer(todo_cifras):
         n = m.group(0)
-        suelto = len(n) == 1 and not todo[m.end():m.end() + 2].strip().startswith("%")
+        suelto = len(n) == 1 and not todo_cifras[m.end():m.end() + 2].strip().startswith("%") and \
+                 not re.match(r"\s*(anos|meses|dias|semanas|veces|millones|mil)\b", todo_cifras[m.end():m.end() + 12])
         if _num_norm(n) not in nums_fuente and not suelto:   # 0-9 sueltos se permiten ("3 cosas", "1 de cada 2")
-            prob.append("El número '%s' no está en la noticia: sacalo o usá uno que esté." % n)
+            prob.append("El número '%s' no está en la noticia ni en los datos verificados (ojo con las cuentas de años: usá CALENDARIO): sacalo o usá uno que esté." % n)
     for cita in re.findall(r"[\"“«]([^\"”»]{8,})[\"”»]", todo):
         if norm(cita) not in norm(fuente + " " + hechos):
             prob.append("La cita \"%s\" no está literal en la noticia: no uses comillas." % cita[:60])
@@ -167,6 +195,12 @@ def verificar(g, noticia, dur_tipo, c):
     if palabras < lo * 0.75 or palabras > hi * 1.15:
         prob.append("La voz tiene %d palabras y para un reel '%s' tienen que ser entre %d y %d." % (palabras, dur_tipo, lo, hi))
     for b in beats:
+        if b.get("visual") == "cita":
+            cita = str(b.get("cita", "")).strip().strip('"“”«»')
+            if len(cita.split()) < 3 or norm(cita) not in norm(fuente):
+                prob.append("La 'cita' tiene que ser una frase TEXTUAL de la noticia, copiada tal cual (esta no aparece: \"%s\")." % cita[:60])
+            if not str(b.get("autor", "")).strip():
+                prob.append("La 'cita' necesita 'autor' (quién la dijo).")
         if not str(b.get("voz", "")).strip():
             prob.append("Hay un beat sin 'voz'.")
         if b.get("visual") not in VISUALES + ["gancho", "pregunta"]:
@@ -242,6 +276,7 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         marca = " [OPOSITOR]" if any(f in opos for f in n["fuentes"]) else ""
         partes.append("[%d]%s %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
             i, marca, n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+    partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + calendario()]
     if c["ia"].get("hechos_historicos"):
         partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (los únicos datos del pasado que podés usar, tal cual):"]
         partes += ["- " + h for h in c["ia"]["hechos_historicos"]]

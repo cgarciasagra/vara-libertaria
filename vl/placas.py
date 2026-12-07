@@ -93,6 +93,7 @@ def escribir(est, cands, tipo, c):
         partes = ["NOTICIAS (elegí la que más debate genere):"]
         for i, n in enumerate(cands):
             partes.append("[%d] %s · %s · Bajada: %s · Otros títulos: %s" % (i, n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+        partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + guion.calendario()]
         if c["ia"].get("hechos_historicos"):
             partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (para marcar contradicciones; usalos tal cual):"] + ["- " + h for h in c["ia"]["hechos_historicos"]]
         from . import termometro
