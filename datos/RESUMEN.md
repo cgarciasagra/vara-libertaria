@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 06/12/2026 19:29_
+_Actualizado: 06/12/2026 23:03_
 
 **Reels publicados:** 0 · **Reels por día ahora:** 3
 
@@ -8,8 +8,9 @@ _Actualizado: 06/12/2026 19:29_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| kirchnerismo | 1 | 50% |
-| politica | 4 | 40% |
+| gremios | 1 | 50% |
+| kirchnerismo | 3 | 40% |
+| politica | 5 | 40% |
 
 ## Tono
 
@@ -17,33 +18,34 @@ _Actualizado: 06/12/2026 19:29_
 |---|---|---|
 | ironia_seca | 0 | 50% |
 | burla_exagerada | 1 | 50% |
-| relato_suspenso | 1 | 50% |
+| cargada_futbolera | 1 | 50% |
 | dato_frio | 3 | 40% |
+| relato_suspenso | 4 | 40% |
 
 ## Tipo de gancho
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | pregunta_incomoda | 0 | 50% |
-| dato_shock | 0 | 50% |
-| mientras_tanto | 0 | 50% |
-| te_acordas | 3 | 50% |
-| spoiler | 2 | 40% |
+| dato_shock | 1 | 50% |
+| mientras_tanto | 1 | 50% |
+| te_acordas | 4 | 50% |
+| spoiler | 3 | 33% |
 
 ## Cierre
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| pregunta_directa | 2 | 50% |
-| desafio_dato | 1 | 50% |
-| eleccion_binaria | 2 | 40% |
+| pregunta_directa | 3 | 50% |
+| desafio_dato | 3 | 50% |
+| eleccion_binaria | 3 | 33% |
 
 ## Duración
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| largo | 0 | 80% |
-| extendido | 2 | 75% |
+| extendido | 5 | 75% |
+| largo | 1 | 73% |
 | medio | 0 | 50% |
 | corto | 3 | 40% |
 
@@ -55,7 +57,11 @@ _Actualizado: 06/12/2026 19:29_
 | 15:09 | 1 | 50% |
 | 15:23 | 1 | 50% |
 | 17:58 | 1 | 50% |
+| 21:23 | 1 | 50% |
+| 21:58 | 1 | 50% |
+| 22:18 | 1 | 50% |
 | 18:30 | 1 | 40% |
+| 21:30 | 1 | 40% |
 
 ## Voz
 
@@ -63,16 +69,16 @@ _Actualizado: 06/12/2026 19:29_
 |---|---|---|
 | es-AR-ElenaNeural | 1 | 50% |
 | gemini:Fenrir | 0 | 50% |
-| gemini:Charon | 3 | 50% |
+| gemini:Charon | 6 | 50% |
 | gemini:Orus | 0 | 50% |
-| gemini:Puck | 1 | 40% |
+| gemini:Puck | 2 | 33% |
 
 ## Estilo visual
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| leon | 1 | 50% |
 | diario | 2 | 50% |
-| pizarra | 0 | 50% |
+| pizarra | 1 | 50% |
+| leon | 4 | 40% |
 | neon | 2 | 40% |
 
