@@ -35,6 +35,8 @@ jobs:
       issues: write
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_COOKIES: ${{ secrets.YT_COOKIES }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
       META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
