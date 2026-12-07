@@ -34,6 +34,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       VL_RADIO: ${{ github.event.inputs.radio }}
       VL_MINUTOS: ${{ github.event.inputs.minutos }}
+      VL_CRON: ${{ github.event.schedule }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
