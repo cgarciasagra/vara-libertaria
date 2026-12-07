@@ -160,6 +160,23 @@ Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "tex
 
 TRANSCRIPCIÓN:
 %s""" % (prog, r["radio"], cuando, r.get("bando", "afin"), texto)
+    try:   # lo que el estudio de mercado detectó que indigna y genera comentarios
+        from . import estudio
+        e = estudio.leer()
+        a = e.get("analisis") or {}
+        temas = ["%s (%s)" % (x.get("tema", ""), x.get("que_los_enoja", "")) for x in
+                 sorted(a.get("indignacion", []), key=lambda x: -float(x.get("nivel") or 0))[:6]]
+        temas += [x.get("tema", "") for x in a.get("temas_que_funcionan", [])[:4]]
+        temas = [t for t in temas if t.strip(" ()")]
+        if temas and e.get("fecha") and (estudio.ahora() - estudio.desde_iso(e["fecha"])).total_seconds() < 4 * 86400:
+            pista = ("\n\nPISTA (estudio diario de los comentarios en los canales de los referentes, a favor y en contra): estos temas son los que "
+                     "MÁS indignan y más comentarios generan esta semana:\n- " + "\n- ".join(temas) +
+                     "\nSi el fragmento toca de lleno uno de estos temas, podés subirle 1 punto a la nota; si no, evaluálo igual que siempre "
+                     "(un fragmento flojo sigue siendo flojo aunque toque el tema).")
+            k = prompt.rfind("\n\nTRANSCRIP")
+            prompt = prompt[:k] + pista + prompt[k:] if k > 0 else prompt + pista
+    except Exception:
+        pass
     return clips._gemini_json(prompt, c), prog
 
 
