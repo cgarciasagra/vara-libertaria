@@ -1,0 +1,55 @@
+name: Vara Libertaria · Radio en vivo
+# Escucha completos los programas de radio y saca clips reales. Va aparte para no frenar los reels.
+on:
+  schedule:
+    - cron: "50 8 * * 1-5"    # 05:50 Argentina · Mitre (Feinmann) y Radio 10, hasta el final
+    - cron: "50 12 * * 1-5"   # 09:50 · El Observador (Majul)
+    - cron: "50 14 * * 1-5"   # 11:50 · mediodía de Rivadavia
+    - cron: "50 17 * * 1-5"   # 14:50 · Rivadavia (Viale) y AM 750
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [prueba, grabar]
+        default: prueba
+      radio:
+        description: "Solo para grabar a mano: mitre, radio10, observador, rivadavia-mediodia, rivadavia, am750"
+        required: false
+        default: ""
+      minutos:
+        description: "Solo para grabar a mano: cuántos minutos"
+        required: false
+        default: "30"
+concurrency: { group: "radio-${{ github.event.schedule || github.run_id }}", cancel-in-progress: false }
+jobs:
+  radio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      VL_RADIO: ${{ github.event.inputs.radio }}
+      VL_MINUTOS: ${{ github.event.inputs.minutos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q requests faster-whisper
+          git config user.name "vara-libertaria"
+          git config user.email "vara-libertaria@users.noreply.github.com"
+      - name: Escuchar
+        run: python -m vl.radio ${{ github.event.inputs.tarea || 'grabar' }}
+      - name: Guardar
+        if: always()
+        run: |
+          git add clips/_auto/ datos/radios_prueba.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Radio $(date -u '+%F %H:%M')" && (git pull --rebase -X theirs || true) && git push)

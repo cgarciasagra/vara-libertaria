@@ -14,14 +14,12 @@ on:
     - cron: "2 23 * * *"              # 20:02 · publicar placa
     - cron: "13 6 * * *"              # 03:13 · medir y aprender
     - cron: "50 12,15,18,21,0,2 * * *" # 09:50 12:50 15:50 18:50 21:50 23:50 · responder comentarios
-    - cron: "45 10 * * 1-5"           # 07:45 lun a vie · graba radio de la mañana (Mitre, Radio 10) → clips
-    - cron: "10 18 * * 1-5"           # 15:10 lun a vie · graba radio de la tarde (Rivadavia, AM 750) → clips
   workflow_dispatch:
     inputs:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, muestra, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips, radio, radio-prueba]
+        options: [diagnostico, muestra, radar, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Solo para 'borrar': número de issue o id de la publicación"
@@ -62,7 +60,6 @@ jobs:
             "32 13 * * *"|"2 23 * * *") T=publicar ;;
             "13 6 * * *") T=medir ;;
             "50 12,15,18,21,0,2 * * *") T=comentarios ;;
-            "45 10 * * 1-5"|"10 18 * * 1-5") T=radio ;;
           esac
           echo "tarea=$T" >> $GITHUB_OUTPUT
           echo "Tarea: $T"
@@ -72,9 +69,6 @@ jobs:
             producir*|placa|muestra|diagnostico|fotos|clips)
               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
               pip install -q -r requirements.txt ;;
-            radio*)
-              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-              pip install -q requests cryptography faster-whisper ;;
             *) pip install -q requests cryptography ;;
           esac
       - name: Ejecutar
@@ -83,8 +77,6 @@ jobs:
             radar)          python -m vl.noticias && python -m vl.fotos informe ;;
             fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
             clips)          python -m vl.clips buscar ;;
-            radio)          python -m vl.radio grabar ;;
-            radio-prueba)   python -m vl.radio prueba ;;
             termometro)     python -m vl.termometro ;;
             producir)       python -m vl.producir && python -m vl.publicar subir ;;
             producir-ahora) python -m vl.producir ahora && python -m vl.publicar subir ;;
@@ -106,4 +98,4 @@ jobs:
           git config user.email "vara-libertaria@users.noreply.github.com"
           git add datos/ || true
           git add fotos/_recortes/ fotos/_auto/ clips/_auto/ 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Memoria $(date -u '+%F %H:%M')" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "Memoria $(date -u '+%F %H:%M')" && (git pull --rebase -X theirs || git pull --rebase -X theirs) && git push)
