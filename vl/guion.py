@@ -325,6 +325,9 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         marca = " [OPOSITOR]" if any(f in opos for f in n["fuentes"]) else ""
         partes.append("[%d]%s %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
             i, marca, n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+        if n.get("pista_video"):
+            partes.append("    VIDEO VIRAL SOBRE ESTE TEMA (lo miró nuestra IA; usalo SOLO para elegir el ángulo y el gancho, NO como fuente: "
+                          "los datos y las citas salen de la noticia): " + n["pista_video"][:900])
     if elec.get("angulo") == "clip":
         from . import clips
         partes += ["", clips.para_el_guion(clips.disponibles())]
