@@ -113,14 +113,25 @@ def preparar():
 
 
 def catalogo():
-    return json.load(open(INDICE, encoding="utf-8")) if os.path.exists(INDICE) else {}
+    """Fotos propias (fotos/) + fotos de apoyo bajadas de bancos libres (fotos/_auto/)."""
+    propio = json.load(open(INDICE, encoding="utf-8")) if os.path.exists(INDICE) else {}
+    try:
+        from . import bancos
+        auto = bancos.catalogo()
+    except Exception:
+        auto = {}
+    return dict(auto, **propio)
 
 
 def para_el_guion(cat):
     if not cat:
         return ""
     lin = ["IMÁGENES DISPONIBLES (opcional: agregá \"imagen\": \"<nombre>\" a los bloques donde sume; no hace falta en todos):"]
-    lin += ["- %s (%s)" % (k, "figura recortada" if v["tipo"] == "recorte" else "fondo de pantalla completa") for k, v in sorted(cat.items())]
+    lin += ["- %s (%s)" % (k, "figura recortada" if v["tipo"] == "recorte" else "fondo de pantalla completa") for k, v in sorted(cat.items())
+            if not k.startswith("auto-")]
+    auto = sorted(k for k in cat if k.startswith("auto-"))[-40:]
+    if auto:
+        lin.append("Fotos de apoyo ya bajadas de bancos libres (fondos): " + ", ".join(auto))
     lin.append("Una persona SOLO en bloques que hablan de esa persona. Nunca uses comillas en un bloque con la foto de una persona.")
     return "\n".join(lin)
 
@@ -190,6 +201,19 @@ def foto_en_gancho(g, cat, solo_si_nombra=False):
     for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items()):
         if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat):
             elegida = clave; break
+    if not elegida:
+        for nombre, (clave, pats) in PERSONAS.items():
+            if any(re.search(norm(p), texto) for p in pats):
+                try:
+                    from . import bancos
+                    n = bancos.buscar(nombre.split(" (")[0])
+                except Exception:
+                    n = None
+                if n:
+                    cat[n] = bancos.catalogo()[n]
+                    b0["imagen"] = n
+                    return
+                break
     if not elegida and not solo_si_nombra:
         if re.search(r"\bk\b|kirchner|cristina|cfk|peronis|kuka", texto) and _fotos_de("cristina-kirchner", cat):
             elegida = "cristina-kirchner"

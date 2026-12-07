@@ -165,7 +165,7 @@ def armar_spec(rid, g, noticia, tiempos, palabras, fin, tema, c):
         if i == 0:
             x["t0r"] = 0
             x["pantalla"] = g.get("gancho_pantalla") or b.get("voz")
-            x["tag"] = random.choice(TAGS)
+            x["tag"] = b.get("tag") or random.choice(TAGS)
         if x["visual"] == "titular":
             x["medio"] = noticia["fuente"]
         beats.append(x)
@@ -286,10 +286,13 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False):
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
     partes, palabras, tiempos, fin = grabar(g, voz_id, rid, c, sin_voz=prueba and not _hay_tts())
     spec = armar_spec(rid, g, n, tiempos, palabras, fin, tema, c)
+    cat = imagenes.catalogo()   # incluye las fotos de apoyo que se bajaron para este guion
     rutas = imagenes.copiar_al_motor(rid, g, cat) if cat else {}
     for b in spec["beats"]:
         if b.get("imagen") in rutas:
             b["img"], b["img_tipo"] = rutas[b["imagen"]], cat[b["imagen"]]["tipo"]
+            if cat[b["imagen"]].get("credito"):
+                b["credito"] = cat[b["imagen"]]["credito"]
     audio = os.path.join(SALIDA, rid + ".m4a")
     musica = armar_audio(partes, eventos_sonido(spec), fin, audio, c)
     video = os.path.join(SALIDA, rid + ".mp4")

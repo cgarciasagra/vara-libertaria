@@ -89,7 +89,12 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  "es_humor": <true si es cuento/chiste con partes inventadas; false si es noticia>,
  "foto_que_falta": "<persona y gesto (o lugar) cuya foto le hubiera sumado a ESTE video y no está en IMÁGENES DISPONIBLES, ej. 'Adorni riéndose'. Vacío si no hace falta>"
 }
-Si hay IMÁGENES DISPONIBLES, podés agregar "imagen": "<nombre>" a cualquier bloque (exactamente como figura en la lista).
+IMÁGENES DE APOYO (cada bloque idealmente con una imagen que muestre LO QUE SE ESTÁ DICIENDO en ese momento):
+- "imagen": "<nombre>" de IMÁGENES DISPONIBLES (exacto como figura) SOLO si la foto tiene que ver directamente con ese bloque
+  (la persona de la que se habla, el lugar, el objeto). Mejor sin imagen que una que no tiene que ver.
+- Si ninguna disponible encaja, agregá "buscar_imagen": "<2 a 6 palabras para buscar una foto libre de apoyo: la persona, el lugar
+  o la escena concreta; ej. 'Lula da Silva', 'Congreso de la Nación Argentina', 'Casa Rosada', 'supermarket shelves prices',
+  'argentine pesos banknotes', 'protesta piquete Buenos Aires'>". El sistema la busca en bancos de imágenes libres.
 Usá entre 4 y 8 beats (hasta 12 si la duración pide más de 200 palabras; en ese caso desarrollá contexto, antecedentes y un segundo remate, sin relleno). El primero siempre 'gancho' y el último siempre 'pregunta'. 'dato' y 'comparacion' solo si la noticia trae los números.
 La última frase tiene que poder conectar con la primera (así la gente lo mira dos veces)."""
 
@@ -356,6 +361,15 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
         from . import imagenes
         _cat = imagenes.catalogo()
         imagenes.validar(g, _cat if elec.get("imagenes") == "con" else {})
+        if elec.get("imagenes") == "con":
+            try:
+                from . import bancos
+                _cat = bancos.completar_guion(g, _cat)
+            except Exception as e:
+                log("Bancos de imágenes no disponibles:", e)
+        else:
+            for _b in g.get("beats", []):
+                _b.pop("buscar_imagen", None)
         imagenes.foto_en_gancho(g, _cat)
         if g.get("es_humor") or elec.get("angulo") == "cuento":
             g["es_humor"] = True

@@ -1,0 +1,136 @@
+"""
+BANCOS DE IMÁGENES LIBRES · fotos de apoyo con contexto, gratis y con licencia
+==============================================================================
+Cuando un bloque del guion necesita una imagen que no está en fotos/, la IA pide "buscar_imagen"
+(ej. "Congreso de la Nación Argentina", "góndolas de supermercado", "Lula da Silva") y este módulo la busca en:
+
+  1. Wikimedia Commons (gratis, sin clave): fotos reales de políticos, edificios, marchas, lugares.
+     Solo licencias libres (dominio público, CC0, CC BY, CC BY-SA). Se muestra el crédito en pantalla,
+     como piden esas licencias.
+  2. Pexels (gratis, opcional): fotos de stock de calidad (supermercado, billetes, gente, ciudad). Para usarlo
+     hay que crear una clave gratis en pexels.com/api y guardarla como secreto PEXELS_API_KEY.
+
+Nunca usa fotos de diarios: tienen derechos de autor y pueden bajar la página.
+Las fotos bajadas se guardan en fotos/_auto/ (con su crédito) y se reutilizan.
+"""
+import os, re, json, html
+import requests
+from .comun import RAIZ, log, norm, slug
+
+AUTO = os.path.join(RAIZ, "fotos", "_auto")
+INDICE = os.path.join(AUTO, "indice.json")
+UA = {"User-Agent": "VaraLibertaria/1.0 (https://github.com/cgarciasagra/vara-libertaria; bot de reels)"}
+LICENCIAS_OK = re.compile(r"^(cc0|public domain|dominio p|pd\b|no restrictions|cc[- ]by(-sa)?[- ]\d)", re.I)
+EVITAR = re.compile(r"\b(logo|map|mapa|flag|bandera|escudo|coat of arms|seal|sello|diagram|chart|grafico|svg|signature|firma)\b", re.I)
+
+
+def catalogo():
+    try:
+        return json.load(open(INDICE, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _guardar(ind):
+    os.makedirs(AUTO, exist_ok=True)
+    json.dump(ind, open(INDICE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def _limpiar(t, n=48):
+    t = re.sub(r"<[^>]+>", "", html.unescape(t or "")).strip()
+    t = re.sub(r"\s+", " ", t)
+    return t[:n]
+
+
+def _commons(q):
+    url = "https://commons.wikimedia.org/w/api.php"
+    params = {"action": "query", "generator": "search", "gsrsearch": q + " filetype:bitmap", "gsrnamespace": 6,
+              "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1400, "format": "json"}
+    j = requests.get(url, params=params, headers=UA, timeout=30).json()
+    pags = sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    palabras = [w for w in norm(q).split() if len(w) > 2]
+    for p in pags:
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = _limpiar((meta.get("LicenseShortName") or {}).get("value", ""), 40)
+        titulo = p.get("title", "")
+        if not LICENCIAS_OK.match(lic) or EVITAR.search(titulo):
+            continue
+        w, h = ii.get("width", 0), ii.get("height", 0)
+        if min(w, h) < 700 or (w / max(h, 1)) > 2.3:
+            continue
+        # que el título de la foto tenga algo que ver con lo buscado
+        if palabras and not any(x in norm(titulo) for x in palabras):
+            continue
+        autor = _limpiar((meta.get("Artist") or {}).get("value", ""), 40) or "autor desconocido"
+        return {"url": ii.get("thumburl") or ii.get("url"), "pagina": ii.get("descriptionurl"),
+                "credito": "Foto: %s · Wikimedia Commons (%s)" % (autor, lic)}
+    return None
+
+
+def _pexels(q):
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return None
+    r = requests.get("https://api.pexels.com/v1/search", params={"query": q, "per_page": 8, "locale": "es-ES"},
+                     headers={"Authorization": key}, timeout=30)
+    if r.status_code != 200:
+        return None
+    for f in r.json().get("photos", []):
+        src = f.get("src", {})
+        return {"url": src.get("large2x") or src.get("large"), "pagina": f.get("url"),
+                "credito": "Foto: %s · Pexels" % _limpiar(f.get("photographer", ""), 40)}
+    return None
+
+
+def buscar(q):
+    """Devuelve el nombre de catálogo de una foto de apoyo para la búsqueda q (o None)."""
+    q = (q or "").strip()
+    if len(q) < 3:
+        return None
+    nombre = "auto-" + slug(q, 40)
+    ind = catalogo()
+    if nombre in ind and os.path.exists(os.path.join(RAIZ, ind[nombre]["archivo"])):
+        return nombre
+    hallado = None
+    for motor in (_commons, _pexels):
+        try:
+            hallado = motor(q)
+        except Exception as e:
+            log("Banco de imágenes (%s) falló: %s" % (motor.__name__, e))
+        if hallado:
+            break
+    if not hallado or not hallado.get("url"):
+        log("Sin foto libre para: %s" % q)
+        return None
+    try:
+        from PIL import Image
+        from io import BytesIO
+        r = requests.get(hallado["url"], headers=UA, timeout=60)
+        r.raise_for_status()
+        im = Image.open(BytesIO(r.content)).convert("RGB")
+        im.thumbnail((1400, 1400))
+        os.makedirs(AUTO, exist_ok=True)
+        dest = os.path.join(AUTO, nombre + ".jpg")
+        im.save(dest, quality=86)
+    except Exception as e:
+        log("No pude bajar la foto de apoyo (%s): %s" % (q, e))
+        return None
+    ind[nombre] = {"tipo": "fondo", "archivo": os.path.relpath(dest, RAIZ), "credito": hallado["credito"],
+                   "pagina": hallado.get("pagina"), "busqueda": q}
+    _guardar(ind)
+    log("Foto de apoyo: %s → %s" % (q, hallado["credito"]))
+    return nombre
+
+
+def completar_guion(g, cat):
+    """Para cada bloque que pidió 'buscar_imagen' y no tiene imagen propia, busca una libre. Devuelve el catálogo ampliado."""
+    for b in g.get("beats", []):
+        q = b.pop("buscar_imagen", None)
+        if b.get("imagen") or not q:
+            continue
+        n = buscar(str(q))
+        if n:
+            b["imagen"] = n
+            cat[n] = catalogo()[n]
+    return cat

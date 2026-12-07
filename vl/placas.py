@@ -45,6 +45,7 @@ FORMATO_P = """Devolvé SOLO un JSON:
  "titular": "<solo titular: la noticia en 8 a 14 palabras>",
  "frase": "<solo frase: una frase PROPIA de la página, 6 a 16 palabras, filosa; marcá 1 o 2 palabras con *asteriscos*. Nunca entre comillas ni atribuida a nadie>",
  "pregunta": "<4 a 12 palabras, la pregunta que divide>",
+ "buscar_imagen": "<2 a 6 palabras para buscar una foto libre de fondo que muestre el tema (persona, lugar o escena), ej. 'Lula da Silva', 'Congreso de la Nación Argentina'>",
  "caption": "<2 a 3 líneas con emojis; termina repitiendo la pregunta. Sin hashtags>"
 }
 Usá el tipo indicado. 'dato' y 'comparacion' SOLO si la noticia trae los números; si no los trae, usá 'versus'."""
@@ -121,26 +122,35 @@ def elegir_foto(est, n, p=None):
     Si no hay foto que corresponda, va sin foto: nunca una cara al azar."""
     from . import imagenes
     cat = imagenes.catalogo()
-    if not cat or aprender.elegir(est, "placa_fondo", ["diseno", "foto"]) != "foto":
-        return None
+    if aprender.elegir(est, "placa_fondo", ["diseno", "foto"]) != "foto":
+        return None, None
     p = p or {}
-    textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("titulo", "titular", "frase", "pregunta", "opcion_a", "opcion_b")])
+    textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("contexto", "titulo", "titular", "frase", "pregunta", "opcion_a", "opcion_b")])
     g = {"gancho_pantalla": "", "beats": [{"visual": "gancho", "voz": textos}]}
     imagenes.foto_en_gancho(g, cat, solo_si_nombra=True)
     elegida = g["beats"][0].get("imagen")
+    if not elegida and p.get("buscar_imagen"):
+        try:
+            from . import bancos
+            elegida = bancos.buscar(p["buscar_imagen"])
+        except Exception as e:
+            log("Bancos de imágenes no disponibles:", e)
+        if elegida:
+            cat = imagenes.catalogo()
     if not elegida:
         log("Placa sin foto: ninguna foto corresponde a esta noticia")
-        return None
+        return None, None
     import glob, shutil
+    cat = imagenes.catalogo()
     d = os.path.join(os.path.dirname(MOTOR), "fotos")
-    orig = [f for f in glob.glob(os.path.join(d, elegida + ".*"))]
-    if not orig:
-        return None
+    orig = glob.glob(os.path.join(d, elegida + ".*")) or [os.path.join(os.path.dirname(MOTOR), cat.get(elegida, {}).get("archivo", "-"))]
+    if not os.path.exists(orig[0]):
+        return None, None
     os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
     dest = os.path.join(MOTOR, "spec", "fondo" + os.path.splitext(orig[0])[1].lower())
     shutil.copy(orig[0], dest)
     log("Placa con foto de", elegida)
-    return "spec/" + os.path.basename(dest)
+    return "spec/" + os.path.basename(dest), cat.get(elegida, {}).get("credito")
 
 
 def render(pid, spec, destino):
@@ -204,11 +214,12 @@ def producir(prueba=False, muestra=False):
         p, motor = json.load(open(os.environ["VL_PLACA_JSON"], encoding="utf-8")), "ejemplo"
         log("Verificador:", verificar(p, n, c) or "OK")
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
-    foto, fondo = elegir_foto(est, n, p), "diseno"
+    foto, credito = elegir_foto(est, n, p)
+    fondo = "diseno"
     if foto:
         fondo = "foto"
     otros = len(n.get("fuentes", [])) - 1
-    spec = dict(p, tema=tema, foto=foto, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
+    spec = dict(p, tema=tema, foto=foto, credito=credito, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
                 fuente=n["fuente"] + (" y %d más" % otros if otros > 0 else ""))
     pid = "placa-" + ahora().strftime("%Y%m%d-%H%M%S") + "-" + slug(n["titulo"], 24)
     os.makedirs(SALIDA, exist_ok=True)
