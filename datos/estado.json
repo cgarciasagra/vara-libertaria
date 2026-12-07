@@ -629,6 +629,156 @@
    "prueba": false,
    "issue": 7,
    "motivo_descarte": "guion de plantilla (la IA no tenía cupo); desde ahora estos no se producen"
+  },
+  "20261206-210055-una-cumbre-que-si-el-abrazo-de": {
+   "id": "20261206-210055-una-cumbre-que-si-el-abrazo-de",
+   "estado": "pendiente",
+   "creado": "2026-12-06T21:09:29-03:00",
+   "programado": "2026-12-06T21:30:00-03:00",
+   "hora": "21:30",
+   "noticia": {
+    "id": "9c3d6982df",
+    "titulo": "Una cumbre que sÍ: el abrazo de Axel Kicillof con Lula da Silva",
+    "fuente": "TN",
+    "fuentes": [
+     "TN",
+     "El Destape",
+     "Infocielo",
+     "diariolavanguardia.com",
+     "Flipr.news"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2M2MjJ0dVdpSkJPYzlEM0pjTDc3T1NfeU5TZFpwZldwT09wUHA4LXN0cWZ3N09hQWVmZ3VHcHZ6LXNHS2RROU9XWlN4U05vM3VaeFJwcXJUR2lLdDl1UzdpSUJJUmZYcEJfOGtjVTFreHVRMEpoODVJUzJoVk9KTHAwUGlzSXgzRVluRlRkOHlpREpqelRuLU1ILXk1RHV1VzdxYjhDT1oyZTNGR29yTms3d9IBxwFBVV95cUxOZThMZFljZlEyN0g3b0V5ellZZkhGalU0YzlLak5NaHNfeVNzekJXeWVob2RaU3plRnhQazJSVnpjX2pNTmpWakxQOFVpTG1OR21LYl9KeVpPUUx0cDRNQ2l3YTNlRTFUVUxJTUxZTE1hSlBfSkJxbVFMZE53SHNQdFEyOVp5TjRETDZSQkh1MVlVajVrOHladzZoYUlZemNkUTVVQzhVYTlWUzNZRGZmak16YmNuTENISk9ReHpTdnY5dmd5VUQw?oc=5",
+    "tema": "kirchnerismo"
+   },
+   "guion": {
+    "elegida": 5,
+    "gancho_pantalla": "EL ABRAZO DE LA DISCORDIA",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Spoiler: este viaje al exterior le va a costar durísimo al relato de Axel Kicillof.",
+      "imagen": "axel-kicillof-sonriendo"
+     },
+     {
+      "visual": "titular",
+      "voz": "Axel Kicillof viajó sonriente a sacarse la foto con Lula da Silva buscando posicionarse como el gran líder opositor.",
+      "titular": "Kicillof se mostró junto a Lula da Silva en el exterior",
+      "imagen": "axel-kicillof-haciendo-v-de-victoria-con-los-dedos"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Pero la jugada política se le dio vuelta por completo cuando Javier Milei expuso la contradicción en público.",
+      "pantalla": "LA JUGADA QUE SALIÓ MAL",
+      "sello": "BOOMERANG",
+      "imagen": "javier-milei-serio"
+     },
+     {
+      "visual": "ironia",
+      "voz": "El presidente le recordó a todo el país que el mandatario brasileño se abrazó con los que nos pusieron dos bombas en la Argentina.",
+      "pantalla": "BOMBA DIPLOMÁTICA",
+      "sello": "PAPELÓN",
+      "imagen": "javier-milei-brazo-arriba-arenga"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Los dirigentes que se embanderan con la memoria prefieren el aplauso militante al lado de regímenes oscuros antes que ponerse del lado de las víctimas.",
+      "pantalla": "MEMORIA SELECTIVA",
+      "sello": "HIPOCRESÍA",
+      "imagen": "axel-kicillof-en-el-estrado-serio"
+     },
+     {
+      "visual": "lista",
+      "voz": "Callaron en silencio durante el gobierno K con la inflación anual del 211,4% y la pobreza en 41,7%.",
+      "items": [
+       "211,4% Inflación 2023",
+       "41,7% Pobreza K",
+       "Silencio complice"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Pero ahora usan los fondos públicos para viajar y dar lecciones de moral al gobierno de la libertad.",
+      "pantalla": "CUESTIÓN DE PRIORIDADES",
+      "sello": "INCAUTOS"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Axel Kicillof defiende a los argentinos o prefiere sacarse la foto con la casta regional?",
+      "pantalla": "¿FOTO PARTIDARIA O DEFENSA NACIONAL?"
+     }
+    ],
+    "caption": "Axel Kicillof viajó a sacarse la foto con Lula da Silva, pero Milei le recordó el trasfondo diplomático tras la reunión del líder brasileño con Irán. ¿Doble discurso o ignorancia? ¿Axel Kicillof defiende a los argentinos o prefiere sacarse la foto con la casta regional?",
+    "hashtags": [
+     "#Kicillof",
+     "#Milei",
+     "#Lula",
+     "#VaraLibertaria",
+     "#LaCasta"
+    ],
+    "titulo_youtube": "Kicillof viajó a sacarse la foto y Milei le expuso la contradicción",
+    "es_humor": false,
+    "foto_que_falta": "Lula da Silva junto a Masoud Pezeshkian"
+   },
+   "estilo": {
+    "tono": "relato_suspenso",
+    "gancho": "spoiler",
+    "cierre": "eleccion_binaria",
+    "duracion": "largo",
+    "angulo": "contradiccion",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Puck",
+   "tema_visual": "leon",
+   "duracion": 83.9,
+   "caption": "Axel Kicillof viajó a sacarse la foto con Lula da Silva, pero Milei le recordó el trasfondo diplomático tras la reunión del líder brasileño con Irán. ¿Doble discurso o ignorancia? ¿Axel Kicillof defiende a los argentinos o prefiere sacarse la foto con la casta regional?\n\n📰 Fuente: TN, El Destape, Infocielo\n\n#Kicillof #Milei #Lula #VaraLibertaria #LaCasta #Argentina #politicaargentina #libertarios #noticias",
+   "titulo_youtube": "Kicillof viajó a sacarse la foto y Milei le expuso la contradicción",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tono",
+     "relato_suspenso"
+    ],
+    [
+     "gancho_tipo",
+     "spoiler"
+    ],
+    [
+     "cierre",
+     "eleccion_binaria"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "gemini:Puck"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ],
+    [
+     "angulo",
+     "contradiccion"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "issue": 10
   }
  },
  "brazos": {
@@ -636,7 +786,7 @@
    "largo": {
     "ok": 3.0,
     "mal": 0.0,
-    "usos": 0,
+    "usos": 1,
     "sembrado": true
    },
    "extendido": {
@@ -675,7 +825,12 @@
    "relato_suspenso": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
+   },
+   "cargada_futbolera": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "gancho_tipo": {
@@ -702,7 +857,7 @@
    "spoiler": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    }
   },
   "cierre": {
@@ -714,7 +869,7 @@
    "eleccion_binaria": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 2
+    "usos": 3
    },
    "desafio_dato": {
     "ok": 0.0,
@@ -726,7 +881,7 @@
    "leon": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "diario": {
     "ok": 0.0,
@@ -748,7 +903,7 @@
    "kirchnerismo": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "politica": {
     "ok": 0.0,
@@ -781,6 +936,11 @@
     "ok": 0.0,
     "mal": 0.5,
     "usos": 1
+   },
+   "21:30": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -797,7 +957,7 @@
    "gemini:Puck": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 1
+    "usos": 2
    },
    "gemini:Charon": {
     "ok": 0.0,
@@ -826,6 +986,30 @@
     "mal": 0.0,
     "usos": 1
    }
+  },
+  "angulo": {
+   "noticia": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "contradiccion": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "cuento": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "imagenes": {
+   "con": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   }
   }
  },
  "frecuencia": {
@@ -834,7 +1018,8 @@
  "avisos": [],
  "usadas": [
   "b1ef1bb891",
-  "e0144658e4"
+  "e0144658e4",
+  "9c3d6982df"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -1090,6 +1275,13 @@
    "media_id": "18140424454733640",
    "permalink": "https://www.instagram.com/p/DgoEOYTjVvq/",
    "facebook_id": "122134426994847642"
+  }
+ },
+ "fotos_pedidas": {
+  "lula da silva junto a masoud pezeshkian": {
+   "texto": "Lula da Silva junto a Masoud Pezeshkian",
+   "n": 1,
+   "ultima": "2026-12-06T21:00:55-03:00"
   }
  }
 }
