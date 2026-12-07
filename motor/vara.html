@@ -64,6 +64,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .stk{position:absolute;left:50%;bottom:-10px;height:540px;max-width:900px;object-fit:contain;transform-origin:50% 100%;
   filter:drop-shadow(0 0 0 #fff) drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 22px 30px rgba(0,0,0,.6))}
 .beat.conimg .centro{bottom:auto;height:330px;justify-content:center}
+.beat.conimg .fila{padding:12px 26px;margin:7px 0;font-size:40px;border-left-width:9px}
+.beat.conimg .centro.lista-c{top:60px;height:340px;justify-content:flex-start}
+.beat.eslista .stk{height:430px}
+.beat.consello .centro{top:120px}
+.beat.consello.conimg .centro{height:300px}
+.beat.consello .sello{top:-6px;font-size:70px;border-width:9px;padding:2px 24px}
 /* subtítulos karaoke */
 #subs{position:absolute;left:60px;right:60px;top:1250px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center}
 #subs .s{display:inline-block;margin:0 .2em;font-weight:900;font-size:74px;line-height:1.08;text-transform:uppercase;color:#fff;-webkit-text-stroke:14px #000;paint-order:stroke fill;margin:0 .14em}
@@ -142,11 +148,12 @@ const B = S.beats.map((b,i)=>{
     w.appendChild(a);w.appendChild(d);c.appendChild(w);const vs=h('div','circ','VS');el.appendChild(vs);o.a=a;o.d=d;o.vs=vs;
     [a,d].forEach(x=>{aj(x.querySelector('.lv'),380,300,120,50);aj(x.querySelector('.lt'),380,200,44,26)});
   } else if(v==='ironia'){
-    const g=h('div','gran',palabras(b.pantalla||b.voz,true)); c.appendChild(g); o.g=g; aj(g,940,b.img&&b.img_tipo==='recorte'?290:640,150,56);
-    if(b.sello){o.sello=h('div','sello',esc(b.sello)); el.appendChild(o.sello)}
+    const g=h('div','gran',palabras(b.pantalla||b.voz,true)); c.appendChild(g); o.g=g; aj(g,940,b.img&&b.img_tipo==='recorte'?(b.sello?250:290):(b.sello?560:640),150,56);
+    if(b.sello){o.sello=h('div','sello',esc(b.sello)); el.appendChild(o.sello); el.classList.add('consello')}
   } else if(v==='lista'){
     o.filas=(b.items||[]).slice(0,4).map(it=>{const f=h('div','fila','<div class="ok">✓</div><div>'+esc(it)+'</div>');c.appendChild(f);return f});
-    o.filas.forEach(f=>aj(f.lastChild,700,150,56,34));
+    const ci=b.img&&b.img_tipo==='recorte';if(ci){c.classList.add('lista-c');el.classList.add('eslista')}
+    o.filas.forEach(f=>aj(f.lastChild,700,ci?100:150,ci?40:56,ci?26:34));
   } else if(v==='pregunta'){
     const k=h('div','caja');const g=h('div','gran',palabras(b.pantalla||b.voz,false));g.style.textShadow='none';k.appendChild(g);c.appendChild(k);
     const ci=b.img&&b.img_tipo==='recorte';if(ci){k.style.padding='26px 34px'}
