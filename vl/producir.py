@@ -112,16 +112,42 @@ def armar_audio(partes, eventos, fin, destino, c):
     return os.path.basename(musica) if musica else None
 
 
+def _corte_clip(ruta):
+    """Pausa natural más cercana a la mitad del clip (para el formato 'pausa y rebate')."""
+    d = duracion(ruta)
+    for umbral, minimo in (("-35dB", 0.18), ("-30dB", 0.12), ("-26dB", 0.08)):
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-i", ruta, "-af", "silencedetect=n=%s:d=%s" % (umbral, minimo), "-f", "null", "-"],
+                           capture_output=True, text=True)
+        ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
+        fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+        medios = [(a + z) / 2 for a, z in zip(ini, fin) if 0.3 * d <= (a + z) / 2 <= 0.7 * d]
+        if medios:
+            return min(medios, key=lambda x: abs(x - d / 2))
+    return None
+
+
 def _parte_clip(b, rid, i, t):
-    """Bloque con audio REAL (clip): se normaliza el volumen y las palabras salen de la transcripción."""
+    """Bloque con audio REAL (clip): se normaliza el volumen y las palabras salen de la transcripción.
+    Con 'parte' 1 o 2 se usa solo la primera o la segunda mitad, cortando en la pausa natural del medio."""
     from . import clips, voz
     cl = clips.catalogo()[b["clip"]]
+    orig = os.path.join(RAIZ, cl["archivo"])
+    dt = duracion(orig)
+    pal = voz.tiempos_palabras(cl["texto"], [], dt)
+    a, z = 0.0, dt
+    if b.get("parte") in (1, 2):
+        corte = _corte_clip(orig)
+        if corte is None:   # sin pausa clara: se corta entre dos palabras cerca de la mitad
+            corte = min((y for _, _, y in pal), key=lambda y: abs(y - dt / 2), default=dt / 2)
+        a, z = (0.0, corte) if b["parte"] == 1 else (corte, dt)
     mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(RAIZ, cl["archivo"]), "-af", "loudnorm=I=-15:TP=-1.5",
-                    "-ar", "48000", mp3], check=True)
+    rango = (["-ss", "%.3f" % a] if a > 0 else []) + (["-to", "%.3f" % z] if z < dt - 0.05 else [])   # -to pasado el final cuelga ffmpeg
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", orig] + rango + [   # recorte después de -i: con loudnorm, antes cuelga
+                    "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000", mp3], check=True, stdin=subprocess.DEVNULL, timeout=120)
     d = duracion(mp3)
-    pal = voz.tiempos_palabras(cl["texto"], [], d)
-    return mp3, d, [{"w": w, "a": round(t + x, 3), "b": round(t + y, 3)} for w, x, y in pal]
+    sel = [(w, x - a, y - a) for w, x, y in pal if (x + y) / 2 >= a and (x + y) / 2 < z]
+    b["texto_parte"] = " ".join(w for w, _, _ in sel)
+    return mp3, d, [{"w": w, "a": round(t + max(0, x), 3), "b": round(t + min(d, y), 3)} for w, x, y in sel]
 
 
 def grabar(g, voz_id, rid, c, sin_voz=False):
@@ -194,7 +220,7 @@ def armar_spec(rid, g, noticia, tiempos, palabras, fin, tema, c):
         if x["visual"] == "clip":
             from . import clips
             cl = clips.catalogo().get(b.get("clip"), {})
-            x.update(quien=cl.get("quien", ""), canal=cl.get("canal", ""), texto=cl.get("texto", ""),
+            x.update(quien=cl.get("quien", ""), canal=cl.get("canal", ""), texto=b.get("texto_parte") or cl.get("texto", ""),
                      credito="Audio: %s%s" % (cl.get("canal") or "archivo propio", " (YouTube)" if cl.get("url") else ""))
         beats.append(x)
     # el bloque 0 empieza "antes" del video: para el motor usa t0 = -1 pero mostramos sus animaciones como ya hechas

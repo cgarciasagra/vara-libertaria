@@ -94,6 +94,13 @@ def escribir(est, cands, tipo, c):
         for i, n in enumerate(cands):
             partes.append("[%d] %s · %s · Bajada: %s · Otros títulos: %s" % (i, n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
         partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + guion.calendario()]
+        try:
+            from . import datos_hoy
+            _dh = datos_hoy.lineas()
+        except Exception:
+            _dh = []
+        if _dh:
+            partes += ["", "DATOS OFICIALES DEL DÍA (verificados; si usás números, que sean exactos de acá):"] + ["- " + x for x in _dh]
         if c["ia"].get("hechos_historicos"):
             partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (para marcar contradicciones; usalos tal cual):"] + ["- " + h for h in c["ia"]["hechos_historicos"]]
         from . import termometro

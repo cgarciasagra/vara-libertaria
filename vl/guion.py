@@ -35,7 +35,15 @@ ANGULOS = {
              "remarcá por qué pega y a quién le duele. Elegí la frase más filosa de las noticias de hoy"),
     "clip": ("AUDIO REAL: armá el reel alrededor de uno de los CLIPS DE AUDIO REALES DISPONIBLES. Gancho: '¿Escuchaste lo que dijo X?' "
              "(o 'mirá lo que se dijo en <canal>' si no se sabe quién habla). Después el bloque 'clip' (suena la voz real) y "
-             "a continuación tu respuesta: si es un opositor, rebatilo con ironía y datos verificados; si es afín, remarcá por qué pega"),
+             "a continuación tu respuesta: si es un opositor, rebatilo con ironía y datos verificados; si es afín, remarcá por qué pega. "
+             "FORMATO PREFERIDO si el clip dura 12 s o más: 'PAUSA Y REBATE' → gancho · clip parte 1 ({\"visual\": \"clip\", \"clip\": id, \"parte\": 1}) · "
+             "un bloque corto que lo frena (sello 'ALTO AHÍ' o 'PAUSA') con un dato o chicana · clip parte 2 (\"parte\": 2) · remate · pregunta. "
+             "El sistema corta el audio en la pausa natural del medio. El audio ajeno nunca puede ser más de un tercio del reel: "
+             "lo que manda es tu respuesta"),
+    "antes_ahora": ("ANTES Y AHORA: tomá una noticia de hoy donde la oposición o un medio K se queje de la economía (o donde se hable de "
+                    "dólar, inflación o riesgo país) y contestala con la comparación diciembre 2023 vs hoy de DATOS OFICIALES DEL DÍA, "
+                    "usando bloques 'comparacion' (izq = 'Dic 2023 · con los K', der = 'Hoy') o 'dato'. Los números van EXACTOS como "
+                    "figuran en esa lista, con su fuente. Si un dato del día no te favorece, no lo uses ni lo distorsiones: elegí otro"),
     "cuento": ("HUMOR: contá un cuentito corto, absurdo y muy gracioso ('Había una vez…', fábula, parte policial exagerado o chiste político) "
                "sobre un dirigente kirchnerista CONDENADO de HECHOS HISTÓRICOS VERIFICADOS, si podés atado a una noticia de hoy. "
                "La parte seria (la condena, la causa) tiene que ser textual de esa lista; lo inventado tiene que ser OBVIAMENTE exagerado "
@@ -157,6 +165,15 @@ def textos_del_guion(g):
     return out
 
 
+def _datos_hoy(lista=False):
+    try:
+        from . import datos_hoy
+        l = datos_hoy.lineas()
+    except Exception:
+        l = []
+    return l if lista else " ".join(l)
+
+
 def verificar(g, noticia, dur_tipo, c):
     """Devuelve lista de problemas (vacía = guion aprobado)."""
     prob = []
@@ -175,7 +192,7 @@ def verificar(g, noticia, dur_tipo, c):
         fuente += " " + " ".join(_cc[b["clip"]]["texto"] for b in beats if b.get("visual") == "clip" and b.get("clip") in _cc)
     except Exception:
         pass
-    hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario()
+    hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario() + " " + _datos_hoy()
     nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
     if not re.search(PROTAGONISTAS, g0):
@@ -200,8 +217,14 @@ def verificar(g, noticia, dur_tipo, c):
         if re.search(p, t):
             p = p.replace("\\b", "").replace("(me|lo)?", "")
             prob.append("No pidas '%s' (Meta baja el alcance de eso)." % p)
-    palabras = sum(len(str(b.get("voz", "")).split()) for b in beats) + \
-        sum(int(2.4 * _cc.get(b.get("clip"), {}).get("dur", 0)) for b in beats if b.get("visual") == "clip")
+    _pal_clip = sum(int(2.4 * _cc.get(b.get("clip"), {}).get("dur", 0) * (0.5 if b.get("parte") in (1, 2) else 1))
+                    for b in beats if b.get("visual") == "clip")
+    palabras = sum(len(str(b.get("voz", "")).split()) for b in beats) + _pal_clip
+    if _pal_clip and _pal_clip > 0.4 * palabras:
+        prob.append("El audio ajeno ocupa demasiado del reel (más de un tercio): agregá más respuesta propia o usá solo una parte del clip.")
+    _partes = [(b.get("clip"), b.get("parte")) for b in beats if b.get("visual") == "clip"]
+    if len(_partes) != len(set(_partes)):
+        prob.append("Un mismo clip solo puede aparecer una vez, o en 'parte' 1 y 'parte' 2.")
     lo, hi = DUR_PALABRAS[dur_tipo]
     if palabras < lo * 0.75 or palabras > hi * 1.15:
         prob.append("La voz tiene %d palabras y para un reel '%s' tienen que ser entre %d y %d." % (palabras, dur_tipo, lo, hi))
@@ -298,6 +321,9 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         from . import clips
         partes += ["", clips.para_el_guion(clips.disponibles())]
     partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + calendario()]
+    _dh = _datos_hoy(lista=True)
+    if _dh:
+        partes += ["", "DATOS OFICIALES DEL DÍA (verificados; podés usarlos tal cual, con los números exactos):"] + ["- " + x for x in _dh]
     if c["ia"].get("hechos_historicos"):
         partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (los únicos datos del pasado que podés usar, tal cual):"]
         partes += ["- " + h for h in c["ia"]["hechos_historicos"]]
@@ -396,7 +422,7 @@ def elegir_estilo(est, c, forzar=None):
          "gancho": aprender.elegir(est, "gancho_tipo", list(GANCHOS)),
          "cierre": aprender.elegir(est, "cierre", list(CIERRES)),
          "duracion": aprender.elegir(est, "duracion", durs),
-         "angulo": aprender.elegir(est, "angulo", [a for a in ANGULOS if a != "clip" or _hay_clips()])}
+         "angulo": aprender.elegir(est, "angulo", [a for a in ANGULOS if (a != "clip" or _hay_clips()) and (a != "antes_ahora" or _datos_hoy())])}
     e.update(forzar or {})
     return e
 
