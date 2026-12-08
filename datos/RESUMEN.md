@@ -1,8 +1,8 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 07/12/2026 23:05_
+_Actualizado: 08/12/2026 00:44_
 
-**Reels publicados:** 1 · **Reels por día ahora:** 3
+**Reels publicados:** 2 · **Reels por día ahora:** 3
 
 ## Temas de noticia
 
@@ -10,7 +10,7 @@ _Actualizado: 07/12/2026 23:05_
 |---|---|---|
 | gremios | 1 | 50% |
 | economia | 1 | 50% |
-| kirchnerismo | 3 | 40% |
+| kirchnerismo | 4 | 40% |
 | politica | 5 | 40% |
 
 ## Tono
@@ -19,7 +19,7 @@ _Actualizado: 07/12/2026 23:05_
 |---|---|---|
 | ironia_seca | 0 | 50% |
 | burla_exagerada | 1 | 50% |
-| cargada_futbolera | 2 | 50% |
+| cargada_futbolera | 3 | 50% |
 | dato_frio | 3 | 40% |
 | relato_suspenso | 4 | 40% |
 
@@ -28,7 +28,7 @@ _Actualizado: 07/12/2026 23:05_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | pregunta_incomoda | 0 | 50% |
-| dato_shock | 2 | 50% |
+| dato_shock | 3 | 50% |
 | mientras_tanto | 1 | 50% |
 | te_acordas | 4 | 50% |
 | spoiler | 3 | 33% |
@@ -39,13 +39,14 @@ _Actualizado: 07/12/2026 23:05_
 |---|---|---|
 | pregunta_directa | 3 | 50% |
 | desafio_dato | 4 | 50% |
+| dedicatoria | 1 | 50% |
 | eleccion_binaria | 3 | 33% |
 
 ## Duración
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| extendido | 5 | 75% |
+| extendido | 6 | 75% |
 | largo | 1 | 73% |
 | medio | 1 | 50% |
 | corto | 3 | 40% |
@@ -62,6 +63,7 @@ _Actualizado: 07/12/2026 23:05_
 | 21:58 | 1 | 50% |
 | 22:18 | 1 | 50% |
 | 16:00 | 1 | 50% |
+| 23:27 | 1 | 50% |
 | 18:30 | 1 | 40% |
 | 21:30 | 1 | 40% |
 
@@ -73,14 +75,14 @@ _Actualizado: 07/12/2026 23:05_
 | gemini:Fenrir | 0 | 50% |
 | gemini:Charon | 6 | 50% |
 | gemini:Orus | 0 | 50% |
-| gemini:Puck | 3 | 33% |
+| gemini:Puck | 4 | 33% |
 
 ## Estilo visual
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | diario | 2 | 50% |
-| pizarra | 1 | 50% |
+| pizarra | 2 | 50% |
 | leon | 4 | 40% |
 | neon | 3 | 40% |
 
