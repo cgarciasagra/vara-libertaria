@@ -3,7 +3,7 @@ name: Vara Libertaria · Radio en vivo
 on:
   schedule:
     - cron: "50 8 * * 1-5"    # 05:50 Argentina · Mitre (Feinmann) y Radio 10, hasta el final
-    - cron: "50 12 * * 1-5"   # 09:50 · El Observador (Majul)
+    - cron: "50 15 * * 1-5"   # 12:50 · El Observador (#Majul1079, 13 a 16)
     - cron: "50 14 * * 1-5"   # 11:50 · mediodía de Rivadavia
     - cron: "50 17 * * 1-5"   # 14:50 · Rivadavia (Viale) y AM 750
   workflow_dispatch:
