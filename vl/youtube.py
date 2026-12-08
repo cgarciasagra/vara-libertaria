@@ -10,28 +10,38 @@ con un formulario). Si pasa, el sistema te avisa en GitHub y deja de subir hasta
 El video se declara como "contenido alterado o sintético" (voz generada por IA), como pide YouTube.
 """
 import os, json, requests
-from .comun import cfg, log
+from .comun import cfg, log, DATOS, leer_json, guardar_json
 
 
 def activo():
     return cfg().get("youtube", {}).get("activo") and all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
 
 
+_TOK = {}
+
+
 def _token():
+    import time
+    if _TOK.get("v") and time.time() < _TOK.get("hasta", 0):
+        return _TOK["v"]
     r = requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
         "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
     if r.status_code >= 400:
         raise RuntimeError("YouTube no aceptó el permiso (¿se venció el YT_REFRESH_TOKEN?): %s" % r.text[:200])
-    return r.json()["access_token"]
+    _TOK.update(v=r.json()["access_token"], hasta=time.time() + 2400)
+    return _TOK["v"]
 
 
-def subir(video, titulo, descripcion, etiquetas):
+def subir(video, titulo, descripcion, etiquetas, corto=True, publicar_a=None):
     y = cfg()["youtube"]
     tok = _token()
-    meta = {"snippet": {"title": (titulo[:90] + " #Shorts")[:100], "description": descripcion[:4800],
-                        "tags": [t.lstrip("#") for t in etiquetas][:15], "categoryId": y.get("categoria", "25"), "defaultLanguage": "es"},
+    meta = {"snippet": {"title": ((titulo[:90] + " #Shorts") if corto else titulo)[:100], "description": descripcion[:4800],
+                        "tags": [t.lstrip("#") for t in etiquetas][:15], "categoryId": y.get("categoria", "25"), "defaultLanguage": y.get("idioma", "es"), "defaultAudioLanguage": y.get("idioma", "es")},
             "status": {"privacyStatus": y.get("privacidad", "public"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    if publicar_a is not None:   # programado: YouTube lo pide privado con fecha de publicación y lo hace público solo
+        meta["status"]["privacyStatus"] = "private"
+        meta["status"]["publishAt"] = publicar_a.astimezone(__import__("datetime").timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     ini = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                         headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json; charset=UTF-8",
                                  "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(os.path.getsize(video))},
@@ -39,15 +49,15 @@ def subir(video, titulo, descripcion, etiquetas):
     if ini.status_code >= 400:
         raise RuntimeError("YouTube rechazó la subida: %s" % ini.text[:300])
     with open(video, "rb") as f:
-        r = requests.put(ini.headers["Location"], data=f, headers={"Authorization": "Bearer " + tok, "Content-Type": "video/mp4"}, timeout=900)
+        r = requests.put(ini.headers["Location"], data=f, headers={"Authorization": "Bearer " + tok, "Content-Type": "video/mp4"}, timeout=900 if corto else 5400)
     if r.status_code >= 400:
         raise RuntimeError("Falló la subida a YouTube: %s" % r.text[:300])
     j = r.json()
     vid = j["id"]
     priv = (j.get("status") or {}).get("privacyStatus")
-    if y.get("privacidad", "public") == "public" and priv == "private":
+    if publicar_a is None and y.get("privacidad", "public") == "public" and priv == "private":
         raise BloqueoPrivado(vid)
-    log("Subido a YouTube: https://youtube.com/shorts/" + vid)
+    log("Subido a YouTube: " + ("https://youtube.com/shorts/" if corto else "https://youtu.be/") + vid)
     return vid
 
 
@@ -62,3 +72,101 @@ def metricas(video_id):
                      headers={"Authorization": "Bearer " + tok}, timeout=60)
     it = (r.json().get("items") or [{}])[0].get("statistics", {})
     return {k: int(v) for k, v in it.items() if str(v).isdigit()}
+
+
+def analitica(video_id, desde):
+    """Impresiones, CTR de la miniatura y retención de un video (YouTube Analytics). {} si el token no tiene ese permiso."""
+    tok = _token()
+    r = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", headers={"Authorization": "Bearer " + tok}, timeout=60,
+                     params={"ids": "channel==MINE", "startDate": desde[:10], "endDate": __import__("datetime").date.today().isoformat(),
+                             "metrics": "videoThumbnailImpressions,videoThumbnailImpressionsClickRate,averageViewPercentage,views",
+                             "filters": "video==" + video_id})
+    if r.status_code >= 400:
+        return {}
+    j = r.json()
+    fila = (j.get("rows") or [[]])[0]
+    return {h["name"]: v for h, v in zip(j.get("columnHeaders", []), fila)}
+
+
+def a_lista(video_id, titulo, descripcion=""):
+    """Agrega el video a una lista del canal (la crea si no existe). Las listas encadenan un episodio con el siguiente
+    y suman tiempo de sesión, que es lo que YouTube premia. Necesita el permiso youtube.force-ssl en el token."""
+    tok = _token()
+    h = {"Authorization": "Bearer " + tok}
+    estado = leer_json(os.path.join(DATOS, "listas_yt.json"), {})
+    lid = estado.get(titulo)
+    if not lid:
+        r = requests.post("https://www.googleapis.com/youtube/v3/playlists", params={"part": "snippet,status"}, headers=h, timeout=60,
+                          json={"snippet": {"title": titulo, "description": descripcion}, "status": {"privacyStatus": "public"}})
+        if r.status_code >= 400:
+            raise RuntimeError(r.text[:200])
+        lid = r.json()["id"]
+        estado[titulo] = lid
+        guardar_json(os.path.join(DATOS, "listas_yt.json"), estado)
+    r = requests.post("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "snippet"}, headers=h, timeout=60,
+                      json={"snippet": {"playlistId": lid, "position": 0, "resourceId": {"kind": "youtube#video", "videoId": video_id}}})
+    if r.status_code >= 400:
+        raise RuntimeError(r.text[:200])
+    log("Agregado a la lista '%s'" % titulo)
+
+
+def miniatura(video_id, jpg):
+    """Miniatura propia (necesita el canal verificado por teléfono: youtube.com/verify)."""
+    tok = _token()
+    with open(jpg, "rb") as f:
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": video_id},
+                          headers={"Authorization": "Bearer " + tok, "Content-Type": "image/jpeg"}, data=f, timeout=120)
+    if r.status_code >= 400:
+        raise RuntimeError(r.text[:300])
+    log("Miniatura puesta en", video_id)
+
+
+# ---------------------------------------------------------------------------
+# COMENTARIOS (para conversar con la gente, igual que en Instagram y Facebook)
+# ---------------------------------------------------------------------------
+_CANAL = {}
+
+
+def mi_canal():
+    if "id" not in _CANAL:
+        tok = _token()
+        r = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "id", "mine": "true"},
+                         headers={"Authorization": "Bearer " + tok}, timeout=60).json()
+        _CANAL["id"] = ((r.get("items") or [{}])[0]).get("id", "")
+    return _CANAL["id"]
+
+
+def _c(s):
+    sn = s.get("snippet", s)
+    return {"id": s["id"], "texto": sn.get("textOriginal") or sn.get("textDisplay") or "", "likes": sn.get("likeCount", 0),
+            "autor": sn.get("authorDisplayName", ""), "autor_id": (sn.get("authorChannelId") or {}).get("value", "")}
+
+
+def comentarios(video_id, tok=None):
+    tok = _token()
+    r = requests.get("https://www.googleapis.com/youtube/v3/commentThreads",
+                     params={"part": "snippet", "videoId": video_id, "order": "relevance", "maxResults": 50, "textFormat": "plainText"},
+                     headers={"Authorization": "Bearer " + tok}, timeout=60)
+    if r.status_code >= 400:
+        raise RuntimeError(r.text[:200])
+    return [_c(it["snippet"]["topLevelComment"]) for it in r.json().get("items", [])]
+
+
+def respuestas(comment_id, tok=None):
+    tok = _token()
+    r = requests.get("https://www.googleapis.com/youtube/v3/comments",
+                     params={"part": "snippet", "parentId": comment_id, "maxResults": 50, "textFormat": "plainText"},
+                     headers={"Authorization": "Bearer " + tok}, timeout=60)
+    if r.status_code >= 400:
+        raise RuntimeError(r.text[:200])
+    return [_c(it) for it in r.json().get("items", [])]
+
+
+def responder(comment_id, texto, tok=None):
+    tok = _token()
+    r = requests.post("https://www.googleapis.com/youtube/v3/comments", params={"part": "snippet"},
+                      headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"},
+                      data=json.dumps({"snippet": {"parentId": comment_id, "textOriginal": texto}}), timeout=60)
+    if r.status_code >= 400:
+        raise RuntimeError(r.text[:200])
+    return r.json().get("id")

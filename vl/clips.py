@@ -150,6 +150,7 @@ sola, de 7 a 25 segundos. Si el canal es opositor, buscá algo que se pueda reba
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si el título o la propia frase lo dejan clarísimo; si no, vacío>",
+"entrevistador": "<quien hace las preguntas, SOLO si queda clarísimo; si no, vacío>",
 "tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>"}
 
 TRANSCRIPCIÓN:
@@ -212,6 +213,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 except Exception:
                     texto = elec.get("texto", "")
                 ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": (elec.get("quien") or "").strip(),
+                            "entrevistador": (elec.get("entrevistador") or "").strip(),
                             "canal": f["nombre"], "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
                             "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", "")}
