@@ -1906,6 +1906,208 @@
      "_error": null
     }
    }
+  },
+  "20261208-173924-el-plan-de-milei-para-recompra": {
+   "id": "20261208-173924-el-plan-de-milei-para-recompra",
+   "estado": "pendiente",
+   "creado": "2026-12-08T17:42:40-03:00",
+   "programado": "2026-12-08T18:30:00-03:00",
+   "hora": "18:30",
+   "noticia": {
+    "id": "78c0eaafc6",
+    "titulo": "El plan de Milei para recomprar deuda y hacer desaparecer el riesgo país",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "El Cronista",
+     "TN",
+     "La Gaceta",
+     "MDZ Online",
+     "Diario Huarpe",
+     "» Cholila Online",
+     "La 100",
+     "Diario Río Negro",
+     "Diario de Cuyo",
+     "Mendoza Today",
+     "Diario El Sol Mendoza",
+     "Letra P",
+     "Contexto Tucumán",
+     "Diario Vox",
+     "El Esquiu",
+     "Info del Estero",
+     "Mendoza Post",
+     "Diario El Norte",
+     "Diario Época Corrientes",
+     "Diario Neuquino",
+     "La Brújula 24",
+     "Bardeo.news",
+     "Canal26",
+     "qpasó"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVHNkRFpJU3VYWFV1a0ktbEUyeWp1QlBuRG5Pb1hCcmdKRTRBcVhrNjdPZC1JeEcydUtNUTUyRUU1UEVOb1F4NGpCSHdqVnFQRXZweFB0Zzc3OWFwVGVaM2tGMEx5U2daSWdRR0RzUnpBbENFWVZsNVl6X1NSbDZRQWpzZFZzZ0YxVzU0eWxwOHNjOGZTVWpKMDVPM2lEcFZFM1FCV3BNOWtmdW5IQU1lMGxNclg2VnhpcTNaRE5KdGtqYVh1LVJNeDNQYk5Uenc5MXc2V1BrVlpLQ21IZDFZYlBnTm1xYWJi0gGDAkFVX3lxTE9zNDFFbk9ORHJvSVJuVU1CeXVLdm4yV3F6SkR6NVpuSEYxM3N2N0I3TElGU2RrbjRQVm85bjRpUnpGWnBjZkZTSVg5YmRlWHY1UkZWN2VWb2VuX21aR1lvdG9QdV9ZVVBaNEx1QWprTkNLWEN0MHZDVC12cG1tenoxRzdBdF8yUGFPdUE5TmVOUlVYd3MzcGFFV0F4UVhOclR1b3NSbjdGc3VIclp3Z25tMzVlUnJic1lEVkstamI5b212b2tJUXVJV1VEdTR4U2FxVnE4UmJ5bV9VWTBoaS1EQjVYYmtkMXdpX1F5YXkwSEI4cFFSUG0tQnBBNWZZX242WVU?oc=5",
+    "tema": "economia"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "MILEI ANUNCIA EL FIN DEL RIESGO PAÍS",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Mientras el kirchnerismo rezaba por una crisis, Milei anunció que planea hacer desaparecer el riesgo país.",
+      "imagen": "javier-milei-banda-presidencial-foto",
+      "extras": [
+       "auto-stock-market-trading-screen",
+       "javier-milei-disertando-foto"
+      ]
+     },
+     {
+      "visual": "titular",
+      "voz": "El Presidente avisó que si los bonos caen, el Gobierno los recompra y chau problema financiero.",
+      "titular": "Milei planteó un rescate de deuda para eliminar el riesgo país",
+      "imagen": "javier-milei-guinando-ojo-foto",
+      "extras": [
+       "auto-stock-market-trading-screen-2"
+      ]
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Comparemos la herencia con la realidad: en el final de Alberto Fernández el riesgo país marcaba 1.920 puntos, mientras hoy bajó a 951.",
+      "izq": {
+       "titulo": "Dic 2023 · Fiesta K",
+       "valor": "1.920 pts"
+      },
+      "der": {
+       "titulo": "Hoy · Era Milei",
+       "valor": "951 pts"
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "En diciembre de 2023 la brecha cambiaria ahogaba la economía en 147%. Hoy esa brecha casi desapareció y está en 0,9%.",
+      "izq": {
+       "titulo": "Dic 2023 · Con cepo K",
+       "valor": "147% brecha"
+      },
+      "der": {
+       "titulo": "Hoy · Era Milei",
+       "valor": "0,9% brecha"
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Dejaron la inflación en 25,5% en su último mes de gestión, y hoy la inflación mensual bajó al 2,2%.",
+      "izq": {
+       "titulo": "Dic 2023 · Con los K",
+       "valor": "25,5% mensual"
+      },
+      "der": {
+       "titulo": "Hoy · Era Milei",
+       "valor": "2,2% mensual"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Durante los cuatro años del gobierno de Alberto Fernández el dólar blue subió un 1.314%, con un promedio del 5,7% por mes.",
+      "valor": "1.314%",
+      "etiqueta": "Suba dólar blue con Alberto",
+      "direccion": "sube",
+      "imagen": "auto-alberto-fernandez",
+      "extras": [
+       "auto-dollar-bills-money-counting",
+       "alberto-fernandez-pensativo-foto"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Los mismos que en 2016 revoleaban bolsos con casi 9 millones de dólares a un convento, hoy dan clases de economía en televisión.",
+      "pantalla": "El relato K en terapia intensiva",
+      "sello": "LLORAN LOS K",
+      "imagen": "cristina-kirchner-cara-decepcion-foto",
+      "extras": [
+       "auto-cash-money-briefcase",
+       "cristina-kirchner-en-el-balcon-con-la-v-foto"
+      ]
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Creés que el kirchnerismo va a reconocer algún día la bomba que dejaron antes de irse?",
+      "pantalla": "¿Van a admitir la desastrosa herencia que dejaron?"
+     }
+    ],
+    "caption": "Los datos matan al relato K. Mientras la oposición pronosticaba el colapso, los indicadores muestran una realidad completamente distinta al desastre que dejaron en diciembre de 2023 📈🇦🇷 ¿Creés que el kirchnerismo va a reconocer algún día la bomba que dejaron antes de irse?",
+    "hashtags": [
+     "#Milei",
+     "#RiesgoPais",
+     "#EconomiaArgentina",
+     "#Dolar",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "Milei anunció plan para eliminar el riesgo país y expuso la herencia K",
+    "es_humor": false,
+    "foto_que_falta": "José López revoleando bolsos convento"
+   },
+   "estilo": {
+    "tono": "burla_exagerada",
+    "gancho": "mientras_tanto",
+    "cierre": "pregunta_directa",
+    "duracion": "largo",
+    "angulo": "antes_ahora",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Puck",
+   "tema_visual": "violeta",
+   "duracion": 55.87,
+   "potencial": 0.8397,
+   "caption": "Los datos matan al relato K. Mientras la oposición pronosticaba el colapso, los indicadores muestran una realidad completamente distinta al desastre que dejaron en diciembre de 2023 📈🇦🇷 ¿Creés que el kirchnerismo va a reconocer algún día la bomba que dejaron antes de irse?\n\n📰 Fuente: Infobae, El Cronista, TN\n\n#Milei #RiesgoPais #EconomiaArgentina #Dolar #VaraLibertaria #Argentina #politicaargentina #libertarios #noticias",
+   "titulo_youtube": "Milei anunció plan para eliminar el riesgo país y expuso la herencia K",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tono",
+     "burla_exagerada"
+    ],
+    [
+     "gancho_tipo",
+     "mientras_tanto"
+    ],
+    [
+     "cierre",
+     "pregunta_directa"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "hora",
+     "18:30"
+    ],
+    [
+     "voz",
+     "gemini:Puck"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ],
+    [
+     "angulo",
+     "antes_ahora"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 25
   }
  },
  "brazos": {
@@ -1913,7 +2115,7 @@
    "largo": {
     "ok": 3.0,
     "mal": 0.5,
-    "usos": 1,
+    "usos": 2,
     "sembrado": true
    },
    "extendido": {
@@ -1942,7 +2144,7 @@
    "burla_exagerada": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "dato_frio": {
     "ok": 0.0,
@@ -1974,7 +2176,7 @@
    "mientras_tanto": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "te_acordas": {
     "ok": 0.0,
@@ -1991,7 +2193,7 @@
    "pregunta_directa": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "eleccion_binaria": {
     "ok": 0.0,
@@ -2029,6 +2231,16 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 2
+   },
+   "violeta": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "alerta": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "tema": {
@@ -2050,7 +2262,7 @@
    "economia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   },
   "hora": {
@@ -2077,7 +2289,7 @@
    "18:30": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 1
+    "usos": 2
    },
    "21:30": {
     "ok": 0.0,
@@ -2129,7 +2341,7 @@
    "gemini:Puck": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 5
+    "usos": 6
    },
    "gemini:Charon": {
     "ok": 0.0,
@@ -2161,7 +2373,7 @@
    "comparacion": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "titular": {
     "ok": 0.0,
@@ -2193,7 +2405,7 @@
    "antes_ahora": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "clip": {
     "ok": 2.0,
@@ -2206,7 +2418,7 @@
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 7
+    "usos": 8
    },
    "sin": {
     "ok": 0.0,
@@ -2254,7 +2466,9 @@
   "92ae128e06",
   "655f3c23f5",
   "bd1b56795d",
-  "2f6f6ae21e"
+  "2f6f6ae21e",
+  "78c0eaafc6",
+  "e1753404ea"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -3306,6 +3520,85 @@
     },
     "t": "2026-12-08T16:50:20-03:00"
    }
+  },
+  "placa-20261208-174638-en-medio-de-las-criticas": {
+   "id": "placa-20261208-174638-en-medio-de-las-criticas",
+   "estado": "pendiente",
+   "creado": "2026-12-08T17:46:39-03:00",
+   "programado": "2026-12-08T20:00:00-03:00",
+   "hora": "20:00",
+   "tipo": "comparacion",
+   "motor": "gemini-3.7-flash",
+   "placa": {
+    "elegida": 2,
+    "tipo": "comparacion",
+    "contexto": "Según reportaron medios como Perfil y El Destape, Javier Milei y Marco Lavagna discreparon por la UCA",
+    "titulo": "Debate entre *Milei* y *Lavagna* por la pobreza",
+    "opcion_a": "",
+    "opcion_b": "",
+    "valor": "",
+    "etiqueta": "",
+    "izq": {
+     "titulo": "Postura de Javier Milei",
+     "valor": "Cuestiona informe UCA"
+    },
+    "der": {
+     "titulo": "Postura de Marco Lavagna",
+     "valor": "Defiende medición UCA"
+    },
+    "titular": "Según diversos medios, Milei rechazó el índice de pobreza de la UCA y Lavagna respaldó el informe",
+    "frase": "Mientras el Presidente cuestiona la medición técnica, el extitular del INDEC defiende la rigurosidad del estudio.",
+    "pregunta": "¿Qué argumentos reflejan con mayor precisión la situación social?",
+    "buscar_imagen": "Javier Milei Marco Lavagna debate",
+    "caption": "Según informaron medios como Perfil y El Destape, el presidente Javier Milei desestimó las recientes cifras de pobreza presentadas por la UCA, mientras que el extitular del INDEC, Marco Lavagna, respaldó públicamente la validez metodológica del informe. ¿Qué argumentos reflejan con mayor precisión la situación social?"
+   },
+   "caption": "Según informaron medios como Perfil y El Destape, el presidente Javier Milei desestimó las recientes cifras de pobreza presentadas por la UCA, mientras que el extitular del INDEC, Marco Lavagna, respaldó públicamente la validez metodológica del informe. ¿Qué argumentos reflejan con mayor precisión la situación social?\n\n📰 Fuente: La Derecha Diario, Agencia Noticias Argentinas, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia",
+   "prueba": false,
+   "noticia": {
+    "id": "e1753404ea",
+    "titulo": "En medio de las críticas de Javier Milei, el extitular del INDEC respaldó el último informe de pobreza de la UCA",
+    "fuente": "La Derecha Diario",
+    "fuentes": [
+     "La Derecha Diario",
+     "Agencia Noticias Argentinas",
+     "El Destape",
+     "MDZ Online",
+     "C5N",
+     "0221",
+     "Flipr.news",
+     "Diario Río Negro",
+     "Tiempo Argentino",
+     "Urgente24",
+     "Filo News",
+     "Diario Popular"
+    ],
+    "link": "https://derechadiario.com.ar/economia/milei-abrio-posibilidad-recomprar-deuda-argentina-bonos-alcanzan-precios-bajos",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "comparacion"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 26
   }
  },
  "fotos_pedidas": {
@@ -3343,6 +3636,11 @@
    "texto": "Agustín Salvia en conferencia de prensa hablando de pobreza",
    "n": 1,
    "ultima": "2026-12-08T11:40:06-03:00"
+  },
+  "jose lopez revoleando bolsos convento": {
+   "texto": "José López revoleando bolsos convento",
+   "n": 1,
+   "ultima": "2026-12-08T17:39:24-03:00"
   }
  },
  "clips_vistos": [
@@ -3446,10 +3744,10 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 4,
+  "publicaciones": 2,
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 0,
-  "t": "2026-12-08T17:25:57-03:00"
+  "t": "2026-12-08T17:37:23-03:00"
  }
 }
