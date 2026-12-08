@@ -276,13 +276,23 @@
   },
   "largo": {
     "activo": true,
-    "dias": [0, 1, 2, 3, 4],
+    "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "hora_publicacion": "20:30",
-    "palabras": [1450, 1950],
+    "palabras": [
+      2150,
+      2700
+    ],
     "historias": 5,
     "facebook": true,
     "youtube": false,
-    "_explicacion": "Episodio horizontal de 8 a 12 minutos (lunes a viernes), por ahora solo en Facebook (YouTube se suma cuando se conecte el canal). Se arma a las 7:30 con el cupo de la IA recién renovado y queda programado para salir a hora_publicacion (hora Argentina). dias: 0 = lunes … 6 = domingo."
+    "_explicacion": "Episodio horizontal de 8 a 12 minutos (lunes a viernes), por ahora solo en Facebook (YouTube se suma cuando se conecte el canal). Se arma a las 7:30 con el cupo de la IA recién renovado y queda programado para salir a hora_publicacion (hora Argentina). dias: 0 = lunes … 6 = domingo.",
+    "_palabras": "la voz lee ~215 palabras por minuto: 2150 palabras ≈ 10 minutos, así nunca queda por debajo de 8 (los anuncios en el medio arrancan a los 8 minutos)"
   },
   "meta": {
     "version": "v27.0",
@@ -390,5 +400,10 @@
         "bando": "opositor"
       }
     ]
+  },
+  "ola": {
+    "x_min": 2.5,
+    "min_vistas": 10000,
+    "_explicacion": "un video de un referente que va 2,5 veces arriba de lo normal de su canal y ya tiene 10 mil vistas dispara un reel"
   }
 }
