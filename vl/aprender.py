@@ -62,7 +62,9 @@ def senales(m, dur):
          "shares": (m.get("shares") or 0) / alc,
          "saved": (m.get("saved") or 0) / alc,
          "likes": (m.get("likes") or 0) / alc,
-         "comments": (m.get("comments") or 0) / alc,
+         # las respuestas de la propia página también cuentan como comentarios en Instagram: se restan, si no el sistema
+         # "aprendería" que rinden mejor los reels donde más contestó él mismo
+         "comments": max(0, (m.get("comments") or 0) - (m.get("respuestas_pagina") or 0)) / alc,
          "visto": min(1.5, (m.get("ig_reels_avg_watch_time") or 0) / 1000.0 / max(1, dur))}
     if m.get("reels_skip_rate") is not None:
         sk = m["reels_skip_rate"]
