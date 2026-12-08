@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:56:44-03:00",
+ "actualizado": "2026-12-08T09:08:17-03:00",
  "ids": {
   "@NeuraMedia": "UC-40U87JsevMIMn7PMw4jPw",
   "@LaDerechaDiario": "UCONsn2mRB7JypSlCZ451gaA",
@@ -7,6 +7,10 @@
   "@c5n": "UCFgk2Q2mVO1BklRQhSv6p0w"
  },
  "afines": [
+  {
+   "canal": "Agarrá la Pala",
+   "titulo": "ENTRARON A ESTANCIA DE LÁZARO BÁEZ Y LO QUE DESCUBREN NO SE PUEDE CREER: \"EL LIBRO LA GRAN ESTAFA\""
+  },
   {
    "canal": "Agarrá la Pala",
    "titulo": "PAGNI COLAPSÓ POR JUGADA MAESTRA DE MILEI QUE CAMBIA TODO EN ARGENTINA: \"DIFICIL DE EXPLICAR\""
@@ -34,10 +38,6 @@
   {
    "canal": "Agarrá la Pala",
    "titulo": "KICILLOF DESTRUYE EL ESTADO DE LA PROVINCIA Y FORMÓ SU FÁBRICA DE ÑOQUIS: \"42.000 EMPLEADOS NUEVOS\""
-  },
-  {
-   "canal": "Agarrá la Pala",
-   "titulo": "MILEI LA ROMPE EN ACTO HISTÓRICO Y MALENA TIRÓ UNA BOMBA A LOS KUKAS: \"ESTÁ CLARO, QUIERE REELEGIR\""
   },
   {
    "canal": "La Derecha Diario TV",
@@ -73,14 +73,6 @@
   }
  ],
  "opositores": [
-  {
-   "canal": "Gelatina",
-   "titulo": "Pilar Gamboa en Comedia"
-  },
-  {
-   "canal": "Gelatina",
-   "titulo": "Pilar GAMBOA | COMEDIA con Adrián LAKERMAN"
-  },
   {
    "canal": "Blender",
    "titulo": "¿Dónde está el ORO de los argentinos? JUAN MANUEL OLMOS: \"No está en Suiza\" | BLENDER CONVERSA"
@@ -147,16 +139,16 @@
   }
  ],
  "tendencias": [
+  "pensión",
+  "accidente",
+  "0223",
+  "neyen rivarola",
+  "luciano castro",
   "clima",
   "weather",
   "clima tandil",
-  "diario panorama",
-  "cindy crawford",
-  "8 de diciembre que se celebra",
-  "messi",
-  "isack hadjar",
-  "cascadia",
-  "nazareno casero"
+  "clima santa fe",
+  "diario panorama"
  ],
  "estado": {
   "Agarrá la Pala": 15,
@@ -164,26 +156,25 @@
   "Neura": 0,
   "La Derecha Diario TV": 15,
   "La Derecha Diario": 0,
-  "Gelatina": 2,
+  "Gelatina": 0,
   "Blender": 15,
-  "C5N": 10,
+  "C5N": 9,
   "Google Tendencias": 10
  },
  "calientes": {
+  "clima": 3.6,
   "argentina": 3.2,
   "uca": 2.6,
   "dolares": 2.6,
   "escandalo": 2.4,
-  "clima": 2.4,
-  "gamboa": 2.0,
-  "comedia": 2.0,
-  "pilar": 2.0,
-  "manuel": 2.0,
-  "olmos": 2.0,
   "blender": 2.0,
+  "olmos": 2.0,
+  "manuel": 2.0,
   "juan": 2.0,
   "pasar": 2.0,
   "semana": 2.0,
+  "entraron": 1.8,
+  "baez": 1.8,
   "cambia": 1.8,
   "debate": 1.8,
   "gobierno": 1.8,
@@ -192,12 +183,10 @@
   "pobreza": 1.8,
   "fabrica": 1.8,
   "menos": 1.8,
-  "mariano": 1.6,
   "perez": 1.6,
   "zurda": 1.6,
+  "mariano": 1.6,
   "anti": 1.6,
-  "quiere": 1.6,
-  "bomba": 1.6,
   "explica": 1.6
  }
 }
