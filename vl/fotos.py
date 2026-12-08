@@ -252,6 +252,21 @@ PERSONAS = {
     'Vladimir Putin': ('vladimir-putin', [r"\bvladimir putin\b", r"\bputin\b"]),
     'Xi Jinping': ('xi-jinping', [r"\bxi jinping\b"]),
     'Emmanuel Macron': ('emmanuel-macron', [r"\bemmanuel macron\b", r"\bmacron\b"]),
+    # --- figuras históricas (las fotos de ellos van en sepia cuando se habla del pasado) ---
+    'Fernando de la Rúa': ('fernando-de-la-rua', [r"\bde la rua\b"]),
+    'Domingo Cavallo': ('domingo-cavallo', [r"\bcavallo\b"]),
+    'Carlos Menem': ('carlos-menem', [r"\bcarlos (saul )?menem\b", r"\bel menemismo\b"]),
+    'Eduardo Duhalde': ('eduardo-duhalde', [r"\bduhalde\b"]),
+    'Raúl Alfonsín': ('raul-alfonsin', [r"\balfonsin\b"]),
+    'Juan Domingo Perón': ('juan-domingo-peron', [r"\bperon\b"]),
+    'Eva Perón': ('eva-peron', [r"\bevita\b", r"\beva peron\b"]),
+    'Néstor Kirchner': ('nestor-kirchner', [r"\bnestor( kirchner)?\b"]),
+    'Mauricio Macri (presidente 2015-2019)': ('mauricio-macri-2015', [r"\bmacrismo\b"]),
+    'Arturo Frondizi': ('arturo-frondizi', [r"\bfrondizi\b"]),
+    'José Alfredo Martínez de Hoz': ('martinez-de-hoz', [r"\bmartinez de hoz\b"]),
+    'Juan Bautista Alberdi': ('juan-bautista-alberdi', [r"\balberdi\b"]),
+    'Domingo Faustino Sarmiento': ('domingo-sarmiento', [r"\bsarmiento\b"]),
+    'Julio Argentino Roca': ('julio-argentino-roca', [r"\bjulio a(rgentino)?\.? roca\b"]),
 }
 LUGARES = {
     "Casa Rosada": ("casa-rosada", [r"\bcasa rosada\b"]),
