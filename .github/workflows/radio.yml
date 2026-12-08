@@ -31,6 +31,7 @@ jobs:
       issues: write
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       VL_RADIO: ${{ github.event.inputs.radio }}
       VL_MINUTOS: ${{ github.event.inputs.minutos }}
