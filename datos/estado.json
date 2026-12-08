@@ -2168,7 +2168,7 @@
   },
   "20261208-194451-el-riesgo-pais-perforo-los-900": {
    "id": "20261208-194451-el-riesgo-pais-perforo-los-900",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-08T19:48:38-03:00",
    "programado": "2026-12-08T21:30:00-03:00",
    "hora": "21:30",
@@ -2342,7 +2342,8 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 27
+   "issue": 27,
+   "aprobado_por_silencio": true
   }
  },
  "brazos": {
@@ -4033,15 +4034,22 @@
   "¡Muchas gracias por estar siempre bancando, genio! ¡Te mandamos un abrazo fuerte!",
   "¡De diez ese aplauso! Gracias por la buena onda de siempre, ¡abrazo enorme!"
  ],
- "comentarios_reintentos": {},
+ "comentarios_reintentos": {
+  "ig:18166856320443504": 1,
+  "ig:18229176349338758": 1
+ },
  "vistos_v2": true,
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 5,
-  "nuevos": 0,
+  "publicaciones": 4,
+  "nuevos": 2,
   "respondidos": 0,
   "errores_lectura": 0,
-  "t": "2026-12-08T19:52:47-03:00"
+  "t": "2026-12-08T20:45:17-03:00"
+ },
+ "comentarios_motivos": {
+  "fecha": "2026-12-08",
+  "verificador: largo": 2
  }
 }
