@@ -1909,7 +1909,7 @@
   },
   "20261208-173924-el-plan-de-milei-para-recompra": {
    "id": "20261208-173924-el-plan-de-milei-para-recompra",
-   "estado": "pendiente",
+   "estado": "publicado",
    "creado": "2026-12-08T17:42:40-03:00",
    "programado": "2026-12-08T18:30:00-03:00",
    "hora": "18:30",
@@ -2107,7 +2107,13 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 25
+   "issue": 25,
+   "aprobado_por_silencio": true,
+   "publicado": "2026-12-08T18:41:23-03:00",
+   "media_id": "18124873354964867",
+   "permalink": "https://www.instagram.com/reel/Dgs_dSeRIpA/",
+   "facebook_id": "2097268117617888",
+   "respuestas": 0
   }
  },
  "brazos": {
@@ -3523,7 +3529,7 @@
   },
   "placa-20261208-174638-en-medio-de-las-criticas": {
    "id": "placa-20261208-174638-en-medio-de-las-criticas",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "creado": "2026-12-08T17:46:39-03:00",
    "programado": "2026-12-08T20:00:00-03:00",
    "hora": "20:00",
@@ -3748,6 +3754,6 @@
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 0,
-  "t": "2026-12-08T17:48:17-03:00"
+  "t": "2026-12-08T18:41:44-03:00"
  }
 }
