@@ -38,6 +38,14 @@ def main():
             print("  ✗", e, "→ se van a usar plantillas")
     else:
         print("  — sin GEMINI_API_KEY: se usan plantillas (funciona, pero menos creativo)")
+    k2 = os.environ.get("GEMINI_API_KEY_2")
+    if k2:
+        import requests
+        r2 = requests.get("https://generativelanguage.googleapis.com/v1beta/models", params={"key": k2}, timeout=30)
+        print("  %s segunda clave (comentarios, radio, estudio y respaldo si se agota el cupo): %s"
+              % ("✓" if r2.status_code == 200 else "✗", "anda" if r2.status_code == 200 else "error %s" % r2.status_code))
+    else:
+        print("  — sin GEMINI_API_KEY_2: todo usa una sola clave (cargala para duplicar el cupo gratis)")
 
     print("\n== Voz ==")
     try:

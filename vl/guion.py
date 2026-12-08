@@ -535,6 +535,10 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
             except Exception as e:
                 log("Comparación de fotos no disponible:", e)
             try:
+                _cat = imagenes.coherencia(g, _cat, n.get("titulo", "") + " " + n.get("resumen", ""))
+            except Exception as e:
+                log("Revisión de coherencia de fotos no disponible:", e)
+            try:
                 _cat = imagenes.variar(g, _cat)
             except Exception as e:
                 log("Variedad de fotos no disponible:", e)
