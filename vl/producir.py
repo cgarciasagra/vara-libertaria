@@ -14,7 +14,7 @@ Uso:  python -m vl.producir            → el próximo horario
       python -m vl.producir prueba     → uno sin internet (noticia y voz de ejemplo), para ver cómo queda
 """
 import os, re, sys, json, random, subprocess, time, glob, datetime
-from .comun import RAIZ, MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, ahora, iso, desde_iso, duracion, slug, log
+from .comun import RAIZ, MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, ahora, iso, desde_iso, duracion, slug, log, norm
 from . import aprender, guion, noticias
 
 FPS = 30
@@ -321,7 +321,33 @@ def caption(g, noticia, c):
                 audios.append("🎧 Audio: %s%s" % (x.get("canal") or "archivo", (" · " + x["url"]) if x.get("url") else ""))
     except Exception:
         pass
-    return "\n".join([g.get("caption", "").strip(), "", "📰 Fuente: " + fuente] + audios + ["", " ".join(tags[:9])])
+    return "\n".join([g.get("caption", "").strip()] + _promo_largo(noticia) + ["", "📰 Fuente: " + fuente] + audios + ["", " ".join(tags[:9])])
+
+
+def _promo_largo(noticia):
+    """Si hoy sale un episodio largo que cuenta esta misma historia, el reel lo anuncia (el largo paga mucho más por vista).
+    No pide compartir ni comentar: solo avisa dónde está la historia completa."""
+    try:
+        from . import largo
+        from .comun import desde_iso
+        pal = lambda t: {w for w in re.findall(r"[a-z]{5,}", norm(t))}
+        mia = pal(noticia.get("titulo", ""))
+        for v in largo.leer().get("videos", {}).values():
+            cuando = v.get("programado")
+            if not cuando or v.get("prueba") or not v.get("facebook_id"):
+                continue
+            t = desde_iso(cuando)
+            if t.date() != ahora().date() or t <= ahora():
+                continue
+            for h in v.get("historias", []):
+                otra = pal(h)
+                if mia and otra and len(mia & otra) / min(len(mia), len(otra)) >= 0.4:
+                    otras = len(v.get("historias", [])) - 1
+                    return ["", "🎬 La historia completa%s, hoy a las %s en el video largo de nuestra página de Facebook."
+                            % ((" (y otras %d)" % otras) if otras > 0 else "", t.strftime("%H:%M"))]
+    except Exception as e:
+        log("Promo del episodio largo no disponible:", str(e)[:100])
+    return []
 
 
 def noticia_prueba():

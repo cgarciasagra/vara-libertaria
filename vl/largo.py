@@ -408,7 +408,7 @@ def escribir(c, est, items, dichos, L, idi):
             problemas.append(("Too long: %d words, max %d." if idi == "en" else "Muy largo: %d palabras, máximo %d.") % (n_pal, hi))
         if len(marcas) < 3:
             problemas.append("At least 3 chapters (cold open + 2 stories or more)." if idi == "en" else "Al menos 3 capítulos.")
-        if problemas and intento == 2 and n_pal >= lo * 0.8 and all(re.search(r"Too short|Muy corto", p) for p in problemas):
+        if problemas and intento == 2 and n_pal >= lo * 0.9 and all(re.search(r"Too short|Muy corto", p) for p in problemas):
             log("Último intento: el episodio queda algo más corto (%d palabras) pero sin errores; sale igual" % n_pal)
             problemas = []
         if not problemas:

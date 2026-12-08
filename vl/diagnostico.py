@@ -46,6 +46,12 @@ def main():
               % ("✓" if r2.status_code == 200 else "✗", "anda" if r2.status_code == 200 else "error %s" % r2.status_code))
     else:
         print("  — sin GEMINI_API_KEY_2: todo usa una sola clave (cargala para duplicar el cupo gratis)")
+    k3 = os.environ.get("GEMINI_API_KEY_3")
+    if k3:
+        import requests
+        r3 = requests.get("https://generativelanguage.googleapis.com/v1beta/models", params={"key": k3}, timeout=30)
+        print("  %s tercera clave (respaldo de todo, sobre todo de la voz): %s"
+              % ("✓" if r3.status_code == 200 else "✗", "anda" if r3.status_code == 200 else "error %s" % r3.status_code))
 
     print("\n== Voz ==")
     try:

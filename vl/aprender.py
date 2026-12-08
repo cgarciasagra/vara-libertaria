@@ -22,7 +22,9 @@ Además, los mejores y peores ganchos (y los motivos de tus descartes) se le pas
 import random, math
 
 FOCO = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "imagenes", "angulo")
-PESOS = {"comments": 0.25, "shares": 0.20, "visto": 0.15, "no_salteo": 0.15, "reach": 0.10, "likes": 0.10, "saved": 0.05}
+# compartidos y retención arriba: Instagram casi no recomienda política a quien no te sigue (crece por compartidos) y
+# Facebook no paga vistas de menos de 5 segundos (por eso pesa que no lo pasen de largo)
+PESOS = {"shares": 0.25, "no_salteo": 0.20, "comments": 0.20, "visto": 0.15, "reach": 0.10, "likes": 0.05, "saved": 0.05}
 
 
 def _brazo(estado, grupo, clave):

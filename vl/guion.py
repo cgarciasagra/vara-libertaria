@@ -62,6 +62,9 @@ CIERRES = {
     "pregunta_directa": "una pregunta abierta que obligue a opinar (sin decir 'comentá')",
     "eleccion_binaria": "dos opciones opuestas para que elijan bando, por ejemplo '¿X o Y?'",
     "desafio_dato": "un desafío: 'Si tenés un dato que diga lo contrario, te leo'",
+    # lo que más se comparte por privado: un video que "le habla" a alguien que conocés. Nunca se pide compartir ni etiquetar.
+    "dedicatoria": ("una dedicatoria final que retrate a un tipo de persona que todos conocen, ej. 'Esto es para el que todavía dice que "
+                    "con Alberto estábamos mejor' (SIN pedir que lo compartan, lo manden ni etiqueten), seguida de una pregunta corta"),
 }
 DUR_PALABRAS = {"corto": (45, 75), "medio": (80, 120), "largo": (150, 200), "extendido": (230, 300)}
 VISUALES = ["titular", "dato", "comparacion", "ironia", "lista", "cita", "clip"]
@@ -85,6 +88,10 @@ REGLAS QUE NUNCA SE ROMPEN (si se rompen, el reel se descarta):
 10. CONTEXTO: en los primeros 5 segundos tiene que quedar claro QUÉ pasó (quién hizo qué, y si es 'otra vez', 'en la era Milei', etc.)
    para alguien que no leyó la noticia. Nunca un número suelto sin explicar qué es.
 9. Datos históricos (lo que hicieron antes) SOLO de la lista HECHOS HISTÓRICOS VERIFICADOS, con sus números exactos.
+11. APORTE PROPIO (Meta solo monetiza y recomienda lo ORIGINAL): todo reel lleva al menos un bloque 'dato', 'comparacion' o 'lista'
+   con la información ordenada por nosotros, o un 'clip'/'cita' que después se rebate con datos. Nunca solo voz sobre fotos.
+12. LOS PRIMEROS 5 SEGUNDOS PAGAN: Facebook no cuenta (ni paga) las vistas de menos de 5 segundos. El gancho tiene que generar una
+   pregunta en la cabeza del que mira que recién se responde más adelante ("…y lo peor viene después").
 """
 
 FORMATO = """Devolvé SOLO un JSON con esta forma:

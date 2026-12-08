@@ -31,7 +31,8 @@ def _modulo_llamador():
 def _claves(modulo):
     k1 = (_os.environ.get("GEMINI_API_KEY") or "").strip()
     k2 = (_os.environ.get("GEMINI_API_KEY_2") or "").strip()
-    orden = [k2, k1] if modulo in _DE_FONDO else [k1, k2]
+    k3 = (_os.environ.get("GEMINI_API_KEY_3") or "").strip()   # opcional: tercera clave, de respaldo para todo (sobre todo la voz)
+    orden = [k2, k3, k1] if modulo in _DE_FONDO else [k1, k3, k2]
     return [k for i, k in enumerate(orden) if k and k not in orden[:i]]
 
 
