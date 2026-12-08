@@ -36,7 +36,6 @@ jobs:
       VL_MINUTOS: ${{ github.event.inputs.minutos }}
       # sin esto, si GitHub arranca el horario con más de 45 min de atraso (pasa seguido), no graba nada en todo el día
       VL_CRON: ${{ github.event.schedule }}
-      VL_CRON: ${{ github.event.schedule }}
     steps:
       - uses: actions/checkout@v4
         with:
