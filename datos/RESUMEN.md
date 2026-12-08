@@ -1,15 +1,15 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 08/12/2026 16:50_
+_Actualizado: 08/12/2026 19:40_
 
-**Reels publicados:** 3 · **Reels por día ahora:** 3
+**Reels publicados:** 4 · **Reels por día ahora:** 3
 
 ## Temas de noticia
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | gremios | 1 | 50% |
-| economia | 2 | 50% |
+| economia | 3 | 50% |
 | kirchnerismo | 4 | 40% |
 | politica | 5 | 40% |
 
@@ -18,7 +18,7 @@ _Actualizado: 08/12/2026 16:50_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | ironia_seca | 1 | 50% |
-| burla_exagerada | 1 | 50% |
+| burla_exagerada | 2 | 50% |
 | cargada_futbolera | 3 | 50% |
 | dato_frio | 3 | 40% |
 | relato_suspenso | 4 | 40% |
@@ -29,7 +29,7 @@ _Actualizado: 08/12/2026 16:50_
 |---|---|---|
 | pregunta_incomoda | 0 | 50% |
 | dato_shock | 4 | 50% |
-| mientras_tanto | 1 | 50% |
+| mientras_tanto | 2 | 50% |
 | te_acordas | 4 | 50% |
 | spoiler | 3 | 33% |
 
@@ -37,7 +37,7 @@ _Actualizado: 08/12/2026 16:50_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| pregunta_directa | 3 | 50% |
+| pregunta_directa | 4 | 50% |
 | desafio_dato | 5 | 50% |
 | dedicatoria | 1 | 50% |
 | eleccion_binaria | 3 | 33% |
@@ -47,7 +47,7 @@ _Actualizado: 08/12/2026 16:50_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | extendido | 7 | 75% |
-| largo | 1 | 73% |
+| largo | 2 | 73% |
 | medio | 1 | 50% |
 | corto | 3 | 40% |
 
@@ -65,7 +65,7 @@ _Actualizado: 08/12/2026 16:50_
 | 16:00 | 1 | 50% |
 | 23:27 | 1 | 50% |
 | 13:00 | 1 | 50% |
-| 18:30 | 1 | 40% |
+| 18:30 | 2 | 40% |
 | 21:30 | 1 | 40% |
 
 ## Voz
@@ -76,7 +76,7 @@ _Actualizado: 08/12/2026 16:50_
 | gemini:Fenrir | 0 | 50% |
 | gemini:Charon | 6 | 50% |
 | gemini:Orus | 0 | 50% |
-| gemini:Puck | 5 | 33% |
+| gemini:Puck | 6 | 33% |
 
 ## Estilo visual
 
@@ -84,6 +84,11 @@ _Actualizado: 08/12/2026 16:50_
 |---|---|---|
 | diario | 2 | 50% |
 | pizarra | 2 | 50% |
+| violeta | 1 | 50% |
+| alerta | 0 | 50% |
 | leon | 5 | 40% |
 | neon | 3 | 40% |
 
+## Los 5 mejores reels
+
+- **0.50** · "La CGT volvió a opinar de economía, pero se olvidaron de mirar los datos." · alcance 171 · comentarios 9 · compartidos 1 · [ver](https://www.instagram.com/reel/DgqOnbNA4gk/)
