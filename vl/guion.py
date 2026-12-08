@@ -455,6 +455,40 @@ class SinIA(RuntimeError):
     pass
 
 
+def _reparar(g, problemas):
+    """Si el verificador solo objetó números o citas sueltas, saca los bloques del medio que los tienen
+    (en vez de tirar el guion entero y quedarse sin reel). Devuelve el guion arreglado o None."""
+    import copy
+    nums = re.findall(r"(?:El número|The number) '([^']+)'", " ".join(problemas))
+    citas = re.findall(r"(?:La cita|The quote) \"([^\"]+)\"", " ".join(problemas))
+    otros = [p for p in problemas if not re.match(r"(El número|The number|La cita|The quote|La voz tiene|The voiceover has)", p)]
+    if otros or not (nums or citas):
+        return None
+    g2 = copy.deepcopy(g)
+    beats = g2.get("beats", [])
+    malos = set()
+    for i, b in enumerate(beats):
+        t = json.dumps(b, ensure_ascii=False)
+        if any(re.search(r"(?<![\w.,])%s(?![\w])" % re.escape(n), t) for n in nums) or any(ci[:40] in t for ci in citas):
+            malos.add(i)
+    if not malos or 0 in malos or len(beats) - 1 in malos or len(malos) > max(2, len(beats) // 3):
+        return None
+    g2["beats"] = [b for i, b in enumerate(beats) if i not in malos]
+    for k in ("gancho_pantalla", "caption"):
+        if any(n in str(g2.get(k, "")) for n in nums):
+            return None
+    return g2
+
+
+def _corto_aceptable(problemas):
+    """Un guion apenas corto (80% del mínimo o más) se acepta si es lo único que falta."""
+    for p in problemas:
+        m = re.match(r"(?:La voz tiene|The voiceover has) (\d+) .*?(\d+) (?:y|and) (\d+)", p)
+        if not m or int(m.group(1)) < 0.8 * int(m.group(2)):
+            return False
+    return True
+
+
 def escribir(est, cands, elec, c=None, permitir_plantilla=True):
     """Devuelve (guion, noticia, info). Si no hay IA: plantilla, o SinIA si no se permite (en producción
     un reel de plantilla rinde poco: es mejor esperar al próximo turno)."""
@@ -504,6 +538,13 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
             except Exception as e:
                 log("Pedido de foto no registrado:", e)
             return g, n, {"motor": modelo, "intentos": intento + 1}
+        g2 = _reparar(g, problemas)
+        if g2 is not None:
+            p2 = verificar(g2, n, elec["duracion"], c)
+            if not p2 or _corto_aceptable(p2):
+                log("Guion reparado: saqué %d bloque(s) con datos sin respaldo (%s, intento %d)"
+                    % (len(g["beats"]) - len(g2["beats"]), modelo, intento + 1))
+                return g2, n, {"motor": modelo, "intentos": intento + 1, "reparado": True}
         log("Verificador rechazó el guion (intento %d): %s" % (intento + 1, "; ".join(problemas[:4])))
         previo = g
     if not permitir_plantilla:
