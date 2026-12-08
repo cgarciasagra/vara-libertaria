@@ -35,9 +35,9 @@ RADIOS = [
     {"id": "radio10", "radio": "Radio 10", "programa": "la mañana de Radio 10", "conductor": "",
      "bando": "opositor", "dias": [0, 1, 2, 3, 4], "desde": "06:00", "hasta": "11:30", "buscar": "Radio 10",
      "urls": ["https://radio10.stweb.tv/radio10/live/playlist.m3u8"]},
-    {"id": "observador", "radio": "El Observador 107.9", "programa": "Majul 1079", "conductor": "Luis Majul",
-     "bando": "afin", "dias": [0, 1, 2, 3, 4], "desde": "10:00", "hasta": "13:00", "buscar": "Observador",
-     "urls": []},
+    {"id": "observador", "radio": "El Observador 107.9", "programa": "#Majul1079", "conductor": "Luis Majul",
+     "bando": "afin", "dias": [0, 1, 2, 3, 4], "desde": "13:00", "hasta": "16:00", "buscar": "Observador",
+     "urls": ["https://redirector.dps.live/observador/aac/icecast.audio"]},   # la del reproductor oficial (elobservador1079.com.ar/player)
     {"id": "rivadavia-mediodia", "radio": "Radio Rivadavia", "programa": "el mediodía de Rivadavia", "conductor": "",
      "bando": "afin", "dias": [0, 1, 2, 3, 4], "desde": "12:00", "hasta": "15:00", "buscar": "Rivadavia",
      "urls": ["https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIAAAC.aac"]},
@@ -81,7 +81,7 @@ def empiezan_ahora(c):
     if len(cron) >= 2 and cron[0].isdigit() and cron[1].isdigit():
         # hora del horario programado (viene en UTC; Argentina es UTC-3): le tocan los programas que empiezan en la hora siguiente
         prog = t.replace(hour=(int(cron[1]) - 3) % 24, minute=int(cron[0]), second=0, microsecond=0)
-        return [r for r in hoy if 0 <= (_hoy_a(r["desde"]) - prog).total_seconds() <= 70 * 60
+        return [r for r in hoy if 0 <= (_hoy_a(r["desde"]) - prog).total_seconds() < 70 * 60
                 and (_hoy_a(r["hasta"]) - t).total_seconds() > 10 * 60]
     return [r for r in hoy if -15 * 60 <= (t - _hoy_a(r["desde"])).total_seconds() <= 45 * 60]
 
