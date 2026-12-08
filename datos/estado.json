@@ -1953,12 +1953,22 @@
    "frase": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "dato": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "comparacion": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "titular": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "angulo": {
@@ -2044,7 +2054,8 @@
   "e0144658e4",
   "9c3d6982df",
   "92ae128e06",
-  "655f3c23f5"
+  "655f3c23f5",
+  "bd1b56795d"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -2861,6 +2872,74 @@
    ],
    "fondo": "foto",
    "issue": 15
+  },
+  "placa-20261208-085527-causa-hotesur-los-sauces": {
+   "id": "placa-20261208-085527-causa-hotesur-los-sauces",
+   "estado": "pendiente",
+   "creado": "2026-12-08T08:55:46-03:00",
+   "programado": "2026-12-08T10:30:00-03:00",
+   "hora": "10:30",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 1,
+    "tipo": "frase",
+    "contexto": "La fiscalía detalló millonarias transferencias entre Lázaro Báez y los Kirchner",
+    "titulo": "La matriz de la *corrupción K*",
+    "frase": "Durante dos décadas hablaron de justicia social mientras contaban *millones de dólares*.",
+    "pregunta": "¿Alguien todavía defiende las maniobras de los Kirchner y Báez?",
+    "buscar_imagen": "Cristina Kirchner Lazaro Baez",
+    "caption": "La fiscalía expuso en el juicio Hotesur-Los Sauces cómo Lázaro Báez enviaba millones de dólares a la familia Kirchner. 📂💸 Mientras militaban el Estado presente, la realidad marcaba otra cosa. ⚖️ ¿Alguien todavía defiende las maniobras de los Kirchner y Báez?"
+   },
+   "caption": "La fiscalía expuso en el juicio Hotesur-Los Sauces cómo Lázaro Báez enviaba millones de dólares a la familia Kirchner. 📂💸 Mientras militaban el Estado presente, la realidad marcaba otra cosa. ⚖️ ¿Alguien todavía defiende las maniobras de los Kirchner y Báez?\n\n📰 Fuente: TN, MDZ Online, BHInfo\n\n#Milei #Argentina #politicaargentina #libertarios #noticias #economia",
+   "prueba": false,
+   "noticia": {
+    "id": "bd1b56795d",
+    "titulo": "Causa Hotesur-Los Sauces: detallaron maniobras millonarias entre Báez y Kirchner",
+    "fuente": "TN",
+    "fuentes": [
+     "TN",
+     "MDZ Online",
+     "BHInfo",
+     "Mnews",
+     "Info del Estero",
+     "Sin Filtro",
+     "Mirador Provincial",
+     "El Canciller",
+     "El Ocho",
+     "El Esquiu",
+     "Diario de Cuyo",
+     "Radio Bicentenario",
+     "El Liberal",
+     "Tiempo de San Juan"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcUZLcmtXQVRGSE1BYUlLNGFVMXh1bzRYai1FRWs2NkZleThtQ3FfMjNaRTM5THBBQ3A3M2xzVWRsWXZFdmZSWFFUODBadTFPTFIwcWdxbUg3MnZfc3BncU5oNlRpSTZsODdUTjVBcU82cGZTeXNGQU1CbDFkU2xZVURISl9lZFBseU4tSFZUazZiTW1lRkhDcnhWNXZKcERuX1FMem52NHFNcWtwMUd4V3BQcnBtTlZ4MVc0Qm81NG1SNmpFRWlKeGxtQTRNNG9yTV8wVU1ZeWVObWVKT3fSAfIBQVVfeXFMTldEQmRqZE1QYWhleXNtWlA0ODZVRGhlV3paVVIzOEt5Ty16RmVLeV9jQmdBTktGN05sRjExbHpEdld3ZjJCclA1MzZjUjhxNGFqZ2s2QU9OcWN4UU9jZ2VjOWxNVEQ2TE5ZOXpaT3VsbEF6RzNBekVHbG9wQldYUG9lLVY2SnBsU1ptTlMyNGhLaTNJb0JnN1A1T2xMYVdoR3Qybmk3eFJ0eFZWLXZqWFZkNHZMbnBVNTJyeHN6QVFZVm85WlFBMEoxZ3FFckhiMUI1WThXOEdvakdycVd6WGpPN3NBT1Rxb01WQ21LM1BvVFE?oc=5",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 21
   }
  },
  "fotos_pedidas": {
