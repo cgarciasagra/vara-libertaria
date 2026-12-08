@@ -1713,6 +1713,169 @@
      "_error": null
     }
    }
+  },
+  "20261208-114006-milei-volvio-a-cruzar-a-agusti": {
+   "id": "20261208-114006-milei-volvio-a-cruzar-a-agusti",
+   "estado": "pendiente",
+   "creado": "2026-12-08T11:46:27-03:00",
+   "programado": "2026-12-08T13:00:00-03:00",
+   "hora": "13:00",
+   "noticia": {
+    "id": "2f6f6ae21e",
+    "titulo": "Milei volvió a cruzar a Agustín Salvia por la pobreza",
+    "fuente": "La Nación",
+    "fuentes": [
+     "La Nación",
+     "Clarín",
+     "Ámbito",
+     "TN",
+     "La Derecha Diario",
+     "Impacto Castex",
+     "Radio del Plata",
+     "La Izquierda Diario"
+    ],
+    "link": "https://www.lanacion.com.ar/politica/el-video-de-agustin-salvia-con-francisco-y-prevost-que-se-viralizo-en-medio-de-la-tension-entre-nid07122026/",
+    "tema": "economia"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "MILEI CONTRA LA UCA",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Javier Milei volvió a cruzar duramente al titular del Observatorio de la UCA, Agustín Salvia, marcando la cancha sobre las mediciones de pobreza en Argentina.",
+      "imagen": "javier-milei-sorprendido-senalando"
+     },
+     {
+      "visual": "titular",
+      "voz": "El Presidente cuestionó los datos del sociólogo de la Universidad Católica y expuso lo que considera una clara intencionalidad ideológica detrás del informe.",
+      "titular": "Milei volvió a cruzar a Agustín Salvia por la pobreza",
+      "imagen": "auto-universidad-catolica-argentina-edificio"
+     },
+     {
+      "visual": "cita",
+      "voz": "Escuchá la frase sin vueltas que publicó el propio mandatario en sus redes para definir la situación:",
+      "cita": "La manipulación política es clara",
+      "autor": "Javier Milei",
+      "imagen": "javier-milei-bravo"
+     },
+     {
+      "visual": "dato",
+      "voz": "Para entender por qué se armó semejante revuelo, hay que recordar de dónde venimos. En diciembre de 2023, el mes en que asumió el actual gobierno, la inflación mensual del INDEC trepó al 25,5%. Hoy, en octubre de 2026, ese número se redujo al 2,2% mensual.",
+      "valor": "2,2%",
+      "etiqueta": "Inflación mensual de octubre",
+      "direccion": "baja",
+      "imagen": "auto-sede-central-indec-buenos-aires"
+     },
+     {
+      "visual": "comparacion",
+      "voz": "El contraste con el último año del gobierno kirchnerista es total. En 2023, bajo la gestión de Alberto Fernández y Sergio Massa como ministro de Economía, la pobreza oficial medida por el INDEC alcanzó el 41,7% y la inflación anual se disparó a un demoledor 211,4%.",
+      "izq": {
+       "titulo": "Pobreza K 2023",
+       "valor": "41,7%"
+      },
+      "der": {
+       "titulo": "Inflación K 2023",
+       "valor": "211,4%"
+      },
+      "imagen": "alberto-fernandez-banda-presidencial"
+     },
+     {
+      "visual": "lista",
+      "voz": "Además, los datos financieros de la gestión Milei muestran un ordenamiento histórico: la brecha entre el dólar blue y el oficial pasó del 147% al irse el gobierno anterior a tan solo 0,9% en la actualidad. Y el riesgo país cayó de 1.920 puntos a 951 puntos.",
+      "items": [
+       "Inflación mensual: 2,2%",
+       "Brecha cambiaria: 0,9%",
+       "Riesgo país: 951 pts"
+      ],
+      "imagen": "javier-milei-contento-balcon"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Pero llamativamente, justo cuando la emisión desenfrenada terminó, el dólar se estabilizó y la inflación cayó a niveles mínimos en años, algunos observatorios sociales descubren metodologías extremas para publicar informes catastróficos. Qué coincidencia tan conveniente para los sectores de la casta que militaron el silencio durante cuatro años seguidos.",
+      "pantalla": "¿Casualmente se acuerdan de medir ahora?",
+      "sello": "SORPRESA",
+      "imagen": "auto-luis-caputo-2"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Creés que estas mediciones académicas buscan reflejar la realidad con objetividad o responder a intereses de la oposición? Si tenés un dato que diga lo contrario, te leo en los comentarios.",
+      "pantalla": "¿Medición objetiva u operatividad política?"
+     }
+    ],
+    "caption": "Javier Milei volvió a cruzar al titular del Observatorio de la UCA, Agustín Salvia, tras el informe sobre la pobreza. Mientras la inflación mensual se ubica en 2,2% y la brecha cambiaria cayó al 0,9%, desde el Gobierno denuncian intencionalidad política. ¿Creés que estas mediciones reflejan la realidad o responden a intereses de la oposición? Si tenés un dato que diga lo contrario, te leo.",
+    "hashtags": [
+     "#Milei",
+     "#UCA",
+     "#Pobreza",
+     "#Economia",
+     "#Argentina"
+    ],
+    "titulo_youtube": "Milei cruzó a la UCA por el informe de pobreza: \"La manipulación es clara\"",
+    "es_humor": false,
+    "foto_que_falta": "Agustín Salvia en conferencia de prensa hablando de pobreza"
+   },
+   "estilo": {
+    "tono": "ironia_seca",
+    "gancho": "dato_shock",
+    "cierre": "desafio_dato",
+    "duracion": "extendido",
+    "angulo": "noticia",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Puck",
+   "tema_visual": "leon",
+   "duracion": 95.78,
+   "potencial": 0.8747,
+   "caption": "Javier Milei volvió a cruzar al titular del Observatorio de la UCA, Agustín Salvia, tras el informe sobre la pobreza. Mientras la inflación mensual se ubica en 2,2% y la brecha cambiaria cayó al 0,9%, desde el Gobierno denuncian intencionalidad política. ¿Creés que estas mediciones reflejan la realidad o responden a intereses de la oposición? Si tenés un dato que diga lo contrario, te leo.\n\n📰 Fuente: La Nación, Clarín, Ámbito\n\n#Milei #UCA #Pobreza #Economia #Argentina #politicaargentina #libertarios #noticias #kirchnerismo",
+   "titulo_youtube": "Milei cruzó a la UCA por el informe de pobreza: \"La manipulación es clara\"",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tono",
+     "ironia_seca"
+    ],
+    [
+     "gancho_tipo",
+     "dato_shock"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "hora",
+     "13:00"
+    ],
+    [
+     "voz",
+     "gemini:Puck"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ],
+    [
+     "angulo",
+     "noticia"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "issue": 23
   }
  },
  "brazos": {
@@ -1726,7 +1889,7 @@
    "extendido": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 6,
+    "usos": 7,
     "sembrado": true
    },
    "corto": {
@@ -1744,7 +1907,7 @@
    "ironia_seca": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "burla_exagerada": {
     "ok": 0.0,
@@ -1776,7 +1939,7 @@
    "dato_shock": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "mientras_tanto": {
     "ok": 0.0,
@@ -1808,7 +1971,7 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    },
    "dedicatoria": {
     "ok": 0.0,
@@ -1820,7 +1983,7 @@
    "leon": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "diario": {
     "ok": 0.0,
@@ -1857,7 +2020,7 @@
    "economia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "hora": {
@@ -1915,6 +2078,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "13:00": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -1931,7 +2099,7 @@
    "gemini:Puck": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 4
+    "usos": 5
    },
    "gemini:Charon": {
     "ok": 0.0,
@@ -1975,7 +2143,7 @@
    "noticia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "contradiccion": {
     "ok": 0.0,
@@ -2008,7 +2176,7 @@
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 6
+    "usos": 7
    },
    "sin": {
     "ok": 0.0,
@@ -2055,7 +2223,8 @@
   "9c3d6982df",
   "92ae128e06",
   "655f3c23f5",
-  "bd1b56795d"
+  "bd1b56795d",
+  "2f6f6ae21e"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -2875,7 +3044,7 @@
   },
   "placa-20261208-085527-causa-hotesur-los-sauces": {
    "id": "placa-20261208-085527-causa-hotesur-los-sauces",
-   "estado": "aprobado",
+   "estado": "publicado",
    "creado": "2026-12-08T08:55:46-03:00",
    "programado": "2026-12-08T10:30:00-03:00",
    "hora": "10:30",
@@ -2939,7 +3108,12 @@
     ]
    ],
    "fondo": "foto",
-   "issue": 21
+   "issue": 21,
+   "publicado": "2026-12-08T11:35:38-03:00",
+   "media_id": "17867905476692522",
+   "permalink": "https://www.instagram.com/p/DgsO0e1oBKd/",
+   "facebook_id": "122134633316847642",
+   "respuestas": 0
   }
  },
  "fotos_pedidas": {
@@ -2972,6 +3146,11 @@
    "texto": "Oscar Zago sonriendo en el Congreso",
    "n": 1,
    "ultima": "2026-12-07T23:28:29-03:00"
+  },
+  "agustin salvia en conferencia de prensa hablando de pobreza": {
+   "texto": "Agustín Salvia en conferencia de prensa hablando de pobreza",
+   "n": 1,
+   "ultima": "2026-12-08T11:40:06-03:00"
   }
  },
  "clips_vistos": [
