@@ -14,7 +14,7 @@ GUIONISTA · convierte la noticia en un guion irónico, picante y verificable
    Si falla, se lo devuelve a la IA con el error (hasta 3 veces). Si no hay IA o falla todo, usa plantillas.
 """
 import os, re, json, random, requests
-from .comun import cfg, norm, log
+from .comun import cfg, norm, log, ahora
 from . import aprender
 
 TONOS = {
@@ -447,6 +447,15 @@ def elegir_estilo(est, c, forzar=None):
          "cierre": aprender.elegir(est, "cierre", list(CIERRES)),
          "duracion": aprender.elegir(est, "duracion", durs),
          "angulo": aprender.elegir(est, "angulo", [a for a in ANGULOS if (a != "clip" or _hay_clips()) and (a != "antes_ahora" or _datos_hoy())])}
+    # un fragmento de radio MUY bueno (nota 8+) y fresco (menos de 6 h) no se deja vencer: el próximo reel lo usa
+    if not (forzar or {}).get("angulo"):
+        try:
+            from . import clips
+            lim = (ahora() - __import__("datetime").timedelta(hours=6)).isoformat()[:19]
+            if any(float(v.get("nota") or 0) >= 8 and str(v.get("fecha", ""))[:19] >= lim for v in clips.disponibles().values()):
+                e["angulo"] = "clip"
+        except Exception:
+            pass
     e.update(forzar or {})
     return e
 
