@@ -600,6 +600,52 @@ def elegir_estilo(est, c, forzar=None):
     return e
 
 
+# ---------------------------------------------------------------------------
+# CONTROL DE CALIDAD (09/12): el guion se pone nota antes de publicarse; si saca menos de 7, se reescribe
+# ---------------------------------------------------------------------------
+JUEZ = 'Sos el editor más exigente de reels políticos de Argentina. Te paso el guion de un reel vertical de 30 a 90 segundos.\nPonele una nota del 1 al 10 con este criterio (10 = imposible de dejar de mirar, como los mejores canales):\n1. GANCHO (0-2): máximo 14 palabras, nombra a alguien conocido, plantea un choque y abre una pregunta que se paga al final.\n2. COLUMNA (0-2): gira alrededor de lo que se dijo al aire o de un conflicto con nombres; NO es un resumen de diario.\n3. RITMO (0-2): una idea por bloque, frases cortas, cero relleno, ningún bloque vacío o repetido; cada bloque sube la apuesta.\n4. RESPUESTA (0-2): rebate o remata con datos concretos y actuales (no la misma historia vieja de siempre), con ironía que tenga gracia.\n5. CIERRE (0-2): lo más fuerte cerca del final, la última frase engancha con la primera y la pregunta se contesta fácil desde el celular.\nSé duro: un guion correcto pero chato es un 5. Devolvé SOLO JSON:\n{"nota": <número>, "fallas": ["<falla concreta>", ...], "arreglos": ["<cómo arreglarla, concreto: qué frase cambiar y por qué>", ...]}'
+
+
+def _calidad(g, n, elec, c):
+    """Lista de problemas de calidad (vacía = aprobado). Primero controles fijos (gratis); después la nota de la IA.
+    Si la IA no responde, el guion pasa igual: el control nunca deja sin reel."""
+    beats = g.get("beats") or []
+    prob = []
+    voz0 = str(beats[0].get("voz", "")) if beats else ""
+    if len(voz0.split()) > 16:
+        prob.append('El gancho tiene %d palabras: máximo 14. Arrancá en el golpe: un nombre, un choque, una promesa.' % len(voz0.split()))
+    for b in beats:
+        v = str(b.get("voz", "") or "")
+        for fr in re.split(r"(?<=[.!?…])\s+", v):
+            if len(fr.split()) > 24:
+                prob.append('Frase demasiado larga en el bloque \'%s\' ("%s…"): partila en frases de 4 a 12 palabras.' % (b.get("visual"), fr[:60])); break
+        if b.get("visual") == "lista" and len(b.get("items") or []) < 2:
+            prob.append("El bloque 'lista' necesita al menos 2 ítems; si no los hay, sacalo.")
+        if b.get("visual") == "comparacion" and not ((b.get("izq") or {}).get("valor") and (b.get("der") or {}).get("valor")):
+            prob.append("El bloque 'comparacion' necesita los dos valores (izq y der); si no hay datos, sacalo.")
+    if beats and len(str(beats[-1].get("voz", "")).split()) > 18:
+        prob.append('La pregunta final es larga: máximo 18 palabras, que se conteste fácil (sí/no o elegir entre dos).')
+    if prob:
+        return prob[:5]
+    if not c["ia"].get("control_calidad", True):
+        return []
+    minima = float(c["ia"].get("nota_minima_guion", 7))
+    try:
+        txt = json.dumps({"noticia": n.get("titulo", ""), "angulo": elec.get("angulo"),
+                          "beats": [{k: b.get(k) for k in ("visual", "voz", "pantalla", "items", "valor", "etiqueta", "clip") if b.get(k)} for b in beats]},
+                         ensure_ascii=False)
+        r, _m = _gemini(txt, c, sistema=JUEZ)
+        nota = float(r.get("nota") or 0)
+        g["_nota_calidad"] = nota
+        log('Control de calidad del guion: %.1f/10 · %s' % (nota, "; ".join(r.get("fallas") or [])[:300]))
+        if nota >= minima:
+            return []
+        return ['CALIDAD %.1f/10 (mínimo %.0f). Reescribilo mejorando esto: %s' % (nota, minima, " | ".join((r.get("arreglos") or r.get("fallas") or [])[:5]))]
+    except Exception as e:
+        log('Control de calidad no disponible (%s): el guion pasa igual' % str(e)[:150])
+        return []
+
+
 class SinIA(RuntimeError):
     pass
 
@@ -772,9 +818,14 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
                 log("Variedad de fotos no disponible:", e)
         if g.get("es_humor") or elec.get("angulo") == "cuento":
             g["es_humor"] = True
-            g["beats"][0]["tag"] = "HUMOR"
             if not str(g.get("caption", "")).startswith("😂"):
                 g["caption"] = "😂 Humor político · " + str(g.get("caption", ""))
+        if not problemas and intento < 2 and not g.get("_plantilla"):
+            problemas = _calidad(g, n, elec, c)
+            if problemas:
+                log('Control de calidad pide reescribir: ' + "; ".join(problemas)[:300])
+                previo = g
+                continue
         if not problemas:
             log("Guion aprobado por el verificador (%s, intento %d)" % (modelo, intento + 1))
             try:
