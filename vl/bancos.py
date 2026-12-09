@@ -99,7 +99,7 @@ def es_la_persona(im, nombre):
         buf = BytesIO()
         x = im.copy(); x.thumbnail((768, 768)); x.convert("RGB").save(buf, "JPEG", quality=85)
         datos = base64.b64encode(buf.getvalue()).decode()
-        pedido = ("¿Esta foto muestra claramente a %s (figura pública de la política o los medios)? Si no se ve bien la cara, "
+        pedido = ("¿Esta foto muestra claramente a %s (figura pública ARGENTINA de la política o los medios; ojo con homónimos de otros países)? Si no se ve bien la cara, "
                   "o es otra persona, o es un cartel, un dibujo o un grupo donde no se distingue, respondé NO. Respondé solo SI o NO." % nombre)
         for modelo in cfg()["ia"]["modelos_gemini"][:3]:
             r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % modelo,
@@ -124,7 +124,11 @@ def _wikipedia(q):
     lang = (cfg().get("youtube") or {}).get("idioma") or "es"
     api = "https://%s.wikipedia.org/w/api.php" % lang
     nombre = None
-    for extra in ({"titles": q, "redirects": 1}, {"generator": "search", "gsrsearch": q, "gsrlimit": 2}):
+    qn = re.sub(r"\s+Argentina$", "", q.strip())     # "José López Argentina": se busca con el país, pero el apellido es López
+    extras = ({"generator": "search", "gsrsearch": qn + " Argentina", "gsrlimit": 3},) if qn != q.strip() else \
+             ({"titles": q, "redirects": 1}, {"generator": "search", "gsrsearch": q, "gsrlimit": 2})
+    q = qn
+    for extra in extras:
         j = requests.get(api, headers=UA, timeout=30,
                          params=dict(extra, action="query", prop="pageimages", piprop="name", format="json")).json()
         for pag in sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
@@ -244,9 +248,11 @@ def _bajar(q, ind, excluir=(), n_ya=0, motores=None, persona=None):
     base = "auto-" + slug(q, 40)
     hallado = None
     palabras = q.split()
-    intentos = [q] + ([" ".join(palabras[:3])] if len(palabras) > 3 else []) + ([" ".join(palabras[:2])] if len(palabras) > 2 else [])
+    # Vara es argentina: primero se busca con "Argentina" (09/12: "José López" sin país trajo a José López Portillo, de México)
+    con_pais = [q + " Argentina"] if "argentin" not in norm(q) else []
+    intentos = con_pais + [q] + ([" ".join(palabras[:3])] if len(palabras) > 3 else []) + ([" ".join(palabras[:2])] if len(palabras) > 2 else [])
     for consulta in intentos:   # si la búsqueda es muy específica, se prueba más corta
-        if persona and consulta != q:
+        if persona and consulta not in (q, q + " Argentina"):
             break   # a una persona no se la busca "más corta" (saldría otra gente)
         for motor in (motores or (_wikipedia, _commons, _pexels)):
             try:
