@@ -96,7 +96,7 @@ jobs:
             fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
             clips)          python -m vl.clips buscar ;;
             tomas)          python -m vl.tomas buscar ;;
-            auditar-fotos)  VL_AUDITAR_MAX=400 python -m vl.auditar ;;
+            auditar-fotos)  VL_AUDITAR_MAX=250 VL_AUDITAR_SEG=1700 python -m vl.auditar ;;
             termometro)     python -m vl.termometro ;;
             producir)       python -m vl.producir && python -m vl.publicar subir ;;
             producir-ahora) python -m vl.producir ahora && python -m vl.publicar subir ;;
