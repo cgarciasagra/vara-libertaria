@@ -2400,6 +2400,193 @@
      "_error": "GET 2109068169845576/video_insights: Unsupported get request. Object with ID '2109068169845576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please "
     }
    }
+  },
+  "20261209-160856-la-defensa-de-cristina-kirchne": {
+   "id": "20261209-160856-la-defensa-de-cristina-kirchne",
+   "estado": "pendiente",
+   "creado": "2026-12-09T16:21:11-03:00",
+   "programado": "2026-12-09T16:12:46-03:00",
+   "hora": "16:07",
+   "noticia": {
+    "id": "99db706b08",
+    "titulo": "La defensa de Cristina Kirchner citó el caso de Rafael Correa para evitar que una demora de la ONU la deje afuera de las elecciones de 2027",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Perfil",
+     "Ambito",
+     "Ámbito",
+     "Página 12",
+     "Página|12",
+     "El Destape",
+     "Tiempo Judicial",
+     "Diario Digital Conclusión",
+     "Cadena 3 Argentina",
+     "» Cholila Online",
+     "NotiPress",
+     "Radiofonica 100.7",
+     "Enterate Noticias",
+     "NEA HOY",
+     "Impacto Castex",
+     "Diario Río Negro",
+     "Cityenlinea",
+     "El Observador Argentina",
+     "PINAMAR 24",
+     "Diario Neuquino",
+     "Estrella Digital",
+     "NewsDigitales"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/la-defensa-de-cristina-kirchner-invoca-el-caso-de-rafael-correa-y-reclama-una-cautelar-de-la-onu-que-le-permita-ser-candidata-en-2027/",
+    "tema": "kirchnerismo"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "CRISTINA Y EL MANUAL DEL PRÓFUGO",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "El kirchnerismo busca desesperadamente cualquier salvavidas internacional para que la jefa no se quede afuera de las boletas en 2027.",
+      "imagen": "cristina-kirchner-primer-plano-seria-foto",
+      "extras": [
+       "auto-ballot-box-voting-election-4",
+       "auto-cristina-kirchner"
+      ]
+     },
+     {
+      "visual": "titular",
+      "voz": "La defensa de Cristina Fernández de Kirchner citó formalmente el caso del expresidente ecuatoriano Rafael Correa ante la ONU.",
+      "titular": "La defensa de Cristina Kirchner citó el caso de Rafael Correa para evitar que una demora de la ONU la deje afuera de las elecciones de 2027",
+      "extras": [
+       "auto-cristina-kirchner-2"
+      ],
+      "lee_titular": true
+     },
+     {
+      "visual": "ironia",
+      "voz": "Claro, como la justicia local les incomoda un poquito, ahora descubrieron que la Organización de las Naciones Unidas es la mesa de entrada de su estudio jurídico personal. Faltaba que pidan asilo político en Narnia o en la República de Taringa.",
+      "pantalla": "BUSCANDO ASILO EN NARNIA",
+      "sello": "HUMOR",
+      "imagen": "cristina-kirchner-seria-mano-en-el-corazon-foto",
+      "extras": [
+       "cristina-kirchner-en-el-balcon-con-la-v-foto"
+      ]
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Mientras el kirchnerismo confía en los tiempos interminables de la diplomacia internacional para salvar el relato, la realidad de los tribunales argentinos camina a otra velocidad muy distinta.",
+      "izq": {
+       "titulo": "Condena Vialidad",
+       "valor": "6 años"
+      },
+      "der": {
+       "titulo": "Inhabilitación",
+       "valor": "Perpetua"
+      },
+      "imagen": "auto-courtroom-judge-gavel-3"
+     },
+     {
+      "visual": "lista",
+      "voz": "Parece que se olvidaron por completo del hermoso prontuario acumulado durante sus años dorados en el poder, donde las causas se multiplicaban más rápido que los billetes en la rosadita:",
+      "items": [
+       "Bolsos en el convento",
+       "Causa Ciccone",
+       "Tragedia de Once"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Por más comunicados, dictámenes o cautelares que consigan en el exterior, ningún burócrata de Ginebra les va a devolver los nueve millones de dólares revoleados por la medianoche en un convento bonaerense. Los bolsos no entran en el equipaje de mano.",
+      "pantalla": "NO HAY ONU QUE SALVE",
+      "sello": "CHAU",
+      "imagen": "cristina-kirchner-muy-enojada-mirando-de-abajo-para-arriba-foto",
+      "extras": [
+       "cristina-kirchner-enojada-disertando-foto"
+      ]
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Pensás que algún día la dirigencia política va a hacerse cargo de sus condenas en lugar de echarle la culpa a una conspiración intergaláctica?",
+      "pantalla": "¿Habrá justicia sin fueros?",
+      "imagen": "cristina-kirchner-diciendo-no-foto",
+      "tono": "byn",
+      "extras": [
+       "cristina-kirchner-v-desde-el-balcon-sonriente-foto"
+      ]
+     }
+    ],
+    "caption": "Cuando la única estrategia judicial que te queda es mirar hacia el exterior y rezar un milagro diplomático porque la realidad local te condena. 🇦🇷\n\n¿Pensás que algún día la dirigencia política va a hacerse cargo de sus condenas?",
+    "hashtags": [
+     "#CristinaKirchner",
+     "#Justicia",
+     "#PoliticaArgentina",
+     "#Actualidad"
+    ],
+    "titulo_youtube": "La defensa de Cristina busca un milagro internacional y cita a Rafael Correa",
+    "es_humor": false,
+    "foto_que_falta": "Abogados de Cristina gesticulando en Comodoro Py"
+   },
+   "estilo": {
+    "tono": "dato_frio",
+    "gancho": "te_acordas",
+    "cierre": "desafio_dato",
+    "duracion": "extendido",
+    "angulo": "clip",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "alerta",
+   "duracion": 78.36,
+   "potencial": 0.8962,
+   "caption": "Cuando la única estrategia judicial que te queda es mirar hacia el exterior y rezar un milagro diplomático porque la realidad local te condena. 🇦🇷\n\n¿Pensás que algún día la dirigencia política va a hacerse cargo de sus condenas?\n\n📰 Fuente: Infobae, Perfil, Ambito\n\n#CristinaKirchner #Justicia #PoliticaArgentina #Milei #VaraLibertaria",
+   "titulo_youtube": "La defensa de Cristina busca un milagro internacional y cita a Rafael Correa",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tono",
+     "dato_frio"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "hora",
+     "16:07"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ],
+    [
+     "angulo",
+     "clip"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 30
   }
  },
  "brazos": {
@@ -2407,7 +2594,7 @@
    "largo": {
     "ok": 3.0,
     "mal": 0.5,
-    "usos": 2,
+    "usos": 3,
     "sembrado": true
    },
    "extendido": {
@@ -2441,7 +2628,7 @@
    "dato_frio": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 3
+    "usos": 4
    },
    "relato_suspenso": {
     "ok": 0.0,
@@ -2473,7 +2660,7 @@
    "te_acordas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    },
    "spoiler": {
     "ok": 0.0,
@@ -2495,7 +2682,7 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 5
+    "usos": 6
    },
    "dedicatoria": {
     "ok": 0.0,
@@ -2532,14 +2719,14 @@
    "alerta": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "tema": {
    "kirchnerismo": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "politica": {
     "ok": 0.0,
@@ -2617,6 +2804,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "16:07": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -2628,7 +2820,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "gemini:Puck": {
     "ok": 0.0,
@@ -2641,6 +2833,16 @@
     "usos": 6
    },
    "gemini:Orus": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "gemini:Zephyr": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "gemini:Laomedeia": {
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
@@ -2702,7 +2904,7 @@
    "clip": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 1,
+    "usos": 2,
     "sembrado": true
    }
   },
@@ -2710,7 +2912,7 @@
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 9
+    "usos": 10
    },
    "sin": {
     "ok": 0.0,
@@ -2771,7 +2973,8 @@
   "2f6f6ae21e",
   "78c0eaafc6",
   "e1753404ea",
-  "4852c5b330"
+  "4852c5b330",
+  "99db706b08"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -4184,6 +4387,11 @@
    "texto": "Pablo Duggan hablando en el micrófono de Radio 10",
    "n": 1,
    "ultima": "2026-12-09T12:15:13-03:00"
+  },
+  "abogados de cristina gesticulando en comodoro py": {
+   "texto": "Abogados de Cristina gesticulando en Comodoro Py",
+   "n": 1,
+   "ultima": "2026-12-09T16:08:56-03:00"
   }
  },
  "clips_vistos": [
