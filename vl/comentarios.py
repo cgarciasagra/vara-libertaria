@@ -176,7 +176,25 @@ def _recolectar(r, red, tok, c, est, propio):
                         "yt": (youtube.comentarios, youtube.respuestas)}[red]
     out = []
     faltan = est.setdefault("_faltan_ig", [])
-    lista = leer(mid, tok, faltan) if red == "ig" else leer(mid, tok)
+    if red == "fb" and r.get("facebook_post_id"):
+        mid = r["facebook_post_id"]
+    try:
+        lista = leer(mid, tok, faltan) if red == "ig" else leer(mid, tok)
+    except meta.ErrorMeta:
+        if red != "fb" or r.get("_fb_probado"):
+            raise
+        lista, r["_fb_probado"] = None, True      # el id del video no sirve: se busca el mismo reel por otro camino
+        for alt in meta.fb_alternativas(r.get("facebook_id"), tok, r.get("caption", ""), ya=(mid,)):
+            try:
+                lista = leer(alt, tok)
+            except meta.ErrorMeta:
+                continue
+            r["facebook_post_id"] = mid = alt
+            log("Facebook: los comentarios de %s se leen por %s" % (r["id"], alt))
+            break
+        r.pop("_fb_probado", None)
+        if lista is None:
+            raise
     for cm in lista:
         k = red + ":" + cm["id"]
         if propio(cm):
