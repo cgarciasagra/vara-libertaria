@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 08/12/2026 23:07_
+_Actualizado: 09/12/2026 01:03_
 
 **Reels publicados:** 5 · **Reels por día ahora:** 3
 
@@ -92,3 +92,4 @@ _Actualizado: 08/12/2026 23:07_
 ## Los 5 mejores reels
 
 - **0.50** · "La CGT volvió a opinar de economía, pero se olvidaron de mirar los datos." · alcance 171 · comentarios 9 · compartidos 1 · [ver](https://www.instagram.com/reel/DgqOnbNA4gk/)
+- **0.50** · "Oscar Zago no se bancó la transformación de Javier Milei y corrió a desahogarse en Radio 10." · alcance 200 · comentarios 0 · compartidos 1 · [ver](https://www.instagram.com/reel/Dgq8kW_h6da/)
