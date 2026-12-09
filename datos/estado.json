@@ -2754,6 +2754,11 @@
    "fecha": "2026-12-09T11:28:23-03:00",
    "tipo": "comentarios_ocultos",
    "detalle": "Instagram muestra 10 comentario(s) que la API de Meta no deja leer: revisalos en la app"
+  },
+  {
+   "fecha": "2026-12-09T12:32:31-03:00",
+   "tipo": "sin_voz_natural",
+   "detalle": "no hubo voz actuada natural (gemini-2.5-flash-preview-tts: 500 Server Error: Internal Server Error for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent)"
   }
  ],
  "usadas": [
@@ -4125,6 +4130,11 @@
    "texto": "José López con los bolsos en el convento",
    "n": 1,
    "ultima": "2026-12-08T19:44:51-03:00"
+  },
+  "pablo duggan hablando en el microfono de radio 10": {
+   "texto": "Pablo Duggan hablando en el micrófono de Radio 10",
+   "n": 1,
+   "ultima": "2026-12-09T12:15:13-03:00"
   }
  },
  "clips_vistos": [
@@ -4306,12 +4316,11 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 8,
+  "publicaciones": 0,
   "nuevos": 0,
   "respondidos": 0,
-  "errores_lectura": 1,
-  "ocultos_por_la_api": 10,
-  "t": "2026-12-09T11:34:57-03:00"
+  "errores_lectura": 0,
+  "t": "2026-12-09T12:08:28-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-08",
