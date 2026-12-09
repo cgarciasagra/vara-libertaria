@@ -334,16 +334,24 @@
       "10:30",
       "20:00"
     ],
-    "_explicacion": "imágenes propias tipo encuesta (¿A o B?, dato, comparación, titular) que generan debate. Se aprueban igual que los reels."
+    "_explicacion": "imágenes propias tipo encuesta (¿A o B?, dato, comparación, titular) que generan debate. Se aprueban igual que los reels.",
+    "tierlist": {
+      "activo": true,
+      "dia": 5,
+      "_explicacion": "sábados: la primera placa del día es EL RANKING DE LA SEMANA (lo que más comentarios y compartidos generó en NUESTRA página, en filas del 1° al 4°). dia: 0=lunes … 5=sábado, 6=domingo"
+    }
   },
   "trial_reels": {
     "activo": true,
     "proporcion": 0.25
   },
   "youtube": {
-    "activo": false,
+    "activo": true,
     "privacidad": "public",
-    "categoria": "25"
+    "categoria": "25",
+    "max_shorts_dia": 3,
+    "horas_entre": 2.5,
+    "_cadencia": "como máximo 3 reels por día en YouTube, separados 2,5 h. Necesita los secrets YT_CLIENT_ID y YT_CLIENT_SECRET y autorizar el canal (tarea autorizar-youtube): hasta entonces no sube nada."
   },
   "hashtags": [
     "#Milei",
@@ -437,5 +445,12 @@
     "x_min": 2.5,
     "min_vistas": 10000,
     "_explicacion": "un video de un referente que va 2,5 veces arriba de lo normal de su canal y ya tiene 10 mil vistas dispara un reel"
+  },
+  "serie": {
+    "activo": true,
+    "nombre": "El Parte",
+    "hora": "21:30",
+    "hora_dicha": "a las nueve y media de la noche",
+    "_explicacion": "serie diaria con nombre, número y horario fijos: el reel de esa hora sale con el sello 'EL PARTE · Nº N', el cierre hablado con la cita de mañana y el nombre en el texto y en YouTube. 'hora' tiene que ser uno de los horarios. Para apagarla: activo=false"
   }
 }
