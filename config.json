@@ -170,7 +170,9 @@
     "opositores": {
       "Gelatina": "UCWSfXECGo1qK_H7SXRaUSMg",
       "Blender": "UC6pJGaMdx5Ter_8zYbLoRgA",
-      "C5N": "UCFgk2Q2mVO1BklRQhSv6p0w"
+      "C5N": "UCFgk2Q2mVO1BklRQhSv6p0w",
+      "El Destape": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+      "Revolución Popular": "UCY4SCn6o-5Oc1SRk2J-i1Gg"
     },
     "_explicacion": "canales de YouTube que se leen para saber de qué se habla hoy (gratis, sin clave). Podés poner el @usuario o el ID que empieza con UC. Si un @ está mal, el diagnóstico lo marca con ✗: buscá el canal en YouTube y copiá su @."
   },
@@ -408,6 +410,25 @@
       {
         "nombre": "Blender",
         "url": "https://www.youtube.com/channel/UC6pJGaMdx5Ter_8zYbLoRgA/videos",
+        "bando": "opositor"
+      },
+      {
+        "nombre": "Argenzuela (Jorge Rial, C5N)",
+        "url": "ytsearchdate6:Argenzuela Jorge Rial C5N",
+        "bando": "opositor",
+        "solo_canales": [
+          "UCFgk2Q2mVO1BklRQhSv6p0w"
+        ],
+        "_explicacion": "Jorge Rial no tiene canal propio: se buscan los videos de Argenzuela y solo se aceptan los del canal oficial de C5N"
+      },
+      {
+        "nombre": "Revolución Popular",
+        "url": "https://www.youtube.com/channel/UCY4SCn6o-5Oc1SRk2J-i1Gg/videos",
+        "bando": "opositor"
+      },
+      {
+        "nombre": "El Destape",
+        "url": "https://www.youtube.com/channel/UC5wAqJ9NF0fpGH9dVf3h6HA/videos",
         "bando": "opositor"
       }
     ]
