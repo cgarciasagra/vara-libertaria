@@ -645,8 +645,20 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
             log("IA no disponible (%s): uso plantilla" % e)
             break
         idx = g.get("elegida", 0)
-        n = cands[idx] if isinstance(idx, int) and 0 <= idx < len(cands) else cands[0]
+        try:
+            idx = int(idx)          # la IA a veces devuelve "2" (texto): antes caía en la noticia [0] y el guion no coincidía
+        except (TypeError, ValueError):
+            idx = 0
+        g["elegida"] = idx
+        n = cands[idx] if 0 <= idx < len(cands) else cands[0]
         problemas = verificar(g, n, elec["duracion"], c)
+        try:   # LO MEJOR: no se elige una noticia mucho más floja que la de mayor potencial (menos del 75 % de la mejor)
+            _mejor = max(range(len(cands)), key=lambda i: cands[i].get("puntaje", 0))
+            _pm, _pe = cands[_mejor].get("puntaje", 0), n.get("puntaje", 0)
+            if intento < 2 and n is not cands[_mejor] and _pm > 0 and _pe < 0.75 * _pm:
+                problemas.append("Elegiste la noticia [%d] (potencial %.2f) pero la [%d] tiene mucho más potencial (%.2f): elegí la [%d] o una cercana, salvo que de verdad no dé para un buen reel con datos." % (idx, _pe, _mejor, _pm, _mejor))
+        except Exception:
+            pass
         from . import imagenes
         _cat = imagenes.catalogo()
         imagenes.validar(g, _cat if elec.get("imagenes") == "con" else {})

@@ -200,7 +200,8 @@ Abajo está la transcripción con el segundo de inicio de cada línea. Elegí EL
 una frase política fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio), que se entienda
 sola, de 7 a 25 segundos. Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
-Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "texto": "<lo que se dice, textual>",
+Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
+Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si el título o la propia frase lo dejan clarísimo; si no, vacío>",
 "entrevistador": "<quien hace las preguntas, SOLO si queda clarísimo; si no, vacío>",
 "tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>"}
@@ -224,7 +225,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     import random
     random.shuffle(fuentes)
     for f in fuentes:
-        if nuevos >= maximo or time.time() - t0 > presupuesto_seg:
+        # se revisa todo lo que entra en el tiempo y se guardan TODOS los buenos (hasta 3): el ranking elige después el mejor
+        if nuevos >= max(maximo, 3) or time.time() - t0 > presupuesto_seg:
             break
         try:
             lista = json.loads(_ytdlp(["--flat-playlist", "--playlist-end", "4", "-J", f["url"]], 90))
@@ -247,8 +249,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 if len(segs) < 5:
                     continue
                 elec = _elegir_fragmento(meta, f, segs, c)
-                if elec.get("nada"):
-                    continue
+                if elec.get("nada") or float(elec.get("nota") or 0) < float(C.get("nota_minima_radio", 7)):
+                    continue      # mismo nivel de exigencia que la radio: solo material de 7 o más
                 a, b = float(elec["inicio"]), float(elec["fin"])
                 if not (5 <= b - a <= 30):
                     continue
@@ -267,13 +269,14 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": (elec.get("quien") or "").strip(),
                             "entrevistador": (elec.get("entrevistador") or "").strip(),
                             "canal": f["nombre"], "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
-                            "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""),
+                            "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
                             "emitido": iso(datetime.datetime.fromtimestamp(fecha, ahora().tzinfo)) if fecha else iso()}
                 _guardar(ind)
                 nuevos += 1
                 log("Clip nuevo: %s · %s: \"%s\"" % (f["nombre"], ind[cid]["quien"] or "—", texto[:90]))
-                break
+                if time.time() - t0 > presupuesto_seg:
+                    break
             except Bloqueado:
                 log("Clips: YouTube pide verificación 'no soy un robot' a este servidor; no se intenta esquivar. "
                     "Usá la carpeta clips/ para subir audios.")

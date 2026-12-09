@@ -90,9 +90,10 @@ def plantilla(n):
 def escribir(est, cands, tipo, c):
     prob, previo = None, None
     for intento in range(3):
-        partes = ["NOTICIAS (elegí la que más debate genere):"]
+        partes = ["NOTICIAS, ordenadas por POTENCIAL (frescura, cuántos diarios la cubren, polémica, lo que está en auge). "
+                  "Elegí la que más debate genere empezando por las de arriba: bajá en la lista solo si otra genera claramente más debate:"]
         for i, n in enumerate(cands):
-            partes.append("[%d] %s · %s · Bajada: %s · Otros títulos: %s" % (i, n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+            partes.append("[%d] POTENCIAL %.2f · %s · %s · Bajada: %s · Otros títulos: %s" % (i, n.get("puntaje", 0), n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
         partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + guion.calendario()]
         try:
             from . import datos_hoy
@@ -122,8 +123,12 @@ def escribir(est, cands, tipo, c):
         except RuntimeError as e:
             log("IA no disponible (%s): placa con plantilla" % e)
             break
-        i = p.get("elegida", 0)
-        n = cands[i] if isinstance(i, int) and 0 <= i < len(cands) else cands[0]
+        try:
+            i = int(p.get("elegida", 0))     # "2" como texto ya no cae en la noticia [0]
+        except (TypeError, ValueError):
+            i = 0
+        p["elegida"] = i
+        n = cands[i] if 0 <= i < len(cands) else cands[0]
         prob = verificar(p, n, c)
         if not prob:
             return p, n, modelo
