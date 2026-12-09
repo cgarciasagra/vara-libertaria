@@ -173,6 +173,9 @@ el kirchnerismo, la oposición, la economía o la CGT. Que se entienda sola, sin
 tomá la idea completa, de 7 a 60 segundos (lo que haga falta; si es largo, el reel lo intercala con nuestras respuestas),
 que empiece y termine en frase completa, sin relleno antes ni después. Nada de tandas, publicidad, deportes, tránsito, clima ni música.
 Si la radio es opositora, priorizá algo que se pueda rebatir con datos o ironía; si es afín, algo que pegue fuerte.
+LO QUE MÁS RINDE (medido en los canales de referencia de los dos bandos, 09/12): un periodista o figura conocida que
+"explota al aire" o suelta algo fuerte (3 veces más vistas), y los CRUCES entre dos personas (uno le responde o le
+contesta al otro: casi 4 veces más). Si en el audio hay uno de esos momentos, ese va primero.
 Poné una nota del 1 al 10 de qué tan bueno es para el reel (7 o más = vale la pena; sé exigente).
 Si no hay nada que llegue a 7, devolvé {"nada": true}.
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
