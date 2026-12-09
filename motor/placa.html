@@ -94,7 +94,7 @@ if(S.tipo==='versus'){
   if(S.titulo){const ti=h('tit',acento(S.titulo));C.insertBefore(ti,C.firstChild);AJ.push([ti,950,130,86,46])}
   const w=h('tiers',''),col={S:'#E63946',A:'#F77F00',B:'#FCBF49',C:'#8ECAE6'};
   (S.filas||[]).forEach(f=>{const r=document.createElement('div');r.className='fila';
-    r.innerHTML='<div class="tk" style="background:'+(col[f.tier]||'#ccc')+'"><b>'+esc(f.tier)+'</b><span>'+esc(f.nombre)+'</span></div><div class="chips">'+(f.items||[]).map(x=>'<div class="chip">'+esc(x)+'</div>').join('')+'</div>';
+    r.innerHTML='<div class="tk" style="background:'+(col[f.tier]||'#ccc')+'"><b>'+esc(f.letra||f.tier)+'</b><span>'+esc(f.nombre)+'</span></div><div class="chips">'+(f.items||[]).map(x=>'<div class="chip">'+esc(x)+'</div>').join('')+'</div>';
     w.appendChild(r);r.querySelectorAll('.chip').forEach(ch=>AJ2.push(ch))});
 } else {
   const p=h('papel','<div class="cab">'+esc(S.medio||'Diario')+'<span>HOY</span></div><div class="h"><mark>'+esc(S.titular||S.titulo)+'</mark></div>');
