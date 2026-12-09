@@ -738,7 +738,7 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
         elec["angulo"] = "cuento"
         log("Noticias flojas: este reel va de humor (cuento/chiste)")
         if not cands:
-            cands = [{"id": "humor-" + ahora().strftime("%Y%m%d%H"), "titulo": "Humor político", "fuente": "Vara Libertaria",
+            cands = [{"id": "humor-" + ahora().strftime("%Y%m%d%H"), "titulo": "Vara Libertaria", "fuente": "Vara Libertaria",
                       "fuentes": ["Vara Libertaria"], "tema": "kirchnerismo", "resumen": "", "otros_titulos": [], "link": "", "puntaje": 0}]
     if guion_dado:
         g, n, info = guion_dado
