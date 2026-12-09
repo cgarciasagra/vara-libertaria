@@ -184,6 +184,23 @@ def _datos_hoy(lista=False):
     return l if lista else " ".join(l)
 
 
+CEBO_FRASE = re.compile(r"\b(comenta|comenten|dale like|comparti|compartan|etiqueta|etiqueten|segui la pagina|seguinos|mandaselo|pasaselo|guardalo|suscribite)\b")
+
+
+def _sin_cebo(txt):
+    """Saca del texto de la publicación las frases que piden comentar, compartir, etiquetar o seguir (Meta las castiga
+    como 'engagement bait' y baja el alcance de toda la página). El resto queda igual, con sus saltos de línea."""
+    if not CEBO_FRASE.search(norm(txt)):
+        return txt
+    lineas = []
+    for lin in txt.split("\n"):
+        frases = re.split(r"(?<=[.!?…])\s+", lin)
+        quedan = [f for f in frases if not CEBO_FRASE.search(norm(f))]
+        if quedan or not lin.strip():
+            lineas.append(" ".join(quedan))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lineas)).strip() or txt
+
+
 def verificar(g, noticia, dur_tipo, c):
     """Devuelve lista de problemas (vacía = guion aprobado)."""
     prob = []
@@ -207,7 +224,11 @@ def verificar(g, noticia, dur_tipo, c):
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
     if not re.search(PROTAGONISTAS, g0):
         prob.append("La primera frase tiene que nombrar a un protagonista conocido (Milei, el gobierno, Cristina, los K, el peronismo, la izquierda, Kicillof…).")
-    textos = textos_del_guion(g)
+    # el texto de la publicación y el título de YouTube también se publican: mismas reglas (números, citas, palabras).
+    # Los pedidos de interacción ahí se limpian solos (se saca la frase) en vez de tirar el guion.
+    if g.get("caption"):
+        g["caption"] = _sin_cebo(str(g["caption"]))
+    textos = textos_del_guion(g) + [str(g.get("caption", "") or ""), str(g.get("titulo_youtube", "") or "")]
     todo = " ".join(textos)
     _en = sorted(set(m.group(0).lower() for m in INGLES.finditer(todo)))
     if _en:
@@ -228,11 +249,16 @@ def verificar(g, noticia, dur_tipo, c):
     for cita in re.findall(r"[\"“«]([^\"”»]{8,})[\"”»]", todo):
         if norm(cita) not in norm(fuente + " " + hechos):
             prob.append("La cita \"%s\" no está literal en la noticia: no uses comillas." % cita[:60])
+    from .comun import idioma_mal
+    _mal = idioma_mal(todo)
+    if _mal:
+        prob.append("Todo tiene que estar en CASTELLANO (ni una palabra en inglés, tampoco en pantalla ni en el texto de la publicación): %s." % ", ".join(_mal[:6]))
     t = " " + norm(todo) + " "
     for p in c["ia"]["palabras_prohibidas"]:
         if re.search(r"\b%s(s|es)?\b" % re.escape(norm(p)), t):
             prob.append("Palabra prohibida: '%s'." % p)
-    for p in (r"\bcomenta(me|lo)?\b", r"\bdale like\b", r"\bcompartilo\b", r"\bcomparti\b", r"\betiqueta a\b", r"\bsegui la pagina\b", r"\bseguinos\b"):
+    for p in (r"\bcomenta(me|lo)?\b", r"\bdale like\b", r"\bcompartilo\b", r"\bcomparti\b", r"\betiqueta a\b", r"\bsegui la pagina\b", r"\bseguinos\b",
+              r"\bcomenten\b", r"\bcompartan\b", r"\betiqueten\b", r"\bmandaselo\b", r"\bpasaselo\b", r"\bguardalo\b", r"\bsuscribite\b"):
         if re.search(p, t):
             p = p.replace("\\b", "").replace("(me|lo)?", "")
             prob.append("No pidas '%s' (Meta baja el alcance de eso)." % p)
@@ -411,15 +437,16 @@ REMATES = {
 }
 GANCHOS_PLANTILLA = {
     "pregunta_incomoda": "¿Alguien le avisa al kirchnerismo de esto?",
-    "dato_shock": "Ojo con esta noticia, porque a más de uno le va a doler.",
+    "dato_shock": "Ojo: a más de uno esta noticia le va a doler.",
     "mientras_tanto": "Mientras unos lloran, otros trabajan. Mirá esto.",
-    "te_acordas": "¿Te acordás cuando decían que esto no iba a pasar?",
-    "spoiler": "Te adelanto el final: esto no le va a gustar a la casta.",
+    "te_acordas": "¿Te acordás cuando decían que esto no pasaba?",
+    "spoiler": "Te adelanto el final: a la casta no le gusta.",
 }
 PREGUNTAS = {
     "pregunta_directa": ("¿Vos qué pensás? ¿Vamos bien o vamos mal?", "¿VAMOS BIEN O VAMOS MAL?"),
     "eleccion_binaria": ("Motosierra o volver al pasado. ¿Vos de qué lado estás?", "¿MOTOSIERRA O PASADO?"),
     "desafio_dato": ("Si tenés un dato que diga lo contrario, te leo.", "¿TENÉS UN DATO MEJOR?"),
+    "dedicatoria": ("Esto va para el que todavía dice que con los K estábamos mejor. ¿Seguís pensando lo mismo?", "¿SEGUÍS PENSANDO LO MISMO?"),
 }
 
 
@@ -518,8 +545,9 @@ def _reparar(g, problemas):
     for k in ("gancho_pantalla", "caption", "titulo_youtube"):
         v = str(g2.get(k, ""))
         if v and malo(v):
-            if k == "caption":
-                v = " ".join(f for f in re.split(r"(?<=[.!?…])\s+", v) if not malo(f))
+            if k == "caption":   # línea por línea: se saca solo la frase con el dato, el resto queda con su formato
+                v = "\n".join(" ".join(f for f in re.split(r"(?<=[.!?…])\s+", lin) if not malo(f)) for lin in v.split("\n")).strip()
+                v = re.sub(r"\n{3,}", "\n\n", v)
             else:
                 v = " ".join(w for w in v.split() if not malo(w))
             if len(v.split()) < 2:

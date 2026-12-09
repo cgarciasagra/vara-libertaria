@@ -574,11 +574,8 @@ def render(rid, spec, audio, destino, ancho=1080, alto=1920, fps=None):
 
 # ---------------------------------------------------------------------------
 def caption(g, noticia, c):
-    tags = []
-    for t in (g.get("hashtags") or []) + c["hashtags"]:
-        t = "#" + t.lstrip("#").replace(" ", "")
-        if t.lower() not in [x.lower() for x in tags]:
-            tags.append(t)
+    from .comun import hashtags_finales
+    tags = hashtags_finales(g.get("hashtags"), c["hashtags"], c.get("marca"))   # máximo 5 (Instagram), siempre con el de la marca
     otros = [f for f in noticia.get("fuentes", []) if f != noticia["fuente"]][:2]
     fuente = noticia["fuente"] + (", " + ", ".join(otros) if otros else "")
     audios = []
@@ -591,7 +588,7 @@ def caption(g, noticia, c):
                 audios.append("🎧 Audio: %s%s" % (x.get("canal") or "archivo", (" · " + x["url"]) if x.get("url") else ""))
     except Exception:
         pass
-    return "\n".join([g.get("caption", "").strip()] + _promo_largo(noticia) + ["", "📰 Fuente: " + fuente] + audios + ["", " ".join(tags[:9])])
+    return "\n".join([g.get("caption", "").strip()] + _promo_largo(noticia) + ["", "📰 Fuente: " + fuente] + audios + ["", " ".join(tags[:5])])
 
 
 def _promo_largo(noticia):

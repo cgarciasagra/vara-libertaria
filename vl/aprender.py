@@ -24,7 +24,9 @@ import random, math
 FOCO = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "imagenes", "angulo")
 # compartidos y retención arriba: Instagram casi no recomienda política a quien no te sigue (crece por compartidos) y
 # Facebook no paga vistas de menos de 5 segundos (por eso pesa que no lo pasen de largo)
-PESOS = {"shares": 0.25, "no_salteo": 0.20, "comments": 0.20, "visto": 0.15, "reach": 0.10, "likes": 0.05, "saved": 0.05}
+# "segundos" = segundos vistos por persona: Facebook paga por vistas y tiempo de reproducción, así el aprendizaje
+# no castiga a un reel más largo si la gente lo mira (igual que en Roasted by Liberty)
+PESOS = {"shares": 0.22, "no_salteo": 0.18, "comments": 0.18, "segundos": 0.15, "visto": 0.10, "reach": 0.09, "likes": 0.05, "saved": 0.03}
 
 
 def _brazo(estado, grupo, clave):
@@ -67,7 +69,8 @@ def senales(m, dur):
          # las respuestas de la propia página también cuentan como comentarios en Instagram: se restan, si no el sistema
          # "aprendería" que rinden mejor los reels donde más contestó él mismo
          "comments": max(0, (m.get("comments") or 0) - (m.get("respuestas_pagina") or 0)) / alc,
-         "visto": min(1.5, (m.get("ig_reels_avg_watch_time") or 0) / 1000.0 / max(1, dur))}
+         "visto": min(1.5, (m.get("ig_reels_avg_watch_time") or 0) / 1000.0 / max(1, dur)),
+         "segundos": (m.get("ig_reels_avg_watch_time") or 0) / 1000.0}
     if m.get("reels_skip_rate") is not None:
         sk = m["reels_skip_rate"]
         s["no_salteo"] = 1 - (sk / 100 if sk > 1 else sk)
@@ -100,15 +103,52 @@ def puntaje_yt(estado, reel, etapa):
     return round(tot, 4)
 
 
+def senales_fb(m, dur):
+    """Señales de Facebook: es la red que PAGA (Content Monetization paga por vistas calificadas y tiempo visto)."""
+    v, alc = max(1, m.get("views") or 0), max(1, m.get("reach") or m.get("views") or 0)
+    seg = (m.get("avg_ms") or 0) / 1000.0
+    return {"fb_vistas": math.log10(v), "fb_segundos": seg, "fb_visto": min(1.5, seg / max(1, dur)),
+            "fb_compartidos": (m.get("shares") or 0) / alc, "fb_comentarios": (m.get("comments") or 0) / alc,
+            "fb_reacciones": (m.get("likes") or 0) / alc}
+
+
+PESOS_FB = {"fb_vistas": 0.35, "fb_segundos": 0.20, "fb_visto": 0.10, "fb_compartidos": 0.15, "fb_comentarios": 0.12, "fb_reacciones": 0.08}
+
+
+def _fb_valido(m):
+    return isinstance(m, dict) and bool(m.get("views") or m.get("reach"))
+
+
+def puntaje_fb(estado, reel, etapa):
+    m = reel.get("fb_" + etapa)
+    if not _fb_valido(m):
+        return None
+    s = senales_fb(m, reel.get("duracion", 30))
+    otros = sorted([r for r in estado["reels"].values() if r is not reel and _fb_valido(r.get("fb_" + etapa))],
+                   key=lambda r: r.get("publicado", ""))[-60:]
+    hist = [senales_fb(r["fb_" + etapa], r.get("duracion", 30)) for r in otros]
+    return round(sum(w * (_percentil(s[k], [x[k] for x in hist]) if len(hist) >= 3 else 0.5) for k, w in PESOS_FB.items()), 4)
+
+
 def puntaje(estado, reel, etapa):
-    """Puntaje del reel combinando redes. YouTube recomienda política a quien no te sigue (Instagram casi no):
-    si el reel salió en YouTube, sus vistas pesan más (config.json → aprender_plataformas)."""
-    p_meta = _puntaje_meta(estado, reel, etapa)
+    """Puntaje del reel combinando redes.
+    - Instagram y Facebook se promedian; Facebook pesa más porque es la que paga (config.json → aprender_plataformas.facebook,
+      1.5 = vale una vez y media lo que Instagram). Antes Facebook no contaba para nada en el aprendizaje.
+    - YouTube recomienda política a quien no te sigue (Instagram casi no): si el reel salió en YouTube, sus vistas pesan más
+      (aprender_plataformas.youtube).
+    - Si un reel salió solo en alguna red (por ejemplo, Instagram falló), se puntúa con las que tiene."""
+    from .comun import cfg
+    pl = cfg().get("aprender_plataformas") or {}
+    p_ig = _puntaje_meta(estado, reel, etapa) if reel.get("metricas_" + etapa) else None
+    p_fb = puntaje_fb(estado, reel, etapa)
+    partes = [(p, w) for p, w in ((p_ig, 1.0), (p_fb, float(pl.get("facebook", 1.5)))) if p is not None]
+    p_meta = sum(p * w for p, w in partes) / sum(w for _, w in partes) if partes else None
     p_yt = puntaje_yt(estado, reel, etapa)
     if p_yt is None:
-        return p_meta
-    from .comun import cfg
-    w = (cfg().get("aprender_plataformas") or {}).get("youtube", 0.6)
+        return round(p_meta, 4) if p_meta is not None else 0.5
+    if p_meta is None:
+        return p_yt
+    w = pl.get("youtube", 0.6)
     return round((1 - w) * p_meta + w * p_yt, 4)
 
 
