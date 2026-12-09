@@ -724,6 +724,13 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
     except Exception as e:
         log("Clips no disponibles:", str(e)[:150])
     elec = guion.elegir_estilo(est, c)
+    if forzar_cands and not guion_dado:
+        # modo ola: si trae fragmento del mismo tema, va con audio real; si no, nunca se marca como 'clip' (antes salía
+        # marcado como audio real sin ningún fragmento)
+        if cands and cands[0].get("clip_obligatorio"):
+            elec["angulo"] = "clip"
+        elif elec.get("angulo") == "clip":
+            elec["angulo"] = "noticia"
     if elec.get("angulo") == "clip" and not (forzar_cands or guion_dado or prueba):
         try:     # reel de audio real: se arma ALREDEDOR del mejor fragmento (antes el tema ya estaba elegido y el clip quedaba afuera)
             from . import temario
