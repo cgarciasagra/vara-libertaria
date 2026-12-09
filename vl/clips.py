@@ -35,11 +35,63 @@ def _guardar(ind):
     json.dump(ind, open(INDICE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
-def disponibles(horas=72):
-    """Clips listos y recientes que todavía no se usaron."""
-    corte = (ahora() - datetime.timedelta(hours=horas)).isoformat()
-    return {k: v for k, v in catalogo().items()
-            if not v.get("usado") and v.get("fecha", "") >= corte[:19] and os.path.exists(os.path.join(RAIZ, v["archivo"]))}
+# ---------------------------------------------------------------------------
+# RANKING DE FRAGMENTOS: siempre se usa el MEJOR material disponible, de cualquier programa y de hoy o ayer.
+# Puntaje = nota de la IA (1-10) con un descuento chico por antigüedad: lo de hoy vale entero, lo de ayer pierde un poco.
+# Así un 9 de ayer le gana a un 7 de hoy, pero un 8 de hoy le gana a un 8 de ayer. Pasadas las horas de vigencia
+# (config.json → clips.vigencia_horas, 48 por defecto) el fragmento ya es viejo y no se ofrece.
+# ---------------------------------------------------------------------------
+DESCUENTO = [(12, 0.0), (24, 0.5), (36, 1.0), (10 ** 6, 1.5)]   # (hasta N horas, puntos que se descuentan)
+
+
+def edad_horas(v, ref=None):
+    from .comun import desde_iso
+    try:
+        return max(0.0, ((ref or ahora()) - desde_iso(str(v.get("emitido") or v.get("fecha")))).total_seconds() / 3600)
+    except Exception:
+        return 24.0
+
+
+def puntaje(v, ref=None):
+    try:
+        n = float(v.get("nota") or 7)        # los clips de YouTube o propios no traen nota: valen un 7
+    except Exception:
+        n = 7.0
+    h = edad_horas(v, ref)
+    return round(n - next(d for lim, d in DESCUENTO if h < lim), 2)
+
+
+def ranking(horas=None):
+    """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor."""
+    horas = horas or float((cfg().get("clips") or {}).get("vigencia_horas", 48))
+    ref = ahora()
+    out = [(k, v, puntaje(v, ref)) for k, v in catalogo().items()
+           if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))]
+    return sorted(out, key=lambda x: (-x[2], -float(x[1].get("nota") or 7), edad_horas(x[1], ref)))   # empate: el más nuevo
+
+
+def disponibles(horas=None, tope=None):
+    """Los mejores fragmentos sin usar, ORDENADOS del mejor al peor (el primero es el #1 del ranking)."""
+    tope = tope or int((cfg().get("clips") or {}).get("ofrecer", 8))
+    return {k: v for k, v, _ in ranking(horas)[:tope]}
+
+
+def fecha_emision(v):
+    """Fecha en que salió al aire (o se publicó) el audio, para el crédito."""
+    from .comun import desde_iso
+    try:
+        d = desde_iso(str(v.get("emitido") or v.get("fecha")))
+    except Exception:
+        return ""
+    if ((cfg().get("youtube") or {}).get("idioma") or "es") == "en":
+        return d.strftime("%b ") + str(d.day) + d.strftime(", %Y")
+    return d.strftime("%d/%m/%Y")
+
+
+def credito(v, prefijo="Audio: "):
+    """'Audio: <programa>, <radio> · <fecha>' (siempre programa y fecha)."""
+    f = fecha_emision(v)
+    return "%s%s%s" % (prefijo, v.get("canal") or (v.get("titulo") or "archivo propio"), (" · " + f) if f else "")
 
 
 def marcar_usado(cid):
@@ -216,7 +268,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                             "entrevistador": (elec.get("entrevistador") or "").strip(),
                             "canal": f["nombre"], "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
                             "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""),
-                            "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", "")}
+                            "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
+                            "emitido": iso(datetime.datetime.fromtimestamp(fecha, ahora().tzinfo)) if fecha else iso()}
                 _guardar(ind)
                 nuevos += 1
                 log("Clip nuevo: %s · %s: \"%s\"" % (f["nombre"], ind[cid]["quien"] or "—", texto[:90]))
@@ -274,9 +327,15 @@ def partes(cl):
 def para_el_guion(disp):
     if not disp:
         return ""
-    lin = ["CLIPS DE AUDIO REALES DISPONIBLES (para el ángulo 'clip'; se escucha la voz real):"]
-    for k, v in disp.items():
-        lin.append('- %s · %s%s (%.0f s, %d parte%s): "%s"' % (k, (v["quien"] + " en ") if v.get("quien") else "lo que se dijo en ",
+    lin = ["CLIPS DE AUDIO REALES DISPONIBLES (para el ángulo 'clip'; se escucha la voz real).",
+           "Están ORDENADOS del MEJOR al peor (ranking por nota y frescura, de todos los programas): si usás un clip, usá el #1; "
+           "otro solo si tiene que ver DIRECTO con la noticia y su puntaje está a 1 punto o menos del #1. "
+           "Si el clip es de AYER, decilo así ('ayer en <programa>…'), nunca como si fuera de hoy."]
+    for i, (k, v) in enumerate(disp.items()):
+        h = edad_horas(v)
+        cuando = "hoy" if h < 20 and fecha_emision(v) == fecha_emision({"fecha": iso()}) else ("ayer" if h < 48 else "hace días")
+        lin.append('#%d [puntaje %.1f · nota %s · %s %s] %s · %s%s (%.0f s, %d parte%s): "%s"' % (i + 1, puntaje(v), v.get("nota") or "—", cuando, fecha_emision(v), k,
+                                                   (v["quien"] + " en ") if v.get("quien") else "lo que se dijo en ",
                                                    v.get("canal") or "un audio", v.get("dur", 0), partes(v),
                                                    "s" if partes(v) > 1 else "", v["texto"][:900]))
     lin.append("Si el clip tiene 1 parte: un bloque {\"visual\": \"clip\", \"clip\": \"<id>\", \"voz\": \"\"}. Si tiene 2 o más partes, "
