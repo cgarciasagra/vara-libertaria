@@ -102,6 +102,8 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  "beats": [
    {"visual": "gancho", "voz": "<primera frase: el gancho, máximo 14 palabras>"},
    {"visual": "titular", "voz": "<qué pasó, contado claro>", "titular": "<la noticia en 6 a 12 palabras>"},
+   (si el titular REAL del diario es largo, una LOCUTORA lo lee textual justo antes de tu 'voz' de ese bloque: tu frase arranca
+    después, así que no lo repitas palabra por palabra; sumá el contexto que falta o reaccioná)
    {"visual": "cita", "voz": "<'Escuchá lo que dijo X:' + la frase>", "cita": "<frase TEXTUAL, copiada tal cual de la noticia, sin comillas>", "autor": "<quién la dijo>"},
    {"visual": "dato", "voz": "...", "valor": "<el número tal cual está en la noticia>", "etiqueta": "<qué es, 2 a 5 palabras>", "direccion": "sube|baja|igual"},
    {"visual": "comparacion", "voz": "...", "izq": {"titulo": "...", "valor": "..."}, "der": {"titulo": "...", "valor": "..."}},
