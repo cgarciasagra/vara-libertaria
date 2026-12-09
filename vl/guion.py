@@ -56,7 +56,7 @@ GANCHOS = {
     "dato_shock": "el dato más fuerte de la noticia, dicho de golpe en la primera frase",
     "mientras_tanto": "un contraste 'Mientras X..., Y...' que deje en evidencia la contradicción",
     "te_acordas": "un '¿Te acordás cuando decían que...?' contrastado con lo que pasó hoy (solo si la noticia lo permite)",
-    "spoiler": "un spoiler del final: 'Esto no le va a gustar a ...' o 'Spoiler: ...'",
+    "spoiler": "adelantar el final: 'Esto no le va a gustar a ...' o 'Te adelanto el final: ...' (en castellano, nunca la palabra 'spoiler')",
 }
 CIERRES = {
     "pregunta_directa": "una pregunta abierta que obligue a opinar (sin decir 'comentá')",
@@ -71,6 +71,7 @@ VISUALES = ["titular", "dato", "comparacion", "ironia", "lista", "cita", "clip"]
 
 SISTEMA = """Sos el guionista de VARA LIBERTARIA, una página argentina de humor político a favor del gobierno de Javier Milei y de las ideas de la libertad.
 Escribís reels verticales en castellano rioplatense (voseo), con ironía filosa contra el kirchnerismo, el peronismo, los sindicalistas y "la casta".
+TODO en castellano: ni una palabra en inglés (nada de "spoiler", "plot twist", "fake", "fail", "game over", "breaking", "news", "wow"…).
 Tu objetivo: que los que piensan distinto no puedan evitar responder en los comentarios, y que los libertarios lo compartan.
 
 REGLAS QUE NUNCA SE ROMPEN (si se rompen, el reel se descarta):
@@ -208,6 +209,9 @@ def verificar(g, noticia, dur_tipo, c):
         prob.append("La primera frase tiene que nombrar a un protagonista conocido (Milei, el gobierno, Cristina, los K, el peronismo, la izquierda, Kicillof…).")
     textos = textos_del_guion(g)
     todo = " ".join(textos)
+    _en = sorted(set(m.group(0).lower() for m in INGLES.finditer(todo)))
+    if _en:
+        prob.append("Vara Libertaria es solo en castellano: sacá estas palabras en inglés: %s." % ", ".join("'%s'" % w for w in _en[:6]))
     _t = tema_ok(g, noticia)
     if _t:
         prob.append(_t)
@@ -389,7 +393,7 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
 REMATES = {
     "economia": ["Y en algún lugar, un economista K está recalculando su pronóstico de hiperinflación. Por décima vez.",
                  "Los que decían que esto era imposible hoy están muy callados.",
-                 "Spoiler: no hizo falta emitir un solo peso para esto."],
+                 "Te adelanto el final: no hizo falta emitir un solo peso para esto."],
     "kirchnerismo": ["Veinte años explicándonos cómo se hacía. Y mirá.",
                      "Lo raro no es la noticia. Lo raro es que todavía les sorprenda.",
                      "La memoria es selectiva, pero los archivos no."],
@@ -410,7 +414,7 @@ GANCHOS_PLANTILLA = {
     "dato_shock": "Ojo con esta noticia, porque a más de uno le va a doler.",
     "mientras_tanto": "Mientras unos lloran, otros trabajan. Mirá esto.",
     "te_acordas": "¿Te acordás cuando decían que esto no iba a pasar?",
-    "spoiler": "Spoiler: esto no le va a gustar a la casta.",
+    "spoiler": "Te adelanto el final: esto no le va a gustar a la casta.",
 }
 PREGUNTAS = {
     "pregunta_directa": ("¿Vos qué pensás? ¿Vamos bien o vamos mal?", "¿VAMOS BIEN O VAMOS MAL?"),
@@ -560,6 +564,11 @@ estas ese esa eso fue era son ser tiene tienen hace dijo dice segun nuevo nueva 
 the and for with from that this these those after before over into about says said will would could have has had their they
 them were been being new news what when where which while just than then more most should next here latest""".split())
 ALIAS = {"aoc": "alexandria ocasio cortez", "cfk": "cristina kirchner", "rfk": "robert kennedy", "potus": "trump", "lla": "libertad avanza"}
+
+
+# palabras en inglés que la IA mete en pantalla o en la voz (09/12: "SPOILER" en un reel). Vara es 100 % en castellano.
+INGLES = re.compile(r"(?i)\b(spoiler|plot twist|fake( news)?|breaking|game over|fail|epic|wow|lol|bro|sorry|update|live|cringe|haters?|"
+                    r"trending|the|and|from|with|of|news|boomer|mood|shock|winner|loser|lies|truth|money|power|deal|crash|bullish|bearish)\b")
 
 
 def tema_ok(g, n):
