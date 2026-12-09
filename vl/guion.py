@@ -107,6 +107,8 @@ RETENCIÓN (técnicas actuales de los reels que más se ven; esto es lo que sepa
 17. CONFLICTO CON NOMBRE: personas concretas que chocan (quién contra quién), no instituciones abstractas. Un cruce al aire vale oro.
 18. HABLALE A UNA PERSONA: "vos", ejemplos de la vida diaria (el súper, el colectivo, el sueldo, la factura de luz).
 19. FINAL EN LAZO: la última frase engancha con la primera y deja una pregunta de un lado o del otro, fácil de contestar.
+20. REBATÍ CON LA REALIDAD DE HOY: para responder usá datos actuales (DATOS OFICIALES DEL DÍA, números de las noticias de hoy,
+   lo que dijo el otro lado al aire). Los HECHOS HISTÓRICOS son último recurso: como mucho uno por reel, y nunca el mismo de los reels anteriores.
 """
 
 FORMATO = """Devolvé SOLO un JSON con esta forma:
@@ -240,6 +242,7 @@ def verificar(g, noticia, dur_tipo, c):
         prob.append("Este reel es de AUDIO REAL: tiene que usar el clip %s (bloque {\"visual\": \"clip\", \"clip\": \"%s\"}, con todas sus partes)." % (noticia["clip_obligatorio"], noticia["clip_obligatorio"]))
     if noticia.get("de_radio") and any(b.get("visual") == "titular" for b in beats):
         prob.append("No hay nota de diario sobre este tema: no uses el bloque 'titular'.")
+    fuente += " " + " ".join(x[1] for x in (noticia.get("otro_lado") or []))     # lo dicho al aire por el otro lado (atribuido)
     hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario() + " " + _datos_hoy()
     nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
@@ -443,6 +446,8 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
                 partes += ["", "CONTEXTO DE LA CHARLA AL AIRE (lo que se venía diciendo antes y lo que siguió; usalo para entender la discusión y enriquecer el guion: quién discutía con quién, qué estaba en juego. Lo que tomes de acá atribuilo: 'al aire dijeron que…'; las citas textuales SOLO del clip):", "Antes: " + (_cx.get("contexto_antes") or "-"), "Después: " + (_cx.get("contexto_despues") or "-")]
             partes += ["", clips.para_el_guion({_ob: _cat_cl[_ob]}),
                        "OBLIGATORIO: este reel se arma ALREDEDOR de este clip (%s): tiene que sonar, todas sus partes, y el resto del guion le responde." % _ob]
+            if cands[0].get("otro_lado"):
+                partes += ["", "QUÉ DIJO EL OTRO LADO SOBRE ESTE MISMO TEMA (transcripción automática de otros programas de radio; puede tener errores de reconocimiento). Elegí lo más fuerte que dijeron y REBATILO con datos concretos de HOY (DATOS OFICIALES DEL DÍA y números de las noticias). Atribuilo al programa ('en <programa> dijeron que…'); no lo cites textual salvo que esté igual acá:"] + ["- %s: %s" % (x[0], x[1]) for x in cands[0]["otro_lado"]]
             if cands[0].get("de_radio"):
                 partes += ["No hay nota de diario sobre esto: lo único que se sabe es lo que se dijo al aire (está en el texto del clip). "
                            "No inventes datos que no estén ahí ni en los HECHOS/DATOS de abajo, y NO uses el bloque 'titular' (no hay diario que mostrar)."]
@@ -454,7 +459,7 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         partes += ["", "DATOS OFICIALES DEL DÍA (verificados; podés usarlos tal cual, con los números exactos):"] + ["- " + x for x in _dh]
     if c["ia"].get("hechos_historicos"):
         frescos, gastados = hechos_frescos(est, c)
-        partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (los únicos datos del pasado que podés usar, tal cual):"]
+        partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (último recurso: como mucho UNO por reel; primero los datos de hoy). Los únicos datos del pasado que podés usar, tal cual:"]
         partes += ["- " + h for h in frescos]
         if gastados:
             partes += ["(NO uses estos, ya salieron en los últimos reels y la gente se cansa de lo mismo: "
