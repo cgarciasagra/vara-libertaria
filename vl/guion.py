@@ -221,6 +221,10 @@ def verificar(g, noticia, dur_tipo, c):
         fuente += " " + " ".join(_cc[b["clip"]]["texto"] for b in beats if b.get("visual") == "clip" and b.get("clip") in _cc)
     except Exception:
         pass
+    if noticia.get("clip_obligatorio") and not any(b.get("visual") == "clip" and b.get("clip") == noticia["clip_obligatorio"] for b in beats):
+        prob.append("Este reel es de AUDIO REAL: tiene que usar el clip %s (bloque {\"visual\": \"clip\", \"clip\": \"%s\"}, con todas sus partes)." % (noticia["clip_obligatorio"], noticia["clip_obligatorio"]))
+    if noticia.get("de_radio") and any(b.get("visual") == "titular" for b in beats):
+        prob.append("No hay nota de diario sobre este tema: no uses el bloque 'titular'.")
     hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario() + " " + _datos_hoy()
     nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
@@ -409,12 +413,23 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         marca = " [OPOSITOR]" if any(f in opos for f in n["fuentes"]) else ""
         partes.append("[%d]%s POTENCIAL %.2f · %s · %s (%d diarios) · tema: %s\n    Bajada: %s\n    Otros títulos: %s" % (
             i, marca, n.get("puntaje", 0), n["titulo"], ", ".join(n["fuentes"][:4]), len(n["fuentes"]), n["tema"], n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
+        if n.get("en_radio"):
+            partes.append("    SUENA EN LA RADIO HOY: " + ", ".join(n["en_radio"]) + " (se está hablando de esto al aire: la gente lo tiene presente)")
         if n.get("pista_video"):
             partes.append("    VIDEO VIRAL SOBRE ESTE TEMA (lo miró nuestra IA; usalo SOLO para elegir el ángulo y el gancho, NO como fuente: "
                           "los datos y las citas salen de la noticia): " + n["pista_video"][:900])
     if elec.get("angulo") == "clip":
         from . import clips
-        partes += ["", clips.para_el_guion(clips.disponibles())]
+        _ob = cands[0].get("clip_obligatorio") if cands else None
+        _cat_cl = clips.catalogo()
+        if _ob in _cat_cl:
+            partes += ["", clips.para_el_guion({_ob: _cat_cl[_ob]}),
+                       "OBLIGATORIO: este reel se arma ALREDEDOR de este clip (%s): tiene que sonar, todas sus partes, y el resto del guion le responde." % _ob]
+            if cands[0].get("de_radio"):
+                partes += ["No hay nota de diario sobre esto: lo único que se sabe es lo que se dijo al aire (está en el texto del clip). "
+                           "No inventes datos que no estén ahí ni en los HECHOS/DATOS de abajo, y NO uses el bloque 'titular' (no hay diario que mostrar)."]
+        else:
+            partes += ["", clips.para_el_guion(clips.disponibles())]
     partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + calendario()]
     _dh = _datos_hoy(lista=True)
     if _dh:
