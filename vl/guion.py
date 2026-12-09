@@ -93,6 +93,20 @@ REGLAS QUE NUNCA SE ROMPEN (si se rompen, el reel se descarta):
    con la información ordenada por nosotros, o un 'clip'/'cita' que después se rebate con datos. Nunca solo voz sobre fotos.
 12. LOS PRIMEROS 5 SEGUNDOS PAGAN: Facebook no cuenta (ni paga) las vistas de menos de 5 segundos. El gancho tiene que generar una
    pregunta en la cabeza del que mira que recién se responde más adelante ("…y lo peor viene después").
+RETENCIÓN (técnicas actuales de los reels que más se ven; esto es lo que separa un reel que se mira entero de uno que se pasa):
+13. LA COLUMNA ES LO QUE SE DIJO AL AIRE. Si hay un clip de radio/podcast, el reel gira alrededor de ese momento: quién lo dijo,
+   a quién le pegó, qué se discutía. El diario es SOLO respaldo: un bloque 'titular' corto para mostrar la fuente (como mucho uno) y
+   los datos para responder. Nunca resumas la nota del diario: eso aburre.
+14. LAZO ABIERTO: el gancho promete algo que recién se paga al final ("…y esperá a escuchar lo que contestó"). Sostené esa promesa
+   y pagala en el último tercio. El dato o la respuesta más fuerte va cerca del final, NO al principio.
+15. ESCALADA: cada bloque tiene que subir la apuesta respecto del anterior (más grave, más absurdo, más contradictorio). Si un bloque
+   no suma tensión, sacalo.
+16. RITMO: una idea por bloque, frases de 4 a 12 palabras, cero frases de relleno ("bueno", "en este sentido", "hoy les traigo",
+   "como sabemos"). Entre bloques, un micro-gancho que empuje a seguir ("pero ojo", "y acá se pone peor", "ahora, lo mejor"),
+   distinto cada vez y nunca dos iguales en el mismo reel.
+17. CONFLICTO CON NOMBRE: personas concretas que chocan (quién contra quién), no instituciones abstractas. Un cruce al aire vale oro.
+18. HABLALE A UNA PERSONA: "vos", ejemplos de la vida diaria (el súper, el colectivo, el sueldo, la factura de luz).
+19. FINAL EN LAZO: la última frase engancha con la primera y deja una pregunta de un lado o del otro, fácil de contestar.
 """
 
 FORMATO = """Devolvé SOLO un JSON con esta forma:
@@ -218,7 +232,8 @@ def verificar(g, noticia, dur_tipo, c):
     try:
         from . import clips as _cl
         _cc = _cl.catalogo()
-        fuente += " " + " ".join(_cc[b["clip"]]["texto"] for b in beats if b.get("visual") == "clip" and b.get("clip") in _cc)
+        fuente += " " + " ".join(" ".join([_cc[b["clip"]]["texto"], _cc[b["clip"]].get("contexto_antes", ""), _cc[b["clip"]].get("contexto_despues", "")])
+                                 for b in beats if b.get("visual") == "clip" and b.get("clip") in _cc)
     except Exception:
         pass
     if noticia.get("clip_obligatorio") and not any(b.get("visual") == "clip" and b.get("clip") == noticia["clip_obligatorio"] for b in beats):
@@ -423,6 +438,9 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         _ob = cands[0].get("clip_obligatorio") if cands else None
         _cat_cl = clips.catalogo()
         if _ob in _cat_cl:
+            _cx = _cat_cl[_ob]
+            if _cx.get("contexto_antes") or _cx.get("contexto_despues"):
+                partes += ["", "CONTEXTO DE LA CHARLA AL AIRE (lo que se venía diciendo antes y lo que siguió; usalo para entender la discusión y enriquecer el guion: quién discutía con quién, qué estaba en juego. Lo que tomes de acá atribuilo: 'al aire dijeron que…'; las citas textuales SOLO del clip):", "Antes: " + (_cx.get("contexto_antes") or "-"), "Después: " + (_cx.get("contexto_despues") or "-")]
             partes += ["", clips.para_el_guion({_ob: _cat_cl[_ob]}),
                        "OBLIGATORIO: este reel se arma ALREDEDOR de este clip (%s): tiene que sonar, todas sus partes, y el resto del guion le responde." % _ob]
             if cands[0].get("de_radio"):
@@ -558,6 +576,9 @@ def elegir_estilo(est, c, forzar=None):
             lim = (ahora() - __import__("datetime").timedelta(hours=6)).isoformat()[:19]
             disp = clips.disponibles().values()
             if any(float(v.get("nota") or 0) >= 8 and str(v.get("fecha", ""))[:19] >= lim for v in disp):
+                e["angulo"] = "clip"
+            # LA RADIO PRIMERO (decisión del dueño, 09/12): si hay un fragmento bueno sin usar, el reel se arma con él
+            elif c["video"].get("radio_primero", True) and any(float(v.get("nota") or 0) >= float(c["video"].get("clip_nota_rotacion", 7)) for v in disp):
                 e["angulo"] = "clip"
             # VARIEDAD: el audio real (radio/podcast) es lo más atractivo y lo que menos se repite. Si en los últimos
             # 3 reels no hubo ninguno con clip y hay un fragmento bueno (nota 7+), este reel se arma con audio real.
