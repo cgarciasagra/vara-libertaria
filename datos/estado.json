@@ -3246,6 +3246,11 @@
    "fecha": "2026-12-09T12:32:31-03:00",
    "tipo": "sin_voz_natural",
    "detalle": "no hubo voz actuada natural (gemini-2.5-flash-preview-tts: 500 Server Error: Internal Server Error for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent)"
+  },
+  {
+   "fecha": "2026-12-09T19:53:09-03:00",
+   "tipo": "sin_ia",
+   "detalle": "el verificador rechazó los 3 guiones de la IA"
   }
  ],
  "usadas": [
@@ -5032,12 +5037,11 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 10,
+  "publicaciones": 2,
   "nuevos": 0,
   "respondidos": 0,
-  "errores_lectura": 1,
-  "ocultos_por_la_api": 12,
-  "t": "2026-12-09T19:49:18-03:00"
+  "errores_lectura": 0,
+  "t": "2026-12-09T19:52:07-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-09",
