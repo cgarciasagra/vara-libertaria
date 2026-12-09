@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-TIERLIST DE LA SEMANA · una placa (sábados, config.json → placas.tierlist) con filas S / A / B / C.
+RANKING DE LA SEMANA (formato "tierlist") · una placa (sábados, config.json → placas.tierlist) con filas por puesto.
+En Vara todo va en castellano (puestos 1° a 4°); en Roasted, en inglés (S / A / B / C).
 Copiado de lo que mejor les funciona a los referentes (las tierlists de Carajo rindieron 6 veces su promedio): la gente
 comenta para discutir el ORDEN ("esto tendría que estar en S").
 Reglas para que sea propio y verificado:
@@ -13,17 +14,19 @@ import re, json
 from .comun import ahora, desde_iso, norm, log, idioma_mal
 
 TXT = {
-    "es": {"titulo": "TIERLIST DE LA *SEMANA*", "contexto": "Ordenado por lo que *más comentaron* ustedes en los últimos 7 días",
+    "es": {"titulo": "EL RANKING DE LA *SEMANA*",
+           "letras": {"S": "1°", "A": "2°", "B": "3°", "C": "4°"}, "contexto": "Ordenado por lo que *más comentaron* ustedes en los últimos 7 días",
            "filas": {"S": "PRENDIÓ FUEGO", "A": "PICANTE", "B": "DIO QUE HABLAR", "C": "TIBIO"},
            "pregunta": "¿Qué cambiarías de lugar?", "fuente": "comentarios y compartidos de @varalibertaria", "medio": "Vara Libertaria",
-           "pedido": "Armá los casilleros de la TIERLIST DE LA SEMANA de nuestra página. El ORDEN ya está decidido (sale de los "
+           "pedido": "Armá los casilleros del RANKING DE LA SEMANA de nuestra página. El ORDEN ya está decidido (sale de los "
                      "comentarios reales): vos solo escribís el texto de cada casillero.\nREGLAS:\n- 'etiqueta': 2 a 6 palabras, "
                      "quién + qué hizo (ej. 'Kicillof y el impuestazo', 'La CGT y su paro número 9'), con ironía.\n- Usá SOLO nombres, "
                      "números y hechos que estén en el texto de ESA publicación. Nada nuevo, nada inventado, sin insultos.\n- 'caption': 2 a 3 "
                      "líneas con emojis, invitando a discutir el orden; termina con la pregunta '¿Qué cambiarías de lugar?'. Sin hashtags.\n"
                      "- 'hashtags': 1 a 3 específicos.\nDevolvé SOLO un JSON: {\"etiquetas\": {\"0\": \"...\", \"1\": \"...\"}, \"caption\": \"...\", "
                      "\"hashtags\": [\"...\"]}\n\nPUBLICACIONES (de la más comentada a la menos):\n%s"},
-    "en": {"titulo": "THIS WEEK'S *TIER LIST*", "contexto": "Ranked by what *you commented on most* in the last 7 days",
+    "en": {"titulo": "THIS WEEK'S *TIER LIST*",
+           "letras": {"S": "S", "A": "A", "B": "B", "C": "C"}, "contexto": "Ranked by what *you commented on most* in the last 7 days",
            "filas": {"S": "SET IT ON FIRE", "A": "SPICY", "B": "GOT PEOPLE TALKING", "C": "LUKEWARM"},
            "pregunta": "What would you move?", "fuente": "comments and shares on @roastedbyliberty", "medio": "Roasted by Liberty",
            "pedido": "Write the boxes for our page's WEEKLY TIER LIST. The ORDER is already decided (it comes from real comments): "
@@ -167,7 +170,7 @@ def armar(est, c, cands=None):
         items = [etiquetas[i] for i in usables[k:k + n]]
         k += n
         if items:
-            filas.append({"tier": tier, "nombre": t["filas"][tier], "items": items})
+            filas.append({"tier": tier, "letra": t["letras"][tier], "nombre": t["filas"][tier], "items": items})
     fuentes = []
     for i in usables:
         for f in cands[i]["noticia"].get("fuentes") or [cands[i]["noticia"].get("fuente")]:
