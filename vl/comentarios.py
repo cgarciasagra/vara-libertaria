@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-RESPUESTAS A COMENTARIOS · conversa con los que comentan (Instagram y Facebook)
+RESPUESTAS A COMENTARIOS · conversa con los que comentan (Instagram, Facebook y YouTube)
 ==============================================================================
 Cada respuesta es educada, con ironía suave, y termina con una pregunta concreta: así el que comentó
 (sobre todo el que no está de acuerdo) vuelve a escribir, y cada vuelta suma comentarios y alcance.
@@ -15,7 +15,7 @@ No se guarda el texto de nadie: solo los identificadores de los comentarios ya v
 """
 import os, re, json, time, random
 from .comun import cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, norm, log
-from . import meta, guion, github
+from . import meta, guion, github, youtube
 
 SISTEMA_R = """Sos quien maneja los comentarios de VARA LIBERTARIA, página argentina de humor político a favor de Javier Milei.
 Respondés comentarios en castellano rioplatense (voseo), con educación, humor e ironía suave. Nunca agresivo.
@@ -169,12 +169,15 @@ def _recolectar(r, red, tok, c, est, propio):
     R = {**OBJ, **c.get("respuestas", {})}
     vistos = set(est.setdefault("comentarios_vistos", []))
     hilos = est.setdefault("hilos", {})
-    mid = r.get("media_id") if red == "ig" else r.get("facebook_id")
+    mid = {"ig": r.get("media_id"), "fb": r.get("facebook_id"), "yt": None if r.get("youtube_privado") else r.get("youtube_id")}[red]
     if not mid:
         return []
-    leer, respuestas = (meta.ig_comentarios, meta.ig_respuestas) if red == "ig" else (meta.fb_comentarios, meta.fb_respuestas)
+    leer, respuestas = {"ig": (meta.ig_comentarios, meta.ig_respuestas), "fb": (meta.fb_comentarios, meta.fb_respuestas),
+                        "yt": (youtube.comentarios, youtube.respuestas)}[red]
     out = []
-    for cm in leer(mid, tok):
+    faltan = est.setdefault("_faltan_ig", [])
+    lista = leer(mid, tok, faltan) if red == "ig" else leer(mid, tok)
+    for cm in lista:
         k = red + ":" + cm["id"]
         if propio(cm):
             continue
@@ -244,7 +247,14 @@ def main():
     tok = meta.token_pagina()
     yo_ig = c.get("usuario_instagram", "").lstrip("@").lower()
     yo_fb = c["meta"].get("pagina_id", "")
-    propio = lambda x: (x.get("autor", "").lower() == yo_ig) or (yo_fb and x.get("autor_id") == yo_fb)
+    yo_yt = ""
+    con_yt = youtube.activo()
+    if con_yt:
+        try:
+            yo_yt = youtube.mi_canal()
+        except Exception as e:
+            log("YouTube: no pude leer el canal propio:", str(e)[:120]); con_yt = False
+    propio = lambda x: (x.get("autor", "").lower() == yo_ig) or (yo_fb and x.get("autor_id") == yo_fb) or (yo_yt and x.get("autor_id") == yo_yt)
     # VL_COMENT_HORAS: la pasada rápida (cada 30 min) mira solo lo reciente; las pasadas grandes, las últimas 'horas'
     try:
         R["horas"] = min(R["horas"], float(os.environ.get("VL_COMENT_HORAS") or R["horas"]))
@@ -295,11 +305,11 @@ def main():
         if cont["n"] >= R["max_por_dia"]:
             break
         cands = []
-        for red in ("ig", "fb"):
+        for red in ("ig", "fb") + (("yt",) if con_yt else ()):
             try:
                 cands += _recolectar(r, red, tok, c, est, propio)
-            except meta.ErrorMeta as e:
-                log("No pude leer comentarios %s de %s: %s" % (red, r["id"], e))
+            except Exception as e:
+                log("No pude leer comentarios %s de %s: %s" % (red, r["id"], str(e)[:200]))
                 resumen["errores_lectura"] += 1
         resumen["nuevos"] += len(cands)
         hechos = r.setdefault("respuestas", 0)
@@ -337,9 +347,9 @@ def main():
                 informe.append("- **[%s · %s]** %s\n  → _%s_" % (cm["red"].upper(), x.get("tipo", "?"), cm["texto"][:200], resp))
                 _cerrar(cm); resueltos.add(i); continue
             try:
-                (meta.ig_responder if cm["red"] == "ig" else meta.fb_responder)(cm["id"], resp, tok)
-            except meta.ErrorMeta as e:
-                log("No pude responder:", e); continue
+                {"ig": meta.ig_responder, "fb": meta.fb_responder, "yt": youtube.responder}[cm["red"]](cm["id"], resp, tok)
+            except Exception as e:
+                log("No pude responder:", str(e)[:200]); continue
             h = est["hilos"].setdefault(cm["hilo"], {"n": 0, "reel": r["id"]})
             h.update({"n": h["n"] + 1, "ultima": resp, "t": iso()})
             r["respuestas"] = r.get("respuestas", 0) + 1
@@ -358,6 +368,18 @@ def main():
     log("Comentarios: %d publicaciones revisadas (últimas %.0f h) · %d comentarios nuevos · %d respondidos ahora · %d hoy%s"
         % (resumen["publicaciones"], R["horas"], resumen["nuevos"], resumen["respondidos"], cont["n"],
            " · %d redes no se pudieron leer" % resumen["errores_lectura"] if resumen["errores_lectura"] else ""))
+    faltan = est.pop("_faltan_ig", [])
+    if faltan:
+        n = sum(k for _, k in faltan)
+        log("⚠ Instagram dice que hay %d comentario(s) más de los que su API deja leer (en %d publicación/es): "
+            "esos hay que contestarlos a mano desde la app hasta que Meta los muestre" % (n, len(faltan)))
+        resumen["ocultos_por_la_api"] = n
+        hoy = ahora().date().isoformat()
+        av = est.setdefault("avisos", [])
+        if not any(a.get("tipo") == "comentarios_ocultos" and str(a.get("fecha", ""))[:10] == hoy for a in av if isinstance(a, dict)):
+            av.append({"fecha": iso(), "tipo": "comentarios_ocultos",
+                       "detalle": "Instagram muestra %d comentario(s) que la API de Meta no deja leer: revisalos en la app" % n})
+            est["avisos"] = av[-50:]
     est["comentarios_ultimo"] = dict(resumen, t=iso())
     est["comentarios_vistos"] = est.get("comentarios_vistos", [])[-6000:]
     for k in list(reint):
