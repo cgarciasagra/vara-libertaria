@@ -370,7 +370,10 @@ def main():
            " · %d redes no se pudieron leer" % resumen["errores_lectura"] if resumen["errores_lectura"] else ""))
     faltan = est.pop("_faltan_ig", [])
     if faltan:
-        n = sum(k for _, k in faltan)
+        n = sum(f[1] for f in faltan)
+        for f in faltan:
+            if len(f) >= 5:
+                log("   · %s: Instagram cuenta %d, la API dio %d comentarios y %d respuestas" % (f[0], f[2], f[3], f[4]))
         log("⚠ Instagram dice que hay %d comentario(s) más de los que su API deja leer (en %d publicación/es): "
             "esos hay que contestarlos a mano desde la app hasta que Meta los muestre" % (n, len(faltan)))
         resumen["ocultos_por_la_api"] = n

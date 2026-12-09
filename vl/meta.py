@@ -311,7 +311,7 @@ def ig_comentarios(media_id, token, faltantes=None):
     if faltantes is not None and total is not None:
         leidos = len(out) + sum(len_r for len_r in (x["respuestas"] for x in out))
         if total > leidos:
-            faltantes.append((media_id, total - leidos))
+            faltantes.append((media_id, total - leidos, total, len(out), leidos - len(out)))
     return out
 
 
