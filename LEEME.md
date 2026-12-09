@@ -66,13 +66,25 @@ Usa la **voz actuada de Google** (Gemini TTS, gratis con unas 10 grabaciones por
 lee con ironía, pausas y remates, en rioplatense. Si se agota el cupo del día, usa la voz de Microsoft con
 entonación distinta para cada tipo de frase. Los nombres se pronuncian bien: Miléi, Kicilóf, Búlrich, Índec.
 
-## Duración y ganancias
+## Duración y ganancias (reglas vigentes a diciembre de 2026)
 
+- **Facebook es la red que paga** (Content Monetization, por invitación: se pide desde el Panel profesional). Paga por vistas
+  calificadas y tiempo visto de reels, y también por fotos (las placas) y textos. Por eso el aprendizaje le da más peso a
+  Facebook que a Instagram (`config.json → aprender_plataformas.facebook`, 1.5 por defecto) y cada reel se publica en Facebook
+  aunque Instagram falle.
 - `corto` (20-30 s) y `medio` (31-48 s): los que más se terminan de ver en Instagram → crecimiento de seguidores.
-- `largo` (más de 1 minuto): el que cuenta para monetizar en **TikTok** (programa de creadores, videos de más de 1 minuto) y suma a YouTube.
-- `extendido` (1:30 a 2 minutos): en Facebook, los videos de más de 1 minuto pueden llevar anuncios en el medio. El sistema arranca dándoles ventaja a `largo` y `extendido`.
-- El sistema prueba las cuatro y aprende cuál te conviene. Si querés forzar más largos, sacá `corto` de `video.duraciones`.
-- **TikTok** no permite publicar automático sin aprobación de su API: bajá el video desde el aviso de GitHub y subilo a mano (1 minuto).
+- `largo` (61-80 s) y `extendido` (90-120 s): más segundos vistos por persona = más pago en Facebook, si la gente los mira.
+  El sistema arranca dándoles ventaja y aprende cuál conviene.
+- **YouTube** (programa de socios: 1.000 suscriptores + 10 millones de vistas de Shorts en 90 días, o 4.000 horas de videos largos)
+  está **desactivado** en este repositorio (`config.json → youtube.activo`). Es la segunda fuente de ingresos posible y la que
+  más recomienda política a quien no te sigue: conviene activarlo (ver "YouTube Shorts" abajo).
+- **TikTok:** el programa que paga (Creator Rewards, videos de más de 1 minuto) **no está disponible para cuentas de Argentina**.
+  TikTok sirve para crecer y llevar gente a Facebook y YouTube, no para cobrar. No permite publicar automático sin aprobación de
+  su API: bajá el video desde el aviso de GitHub y subilo a mano.
+- **Instagram** acepta como máximo **5 hashtags** por reel o publicación: el sistema recorta solo los que sobran.
+- Meta y YouTube **no pagan (y recomiendan menos) el contenido repetitivo o "de plantilla"**. Por eso el sistema nunca publica
+  un reel o una placa de plantilla en producción, varía tono, gancho, estilo visual y voz, y los clips ajenos siempre van con
+  respuesta propia más larga que el clip. Mantené esas protecciones.
 
 ## Instalación (una vez, unos 30 minutos)
 
