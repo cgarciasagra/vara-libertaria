@@ -1441,17 +1441,17 @@
    "respuestas": 4,
    "vivo": {
     "ig": {
-     "reach": 178,
-     "views": 257,
+     "reach": 179,
+     "views": 259,
      "saved": 1,
      "shares": 1,
      "comments": 9,
      "likes": 7,
      "total_interactions": 20,
-     "ig_reels_avg_watch_time": 11887,
-     "reels_skip_rate": 38.5
+     "ig_reels_avg_watch_time": 12023,
+     "reels_skip_rate": 38.1
     },
-    "t": "2026-12-09T04:58:19-03:00",
+    "t": "2026-12-09T11:28:24-03:00",
     "fb": {
      "views": 10,
      "reach": 0,
@@ -1718,25 +1718,25 @@
    "respuestas": 0,
    "vivo": {
     "ig": {
-     "reach": 200,
-     "views": 220,
+     "reach": 202,
+     "views": 222,
      "saved": 0,
      "shares": 1,
      "comments": 0,
      "likes": 2,
      "total_interactions": 3,
-     "ig_reels_avg_watch_time": 20035,
-     "reels_skip_rate": 32.2
+     "ig_reels_avg_watch_time": 19970,
+     "reels_skip_rate": 32.4
     },
-    "t": "2026-12-09T04:58:20-03:00",
+    "t": "2026-12-09T11:28:25-03:00",
     "fb": {
-     "views": 8,
+     "views": 10,
      "reach": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 44287,
+     "avg_ms": 40268,
      "_error": null
     }
    },
@@ -1938,25 +1938,25 @@
    "respuestas": 3,
    "vivo": {
     "ig": {
-     "reach": 187,
-     "views": 244,
+     "reach": 260,
+     "views": 340,
      "saved": 1,
      "shares": 0,
-     "comments": 7,
-     "likes": 12,
-     "total_interactions": 23,
-     "ig_reels_avg_watch_time": 25271,
-     "reels_skip_rate": 49.7
+     "comments": 8,
+     "likes": 22,
+     "total_interactions": 34,
+     "ig_reels_avg_watch_time": 25358,
+     "reels_skip_rate": 45.8
     },
-    "t": "2026-12-09T04:58:21-03:00",
+    "t": "2026-12-09T11:28:25-03:00",
     "fb": {
-     "views": 4,
+     "views": 12,
      "reach": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 28836,
+     "avg_ms": 20744,
      "_error": null
     }
    }
@@ -2170,25 +2170,25 @@
    "respuestas": 8,
    "vivo": {
     "ig": {
-     "reach": 2538,
-     "views": 3421,
-     "saved": 7,
+     "reach": 2950,
+     "views": 4009,
+     "saved": 11,
      "shares": 5,
      "comments": 19,
-     "likes": 188,
-     "total_interactions": 225,
-     "ig_reels_avg_watch_time": 25975,
-     "reels_skip_rate": 28.4
+     "likes": 232,
+     "total_interactions": 273,
+     "ig_reels_avg_watch_time": 26277,
+     "reels_skip_rate": 27.7
     },
-    "t": "2026-12-09T04:58:22-03:00",
+    "t": "2026-12-09T11:28:26-03:00",
     "fb": {
-     "views": 0,
+     "views": 5,
      "reach": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 0,
+     "avg_ms": 8052,
      "_error": null
     }
    }
@@ -2378,26 +2378,26 @@
    "respuestas": 0,
    "vivo": {
     "ig": {
-     "reach": 1029,
-     "views": 1288,
+     "reach": 1068,
+     "views": 1353,
      "saved": 2,
      "shares": 0,
      "comments": 1,
-     "likes": 24,
-     "total_interactions": 28,
-     "ig_reels_avg_watch_time": 10646,
-     "reels_skip_rate": 34.6
+     "likes": 28,
+     "total_interactions": 33,
+     "ig_reels_avg_watch_time": 10754,
+     "reels_skip_rate": 34
     },
-    "t": "2026-12-09T04:58:23-03:00",
+    "t": "2026-12-09T11:28:27-03:00",
     "fb": {
-     "views": 3,
+     "views": 0,
      "reach": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 20707,
-     "_error": null
+     "avg_ms": 0,
+     "_error": "GET 2109068169845576/video_insights: Unsupported get request. Object with ID '2109068169845576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please "
     }
    }
   }
@@ -2749,6 +2749,11 @@
    "fecha": "2026-12-07T20:57:32-03:00",
    "tipo": "sin_ia",
    "detalle": "el verificador rechazó los 3 guiones de la IA"
+  },
+  {
+   "fecha": "2026-12-09T11:28:23-03:00",
+   "tipo": "comentarios_ocultos",
+   "detalle": "Instagram muestra 10 comentario(s) que la API de Meta no deja leer: revisalos en la app"
   }
  ],
  "usadas": [
@@ -3966,15 +3971,15 @@
    "respuestas": 2,
    "vivo": {
     "ig": {
-     "reach": 214,
-     "views": 360,
+     "reach": 224,
+     "views": 381,
      "saved": 0,
      "shares": 28,
-     "comments": 6,
+     "comments": 7,
      "likes": 24,
-     "total_interactions": 61
+     "total_interactions": 62
     },
-    "t": "2026-12-09T04:58:27-03:00"
+    "t": "2026-12-09T11:28:30-03:00"
    }
   },
   "placa-20261208-174638-en-medio-de-las-criticas": {
@@ -4063,15 +4068,15 @@
    "respuestas": 2,
    "vivo": {
     "ig": {
-     "reach": 36,
-     "views": 58,
+     "reach": 44,
+     "views": 72,
      "saved": 0,
      "shares": 0,
-     "comments": 2,
+     "comments": 4,
      "likes": 1,
-     "total_interactions": 3
+     "total_interactions": 5
     },
-    "t": "2026-12-09T04:58:29-03:00"
+    "t": "2026-12-09T11:28:32-03:00"
    }
   }
  },
@@ -4301,11 +4306,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 6,
+  "publicaciones": 8,
   "nuevos": 0,
   "respondidos": 0,
-  "errores_lectura": 0,
-  "t": "2026-12-09T10:34:45-03:00"
+  "errores_lectura": 1,
+  "ocultos_por_la_api": 10,
+  "t": "2026-12-09T11:28:23-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-08",
