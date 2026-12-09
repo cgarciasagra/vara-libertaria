@@ -225,8 +225,12 @@
     "tono": "+0Hz",
     "gemini_tts": {
       "activo": true,
+      "_voces_elegidas": "Voces actuadas de Google, todas con dirección rioplatense: Puck (varón, animado), Fenrir (varón, enérgico), Zephyr (mujer, luminosa), Laomedeia (mujer, entusiasta). Cada grabación la escuchan dos IA: si suena robótica, poco expresiva o sin acento rioplatense, se graba de nuevo; si no queda natural, el reel no sale. El aprendizaje se queda con la que más rinde. Si el comentarista es mujer, el titular lo lee un locutor varón.",
       "voces": [
-        "Puck"
+        "Puck",
+        "Fenrir",
+        "Zephyr",
+        "Laomedeia"
       ],
       "modelos": [
         "gemini-3.8-flash-tts",
