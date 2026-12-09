@@ -2653,6 +2653,165 @@
      "_error": null
     }
    }
+  },
+  "20261209-172657-el-dolar-sube-tras-el-fin-de-l": {
+   "id": "20261209-172657-el-dolar-sube-tras-el-fin-de-l",
+   "estado": "publicado",
+   "creado": "2026-12-09T17:29:23-03:00",
+   "programado": "2026-12-09T17:29:23-03:00",
+   "hora": "17:26",
+   "noticia": {
+    "id": "6b0f7e6745",
+    "titulo": "El dólar sube tras el fin de las restricciones y el riesgo país perfora los 900 puntos tras los dichos de Milei",
+    "fuente": "El Liberal",
+    "fuentes": [
+     "El Liberal",
+     "Opinando San Nicolás",
+     "GN Noticias",
+     "El Argentino Diario",
+     "InfoTec 4.0"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeWY2NHpMTGxxa3BkbGNiSG40Vm1hb3NLR1BURDhrYkpLTmJ1V3JyVlY4dTJXajhjTVFCYklWb2luN2ZoVklmc0wzeUxsZ3RkNTVwWUZTNGlaS3pFaDZlZFNIaFlGNnVUUmw4RHoyUXdfaW9oc2h3T0hlVUxodlczMmpxT0lsZWJpcEYyeXVBcVdpSVVCVXlLVUNRVWkwWFRtN3dqLVVvdlBhZ21CVVo5bFlCZmg4ME9Qa0dUalhoZWh6TndhOFBWTWd2ZE51ZTlucUcydTJ2Z2V0MVQtVUN1UW9fU2ZfUlpaSjVoZ0VmbVFuZ9IB-wFBVV95cUxOUHRiVjJlcVBXTkwzd2lMNjB0WF9Lb24tVmE3R3FOWDdrdkJlQkFaT2lfMDZ1Wm1NVTdsSmhuXzdNYVhrZngwN2dwZE5VNEo3UTc5UnVnaDEyUGVSZFF6QVpQaElqUmVOMmpJQjdmRmNSNWs5V2ZVa0t3NTRWWWw3YnMwemdVdEZET2tUSWkxSU1hZGdSMFEyYW5NbktRaEpWUUk1a3VsTExQbGc0NV9WWWRib1ROQkpyYTVlRFBkWUFrYkVXQmpaUTR6OU5rc1lTdTh3ZE5odGlPajlTM01LTVBWNUZjZS1maW9YNy1xYlVMY0dqU2NGUGcwTQ?oc=5",
+    "tema": "economia"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "CRISTINA Y SU ANCLA",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "¿Viste cuando Cristina decía que pagar la deuda era un ancla? Bueno, mirá lo que pasó hoy.",
+      "imagen": "cristina-kirchner-agarrandose-el-corazon-foto",
+      "extras": [
+       "toma-cristina-kirchner-uaa3e6a52",
+       "auto-cristina-kirchner"
+      ]
+     },
+     {
+      "visual": "titular",
+      "voz": "Milei abrió la puerta a recomprar deuda y el riesgo país perforó los 900 puntos.",
+      "titular": "El dólar sube tras el fin de las restricciones y el riesgo país perfora los 900 puntos tras los dichos de Milei",
+      "imagen": "javier-milei-contento-balcon-foto",
+      "extras": [
+       "toma-javier-milei-u9e278a51"
+      ],
+      "lee_titular": true
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Mientras los críticos K lloran frente a las pantallas, la realidad los aplasta.",
+      "izq": {
+       "titulo": "Riesgo país con Alberto",
+       "valor": "1.920 puntos"
+      },
+      "der": {
+       "titulo": "Riesgo país hoy",
+       "valor": "898 puntos"
+      }
+     },
+     {
+      "visual": "ironia",
+      "voz": "Parece que el ancla era el modelo que nos dejaron ellos.",
+      "pantalla": "CHAU RELATO",
+      "sello": "MOTOSIERRA"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Te acordás cuando Cristina decía que pagar la deuda era un ancla y preferís seguir negando este número?",
+      "pantalla": "¿QUÉ EXCUSA QUEDA?",
+      "imagen": "cristina-kirchner-diciendo-no-foto",
+      "extras": [
+       "toma-cristina-kirchner-u0b3796d4"
+      ]
+     }
+    ],
+    "caption": "¿Viste cuando Cristina decía que pagar la deuda era un ancla? El riesgo país perforó los 900 puntos y se derrumbó el relato K. ¿Qué excusa tenés hoy?",
+    "hashtags": [
+     "#riesgopais",
+     "#milei",
+     "#economia",
+     "#libertad",
+     "#argentina"
+    ],
+    "titulo_youtube": "El riesgo país rompió los 900 puntos y destrozó el relato K",
+    "es_humor": false,
+    "foto_que_falta": ""
+   },
+   "estilo": {
+    "tono": "ironia_seca",
+    "gancho": "pregunta_incomoda",
+    "cierre": "desafio_dato",
+    "duracion": "medio",
+    "angulo": "clip",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Laomedeia",
+   "tema_visual": "alerta",
+   "duracion": 29.58,
+   "potencial": 0.6528,
+   "caption": "¿Viste cuando Cristina decía que pagar la deuda era un ancla? El riesgo país perforó los 900 puntos y se derrumbó el relato K. ¿Qué excusa tenés hoy?\n\n📰 Fuente: El Liberal, Opinando San Nicolás, GN Noticias\n\n#riesgopais #milei #economia #Argentina #VaraLibertaria",
+   "titulo_youtube": "El riesgo país rompió los 900 puntos y destrozó el relato K",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tono",
+     "ironia_seca"
+    ],
+    [
+     "gancho_tipo",
+     "pregunta_incomoda"
+    ],
+    [
+     "cierre",
+     "desafio_dato"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "hora",
+     "17:26"
+    ],
+    [
+     "voz",
+     "gemini:Laomedeia"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ],
+    [
+     "angulo",
+     "clip"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "ola": {
+    "canal": "Agarrá la Pala",
+    "bando": "afines",
+    "video": "https://youtu.be/7hwo6svyf6U",
+    "titulo": "JUGADA DE AJEDREZ DE MILEI QUE NO ESPERABAN DEJA EN SHOCK A PERIODISTAS: \"CAYÓ EL RIESGO PAÍS\"",
+    "x": 13.3,
+    "horas": 8.4
+   },
+   "issue": 31,
+   "media_id": "18144957775624746",
+   "permalink": "https://www.instagram.com/reel/DgvcJFjpZ-b/",
+   "facebook_id": "1471475437802616",
+   "facebook_post_id": "1041857249014458_122134802870847642",
+   "publicado": "2026-12-09T17:30:20-03:00"
   }
  },
  "brazos": {
@@ -2672,7 +2831,7 @@
    "corto": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "medio": {
     "ok": 0.0,
@@ -2684,7 +2843,7 @@
    "ironia_seca": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "burla_exagerada": {
     "ok": 0.0,
@@ -2711,7 +2870,7 @@
    "pregunta_incomoda": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "dato_shock": {
     "ok": 0.0,
@@ -2748,7 +2907,7 @@
    "desafio_dato": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 6
+    "usos": 7
    },
    "dedicatoria": {
     "ok": 0.0,
@@ -2785,7 +2944,7 @@
    "alerta": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   },
   "tema": {
@@ -2807,7 +2966,7 @@
    "economia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    }
   },
   "hora": {
@@ -2875,6 +3034,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "17:26": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -2911,7 +3075,7 @@
    "gemini:Laomedeia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "placa_tipo": {
@@ -2970,7 +3134,7 @@
    "clip": {
     "ok": 2.0,
     "mal": 0.0,
-    "usos": 2,
+    "usos": 3,
     "sembrado": true
    }
   },
@@ -2978,7 +3142,7 @@
    "con": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 10
+    "usos": 11
    },
    "sin": {
     "ok": 0.0,
@@ -3040,7 +3204,8 @@
   "78c0eaafc6",
   "e1753404ea",
   "4852c5b330",
-  "99db706b08"
+  "99db706b08",
+  "6b0f7e6745"
  ],
  "fotos_demanda": {
   "Javier Milei": {

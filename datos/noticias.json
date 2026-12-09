@@ -1,228 +1,39 @@
 {
- "actualizado": "2026-12-09T16:50:11-03:00",
+ "actualizado": "2026-12-09T17:25:21-03:00",
  "fuentes": {
   "Google: Milei": 100,
   "Google: gobierno nacional Milei": 100,
-  "Google: Caputo economía": 85,
-  "Google: Adorni": 9,
+  "Google: Caputo economía": 83,
+  "Google: Adorni": 11,
   "Google: Bullrich": 100,
   "Google: La Libertad Avanza": 100,
-  "Google: inflación INDEC": 30,
+  "Google: inflación INDEC": 34,
   "Google: riesgo país": 100,
-  "Google: Kicillof": 100,
+  "Google: Kicillof": 96,
   "Google: Cristina Kirchner": 100,
-  "Google: kirchnerismo": 53,
-  "Google: CGT paro": 24,
+  "Google: kirchnerismo": 52,
+  "Google: CGT paro": 26,
   "Google: superávit fiscal": 33,
-  "Google: Sturzenegger desregulación": 9,
+  "Google: Sturzenegger desregulación": 8,
   "Google: site:eldestapeweb.com Milei": 100,
-  "Google: site:c5n.com Milei": 56,
+  "Google: site:c5n.com Milei": 58,
   "Google: site:pagina12.com.ar Milei": 98,
-  "Google: site:tiempoar.com.ar Milei": 14,
-  "Google: Feinmann": 19,
+  "Google: site:tiempoar.com.ar Milei": 15,
+  "Google: Feinmann": 18,
   "Google: Jonatan Viale": 8,
   "Google: Pablo Rossi periodista": 0,
-  "Google: Fantino": 0,
+  "Google: Fantino": 1,
   "Infobae": 100,
-  "La Nación": 87,
+  "La Nación": 86,
   "Clarín": 10,
   "Perfil": 49,
   "Ámbito": 20,
-  "El Cronista": 49,
-  "La Gaceta": 107,
+  "El Cronista": 51,
+  "La Gaceta": 108,
   "Página 12": 25,
   "La Derecha Diario": 50
  },
  "items": [
-  {
-   "titulo": "Riesgo país superó los 900 puntos y cayeron bonos",
-   "resumen": "",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlVHNEgxQTcxei1DN3lzcEp4Ti1CallqYnRhT1pEZnRjT0Jsd3o3V2dMdThZcnJwSWNORVM1VTJtaEY3SVpsZ1lHV2I3R3NmQVBwb094S1NnOWZmUnlweXBoM1g4WHRBdGd2TzluV3NwRGVZaTZBVFAxdVZ5RVFWejNXYVZyOTZLS2QxNlpNSGlyaG5rMGpLa0lyX0lza0lGelpCZExUMy1CNy1NTWpaTG9JcG9tQ0VMQ2ZlMU53clctRjR2?oc=5",
-   "fecha": "2026-12-09T16:32:06-03:00",
-   "fuentes": [
-    "Clarin.com",
-    "Perfil",
-    "Ambito",
-    "El Cronista",
-    "TN",
-    "Agencia Noticias Argentinas",
-    "MDZ Online",
-    "» Cholila Online",
-    "Cadena 3 Argentina",
-    "El Liberal",
-    "MinutoUno",
-    "El Día de Gualeguaychú",
-    "Enterate Noticias",
-    "Radio Fan - 96.9 MHz Castelli",
-    "iProfesional",
-    "Mnews",
-    "Rosario Finanzas",
-    "Mirador Provincial",
-    "Diario Digital Conclusión",
-    "InfoTec 4.0",
-    "Diario El Día de La Plata",
-    "El Comodorense",
-    "RoadShow",
-    "Imperio Television Canal 13"
-   ],
-   "otros_titulos": [
-    "El riesgo país se mantiene por debajo de los 900 puntos básicos y los bonos rebotan ante una posible recompra de deuda",
-    "El riesgo país volvió a superar los 900 puntos y los bonos argentinos cayeron",
-    "El dólar sube tras el fin de las restricciones y el riesgo país perfora los 900 puntos tras los dichos de Milei",
-    "El riesgo país se mantiene por debajo de los 900 puntos y suben más de 3% las acciones de las empresas argentinas en Wall Street"
-   ],
-   "id": "9893d103b1",
-   "tema": "economia",
-   "calor": 0.72,
-   "puntaje": 0.8798
-  },
-  {
-   "titulo": "Recompra de deuda: la estrategia del Gobierno para bajar el riesgo país y las dudas sobre su financiamiento",
-   "resumen": "",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORnNLUnNsY29kVmtIdlVQcmRwMDFIRFhZNUlXbWdHVlR1MWdVYng1T2pxRkd0WDBsUlM1MkVNUmhhTGs5RUJDalp4T2xZT29RUW5XNGxidm1odHA2U0FlZFlRVnBUYmhQNk9FOG41RW1pNDFMdnl5NlpQOFNmZWNoZERJSklMcE5CRUtiTEVUM2hmak5nRHlBN2laLVFfdW9ndmlNZks3b29zbE1qcXBBUk5WWWRlZHg4QkwxV0Njcm1XQWNkVHlxdkVWbVUwWGRoLXpQaDVGNXhHUdIB9AFBVV95cUxONDBFbVd3TU5WeG9kYUw0X1BTY1BvSkUwV1REMnJYNk1CYm0wSjZaXzQ1dTUyeXlwR01CV0hmNXQ2RTladjFkZUJzMkhyWWFKdGNELVBDSkVsUEZpNnBPcENYaEVZa0VNcWZtQU52dElnUm5GN1M3OHlBcU1Pd3VKTS1BMkpCZGNteHFlSEJtd1JoajhmUUVBazBhLXZfYnljTlcxTmdxWGRTWVhwdWhPT0ZEN2IydjFZVExzMmFpMkptMlMzZGNqNTNZNC1yTHRpZHZHMzhJWUpUdkhIb21FeE9KX1RJUV9lbDBvclpsS0tMV0RG?oc=5",
-   "fecha": "2026-12-09T15:17:55-03:00",
-   "fuentes": [
-    "Infobae",
-    "Perfil",
-    "El Cronista",
-    "Rafaela Noticias",
-    "Enterate Noticias",
-    "iProfesional",
-    "El Economista"
-   ],
-   "otros_titulos": [
-    "Milei abrió la puerta a una recompra de deuda para reducir el riesgo país, pero la falta de dólares complica la estrategia",
-    "Recompra de deuda: De Pablo dio su veredicto sobre la estrategia de Milei para bajar el riesgo país",
-    "Milei sobre una recompra de deuda: “Desaparecería el riesgo país”",
-    "El plan de Milei para forzar baja del riesgo país con recompra de deuda"
-   ],
-   "id": "2f9eac24ee",
-   "tema": "economia",
-   "calor": 0.855,
-   "puntaje": 0.8361
-  },
-  {
-   "titulo": "Milei ataca a Agustín Salvia por informe de pobreza",
-   "resumen": "Según indicó la periodista, Sol Clemente, en Ronda de Investigación, “la cuestión es que, si bien hubo un error, no fue en el número final, sino en la parte de la estadística”. Leer más",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/09/el-vicerrector-de-la-uba-apoyo-a-agustin-salvia-tras-las-criticas-de-milei-me-sumo-a-la-inmensa-mayoria-de-docentes-que-repudia-las-agresiones/",
-   "fecha": "2026-12-09T16:43:26-03:00",
-   "fuentes": [
-    "Infobae",
-    "La Nación",
-    "Perfil",
-    "Ambito",
-    "Ámbito",
-    "Página|12",
-    "El Destape",
-    "Cuestión Entrerriana",
-    "123news",
-    "Independent en Español",
-    "Diario Río Negro",
-    "El Eco",
-    "C5N",
-    "El Economista - Últimas noticias económicas y financieras"
-   ],
-   "otros_titulos": [
-    "Milei contra la UCA: en RDI se explicó la polémica por el índice de pobreza y el pedido de echar a Agustín Salvia",
-    "Javier Milei volvió a arremeter contra Agustín Salvia: lo trató de delincuente y habló de maniobras cómplices",
-    "Javier Milei volvió a arremeter contra Agustín Salvia: lo trató de \"delincuente\" y habló de \"maniobras cómplices\"",
-    "Milei volvió a cuestionar a Agustín Salvia y exigió medidas a la UCA por el informe de pobreza"
-   ],
-   "id": "fa874ddab4",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.8198
-  },
-  {
-   "titulo": "Monteoliva echó a un funcionario de Seguridad por comentarios racistas contra votantes del kirchnerismo",
-   "resumen": "Se trata del bullrichista y ahora ex director nacional de Precursores Químicos, Walter Klix, quien publicó posteos racistas en sus redes sociales calificando de “marrones con olor a chivo” a los votantes del peronismo.",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
-   "fecha": "2026-12-09T16:48:05-03:00",
-   "fuentes": [
-    "La Nación",
-    "Clarin.com",
-    "Clarín",
-    "Página 12",
-    "QZ | Noticias",
-    "Diario de Cuyo",
-    "DataClave",
-    "Diario Chaco"
-   ],
-   "otros_titulos": [
-    "\"Marrones con olor a chivo\": echaron a un funcionario de Seguridad por sus comentarios racistas",
-    "Monteoliva desplazó a un funcionario de Seguridad por un mensaje racista contra votantes del kirchnerismo",
-    "Monteoliva echó a un funcionario por sus comentarios racistas y su “defensa” fue todavía más racista",
-    "Monteoliva echó a un funcionario de Seguridad por comentarios racistas contra el kirchnerismo"
-   ],
-   "id": "b72141a576",
-   "tema": "kirchnerismo",
-   "calor": 0.56,
-   "puntaje": 0.7862
-  },
-  {
-   "titulo": "El FMI cuestiona la recompra de bonos que evalúa Milei",
-   "resumen": "",
-   "fuente": "TeleSol Diario",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXB2eEZRYmhYOGtESFB2RTRxZlJRTzRyM0lDUERraFFpNjVjNXp5SFBDME11bU0yQmw2WXJ4b2JYWFVpaXBOSUE1ZkZfX21MbWQ1dmFTVDZQX2N0OFFjSTh5cjAyUFVjYW9GdF9MZEJuZEZoczRTaEtsR0VsaHA1YnZrSWFMVkhqdTdtWE5DZDV3dE0?oc=5",
-   "fecha": "2026-12-09T15:45:39-03:00",
-   "fuentes": [
-    "TeleSol Diario",
-    "La Política Online",
-    "elDiarioAR.com",
-    "qpasó"
-   ],
-   "otros_titulos": [
-    "El FMI le advirtió a Milei que no haga la jugada de Massa de recomprar bonos",
-    "Milei admitió que el Gobierno evalúa una recompra de deuda para bajar el riesgo país",
-    "Milei admitió que el Gobierno evalúa una recompra de deuda para bajar el riesgo país"
-   ],
-   "id": "3ddad219ac",
-   "tema": "economia",
-   "calor": 0.588,
-   "puntaje": 0.7825
-  },
-  {
-   "titulo": "¿Cómo afecta a la causa de Cristina Kirchner el fallo de la ONU a favor de Rafael Correa?",
-   "resumen": "Los abogados solicitaron una cautelar para que al menos, hasta que esté el fallo de fondo, se restituyan los derechos políticos de la expresidenta.",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/09/la-defensa-de-cristina-kirchner-invoca-el-caso-de-rafael-correa-y-reclama-una-cautelar-de-la-onu-que-le-permita-ser-candidata-en-2027/",
-   "fecha": "2026-12-09T16:12:24-03:00",
-   "fuentes": [
-    "Infobae",
-    "Ambito",
-    "Ámbito",
-    "Página 12",
-    "Página|12",
-    "Agencia Noticias Argentinas",
-    "El Destape",
-    "Tiempo Judicial",
-    "Diario Digital Conclusión",
-    "La Tercera",
-    "» Cholila Online",
-    "Gente de Salta",
-    "Radiofonica 100.7",
-    "Enterate Noticias",
-    "Impacto Castex",
-    "Diario Río Negro",
-    "Cityenlinea",
-    "Diario Neuquino",
-    "Estrella Digital"
-   ],
-   "otros_titulos": [
-    "¿Cómo afecta a la causa de Cristina Kirchner el fallo de la ONU a favor de Rafael Correa?",
-    "La defensa de Cristina Kirchner citó el caso de Rafael Correa para evitar que una demora de la ONU la deje afuera de las elecciones de 2027",
-    "La ONU pidió revisar la condena de Rafael Correa: entusiasmo en el entorno de Cristina Kirchner",
-    "Por qué el fallo de comité de la ONU a favor de Rafael Correa despertó el “entusiasmo” en el entorno de Cristina Kirchner"
-   ],
-   "id": "3885f836af",
-   "tema": "kirchnerismo",
-   "calor": 0.537,
-   "puntaje": 0.7732
-  },
   {
    "titulo": "Cristina Kirchner salió al balcón y mostró su tobillera electrónica",
    "resumen": "A días de que el Tribunal Oral Federal rechace otro pedido de su defensa para flexibilizar las condiciones de su prisión domiciliaria.",
@@ -261,18 +72,14 @@
     "Contexto Tucumán",
     "Aries On Line",
     "Impacto Castex",
-    "Diario El Norte - San Nicolás",
     "Tendencia de Noticias",
     "Cadena 3 Argentina",
     "HolaSalta Noticias",
     "Diario Río Negro",
     "Cuestión Entrerriana",
-    "www.examedia.com.ar",
     "A24.com",
-    "qpasó",
     "El Liberal",
-    "DameNoticias",
-    "Diario Panorama"
+    "DameNoticias"
    ],
    "otros_titulos": [
     "Desde el balcón de San José 1111, Cristina Kirchner mostró su tobillera electrónica ante el pedido de l...",
@@ -282,33 +89,289 @@
    ],
    "id": "d283dd2b0e",
    "tema": "kirchnerismo",
-   "calor": 0.387,
-   "puntaje": 0.7724
+   "calor": 0.76,
+   "puntaje": 0.8388
   },
   {
-   "titulo": "Reapertura de los mercados: el dólar abrió sin cambios, el riesgo país sube y repuntaron las acciones",
+   "titulo": "El riesgo país volvió a superar los 900 puntos y crece la presión sobre los bonos argentinos",
    "resumen": "",
-   "fuente": "Diario Digital Conclusión",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMHFySS1qdDBzR0IzeFEyWE9RQ1ZTV2d5THRQdGlnbnlaQmI2aEczclMtTGt4SGJ3RnB2M0RWSThJRHhYc0JyYmdyUmMtLWlSSk5qc19RN0hMTGd1NWNUTXlIT0o0N3czblc4MWtmX2VnMTZRTzZ0OUJnbVA2TTByR0hzRnpGZGo5S2FMUkM2MWhsMnhJczNDQ3hqa0hobEtmVjBRUkxPNVBnS2tIN09acHZtd3ZkTVdxcHBNekdjUUVGSm85ZUl6c09uLVVibkNWNm5RTjBpNktrVV90QWUwcTB0Zi1TYmc4cWJUVg?oc=5",
-   "fecha": "2026-12-09T15:32:25-03:00",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmpJNk02SWhPcTZUZUw5NjJFbGRQRVVoQ2VTNkp4eXo1aVdiVnBPR2JESU03TGhkVXZEYS1QUFN2ODM1alhMM3UzSW51QUxWa2ltbDNKNjhfVGlSUjNQWGlER3dmUW9fXy1kOUYyM2dkZVRBdng5czdhV2Yycl9FRTAwUjNiYkRjYi00Y2d3X3VuUUdfYW1OdmhtcXNtV3RZVk80ZW5CQm9OVXdVTVpLaGg5bU5IUmZhRkxz0gHAAUFVX3lxTE0zTG9acE1WMHdkY3dXaUpTandWeE1ZU3M2dUVSNmUtUHFUcWxiOHQza0wwSVpQTkNxRGFWbXBUYXNpWVJWUkdZU3d4QkZralM2YVhSa3NkbWZyYnRYei1JX2FfTEdKRXpPOWl6czVsZHFvX1JfZk5IcXlXOXJhWHNfNXByZk9lcW93NTJIQkk2QlBteGdaS0liaU9WQmo1TjBvYmlzelo3U2I5dmhYejRQRHcxb2szVzZLRkNxWE9rYg?oc=5",
+   "fecha": "2026-12-09T17:07:12-03:00",
    "fuentes": [
+    "Ambito",
+    "MDZ Online",
+    "Enfoque Misiones",
+    "Cadena 3 Argentina",
+    "El Día de Gualeguaychú",
+    "Enterate Noticias",
+    "Radio Fan - 96.9 MHz Castelli",
+    "iProfesional",
+    "Rosario Finanzas",
+    "FM Luzu 92.3",
     "Diario Digital Conclusión",
-    "Opinando San Nicolás",
+    "Diario El Día de La Plata"
+   ],
+   "otros_titulos": [
+    "El riesgo país se mantiene por debajo de los 900 puntos básicos y los bonos rebotan ante una posible recompra de deuda",
+    "El riesgo país volvió a superar los 900 puntos y los bonos argentinos cayeron",
+    "El riesgo país vuelve a superar los 900 puntos básicos y los bonos caen pese a la posible recompra de deuda",
+    "Mercados en alerta: el riesgo país volvió a superar los 900 puntos y el dólar opera estable"
+   ],
+   "id": "c606e4ef71",
+   "tema": "economia",
+   "calor": 0.48,
+   "puntaje": 0.8318
+  },
+  {
+   "titulo": "Milei ataca a Agustín Salvia por informe de pobreza",
+   "resumen": "Según indicó la periodista, Sol Clemente, en Ronda de Investigación, “la cuestión es que, si bien hubo un error, no fue en el número final, sino en la parte de la estadística”. Leer más",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/el-vicerrector-de-la-uba-apoyo-a-agustin-salvia-tras-las-criticas-de-milei-me-sumo-a-la-inmensa-mayoria-de-docentes-que-repudia-las-agresiones/",
+   "fecha": "2026-12-09T16:43:04-03:00",
+   "fuentes": [
+    "Infobae",
+    "La Nación",
+    "Perfil",
+    "Ambito",
+    "Ámbito",
+    "Página|12",
+    "El Destape",
+    "Cuestión Entrerriana",
+    "123news",
+    "AP News",
+    "Diario Río Negro",
+    "El Eco",
+    "C5N",
+    "El Economista - Últimas noticias económicas y financieras"
+   ],
+   "otros_titulos": [
+    "Milei contra la UCA: en RDI se explicó la polémica por el índice de pobreza y el pedido de echar a Agustín Salvia",
+    "Javier Milei volvió a arremeter contra Agustín Salvia: lo trató de \"delincuente\" y habló de \"maniobras cómplices\"",
+    "Javier Milei volvió a arremeter contra Agustín Salvia: lo trató de \"delincuente\" y habló de \"maniobras cómplices\"",
+    "Milei volvió a cuestionar a Agustín Salvia y exigió medidas a la UCA por el informe de pobreza"
+   ],
+   "id": "fa874ddab4",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.8115
+  },
+  {
+   "titulo": "¿Cómo afecta a la causa de Cristina Kirchner el fallo de la ONU a favor de Rafael Correa?",
+   "resumen": "Los abogados solicitaron una cautelar para que al menos, hasta que esté el fallo de fondo, se restituyan los derechos políticos de la expresidenta.",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/la-defensa-de-cristina-kirchner-invoca-el-caso-de-rafael-correa-y-reclama-una-cautelar-de-la-onu-que-le-permita-ser-candidata-en-2027/",
+   "fecha": "2026-12-09T16:12:24-03:00",
+   "fuentes": [
+    "Infobae",
+    "Ambito",
+    "Ámbito",
+    "Página 12",
+    "Página|12",
+    "Agencia Noticias Argentinas",
+    "El Destape",
+    "Tiempo Judicial",
+    "Diario Digital Conclusión",
+    "puntal.com.ar",
+    "La Tercera",
+    "» Cholila Online",
+    "Gente de Salta",
+    "Radiofonica 100.7",
+    "Enterate Noticias",
+    "Impacto Castex",
+    "Diario Río Negro",
+    "Cityenlinea",
+    "Diario Neuquino",
+    "Estrella Digital"
+   ],
+   "otros_titulos": [
+    "¿Cómo afecta a la causa de Cristina Kirchner el fallo de la ONU a favor de Rafael Correa?",
+    "La defensa de Cristina Kirchner citó el caso de Rafael Correa para evitar que una demora de la ONU la deje afuera de las elecciones de 2027",
+    "La ONU pidió revisar la condena de Rafael Correa: entusiasmo en el entorno de Cristina Kirchner",
+    "La ONU pidió revisar la condena de Rafael Correa y restituir sus derechos políticos: ¿un antecedente a favor de Cristina?"
+   ],
+   "id": "3885f836af",
+   "tema": "kirchnerismo",
+   "calor": 0.67,
+   "puntaje": 0.7916
+  },
+  {
+   "titulo": "Monteoliva echó a un funcionario de Seguridad por comentarios racistas contra votantes del kirchnerismo",
+   "resumen": "Se trata del bullrichista y ahora ex director nacional de Precursores Químicos, Walter Klix, quien publicó posteos racistas en sus redes sociales calificando de “marrones con olor a chivo” a los votantes del peronismo.",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+   "fecha": "2026-12-09T16:48:05-03:00",
+   "fuentes": [
+    "La Nación",
+    "Clarin.com",
+    "Clarín",
+    "Página 12",
     "QZ | Noticias",
-    "El Argentino Diario",
-    "El Tribuno",
+    "La Señal FM - 97.7",
+    "Diario de Cuyo",
+    "DataClave",
+    "Diario Chaco"
+   ],
+   "otros_titulos": [
+    "Alejandra Monteoliva echó a un funcionario de Seguridad por un comentario racista contra los votantes del kirchnerismo - La Señal FM",
+    "\"Marrones con olor a chivo\": echaron a un funcionario de Seguridad por sus comentarios racistas",
+    "Monteoliva desplazó a un funcionario de Seguridad por un mensaje racista contra votantes del kirchnerismo",
+    "Monteoliva echó a un funcionario por sus comentarios racistas y su “defensa” fue todavía más racista"
+   ],
+   "id": "b72141a576",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.7566
+  },
+  {
+   "titulo": "ATE anunció paros en aeropuertos de todo el país durante diciembre: qué vuelos podrían verse afectados",
+   "resumen": "El gremio reclama por salarios del personal de la ANAC en 24 terminales. Qué servicios seguirán operativos durante las fiestas de Navidad y Año Nuevo. Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/politica/ate-anuncia-paros-en-aeropuertos-entre-el-15-y-el-31-podrian-ser-incluso-de-24-horas-aanWa5d86uSh",
+   "fecha": "2026-12-09T17:20:37-03:00",
+   "fuentes": [
+    "Perfil",
+    "Ámbito",
+    "Ambito",
+    "La Gaceta",
+    "Infocielo",
+    "BAE Negocios",
+    "0223.com.ar",
+    "MendoVoz",
+    "NewsDigitales",
+    "La Noticia 1",
+    "Radio Mitre"
+   ],
+   "otros_titulos": [
+    "ATE anuncia paros en aeropuertos entre el 15 y el 31 podrían ser incluso de 24 horas",
+    "ATE anunció paros en 24 aeropuertos: cuáles son los vuelos afectados y qué pasa si ya tengo un pasaje",
+    "ATE anunció paros en 24 aeropuertos para Navidad y Año Nuevo",
+    "ATE anunció paros en aeropuertos que complicarían los vuelos durante las fiestas"
+   ],
+   "id": "7f0b159743",
+   "tema": "gremios",
+   "calor": 0.533,
+   "puntaje": 0.7388
+  },
+  {
+   "titulo": "Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la pobreza de “precaria” y “poco seria”",
+   "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/",
+   "fecha": "2026-12-09T17:00:00-03:00",
+   "fuentes": [
+    "La Nación",
+    "HOY ROJAS",
+    "Il Globo",
+    "Diario El Día de La Plata",
+    "Howl.Link"
+   ],
+   "otros_titulos": [
+    "La UCA respaldará a Agustín Salvia tras las críticas del presidente Javier Milei",
+    "Pobreza: Milei contra el Observatorio de la UCA",
+    "\"La UCA/UKA\": Milei volvió a cuestionar la medición de la pobreza",
+    "El exdirector del Indec defendió la medición de la pobreza de la UCA -"
+   ],
+   "id": "e475cb0ed1",
+   "tema": "economia",
+   "calor": 0.795,
+   "puntaje": 0.7331
+  },
+  {
+   "titulo": "El riesgo país permanece por debajo de los 900 puntos: qué pasó con las acciones argentinas en Wall Street",
+   "resumen": "",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlVHNEgxQTcxei1DN3lzcEp4Ti1CallqYnRhT1pEZnRjT0Jsd3o3V2dMdThZcnJwSWNORVM1VTJtaEY3SVpsZ1lHV2I3R3NmQVBwb094S1NnOWZmUnlweXBoM1g4WHRBdGd2TzluV3NwRGVZaTZBVFAxdVZ5RVFWejNXYVZyOTZLS2QxNlpNSGlyaG5rMGpLa0lyX0lza0lGelpCZExUMy1CNy1NTWpaTG9JcG9tQ0VMQ2ZlMU53clctRjR2?oc=5",
+   "fecha": "2026-12-09T17:15:04-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "El Cronista",
+    "TN",
+    "Agencia Noticias Argentinas",
+    "La 100",
+    "» Cholila Online",
+    "MinutoUno",
+    "Mnews",
+    "Radio Fan - 96.9 MHz Castelli"
+   ],
+   "otros_titulos": [
+    "Riesgo país superó los 900 puntos y cayeron bonos",
+    "El riesgo país se mantiene por debajo de los 900 puntos y suben las acciones de las empresas argentinas en Wall Street",
+    "Sube el dólar y el riesgo país opera por debajo de los 900 puntos",
+    "El riesgo país supera los 900 puntos y los bonos vuelven a caer"
+   ],
+   "id": "fc0c9f0862",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.7269
+  },
+  {
+   "titulo": "Universidades: el Gobierno eleva la partida a $9,3 billones",
+   "resumen": "El Consejo Interuniversitario rechazó la propuesta y exigió que se cumplan con $11 billones contemplados en la ley",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/el-gobierno-elevo-a-93-billones-la-oferta-presupuestaria-para-las-universidades-en-2027/",
+   "fecha": "2026-12-09T17:13:28-03:00",
+   "fuentes": [
+    "Infobae",
+    "La Nación",
+    "Clarin.com",
+    "Clarín",
+    "La Derecha Diario",
+    "La Voz del Interior",
+    "Noticias Urbanas",
+    "HOY ROJAS",
+    "Radio LV11",
+    "De la Tribuna TV",
+    "Canal C",
+    "Política Argentina",
+    "El Zonda",
+    "La Mecha",
+    "BAE Negocios",
+    "Conexión 7400",
+    "InfoVeloz.com",
+    "BHInfo",
+    "Enterate Noticias",
+    "puntal.com.ar",
+    "0221",
+    "La Razon de Chivilcoy",
+    "Cba24n",
+    "LV12",
+    "A24.com",
+    "qpasó",
     "Tiempo de San Juan"
    ],
    "otros_titulos": [
-    "Dólar estable y riesgo país en 917 puntos tras la reapertura de los mercados",
-    "Reapertura de los mercados: el dólar abrió sin cambios, subió el riesgo país y repuntaron las acciones",
-    "Reabrieron los mercados: dólar calmo y riesgo país en 892 puntos",
-    "Dólar en calma y suba del riesgo país en la reapertura de los mercados"
+    "Universidades: los rectores calificaron de \"insuficiente\" la propuesta de $9,3 billones del Gobierno",
+    "El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y podría haber veto de Milei",
+    "Presupuesto 2027: el Gobierno elevó a $9,3 billones su oferta para las universidades y aguarda al CIN",
+    "El CIN define si acepta la oferta del Gobierno de $9,3 billones para las universidades en el Presupuesto 2027"
    ],
-   "id": "4bc0a7bfd8",
+   "id": "02696238bc",
+   "tema": "politica",
+   "calor": 0.51,
+   "puntaje": 0.7206
+  },
+  {
+   "titulo": "El Gobierno volvió a cargar contra el informe de pobreza de la UCA y lo definió como \"un mamarracho y un papelón\"",
+   "resumen": "El vocero presidencial cuestionó los cambios aplicados por Agustín Salvia y repasó qué dicen otros organismos.",
+   "fuente": "El Cronista",
+   "link": "https://www.cronista.com/economia-politica/es-un-papelon-ravier-apunto-contra-el-informe-de-la-uca-y-revelo-por-que-el-gobierno-no-cambia-la-metodologia/",
+   "fecha": "2026-12-09T16:48:34-03:00",
+   "fuentes": [
+    "El Cronista",
+    "TN",
+    "C5N",
+    "Flipr.news"
+   ],
+   "otros_titulos": [
+    "El Gobierno volvió a criticar a la UCA por el informe de pobreza: “Es un papelón”",
+    "“Es un papelón”: Ravier apuntó contra el informe de la UCA y reveló por qué el Gobierno no cambia la metodología",
+    "El extitular del INDEC defendió el informe de la UCA sobre la pobreza"
+   ],
+   "id": "78e24c699c",
    "tema": "economia",
-   "calor": 0.453,
-   "puntaje": 0.7591
+   "calor": 1.0,
+   "puntaje": 0.7114
   },
   {
    "titulo": "Axel Kicillof encabeza el cierre del curso de formación política del PJ bonaerense",
@@ -320,7 +383,7 @@
     "Ecos Diarios Necochea",
     "El Marplatense",
     "Diario Hoy En la noticia",
-    "Radiocapital913",
+    "Capital24",
     "Diario El Día de La Plata",
     "La Noticia 1"
    ],
@@ -332,47 +395,49 @@
    ],
    "id": "990323a0c1",
    "tema": "kirchnerismo",
-   "calor": 0.722,
-   "puntaje": 0.7455
+   "calor": 0.588,
+   "puntaje": 0.7105
   },
   {
-   "titulo": "A tres años de la asunción de Javier Milei y en plena polémica con la UCA, el Gobierno celebró \"la baja significativa de la pobreza\"",
+   "titulo": "Milei abrió la puerta a una recompra de deuda para reducir el riesgo país, pero la falta de dólares complica la estrategia",
    "resumen": "",
-   "fuente": "C5N",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZllqSlhMTGFKdnVmVC1YZVJhbU84VjZER0hsQW41U2xoeExSQzFWSWpfZzNTVm85R2l2djBmdmlBd3JTdkhLX0RnNTBiU0FGNm5jQml3Zm1RRGthQnBEbTl6Vzk5b0RkLWs3ZkdjbjRRZzFkZHUxeTl2N0ZGeWNOOXdUSlhwSWJGMG1PY2NEU3jSAZYBQVVfeXFMTnhKWUlVT3g4cWVkYTItYWFWOGRhcGlDVWNMbHlxekZfY3ctaEFuQ2l5dDZCWkNkanY0T3NxUWEtbjQzNzdLUHdWeWlGZHNKWnI2b1ZWV3M5SUo5NmRlb2VjTzB0b0RETkN5OWtFVHhuVU13anZRS01UalctN2UwdzlhcGdnWnFVUk1aYVNfVjZnSTd1d19R?oc=5",
-   "fecha": "2026-12-09T15:24:00-03:00",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORnNLUnNsY29kVmtIdlVQcmRwMDFIRFhZNUlXbWdHVlR1MWdVYng1T2pxRkd0WDBsUlM1MkVNUmhhTGs5RUJDalp4T2xZT29RUW5XNGxidm1odHA2U0FlZFlRVnBUYmhQNk9FOG41RW1pNDFMdnl5NlpQOFNmZWNoZERJSklMcE5CRUtiTEVUM2hmak5nRHlBN2laLVFfdW9ndmlNZks3b29zbE1qcXBBUk5WWWRlZHg4QkwxV0Njcm1XQWNkVHlxdkVWbVUwWGRoLXpQaDVGNXhHUdIB9AFBVV95cUxONDBFbVd3TU5WeG9kYUw0X1BTY1BvSkUwV1REMnJYNk1CYm0wSjZaXzQ1dTUyeXlwR01CV0hmNXQ2RTladjFkZUJzMkhyWWFKdGNELVBDSkVsUEZpNnBPcENYaEVZa0VNcWZtQU52dElnUm5GN1M3OHlBcU1Pd3VKTS1BMkpCZGNteHFlSEJtd1JoajhmUUVBazBhLXZfYnljTlcxTmdxWGRTWVhwdWhPT0ZEN2IydjFZVExzMmFpMkptMlMzZGNqNTNZNC1yTHRpZHZHMzhJWUpUdkhIb21FeE9KX1RJUV9lbDBvclpsS0tMV0RG?oc=5",
+   "fecha": "2026-12-09T13:09:13-03:00",
    "fuentes": [
-    "C5N",
-    "Uno Entre Rios",
-    "eccos multimedios",
-    "Economis"
+    "Infobae",
+    "Perfil",
+    "El Cronista",
+    "A24.com",
+    "iProfesional",
+    "elDiarioAR.com",
+    "qpasó",
+    "El Economista"
    ],
    "otros_titulos": [
-    "Javier Milei: el balance negativo de tres años de economía real",
-    "Milei cumple tres años de gobierno: balance de la economía argentina",
-    "Tres años de Milei: los mejores y los peores números de un mismo gobierno"
+    "Recompra de deuda: De Pablo dio su veredicto sobre la estrategia de Milei para bajar el riesgo país",
+    "Milei planteó la recompra de deuda e impactó en los mercados: la cotización del dólar y el riesgo país",
+    "El plan de Milei para forzar baja del riesgo país con recompra de deuda",
+    "Milei admitió que el Gobierno evalúa una recompra de deuda para bajar el riesgo país"
    ],
-   "id": "70eb3da383",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.7412
+   "id": "60bc71cfdb",
+   "tema": "economia",
+   "calor": 0.348,
+   "puntaje": 0.6965
   },
   {
    "titulo": "Encuesta 2027 peronismo Vs.Milei: hay un GANADOR por 6 puntos",
-   "resumen": "El relevamiento de Hugo Haime & Asociados registró una diferencia de casi cuatro puntos entre ambos espacios y midió las principales preocupaciones económicas y sociales.",
-   "fuente": "Ambito",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZVpyaGk0TlgxcWJUbkQwY2p2V01KYmNXbks5R251TmZtRTNTTEh1bF96UlJXejZKcE56Y0Rfa1JnTEMycTA5eDAtRDkxWFlxby1xeDlqMkMtMVpZYTlrLUZvZTZNalJURkk5aDkwa195S1UzLXNwRXF1ZGZTbGNHQVFXQW9KelVyUEMzazlSNU5FQjRDTkFTSFBVTlZjUEFURS1jcHlMZThmWGNWSlZRbktTZThQVFdQV193RThKOUk3eFpBRnFTRG5R0gHPAUFVX3lxTE9CWF83Y2lKYU1qYVBYUnQ3Y1VIM2JpamxQME04V2lKeVVEVGVDYUZtTGdEVG93dWgwWGdLUVRtbXhZcDM4NXNwOUMzZjFWWUo0QVJiUV9IS0VQMDVhZWRKLVNJWXJLWWpzR2hxVm5IMC1md2xHQm8zZVdoUXNibW45X0NNdDZYczl5SkVkTkhSNjVkZ1NHM2RZUTFzdW9iRzQ2TmpNX0JfXzZPc0U2VmVpNHZqU0lxYTVnV01vN0tBRkRQVzdrbjUtUm44ajFUdw?oc=5",
-   "fecha": "2026-12-09T15:22:30-03:00",
+   "resumen": "",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnhzMEFMdmdsaV80N21LOTByUjJGUjM4bVliQ0FWUS0wZGhiQXpNVDBWT0pyb09RaXVndTdDZ193NnlrOHltNE52QWR0SlgwX1VkcGJiQjZsWWEwUUYzeFMwZG1VRVNTbks4TFI3andkWUdiVUtFZjlCSEhiVTlBN2xBZ2hkVDg0amJ6ZEJkdmZQbHBnVEpmejNJdXBtZVlySGhyUWpwbVhZNVJReG1XY1dTZ3M3aVpRem9HYlJ30gG-AUFVX3lxTE9CeHMwQUx2Z2xpXzQ3bUs5MHJSMkZSMzhtWWJDQVZRLTBkaGJBek1UMFZPSnJvT1FpdWd1N0NnX3c2eWs4eW00TnZBZHRKWDBfVWRwYmJCNmxZYTBRRjN4UzBkbVVFU1NuSzhMUjdqd2RZR2JVS0VmOUJISGJVOUE3bEFnaGRUODRqYnpkQmR2ZlBscGdUSmZ6M0l1cG1lWXJIaHJRanBtWFk1UlF4bVdjV1NnczdpWlF6b0diUnc?oc=5",
+   "fecha": "2026-12-09T15:22:50-03:00",
    "fuentes": [
-    "Ambito",
-    "Ámbito",
     "El Destape",
     "Infocielo",
     "Primera Edición",
     "Tiempo Argentino",
     "Noticiasdel6.com",
     "El Argentino Diario",
-    "Diario El Norte - San Nicolás",
     "El Esquiu"
    ],
    "otros_titulos": [
@@ -383,338 +448,54 @@
    ],
    "id": "fa91e25d3c",
    "tema": "politica",
-   "calor": 0.347,
-   "puntaje": 0.7236
+   "calor": 0.24,
+   "puntaje": 0.6941
   },
   {
-   "titulo": "El Gobierno volvió a criticar a la UCA por el informe de pobreza: “Es un papelón”",
-   "resumen": "El vocero presidencial cuestionó los cambios aplicados por Agustín Salvia y repasó qué dicen otros organismos.",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTkxtNExlZUJGV0VPaE5FZmwybzNrSDZfX2diYmdKbXNkOHNlUFc5dTg4Vm5sc0ZkVnM0LWhTNkc2R1pMT3JCWW9paXNVYlk3WHQ3WmlOa01xWG1JSHpIanRwTHg2SmRMM3ZJdlBWejNzckpMYS1qcDljTHFldjczVHNKWkxpSks4RVBfZHBoaEFyTjhjZk1QejNOWHU4eWR1ZTNWSDVRZnhoT1dWOWU4QXNBdWdyWFBDMmZyOFpMWjY3dHR2RVdfcDJzOVVHbmhqX0dNLWlUVlRGS01pTkRSX09XV0rSAf8BQVVfeXFMTmxzeFhwUEhnME9xckdkTHZmUDZlbXdHLVRTdnBrUHhsbHBGRms0SXZEU0RPMFJOZWpUQXpzQ2JjQ0N2REg0S3N1R0ZMR2JFN2VqYktNeE1PajVBa1FoMktVcEYwWUpaWUVUTkhxdW05Sk1FNHdLR1VzdUppSms1LVZNV0hKTTFIT3VoNGVqQmJSRjZNMHNLUi1MOEJ0U2VrNjdEV3FaODBHQTU1SU5uanpRTVJBYXRUVUx4MEM1VHRkYUVFVDU1b2ctSjBJOTl2NklMSkEwbWdWSDFVRE40ZVFlcFNVZ1JLT3pXX2hhQzJ5bzRnd3A5bU5kMno1Nkd3?oc=5",
-   "fecha": "2026-12-09T16:16:50-03:00",
+   "titulo": "RDI: Patricia Bullrich busca un acuerdo en el Senado por el financiamiento universitario y los rectores reclaman $11 billones",
+   "resumen": "El periodista, Antonio Riccobene, comentó en Ronda de Investigación que, “acá lo que dice Bullrich es, no podemos dejar sin financiamiento a las universidades frente a un veto parcial de este artículo del Gobierno”. Leer más",
+   "fuente": "Perfil",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcTgwSW9PaVlsZUs4eFo1UnVtQTdKN0ZHcmVyTWpjcWlGaWJLYkxENXpGaFdBakVlOHBybGlSY1VOT0YzbU1KSkZEZ1VlYUVtUmNIYlBlYjBTRWMxTHcxLWROOTlWM2ZpbS1mVUoxMHVDYVhfbENpV0xkbVZNc0s5TjN4dm5yVmktYjJJSXNqS01KZFhMMUpPLVpMamVCUzRyRXo3XzY0TzRrZDlCV3JVaENISWtxaG5oWDAzM0Rwb2M5emtqMm1wazZ3MWlkU3NOa3NwVV9FQ1gxdzVuVnRQLWRLejJ0WUhOV1pOazUxanZNZUllWjFqSFU2WFUyRE0?oc=5",
+   "fecha": "2026-12-09T15:24:02-03:00",
    "fuentes": [
-    "Infobae",
-    "El Cronista",
-    "TN",
-    "Flipr.news"
-   ],
-   "otros_titulos": [
-    "“Es un papelón”: Ravier apuntó contra el informe de la UCA y reveló por qué el Gobierno no cambia la metodología",
-    "Milei volvió a criticar a la UCA por sus investigaciones sobre el índice de pobreza: el video que difundió",
-    "El extitular del INDEC defendió el informe de la UCA sobre la pobreza"
-   ],
-   "id": "f0f51c74a2",
-   "tema": "economia",
-   "calor": 1.0,
-   "puntaje": 0.7122
-  },
-  {
-   "titulo": "Gobierno de Milei promulga reforma neoliberal del Banco Central argentino",
-   "resumen": "En la previa del acto que hará el Presidente, el Poder Ejecutivo promulgó la ley 27.833 en el Boletín Oficial que establece cambios para la autoridad monetaria",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-reforma-de-la-carta-organica-del-banco-central-nid09122026/",
-   "fecha": "2026-12-09T16:20:04-03:00",
-   "fuentes": [
-    "La Nación",
-    "El Destape",
-    "teleSUR",
-    "Diario El Cordillerano",
-    "La Nueva Mañana",
-    "Data Diario",
-    "esposta.com.ar",
-    "Diario Crónica",
-    "El País Diario",
-    "BAE Negocios",
-    "C5N",
-    "Aries On Line",
-    "NEA HOY"
-   ],
-   "otros_titulos": [
-    "El Gobierno promulgó la reforma del Banco Central: cuáles son las trampas que esconde",
-    "El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central: principales cambios",
-    "El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central: qué modifica la ley",
-    "El Gobierno oficializó la reforma de la carta orgánica del Banco Central: restricciones al financiamiento y más cambios"
-   ],
-   "id": "4ed1e601a5",
-   "tema": "politica",
-   "calor": 0.748,
-   "puntaje": 0.7106
-  },
-  {
-   "titulo": "Kicillof premió a los presos amotinados en Lomas de Zamora con más recreo y tiempo para usar el celular",
-   "resumen": "Después de varias horas de violencia, intentos de fuga y la intervención del Grupo Halcón, las autoridades kirchneristas premiaron a los delincuentes que participaron de la toma.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/politica/kicillof-premio-presos-amotinados-en-lomas-zamora-recreo-tiempo-usar-celular",
-   "fecha": "2026-12-09T15:22:40-03:00",
-   "fuentes": [
-    "La Derecha Diario",
-    "qpasó",
-    "Corrientes Hoy"
-   ],
-   "otros_titulos": [
-    "Kicillof premió a los presos amotinados en Lomas de Zamora con más recreo y tiempo para usar el celular",
-    "Kicillof premió a los presos amotinados en Lomas de Zamora con más recreo y tiempo para usar el celular"
-   ],
-   "id": "333fe51fed",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.705
-  },
-  {
-   "titulo": "Reaparecen Las Fuerzas del Cielo para el acto de Milei en el BCRA",
-   "resumen": "El Gordo Dan citó a la militancia en Plaza de Mayo. El llamado llega después de una ausencia que dejó en evidencia la interna con el sector de Karina. Leer más",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/milei-monta-un-acto-con-todo-el-gabinete-en-el-bcra-y-va-a-sacar-la-placa-que-coloco-el-kirchnerismo-nid09122026/",
-   "fecha": "2026-12-09T14:35:38-03:00",
-   "fuentes": [
-    "La Nación",
-    "Clarín",
     "Perfil",
-    "Ámbito",
-    "La Gaceta",
-    "El Destape",
-    "Bariloche Digital",
-    "Revista Noticias",
-    "La Señal FM - 97.7",
-    "La Noticia Web",
-    "qpasó",
-    "Grupo La Provincia",
-    "iProfesional",
-    "DataClave"
-   ],
-   "otros_titulos": [
-    "Tras el papelón de Rosario, Milei puenteó a Karina y armó un acto con las Fuerzas del Cielo de Caputo",
-    "Reaparecen Las Fuerzas del Cielo para el acto de Milei en el BCRA",
-    "Milei en el BCRA: el regreso de las Fuerzas del Cielo y la placa \"kirchnerista\" que descolgará del hall",
-    "Milei prepara un acto con todo el Gabinete en el BCRA y retirará una placa que dejó el kirchnerismo"
-   ],
-   "id": "59b2ce05af",
-   "tema": "politica",
-   "calor": 0.48,
-   "puntaje": 0.6859
-  },
-  {
-   "titulo": "El Gobierno elevó a $9,3 billones la oferta presupuestaria para las universidades en 2027",
-   "resumen": "El presidente del Consejo Interuniversitario Nacional, Franco Bartolacci, habló con Infobae en Vivo y remarcó que harán una contrapropuesta que cumpla con los parámetros de la normativa. \"Hay que tener precisiones respecto del monto que se asigna, cómo se distribuye y a qué se afecta\", señaló",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/09/las-universidades-consideraron-insuficiente-la-oferta-presupuestaria-del-gobierno-y-reclamaron-cumplir-la-ley-de-financiamiento/",
-   "fecha": "2026-12-09T16:21:01-03:00",
-   "fuentes": [
-    "Infobae",
-    "Perfil",
-    "La Gaceta",
-    "La Derecha Diario",
-    "Los Andes",
-    "Cityenlinea",
-    "Radio LV11",
-    "De la Tribuna TV",
-    "Neuquen Post",
-    "Diputados Bonaerenses",
-    "Mnews",
-    "Enterate Noticias",
-    "0221",
-    "LV12",
     "MinutoUno",
-    "A24.com",
-    "Contexto Tucumán"
-   ],
-   "otros_titulos": [
-    "Las universidades consideraron insuficiente la oferta presupuestaria del Gobierno y reclamaron cumplir la Ley de Financiamiento",
-    "Presupuesto 2027: el Gobierno elevó a $9,3 billones su oferta para las universidades y aguarda al CIN",
-    "El CIN define si acepta la oferta del Gobierno de $9,3 billones para las universidades en el Presupuesto 2027",
-    "El CIN analiza la oferta del Gobierno de $9,3 billones para el presupuesto universitario de 2027"
-   ],
-   "id": "34f07edbde",
-   "tema": "politica",
-   "calor": 0.617,
-   "puntaje": 0.6846
-  },
-  {
-   "titulo": "Universidades: los rectores calificaron de \"insuficiente\" la propuesta de $9,3 billones del Gobierno",
-   "resumen": "El Consejo Interuniversitario rechazó la propuesta y exigió que se cumplan con $11 billones contemplados en la ley",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-les-envio-una-propuesta-economica-a-los-rectores-para-evitar-nid09122026/",
-   "fecha": "2026-12-09T16:34:01-03:00",
-   "fuentes": [
-    "La Nación",
-    "Clarin.com",
-    "Clarín",
-    "Página 12",
-    "Página|12",
-    "HOY ROJAS",
-    "El Litoral",
-    "Análisis Digital",
-    "Crónica",
-    "La Señal FM - 97.7",
-    "El Zonda",
-    "Conexión 7400",
-    "BHInfo",
-    "Radio Mitre",
-    "Diario la Ventana",
-    "puntal.com.ar",
-    "La Razon de Chivilcoy",
-    "Cba24n",
-    "qpasó",
-    "Tiempo de San Juan",
-    "Canal26",
-    "Diario Mendoza"
-   ],
-   "otros_titulos": [
-    "Los rectores rechazaron la propuesta del Gobierno “por insuficiente”",
-    "El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y podría haber veto de Milei",
-    "Presupuesto universitario: el Gobierno envió una propuesta a los rectores, pero fue rechazada por insuficiente",
-    "Las universidades rechazaron la propuesta de Milei por considerarla insuficiente"
-   ],
-   "id": "46d6c72cff",
-   "tema": "politica",
-   "calor": 0.27,
-   "puntaje": 0.6716
-  },
-  {
-   "titulo": "El Gobierno busca ponerle un techo al riesgo país para evitar que contagie al dólar en 2027",
-   "resumen": "Javier Milei deslizó la posibilidad de recomprar bonos argentinos si sus cotizaciones sufren una caída pronunciada.",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXBnemZMSnN0V0Z4NWFoNDFGR1pURkViM2QteWhNQXA2V0h3V0d1UXdwQWVfTkF4bTZHUmZaRXRQWnBrb29RMFJQVmlEMjB1ckJHb2dPRnJUUERHQTFrazRjX3AxVkdURWVlMGN4RGZLR2tadVdRb1puZ2NEV0VTcWRmQnF3WlBsZEExNVk4SFVQWDMxMlVaZUlJOHhsa3U1VURURlNtVHgwck1SZ3hrTHl5c1k0MkZLUVBJeHNEemlTSjRoSlZYb05ubXBubU5zZnZV0gHuAUFVX3lxTE5za3dneHdKVjZtbHoyaTNyRFNTYUgzb1pVb1RnMktRel84cDR5am5PbVlpc3pLS3BLSmEzVk5qMWgxcUt4TC1NeFI3YmVPSVllTmJXaDYyRXBVeTdLenNrM2xMclhUeEZrS2pOYWJxMUpPUnVjZW9UQUFIQjJDLU9wMFlWc09RdXJTNW9ZbTA4UjlQYXN5cFREdFktVGhISEl1OER3U3Z0ajVRVDhFRDdlUGQxZ2pHZERIems4R0J2aUU1U2JjeUpaZVMzM3F1NGZObkQtbU9jVTBKU1V5TlYtTFo0bGFXWW91amNCd2c?oc=5",
-   "fecha": "2026-12-09T10:55:47-03:00",
-   "fuentes": [
-    "Infobae",
-    "La Gaceta",
-    "Diario 3",
-    "Radio LV11",
-    "Diario Neuquino"
-   ],
-   "otros_titulos": [
-    "El Gobierno evalúa recomprar deuda para frenar el riesgo país y contener al dólar en 2027",
-    "El Gobierno quiere evitar que el riesgo país presione sobre el dólar antes de las elecciones",
-    "El Gobierno busca ponerle un techo al riesgo país para que no contagie al dólar durante 2027",
-    "El Gobierno busca ponerle un techo al riesgo país para que no contagie al dólar durante 2027"
-   ],
-   "id": "59d8e00f35",
-   "tema": "economia",
-   "calor": 0.588,
-   "puntaje": 0.6682
-  },
-  {
-   "titulo": "El peronismo bonaerense comenzó a delinear la sucesión de Axel Kicillof para las elecciones de 2027",
-   "resumen": "Las actividades de funcionarios, intendentes y referentes exponen una disputa que aún carece de postulaciones formales y de un mecanismo acordado para definir quién buscará conducir la provincia tras el actual mandato",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/09/el-peronismo-bonaerense-empieza-a-ordenar-la-sucesion-de-axel-kicillof-hacia-las-elecciones-de-2027/",
-   "fecha": "2026-12-09T12:11:15-03:00",
-   "fuentes": [
-    "Infobae",
-    "PINAMAR 24",
-    "Grupo La Provincia",
-    "HolaSalta Noticias"
-   ],
-   "otros_titulos": [
-    "Elecciones 2027: qué distancia separa al peronismo de LLA",
-    "El peronismo bonaerense empieza a ordenar la sucesión de Axel Kicillof hacia las elecciones de 2027",
-    "Peronismo bonaerense: los nombres y movimientos que buscan suceder a Kicillof en 2027"
-   ],
-   "id": "0b6f3988d6",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.667
-  },
-  {
-   "titulo": "ATE anunció paros en 24 aeropuertos: cuáles son los vuelos afectados y qué pasa si ya tengo un pasaje",
-   "resumen": "La protesta empieza el 15 de diciembre y alcanzará terminales de todo el país. El gremio fijó servicios mínimos y excepciones para algunas operaciones.",
-   "fuente": "Ámbito",
-   "link": "https://www.ambito.com/politica/ate-anuncio-paros-24-aeropuertos-cuales-son-los-vuelos-afectados-y-que-pasa-si-ya-tengo-un-pasaje-n6354035",
-   "fecha": "2026-12-09T12:44:00-03:00",
-   "fuentes": [
-    "Ámbito",
-    "Ambito",
-    "La Gaceta",
-    "BAE Negocios",
-    "0223.com.ar",
-    "MendoVoz",
-    "NewsDigitales"
-   ],
-   "otros_titulos": [
-    "ATE anunció paros en 24 aeropuertos para Navidad y Año Nuevo",
-    "ATE anunció paros en aeropuertos que complicarían los vuelos durante las fiestas",
-    "ATE anunció medidas de fuerza en 24 aeropuertos entre el 15 y el 31 de diciembre",
-    "ATE anunció paros en 24 aeropuertos hasta fin de año: qué pasará con los vuelos en Navidad"
-   ],
-   "id": "3e8f98c4c6",
-   "tema": "gremios",
-   "calor": 0.453,
-   "puntaje": 0.6665
-  },
-  {
-   "titulo": "Presupuesto universitario 2027: los rectores rechazaron la oferta del Gobierno",
-   "resumen": "Patricia Bullrich anunció una nueva propuesta de $9,3 billones para las universidades, pero los rectores y los gremios la consideraron insuficiente y reclamaron precisiones sobre los fondos. Leer más",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-evalua-flexibilizar-sus-numeros-y-se-acerca-al-pedido-de-los-nid08122026/",
-   "fecha": "2026-12-09T16:10:14-03:00",
-   "fuentes": [
-    "La Nación",
-    "Perfil",
-    "La Gaceta",
-    "CFIN Noticias",
-    "Impacto Castex",
-    "La Capital",
-    "Diario NDI",
-    "Análisis Digital",
-    "Rosario3",
-    "Diario Río Negro",
-    "qpasó",
+    "Aries On Line",
     "elDiarioAR.com",
     "Diario Jornada"
    ],
    "otros_titulos": [
-    "Los rectores rechazaron la oferta del Gobierno y reclamaron más fondos: \"Resulta insuficiente\"",
-    "Presupuesto universitario: el Gobierno ofrece $9,3 billones",
-    "Presupuesto universitario: el gobierno realizó una nueva oferta y los rectores analizan la propuesta",
-    "Los rectores rechazaron la nueva oferta del Gobierno y sigue el conflicto por el financiamiento universitario"
+    "Patricia Bullrich anunció una oferta de $9,3 billones para las universidades",
+    "Bullrich anunció una propuesta de $9,3 billones para el financiamiento universitario",
+    "Financiamiento universitario: el Gobierno busca convencer a los rectores y que el Senado apruebe el Presupuesto 2027",
+    "Presupuesto 2027: tensión en el Senado por el financiamiento universitario"
    ],
-   "id": "cc482b6915",
+   "id": "09a6360d72",
    "tema": "politica",
-   "calor": 0.27,
-   "puntaje": 0.666
+   "calor": 0.483,
+   "puntaje": 0.6896
   },
   {
-   "titulo": "Milei fulminó la receta populista de Bianco y Kicillof de subir los salarios mediante decreto",
-   "resumen": "El Presidente advirtió que llevar el salario mínimo de $366.000 a $500.000 como propone Carlos Bianco vuelve a disparar la inflación y el cepo.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/politica/milei-fulmino-receta-populista-bianco-kicillof-subir-salarios-mediante-decreto",
-   "fecha": "2026-12-09T09:34:12-03:00",
-   "fuentes": [
-    "La Derecha Diario",
-    "Corrientes Hoy",
-    "qpasó"
-   ],
-   "otros_titulos": [
-    "Milei fulminó la receta populista de Bianco y Kicillof de subir los salarios mediante decreto",
-    "Milei fulminó la receta populista de Bianco y Kicillof de subir los salarios mediante decreto"
-   ],
-   "id": "73708006f7",
-   "tema": "economia",
-   "calor": 1.0,
-   "puntaje": 0.6649
-  },
-  {
-   "titulo": "Kicillof participó en el camping de SATSAID y cuestionó el modelo salarial",
+   "titulo": "Luego de la decisión de la FED: el riesgo país vuelve a subir por encima de los 900 puntos y el dólar oficial cerró por primera vez a $1650",
    "resumen": "",
-   "fuente": "El Argentino Diario",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNXZBd2ZCOTc1OFdEQTJiQmhCZEVnZHZpTjhENHFLSG9ld2VHREtJaGIwdDFtYV9vNlpEYjFvV3pvMEU4NTdQaWNnV0RMMnl2b2NMRmdnREVUN0hBVTlKMUo2YTZ6UFpQWUdKZzZvN2ozNUZRQ0RqU1ZPaTl6MGFRV1BDeldqWG9SNkx0ei00TDdlZlptWjdPTGlnSTRpb0s5SkdGQlZRcWprUXF5aVk0WUZFMk5VVXZhOGFtSHNVNV9BclRZa2FF?oc=5",
-   "fecha": "2026-12-09T14:42:55-03:00",
+   "fuente": "La Nación",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcERHeHlmdXdsZGZONW9QdnVNSGI5ZVlfUHZja0NBNW51YnlJQUhGYUg0b3AybUc4YW1XOE40LVUyTEpPbU9ScWtsbmVGdlZmYmo5TTMwbXNqc2owLWR6QS1ocEd1dHVhUk94SlUwMFZoaVZsVUhna1dhMUFzUnhFcThPTVU2RmhBMU9WMHVPQjNIUnNiZHdmZTY5VEhzejNkdHBXSzd4MnRFUkIzbjdST2Q0YXFpOXFldGlMeTF2alRsbllyZHNwTGJrNThETlpCcC12OWtDMkphenl1VGRCWWpLWUw?oc=5",
+   "fecha": "2026-12-09T14:06:00-03:00",
    "fuentes": [
-    "El Argentino Diario",
-    "NoticiaBAIRES",
-    "Alternativa en Papel",
-    "Provincia de Buenos Aires |"
+    "La Nación",
+    "Perfil",
+    "Cadena 3 Argentina",
+    "puntal.com.ar"
    ],
    "otros_titulos": [
-    "Kicillof participó de la inauguración del camping de SATSAID",
-    "Kicillof inauguró el camping de SATSAID en La Plata y cuestionó el modelo económico de Milei",
-    "Kicillof participó de la inauguración del camping de SATSAID"
+    "El riesgo país bajó de los 900 puntos y el mercado espera una decisión clave de la Fed",
+    "El riesgo país abre debajo de los 900 puntos y el dólar se mantiene estable a la espera de la decisión de la Fed",
+    "El riesgo país de la Argentina cerró la jornada en 898 puntos básicos"
    ],
-   "id": "f1531c905b",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.649
+   "id": "3b698e5e5c",
+   "tema": "economia",
+   "calor": 0.8,
+   "puntaje": 0.6868
   },
   {
    "titulo": "Javier Milei encabeza un acto para remover la placa del Banco Central",
@@ -726,8 +507,6 @@
     "Perfil",
     "Ambito",
     "Ámbito",
-    "Agencia Noticias Argentinas",
-    "Chequeado",
     "Los Andes",
     "Cba24n",
     "El Observador Argentina",
@@ -760,8 +539,456 @@
    ],
    "id": "fd6ce45c49",
    "tema": "politica",
-   "calor": 0.402,
-   "puntaje": 0.6464
+   "calor": 0.642,
+   "puntaje": 0.6862
+  },
+  {
+   "titulo": "El gobierno promulgó la reforma de la carta orgánica del BCRA",
+   "resumen": "El decreto 1446/2026 oficializó la Ley 27.833 y fijó que las reservas internacionales del organismo son inembargables por ley.",
+   "fuente": "Clarín",
+   "link": "https://www.clarin.com/politica/javier-milei-vivo-presidente-encabezara-acto-promulgacion-reforma-carta-organica-bcra_0_4qhLrk2qTc.html",
+   "fecha": "2026-12-09T11:35:07-03:00",
+   "fuentes": [
+    "Clarín",
+    "Perfil",
+    "Ámbito",
+    "La Gaceta",
+    "La Derecha Diario",
+    "Tiempo Argentino",
+    "Diario Río Negro",
+    "La Señal FM - 97.7",
+    "BAE Negocios",
+    "iProfesional",
+    "DataClave"
+   ],
+   "otros_titulos": [
+    "Del cierre prometido al cambio de cartel: el giro simbólico de Javier Milei en el BCRA tras la reforma de la Carta Orgánica",
+    "Javier Milei, EN VIVO: el Presidente encabezará el acto de promulgación de la reforma de la Carta Orgánica del BCRA - La Señal FM",
+    "Milei saca la placa del kirchnerismo en el BCRA: qué cambia con la nueva Carta Orgánica",
+    "Milei festeja con militantes y funcionarios la reforma de la Carta Orgánica del BCRA"
+   ],
+   "id": "73b9abcaa7",
+   "tema": "economia",
+   "calor": 0.668,
+   "puntaje": 0.6852
+  },
+  {
+   "titulo": "Gobierno de Milei promulga reforma neoliberal del Banco Central argentino",
+   "resumen": "En la previa del acto que hará el Presidente, el Poder Ejecutivo promulgó la ley 27.833 en el Boletín Oficial que establece cambios para la autoridad monetaria",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-reforma-de-la-carta-organica-del-banco-central-nid09122026/",
+   "fecha": "2026-12-09T16:20:04-03:00",
+   "fuentes": [
+    "La Nación",
+    "El Destape",
+    "teleSUR",
+    "Diario El Cordillerano",
+    "NEA HOY",
+    "Identidad Correntina",
+    "La Nueva Mañana",
+    "Data Diario",
+    "esposta.com.ar",
+    "Diario Crónica",
+    "El País Diario",
+    "BAE Negocios",
+    "C5N"
+   ],
+   "otros_titulos": [
+    "El Gobierno promulgó la reforma del Banco Central: cuáles son las trampas que esconde",
+    "El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central: principales cambios",
+    "Milei promulgó la reforma del Banco Central y modificó sus objetivos institucionales",
+    "Reforma del Banco Central: Milei celebrará la nueva Carta Orgánica"
+   ],
+   "id": "4ed1e601a5",
+   "tema": "politica",
+   "calor": 0.642,
+   "puntaje": 0.6812
+  },
+  {
+   "titulo": "Kicillof participó en el camping de SATSAID y cuestionó el modelo salarial",
+   "resumen": "",
+   "fuente": "Flipr.news",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQlVFcWlzZU8yVlZJenNsZUlrcXZDSUhMeVJ3Y3piOUN2emZZdkxmQVF1UDBnaWhQUGw1WUV2dG84SDJmc1RlRFEwZVY0dWo2WFlSZVUzSWNlLUFFQzEzbFpnZ2Q0NG4zQm9fb2dmNDloS2tRc0FzMGZEYmtWX1VZdlNBcGc4alZEaTY2aWxyQU52enlPTTJxeFJ6c2pUZ2stYWVLeVB1UEs0ZWZoNjYxa05LMnpRLTZEQTU0dnJSOVZoNDYxYmxHNnhR?oc=5",
+   "fecha": "2026-12-09T15:07:36-03:00",
+   "fuentes": [
+    "Flipr.news",
+    "El Argentino Diario",
+    "NoticiaBAIRES",
+    "Alternativa en Papel",
+    "Provincia de Buenos Aires |"
+   ],
+   "otros_titulos": [
+    "Kicillof participó en el camping de SATSAID y cuestionó el modelo salarial",
+    "Kicillof participó de la inauguración del camping de SATSAID",
+    "Kicillof inauguró el camping de SATSAID en La Plata y cuestionó el modelo económico de Milei",
+    "Kicillof participó de la inauguración del camping de SATSAID"
+   ],
+   "id": "f1531c905b",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.6798
+  },
+  {
+   "titulo": "Kicillof premió a los presos amotinados en Lomas de Zamora con más recreo y tiempo para usar el celular",
+   "resumen": "Después de varias horas de violencia, intentos de fuga y la intervención del Grupo Halcón, las autoridades kirchneristas premiaron a los delincuentes que participaron de la toma.",
+   "fuente": "La Derecha Diario",
+   "link": "https://derechadiario.com.ar/politica/kicillof-premio-presos-amotinados-en-lomas-zamora-recreo-tiempo-usar-celular",
+   "fecha": "2026-12-09T15:22:40-03:00",
+   "fuentes": [
+    "La Derecha Diario",
+    "Corrientes Hoy",
+    "qpasó"
+   ],
+   "otros_titulos": [
+    "Kicillof premió a los presos amotinados en Lomas de Zamora con más recreo y tiempo para usar el celular",
+    "Kicillof premió a los presos amotinados en Lomas de Zamora con más recreo y tiempo para usar el celular"
+   ],
+   "id": "333fe51fed",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.67
+  },
+  {
+   "titulo": "Universidades y Presupuesto: los rectores rechazaron la nueva propuesta del Gobierno y esperan una reunión",
+   "resumen": "El Gobierno propone $9,5 billones, por debajo de los $11 billones que aprobó Diputados.",
+   "fuente": "La Gaceta",
+   "link": "https://www.lagaceta.com.ar/nota/1166249/sociedad/financiamiento-universitario-rectores-se-reunen-esperan-nueva-oferta-gobierno.html",
+   "fecha": "2026-12-09T16:51:21-03:00",
+   "fuentes": [
+    "La Gaceta",
+    "Página 12",
+    "Página|12",
+    "Corta",
+    "Análisis Digital",
+    "La Capital",
+    "Crónica",
+    "Mendoza Today",
+    "C5N",
+    "Sitio Andino"
+   ],
+   "otros_titulos": [
+    "Presupuesto universitario: el Gobierno envió una propuesta a los rectores, pero fue rechazada por insuficiente",
+    "Presupuesto universitario: el gobierno realizó una nueva oferta y los rectores analizan la propuesta",
+    "Las universidades rechazaron la propuesta de Milei por considerarla insuficiente",
+    "Las universidades rechazaron la propuesta de Milei por considerarla insuficiente"
+   ],
+   "id": "d5d44eb225",
+   "tema": "politica",
+   "calor": 0.51,
+   "puntaje": 0.6621
+  },
+  {
+   "titulo": "Milei fulminó la receta populista de Bianco y Kicillof de subir los salarios mediante decreto",
+   "resumen": "El Presidente advirtió que llevar el salario mínimo de $366.000 a $500.000 como propone Carlos Bianco vuelve a disparar la inflación y el cepo.",
+   "fuente": "La Derecha Diario",
+   "link": "https://derechadiario.com.ar/politica/milei-fulmino-receta-populista-bianco-kicillof-subir-salarios-mediante-decreto",
+   "fecha": "2026-12-09T09:34:12-03:00",
+   "fuentes": [
+    "La Derecha Diario",
+    "Corrientes Hoy",
+    "qpasó"
+   ],
+   "otros_titulos": [
+    "Milei fulminó la receta populista de Bianco y Kicillof de subir los salarios mediante decreto",
+    "Milei fulminó la receta populista de Bianco y Kicillof de subir los salarios mediante decreto"
+   ],
+   "id": "73708006f7",
+   "tema": "economia",
+   "calor": 1.0,
+   "puntaje": 0.6567
+  },
+  {
+   "titulo": "La negociación por el Presupuesto: Bullrich ofreció más fondos para las universidades",
+   "resumen": "El jefe de Gabinete, Diego Santilli, tenia previsto reunirse con funcionarios de Economía y de la Secretaría de Educación para cerrar la propuesta que se les presentará a los rectores, mientras el oficialismo busca reunir los apoyos en el Senado y evitar un nuevo veto presidencial",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/el-gobierno-define-la-oferta-de-fondos-para-las-universidades-y-busca-destrabar-el-presupuesto-2027/",
+   "fecha": "2026-12-09T15:58:46-03:00",
+   "fuentes": [
+    "Infobae",
+    "El Destape",
+    "DameNoticias",
+    "Mirador Provincial",
+    "Del Sur Diario",
+    "TeleSol Diario",
+    "Infobrisas",
+    "El Litoral",
+    "El Argentino Diario",
+    "Diario UNO"
+   ],
+   "otros_titulos": [
+    "$ 9,3 billones: Bullrich anticipó cuál es la oferta de fondos para universidades",
+    "Bullrich ofreció 9 billones a las universidades antes de la sesión en el Senado",
+    "Bullrich movió la oferta y busca destrabar el Presupuesto con las universidades en la mira",
+    "Bullrich ofreció $9,3 billones para universidades y busca destrabar el Presupuesto"
+   ],
+   "id": "e6e52c8197",
+   "tema": "politica",
+   "calor": 0.27,
+   "puntaje": 0.6551
+  },
+  {
+   "titulo": "El dólar sube tras el fin de las restricciones y el riesgo país perfora los 900 puntos tras los dichos de Milei",
+   "resumen": "",
+   "fuente": "El Liberal",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeWY2NHpMTGxxa3BkbGNiSG40Vm1hb3NLR1BURDhrYkpLTmJ1V3JyVlY4dTJXajhjTVFCYklWb2luN2ZoVklmc0wzeUxsZ3RkNTVwWUZTNGlaS3pFaDZlZFNIaFlGNnVUUmw4RHoyUXdfaW9oc2h3T0hlVUxodlczMmpxT0lsZWJpcEYyeXVBcVdpSVVCVXlLVUNRVWkwWFRtN3dqLVVvdlBhZ21CVVo5bFlCZmg4ME9Qa0dUalhoZWh6TndhOFBWTWd2ZE51ZTlucUcydTJ2Z2V0MVQtVUN1UW9fU2ZfUlpaSjVoZ0VmbVFuZ9IB-wFBVV95cUxOUHRiVjJlcVBXTkwzd2lMNjB0WF9Lb24tVmE3R3FOWDdrdkJlQkFaT2lfMDZ1Wm1NVTdsSmhuXzdNYVhrZngwN2dwZE5VNEo3UTc5UnVnaDEyUGVSZFF6QVpQaElqUmVOMmpJQjdmRmNSNWs5V2ZVa0t3NTRWWWw3YnMwemdVdEZET2tUSWkxSU1hZGdSMFEyYW5NbktRaEpWUUk1a3VsTExQbGc0NV9WWWRib1ROQkpyYTVlRFBkWUFrYkVXQmpaUTR6OU5rc1lTdTh3ZE5odGlPajlTM01LTVBWNUZjZS1maW9YNy1xYlVMY0dqU2NGUGcwTQ?oc=5",
+   "fecha": "2026-12-09T15:46:00-03:00",
+   "fuentes": [
+    "El Liberal",
+    "Opinando San Nicolás",
+    "GN Noticias",
+    "El Argentino Diario",
+    "InfoTec 4.0"
+   ],
+   "otros_titulos": [
+    "Dólar estable y riesgo país en 917 puntos tras la reapertura de los mercados",
+    "El riesgo país cayó a 892 puntos tras las declaraciones de Milei",
+    "Reabrieron los mercados: dólar calmo y riesgo país en 892 puntos",
+    "Milei abrió la puerta a recomprar deuda y el riesgo país perforó los 900 puntos"
+   ],
+   "id": "6b0f7e6745",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.6528
+  },
+  {
+   "titulo": "El Consejo Interuniversitario Nacional rechazó la propuesta de $9,3 billones del Gobierno",
+   "resumen": "Franco Bartolacci rechazó aceptar recortes sobre la Ley de Financiamiento Universitario y advirtió que el Poder Ejecutivo cuenta con casi 15 billones de pesos de libre disponibilidad para cumplirla sin afectar el equilibrio fiscal. Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/modo-fontevecchia/el-pdte.-del-consejo-interuniversitario-nacional-dijo-que-no-negociaran-con-el-gobierno-algo-diferente-a-lo-que-decida-el-legislativo-y-el-judicial-aStJH8b4nkq2",
+   "fecha": "2026-12-09T16:54:11-03:00",
+   "fuentes": [
+    "Perfil",
+    "El Marplatense",
+    "Economis",
+    "Diario UNO",
+    "Diario Digital Conclusión"
+   ],
+   "otros_titulos": [
+    "El Consejo Interuniversitario rechazó negociar por fuera de la ley",
+    "El Consejo Interuniversitario rechazó la propuesta de Bullrich y exigió $11 billones para el presupuesto",
+    "El Consejo Interuniversitario Nacional rechazó la oferta de presupuesto del Gobierno: “Es insuficiente”",
+    "El Pdte. del Consejo Interuniversitario Nacional dijo que no negociarán con el Gobierno algo diferente a lo que decida el Legislativo y el Judicial"
+   ],
+   "id": "b4f64d2d81",
+   "tema": "estado",
+   "calor": 0.375,
+   "puntaje": 0.6477
+  },
+  {
+   "titulo": "Reapertura de los mercados: el dólar abrió sin cambios, el riesgo país sube y repuntaron las acciones",
+   "resumen": "",
+   "fuente": "Diario Digital Conclusión",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMHFySS1qdDBzR0IzeFEyWE9RQ1ZTV2d5THRQdGlnbnlaQmI2aEczclMtTGt4SGJ3RnB2M0RWSThJRHhYc0JyYmdyUmMtLWlSSk5qc19RN0hMTGd1NWNUTXlIT0o0N3czblc4MWtmX2VnMTZRTzZ0OUJnbVA2TTByR0hzRnpGZGo5S2FMUkM2MWhsMnhJczNDQ3hqa0hobEtmVjBRUkxPNVBnS2tIN09acHZtd3ZkTVdxcHBNekdjUUVGSm85ZUl6c09uLVVibkNWNm5RTjBpNktrVV90QWUwcTB0Zi1TYmc4cWJUVg?oc=5",
+   "fecha": "2026-12-09T15:32:25-03:00",
+   "fuentes": [
+    "Diario Digital Conclusión",
+    "QZ | Noticias",
+    "El Tribuno",
+    "Tiempo de San Juan"
+   ],
+   "otros_titulos": [
+    "Reapertura de los mercados: el dólar abrió sin cambios, subió el riesgo país y repuntaron las acciones",
+    "Dólar en calma y suba del riesgo país en la reapertura de los mercados",
+    "Dólar en calma y baja el riesgo país en la reapertura de los mercados"
+   ],
+   "id": "4bc0a7bfd8",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.6429
+  },
+  {
+   "titulo": "Javier Milei: el balance negativo de tres años de economía real",
+   "resumen": "",
+   "fuente": "Chequeado",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtFeGNiR0VwWHV6eDhZWDFaZ3RuajlVNlVjNnVzMDk3TXVFMWN0Y3Fyb1ZMR2RQbml3Wm5POG9WYXdwYU44X2lEX1Y5WF9aY2h5emNJOENtUmxLSTRENUctRVpFS0M2aTJEM0RJZ3ItUC1wLTZPN19IUzMwOTMwY1dxZ0R4cU5peDV3VlFMejl1NndNWVhkb1dYMkJ2b3JYTUZ2ODlxcVdkQTdYQ3F1Z05SMFV3U2JhUERzRXNYWURyNnZwdmdRZnVJMng4dTlJZVE?oc=5",
+   "fecha": "2026-12-09T13:20:57-03:00",
+   "fuentes": [
+    "Chequeado",
+    "Uno Entre Rios",
+    "eccos multimedios",
+    "HolaSalta Noticias",
+    "Los Primeros TV"
+   ],
+   "otros_titulos": [
+    "Milei cumple tres años de gobierno: balance de la economía argentina",
+    "“Vamos a dolarizar la economía”: qué pasó con esta promesa de Javier Milei a 3 años como presidente",
+    "Tres años de gestión Milei: el balance de su política exterior y los vínculos con Estados Unidos",
+    "A tres años de haber asumido, Milei apuesta a profundizar su modelo pese a las dificultades de la economía cotidiana"
+   ],
+   "id": "8e01ed5d55",
+   "tema": "economia",
+   "calor": 0.59,
+   "puntaje": 0.641
+  },
+  {
+   "titulo": "Sin candidaturas formales ni reglas acordadas, el peronismo empieza a ordenar la sucesión de Axel Kicillof para 2027",
+   "resumen": "Las actividades de funcionarios, intendentes y referentes exponen una disputa que aún carece de postulaciones formales y de un mecanismo acordado para definir quién buscará conducir la provincia tras el actual mandato",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/el-peronismo-bonaerense-empieza-a-ordenar-la-sucesion-de-axel-kicillof-hacia-las-elecciones-de-2027/",
+   "fecha": "2026-12-09T17:01:19-03:00",
+   "fuentes": [
+    "Infobae",
+    "Política y Medios",
+    "PINAMAR 24"
+   ],
+   "otros_titulos": [
+    "El peronismo bonaerense comenzó a delinear la sucesión de Axel Kicillof para las elecciones de 2027",
+    "El peronismo bonaerense empieza a ordenar la sucesión de Axel Kicillof hacia las elecciones de 2027"
+   ],
+   "id": "c7ba72e740",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.6397
+  },
+  {
+   "titulo": "Motín de menores en Lomas con reclamo por Cristina Kirchner - Diario El Norte",
+   "resumen": "",
+   "fuente": "Diario El Norte - San Nicolás",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaWc5WUhfYUd5UWYzU0RQeWpVU1EyZnV2RkliVlJRT185NzlPZzMxYWFjb3Zxcm82TW1haU1zOFFWb3lYMEI4bDlqbG5zWUhZRGNfMXBKX2V6cVp5MnplRWpqU2xyNmVpcDczQzVnYkxXckpqdzRxREJoUGpWZDZLbEYyZHE0RVdmVkgzblJFbEpSY2c?oc=5",
+   "fecha": "2026-12-09T17:11:29-03:00",
+   "fuentes": [
+    "Diario El Norte - San Nicolás",
+    "Cadena 3 Argentina"
+   ],
+   "otros_titulos": [
+    "Motín en Instituto de Menores: un joven pide la libertad de Cristina Fernández de Kirchner"
+   ],
+   "id": "313eea98c5",
+   "tema": "kirchnerismo",
+   "calor": 0.733,
+   "puntaje": 0.638
+  },
+  {
+   "titulo": "Milei salió al cruce del supuesto militante libertario que gritó \"aguante Cristina\"",
+   "resumen": "En diálogo radial con Luis Majul, el Presidente se refirió al video viralizado de los activistas convocados en el Congreso Nacional de la Juventud de La Libertad Avanza. Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/politica/milei-salio-al-cruce-del-supuesto-militante-libertario-que-grito-aguante-cristina-a4dTy8H4N5c0",
+   "fecha": "2026-12-09T15:54:04-03:00",
+   "fuentes": [
+    "Perfil",
+    "Revista Noticias"
+   ],
+   "otros_titulos": [
+    "Milei salió al cruce del supuesto militante libertario que gritó \"aguante Cristina\""
+   ],
+   "id": "c683bfcb8f",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.62
+  },
+  {
+   "titulo": "El Gobierno busca ponerle un techo al riesgo país para evitar que contagie al dólar en 2027",
+   "resumen": "Javier Milei deslizó la posibilidad de recomprar bonos argentinos si sus cotizaciones sufren una caída pronunciada.",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXBnemZMSnN0V0Z4NWFoNDFGR1pURkViM2QteWhNQXA2V0h3V0d1UXdwQWVfTkF4bTZHUmZaRXRQWnBrb29RMFJQVmlEMjB1ckJHb2dPRnJUUERHQTFrazRjX3AxVkdURWVlMGN4RGZLR2tadVdRb1puZ2NEV0VTcWRmQnF3WlBsZEExNVk4SFVQWDMxMlVaZUlJOHhsa3U1VURURlNtVHgwck1SZ3hrTHl5c1k0MkZLUVBJeHNEemlTSjRoSlZYb05ubXBubU5zZnZV0gHuAUFVX3lxTE5za3dneHdKVjZtbHoyaTNyRFNTYUgzb1pVb1RnMktRel84cDR5am5PbVlpc3pLS3BLSmEzVk5qMWgxcUt4TC1NeFI3YmVPSVllTmJXaDYyRXBVeTdLenNrM2xMclhUeEZrS2pOYWJxMUpPUnVjZW9UQUFIQjJDLU9wMFlWc09RdXJTNW9ZbTA4UjlQYXN5cFREdFktVGhISEl1OER3U3Z0ajVRVDhFRDdlUGQxZ2pHZERIems4R0J2aUU1U2JjeUpaZVMzM3F1NGZObkQtbU9jVTBKU1V5TlYtTFo0bGFXWW91amNCd2c?oc=5",
+   "fecha": "2026-12-09T10:55:47-03:00",
+   "fuentes": [
+    "Infobae",
+    "La Gaceta",
+    "Diario 3",
+    "Radio LV11",
+    "Diario Neuquino"
+   ],
+   "otros_titulos": [
+    "El Gobierno evalúa recomprar deuda para frenar el riesgo país y contener al dólar en 2027",
+    "El Gobierno quiere evitar que el riesgo país presione sobre el dólar antes de las elecciones",
+    "El Gobierno busca ponerle un techo al riesgo país para que no contagie al dólar durante 2027",
+    "El Gobierno busca ponerle un techo al riesgo país para que no contagie al dólar durante 2027"
+   ],
+   "id": "59d8e00f35",
+   "tema": "economia",
+   "calor": 0.348,
+   "puntaje": 0.612
+  },
+  {
+   "titulo": "El fantasma de Massa: el FMI frena la recompra de bonos de Milei y Caputo mientras el reloj corre por los 900 millones",
+   "resumen": "Santiago Caputo es mencionado como impulsor de políticas de Milei que tomó Trump Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/politica/caputo-el-neorreaccionario-aI35z3C4fGqI",
+   "fecha": "2026-12-09T17:03:23-03:00",
+   "fuentes": [
+    "Perfil",
+    "Agencia NOVA",
+    "TeleSol Diario",
+    "La Política Online"
+   ],
+   "otros_titulos": [
+    "El FMI cuestiona la recompra de bonos que evalúa Milei",
+    "El FMI le advirtió a Milei que no haga la jugada de Massa de recomprar bonos",
+    "Caputo, el neorreaccionario"
+   ],
+   "id": "5eda733a68",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.6108
+  },
+  {
+   "titulo": "El Gobierno no logra cerrar el conflicto universitario: Los rectores rechazaron los $9,3 billones ofrecidos",
+   "resumen": "La cifra representa un aumento del 26% respecto de los $7,4 billones contemplados inicialmente. El rector de la Universidad de Rosario afirmó que: \"resulta insuficiente para el parámetro que ha sostenido el CIN, que es el cumplimiento de la ley de financiamiento universitario” Leer más",
+   "fuente": "Perfil",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWDloUjN3c3QwSzN5U0I4dVN2Y1pwWkRKek1mQi02Q3FaLVlXNVZ6a0pMcGNTU1RZVFN0TldYeGRjMnBHWkI3Wl9sbnE5emZ2aFlnZnFleGgzbHBTazJRYi0tb2V2N1hINm9QVUFCNkI5TkVMUFBPMk9hN3VJd0NKT1VxbXdwSVFNcDVzcExEWDI2WUxCRDZwakFzVmlEanBEM2d1bkxLVVZXR0UxcnlFTnNTaHpzOGpETVBGSjV0bF94cDNoVlBWVXVR?oc=5",
+   "fecha": "2026-12-09T16:53:00-03:00",
+   "fuentes": [
+    "Perfil",
+    "Urgente24",
+    "El Litoral",
+    "CFIN Noticias",
+    "Impacto Castex",
+    "Diario NDI",
+    "Canal26"
+   ],
+   "otros_titulos": [
+    "Los rectores rechazaron la propuesta del Gobierno “por insuficiente”",
+    "Presupuesto universitario 2027: los rectores rechazaron la oferta del Gobierno",
+    "Presupuesto universitario: el Gobierno ofrece $9,3 billones",
+    "Los rectores rechazaron la oferta de $9,3 billones del Gobierno y reclamaron más fondos"
+   ],
+   "id": "64de8966f6",
+   "tema": "estado",
+   "calor": 0.135,
+   "puntaje": 0.5995
+  },
+  {
+   "titulo": "Milei salió al balcón de la Casa Rosada y saludó a militantes de Las Fuerzas del Cielo",
+   "resumen": "El Gordo Dan citó a la militancia en Plaza de Mayo. El llamado llega después de una ausencia que dejó en evidencia la interna con el sector de Karina. Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/politica/reaparecen-las-fuerzas-del-cielo-para-el-acto-de-milei-en-el-bcra-amrLQ6S0Ncjj",
+   "fecha": "2026-12-09T17:14:30-03:00",
+   "fuentes": [
+    "Perfil",
+    "Agencia Noticias Argentinas",
+    "Revista Noticias"
+   ],
+   "otros_titulos": [
+    "Reaparecen Las Fuerzas del Cielo para el acto de Milei en el BCRA",
+    "Reaparecen Las Fuerzas del Cielo para el acto de Milei en el BCRA"
+   ],
+   "id": "8c44083da8",
+   "tema": "politica",
+   "calor": 0.747,
+   "puntaje": 0.5949
+  },
+  {
+   "titulo": "Los rectores rechazaron la oferta del Gobierno y reclamaron más fondos: \"Resulta insuficiente\"",
+   "resumen": "El presidente del Consejo Interuniversitario Nacional, Franco Bartolacci, habló con Infobae en Vivo y remarcó que harán una contrapropuesta que cumpla con los parámetros de la normativa. \"Hay que tener precisiones respecto del monto que se asigna, cómo se distribuye y a qué se afecta\", señaló",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/las-universidades-consideraron-insuficiente-la-oferta-presupuestaria-del-gobierno-y-reclamaron-cumplir-la-ley-de-financiamiento/",
+   "fecha": "2026-12-09T16:00:39-03:00",
+   "fuentes": [
+    "Infobae",
+    "Perfil",
+    "Radio LV11",
+    "Contexto Tucumán"
+   ],
+   "otros_titulos": [
+    "Las universidades consideraron insuficiente la oferta presupuestaria del Gobierno y reclamaron cumplir la Ley de Financiamiento",
+    "Los rectores rechazaron la oferta de Milei y reclaman más fondos para las universidades",
+    "El Gobierno elevó la oferta de fondos para las universidades y se acercó al monto solicitado por los rectores"
+   ],
+   "id": "06fd1a5cc2",
+   "tema": "politica",
+   "calor": 0.51,
+   "puntaje": 0.5902
   },
   {
    "titulo": "Nuevo ranking de gobernadores: sorpresas en el podio y Kicillof otra vez último - La Señal FM",
@@ -782,256 +1009,8 @@
    ],
    "id": "d635fbf9c2",
    "tema": "kirchnerismo",
-   "calor": 0.933,
-   "puntaje": 0.6436
-  },
-  {
-   "titulo": "Milei saca la placa del kirchnerismo en el BCRA: qué cambia con la nueva Carta Orgánica",
-   "resumen": "",
-   "fuente": "Perfil",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzd2ZGRFN3hLNEY2VzN0bG8yWVVwcVA3Q01WTVZ6TXB0S0R5NEpMdDVrQmlCWUlpd2JjaU1GUDlMN01rZ0UzWWVDdUl0XzU3bExrMUw3YWx1dGF5SUprbmVqOWJ5dHd2ZWF2UHdtWGFoNnltLUQ3R21wVFktU2UxRFdPRDNIc1NSbDk0UDFpdzBxR0h5S0VnRExMOFFHMDBPakQ1TEF4RXRzQ1B5UVVSYUphME1Wa1o4QnBESzhnOA?oc=5",
-   "fecha": "2026-12-09T12:19:00-03:00",
-   "fuentes": [
-    "Perfil",
-    "Página|12",
-    "Radio Hache 97.7",
-    "Tiempo Argentino",
-    "BAE Negocios"
-   ],
-   "otros_titulos": [
-    "El gobierno promulgó la reforma de la carta orgánica del BCRA",
-    "Milei saca la placa del kirchnerismo en el BCRA: qué cambia con la nueva Carta Orgánica",
-    "Milei festeja con militantes y funcionarios la reforma de la Carta Orgánica del BCRA",
-    "Milei ya tiene su Banco Central liberal libertario: qué cambia con la nueva carta orgánica"
-   ],
-   "id": "a33ed4830d",
-   "tema": "politica",
-   "calor": 0.402,
-   "puntaje": 0.6385
-  },
-  {
-   "titulo": "Los bonos se disparan por el \"efecto recompra\", con un riesgo país oscilante",
-   "resumen": "",
-   "fuente": "BAE Negocios",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODFBdjhfU19UX3l5NTJ3RlpmUk5fLUs4aWtvOWRuMDRfVFpfUWJHNHQwMnkyU3U5Y0txSzFPNmw5aEd2RWFJdTZGWEc2LU5SWFdPWWhEQnRQdTR3czhfc0ZTOGdpV3NKZHJzTEJfWkZzWUFsb0cxTUd1aEwyZC1TTXphMFZCT0Rzd190RlFKUS1LTjdmb0hmQTBTUG1zOFZ4SmY0SFlpMlRyYzdpSmtRc9IBqgFBVV95cUxOVzdZUHotdHRQN09RMlZaVms5YksxWWNnMzY5bm9UbWNsN2tkUWVCTWRxTUNpdkpqSGpVMERxUWhxMUJ5Y0paNW9BMHRVUGJEY2dKcks5QzVoMEM0YU1UVTJrbFpzdmlSWU1BdkdzVTVMWkxUYzRmX0YtUVNzai00SF9jMGhNbHBrYlRLWS1tYU9icWlJWFp6MUN5U3k4QXR3V1JSdFZ6OTJRdw?oc=5",
-   "fecha": "2026-12-09T13:45:00-03:00",
-   "fuentes": [
-    "BAE Negocios",
-    "TradingView"
-   ],
-   "otros_titulos": [
-    "Riesgo país de Argentina cae por eventual recompra de deuda, bonos se disparan"
-   ],
-   "id": "5c0ba966e2",
-   "tema": "economia",
-   "calor": 0.773,
-   "puntaje": 0.6181
-  },
-  {
-   "titulo": "El Consejo Interuniversitario rechazó negociar por fuera de la ley",
-   "resumen": "",
-   "fuente": "Agencia Noticias Argentinas",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOE5oNElNaW9vMms5bjJfYjA4bTVEeWdhNnBUa0NicGZKa29kbGhvTUpUN243eW5JUGVKdUxiTHpJbGNvaC1qV1pqNklKaUtHVzVFd1N6ZTVMM1lwdnNFejAwUEpHVk9lMnRJTVM2REtzU0I1SlhJZlZXWHVuaV9qNHNDYWg3M1pfN3JNTjI2WWtsTk0yNktnLWt4TjBYTGs0MVpDWXRrTnYyeE9UZkV5TkEwelRvV2otSHdkT1M4SW9VNVhxeEZDekNhYW5CRjZMTVBDNFV5YThqbzZoQ1FhRGc3MnJkZGZia2xlQzN30gH8AUFVX3lxTFB0al8xaUdXYVVlQXQwLTBVV2prQmx3UFcyS1l0Q0dOOUZ3d2hxOEJKbzVYSWgzdDQ3ZzQ4Q2NXd1NtT3V0Y0ljc0hMRDR1Ym9FX0JsUkhJcnViZnlfVHF1OURaNGJuU09NVWFMMlZVZGVtWHZIOXItcGZjYXZqSHYyTlhtS1BPbnlvM01fSW5ObW9BcU5aTWFFdFBjdk5kUDYweF92MTZyN0lzZXU1SURRS0pXOHUyN3hGakswUTBnYTkwazNSdUlaYlltVHhnU005N0NiQVNTLVpkUHZMaS1HemNqMTR2UEpLMGp1TUxlZW9DSVgzeTRCamZuUg?oc=5",
-   "fecha": "2026-12-09T16:46:42-03:00",
-   "fuentes": [
-    "Agencia Noticias Argentinas",
-    "El Destape",
-    "Economis",
-    "Diario Digital Conclusión"
-   ],
-   "otros_titulos": [
-    "Presupuesto universitario: el CIN rechazó negociar por fuera de la ley y exigió $11 billones para 2027",
-    "El Consejo Interuniversitario Nacional rechazó la oferta de presupuesto del Gobierno: “Es insuficiente”",
-    "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para el presupuesto universitario 2027"
-   ],
-   "id": "0ab610dbe1",
-   "tema": "estado",
-   "calor": 0.482,
-   "puntaje": 0.6156
-  },
-  {
-   "titulo": "Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la pobreza de “precaria” y “poco seria”",
-   "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/",
-   "fecha": "2026-12-09T16:30:00-03:00",
-   "fuentes": [
-    "La Nación",
-    "Il Globo",
-    "Diario El Día de La Plata"
-   ],
-   "otros_titulos": [
-    "Pobreza: Milei contra el Observatorio de la UCA",
-    "\"La UCA/UKA\": Milei volvió a cuestionar la medición de la pobreza"
-   ],
-   "id": "e475cb0ed1",
-   "tema": "economia",
-   "calor": 0.795,
-   "puntaje": 0.6143
-  },
-  {
-   "titulo": "Ludopatía: Kicillof buscaría usar a las apuestas digitales para financiar su campaña electoral",
-   "resumen": "Según una investigación, el gobernador bonaerense habría solicitado USD 100 millones a las empresas de apuestas online a cambio de beneficios.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/politica/ludopatia-kicillof-buscaria-usar-apuestas-digitales-financiar-campana-electoral",
-   "fecha": "2026-12-09T16:14:00-03:00",
-   "fuentes": [
-    "La Derecha Diario",
-    "qpasó",
-    "Corrientes Hoy"
-   ],
-   "otros_titulos": [
-    "Ludopatía: Kicillof buscaría usar a las apuestas digitales para financiar su campaña electoral",
-    "Ludopatía: Kicillof buscaría usar a las apuestas digitales para financiar su campaña electoral"
-   ],
-   "id": "b1a3c65833",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.6103
-  },
-  {
-   "titulo": "La negociación por el Presupuesto: Bullrich ofreció más fondos para las universidades",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWd3cmg1Sk05em5wUjVVLVdWOTRoOHE3ZmM0MG5yeUZzV001dzVGT0d0cGtDWkhkNkI0bEI5LWVoTWFvZEZpSzlSYkhHN0R6T1V3di1TdVVVQmltcjgya0NVWTBiNHZFVjZKbjh2NHdrN3ItZXNSYVRMSl94ZUFKMHBnXzdKbWY3WFpMMGVfS3FkU0NoTnZVdFJTTld2dHlmM0xBOVZmbnUwNknSAb8BQVVfeXFMTjF4RWhCTGVpREVwbTZVdmd6eEJYeHVqNDZDUWx1X0pyTjl2Y2J6ZnVmVUpKSTl0eGxoLW9GQnVCcWYyaU1tVWV1VU5JbVlOVHJXVzNuTTdjY1NBSlNhbkYxLVlGQll1bjU3ZnNVTk5MMmFVYWlRRjFoQmJvT1h3R0pXTXlVVlpVNloxSHhMZXN5VW5BVVpjdnlJaENzZ0lLa0JEQVB0RWNYWXBLa3R3bXA1WktoSTZGaC1weDFOdzA?oc=5",
-   "fecha": "2026-12-09T15:58:46-03:00",
-   "fuentes": [
-    "El Destape",
-    "DameNoticias",
-    "Mirador Provincial",
-    "Canal C",
-    "Del Sur Diario",
-    "TeleSol Diario",
-    "La Nueva Mañana",
-    "El Litoral",
-    "El Argentino Diario"
-   ],
-   "otros_titulos": [
-    "$ 9,3 billones: Bullrich anticipó cuál es la oferta de fondos para universidades",
-    "Patricia Bullrich confirmó que el Gobierno ofreció $9,3 billones a las universidades",
-    "Bullrich ofreció 9 billones a las universidades antes de la sesión en el Senado",
-    "Bullrich movió la oferta y busca destrabar el Presupuesto con las universidades en la mira"
-   ],
-   "id": "e6e52c8197",
-   "tema": "politica",
-   "calor": 0.27,
-   "puntaje": 0.61
-  },
-  {
-   "titulo": "Milei salió al cruce del supuesto militante libertario que gritó \"aguante Cristina\"",
-   "resumen": "En diálogo radial con Luis Majul, el Presidente se refirió al video viralizado de los activistas convocados en el Congreso Nacional de la Juventud de La Libertad Avanza. Leer más",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/politica/milei-salio-al-cruce-del-supuesto-militante-libertario-que-grito-aguante-cristina-a4dTy8H4N5c0",
-   "fecha": "2026-12-09T15:54:04-03:00",
-   "fuentes": [
-    "Perfil",
-    "Revista Noticias"
-   ],
-   "otros_titulos": [
-    "Milei salió al cruce del supuesto militante libertario que gritó \"aguante Cristina\""
-   ],
-   "id": "c683bfcb8f",
-   "tema": "politica",
-   "calor": 0.88,
-   "puntaje": 0.6042
-  },
-  {
-   "titulo": "Ravier anunció que el Gobierno licitará la terminal de Retiro para renovarla con inversión privada",
-   "resumen": "La concesión contempla la incorporación de más de 34.000 metros cuadrados, la construcción de un hotel, un centro de convenciones y nuevos espacios comerciales.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/economia/gobierno-milei-licito-renovacion-integral-terminal-retiro-inversion-100-privada",
-   "fecha": "2026-12-09T16:35:01-03:00",
-   "fuentes": [
-    "La Derecha Diario",
-    "Perspectiva Sur",
-    "Mendoza Today",
-    "qpasó"
-   ],
-   "otros_titulos": [
-    "El Gobierno nacional confirmó que licitará la terminal de Retiro \"para transformarla con inversión 100% privad",
-    "El Gobierno de Milei licitó la renovación integral de la Terminal de Retiro con inversión 100% privada",
-    "El Gobierno de Milei licitó la renovación integral de la Terminal de Retiro con inversión 100% privada"
-   ],
-   "id": "7efe3d0e5c",
-   "tema": "politica",
-   "calor": 0.482,
-   "puntaje": 0.6009
-  },
-  {
-   "titulo": "Gestión Kicillof: Otros 15 delincuentes tomaron un pabellón y realizan un segundo motín en PBA en menos de 24 horas",
-   "resumen": "La nueva revuelta se produjo este miércoles en el instituto de menores de Lomas de Zamora, un día después de otra toma que terminó tras varias horas de negociación.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/politica/gestion-kicillof-15-delincuentes-tomaron-pabellon-realizan-segundo-motin-en-pba-en-menos-24-horas",
-   "fecha": "2026-12-09T14:44:25-03:00",
-   "fuentes": [
-    "La Derecha Diario",
-    "qpasó"
-   ],
-   "otros_titulos": [
-    "Gestión Kicillof: Otros 15 delincuentes tomaron un pabellón y realizan un segundo motín en PBA en menos de 24 horas"
-   ],
-   "id": "9fb1f6b91c",
-   "tema": "kirchnerismo",
-   "calor": 0.92,
-   "puntaje": 0.596
-  },
-  {
-   "titulo": "Imagen de los gobernadores: qué lugar ocupan Kicillof, Jaldo y Figueroa",
-   "resumen": "",
-   "fuente": "NewsDigitales",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZW4zb2pFczQzMEdyZ0d5V3lTcGVYWk14ejJrOXdHZzB5NFBMQmkxSTRlUGJHT1FhX1NqZEotWFRfZ28tVTJpV0xST09fbjloMzFqYk50bnhKSEd3Qno4eXlUUm9Qa2lkYlVwM3ZrV2FJTGMxS09HU29QckZtTWloMkRTM21fRU5aTXBlUWx0eFY3b1o1elVMZWZFc2d2eGMwNmNlLUpuM1ZRR0JUREhrQ0doZnFrN1U?oc=5",
-   "fecha": "2026-12-09T14:30:00-03:00",
-   "fuentes": [
-    "NewsDigitales",
-    "Contexto Tucumán"
-   ],
-   "otros_titulos": [
-    "Jaldo volvió a liderar el ranking nacional de imagen positiva de los gobernadores: Kicillof quedó último"
-   ],
-   "id": "06ff42d527",
-   "tema": "kirchnerismo",
-   "calor": 0.933,
-   "puntaje": 0.5952
-  },
-  {
-   "titulo": "El equipo económico minimiza el impacto del riesgo país y dice que la economía \"nunca llegó tan bien a un año electoral\"",
-   "resumen": "",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc0s1V3JRd2psdHZzTExqUHZtTmdFWm41VXBud080aVIxd2NnQ3d3NW9HbnhHV1NUZm9hclZNb09yM2NnZ3hkbVZSN0doZllaRlZMTTZ2ZTRMM01ZZUltUVR1UW9zVEk5b1hkUmp6ZFNlXy1xczkwOTZOTFItNVg5b0ZoMkxMZ0t1VDNOcXRzdDAxekJHeFd0OG9pcktkTUQ0WnhPSFFGWGR6cmcyMmh0VkNrSHRBVjJ3S25rdTdxcmp5SENGaGRkM2FyeE13enM?oc=5",
-   "fecha": "2026-12-09T15:51:18-03:00",
-   "fuentes": [
-    "Clarin.com",
-    "laGacetaOnline"
-   ],
-   "otros_titulos": [
-    "Análisis del riesgo país y su impacto en la economía argentina"
-   ],
-   "id": "e2ca5b8c0c",
-   "tema": "economia",
-   "calor": 0.773,
-   "puntaje": 0.5942
-  },
-  {
-   "titulo": "Tres años de Milei: empleo en caída, pymes que cierran y mora récord",
-   "resumen": "",
-   "fuente": "Diario Contexto",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDdTQ0pSMDhUWnQxSU85ZGtMamcyU0I4NHdXaEhrQ2FvR2hKUXY5YkpUTmtTb0VFNXc0RjM5SERreHA4SUdLcmdMM0I2TWNIcDdkMlRfQWpoeWt1SVctN183ekk5Yk1jYlR3VjRPa2hEQ3dTYVBIU2N1OF9XbWpfMFJpZlFPVjhyLUd4YUZMcFVabEhqengtTkxhVXlfVkJLdVBB?oc=5",
-   "fecha": "2026-12-09T15:36:52-03:00",
-   "fuentes": [
-    "Diario Contexto",
-    "El Ciudadano",
-    "www.razonysaber.com",
-    "Redacción Rosario"
-   ],
-   "otros_titulos": [
-    "Tres años de Milei: la desocupación es de 11,5% en el Gran Rosario",
-    "Tres años de Milei: la estabilidad avanza más deprisa que el consumo y el empleo",
-    "Tres años de Milei: la implosión de un país"
-   ],
-   "id": "79324b8d87",
-   "tema": "politica",
-   "calor": 0.24,
-   "puntaje": 0.5922
+   "calor": 0.693,
+   "puntaje": 0.5874
   },
   {
    "titulo": "El caso Rafael Correa: bueno para Cristina, malo para Kicillof",
@@ -1046,25 +1025,7 @@
    "id": "db1fa39d08",
    "tema": "kirchnerismo",
    "calor": 0.988,
-   "puntaje": 0.5919
-  },
-  {
-   "titulo": "Kicillof furioso contra Milei: \"Que el salario no alcance no es una casualidad ni un error\"",
-   "resumen": "",
-   "fuente": "Infocielo",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEVMOTI5YlNkdmhLN0tNcGNqTWs0RWZVYU5RcnhGMG40eURaVHAtLVFMdURMc2hVM20ydU5Ya1laMFBEMjh6bE8taTJpRnJuaGlyVk1fdVpBcnJkTHdUM3pNU1lwbmpwdUtWNDU4WWJnc19rZTZsQ1FkWE9rQzV0QW12cHAxUkYzUEQ3cHBxcnFnOWttWnVNWWpxSHZQaEdDTVlZU0NrUTUzT24zSU1CbEQ3R3FiTUtQZ2lTOWxobUFyb2tqbmkweHFuNWRWajA?oc=5",
-   "fecha": "2026-12-09T15:23:42-03:00",
-   "fuentes": [
-    "Infocielo",
-    "Codigo Baires"
-   ],
-   "otros_titulos": [
-    "Kicillof: \"Que el salario no alcance es la base del modelo económico de Milei\""
-   ],
-   "id": "b8d78805e2",
-   "tema": "kirchnerismo",
-   "calor": 0.853,
-   "puntaje": 0.5918
+   "puntaje": 0.5837
   },
   {
    "titulo": "Por qué no se pueden comparar los índices de pobreza del INDEC y de la UCA",
@@ -1084,27 +1045,47 @@
    "id": "b66b0da2c9",
    "tema": "economia",
    "calor": 1.0,
-   "puntaje": 0.5848
+   "puntaje": 0.5766
   },
   {
-   "titulo": "Riesgo país hoy 09 de diciembre de 2026",
-   "resumen": "",
-   "fuente": "Infocampo",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVkh4cHVmdlR0SkV4VEtJUEtxVGI4Wm0xVWQtZEZDRUd1U1dYV2t3OEZEQnBCenJlbEdqeHpvd1Zia2c3cmtIYWxoSlNqSk83MkdJS20yaUJtbHpwb0w0bko3cUhmTGM?oc=5",
-   "fecha": "2026-12-09T15:01:52-03:00",
+   "titulo": "Ludopatía: Kicillof buscaría usar a las apuestas digitales para financiar su campaña electoral",
+   "resumen": "Según una investigación, el gobernador bonaerense habría solicitado USD 100 millones a las empresas de apuestas online a cambio de beneficios.",
+   "fuente": "La Derecha Diario",
+   "link": "https://derechadiario.com.ar/politica/ludopatia-kicillof-buscaria-usar-apuestas-digitales-financiar-campana-electoral",
+   "fecha": "2026-12-09T16:14:00-03:00",
    "fuentes": [
-    "Infocampo",
-    "El Observador Argentina",
-    "invertironline"
+    "La Derecha Diario",
+    "qpasó",
+    "Corrientes Hoy"
    ],
    "otros_titulos": [
-    "Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy miércoles 9 de diciembre",
-    "Noticias de Mercado 09-12-2026: Riesgo País en 902 pbs, Fed y Plazo de Nvidia"
+    "Ludopatía: Kicillof buscaría usar a las apuestas digitales para financiar su campaña electoral",
+    "Ludopatía: Kicillof buscaría usar a las apuestas digitales para financiar su campaña electoral"
    ],
-   "id": "16d4e04848",
-   "tema": "economia",
+   "id": "b1a3c65833",
+   "tema": "kirchnerismo",
    "calor": 0.453,
-   "puntaje": 0.5787
+   "puntaje": 0.5753
+  },
+  {
+   "titulo": "Alberto Fernández cargó contra Milei y dijo que \"es una máquina de insultar y maltratar\"",
+   "resumen": "",
+   "fuente": "Radio LV11",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcW5sZ1A1OHJSX0psaDMwQjZxSzk3ZDFadS1Vdm9aYmNzMENXUndnVl9maDEwS25IVHd2U2lBemh6dkdsWkM2blFSVzgyVHR4Wlp2VHEzcDV3cWg1dmRNWk9BZGcxdTVYTlRXZXVzbkNVNi1OdVRHMlBYWlV0R3ZUWllTUmFDZ1d6Y1EtU0FxbVRxZmh6b2g3TE9lQUFuYndkRkVSSlZpRmRyUXlucFJ6V0NZWjc2RG0wNV9TUnBNZVE?oc=5",
+   "fecha": "2026-12-09T16:28:00-03:00",
+   "fuentes": [
+    "Radio LV11",
+    "Gente de Salta",
+    "MendoVoz"
+   ],
+   "otros_titulos": [
+    "Alberto Fernández calificó a Javier Milei como “una máquina de maltratar”",
+    "Alberto Fernández defendió a la UCA y cargó contra Milei por el tono del debate y las políticas sociales"
+   ],
+   "id": "f973c93106",
+   "tema": "gremios",
+   "calor": 0.615,
+   "puntaje": 0.5696
   },
   {
    "titulo": "Nicolás del Caño cruzó a Axel Kicillof por el salario de los docentes bonaerenses: \"Atropello\"",
@@ -1118,43 +1099,104 @@
    "otros_titulos": [],
    "id": "48159cf7d8",
    "tema": "kirchnerismo",
-   "calor": 1.0,
-   "puntaje": 0.5772
+   "calor": 0.987,
+   "puntaje": 0.5664
   },
   {
-   "titulo": "Alerta para Javier Milei: El peronismo achica la brecha y Kicillof gana protagonismo",
+   "titulo": "Se viene un 2027 con más ajuste: mantener el superávit exigiría recortar 7,5% el gasto discrecional",
    "resumen": "",
-   "fuente": "Urgente24",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeFoxS3BMWHNCUGZNMGlDOGlxNE9fSk5qZWExNTBoTmd5Z2lma1RNNGxnaHFubHA2Z2RIZ0swbm9xM0RQdV9lWUp6US14aklVZW9hN2dydUZfQ1ZCWUVjVHdFaVZZamh4TkxJcGZrcmJrd1lObUtkcENrNVpQSTgyeHU3QmJFLXpGV2ZYQXZYX2JpX0ZZcUVmcEZSQWZiR2tUMkNVdS16Q05aUEV4VnNFbEE2bE00dVg1RmxB0gHAAUFVX3lxTE5manVZYVd6S2NrSHpJWXRlNDJOSUFYamllbEdSZVZKbHZZcVVnRHcyTXZoWFV5TWp4aVVwbzFjYVhrQXotbWJFR1ZCcllPTmxKVENhd3oyQVdxdmpsZlRfTVEtQy1HZDFKSGpPR2hUSGhHNEFHVlJZbEp3WWc5Wkt2Sm9CNlh4bU5Mal9pOFdtdlVHX2p1OERUc0MtaXpJejZYandDZ3V6ZUVjelc1bXQyYW5aV3NnSExoZEtKSmE2aA?oc=5",
-   "fecha": "2026-12-09T14:45:00-03:00",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS3BDaHdmVnBTZ1BpT3I1R2cwbXpSZlRjdFIxTzRLMzVHY0gwa3lwdmlGQmVzODMya3hXZ21ndVdGbF9nQVVFZVhzclJ2T0cxRzJXa0NWYUV4TElhQjRvc1AwQS1oSS02LVhOWW5lUUlReUV3UlFJcW1zeXhEZ0ZJMTk2Y3VkSldGdlAzRkYzQllQQW4ycEpJdDUxT2JTSDYzM21jakR6X3FScThReXFBdllYSFB5eEo3RFg1ZFEtUDhfVnh1ZjlmeEE2ck9SM3hWQ2fSAdcBQVVfeXFMTmN3ZklLa250djNXdXVJZHN0dFFUM2E0N1VDM0d6enZqSndMdWN0ODBGcmVIU3NpYlJVX3M0NWJYTEtsMkRmRlg1MWZyV0NyV0k0ZW5NYzhmeU1BcnRuXzRuMmJGaTBVanNhYTR1bzlrNThxaWxIYW5KUkZYeng4ZmVIZUlGbGR3R0x0LVdKOG15eS1nQ25fOS15NHoyUFZhWU1Ld2xEb2ljblBob1p3OTZ4NUd2NGpsT05wVXR5SW42R1NWZzFTUTRmNVVOc3B2X2hpMHNEV0E?oc=5",
+   "fecha": "2026-12-09T16:51:34-03:00",
    "fuentes": [
-    "Urgente24"
-   ],
-   "otros_titulos": [],
-   "id": "f788883f9f",
-   "tema": "kirchnerismo",
-   "calor": 0.853,
-   "puntaje": 0.5761
-  },
-  {
-   "titulo": "Monteoliva ECHÓ a Walter Klix por un mensaje RACISTA contra votantes de Cristina Kirchner",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0lwd3laT0NhNlhxWkZOWVBZOTd3NlJVczJPb3k0MjhoenRoMU5jRXlCdTRKWnMzTTIzc0JCUWtaU3dLT3dOQWM3dE5MdjNKeUFfTTZ4T09zN0piNHJSUktlajdOUDBTRjdJR2F2bElpbmhiUGhlU3VwcVRHcWc2QTgtaS1nNERFNXBsUzJXTTlnYTVINDBLU3gzV2ZIcjBVaXEzaHliMkpINGUxcXFHSGtlUHVWWHVuRnpsazczRG3SAdQBQVVfeXFMTjQzMFNUc1JiX1RoR1A0a1lRcjQ0a2FtNDRvYkpESkpHMDZKNHdFWWt4aG12dy01MmhoMUVzWDZsYlNjTFdtaUdKZHRiYjAyQ3dYVU9qRm52NUsyVUQwTDRLdEpVZmFsR1ZDQ3pRM2J0dndNelFLS1M2b0tjR0ZuZXNIUmhsRnlaeFY5QkFVa3Uyc0szOFBQOURRelhtZUhDMU9JZ0NiNjBCakhNcWJObDgwclkzTG5fTHRva0oxbWVUWnMzQkJRU2hfaC1WaWZreElqeGc?oc=5",
-   "fecha": "2026-12-09T14:23:01-03:00",
-   "fuentes": [
-    "El Destape",
-    "BorderPeriodismo",
-    "Diario Río Negro"
+    "Ambito",
+    "Diario El Cordillerano",
+    "FM Alpina",
+    "Economis"
    ],
    "otros_titulos": [
-    "Monteoliva echó a un hombre de Bullrich por un mensaje racista contra los votantes de Cristina y Alberto",
-    "Ministerio de Seguridad: desplazaron a Walter Klix tras publicar un mensaje racista en X"
+    "¿Más ajuste para el próximo año? Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional",
+    "¿Más ajuste para el próximo año? Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional",
+    "Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional"
    ],
-   "id": "5bba1f2f6d",
+   "id": "bebf9b0ebf",
+   "tema": "economia",
+   "calor": 0.0,
+   "puntaje": 0.5655
+  },
+  {
+   "titulo": "Los bonos se disparan por el \"efecto recompra\", con un riesgo país oscilante",
+   "resumen": "",
+   "fuente": "BAE Negocios",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODFBdjhfU19UX3l5NTJ3RlpmUk5fLUs4aWtvOWRuMDRfVFpfUWJHNHQwMnkyU3U5Y0txSzFPNmw5aEd2RWFJdTZGWEc2LU5SWFdPWWhEQnRQdTR3czhfc0ZTOGdpV3NKZHJzTEJfWkZzWUFsb0cxTUd1aEwyZC1TTXphMFZCT0Rzd190RlFKUS1LTjdmb0hmQTBTUG1zOFZ4SmY0SFlpMlRyYzdpSmtRc9IBqgFBVV95cUxOVzdZUHotdHRQN09RMlZaVms5YksxWWNnMzY5bm9UbWNsN2tkUWVCTWRxTUNpdkpqSGpVMERxUWhxMUJ5Y0paNW9BMHRVUGJEY2dKcks5QzVoMEM0YU1UVTJrbFpzdmlSWU1BdkdzVTVMWkxUYzRmX0YtUVNzai00SF9jMGhNbHBrYlRLWS1tYU9icWlJWFp6MUN5U3k4QXR3V1JSdFZ6OTJRdw?oc=5",
+   "fecha": "2026-12-09T13:45:00-03:00",
+   "fuentes": [
+    "BAE Negocios",
+    "TradingView"
+   ],
+   "otros_titulos": [
+    "Riesgo país de Argentina cae por eventual recompra de deuda, bonos se disparan"
+   ],
+   "id": "5c0ba966e2",
+   "tema": "economia",
+   "calor": 0.533,
+   "puntaje": 0.5619
+  },
+  {
+   "titulo": "Gestión Kicillof: Otros 15 delincuentes tomaron un pabellón y realizan un segundo motín en PBA en menos de 24 horas",
+   "resumen": "La nueva revuelta se produjo este miércoles en el instituto de menores de Lomas de Zamora, un día después de otra toma que terminó tras varias horas de negociación.",
+   "fuente": "La Derecha Diario",
+   "link": "https://derechadiario.com.ar/politica/gestion-kicillof-15-delincuentes-tomaron-pabellon-realizan-segundo-motin-en-pba-en-menos-24-horas",
+   "fecha": "2026-12-09T14:44:25-03:00",
+   "fuentes": [
+    "La Derecha Diario",
+    "Corrientes Hoy"
+   ],
+   "otros_titulos": [
+    "Gestión Kicillof: Otros 15 delincuentes tomaron un pabellón y realizan un segundo motín en PBA en menos de 24 horas"
+   ],
+   "id": "9fb1f6b91c",
    "tema": "kirchnerismo",
-   "calor": 0.267,
-   "puntaje": 0.5737
+   "calor": 0.787,
+   "puntaje": 0.5612
+  },
+  {
+   "titulo": "La Iglesia espera la respuesta de la UCA a Milei por la polémica sobre la pobreza",
+   "resumen": "El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/la-iglesia-prepara-una-respuesta-a-la-ofensiva-de-milei-contra-el-indice-de-pobreza-de-la-uca-nid08122026/",
+   "fecha": "2026-12-09T10:55:22-03:00",
+   "fuentes": [
+    "La Nación",
+    "Diario Río Negro",
+    "Análisis Digital"
+   ],
+   "otros_titulos": [
+    "La Iglesia prepara una respuesta a Milei por las agresiones del presidente contra la UCA",
+    "La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA"
+   ],
+   "id": "dcc90a7410",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.557
+  },
+  {
+   "titulo": "Kicillof furioso contra Milei: \"Que el salario no alcance no es una casualidad ni un error\"",
+   "resumen": "",
+   "fuente": "Infocielo",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdEVMOTI5YlNkdmhLN0tNcGNqTWs0RWZVYU5RcnhGMG40eURaVHAtLVFMdURMc2hVM20ydU5Ya1laMFBEMjh6bE8taTJpRnJuaGlyVk1fdVpBcnJkTHdUM3pNU1lwbmpwdUtWNDU4WWJnc19rZTZsQ1FkWE9rQzV0QW12cHAxUkYzUEQ3cHBxcnFnOWttWnVNWWpxSHZQaEdDTVlZU0NrUTUzT24zSU1CbEQ3R3FiTUtQZ2lTOWxobUFyb2tqbmkweHFuNWRWajA?oc=5",
+   "fecha": "2026-12-09T15:23:42-03:00",
+   "fuentes": [
+    "Infocielo",
+    "Codigo Baires"
+   ],
+   "otros_titulos": [
+    "Kicillof: \"Que el salario no alcance es la base del modelo económico de Milei\""
+   ],
+   "id": "b8d78805e2",
+   "tema": "kirchnerismo",
+   "calor": 0.72,
+   "puntaje": 0.5569
   },
   {
    "titulo": "El editorial de Ari Lijalad: \"Aumento de salarios: Kicillof vs Milei\"",
@@ -1169,40 +1211,43 @@
    "id": "f5d829b97e",
    "tema": "economia",
    "calor": 1.0,
-   "puntaje": 0.5633
+   "puntaje": 0.5551
   },
   {
-   "titulo": "Berni disparó contra Kicillof por el desdoblamiento electoral: \"El peronismo no es una confederación vecinal\"",
+   "titulo": "Quién es Walter Klix, echado por Monteoliva: su polémica sobre el atentado a Cristina",
    "resumen": "",
-   "fuente": "NOVA Bonaerense",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MNXZYOHRaVi1qTzZaZ3hqbDVVTjFGeXBGYXFiR2R1ZGxwV3Y5THdQRXBTamtMQ1JYNW8tUElrb19LOUIyc2tRbHpBb2RhbGpldkQ3SXlkaG1YVEpOMmwteW1RNlNWTkxwMUp5RkV4WlJzdHgyU1JVYmRmalU4cEU?oc=5",
-   "fecha": "2026-12-09T13:21:11-03:00",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0lwd3laT0NhNlhxWkZOWVBZOTd3NlJVczJPb3k0MjhoenRoMU5jRXlCdTRKWnMzTTIzc0JCUWtaU3dLT3dOQWM3dE5MdjNKeUFfTTZ4T09zN0piNHJSUktlajdOUDBTRjdJR2F2bElpbmhiUGhlU3VwcVRHcWc2QTgtaS1nNERFNXBsUzJXTTlnYTVINDBLU3gzV2ZIcjBVaXEzaHliMkpINGUxcXFHSGtlUHVWWHVuRnpsazczRG3SAdQBQVVfeXFMTjQzMFNUc1JiX1RoR1A0a1lRcjQ0a2FtNDRvYkpESkpHMDZKNHdFWWt4aG12dy01MmhoMUVzWDZsYlNjTFdtaUdKZHRiYjAyQ3dYVU9qRm52NUsyVUQwTDRLdEpVZmFsR1ZDQ3pRM2J0dndNelFLS1M2b0tjR0ZuZXNIUmhsRnlaeFY5QkFVa3Uyc0szOFBQOURRelhtZUhDMU9JZ0NiNjBCakhNcWJObDgwclkzTG5fTHRva0oxbWVUWnMzQkJRU2hfaC1WaWZreElqeGc?oc=5",
+   "fecha": "2026-12-09T16:00:00-03:00",
    "fuentes": [
-    "NOVA Bonaerense"
-   ],
-   "otros_titulos": [],
-   "id": "21c7c1d8f3",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.5566
-  },
-  {
-   "titulo": "Suben las acciones locales y el riesgo país gira hacia la baja mientras el mercado espera a la Fed",
-   "resumen": "",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1VjSi1HNGNybnAySzRZUUxuOU9VY3d0eXdGSlVPU3Iyczl0cFhLMlpweS03dHRqbjRmUUN4YlJ0cUhDYU8wa0JWdmFFQWJ4YmZiekVFSGxDM0JseDc0QkpDN054TmR0ZHdLNHRmQklHYkhtNkFLeVhXRHNFWVdoZ2JkYS00dXpxbWg0WUpldXA2VUtfQzZwdHo2dko5bXdtM2Z4THBEY3ZXVjltYmM4aG05Slp4S3ptSl9aR3VYd0dIaFg3RjJmR3RSb3FUd21KVkNpbHBn0gHwAUFVX3lxTFBEcXBMZnU0dUJGQ2ZUc3lwU1NRcWFuWDc4VHIzSFljemxuRllTMFEzb1h1VmNnQ3Y2Q3UzZUtTdGRSRUFaR3lFN2lIa2hnN0lzTUdpSm9tM1FabUE0bVEyeC1jY19rNlhXTUlneUFhak5MOHQxRThGRXREVlVrTnRFRDBHbm90dUx6dUJjN2t4cHQwVFVmOTk5WXl3Rm1ick1ILVlpNWd4YzlqZ2xaV012LUxtRUhzNVRBeGREZkI3bzRrX1JUdE5DcTl6LVkxMmVBTGlielVsT002b2dZdFlWVmxydV9vTF8zMmg4Q2NZbQ?oc=5",
-   "fecha": "2026-12-09T13:55:16-03:00",
-   "fuentes": [
-    "Infobae",
-    "Diario Mendoza"
+    "El Destape",
+    "NewsDigitales"
    ],
    "otros_titulos": [
-    "El riesgo país profundiza la baja y busca perforar los 890 puntos: qué espera el mercado"
+    "Monteoliva ECHÓ a Walter Klix por un mensaje RACISTA contra votantes de Cristina Kirchner"
    ],
-   "id": "c15c611dcd",
-   "tema": "economia",
-   "calor": 0.453,
-   "puntaje": 0.5565
+   "id": "16d572405a",
+   "tema": "kirchnerismo",
+   "calor": 0.4,
+   "puntaje": 0.5548
+  },
+  {
+   "titulo": "Rafael Correa en la ONU: el kirchnerismo celebra y renueva la esperanza",
+   "resumen": "",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUVNBbTEwZkIxR0xZTklUdXpCYkxxMF9YUGk2ODl2TVcxaHdfWmJPZmZEaFZmRnJLRlY4TDl6M3kyNGpzRGlMVHVuT2xtWUpLMzhLS01ucUFhZFVYX2tOZ3lfTWVkRXpuejdPcElCMXB2Um1GRXd6ck1MWk9tYjZWNi1lMm9hTDBZYjlkN1hiUnJQRzNFM1hDWjVrcXdMZnRkUF9lUUxMU3FVTkN0UUJQRGRGNkpKcl84alZReEMzck1yWi1EVTdlMkxJY0lIWEpYNXVQR21IaGQ2SFk?oc=5",
+   "fecha": "2026-12-09T16:00:00-03:00",
+   "fuentes": [
+    "El Destape",
+    "NewsDigitales"
+   ],
+   "otros_titulos": [
+    "¿Una esperanza para Cristina? La ONU ordenó RESTITUIR los DERECHOS POLÍTCOS de Rafael Correa"
+   ],
+   "id": "15e35fa5c9",
+   "tema": "kirchnerismo",
+   "calor": 0.4,
+   "puntaje": 0.5548
   },
   {
    "titulo": "Ravier apuntó contra García Cuerva: \"Ha tenido declaraciones negativas para con este gobierno, injustas\"",
@@ -1217,7 +1262,7 @@
    "id": "283743b8e0",
    "tema": "politica",
    "calor": 1.0,
-   "puntaje": 0.5555
+   "puntaje": 0.5473
   },
   {
    "titulo": "Milei desembarcará en Pilar con su gabinete para celebrar sus tres años de gestión",
@@ -1239,54 +1284,212 @@
    "id": "6c1b3a42a9",
    "tema": "economia",
    "calor": 0.402,
-   "puntaje": 0.555
+   "puntaje": 0.5468
   },
   {
-   "titulo": "Abedat confirmó su participación en el Congreso bonaerense de La Libertad Avanza, con la mira puesta en 2027",
-   "resumen": "La cita será el jueves a las 16, con Karina Milei, Martín Menem y Sebastián Pareja. Presentarán propuestas para reformar el Estado bonaerense.",
+   "titulo": "Bajó el riesgo país tras los dichos de Milei, pero el mercado advierte que no alcanza con comprar bonos",
+   "resumen": "",
+   "fuente": "Forbes Argentina",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZGNDRFdFU0NKRkYycFlhejAwdWd5aGdFREtaaUhIM09EeFp3OWlFN1ZfTEhNOTMzSXpHYzdNdDBidVBORUJsTmNUOGRORHBhWEdkdmNFYXoxWW1saldENjhyNDU2SVFoNW5QUzkzZWFjWEhBY3Z4RkFKQXlHMnNBUzhsb1FJdDZ3anhVVmhKM0IwLVlHc2taVlpOVWY5ME51a25MT01TcU4zZlRkYlZkVGtOTFNfRklEQ24yRDZTQWliZ9IBxwFBVV95cUxQTjF5b0tVci1oVUFJM3hwcjJia0NORHFnYktMdDMyQ3lVYm9nb1VXcUxINUVlLTVKUXVqNWg2dFdtdi1TZm1VOUJ0cS1hak1ud0UwOUc1MnAxVGJHWTRuaWk0MEl5QjQ1S0txVXZfdjk1ZDZ2R3Eya1pnMVloNWoxeUM5WngwYS1BZXZBZFRVWjMzNmpJN1ZhYUg5QXJJaGFXXzRQYU9acTBHV21FV2NDMjM3eFNnblcxQ0w1WS11NGJBdWpvX3ZR?oc=5",
+   "fecha": "2026-12-09T16:33:00-03:00",
+   "fuentes": [
+    "Forbes Argentina",
+    "Enterate Noticias",
+    "El Comodorense"
+   ],
+   "otros_titulos": [
+    "Milei sobre una recompra de deuda: “Desaparecería el riesgo país”",
+    "El riesgo país bajó y se ubicó por debajo de los 900 puntos tras los dichos de Milei sobre una posible recompra de deuda"
+   ],
+   "id": "deb08a9a71",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.5437
+  },
+  {
+   "titulo": "Imagen de los gobernadores: qué lugar ocupan Kicillof, Jaldo y Figueroa",
+   "resumen": "",
+   "fuente": "NewsDigitales",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZW4zb2pFczQzMEdyZ0d5V3lTcGVYWk14ejJrOXdHZzB5NFBMQmkxSTRlUGJHT1FhX1NqZEotWFRfZ28tVTJpV0xST09fbjloMzFqYk50bnhKSEd3Qno4eXlUUm9Qa2lkYlVwM3ZrV2FJTGMxS09HU29QckZtTWloMkRTM21fRU5aTXBlUWx0eFY3b1o1elVMZWZFc2d2eGMwNmNlLUpuM1ZRR0JUREhrQ0doZnFrN1U?oc=5",
+   "fecha": "2026-12-09T14:30:00-03:00",
+   "fuentes": [
+    "NewsDigitales",
+    "Contexto Tucumán"
+   ],
+   "otros_titulos": [
+    "Jaldo volvió a liderar el ranking nacional de imagen positiva de los gobernadores: Kicillof quedó último"
+   ],
+   "id": "06ff42d527",
+   "tema": "kirchnerismo",
+   "calor": 0.693,
+   "puntaje": 0.539
+  },
+  {
+   "titulo": "El equipo económico minimiza el impacto del riesgo país y dice que la economía \"nunca llegó tan bien a un año electoral\"",
+   "resumen": "",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc0s1V3JRd2psdHZzTExqUHZtTmdFWm41VXBud080aVIxd2NnQ3d3NW9HbnhHV1NUZm9hclZNb09yM2NnZ3hkbVZSN0doZllaRlZMTTZ2ZTRMM01ZZUltUVR1UW9zVEk5b1hkUmp6ZFNlXy1xczkwOTZOTFItNVg5b0ZoMkxMZ0t1VDNOcXRzdDAxekJHeFd0OG9pcktkTUQ0WnhPSFFGWGR6cmcyMmh0VkNrSHRBVjJ3S25rdTdxcmp5SENGaGRkM2FyeE13enM?oc=5",
+   "fecha": "2026-12-09T15:51:18-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "laGacetaOnline"
+   ],
+   "otros_titulos": [
+    "Análisis del riesgo país y su impacto en la economía argentina"
+   ],
+   "id": "e2ca5b8c0c",
+   "tema": "economia",
+   "calor": 0.533,
+   "puntaje": 0.538
+  },
+  {
+   "titulo": "El CIN rechazó la oferta oficial de $9,3 billones y exigió cumplir con la ley",
+   "resumen": "",
+   "fuente": "Agencia Noticias Argentinas",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOE5oNElNaW9vMms5bjJfYjA4bTVEeWdhNnBUa0NicGZKa29kbGhvTUpUN243eW5JUGVKdUxiTHpJbGNvaC1qV1pqNklKaUtHVzVFd1N6ZTVMM1lwdnNFejAwUEpHVk9lMnRJTVM2REtzU0I1SlhJZlZXWHVuaV9qNHNDYWg3M1pfN3JNTjI2WWtsTk0yNktnLWt4TjBYTGs0MVpDWXRrTnYyeE9UZkV5TkEwelRvV2otSHdkT1M4SW9VNVhxeEZDekNhYW5CRjZMTVBDNFV5YThqbzZoQ1FhRGc3MnJkZGZia2xlQzN30gH8AUFVX3lxTFB0al8xaUdXYVVlQXQwLTBVV2prQmx3UFcyS1l0Q0dOOUZ3d2hxOEJKbzVYSWgzdDQ3ZzQ4Q2NXd1NtT3V0Y0ljc0hMRDR1Ym9FX0JsUkhJcnViZnlfVHF1OURaNGJuU09NVWFMMlZVZGVtWHZIOXItcGZjYXZqSHYyTlhtS1BPbnlvM01fSW5ObW9BcU5aTWFFdFBjdk5kUDYweF92MTZyN0lzZXU1SURRS0pXOHUyN3hGakswUTBnYTkwazNSdUlaYlltVHhnU005N0NiQVNTLVpkUHZMaS1HemNqMTR2UEpLMGp1TUxlZW9DSVgzeTRCamZuUg?oc=5",
+   "fecha": "2026-12-09T16:40:00-03:00",
+   "fuentes": [
+    "Agencia Noticias Argentinas",
+    "El Destape",
+    "El Esquiu",
+    "InfoRegión"
+   ],
+   "otros_titulos": [
+    "Presupuesto universitario: el CIN rechazó negociar por fuera de la ley y exigió $11 billones para 2027",
+    "Presupuesto universitario 2027: el CIN rechazó la oferta del Gobierno y reclamó $11 billones",
+    "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para el presupuesto universitario 2027"
+   ],
+   "id": "14f5e8f1eb",
+   "tema": "estado",
+   "calor": 0.135,
+   "puntaje": 0.5364
+  },
+  {
+   "titulo": "¿Cristina Kirchner candidata en 2027? El caso Correa que reabre el debate",
+   "resumen": "",
+   "fuente": "NotiPress",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlNhT2hvazlxU0g3Q2hTWXVaVkU4dkR6MVNmZ3JTM2FnWmUxbGNpMFhiZDRsUk1ZZjFhWnMxWWZVVnZuTkplcW4yLWdPYjB6OHZQYm9MQXdWbzAxTmduQzlNMjVENk9yYWZWdUhLclZHVnhCQVYzRWhoYzIwZkh4dzlqS3VfdzJzVUxXeDNkUHk1RDRuSEcwdzZidTlpMVJE0gGmAUFVX3lxTFA2cDVwX0hnS09QeWZDUW9aUExfenlkdlZYVUlHMjMzNDhIS3ZDZ3VlMlQ3ZXN6SUVOS1Y3c1NUS1BET1lKLTZZbUZWdDEtcmhRV0ZOTW5KTmNHYUdWaG1KbFZIdW91UXlRWlV5NXpDRjdlYmlxSG5CN2V2OUhoTTd5T0tWVkU3ZnZWdmVhVW01bzV0VUc3RW5EbDlvbHRwWFE0dnN0SWc?oc=5",
+   "fecha": "2026-12-09T12:20:00-03:00",
+   "fuentes": [
+    "NotiPress",
+    "El Observador Argentina"
+   ],
+   "otros_titulos": [
+    "El caso Correa: el antecedente que ilusiona a Cristina Kirchner con participar de las elecciones 2027"
+   ],
+   "id": "de595b5e13",
+   "tema": "kirchnerismo",
+   "calor": 0.535,
+   "puntaje": 0.5304
+  },
+  {
+   "titulo": "Financiamiento universitario: el CIN consideró “insuficiente” la propuesta del Gobierno",
+   "resumen": "“La propuesta para las universidades alcanza los $9,3 billones, un 26% más que los $7,4 billones contemplados inicialmente”, había anunciado la jefa de bloque de La Libertad Avanza, Patricia Bullrich. Esa discusión traba la media sanción del Presupuesto y el artículo se encamina a ser vetado por Javier Milei.",
    "fuente": "Ambito",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1RoRDcwZERRWmxYT1BfU1FmNXVIeHRtcDFfSFkyaVJ2dzd1ay1mdjdIdlVmYnkzdWtPRW11U0JCLW01U000S0pzTndvTDFPcTdWa05ZeHBvSHR4TjViTklhOUM3U3ZzNzRBVWY2SDhvSTNFOXRYTjNYY2RvNlNnc2VQdHM5WlI2Q2xFbnFiQWllYVA1c0RCNVV2M2JNSmRST21GWnZhZ0Y0MU5EMTFNZnlFejY4TDjSAbwBQVVfeXFMT0hBVk5RMEs1djctSVBLOThWUGt1cGx6aC1WdzN3UmdOVXRHWEd5WXp0TDFiRDJhZFpZNkgzOHNEdXgxRWZ2MnRHMnh4X0RnVTN2LVpzbVFGZGZNUmhnU0FMcGtJWFoydm9UUU8xRHRiMFRzd2ZtMl85RDF0UDNyXzM2VVlDTjhsSmtBLUpfTjI3ZXM3blMtZ01aX3FvZjAxS1AtY0hQellFZEtLMWRnWE5Ua1VBSFk5eDRFc2E?oc=5",
-   "fecha": "2026-12-09T15:52:06-03:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakQyT3BZQlJzSHJzQTZYVkNfanJPenBsV0czb3VWQldWX0JfOXVtdmI5YWpSNnBZMEc3ZGg1eDMxZGFCVEpxdnRqNHRMa3V1cmhMZ2o3amFuR0FRb2REaGlrZnBPMWZlM3MxUEhmVFdXOHMwVDdxUkJyZFFDSkRUaUl6bEJLRndoY2xBQ0NmVV9VQkdwYlBYVDRqajdNUEpna1BoR0U5cDdxcFFDcEVLdUh1blE3a1dtU3E1aEk2SEZhWkxCR3ZaTjZ1OUpDUkdoYzRSRdIB2gFBVV95cUxPVlMxSnZjVHFLMWctcVExRC04R2o0S2ptMVp4bHVOTnhOajhNYlpaQm5hdzY0c3N6YWl1SDI2N2c1bWFIYXdTS0ZBRjdOcnRaUDdjM2JKZ25IZTJjNEdNSFdkQVpUS3A0WkF4ZVF3ZjgzWlo3Z3RNSmpoWnNxZG1fVVd2TERoN25nYndndEhmTzZvbEFnTE5qMnh4aTNSUWd6bUtiUkJXVG0wbGRZYlZvTTVPMTV5QTZlUXkwaDUwMFluQzhOQnV5aG9ERVpaZmMxYkItWmpEOHotUQ?oc=5",
+   "fecha": "2026-12-09T14:38:00-03:00",
    "fuentes": [
     "Ambito",
     "Ámbito",
-    "La Nueva Verdad de Rauch",
-    "Diputados Bonaerenses",
-    "Radio del Plata",
-    "Diario El Cordillerano"
+    "Cba24n",
+    "Diario Río Negro"
    ],
    "otros_titulos": [
-    "La Libertad Avanza lleva a cabo el 2° Congreso partidario",
-    "Milei encabezará el congreso bonaerense de La Libertad Avanza en Pilar, con la mira en 2027",
-    "Milei encabezará un congreso de La Libertad Avanza en Pilar",
-    "La Libertad Avanza confirmó la participación de Javier Milei en su congreso en Pilar"
+    "Presupuesto universitario 2027: el CIN definirá este jueves si acepta o no la nueva propuesta del Gobierno de Milei",
+    "Financiamiento universitario: el Gobierno hizo su propuesta y la decisión final está en manos del CIN",
+    "Financiamiento universitario: el CIN calificó de \"insuficiente\" la propuesta del Gobierno y la rechazó"
    ],
-   "id": "cddc837674",
+   "id": "d2bbb69b6e",
    "tema": "politica",
-   "calor": 0.0,
-   "puntaje": 0.5544
+   "calor": 0.27,
+   "puntaje": 0.523
   },
   {
-   "titulo": "Milei volverá a intentar una foto con Trump en la Cumbre del G20",
-   "resumen": "El FMI confirmó a El Cronista que Georgieva no asistirá a la cumbre de Miami, mientras que el Banco Mundial aún no recibió una invitación",
-   "fuente": "El Cronista",
-   "link": "https://www.cronista.com/economia-politica/trump-rompe-una-tradicion-del-g20-y-deja-a-milei-sin-dos-interlocutores-clave-detalles-de-una-cumbre-con-nuevas-reglas/",
-   "fecha": "2026-12-09T14:58:52-03:00",
+   "titulo": "Adrián Ravier anunció que el Gobierno licitará la terminal de ómnibus de Retiro",
+   "resumen": "",
+   "fuente": "Radio Nacional Rock",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJmX3U1Um9JVmVlODI1WWlwT2VycXViUS1QTERwZ3loQXoxRlREUVAzVnI1dkdWSXU3d0dXRV9aNUYwWUk4QnJZUEVxRmFub1h0V0lFaWRYZFgtVnYwY1JOMHpEaXV5cXBaT1JnM0N6UGgwMjBzeDVHUU9PeEw3OFVqaWlIUjNMeS1JMzM4a2tLYTJGTW4xOUUzN0JfRVpLeXpzZ1lCdHdTS1AtbUJHQzdVbw?oc=5",
+   "fecha": "2026-12-09T17:21:52-03:00",
    "fuentes": [
-    "El Cronista",
-    "Política Argentina",
-    "C5N",
-    "Canal26"
+    "Radio Nacional Rock",
+    "Perspectiva Sur",
+    "Mendoza Today"
    ],
    "otros_titulos": [
-    "El Gobierno volverá a intentar una foto entre Javier Milei y Donald Trump en la Cumbre del G20",
-    "Milei y Trump podrían volver a encontrarse en Miami: las gestiones del Gobierno de cara a la Cumbre del G20",
-    "Trump rompe una tradición del G20 y deja a Milei sin dos interlocutores clave: detalles de una cumbre con nuevas reglas"
+    "Ravier anunció que el Gobierno licitará la terminal de Retiro para renovarla con inversión privada",
+    "El Gobierno nacional confirmó que licitará la terminal de Retiro \"para transformarla con inversión 100% privad"
    ],
-   "id": "e729c7fbb8",
+   "id": "0747c41047",
    "tema": "politica",
-   "calor": 0.348,
-   "puntaje": 0.5516
+   "calor": 0.375,
+   "puntaje": 0.5222
+  },
+  {
+   "titulo": "Berni disparó contra Kicillof por el desdoblamiento electoral: \"El peronismo no es una confederación vecinal\"",
+   "resumen": "",
+   "fuente": "NOVA Bonaerense",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MNXZYOHRaVi1qTzZaZ3hqbDVVTjFGeXBGYXFiR2R1ZGxwV3Y5THdQRXBTamtMQ1JYNW8tUElrb19LOUIyc2tRbHpBb2RhbGpldkQ3SXlkaG1YVEpOMmwteW1RNlNWTkxwMUp5RkV4WlJzdHgyU1JVYmRmalU4cEU?oc=5",
+   "fecha": "2026-12-09T13:21:11-03:00",
+   "fuentes": [
+    "NOVA Bonaerense"
+   ],
+   "otros_titulos": [],
+   "id": "21c7c1d8f3",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.5216
+  },
+  {
+   "titulo": "Pese a las críticas de Milei a la UCA, el Gobierno evita confrontar con la Iglesia y posterga un nuevo IPC",
+   "resumen": "En Casa Rosada sostienen que la intención de Karina Milei de reunirse con las autoridades de la institución sigue en pie. Adrián Ravier apuntó contra García Cuerva, aunque evitó responsabilizarlo. Los argumentos para posponer los cambios en la metodología de medición",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/pese-a-las-criticas-de-milei-a-la-uca-el-gobierno-evita-confrontar-con-la-iglesia-y-posterga-un-nuevo-ipc/",
+   "fecha": "2026-12-09T16:55:55-03:00",
+   "fuentes": [
+    "Infobae"
+   ],
+   "otros_titulos": [],
+   "id": "ae841d859c",
+   "tema": "politica",
+   "calor": 0.99,
+   "puntaje": 0.5191
+  },
+  {
+   "titulo": "Los rectores analizan la oferta de presupuesto universitario que hizo el gobierno: 9,3 billones de pesos",
+   "resumen": "",
+   "fuente": "Los Andes",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT0Nua2xxbHdBazFFckhGUER4eGt4ZjY3cXBlci1QcU9DRHlkem5HWFFONjNubmF6QkxqMVdWOWxZYUxydmY2WnF3UmtKcjctM1FxZGRGeGJNcXpuRzJ5SkVzZl9xYjVyVGdRNV9BVEJRVGlEMVpsU3pvTWlkaVlweHdWa2tGaVNaZ2dGQXVaNWptOXVNODZUbTIzaG1nODdsN29lT09OUU43R20yZlpaMTBCQUV4YzE3VVQ5TllUVTN2VHhKajdraTVtVkczVVE?oc=5",
+   "fecha": "2026-12-09T14:11:30-03:00",
+   "fuentes": [
+    "Los Andes",
+    "Rosario3",
+    "Diputados Bonaerenses",
+    "Diario TAG"
+   ],
+   "otros_titulos": [
+    "Presupuesto 2027: el Gobierno elevó a $9,3 billones el financiamiento universitario",
+    "El Gobierno sube el presupuesto universitario a $9,3 billones y sigue la negociación",
+    "La oferta que el Gobierno hizo a las universidades para destrabar el Presupuesto 2027 en el Senado"
+   ],
+   "id": "3e6f4ca9e8",
+   "tema": "politica",
+   "calor": 0.27,
+   "puntaje": 0.5168
+  },
+  {
+   "titulo": "Un sector del Gobierno busca retomar el diálogo con la Iglesia tras los ataques de Milei a la UCA",
+   "resumen": "Se trabaja para coordinar una reunión entre Karina Milei y la cúpula del Episcopado y el Arzobispado de Buenos Aires en medio de las tensiones por el índice de pobreza",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/un-sector-del-gobierno-busca-retomar-el-dialogo-con-la-iglesia-tras-los-ataques-de-milei-a-la-uca-nid09122026/",
+   "fecha": "2026-12-09T15:08:05-03:00",
+   "fuentes": [
+    "La Nación"
+   ],
+   "otros_titulos": [],
+   "id": "de2dfa4cf0",
+   "tema": "politica",
+   "calor": 0.795,
+   "puntaje": 0.5083
   },
   {
    "titulo": "Nuevo ataque al derecho de huelga: Kicillof volvió a descontar los paros a la docencia",
@@ -1303,26 +1506,8 @@
    ],
    "id": "a8ad1a41df",
    "tema": "gremios",
-   "calor": 0.587,
-   "puntaje": 0.5427
-  },
-  {
-   "titulo": "ATE amenazó con un paro en 24 aeropuertos para arruinarle las vacaciones a miles de argentinos",
-   "resumen": "Rodolfo Aguiar comunicó la amenaza por redes sociales y le echó la culpa al Gobierno de Javier Milei por las posibles consecuencias para los pasajeros.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/politica/ate-amenazo-paro-en-24-aeropuertos-arruinarle-vacaciones-miles-argentinos",
-   "fecha": "2026-12-09T13:31:25-03:00",
-   "fuentes": [
-    "La Derecha Diario",
-    "Radio Mitre"
-   ],
-   "otros_titulos": [
-    "ATE anunció un paro de 15 días en 24 aeropuertos de Argentina"
-   ],
-   "id": "e90777dada",
-   "tema": "gremios",
-   "calor": 0.668,
-   "puntaje": 0.5406
+   "calor": 0.453,
+   "puntaje": 0.5077
   },
   {
    "titulo": "La Legislatura bonaerense comienza a debatir el Presupuesto 2027 y el pedido de deuda de Kicillof",
@@ -1339,8 +1524,235 @@
    ],
    "id": "4a76ba07e9",
    "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.5404
+   "calor": 0.453,
+   "puntaje": 0.5054
+  },
+  {
+   "titulo": "Guillermo Dietrich: \"Me afecta emocionalmente que la UCA esté detrás de lo dice Salvia\"",
+   "resumen": "El exministro cuestionó con dureza los informes del Observatorio de la Deuda Social y defendió la credibilidad del INDEC. Además, analizó el impacto del documental sobre la gestión de Mauricio Macri, advirtió sobre los riesgos de dividir el voto opositor frente al kirchnerismo. Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/modo-fontevecchia/guillermo-dietrich-me-afecta-emocionalmente-que-la-uca-este-detras-de-lo-dice-salvia-aNoGs9X7xgUd",
+   "fecha": "2026-12-09T16:37:09-03:00",
+   "fuentes": [
+    "Perfil"
+   ],
+   "otros_titulos": [],
+   "id": "f0ee5ba365",
+   "tema": "economia",
+   "calor": 0.615,
+   "puntaje": 0.5051
+  },
+  {
+   "titulo": "💥 MILEI vs. LULA: Mercosur, economía y geopolítica | Alfredo Zaiat con Nico Lantos",
+   "resumen": "",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFBfVG9ZYzB4eEdxUnB1azd4TjNyUWpWVmpHVng5YVNnVFdzaFl0Q0RfaGdRbnFHQUxVRWxMcTRRYjNPbHlIZGg4Q3o0VE1helpYcEIwMmpjS0c5eHdRU25haEhjQU4tOGI1bzVmOVZnb01iYlJqWWZYU0cwZUJORVpnZU5wWUJuQVRYR3EycVBsVWl0Q0dITVRGQ0pDVkxpb1pNTUdmc0J5dVplaGxEb2tDdl9tSmF5MDJ0aHl3VzZNYXV6bWxR?oc=5",
+   "fecha": "2026-12-09T15:42:25-03:00",
+   "fuentes": [
+    "El Destape"
+   ],
+   "otros_titulos": [],
+   "id": "1198f33e99",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.504
+  },
+  {
+   "titulo": "Suben las acciones locales y el riesgo país gira hacia la baja mientras el mercado espera a la Fed",
+   "resumen": "",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1VjSi1HNGNybnAySzRZUUxuOU9VY3d0eXdGSlVPU3Iyczl0cFhLMlpweS03dHRqbjRmUUN4YlJ0cUhDYU8wa0JWdmFFQWJ4YmZiekVFSGxDM0JseDc0QkpDN054TmR0ZHdLNHRmQklHYkhtNkFLeVhXRHNFWVdoZ2JkYS00dXpxbWg0WUpldXA2VUtfQzZwdHo2dko5bXdtM2Z4THBEY3ZXVjltYmM4aG05Slp4S3ptSl9aR3VYd0dIaFg3RjJmR3RSb3FUd21KVkNpbHBn0gHwAUFVX3lxTFBEcXBMZnU0dUJGQ2ZUc3lwU1NRcWFuWDc4VHIzSFljemxuRllTMFEzb1h1VmNnQ3Y2Q3UzZUtTdGRSRUFaR3lFN2lIa2hnN0lzTUdpSm9tM1FabUE0bVEyeC1jY19rNlhXTUlneUFhak5MOHQxRThGRXREVlVrTnRFRDBHbm90dUx6dUJjN2t4cHQwVFVmOTk5WXl3Rm1ick1ILVlpNWd4YzlqZ2xaV012LUxtRUhzNVRBeGREZkI3bzRrX1JUdE5DcTl6LVkxMmVBTGlielVsT002b2dZdFlWVmxydV9vTF8zMmg4Q2NZbQ?oc=5",
+   "fecha": "2026-12-09T13:55:16-03:00",
+   "fuentes": [
+    "Infobae",
+    "Diario Mendoza"
+   ],
+   "otros_titulos": [
+    "El riesgo país profundiza la baja y busca perforar los 890 puntos: qué espera el mercado"
+   ],
+   "id": "c15c611dcd",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.5002
+  },
+  {
+   "titulo": "Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma de un “proceso de reciclado” de fondos ilícitos",
+   "resumen": "Según la acusación, el circuito del dinero comenzaba en la obra pública, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los establecimientos",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/juicio-hotesur-los-sauces-para-el-fiscal-los-hoteles-de-los-kirchner-fueron-la-plataforma-de-un-nid09122026/",
+   "fecha": "2026-12-09T17:17:51-03:00",
+   "fuentes": [
+    "La Nación",
+    "Perfil",
+    "qpasó"
+   ],
+   "otros_titulos": [
+    "“Más fondos ilícitos que legítimos”, la acusación fiscal sobre el negocio hotelero de los Kirchner",
+    "Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma de un “proceso de reciclado” de fondos ilícitos"
+   ],
+   "id": "72e6f41dc6",
+   "tema": "kirchnerismo",
+   "calor": 0.0,
+   "puntaje": 0.4996
+  },
+  {
+   "titulo": "El riesgo país perforó los 900 en el feriado y volvió a 906: bancos en alza y dólar quieto",
+   "resumen": "",
+   "fuente": "Dolarhoy.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVZtN0dOU3NVWEt1NDNWRkwzeElLSXRrV0NscV9heFBsd21Ga1hCb0hpZXpsbElKM25Sa0ZfdVZwZEYtcENoMVJROTk2MWFyMjR6QUg2NVpSRHcwYkdLNVpWRVBzUnN2T093X0FpNnY3b1NjSWxLcEhnRWNaaDNZSGtmVTBHcmpKb3VSRjNMQ0ViU3YwZENYTV9QTFpNZUhMdnhMenNVNjdvZFJmVW9GY0FMY01vQ3ktamFVZVJydk5pX3VSaU8xaHpVUQ?oc=5",
+   "fecha": "2026-12-09T13:51:50-03:00",
+   "fuentes": [
+    "Dolarhoy.com",
+    "» Cholila Online"
+   ],
+   "otros_titulos": [
+    "Alivio financiero: tras el feriado, el dólar sigue quieto y cae el riesgo país"
+   ],
+   "id": "654ecb3148",
+   "tema": "economia",
+   "calor": 0.213,
+   "puntaje": 0.4994
+  },
+  {
+   "titulo": "Milei endureció sus críticas contra la UCA: “¿Están usando el sello de la UKA para hacer política?”",
+   "resumen": "",
+   "fuente": "La Plata 1",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWdRckZabUxycXFtVzI0cnRXbFZfRmVqYUEzWmY1ck5CZEJRa1gzLWtWdmxEUU1PU3Q5QjJRd3Y2cEMtdk9FZlRoQjVUUFpJcElZOUEyT1lmNkxBV0hNM1I3cHFrc1puaTc4SWdHQTh6cXNlYTNMUkVoSjNsZHkyZUg4OVhJek9Ma2N3TDY5VlZ2M2pIZ2dSQXNYQmE1RGc4S21xYjI0RVpVSU10T2dKQ1NQNGxBaEEwbzhtbk14YmhUTjRsbENEd3JzQVQxdDlLaldvbg?oc=5",
+   "fecha": "2026-12-09T16:51:00-03:00",
+   "fuentes": [
+    "La Plata 1"
+   ],
+   "otros_titulos": [],
+   "id": "2402002d24",
+   "tema": "politica",
+   "calor": 0.885,
+   "puntaje": 0.497
+  },
+  {
+   "titulo": "Consejo de la Magistratura: el Gobierno avanza con su cobertura",
+   "resumen": "El cordobés Juan Fernando Brügge, de Provincias Unidas, representará a la segunda minoría de la Cámara baja; como suplente estará María Florencia De Sensi, del PRO. Infobae accedió a la resolución que oficializó los nombramientos y a los argumentos jurídicos que las respaldan. Las diferencias con el caso Luis Juez y un antecedente de 1998",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/09/el-gobierno-confirmo-una-designacion-clave-en-el-consejo-de-la-magistratura-para-sellar-acuerdos-con-gobernadores-y-el-pro/",
+   "fecha": "2026-12-09T13:15:00-03:00",
+   "fuentes": [
+    "Infobae",
+    "Diputados Bonaerenses"
+   ],
+   "otros_titulos": [
+    "El Gobierno confirmó una designación clave en el Consejo de la Magistratura para sellar acuerdos con gobernadores y el PRO"
+   ],
+   "id": "3364d91f94",
+   "tema": "politica",
+   "calor": 0.563,
+   "puntaje": 0.4955
+  },
+  {
+   "titulo": "Piden explicaciones a Kicillof por el traslado de policías a la Costa",
+   "resumen": "",
+   "fuente": "Provincia Noticias",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dmcEpQOHBPWEtCejBLVV81dlVyMDE2dFJFV1pxSGZBbVhUZ2FVeUlJaERiR2FqMVp0NWkxVThvcHRtM0lHSkh2S3NYTXRzTjEyYnlTMjBnYVA4eWtMRVdYRHlFSzNCT2wtOWQ1ekx1NEVUUHlkUzRpUjctbzZkdFMzT1JhVklIS09nZHpMcjV4RnNwODdtVEZFLUZFM2RQbjBiQThOX0hGZTk2SU5FQmlJbk0?oc=5",
+   "fecha": "2026-12-09T14:36:36-03:00",
+   "fuentes": [
+    "Provincia Noticias",
+    "Cronos noticias"
+   ],
+   "otros_titulos": [
+    "Operativo Sol a Sol: le reclaman a Kicillof que dé explicaciones por el traslado de policías durante el verano"
+   ],
+   "id": "f43e6729fe",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.4926
+  },
+  {
+   "titulo": "\"UCA o KUKA\": el informe que criticó Milei también cuestiona al kirchnerismo",
+   "resumen": "",
+   "fuente": "Mendoza Post",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRXVnXzh2ekRwTm00NE1yWGNIVHUxd1lHQWlVTzFGQjNwMzhWYmJwOWNDLW1vUTA2ckdOZUhBYlB0cXZKUlZNdmFlX1cxNkFnMUh5YVo4aW55VUZoRWVOSUxhcENKU3lMZm9xbkc1WUhZNFRySnMwQW1JN1FBWjEyUkZhRFc5YlVqSmsyT1p2Y1pQVFlVN000b1dteGhOczhxV3A3WDVXX21WYXRZWGo1QdIBsAFBVV95cUxPRXVnXzh2ekRwTm00NE1yWGNIVHUxd1lHQWlVTzFGQjNwMzhWYmJwOWNDLW1vUTA2ckdOZUhBYlB0cXZKUlZNdmFlX1cxNkFnMUh5YVo4aW55VUZoRWVOSUxhcENKU3lMZm9xbkc1WUhZNFRySnMwQW1JN1FBWjEyUkZhRFc5YlVqSmsyT1p2Y1pQVFlVN000b1dteGhOczhxV3A3WDVXX21WYXRZWGo1QQ?oc=5",
+   "fecha": "2026-12-09T11:04:24-03:00",
+   "fuentes": [
+    "Mendoza Post"
+   ],
+   "otros_titulos": [],
+   "id": "7b21456804",
+   "tema": "kirchnerismo",
+   "calor": 1.0,
+   "puntaje": 0.4924
+  },
+  {
+   "titulo": "Bettina Bulgheroni: Quién es la empresaria con vínculos con Salta del círculo rojo de Karina Milei, que vuelve a la política y se proyecta hacia 2027",
+   "resumen": "El oficialismo lidera su batalla parlamentaria de fin de año, donde tiene una agenda cargada de proyectos que desea se transformen en ley y le otorguen tanto herramientas de gestión como mensajes externos de que “todo marcha de acuerdo al plan”. Leer más",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/opinion/reforma-politica-en-clave-2027-arslJ3X1MHt9",
+   "fecha": "2026-12-09T15:50:00-03:00",
+   "fuentes": [
+    "Perfil",
+    "Gente de Salta"
+   ],
+   "otros_titulos": [
+    "Reforma Política en clave 2027"
+   ],
+   "id": "7543fcbd9d",
+   "tema": "politica",
+   "calor": 0.348,
+   "puntaje": 0.4887
+  },
+  {
+   "titulo": "Alerta para Javier Milei: El peronismo achica la brecha y Kicillof gana protagonismo",
+   "resumen": "",
+   "fuente": "Urgente24",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeFoxS3BMWHNCUGZNMGlDOGlxNE9fSk5qZWExNTBoTmd5Z2lma1RNNGxnaHFubHA2Z2RIZ0swbm9xM0RQdV9lWUp6US14aklVZW9hN2dydUZfQ1ZCWUVjVHdFaVZZamh4TkxJcGZrcmJrd1lObUtkcENrNVpQSTgyeHU3QmJFLXpGV2ZYQXZYX2JpX0ZZcUVmcEZSQWZiR2tUMkNVdS16Q05aUEV4VnNFbEE2bE00dVg1RmxB0gHAAUFVX3lxTE5manVZYVd6S2NrSHpJWXRlNDJOSUFYamllbEdSZVZKbHZZcVVnRHcyTXZoWFV5TWp4aVVwbzFjYVhrQXotbWJFR1ZCcllPTmxKVENhd3oyQVdxdmpsZlRfTVEtQy1HZDFKSGpPR2hUSGhHNEFHVlJZbEp3WWc5Wkt2Sm9CNlh4bU5Mal9pOFdtdlVHX2p1OERUc0MtaXpJejZYandDZ3V6ZUVjelc1bXQyYW5aV3NnSExoZEtKSmE2aA?oc=5",
+   "fecha": "2026-12-09T14:45:00-03:00",
+   "fuentes": [
+    "Urgente24"
+   ],
+   "otros_titulos": [],
+   "id": "f788883f9f",
+   "tema": "kirchnerismo",
+   "calor": 0.453,
+   "puntaje": 0.4879
+  },
+  {
+   "titulo": "Abedat confirmó su participación en el Congreso bonaerense de La Libertad Avanza, con la mira puesta en 2027",
+   "resumen": "La cita será el jueves a las 16, con Karina Milei, Martín Menem y Sebastián Pareja. Presentarán propuestas para reformar el Estado bonaerense.",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1RoRDcwZERRWmxYT1BfU1FmNXVIeHRtcDFfSFkyaVJ2dzd1ay1mdjdIdlVmYnkzdWtPRW11U0JCLW01U000S0pzTndvTDFPcTdWa05ZeHBvSHR4TjViTklhOUM3U3ZzNzRBVWY2SDhvSTNFOXRYTjNYY2RvNlNnc2VQdHM5WlI2Q2xFbnFiQWllYVA1c0RCNVV2M2JNSmRST21GWnZhZ0Y0MU5EMTFNZnlFejY4TDjSAbwBQVVfeXFMT0hBVk5RMEs1djctSVBLOThWUGt1cGx6aC1WdzN3UmdOVXRHWEd5WXp0TDFiRDJhZFpZNkgzOHNEdXgxRWZ2MnRHMnh4X0RnVTN2LVpzbVFGZGZNUmhnU0FMcGtJWFoydm9UUU8xRHRiMFRzd2ZtMl85RDF0UDNyXzM2VVlDTjhsSmtBLUpfTjI3ZXM3blMtZ01aX3FvZjAxS1AtY0hQellFZEtLMWRnWE5Ua1VBSFk5eDRFc2E?oc=5",
+   "fecha": "2026-12-09T15:52:06-03:00",
+   "fuentes": [
+    "Ambito",
+    "Ámbito",
+    "La Nueva Verdad de Rauch",
+    "Radio del Plata"
+   ],
+   "otros_titulos": [
+    "Milei encabezará el congreso bonaerense de La Libertad Avanza en Pilar, con la mira en 2027",
+    "La Libertad Avanza confirmó la participación de Javier Milei en su congreso en Pilar",
+    "La Libertad Avanza confirmó la participación de Javier Milei en su congreso en Pilar"
+   ],
+   "id": "cddc837674",
+   "tema": "politica",
+   "calor": 0.0,
+   "puntaje": 0.4862
+  },
+  {
+   "titulo": "Milei volverá a intentar una foto con Trump en la Cumbre del G20",
+   "resumen": "El FMI confirmó a El Cronista que Georgieva no asistirá a la cumbre de Miami, mientras que el Banco Mundial aún no recibió una invitación",
+   "fuente": "El Cronista",
+   "link": "https://www.cronista.com/economia-politica/trump-rompe-una-tradicion-del-g20-y-deja-a-milei-sin-dos-interlocutores-clave-detalles-de-una-cumbre-con-nuevas-reglas/",
+   "fecha": "2026-12-09T14:58:52-03:00",
+   "fuentes": [
+    "El Cronista",
+    "Política Argentina",
+    "C5N"
+   ],
+   "otros_titulos": [
+    "El Gobierno volverá a intentar una foto entre Javier Milei y Donald Trump en la Cumbre del G20",
+    "Trump rompe una tradición del G20 y deja a Milei sin dos interlocutores clave: detalles de una cumbre con nuevas reglas"
+   ],
+   "id": "e729c7fbb8",
+   "tema": "politica",
+   "calor": 0.348,
+   "puntaje": 0.4834
   },
   {
    "titulo": "El riesgo país profundiza su caída y el dólar se mantiene estable tras el fin de semana largo",
@@ -1359,341 +1771,8 @@
    ],
    "id": "0931616f77",
    "tema": "economia",
-   "calor": 0.453,
-   "puntaje": 0.5391
-  },
-  {
-   "titulo": "Rafael Correa en la ONU: el kirchnerismo celebra y renueva la esperanza",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUVNBbTEwZkIxR0xZTklUdXpCYkxxMF9YUGk2ODl2TVcxaHdfWmJPZmZEaFZmRnJLRlY4TDl6M3kyNGpzRGlMVHVuT2xtWUpLMzhLS01ucUFhZFVYX2tOZ3lfTWVkRXpuejdPcElCMXB2Um1GRXd6ck1MWk9tYjZWNi1lMm9hTDBZYjlkN1hiUnJQRzNFM1hDWjVrcXdMZnRkUF9lUUxMU3FVTkN0UUJQRGRGNkpKcl84alZReEMzck1yWi1EVTdlMkxJY0lIWEpYNXVQR21IaGQ2SFk?oc=5",
-   "fecha": "2026-12-09T16:00:00-03:00",
-   "fuentes": [
-    "El Destape",
-    "NewsDigitales"
-   ],
-   "otros_titulos": [
-    "¿Una esperanza para Cristina? La ONU ordenó RESTITUIR los DERECHOS POLÍTCOS de Rafael Correa"
-   ],
-   "id": "15e35fa5c9",
-   "tema": "kirchnerismo",
-   "calor": 0.267,
-   "puntaje": 0.5364
-  },
-  {
-   "titulo": "Piden explicaciones a Kicillof por el traslado de policías a la Costa",
-   "resumen": "",
-   "fuente": "Provincia Noticias",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dmcEpQOHBPWEtCejBLVV81dlVyMDE2dFJFV1pxSGZBbVhUZ2FVeUlJaERiR2FqMVp0NWkxVThvcHRtM0lHSkh2S3NYTXRzTjEyYnlTMjBnYVA4eWtMRVdYRHlFSzNCT2wtOWQ1ekx1NEVUUHlkUzRpUjctbzZkdFMzT1JhVklIS09nZHpMcjV4RnNwODdtVEZFLUZFM2RQbjBiQThOX0hGZTk2SU5FQmlJbk0?oc=5",
-   "fecha": "2026-12-09T14:36:36-03:00",
-   "fuentes": [
-    "Provincia Noticias",
-    "Cronos noticias"
-   ],
-   "otros_titulos": [
-    "Operativo Sol a Sol: le reclaman a Kicillof que dé explicaciones por el traslado de policías durante el verano"
-   ],
-   "id": "f43e6729fe",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.5276
-  },
-  {
-   "titulo": "Vuelos de Cabotaje: el Gobierno fijó en dólares la tasa aeroportuaria",
-   "resumen": "La medida afecta a los principales aeropuertos del país a días del comienzo de la temporada de verano y se aplica a todos los vuelos nacionales.",
-   "fuente": "Página 12",
-   "link": "https://www.pagina12.com.ar/2026/12/09/vacaciones-mas-caras-milei-dolarizo-la-tasa-aeroportuaria-para-vuelos-de-cabotaje/",
-   "fecha": "2026-12-09T16:08:35-03:00",
-   "fuentes": [
-    "Página 12",
-    "Página|12",
-    "Data Diario"
-   ],
-   "otros_titulos": [
-    "Vacaciones más caras: Milei dolarizó la tasa aeroportuaria para vuelos de cabotaje",
-    "Vacaciones más caras: Milei dolarizó la tasa aeroportuaria para vuelos de cabotaje"
-   ],
-   "id": "1dd652f9f3",
-   "tema": "economia",
-   "calor": 0.375,
-   "puntaje": 0.5253
-  },
-  {
-   "titulo": "Un sector del Gobierno busca retomar el diálogo con la Iglesia tras los ataques de Milei a la UCA",
-   "resumen": "Se trabaja para coordinar una reunión entre Karina Milei y la cúpula del Episcopado y el Arzobispado de Buenos Aires en medio de las tensiones por el índice de pobreza",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/un-sector-del-gobierno-busca-retomar-el-dialogo-con-la-iglesia-tras-los-ataques-de-milei-a-la-uca-nid09122026/",
-   "fecha": "2026-12-09T15:08:05-03:00",
-   "fuentes": [
-    "La Nación"
-   ],
-   "otros_titulos": [],
-   "id": "de2dfa4cf0",
-   "tema": "politica",
-   "calor": 0.795,
-   "puntaje": 0.5165
-  },
-  {
-   "titulo": "Guillermo Dietrich: \"Me afecta emocionalmente que la UCA esté detrás de lo dice Salvia\"",
-   "resumen": "El exministro cuestionó con dureza los informes del Observatorio de la Deuda Social y defendió la credibilidad del INDEC. Además, analizó el impacto del documental sobre la gestión de Mauricio Macri, advirtió sobre los riesgos de dividir el voto opositor frente al kirchnerismo. Leer más",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/modo-fontevecchia/guillermo-dietrich-me-afecta-emocionalmente-que-la-uca-este-detras-de-lo-dice-salvia-aNoGs9X7xgUd",
-   "fecha": "2026-12-09T16:37:09-03:00",
-   "fuentes": [
-    "Perfil"
-   ],
-   "otros_titulos": [],
-   "id": "f0ee5ba365",
-   "tema": "economia",
-   "calor": 0.615,
-   "puntaje": 0.5133
-  },
-  {
-   "titulo": "El Gobierno ofreció $9,3 billones para las universidades y espera la respuesta del CIN",
-   "resumen": "",
-   "fuente": "BAE Negocios",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1dEZHpmdWw1OG5xMkRaU3ZmcHBxUERJaGFEaVZCRmd3X09OT3ZCU1RqbUNsa1FVQkRuMU9ZaXI5dk01M1lpRXhDd2haalRCb2E1eEhjaURpWk5OVER6M1g5VFc1bmJvQ3o3X2N1aHlQM2JTX2ZUQ1l1VG1zaF9yY3hicG5hUnlHS1Nud1RIdmRrUWZWQzN3dFdkRkh4UVBnVFFQUjIxWU5sU21UYUsyc05tR1FWSFlBdUQteXBJazI?oc=5",
-   "fecha": "2026-12-09T13:49:00-03:00",
-   "fuentes": [
-    "BAE Negocios",
-    "InfoVeloz.com",
-    "Que Pasa Salta"
-   ],
-   "otros_titulos": [
-    "El Gobierno le ofreció más de 9 billones de pesos a las universidades para evitar un futuro veto de Javier Milei",
-    "El Gobierno ofreció $9,3 billones a las universidades: qué falta definir para la UNSa"
-   ],
-   "id": "889d14684f",
-   "tema": "politica",
-   "calor": 0.27,
-   "puntaje": 0.5131
-  },
-  {
-   "titulo": "💥 MILEI vs. LULA: Mercosur, economía y geopolítica | Alfredo Zaiat con Nico Lantos",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFBfVG9ZYzB4eEdxUnB1azd4TjNyUWpWVmpHVng5YVNnVFdzaFl0Q0RfaGdRbnFHQUxVRWxMcTRRYjNPbHlIZGg4Q3o0VE1helpYcEIwMmpjS0c5eHdRU25haEhjQU4tOGI1bzVmOVZnb01iYlJqWWZYU0cwZUJORVpnZU5wWUJuQVRYR3EycVBsVWl0Q0dITVRGQ0pDVkxpb1pNTUdmc0J5dVplaGxEb2tDdl9tSmF5MDJ0aHl3VzZNYXV6bWxR?oc=5",
-   "fecha": "2026-12-09T15:42:25-03:00",
-   "fuentes": [
-    "El Destape"
-   ],
-   "otros_titulos": [],
-   "id": "1198f33e99",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.5122
-  },
-  {
-   "titulo": "¿Cristina Kirchner candidata en 2027? El caso Correa que reabre el debate",
-   "resumen": "",
-   "fuente": "NotiPress",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlNhT2hvazlxU0g3Q2hTWXVaVkU4dkR6MVNmZ3JTM2FnWmUxbGNpMFhiZDRsUk1ZZjFhWnMxWWZVVnZuTkplcW4yLWdPYjB6OHZQYm9MQXdWbzAxTmduQzlNMjVENk9yYWZWdUhLclZHVnhCQVYzRWhoYzIwZkh4dzlqS3VfdzJzVUxXeDNkUHk1RDRuSEcwdzZidTlpMVJE0gGmAUFVX3lxTFA2cDVwX0hnS09QeWZDUW9aUExfenlkdlZYVUlHMjMzNDhIS3ZDZ3VlMlQ3ZXN6SUVOS1Y3c1NUS1BET1lKLTZZbUZWdDEtcmhRV0ZOTW5KTmNHYUdWaG1KbFZIdW91UXlRWlV5NXpDRjdlYmlxSG5CN2V2OUhoTTd5T0tWVkU3ZnZWdmVhVW01bzV0VUc3RW5EbDlvbHRwWFE0dnN0SWc?oc=5",
-   "fecha": "2026-12-09T12:20:00-03:00",
-   "fuentes": [
-    "NotiPress",
-    "El Observador Argentina"
-   ],
-   "otros_titulos": [
-    "El caso Correa: el antecedente que ilusiona a Cristina Kirchner con participar de las elecciones 2027"
-   ],
-   "id": "de595b5e13",
-   "tema": "kirchnerismo",
-   "calor": 0.402,
-   "puntaje": 0.512
-  },
-  {
-   "titulo": "¿Más ajuste para el próximo año? Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional",
-   "resumen": "",
-   "fuente": "Ambito",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS3BDaHdmVnBTZ1BpT3I1R2cwbXpSZlRjdFIxTzRLMzVHY0gwa3lwdmlGQmVzODMya3hXZ21ndVdGbF9nQVVFZVhzclJ2T0cxRzJXa0NWYUV4TElhQjRvc1AwQS1oSS02LVhOWW5lUUlReUV3UlFJcW1zeXhEZ0ZJMTk2Y3VkSldGdlAzRkYzQllQQW4ycEpJdDUxT2JTSDYzM21jakR6X3FScThReXFBdllYSFB5eEo3RFg1ZFEtUDhfVnh1ZjlmeEE2ck9SM3hWQ2fSAdcBQVVfeXFMTmN3ZklLa250djNXdXVJZHN0dFFUM2E0N1VDM0d6enZqSndMdWN0ODBGcmVIU3NpYlJVX3M0NWJYTEtsMkRmRlg1MWZyV0NyV0k0ZW5NYzhmeU1BcnRuXzRuMmJGaTBVanNhYTR1bzlrNThxaWxIYW5KUkZYeng4ZmVIZUlGbGR3R0x0LVdKOG15eS1nQ25fOS15NHoyUFZhWU1Ld2xEb2ljblBob1p3OTZ4NUd2NGpsT05wVXR5SW42R1NWZzFTUTRmNVVOc3B2X2hpMHNEV0E?oc=5",
-   "fecha": "2026-12-09T16:17:37-03:00",
-   "fuentes": [
-    "Ambito",
-    "FM Alpina",
-    "Economis"
-   ],
-   "otros_titulos": [
-    "¿Más ajuste para el próximo año? Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional",
-    "Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional"
-   ],
-   "id": "ebfeb4e1b4",
-   "tema": "economia",
-   "calor": 0.0,
-   "puntaje": 0.5057
-  },
-  {
-   "titulo": "Consejo de la Magistratura: el Gobierno avanza con su cobertura",
-   "resumen": "El cordobés Juan Fernando Brügge, de Provincias Unidas, representará a la segunda minoría de la Cámara baja; como suplente estará María Florencia De Sensi, del PRO. Infobae accedió a la resolución que oficializó los nombramientos y a los argumentos jurídicos que las respaldan. Las diferencias con el caso Luis Juez y un antecedente de 1998",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/09/el-gobierno-confirmo-una-designacion-clave-en-el-consejo-de-la-magistratura-para-sellar-acuerdos-con-gobernadores-y-el-pro/",
-   "fecha": "2026-12-09T13:15:00-03:00",
-   "fuentes": [
-    "Infobae",
-    "Diputados Bonaerenses"
-   ],
-   "otros_titulos": [
-    "El Gobierno confirmó una designación clave en el Consejo de la Magistratura para sellar acuerdos con gobernadores y el PRO"
-   ],
-   "id": "3364d91f94",
-   "tema": "politica",
-   "calor": 0.563,
-   "puntaje": 0.5037
-  },
-  {
-   "titulo": "Financiamiento universitario: el Gobierno hizo su propuesta y la decisión final está en manos del CIN",
-   "resumen": "“La propuesta para las universidades alcanza los $9,3 billones, un 26% más que los $7,4 billones contemplados inicialmente”, había anunciado la jefa de bloque de La Libertad Avanza, Patricia Bullrich. Esa discusión traba la media sanción del Presupuesto y el artículo se encamina a ser vetado por Javier Milei.",
-   "fuente": "Ambito",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakQyT3BZQlJzSHJzQTZYVkNfanJPenBsV0czb3VWQldWX0JfOXVtdmI5YWpSNnBZMEc3ZGg1eDMxZGFCVEpxdnRqNHRMa3V1cmhMZ2o3amFuR0FRb2REaGlrZnBPMWZlM3MxUEhmVFdXOHMwVDdxUkJyZFFDSkRUaUl6bEJLRndoY2xBQ0NmVV9VQkdwYlBYVDRqajdNUEpna1BoR0U5cDdxcFFDcEVLdUh1blE3a1dtU3E1aEk2SEZhWkxCR3ZaTjZ1OUpDUkdoYzRSRdIB2gFBVV95cUxPVlMxSnZjVHFLMWctcVExRC04R2o0S2ptMVp4bHVOTnhOajhNYlpaQm5hdzY0c3N6YWl1SDI2N2c1bWFIYXdTS0ZBRjdOcnRaUDdjM2JKZ25IZTJjNEdNSFdkQVpUS3A0WkF4ZVF3ZjgzWlo3Z3RNSmpoWnNxZG1fVVd2TERoN25nYndndEhmTzZvbEFnTE5qMnh4aTNSUWd6bUtiUkJXVG0wbGRZYlZvTTVPMTV5QTZlUXkwaDUwMFluQzhOQnV5aG9ERVpaZmMxYkItWmpEOHotUQ?oc=5",
-   "fecha": "2026-12-09T11:59:00-03:00",
-   "fuentes": [
-    "Ambito",
-    "Ámbito",
-    "Sitio Andino"
-   ],
-   "otros_titulos": [
-    "Financiamiento universitario: el CIN calificó de \"insuficiente\" la propuesta del Gobierno y la rechazó",
-    "Financiamiento universitario: los rectores esperan una nueva propuesta del Gobierno nacional"
-   ],
-   "id": "b165f8bce6",
-   "tema": "politica",
-   "calor": 0.617,
-   "puntaje": 0.5035
-  },
-  {
-   "titulo": "Javier Milei profundiza su pelea con la Iglesia por la pobreza y apunta al arzobispo porteño",
-   "resumen": "En privado, el Presidente sostiene que detrás del informe de la UCA está Jorge García Cuerva. Volvió a reclamar una sanción para el investigador Agustín Salvia y deseó que \"por el digno nombre de la Institución haya un final feliz\". La polémica se desató por el informe que mostró un aumento de la pobreza al 43,4%, muy por encima del dato del INDEC.",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOWp4Ulp6RlRaRFJ6eV9KaU5sNmhZYnRPR2RSbmU5dmlKVlJkeFFneWlmbkVCdWUxVFVmeENTMFhidUxwNDlFck9KWXBaQ2VuQzhUQ3VwMlJlYi1jSjBkZjhRaTN4MEkxR005RmdYVUZudGt2aG9weHZHX203YWRvaVFibHhaTHdaRkR1VEdGTk1DV2pwWF9xY1NsZnBzc1V3WnBicXJNN3drV05mdk9JTDZIZ1c4ZjVoN1lrUzVVZ2RTN1diZ25zSV9kVDlYVWZING9nTGlsOGdjZTJfdW9GUWk1M19TUDNRQWwwRVJBeklFN1lKRmdtSXdR?oc=5",
-   "fecha": "2026-12-09T09:55:02-03:00",
-   "fuentes": [
-    "Clarin.com",
-    "Clarín"
-   ],
-   "otros_titulos": [
-    "Javier Milei profundiza su pelea con la Iglesia por la pobreza y apunta al arzobispo porteño"
-   ],
-   "id": "a53923e501",
-   "tema": "economia",
-   "calor": 1.0,
-   "puntaje": 0.5031
-  },
-  {
-   "titulo": "Caputo defendió a Milei y cuestionó al periodismo por sus críticas",
-   "resumen": "",
-   "fuente": "Impacto Castex",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOFgyNDZFYVpwTmVoQmxsbjZIcEVpQ2FqQWh5TERXd0h5MzNHM2lkWHRjRXdkTklzQVI4aE1mQWoxdGEzQVRraG82VHVZOF9OcURzRlpWUHh5cGZSdU12MDFNUEZGd09iSEF5YVg1NnY4WjZQME1Sb2s2eWVjcUJ2YXpQaGk5NWJDVkQxMW9nLThFcGFETnQxSGkzOWVfWlkwVDdTZHZBTnVNTm1pQ0ww?oc=5",
-   "fecha": "2026-12-09T13:00:04-03:00",
-   "fuentes": [
-    "Impacto Castex",
-    "617 News",
-    "El Argentino Diario"
-   ],
-   "otros_titulos": [
-    "Caputo defendió a Milei por sus insultos a periodistas y cuestionó el prestigio del periodismo",
-    "Caputo justificó los ataques de Milei y acusó al periodismo de mentir"
-   ],
-   "id": "16adb95e84",
-   "tema": "economia",
-   "calor": 0.478,
-   "puntaje": 0.5019
-  },
-  {
-   "titulo": "Eduardo Jacobs se refirió a la volatilidad del riesgo país: “Argentina no da certezas”",
-   "resumen": "",
-   "fuente": "Perfil",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR2Y1MFl0RjNPTzhKS3J5RHQtUHVRTkdFbXJHeWJIVmlxaFRpS05YanNWRmhfOGtpSml0X0kyS3NiNWhBRHJOMzB5OTI3NTJaaU9lRkV1RWdYLWJUVkFqeTU0YXpnUnM4c1pyODdvTzY4S0xZQ2JJSmJnOXE5bEJZNlRmcnd2V1g2V21GNElibzVOMTB6SW02cmRfMFVzRWhaUUNvdEk3SVJWRTR3LTQ1M3NtUEVsU3BvT3NrMmFHWkcxWmdTeWc?oc=5",
-   "fecha": "2026-12-09T13:31:03-03:00",
-   "fuentes": [
-    "Perfil"
-   ],
-   "otros_titulos": [],
-   "id": "38c284c77e",
-   "tema": "economia",
-   "calor": 0.773,
-   "puntaje": 0.5015
-  },
-  {
-   "titulo": "\"UCA o KUKA\": el informe que criticó Milei también cuestiona al kirchnerismo",
-   "resumen": "",
-   "fuente": "Mendoza Post",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRXVnXzh2ekRwTm00NE1yWGNIVHUxd1lHQWlVTzFGQjNwMzhWYmJwOWNDLW1vUTA2ckdOZUhBYlB0cXZKUlZNdmFlX1cxNkFnMUh5YVo4aW55VUZoRWVOSUxhcENKU3lMZm9xbkc1WUhZNFRySnMwQW1JN1FBWjEyUkZhRFc5YlVqSmsyT1p2Y1pQVFlVN000b1dteGhOczhxV3A3WDVXX21WYXRZWGo1QdIBsAFBVV95cUxPRXVnXzh2ekRwTm00NE1yWGNIVHUxd1lHQWlVTzFGQjNwMzhWYmJwOWNDLW1vUTA2ckdOZUhBYlB0cXZKUlZNdmFlX1cxNkFnMUh5YVo4aW55VUZoRWVOSUxhcENKU3lMZm9xbkc1WUhZNFRySnMwQW1JN1FBWjEyUkZhRFc5YlVqSmsyT1p2Y1pQVFlVN000b1dteGhOczhxV3A3WDVXX21WYXRZWGo1QQ?oc=5",
-   "fecha": "2026-12-09T11:04:24-03:00",
-   "fuentes": [
-    "Mendoza Post"
-   ],
-   "otros_titulos": [],
-   "id": "7b21456804",
-   "tema": "kirchnerismo",
-   "calor": 1.0,
-   "puntaje": 0.5006
-  },
-  {
-   "titulo": "La feroz interna libertaria entre las tropas digitales de Caputo y el armado de Karina",
-   "resumen": "El acto en Rosario expuso el choque entre las Fuerzas del Cielo y el sector de Karina Milei junto a los Menem, en una disputa abierta por las listas electorales que profundiza el descontento en el oficialismo.",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/politica/caputo-el-neorreaccionario-aI35z3C4fGqI",
-   "fecha": "2026-12-09T16:35:33-03:00",
-   "fuentes": [
-    "Perfil",
-    "Página 12",
-    "Página|12"
-   ],
-   "otros_titulos": [
-    "La feroz interna libertaria entre las tropas digitales de Caputo y el armado de Karina",
-    "Caputo, el neorreaccionario"
-   ],
-   "id": "3fdd99855a",
-   "tema": "politica",
-   "calor": 0.267,
-   "puntaje": 0.498
-  },
-  {
-   "titulo": "Intendentes y ministros bonaerenses aceleran sus movimientos con la sucesión de Axel Kicillof en la mira",
-   "resumen": "",
-   "fuente": "Ambito",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTWNTa0tRRldRWTFPTzk2ekpYb2dPVXp4UDc1MFVPcjZGb3dYS3VSa25wUG9KUTlQY21HWUp1cDBuMkk3WjBDNFBzUm5hakJJamNRaVd5VVFRZEE1UGxmYm9wLW1jd3FQWTRmOHNIU2pFX21uN0JyUTNxVVc3Qk53aHJCTG1NRkloRjJMUElwbWZ4T2lyU0JsYkZ4c1o3RHhzSFJoeUJNMk1hMzR0RWFOR0U3OHIzeE5WYXBBRFgzeDJEZW9qX01vR1l4aHlzLWlJaWZ1R0ZVOW91QdIB3wFBVV95cUxPSExuVk5nbjNiOFM0OWtZLXdlNmhqS0Z6UVU1Slo1c0FNMVRzYW9rbVlKd0Nia1E4RC1GczVnY0N6bmFtYzZnQWg1d0IySTR2WjFSV0R4d2xUMUlIakdXUW1zbnZabkxyeTFfQU0tSXJzN2M0aHlTRnA2amVHNHVldGhuYTdFN29EWnNJblhCaDBKal9wME90VDVlcnc3eHotaVJpbjVhZm5mTEJwZ2x2MUlCZkh6aDdrVnFHYjFBQkFLQnE5c0JoRFY4TElKMlZLZzhLX1Bnem9nbVBTWG1z?oc=5",
-   "fecha": "2026-12-09T16:43:00-03:00",
-   "fuentes": [
-    "Ambito"
-   ],
-   "otros_titulos": [],
-   "id": "f9dc2a2f07",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.4971
-  },
-  {
-   "titulo": "Bettina Bulgheroni: Quién es la empresaria con vínculos con Salta del círculo rojo de Karina Milei, que vuelve a la política y se proyecta hacia 2027",
-   "resumen": "El oficialismo lidera su batalla parlamentaria de fin de año, donde tiene una agenda cargada de proyectos que desea se transformen en ley y le otorguen tanto herramientas de gestión como mensajes externos de que “todo marcha de acuerdo al plan”. Leer más",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/opinion/reforma-politica-en-clave-2027-arslJ3X1MHt9",
-   "fecha": "2026-12-09T15:50:00-03:00",
-   "fuentes": [
-    "Perfil",
-    "Gente de Salta"
-   ],
-   "otros_titulos": [
-    "Reforma Política en clave 2027"
-   ],
-   "id": "7543fcbd9d",
-   "tema": "politica",
-   "calor": 0.348,
-   "puntaje": 0.4969
-  },
-  {
-   "titulo": "El presupuesto de Kicillof bajo la lupa: salarios, puestos de trabajo ¿y ajuste?",
-   "resumen": "",
-   "fuente": "Infocielo",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU5FeVRicHljcnlVZXpIVFRsejZPSk1peTBlanV0SzE1N0lzSExMT2REZkVpeHhGMzJBRktNakpYa3VHeGw1U3AtVUVfOFZadjdzbjlGMDNNNlNtUTZCQVVDUkNLdDBJWVo2dWY3T1VXMjFWdkJUQzktdEJ2U3R3aDVCcWlTTUtVWFppY2dPT0R3eXl3Zk1LUkpGWEtNWTN4d2VtWkVzZUhUMkhETXJySTFwNlRaa25Qd25yR2xEWQ?oc=5",
-   "fecha": "2026-12-09T11:54:23-03:00",
-   "fuentes": [
-    "Infocielo"
-   ],
-   "otros_titulos": [],
-   "id": "792661cb60",
-   "tema": "economia",
-   "calor": 0.853,
-   "puntaje": 0.4949
+   "calor": 0.213,
+   "puntaje": 0.4829
   },
   {
    "titulo": "La Cámpora suma presión por la ley de ludopatía bonaerense y denuncia un intento de paro en los bingos",
@@ -1708,7 +1787,7 @@
    "id": "739c50f891",
    "tema": "kirchnerismo",
    "calor": 0.267,
-   "puntaje": 0.4872
+   "puntaje": 0.479
   },
   {
    "titulo": "PBI, dólar e inflación: qué esperan cuatro gigantes de Wall Street para la Argentina en 2027",
@@ -1726,67 +1805,7 @@
    "id": "017fe076e6",
    "tema": "economia",
    "calor": 0.32,
-   "puntaje": 0.487
-  },
-  {
-   "titulo": "Kicillof lanzó Puentes Digital: cómo acceder a computadoras e internet para estudiar",
-   "resumen": "",
-   "fuente": "La Plata 1",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMTcxSGdVNm5iOWtORlJudEx0cjUxUnVTU0YyaDREem0tLXh3d1pBNWZPTUxWUXlDZlRVSmJmQVFZUEpJcURCQVpZSndsWl9Idk1VVTR1NmVEaDZCR0ZwNG5heG5yeG56Tmt5WlRvVC1rOWxTbnV5U3QwOS15ZEFnNndXbG1VQWdwS0l5S2tyYmxnVzQycUREUFVIbV9ZVjdmdjF0X3A1NWZicWxIbGhwR2t3OU1rN2l1QV8wQjNqYVE3dFlsd1E?oc=5",
-   "fecha": "2026-12-09T15:59:00-03:00",
-   "fuentes": [
-    "La Plata 1"
-   ],
-   "otros_titulos": [],
-   "id": "603d8e82a1",
-   "tema": "kirchnerismo",
-   "calor": 0.587,
-   "puntaje": 0.4868
-  },
-  {
-   "titulo": "De cuánto es la pobreza real en Argentina en el tercer semestre del 2026, según la UCA",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTm1zenNSS1VmbHBoY1dOejN5SzJieEtBMnEtM012THFVY1RaSDF5UzVfc1dNeWdYaEpBcEJuQWl3M0I1Z2czbEZYWHFUd1JwdlhXd1hVUUdYR2NRd2hBY0U4TmtmZWwzYzZZNXlJMVdXME10WlpuLUxNR2lXSmNjZUFCek8wUUpvUjRRenpuSW51Q01XQWtnVWdoQVBCRUpXZUdhcndHaXcyTVXSAb8BQVVfeXFMUHdZc0NoZ055T0xRUlYySUFyZ2hjTHdJZzBFRXlZazNYTU1BdXdHcWpCanN0cHZSUmdmVUNRSHJRU2x0M3BwSzFNc3RRa1hWOFpLRFpYNW1MdmM5aDJaak5IOXJZSEc4WjBUVjFjYm5MUmVDcVJsbFJ5UlY2bnhmMHZaM2c0dFd5eWMyVTVmdmRpcC0yVmhTSE53aTRNNWx1MWZaQ2Q3ZkRVZDRDT0p2Q3lhNTc1TXpLSmR3WG1vQ28?oc=5",
-   "fecha": "2026-12-09T12:53:37-03:00",
-   "fuentes": [
-    "El Destape"
-   ],
-   "otros_titulos": [],
-   "id": "38dd61f642",
-   "tema": "economia",
-   "calor": 1.0,
-   "puntaje": 0.4848
-  },
-  {
-   "titulo": "Milei se pelea hasta con la UCA porque no puede esconder el crecimiento de la pobreza",
-   "resumen": "",
-   "fuente": "Prensa Obrera",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUg0Mm1PLWhwSG55TGxEb0RnaWx3RmJ0Q01nb0s4OGdpSDFwS0M0dmxFZE1VbnZXQThnWkwwUHhNbWlkTU9Ka2RfN0NBamNLamFYeW9GZkFkdndPZk5sMUhCRjF2Mk5pTFc2R0gxTUw3STVYcDB4ZjdKc0hJT0U5b1RHNlc1UVU3aFR2Wjg1NjhpdWx2NFE0Yjk2T0wzLWdSNC1KbHdiem5TUFBNUEs0UHkycHFUZmRWWVppdg?oc=5",
-   "fecha": "2026-12-09T13:27:33-03:00",
-   "fuentes": [
-    "Prensa Obrera"
-   ],
-   "otros_titulos": [],
-   "id": "5120578134",
-   "tema": "economia",
-   "calor": 0.957,
-   "puntaje": 0.4841
-  },
-  {
-   "titulo": "MILEI VA POR LA DEMOCRACIA | El editorial de Nicolás Lantos",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXJNZHIyZGNqc21BWkhsQUFRZG5Eay1PNE1VazBrZ2lvdWZRZXRrQm1nQThabXFuaG5jblFGWkFPaXJRZV9VYnFxQVdhdU9DTHlLNTVBRmItTkp1dXhVMzhiLVBzYW9ienVtTHpvcnNMNVBkOFcwTGdvWkZ0Nm5Ba2d1RzFUb25Db2dlUGpjNHFxRkdIb0hld3VYSU5pSXJsV0Jkd2pxOUtjbEdyQXc?oc=5",
-   "fecha": "2026-12-09T13:30:25-03:00",
-   "fuentes": [
-    "El Destape"
-   ],
-   "otros_titulos": [],
-   "id": "520cfacc45",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.4814
+   "puntaje": 0.4788
   }
  ]
 }
