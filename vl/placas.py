@@ -31,7 +31,10 @@ PARA PLACAS: el texto se lee en 3 segundos. Frases cortísimas. La pregunta tien
 NUNCA tono neutral de agencia de noticias ("de acuerdo con reportes", "genera posturas diversas"): la placa tiene postura, ironía y picante.
 El título no describe la noticia: dice la ironía o la contradicción (ej. con un HECHO HISTÓRICO VERIFICADO).
 Un 'dato' solo si el número pega solo y se entiende sin leer la noticia; si no, usá 'frase' o 'titular'.
-SIEMPRE con contexto: quien ve la placa 3 segundos tiene que entender qué pasó y por qué es noticia (ej. 'otra vez', 'en la era Milei', 'a los X días')."""
+SIEMPRE con contexto: quien ve la placa 3 segundos tiene que entender qué pasó y por qué es noticia (ej. 'otra vez', 'en la era Milei', 'a los X días').
+PLACAS QUE FUNCIONAN (las de los referentes, 09/12): FOTO GRANDE de la persona + UNA SOLA FRASE corta abajo + el logo. Nada más.
+Nadie lee una placa con varios bloques de texto: la imagen lleva como mucho 12 palabras en total. La pregunta va en el TEXTO
+de la publicación (caption), no en la imagen. El 'titulo' es esa única frase: con postura, ironía o el dato que pega, y se entiende sola."""
 
 FORMATO_P = """Devolvé SOLO un JSON:
 {
@@ -43,7 +46,7 @@ FORMATO_P = """Devolvé SOLO un JSON:
  "valor": "<solo dato: el número tal cual está en la noticia>", "etiqueta": "<solo dato: 2 a 5 palabras>",
  "izq": {"titulo": "...", "valor": "..."}, "der": {"titulo": "...", "valor": "..."},
  "titular": "<solo titular: la noticia en 8 a 14 palabras>",
- "frase": "<solo frase: una frase PROPIA de la página, 6 a 16 palabras, filosa; marcá 1 o 2 palabras con *asteriscos*. Nunca entre comillas ni atribuida a nadie>",
+ "frase": "<solo frase: una frase PROPIA de la página, 5 a 12 palabras, filosa; marcá 1 o 2 palabras con *asteriscos*. Nunca entre comillas ni atribuida a nadie>",
  "pregunta": "<4 a 12 palabras, la pregunta que divide>",
  "buscar_imagen": "<2 a 6 palabras para buscar una foto libre de fondo que muestre el tema (persona, lugar o escena), ej. 'Lula da Silva', 'Congreso de la Nación Argentina'>",
  "caption": "<2 a 3 líneas con emojis; termina repitiendo la pregunta. Sin hashtags>"
@@ -61,8 +64,11 @@ def verificar(p, n, c):
     prob = [x for x in guion.verificar(g, n, "medio", c) if "palabras" not in x]
     if not p.get("pregunta"):
         prob.append("Falta la pregunta.")
-    if len(str(p.get("contexto", "")).split()) < 5:
-        prob.append("Falta 'contexto': 6 a 12 palabras que expliquen qué pasó (quién hizo qué) para alguien que no leyó la noticia.")
+    _linea = str(p.get("frase") if p.get("tipo") == "frase" else (p.get("titulo") or p.get("titular") or "")).replace("*", "")
+    if p.get("tipo") in ("frase", "titular") and not (4 <= len(_linea.split()) <= 12):
+        prob.append("La placa lleva UNA sola frase de 4 a 12 palabras (esta tiene %d): cortala, que se lea en 2 segundos." % len(_linea.split()))
+    if p.get("tipo") in ("dato", "comparacion", "versus") and len(str(p.get("titulo", "")).replace("*", "").split()) > 8:
+        prob.append("El título de la placa tiene que tener como mucho 8 palabras.")
     todo = " ".join(str(p.get(k, "")) for k in ("titulo", "titular", "frase", "pregunta", "caption", "etiqueta")).lower()
     for tibio in ("de acuerdo con", "según reportes", "posturas diversas", "genera debate", "genera posturas", "qué impacto tendrá", "diversas opiniones"):
         if tibio in todo:

@@ -243,6 +243,14 @@ def verificar(g, noticia, dur_tipo, c):
     if noticia.get("de_radio") and any(b.get("visual") == "titular" for b in beats):
         prob.append("No hay nota de diario sobre este tema: no uses el bloque 'titular'.")
     fuente += " " + " ".join(x[1] for x in (noticia.get("otro_lado") or []))     # lo dicho al aire por el otro lado (atribuido)
+    # 09/12 (regla fija): nada de poner palabras en boca de alguien aunque sea SIN comillas ("Cristina decía que…")
+    _fn = norm(fuente + " " + " ".join(x[1] for x in (noticia.get("otro_lado") or [])))
+    for _t in textos_del_guion(g):
+        for _m in re.finditer(r"\b(dij\w*|dec[ií]a\w*|declar\w*|afirm\w*|asegur\w*|sostuv\w*|sostien\w*|promet\w*|admit\w*|reconoc\w*|confes\w*|jur\w*)\s+que\s+([^.?!¿¡]{8,160})", norm(_t)):
+            _pal = [w for w in re.findall(r"[a-z]{5,}", _m.group(2))]
+            _fw = {w[:5] for w in re.findall(r"[a-z]{5,}", _fn)}
+            if len(_pal) >= 2 and sum(1 for w in _pal if w[:5] in _fw) < 0.7 * len(_pal):
+                prob.append('Le atribuís a alguien algo que no está en la noticia ni en el audio: «%s». Sacalo o usá algo que sí esté en la fuente.' % _m.group(0)[:90])
     hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario() + " " + _datos_hoy()
     nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))
@@ -623,6 +631,12 @@ def _calidad(g, n, elec, c):
             prob.append("El bloque 'lista' necesita al menos 2 ítems; si no los hay, sacalo.")
         if b.get("visual") == "comparacion" and not ((b.get("izq") or {}).get("valor") and (b.get("der") or {}).get("valor")):
             prob.append("El bloque 'comparacion' necesita los dos valores (izq y der); si no hay datos, sacalo.")
+    for b in beats[:2]:
+        _r = re.search(r"\b(bueno,|en este sentido|hoy les traigo|hoy te traigo|como sabemos|como todos sabemos|mir[aá] lo que pas[oó]|ac[aá] les cuento|les cuento que)", str(b.get("voz", "")).lower())
+        if _r:
+            prob.append('Relleno que hace perder segundos: «%s». Arrancá directo con el golpe.' % _r.group(0))
+    if beats and (str(beats[-1].get("voz", "")).count("?") > 1 or str(beats[-1].get("voz", "")).count("¿") > 1):
+        prob.append('La pregunta final tiene que ser UNA sola pregunta, fácil de contestar (sí/no o elegir entre dos).')
     if beats and len(str(beats[-1].get("voz", "")).split()) > 18:
         prob.append('La pregunta final es larga: máximo 18 palabras, que se conteste fácil (sí/no o elegir entre dos).')
     if prob:
