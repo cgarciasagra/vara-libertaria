@@ -1,0 +1,99 @@
+{
+ "tema": "Enfrentamiento verbal e insultos entre dos mujeres famosas (Wanda Nara y Eugenia China Suárez)",
+ "es_politico": false,
+ "gancho": {
+  "texto": "SOS UNA NEGRA DE MIER**",
+  "visual": "Primer plano de dos mujeres rubia y castaña enfrentadas cara a cara",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto inmediato por el insulto directo, el tono agresivo y el cara a cara entre dos figuras muy conocidas."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Insulto inicial directo y agresivo cara a cara"
+  },
+  {
+   "seg": 1,
+   "funcion": "escalada",
+   "que_pasa": "Acusaciones cruzadas sobre intereses económicos y presencia en el lugar"
+  },
+  {
+   "seg": 4,
+   "funcion": "escalada",
+   "que_pasa": "Amenazas de agresión física y descalificaciones mutuas"
+  },
+  {
+   "seg": 8,
+   "funcion": "remate",
+   "que_pasa": "Insulto final de cierre y corte abrupto con logo del canal"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 11,
+  "cortes_por_10s": 9,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Agresiva, alterada, con insultos directos y a los gritos"
+ },
+ "recursos": [
+  "Pantalla dividida con dos rostros enfrentados",
+  "Ondas de audio animadas sobre la imagen",
+  "Subtítulos grandes letra por letra con palabras clave resaltadas en color",
+  "Cortes rápidos de planos",
+  "Logotipo de canal de noticias (C5N)"
+ ],
+ "tono": "Agresivo, escandaloso y confrontativo",
+ "remate": "MUERTA DE HAMBRE. ESTÁS ACÁ COMO UNA REGALADA.",
+ "que_comentan": "Genera debate sobre la veracidad del audio, críticas hacia las protagonistas y comentarios sobre la cobertura de un canal periodístico de un tema de farándula.",
+ "formula": "Insulto fuerte y directo al inicio + escalada de amenazas + cierre descalificador con subtítulos dinámicos",
+ "por_que_funciono": "Combina el escándalo de farándula, un inicio con insulto explícito que captura la atención y edición dinámica de alta retención.",
+ "chicanas": [
+  {
+   "texto": "SOS UNA NEGRA DE MIER** QUE ESTÁS ACÁ POR PLATA",
+   "autor": "Wanda Nara",
+   "blanco": "China Suárez",
+   "minuto": "0:00",
+   "contexto": "Discusión personal y laboral",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa un insulto discriminatorio y descalificación económica directa"
+  },
+  {
+   "texto": "YO TE MAT# A PALOS",
+   "autor": "Wanda Nara",
+   "blanco": "China Suárez",
+   "minuto": "0:04",
+   "contexto": "Escalada de la discusión",
+   "tipo": "exageracion",
+   "por_que_funciona": "Amenaza física extrema y violenta"
+  },
+  {
+   "texto": "MUERTA DE HAMBRE. ESTÁS ACÁ COMO UNA REGALADA",
+   "autor": "Wanda Nara",
+   "blanco": "China Suárez",
+   "minuto": "0:08",
+   "contexto": "Cierre del altercado",
+   "tipo": "exageracion",
+   "por_que_funciona": "Insulto final lapidario y humillante"
+  }
+ ],
+ "transcripcion": "[0:00] Sos una negra de mier** que estás acá por plata, pero ni sabés por qué estás acá. [0:04] Yo te mat# a palos. ¿A quién vas a matar a palos? [0:08] Muerta de hambre. Estás acá como una regalada.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "HSv-CCv6ZTc",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "Insultos y amenazas entre Wanda Nara y la China Suárez",
+ "fecha": "2026-11-13T22:48:24Z",
+ "vistas": 101903,
+ "likes": 954,
+ "comentarios": 312,
+ "dur": 14,
+ "formato": "corto",
+ "x": 14.78,
+ "x_debate": 1.58,
+ "url": "https://www.youtube.com/watch?v=HSv-CCv6ZTc",
+ "analizado": "2026-12-10T15:08:00-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

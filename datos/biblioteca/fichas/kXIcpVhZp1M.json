@@ -1,0 +1,96 @@
+{
+ "tema": "Una avioneta desafió a la dictadura cubana arrojando octavillas y carne seca",
+ "es_politico": true,
+ "gancho": {
+  "texto": "La dictadura cubana aterrada por un avioncito",
+  "visual": "Primer plano de un hombre hablando con gesto serio y agresivo, con una placa de texto llamativa debajo",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera intriga y contraste inmediato entre un régimen fuerte y un 'avioncito' que los desafió."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se presenta el conflicto central de la avioneta y la dictadura cubana"
+  },
+  {
+   "seg": 6,
+   "funcion": "contexto",
+   "que_pasa": "Explicación del hecho: sobrevoló La Habana y arrojó octavillas y carne seca"
+  },
+  {
+   "seg": 20,
+   "funcion": "prueba",
+   "que_pasa": "Se muestra el video de la avioneta tirando los papeles y los comentarios del pueblo"
+  },
+  {
+   "seg": 149,
+   "funcion": "remate",
+   "que_pasa": "Declaraciones de Trump sobre el fin del régimen y accionar inminente en EE.UU."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 167,
+  "cortes_por_10s": 12,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, enérgica, con tono de denuncia, indignación y complicidad"
+ },
+ "recursos": [
+  "pantalla con subtítulos dinámicos palabra por palabra",
+  "zooms constantes en el rostro del orador",
+  "inserción de videos de archivo reales",
+  "recorte de audio de Donald Trump"
+ ],
+ "tono": "Denunciante, indignado, satírico y confrontativo",
+ "remate": "Estamo en alerta, lo vamos a informar de cualquier novedad.",
+ "que_comentan": "Genera polarización: apoyo fervoroso al piloto opositor por parte de la diáspora cubana y críticas al régimen.",
+ "formula": "indignación inicial + video de prueba amateur + cita de líder internacional (Trump) + promesa de acción militar",
+ "por_que_funciono": "Combina imágenes vívidas de un hecho insólito con un relato cargado de bronca contra la dictadura y la promesa de un cambio geopolítico inminente.",
+ "chicanas": [
+  {
+   "texto": "La dictadura cubana aterrada por un avioncito",
+   "autor": "Locutor",
+   "blanco": "Díaz-Canel y Raúl Castro",
+   "minuto": "0:00",
+   "contexto": "Desafío a la seguridad del régimen",
+   "tipo": "ironia",
+   "por_que_funciona": "Ridiculiza al aparato de seguridad estatal frente a un vuelo civil."
+  },
+  {
+   "texto": "Díaz-Canel y Raúl Castro no supieron qué hacer ante un joven valiente",
+   "autor": "Locutor",
+   "blanco": "Díaz-Canel y Raúl Castro",
+   "minuto": "0:06",
+   "contexto": "Sobrevuelo sobre el Capitolio de La Habana",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Expone la inoperancia y el miedo de los jerarcas frente a una acción individual."
+  },
+  {
+   "texto": "la dictadura feroz de Cuba que represa permanentemente a su pueblo",
+   "autor": "Locutor",
+   "blanco": "Régimen cubano",
+   "minuto": "0:48",
+   "contexto": "Análisis de la falta de respuesta militar",
+   "tipo": "exageracion",
+   "por_que_funciona": "Contrasta la represión interna con la cobardía exterior del Estado."
+  }
+ ],
+ "transcripcion": "[0:00] La dictadura cubana aterrada por un avioncito que tira octavillas y carne seca. [0:06] Díaz-Canel y Raúl Castro no supieron qué hacer ante un joven valiente con su avioneta [0:12] que sobrevoló dos veces por la zona del Capitolio, por la zona más céntrica de La Habana... [0:20] Aclaró el departamento de Estado que no tiene nada que ver con este joven, que es un canadiense de origen cubano... [0:48] ¿Por qué no reaccionó la dictadura feroz de Cuba? [1:25] (Video amateur con gritos de la gente). [1:59] Coming soon when Cuba will likewise be free... [2:27] Stephen Miller, Marco Rubio y Pete Hegseth le están proponiendo una acción antes de que termine el año.",
+ "id": "kXIcpVhZp1M",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "💥 ¡RUCKAUF REVELÓ EL INSÓLITO EPISODIO EN CUBA! Un piloto lanzó panfletos por la libertad",
+ "fecha": "2026-12-05T23:01:38Z",
+ "vistas": 67845,
+ "likes": 3497,
+ "comentarios": 107,
+ "dur": 170,
+ "formato": "corto",
+ "x": 15.75,
+ "x_debate": 0.27,
+ "url": "https://www.youtube.com/watch?v=kXIcpVhZp1M",
+ "analizado": "2026-12-10T15:06:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

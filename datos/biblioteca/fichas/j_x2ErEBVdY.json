@@ -1,0 +1,74 @@
+{
+ "tema": "Un niño argentino relata de forma tragicómica una misión fallida de comprar huevos y huir de perros.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "El argentino de la semana se llama Valentino",
+  "visual": "Presentador en estudio frente al micrófono, con subtítulos llamativos.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Presenta un personaje cotidiano con una historia humorística de supervivencia a modo de epopeya."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación del argentino de la semana."
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "Se introduce el video de Valentino explicando su divertida misión."
+  },
+  {
+   "seg": 15,
+   "funcion": "giro",
+   "que_pasa": "Valentino relata cómo un perro lo persiguió mientras llevaba huevos y una gata."
+  },
+  {
+   "seg": 56,
+   "funcion": "remate",
+   "que_pasa": "Se le cae y rompe un huevo al final, coronando el relato con humor involuntario."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "dinámica, con risas e ironía"
+ },
+ "recursos": [
+  "pantalla dividida (split screen)",
+  "zoom en la cara",
+  "subtitulos animados",
+  "reacción en vivo del conductor"
+ ],
+ "tono": "humorístico, empático y burlón",
+ "remate": "¡Dios, lo amo!",
+ "que_comentan": "Comentarios celebrando la ternura y comicidad del niño, sin polarización partidaria.",
+ "formula": "Presentación de personaje cotidiano + anécdota absurda contada con total seriedad + remate cómico involuntario",
+ "por_que_funciono": [
+  "Empatía instantánea con el relato tragicómico del niño",
+  "Contraste entre la seriedad del relator y la absurdidad de la historia",
+  "Excelente montaje de reacción en vivo"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] El argentino de la semana se llama Valentino, su madre le encomendó una difícil misión y él, como nos pasa a todos, hizo lo que pudo. [0:09] Ay, no, ya se la mandó. ¿Qué pasó, Valentino? [0:16] Y yo iba caminando bien tranquilo para comprar los dos huevos que me ha mandado y encima me empieza a perseguir... yo venía caminando tranquilo con la gata atrás mío y compré los dos huevos que me ha mandado... [0:31] y por culpa de esta me empezó a perseguir un perro, toreando. Y yo digo, la alzo a la gata porque no lo muerda el otro perro y yo digo, bueno, que sea lo que Dios quiera, con tal que sea uno que salga vivo. [0:46] Yo venía con la gata y el huevo. Que sea lo que Dios quiera, digo yo, aunque sea sobreviva uno. [0:53] Y se me partió un huevo. ¡Ay, Dios, lo amo!",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "j_x2ErEBVdY",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Esta semana en Springfield",
+ "fecha": "2026-11-14T20:40:03Z",
+ "vistas": 1010930,
+ "likes": 31801,
+ "comentarios": 1011,
+ "dur": 60,
+ "formato": "corto",
+ "x": 122.8,
+ "x_debate": 0.9,
+ "url": "https://www.youtube.com/watch?v=j_x2ErEBVdY",
+ "analizado": "2026-12-10T15:06:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,92 @@
+{
+ "tema": "Acusaciones de fraude electoral en Brasil y Venezuela por parte de un comentarista político",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Por qué no le reconocen a Lula que ganó las elecciones? ¡Porque no las ganó!",
+  "visual": "Primer plano del rostro de un hombre mayor gesticulando con enojo, subtítulos grandes en pantalla",
+  "tipo": "indignacion",
+  "por_que_engancha": "Ataca directo a una narrativa establecida con un tono desafiante y enérgico desde el segundo uno."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta retórica indignada sobre el triunfo de Lula y Maduro."
+  },
+  {
+   "seg": 6,
+   "funcion": "contexto",
+   "que_pasa": "Compara las elecciones de Venezuela con las de Brasil."
+  },
+  {
+   "seg": 40,
+   "funcion": "prueba",
+   "que_pasa": "Menciona a la Corte Suprema y jueces involucrados para respaldar su tesis."
+  },
+  {
+   "seg": 112,
+   "funcion": "escalada",
+   "que_pasa": "Suma argumentos técnicos sobre sistemas cerrados y fiscales."
+  },
+  {
+   "seg": 204,
+   "funcion": "remate",
+   "que_pasa": "Cierra exigiendo una segunda vuelta en condiciones justas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 240,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Voz ronca, rápida, cargada de indignación, énfasis y tono polémico"
+ },
+ "recursos": [
+  "primer plano cerrado",
+  "subtitulos dinámicos con palabras clave resaltadas en rojo",
+  "gesticulación fuerte de manos",
+  "uso de preguntas retóricas continuas"
+ ],
+ "tono": "Indignado, confrontativo y acusatorio",
+ "remate": "Lo que habría que hacer en Brasil es convocar nuevamente a la segunda vuelta con condiciones de igualdad entre ambos candidatos.",
+ "que_comentan": "Genera polarización extrema: seguidores de Bolsonaro apoyan la denuncia de fraude y detractores defienden los resultados oficiales.",
+ "formula": "pregunta desafiante al establishment + cuestionamiento de la justicia + acusación de fraude masivo",
+ "por_que_funciono": "1. Apela a la emoción de la indignación colectiva.\n2. Usa un ritmo ágil con cortes y subtítulos llamativos.\n3. Ataca frontalmente a figuras políticas de peso (Lula, Maduro, jueces).",
+ "chicanas": [
+  {
+   "texto": "la corte suprema está manejada por un delincuente como Alexandre de Moraes",
+   "autor": "Orador",
+   "blanco": "Alexandre de Moraes",
+   "minuto": "0:36",
+   "contexto": "Hablando de la independencia judicial en Brasil",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Desacredita directamente a la máxima autoridad judicial con una acusación criminal directa."
+  },
+  {
+   "texto": "el abogado personal de Lula en los juicios en los que Lula era condenado por ladrón",
+   "autor": "Orador",
+   "blanco": "Lula da Silva",
+   "minuto": "0:43",
+   "contexto": "Refiriéndose a los vínculos de la justicia electoral",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa el término 'ladrón' asociado directamente al presidente de Brasil."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Por qué no le reconocen a Lula que ganó las elecciones? ¡Porque no las ganó! Fue una farsa, fue un robo descarado. [0:06] Recuerden ustedes las elecciones en Venezuela, todo el mundo sabía que había sacado muchos más votos Edmundo González Urrutia, [0:13] y quien apareció defendiendo a Maduro fue Lula, diciendo que estaba seguro que había ganado Maduro y que iba a anunciar públicamente su apoyo cuando viera las actas. [0:23] Bueno, nunca se vieron las actas. Uno se pregunta, ¿alguien va a hacer el estudio tecnológico de lo que pasó entre las 5:10 de la tarde y las 7:00 de la tarde? [0:33] ¿Quién es independiente jurídicamente en un país donde la Corte Suprema está manejada por un delincuente como Alexandre de Moraes [0:40] y por el abogado personal de Lula en los juicios en los que Lula era condenado por ladrón? [0:49] Digamos, el abogado del ladrón le dice a los miembros de la justicia electoral que tienen que abrir de vuelta las urnas. [0:57] Y es importante aclararle esto a todos, lo hizo hace un rato Nicolás Promanzio, pero vale la pena decirlo una vez más: la justicia electoral se opuso a abrir nuevamente el circuito de las computadoras de votación. [1:12] Y yo le sumo a todo lo que se ha dicho un argumento más: cuando usted cierra un sistema de estas características y lo vuelve a abrir, estamos seguros que no modifica lo que ya fue parte de un conteo, [1:26] porque no hubo fiscales electorales de Flavio Bolsonaro en la estructura cibernética después de las 5:10 de la tarde. [1:33] No los volvieron a dejar entrar al lugar que controlaba el sistema global de los votos de Brasil. [1:40] Entonces, todo está lleno de una profunda irregularidad. [1:43] Yo sé personalmente que no hay ninguna posibilidad de que la corrupta justicia de la Corte Suprema de Brasil haga justicia con el pueblo de Brasil, [1:52] pero acá nosotros teníamos que decir la verdad, le teníamos que decir que esto fue una farsa, que esto fue un robo descarado [1:58] y que vamos a escuchar todos los días a algún periodista buenista que dice qué barbaridad. [2:04] ¿Por qué no le reconocen a Lula que ganó las elecciones? ¡Porque no la ganó! No la ganó en buena lid. [2:09] Lo que habría que hacer en Brasil es convocar nuevamente a la segunda vuelta con condiciones de igualdad entre ambos candidatos.",
+ "id": "Y7MMkLeunj4",
+ "canal": "Carajo",
+ "canal_id": "UC4mdhKZXjrKoq5aVG6juHEg",
+ "bando": "afin",
+ "titulo": "Carlos Ruckauf te cuenta sobre el robo electoral descarado de Lula da Silva",
+ "fecha": "2026-10-27T17:12:31Z",
+ "vistas": 198222,
+ "likes": 9816,
+ "comentarios": 693,
+ "dur": 162,
+ "formato": "corto",
+ "x": 20.13,
+ "x_debate": 1.23,
+ "url": "https://www.youtube.com/watch?v=Y7MMkLeunj4",
+ "analizado": "2026-12-10T15:04:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

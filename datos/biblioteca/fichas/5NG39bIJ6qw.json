@@ -1,0 +1,116 @@
+{
+ "tema": "Crítica social y política a la gestión del presidente y la situación del país",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Gestión para usted el presidente Javier Milei, rematando el país. Te digo, 33.000 empresas cerradas, 30 por día.",
+  "visual": "Un hombre con gorra y campera negra hablando de pie en la calle frente a una cámara con micrófono",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Arranca directo con una cifra altísima y una crítica frontal al presidente, generando impacto inmediato en el espectador."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistado lanza datos duros sobre empresas cerradas y crítica al presidente."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Menciona el robo del oro y criptoestafas sin presos."
+  },
+  {
+   "seg": 45,
+   "funcion": "escalada",
+   "que_pasa": "Suma el impacto en jubilados, bonos congelados y la situación general."
+  },
+  {
+   "seg": 90,
+   "funcion": "remate",
+   "que_pasa": "Cierra con una frase fuerte sobre el ministro de economía y la memoria del pueblo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 105,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Ágil, indignado, callejero, con tonos elevados y uso constante de ironía"
+ },
+ "recursos": [
+  "Placa con título llamativo en la parte inferior",
+  "Primer plano sostenido del entrevistado",
+  "Uso de gestos con las manos para remarcar puntos",
+  "Apodos y descalificaciones directas"
+ ],
+ "tono": "Indignado, opositor y confrontativo",
+ "remate": "Caputo es un delincuente y 6 mil millones el ministro de economía",
+ "que_comentan": "Genera debate polarizado en los comentarios, con apoyo de sectores opositores y rechazo de simpatizantes oficialistas",
+ "formula": "Dato alarmante de apertura + acumulación de críticas directas + apodo despectivo al funcionario",
+ "por_que_funciono": "El entrevistado habla sin filtro, con mucha energía y convencimiento, usando datos (aunque discutibles) y un tono de bronca genuina que conecta rápido con el humor social opositor.",
+ "chicanas": [
+  {
+   "texto": "Se robaron el oro, hicieron una criptoestafa y no van presos",
+   "autor": "El entrevistado",
+   "blanco": "El gobierno",
+   "minuto": "0:13",
+   "contexto": "Hablando de la impunidad de los gobernantes",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Contrapone hechos graves con la falta de consecuencias legales de manera directa."
+  },
+  {
+   "texto": "Caputo es un delincuente",
+   "autor": "El entrevistado",
+   "blanco": "Luis Caputo",
+   "minuto": "1:37",
+   "contexto": "Hablando de los ministros de economía",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa una acusación directa y personal contra un funcionario de alto rango."
+  }
+ ],
+ "transcripcion": "[0:00] Gestión para usted el presidente Javier Milei... rematando el país, te digo. [0:07] 33.000 empresas cerradas, 30 por día. [0:12] Robo el oro papá. Robo el oro y no está preso. [0:17] Acá van presos los peruanos nada más. [0:21] Aparte de eso, de robó el oro, la criptoestafa mundial nadie habla. [0:31] Ahora han sacado todo del PAMI, toda la plata del PAMI hermano. [0:44] El pueblo se suicidó hermano, si lo vuelven a votar de nuevo me voy a Palestina... [0:53] El país está devastado, los jubilados, el bono congelado. [1:01] Los cordobeses hermano, soy cordobés pero no sé si en cualquier momento no salgo a voltear donde enferma los traidores. [1:22] Pro cripta mi presidenta papá, procrypta que el pueblo hermano lea un poquito. [1:30] Pueblo sin memoria repite la historia. Lo último que te digo, el demente este que es lo que dijo en campaña, Caputo es un delincuente y 6 mil millones el ministro de economía.",
+ "afirmaciones": [
+  {
+   "texto": "33.000 empresas cerradas, 30 por día",
+   "quien": "El entrevistado",
+   "minuto": "0:07",
+   "dato": "33000 empresas cerradas",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de AFIP o cámaras empresariales"
+  },
+  {
+   "texto": "Se robaron el oro y no van presos",
+   "quien": "El entrevistado",
+   "minuto": "0:13",
+   "dato": "Robo de oro",
+   "se_puede_contrastar": true,
+   "con_que": "Informes oficiales del Banco Central"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno actual está destruyendo la economía y perjudicando a los jubilados y trabajadores",
+   "quien": "El entrevistado",
+   "datos_citados": [
+    "33.000 empresas cerradas",
+    "Bono de jubilados congelado",
+    "Retiros de fondos del PAMI"
+   ]
+  }
+ ],
+ "id": "5NG39bIJ6qw",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "ESTE GENIO NO PARO DE TIRAR FACTOS",
+ "fecha": "2026-12-03T20:16:05Z",
+ "vistas": 210137,
+ "likes": 9297,
+ "comentarios": 838,
+ "dur": 102,
+ "formato": "corto",
+ "x": 24.45,
+ "x_debate": 1.47,
+ "url": "https://www.youtube.com/watch?v=5NG39bIJ6qw",
+ "analizado": "2026-12-10T15:08:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

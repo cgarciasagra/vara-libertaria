@@ -1,0 +1,72 @@
+{
+ "tema": "Explicación de la base monetaria en términos reales y la dinámica económica bajo distintos gobiernos.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Ya cambió la economía, es otra la dinámica",
+  "visual": "Mujer hablando frente al micrófono con gráficos económicos en la parte inferior",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Rompe con una idea preestablecida y afirma un cambio drástico en la economía de forma directa."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Afirma que la economía cambió y la dinámica es otra."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica por qué la inflación se mantiene estática por la demanda de pesos."
+  },
+  {
+   "seg": 23,
+   "funcion": "prueba",
+   "que_pasa": "Muestra un gráfico histórico de la base monetaria desde Macri hasta Milei."
+  },
+  {
+   "seg": 99,
+   "funcion": "giro",
+   "que_pasa": "Contrasta la política de emisión anterior con la actual reducción drástica."
+  },
+  {
+   "seg": 128,
+   "funcion": "remate",
+   "que_pasa": "Comenta cómo los ciudadanos no quieren acumular pesos sino invertirlos o gastarlos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 139,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Voz firme, profesional, analítica y directa."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "gráfico estadístico en pantalla",
+  "zoom en la cara"
+ ],
+ "tono": "Analítico, crítico y explicativo.",
+ "remate": "Yo estoy más del lado oficial de la tesis porque estoy mirando los datos.",
+ "que_comentan": "Debate económico y polarización entre partidarios de diferentes gobiernos sobre la emisión y la inflación.",
+ "formula": "afirmación contundente + evidencia gráfica oficial + explicación de la conducta del consumidor",
+ "por_que_funciono": "Usa un gráfico de apoyo visual claro para respaldar una afirmación técnica compleja haciéndola fácil de entender.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Ya cambió la economía, es otra la dinámica, eso no va a volver a pasar porque yo tire más pesos a la calle. [0:06] Entonces, la explicación del gobierno de por qué la inflación se mantiene estática es porque además de haber bajado el nivel de base monetaria, no hay demanda de pesos. [0:15] Viste que se discute mucho en las redes que los economistas dicen, bueno, pero tiene que darle un poco más de liquidez a la economía, tiene que soltar pesos. [0:21] Pero si la gente no los quiere, para qué los vas a soltar. [0:23] Miren esto, si hacemos un zoom en 2019 tenemos que con Mauricio Macri se tocó un récord de emisión con un nivel de base monetaria ampliada que en términos reales estaba en el techo. [0:33] Cayó muchísimo para poder desacelerar la inflación de mitad de mandato de Macri hasta el final. [0:40] Y después lo agarró Alberto y volvió a emitir, no al nivel de Macri, pero sí porque teníamos la pandemia. [0:46] Entonces había que darle plata a un montón de personas que no podían salir a trabajar. [0:49] Después esa emisión cayó, después volvió a subir y después bajó, pero fíjense que con el plan platita ni siquiera estuvieron al nivel de Macri, nominalmente hablando. [0:58] Ahora, llega Milei y qué hace? [1:01] No solamente desacelera el nivel de emisión y la empieza a reducir al punto de cero, sino que además saca de circulación gran parte de ese plan platita para llevar la base monetaria al nivel donde está hoy. [1:13] Si estábamos en base 100 en noviembre del 23, miren dónde está hoy, en 35. [1:18] Quiere decir que se cayó un 75% el nivel de base monetaria. [1:22] Entonces todo van a decir, che, bueno, tiene que subirla un poco para que haya economía, para que haya actividad, para que haya actividad. [1:28] Bueno, y cuando vos le preguntas al gobierno o al Ministerio de Economía dice, no, escucha las declaraciones públicas. [1:33] No se van a mover un ápice. [1:35] No solo eso, sino que te dicen, cómo voy a subir más la cantidad de pesos que circulan si la gente lo que hace es ir con los pesos al dólar o va directamente y los coloca a tasa en algún instrumento el más sofisticado, no van a consumo.",
+ "id": "yh7SB6AwPq8",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "La caída de la base monetaria y el cambio en la dinámica económica 📊",
+ "fecha": "2026-11-03T02:51:48Z",
+ "vistas": 70341,
+ "likes": 1603,
+ "comentarios": 325,
+ "dur": 140,
+ "formato": "corto",
+ "x": 35.97,
+ "x_debate": 3.04,
+ "url": "https://www.youtube.com/watch?v=yh7SB6AwPq8",
+ "analizado": "2026-12-10T15:05:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

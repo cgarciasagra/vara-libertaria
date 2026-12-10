@@ -1,0 +1,84 @@
+{
+ "tema": "Relato dramático sobre una internación médica y la ayuda providencial de Ricardo Fort",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Yo estuve a cinco horas de que me amputen la pierna.",
+  "visual": "Primer plano en blanco y negro de un hombre con micrófono hablando con expresión seria",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Expone un desenlace extremo e inminente de vida o muerte en los primeros segundos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Afirma haber estado a cinco horas de la amputación."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica el origen de la lesión bailando con Carmen y la infección posterior."
+  },
+  {
+   "seg": 12,
+   "funcion": "escalada",
+   "que_pasa": "Cuenta las llamadas constantes de Ricardo Fort y cómo le envió su avión privado a Mar del Plata."
+  },
+  {
+   "seg": 56,
+   "funcion": "giro",
+   "que_pasa": "Describe el operativo de traslado en Rolls-Royce y avión privado rumbo a Buenos Aires."
+  },
+  {
+   "seg": 123,
+   "funcion": "prueba",
+   "que_pasa": "Los médicos le revelan que seis horas antes de llegar, su familia ya había firmado la amputación."
+  },
+  {
+   "seg": 134,
+   "funcion": "remate",
+   "que_pasa": "Agradece emocionado su vida a Ricardo Fort."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 138,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Emocionada, rápida, conversacional con tono de confesión íntima"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "transición blanco y negro a color",
+  "subtitulos dinámicos palabra por palabra",
+  "expresiones de asombro del entrevistador"
+ ],
+ "tono": "dramático y emotivo",
+ "remate": "Yo le agradezco mi vida a Ricardo.",
+ "que_comentan": "Comentarios de asombro, emoción y recuerdos sobre la figura de Ricardo Fort.",
+ "formula": "gancho con riesgo de muerte + relato de auxilio millonario y providencial + revelación final estremecedora",
+ "por_que_funciono": [
+  "Alto contenido de suspenso y drama personal",
+  "Presencia de una figura icónica y generosa como Ricardo Fort",
+  "Estructura narrativa in crescendo hasta la revelación final"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo estuve a cinco horas de que me amputen la pierna. [0:03] Me había roto la pierna bailando en el escenario con Carmen. [0:06] Me operan de urgencia, me empiezan a hacer kinesiología y se me activa un germen intrahospitalario... [0:12] Y Ricardo me llamaba sistemáticamente todos los sábados... [0:18] Le digo: 'Ricardo, estoy internado'. [0:20] Me dice: 'No te creo'. Le mando una foto... [0:37] Me dice: 'Te va a llamar mi infectóloga, se llama Pierina, está en Pinamar'. [0:57] Me puso el Rolls-Royce de Virginia Gallardo, me subís al auto, mi avión está en el aeropuerto de Mar del Plata... [1:23] Me empiezan a sacar pus de la rodilla y me dijeron: 'Si no te operamos ahora y te limpiamos la rodilla, estás complicado en serio'... [1:34] Yo siempre digo, yo le agradezco mi vida a Ricardo.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "Feavu-fGS9U",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "El día que Ricardo Fort le salvó la vida a Matias Ale #Blenderatnight",
+ "fecha": "2026-11-12T13:30:17Z",
+ "vistas": 356263,
+ "likes": 0,
+ "comentarios": 481,
+ "dur": 150,
+ "formato": "corto",
+ "x": 94.56,
+ "x_debate": 2.21,
+ "url": "https://www.youtube.com/watch?v=Feavu-fGS9U",
+ "analizado": "2026-12-10T15:07:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
