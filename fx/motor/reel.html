@@ -64,6 +64,9 @@ canvas#cv{position:absolute;inset:0;width:1080px;height:1920px}
 .vivo .chip i{width:16px;height:16px;border-radius:50%;background:#fff}
 .vivo .quien{font-family:Anton;font-size:66px;line-height:1;text-transform:uppercase;text-shadow:0 4px 20px rgba(0,0,0,.8)}
 .vivo .prog{font-size:30px;font-weight:700;opacity:.9;text-shadow:0 2px 8px #000}
+.vivo.vid{top:236px;gap:8px}
+.vivo.vid .quien{font-size:54px}
+.vivo.vid .onda{display:none}
 .onda{display:flex;gap:7px;align-items:center;height:70px}
 .onda b{display:block;width:10px;border-radius:6px;background:var(--ac)}
 /* titular de diario */
@@ -98,7 +101,11 @@ canvas#cv{position:absolute;inset:0;width:1080px;height:1920px}
 <script src="spec/__ID__.js"></script>
 <script>
 const S = window.SPEC, W = 1080, H = 1920, FPS = S.fps || 30;
-const cv = document.getElementById('cv'), cx = cv.getContext('2d');
+const cv = document.getElementById('cv'), cxMain = cv.getContext('2d');
+let cx = cxMain;                                   // se cambia temporalmente para dibujar en los lienzos de transición
+const offA = document.createElement('canvas'), offB = document.createElement('canvas');
+offA.width = offB.width = 1080; offA.height = offB.height = 1920;
+const cxA = offA.getContext('2d'), cxB = offB.getContext('2d');
 const $ = id => document.getElementById(id);
 const cl = (x, a, b) => Math.max(a, Math.min(b, x));
 const ease = x => 1 - Math.pow(1 - cl(x, 0, 1), 3);
@@ -222,8 +229,16 @@ function fondoMarca() {
 }
 
 /* un medio en pantalla completa: decide solo el encuadre según la resolución */
-function dibujarMedio(m, seg, k, golpe) {
-  const z = 1.06 + 0.10 * k + golpe;               // zoom lento (Ken Burns) + golpe de corte
+function dibujarMedio(m, seg, k, golpe, mov) {
+  // movimiento de cámara: cada escena con uno distinto (acercar, alejar, paneo a la izquierda o a la derecha)
+  mov = mov || 0;
+  let z = 1.06 + 0.10 * k + golpe;                 // zoom lento (Ken Burns) + golpe de corte
+  if (mov === 1) z = 1.20 - 0.12 * k + golpe;      // se aleja
+  if ((mov === 2 || mov === 3) && m && m.tipo !== 'recorte' && !m.sin_bucle) {
+    const f = m.foco || [.5, .42], dir = mov === 2 ? 1 : -1;
+    m = Object.assign({}, m, {foco: [cl(f[0] + dir * .16 * (k - .5) * 2, .2, .8), f[1]]}); z = 1.16 + golpe;
+  }
+  if (m && m.sin_bucle) z = 1.02 + 0.04 * k + golpe;   // la cita en video casi no se mueve: lo importante es la persona
   if (!m || m.err || !m.el) { fondoVivo(seg, ''); return; }
   if (m.tipo === 'recorte') {                      // figura recortada grande, apoyada abajo
     if (m.fondo && m.fondo.el) pintar(m.fondo, seg, [0, 0, W, H], 1.15 + .05 * k, null, 'blur(26px) brightness(.55) saturate(1.2)');
@@ -276,7 +291,7 @@ const beats = S.beats.map((b, i) => {
     o.vs = h('div', 'vs', 'VS'); d.append(o.a, o.d, o.vs); L.appendChild(d);
     o.fit = () => { for (const x of [o.a, o.d]) ajustar(x.querySelector('.v'), x.clientWidth - 30, 170, 150, 60); };
   } else if (b.tipo === 'clip' && b.clip) {
-    const v = h('div', 'vivo');
+    const v = h('div', 'vivo' + (b.clip.video ? ' vid' : ''));
     v.appendChild(h('div', 'chip', '<i></i>' + esc(b.clip.medio || 'EN VIVO')));
     if (b.clip.quien) v.appendChild(h('div', 'quien', esc(b.clip.quien)));
     if (b.clip.programa) v.appendChild(h('div', 'prog', esc(b.clip.programa)));
@@ -335,6 +350,97 @@ function subtitulos(t) {
   });
 }
 
+/* ---------- FONDO DE UNA ESCENA (en el lienzo activo) ---------- */
+async function escena(i, t, golpe, filtro) {
+  const b = beats[i].b, t0 = Math.max(0, b.t0), d = Math.max(.4, b.t1 - t0);
+  const k = cl((t - t0) / d, 0, 1);
+  // medio activo del bloque: si tiene varios, se reparten el tiempo
+  const ms = (b.media || []).filter(m => m.el && !m.err);
+  let m = null, seg = t - t0, km = k, j = 0;
+  if (ms.length) { j = Math.min(ms.length - 1, Math.floor(k * ms.length)); m = ms[j]; const p = d / ms.length; seg = t - t0 - j * p; km = cl(seg / p, 0, 1); }
+  if (m && m.tipo === 'video') await (m.sin_bucle ? buscarExacto(m, seg) : buscar(m, seg));
+  if (m && m.fondo && m.fondo.tipo === 'video' && m.fondo.el) await buscar(m.fondo, seg);
+  cx.clearRect(0, 0, W, H);
+  cx.save(); if (filtro) cx.filter = filtro;
+  if (!m && (b.tipo === 'clip' || b.aire)) aire(t, (b.clip && b.clip.radio) || '', b.tipo === 'gancho' ? 1010 : 760, b.clip && b.clip.cara, b.clip && b.clip.iniciales);
+  else if (!m) fondoVivo(t, b.pantalla || ''); else dibujarMedio(m, seg, km, golpe, (i + j) % 4);
+  cx.restore();
+  return m;
+}
+function buscarExacto(m, seg) {   // la cita: el cuadro exacto del segundo que suena (sin bucle; al final queda congelada)
+  return new Promise(res => {
+    const v = m.el, x = Math.min(Math.max(0, (m.d || 4) - .05), (m.inicio || 0) + Math.max(0, seg));
+    if (Math.abs(v.currentTime - x) < 0.004) return res();
+    const ok = () => { v.removeEventListener('seeked', ok); res(); };
+    v.addEventListener('seeked', ok); v.currentTime = x; setTimeout(ok, 1500);
+  });
+}
+
+/* ---------- TRANSICIONES (los primeros instantes de cada escena) ----------
+   congelar: al terminar un tramo de la cita en video, el último cuadro se congela en blanco y negro (la "pausa"
+             del análisis) y después barre hacia la respuesta.
+   barrido:  la escena anterior sale y la nueva entra en horizontal, con desenfoque de movimiento.
+   zoom:     la nueva escena entra desde cerca, desenfocada, mientras la anterior se abre y se desvanece.
+   luz:      fundido cruzado con un destello cálido que atraviesa la pantalla.
+   glitch:   para el remate: franjas desplazadas y separación de color durante un instante. */
+function estiloTransicion(i) {
+  const b = beats[i].b, a = beats[i - 1].b;
+  if (a.tipo === 'clip' && a.clip && a.clip.video) return ['congelar', .62];
+  if (b.tipo === 'golpe' || b.sello) return ['glitch', .26];
+  if (b.tipo === 'clip') return ['zoom', .34];
+  return [['barrido', 'luz', 'zoom', 'barrido'][i % 4], .32];
+}
+async function transicion(i, t) {
+  if (i < 1 || S.sinTransiciones) return;
+  const b = beats[i].b, t0 = Math.max(0, b.t0), tt = t - t0;
+  const [tipo, D] = estiloTransicion(i);
+  if (tt < 0 || tt >= D) return;
+  const ta = Math.max(0, beats[i - 1].b.t1 - .02);        // la escena anterior, en su último instante
+  cxB.clearRect(0, 0, W, H); cxB.drawImage(cv, 0, 0);       // B = escena nueva (ya dibujada)
+  cx = cxA; await escena(i - 1, ta, 0); cx = cxMain;          // A = escena anterior
+  const e = ease(tt / D), mov = Math.sin(Math.PI * cl(tt / D, 0, 1));
+  const X = cxMain;
+  X.save(); X.clearRect(0, 0, W, H);
+  if (tipo === 'congelar') {
+    const f = .42;                                          // primero, la pausa; después, el barrido
+    if (tt < D * f) {
+      const q = tt / (D * f);
+      X.filter = 'grayscale(1) contrast(1.2) brightness(' + (1.25 - .3 * q) + ')';
+      X.translate(W / 2, H / 2); X.scale(1 + .05 * q, 1 + .05 * q); X.drawImage(offA, -W / 2, -H / 2); X.setTransform(1, 0, 0, 1, 0, 0);
+      X.filter = 'none'; X.fillStyle = 'rgba(255,255,255,' + (.55 * (1 - cl(q * 4, 0, 1))) + ')'; X.fillRect(0, 0, W, H);
+    } else {
+      const q = ease((tt - D * f) / (D * (1 - f))), bl = 26 * Math.sin(Math.PI * q);
+      X.filter = 'grayscale(1) blur(' + bl + 'px)'; X.drawImage(offA, -q * W, 0);
+      X.filter = 'blur(' + bl + 'px)'; X.drawImage(offB, (1 - q) * W, 0);
+    }
+  } else if (tipo === 'barrido') {
+    const bl = 30 * mov;
+    X.filter = 'blur(' + bl + 'px)'; X.drawImage(offA, -e * W * 1.05, 0); X.drawImage(offB, (1 - e) * W * 1.05, 0);
+  } else if (tipo === 'zoom') {
+    X.globalAlpha = 1 - e; X.filter = 'blur(' + (18 * e) + 'px)';
+    X.translate(W / 2, H / 2); X.scale(1 + .35 * e, 1 + .35 * e); X.drawImage(offA, -W / 2, -H / 2); X.setTransform(1, 0, 0, 1, 0, 0);
+    X.globalAlpha = e; X.filter = 'blur(' + (22 * (1 - e)) + 'px)';
+    const z = 1.3 - .3 * e; X.translate(W / 2, H / 2); X.scale(z, z); X.drawImage(offB, -W / 2, -H / 2); X.setTransform(1, 0, 0, 1, 0, 0);
+  } else if (tipo === 'luz') {
+    X.drawImage(offB, 0, 0); X.globalAlpha = 1 - e; X.drawImage(offA, 0, 0); X.globalAlpha = 1;
+    X.globalCompositeOperation = 'screen';
+    const gx = -300 + e * (W + 600), g = X.createRadialGradient(gx, H * .4, 40, gx, H * .4, 900);
+    g.addColorStop(0, 'rgba(255,236,190,' + (.85 * mov) + ')'); g.addColorStop(.45, 'rgba(255,170,60,' + (.35 * mov) + ')'); g.addColorStop(1, 'rgba(255,120,0,0)');
+    X.fillStyle = g; X.fillRect(0, 0, W, H);
+  } else if (tipo === 'glitch') {
+    X.drawImage(offB, 0, 0);
+    const n = 14, fr = Math.floor(t * FPS);
+    for (let k2 = 0; k2 < n; k2++) {
+      const r = Math.abs(Math.sin((k2 + 1) * 12.9898 + fr * 78.233)) % 1, y = Math.floor((k2 / n) * H), hh = Math.ceil(H / n);
+      const dx = (r - .5) * 160 * (1 - e), src = r > .7 ? offA : offB;
+      X.drawImage(src, 0, y, W, hh, dx, y, W, hh);
+    }
+    X.globalCompositeOperation = 'lighter'; X.globalAlpha = .35 * (1 - e);
+    X.filter = 'hue-rotate(90deg)'; X.drawImage(offB, 14 * (1 - e), 0); X.filter = 'hue-rotate(-90deg)'; X.drawImage(offB, -14 * (1 - e), 0);
+  }
+  X.restore();
+}
+
 /* ---------- RENDER DE UN CUADRO ---------- */
 let listo = false;
 async function render(t) {
@@ -342,15 +448,8 @@ async function render(t) {
   const o = beats[i], b = o.b, t0 = Math.max(0, b.t0), d = Math.max(.4, b.t1 - t0);
   const k = cl((t - t0) / d, 0, 1);
   const golpe = i > 0 ? .10 * (1 - ease(prog(t, t0, .28))) : 0;
-  // medio activo del bloque: si tiene varios, se reparten el tiempo
-  const ms = (b.media || []).filter(m => m.el && !m.err);
-  let m = null, seg = t - t0, km = k;
-  if (ms.length) { const j = Math.min(ms.length - 1, Math.floor(k * ms.length)); m = ms[j]; const p = d / ms.length; seg = t - t0 - j * p; km = cl(seg / p, 0, 1); }
-  if (m && m.tipo === 'video') await buscar(m, seg + (m.inicio || 0) * 0);
-  if (m && m.fondo && m.fondo.tipo === 'video' && m.fondo.el) await buscar(m.fondo, seg);
-  cx.clearRect(0, 0, W, H);
-  if (!m && (b.tipo === 'clip' || b.aire)) aire(t, (b.clip && b.clip.radio) || '', b.tipo === 'gancho' ? 1010 : 760, b.clip && b.clip.cara, b.clip && b.clip.iniciales);
-  else if (!m) fondoVivo(t, b.pantalla || ''); else dibujarMedio(m, seg, km, golpe);
+  const m = await escena(i, t, golpe);
+  await transicion(i, t);
   $('cred').textContent = m && m.credito ? m.credito : (b.credito || '');
   // capas de texto
   beats.forEach((x, j) => { x.lay.style.opacity = j === i ? 1 : 0; });
