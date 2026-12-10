@@ -4273,6 +4273,249 @@
    ],
    "prueba": false,
    "portada": true
+  },
+  "20261210-115136-en-radio-10-lloran-tres-anos-d": {
+   "id": "20261210-115136-en-radio-10-lloran-tres-anos-d",
+   "estado": "muestra",
+   "creado": "2026-12-10T11:56:53-03:00",
+   "programado": "2026-12-10T11:54:42-03:00",
+   "hora": "11:49",
+   "noticia": {
+    "id": "c6f4885958",
+    "titulo": "Tres años de Milei: baja de la inflación y equilibrio fiscal, pero con caída del empleo, el consumo y la producción",
+    "fuente": "Mercurio Noticias",
+    "fuentes": [
+     "Mercurio Noticias",
+     "Región Mar del Plata",
+     "Informate Salta",
+     "Info del Estero",
+     "Elonce.com",
+     "Diario Neuquino",
+     "Rosario Finanzas"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR09HTklXR2o4YkQwdE9Bd3Y3MFU5bVg3R0pQQnIzaHdDZGE1SXh2ODQ2ZkxvblRYbElnaU53NlcwX1BnaFExb2NkZ0N6ZjBlX1VWVDI1RFZfQzJ2WEZsUGlSbmNZRGZrYkJRc01rZFVrQW1xVFNZQ2E4cXdvd01aN3Ixd3NUUHlCai1KTVZLVUZoSThxdk1xUnZXR3dLYVZKcTNZaFZiVjl6T2xjQk80aE9pMC1LcnUzRUhWYm9Da2lrbUVucjE5V3FBenFBRHptMGFKYWc5VUhBN0l4R1B2elR0N0dSWHhzNGFXS2p5cF9RMUI0VlJDUTlUSlY?oc=5",
+    "tema": "economia"
+   },
+   "guion": {
+    "formato": "dato_bomba",
+    "estructura": "",
+    "fuente_id": "M5",
+    "noticia": 0,
+    "tesis": "En Radio 10 lloran tres años de gestión mientras los números económicos demuestran que el país mejoró drásticamente.",
+    "argumentos": [
+     "Los medios opositores inventan un balance catastrófico para ocultar el fracaso de su propio gobierno.",
+     "El riesgo país cayó a la mitad en comparación directa con el final de la gestión de Alberto Fernández.",
+     "La única desgracia que lamentan los relatores K es haber perdido el manejo discrecional de la caja."
+    ],
+    "datos_usados": [
+     "Riesgo país el 9 de diciembre de 2023, antes de que asumiera Milei: 1.920 puntos",
+     "Riesgo país hoy: 911 puntos"
+    ],
+    "personas": [
+     "pablo-duggan"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Llevan 3 años llorando default y la realidad los aplastó.",
+      "pantalla": "3 AÑOS DE LLANTO K",
+      "acentos": [
+       "3 AÑOS"
+      ],
+      "etiqueta": "OJO",
+      "actuacion": "sobrador, rápido, directo a cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "microphone in radio studio dark lighting"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-radio10-20261210-1101",
+      "frase": "hoy se cumplen 3 años de desgracia de este gobierno, 3 años exactos, 10 de diciembre",
+      "pantalla": "3 años de desgracia",
+      "texto_parte": "hoy se cumplen 3 años de desgracia de este gobierno, 3 años exactos, 10 de diciembre, 3 años de gobierno de Javier Milei.",
+      "_nombrados": [
+       [
+        12.64,
+        "javier-milei"
+       ]
+      ],
+      "voz": "«3 años de desgracia»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Te meten en la cabeza que estamos en el peor de los mundos, pero te escupen discursos sin mirar los números reales.",
+      "pantalla": "DISCURSO SIN DATOS",
+      "acentos": [
+       "sin mirar"
+      ],
+      "actuacion": "indignado pero con una sonrisa irónica",
+      "imagen": {
+       "persona": "",
+       "escena": "radio broadcast microphone close up"
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Mirá cómo será la supuesta desgracia que el riesgo país se desplomó a la mitad de lo que heredamos.",
+      "comparacion": {
+       "izq": {
+        "titulo": "Alberto Fernández",
+        "valor": "1.920 pts"
+       },
+       "der": {
+        "titulo": "Hoy",
+        "valor": "911 pts"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "baja la voz para marcar el contraste de los datos financieros",
+      "imagen": {
+       "persona": "",
+       "escena": "financial chart going down green numbers"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Dejaron un país completamente fundido y hoy los números marcan un camino totalmente diferente.",
+      "dato": {
+       "valor": "911",
+       "label": "puntos de riesgo país hoy",
+       "fuente": "BCRA"
+      },
+      "actuacion": "marcando cada número con firmeza y autoridad",
+      "imagen": {
+       "persona": "",
+       "escena": "argentinian flag abstract background"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "La única desgracia que realmente lloran es haber perdido la caja para siempre.",
+      "pantalla": "PERDIERON LA CAJA",
+      "sello": "CHAU CAJA",
+      "actuacion": "filoso, mirando fijo al celular",
+      "imagen": {
+       "persona": "",
+       "escena": "empty safe box open"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Si te parece una desgracia, avisame qué festejan en Radio 10.",
+      "pantalla": "¿QUÉ FESTEJAN EN RADIO 10?",
+      "actuacion": "desafiante, dejando el gancho abierto para los comentarios",
+      "imagen": {
+       "persona": "",
+       "escena": "microphone in radio studio"
+      }
+     }
+    ],
+    "caption": "Tres años de puro llanto en la radio mientras los números económicos se dan vuelta por completo. ¿Seguís creyendo el relato?",
+    "hashtags": [
+     "milei",
+     "radio10",
+     "politica",
+     "argentina"
+    ],
+    "titulo_youtube": "Tres años de llanto K: los datos que Pablo Duggan no quiere ver",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "dato_bomba",
+    "tono": "dato_bomba",
+    "motor": "v2",
+    "idea": {
+     "formato": "dato_bomba",
+     "estructura": "dato_bomba",
+     "fuente": "M5",
+     "clip": "clip-radio10-20261210-1101",
+     "gancho_voz": "Cumplen 3 años de llorar porque la economía no reventó.",
+     "gancho_pantalla": "3 AÑOS DE LLANTO K",
+     "conflicto": "En Radio 10 hacen un balance catastrófico por cumplirse tres años de la gestión de Milei.",
+     "giro": "Te hablan de desgracia económica, pero el riesgo país pasó de 1.920 puntos con Alberto a 911 puntos hoy.",
+     "remate": "La única desgracia que lloran es haber perdido la caja.",
+     "por_que_comentan_los_rivales": "Van a saltar a remarcar la caída del empleo y el consumo para tapar el orden fiscal.",
+     "por_que_comparten_los_propios": "Pone blanco sobre negro frente al relato de los tres años de supuesta catástrofe.",
+     "datos": [
+      "Riesgo país el 9 de diciembre de 2023, antes de que asumiera Milei: 1.920 puntos",
+      "Riesgo país hoy: 911 puntos"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 35,
+       "motivo": "Buen contraste entre la queja vacua y el desplome del riesgo país. Datos sólidos."
+      },
+      {
+       "i": 1,
+       "total": 38,
+       "motivo": "Excelente contraste histórico con el 1.314% de suba del dólar blue. Respaldo perfecto y altísimo potencial de discusión."
+      },
+      {
+       "i": 2,
+       "total": 21,
+       "motivo": "Descartada por respaldo menor a 7. El clip habla de reglas carcelarias y los datos aportan inflación vieja, falta conexión directa y contundente."
+      },
+      {
+       "i": 3,
+       "total": 33,
+       "motivo": "Muy buen dato local de la provincia de Buenos Aires, genera indignación inmediata y reenvíos."
+      },
+      {
+       "i": 4,
+       "total": 37,
+       "motivo": "Poderoso: contrasta el 25,5% de diciembre 2023 con el 2,2% actual. Discusión asegurada con los K."
+      },
+      {
+       "i": 5,
+       "total": 39,
+       "motivo": "La mejor de todas. Aniversario de 3 años, cruce perfecto de riesgo país (1.920 a 911), ragebait puro, indigna al rival y moviliza a los nuestros."
+      }
+     ],
+     "elegida": 5,
+     "gancho_voz_mejorado": "Llevan 3 años llorando default y la realidad los aplastó.",
+     "gancho_pantalla_mejorado": "3 AÑOS DE LLANTO K",
+     "notas_para_el_guionista": "Cortar directo al llanto de Radio 10 y meter el drop de los números del riesgo país sin anestesia. Ritmo acelerado, cero introducciones tibias."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 38.06,
+   "potencial": 0.8648,
+   "caption": "Tres años de puro llanto en la radio mientras los números económicos se dan vuelta por completo. ¿Seguís creyendo el relato?\n\n📰 Fuente: Mercurio Noticias, Región Mar del Plata, Informate Salta\n🎧 Audio: la mañana de Radio 10, Radio 10 · 10/12/2026\n\n#milei #radio10 #politica #Argentina #VaraLibertaria",
+   "titulo_youtube": "Tres años de llanto K: los datos que Pablo Duggan no quiere ver",
+   "trial": true,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "dato_bomba"
+    ],
+    [
+     "hora",
+     "11:49"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 50
   }
  },
  "brazos": {
@@ -4297,7 +4540,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 3
+    "usos": 4
    }
   },
   "tono": {
@@ -4535,6 +4778,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "11:49": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -4546,7 +4794,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -4677,7 +4925,7 @@
    "dato_bomba": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "antes_ahora": {
     "ok": 0.0,
@@ -4699,7 +4947,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   }
  },
@@ -6756,6 +7004,66 @@
    ],
    "fondo": "foto",
    "issue": 48
+  },
+  "placa-20261210-114937-tres-anos-de-milei-baja-": {
+   "id": "placa-20261210-114937-tres-anos-de-milei-baja-",
+   "estado": "muestra",
+   "creado": "2026-12-10T11:49:40-03:00",
+   "programado": "2026-12-10T11:47:40-03:00",
+   "hora": "11:47",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Tres años de Milei: baja de la inflación y equilibrio fiscal, pero con caída del empleo, el consumo y la producción",
+    "titulo": "",
+    "pregunta": "¿Mérito del gobierno o casualidad?",
+    "caption": "Tres años de Milei: baja de la inflación y equilibrio fiscal, pero con caída del empleo, el consumo y la producción 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Tres años de Milei: baja de la inflación y equilibrio fiscal, pero con caída del empleo, el consumo y la producción 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Mercurio Noticias, Región Mar del Plata, Informate Salta\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "c6f4885958",
+    "titulo": "Tres años de Milei: baja de la inflación y equilibrio fiscal, pero con caída del empleo, el consumo y la producción",
+    "fuente": "Mercurio Noticias",
+    "fuentes": [
+     "Mercurio Noticias",
+     "Región Mar del Plata",
+     "Informate Salta",
+     "Info del Estero",
+     "Elonce.com",
+     "Diario Neuquino",
+     "Rosario Finanzas"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR09HTklXR2o4YkQwdE9Bd3Y3MFU5bVg3R0pQQnIzaHdDZGE1SXh2ODQ2ZkxvblRYbElnaU53NlcwX1BnaFExb2NkZ0N6ZjBlX1VWVDI1RFZfQzJ2WEZsUGlSbmNZRGZrYkJRc01rZFVrQW1xVFNZQ2E4cXdvd01aN3Ixd3NUUHlCai1KTVZLVUZoSThxdk1xUnZXR3dLYVZKcTNZaFZiVjl6T2xjQk80aE9pMC1LcnUzRUhWYm9Da2lrbUVucjE5V3FBenFBRHptMGFKYWc5VUhBN0l4R1B2elR0N0dSWHhzNGFXS2p5cF9RMUI0VlJDUTlUSlY?oc=5",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 49
   }
  },
  "fotos_pedidas": {
