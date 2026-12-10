@@ -2867,6 +2867,165 @@
      "_error": null
     }
    }
+  },
+  "20261209-213506-milei-saludo-a-la-militancia-y": {
+   "id": "20261209-213506-milei-saludo-a-la-militancia-y",
+   "estado": "pendiente",
+   "creado": "2026-12-09T21:39:07-03:00",
+   "programado": "2026-12-09T21:38:57-03:00",
+   "hora": "21:33",
+   "noticia": {
+    "id": "fea1bfb1f2",
+    "titulo": "Milei saludó a la militancia y habló de la fórmula para 2027",
+    "fuente": "Clarin.com",
+    "fuentes": [
+     "Clarin.com",
+     "Clarín",
+     "Agencia Noticias Argentinas",
+     "El Destape",
+     "La Voz del Interior",
+     "Impacto Castex"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0VlSmJETG5VSExESDBkbW5hcXM5SjBidDJsS3liSTR3VFRhdzdUc09UQ0QyRVFoVmMyX3FQZ1ItSDdtdUV0VGNMZHRic1hBdGlQSlY3b2hPRTY5YjJ1TTNTU0Y4M0hzdHdzVUJfQUVDUGQ0X0k3LUJ1U2twTjlKckJKZEVqV0pMOGRaWlJMVlM0YVRlVy1WVDFuT1J4R2FRNEhkTVpHQ1dESHdIQnY2elFCRmNtcVA2T1lzVWxlZjRnbjVSOGVmT2l0NEJvVm9KQ3FKaGdmV2U?oc=5",
+    "tema": "economia"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "EL 70% NO QUIERE VOLVER",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "¿Escuchaste lo que dijo Milei en la tarde de la AM 750?",
+      "imagen": "javier-milei-serio-foto",
+      "extras": [
+       "toma-javier-milei-u3ef12220",
+       "auto-javier-milei-cumbre-mercosur-montevideo"
+      ]
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-am750-20261209-1818",
+      "voz": "",
+      "texto_parte": "No tengo duda que vamos a ganar en primera vuelta, el 70% de los argentinos no quiere volver atrás, los únicos que quieren volver atrás son los parásitos, si lo que han hecho tanto daño a este país, una fórmula Milei Milei",
+      "_nombrados": []
+     },
+     {
+      "visual": "ironia",
+      "voz": "Claro, los únicos ofendidos son los que vivieron del Estado durante décadas.",
+      "pantalla": "SE OFENDIERON LOS DE SIEMPRE",
+      "sello": "VERDAD",
+      "imagen": "javier-milei-contento-balcon-foto",
+      "extras": [
+       "toma-javier-milei-u9e278a51"
+      ]
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Pensar que con Alberto el dólar blue volaba y hoy la brecha es de casi cero.",
+      "izq": {
+       "titulo": "Dólar Alberto",
+       "valor": "+1.314%"
+      },
+      "der": {
+       "titulo": "Dólar Milei",
+       "valor": "+68%"
+      },
+      "imagen": "luis-toto-caputo-pensativo-foto",
+      "extras": [
+       "toma-caputo-ub5af3666"
+      ]
+     },
+     {
+      "visual": "dato",
+      "voz": "Y la inflación ya clavó un 2,2% en octubre, bien lejos de la pesada herencia.",
+      "valor": "2,2%",
+      "etiqueta": "INFLACIÓN MENSUAL INDEC",
+      "direccion": "baja"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Te acordás cuando el kirchnerismo te pisaba el sueldo y te hablaba de solidaridad?",
+      "pantalla": "¿Volver al pasado?",
+      "imagen": "cristina-kirchner-entrelazando-manos-cara-enojada-foto",
+      "extras": [
+       "toma-cristina-kirchner-uaa3e6a52"
+      ]
+     }
+    ],
+    "caption": "Javier Milei habló de la fórmula para 2027 y dejó en claro que el setenta por ciento de los argentinos no quiere volver atrás. Mientras tanto, los de siempre se quejan en la radio. ¿A quién votás el año que viene?",
+    "hashtags": [
+     "#Milei2027",
+     "#FuerzasDelCielo",
+     "#PoliticaArgentina",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "Milei marcó la cancha y habló de la fórmula para 2027",
+    "es_humor": false,
+    "foto_que_falta": "",
+    "_nota_calidad": 4.0
+   },
+   "estilo": {
+    "tono": "dato_frio",
+    "gancho": "te_acordas",
+    "cierre": "dedicatoria",
+    "duracion": "medio",
+    "angulo": "clip",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "alerta",
+   "duracion": 37.32,
+   "potencial": 0.98,
+   "caption": "Javier Milei habló de la fórmula para 2027 y dejó en claro que el setenta por ciento de los argentinos no quiere volver atrás. Mientras tanto, los de siempre se quejan en la radio. ¿A quién votás el año que viene?\n\n📰 Fuente: Clarin.com, Clarín, Agencia Noticias Argentinas\n🎧 Audio: la tarde de la AM 750, AM 750 · 09/12/2026\n\n#Milei2027 #FuerzasDelCielo #PoliticaArgentina #Milei #VaraLibertaria",
+   "titulo_youtube": "Milei marcó la cancha y habló de la fórmula para 2027",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tono",
+     "dato_frio"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "dedicatoria"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "hora",
+     "21:33"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ],
+    [
+     "angulo",
+     "clip"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 33
   }
  },
  "brazos": {
@@ -2891,7 +3050,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 0.1915,
-    "usos": 1
+    "usos": 2
    }
   },
   "tono": {
@@ -2908,7 +3067,7 @@
    "dato_frio": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "relato_suspenso": {
     "ok": 0.0,
@@ -2940,7 +3099,7 @@
    "te_acordas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 5
+    "usos": 6
    },
    "spoiler": {
     "ok": 0.0,
@@ -2967,7 +3126,7 @@
    "dedicatoria": {
     "ok": 0.1523,
     "mal": 0.2477,
-    "usos": 1
+    "usos": 2
    }
   },
   "tema_visual": {
@@ -2999,7 +3158,7 @@
    "alerta": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    }
   },
   "tema": {
@@ -3021,7 +3180,7 @@
    "economia": {
     "ok": 0.6476999999999999,
     "mal": 0.5523,
-    "usos": 5
+    "usos": 6
    }
   },
   "hora": {
@@ -3094,6 +3253,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "21:33": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -3105,7 +3269,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "gemini:Puck": {
     "ok": 0.8,
@@ -3189,7 +3353,7 @@
    "clip": {
     "ok": 2.1523,
     "mal": 0.2477,
-    "usos": 3,
+    "usos": 4,
     "sembrado": true
    }
   },
@@ -3197,7 +3361,7 @@
    "con": {
     "ok": 0.8,
     "mal": 1.3,
-    "usos": 11
+    "usos": 12
    },
    "sin": {
     "ok": 0.0,
@@ -3265,7 +3429,8 @@
   "e1753404ea",
   "4852c5b330",
   "99db706b08",
-  "6b0f7e6745"
+  "6b0f7e6745",
+  "fea1bfb1f2"
  ],
  "fotos_demanda": {
   "Javier Milei": {
