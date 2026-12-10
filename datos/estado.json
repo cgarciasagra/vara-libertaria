@@ -5917,6 +5917,269 @@
    "prueba": false,
    "portada": true,
    "issue": 63
+  },
+  "20261210-175922-villarruel-habilito-bonos-mill": {
+   "id": "20261210-175922-villarruel-habilito-bonos-mill",
+   "estado": "muestra",
+   "creado": "2026-12-10T18:08:06-03:00",
+   "programado": "2026-12-10T18:03:41-03:00",
+   "hora": "17:58",
+   "noticia": {
+    "id": "fx-villarruel-habilito-bonos-millonarios-y-",
+    "titulo": "Villarruel metió bonos millonarios en el Senado y el peronismo aplaude",
+    "fuente": "Pan y circo (Jonatan Viale), Radio Rivadavia",
+    "fuentes": [
+     "Pan y circo (Jonatan Viale), Radio Rivadavia"
+    ],
+    "link": "",
+    "tema": "Aumentos y bonos en el Senado"
+   },
+   "guion": {
+    "formato": "contradiccion",
+    "estructura": "",
+    "fuente_id": "M0",
+    "noticia": null,
+    "tesis": "Villarruel habilitó bonos millonarios y aguinaldo extra en el Senado mientras el país sostiene el esfuerzo del ajuste fiscal.",
+    "argumentos": [
+     "Villarruel decretó aumentos y bonos navideños para el personal del Senado.",
+     "Un asesor categoría A1 cobra 2.500.000 pesos más aguinaldo y bonos extra.",
+     "El peronismo y la casta legislativa festejan con la plata del contribuyente."
+    ],
+    "datos_usados": [
+     "Sueldo categoría A1 de un asesor: 2.500.000 pesos",
+     "Bono de diciembre de 500.000 pesos",
+     "Bono de enero de 150.000 pesos"
+    ],
+    "personas": [
+     "victoria-villarruel"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Villarruel metió bonos millonarios en el Senado y el peronismo aplaude.",
+      "pantalla": "Bonos y aguinaldo extra en el Senado",
+      "acentos": [
+       "Bonos millonarios"
+      ],
+      "etiqueta": "OJO",
+      "actuacion": "incrédulo, sobrador, arranca fuerte con tono filoso",
+      "imagen": {
+       "persona": "victoria-villarruel"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Mientras en la calle se hace un esfuerzo titánico y diario para mantener el equilibrio fiscal, no gastar de más y bancar la parada económica, en el Congreso de la Nación se armó la fiesta grande de fin de año pero con la plata totalmente ajena del contribuyente.",
+      "pantalla": "La fiesta de la casta",
+      "acentos": [],
+      "actuacion": "indignado pero con ironía porteña",
+      "imagen": {
+       "escena": "argentine pesos bills close up"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-0",
+      "tramo": 1,
+      "pantalla": "Llegó Mamá Noel Villarruel",
+      "texto_parte": "Llegó Mamá Noel Villaruel. Quiero avisarles, dame un poquito de Navidad.",
+      "_corte": [
+       0.0,
+       4.78
+      ],
+      "_nombrados": [
+       [
+        17.77,
+        "nombre:Llegó Mamá"
+       ],
+       [
+        18.53,
+        "nombre:Mamá Noel"
+       ]
+      ],
+      "voz": "«Llegó Mamá Noel Villarruel»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Te hablan todo el santo día de empatía social, de solidaridad obligatoria y de supuestos derechos adquiridos que supuestamente hay que defender a capa y espada, pero apenas tienen la lapicera fácil y el poder en las manos se aseguran su propio aguinaldo doble y extras navideños inalcanzables.",
+      "pantalla": "Doble aguinaldo para pocos",
+      "acentos": [],
+      "actuacion": "rápido, marcando los números con desprecio",
+      "imagen": {
+       "escena": "argentine national congress building exterior"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-0",
+      "tramo": 2,
+      "pantalla": "La vicepresidente más populista",
+      "texto_parte": "Porque la vicepresidente más populista de la historia, sin lugar a duda, le mandamos un beso a Victoria,",
+      "_corte": [
+       4.66,
+       10.12
+      ],
+      "_nombrados": [],
+      "voz": "«La vicepresidente más populista»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Claro, qué fácil y qué cómodo resulta ser sumamente generoso con el bolsillo ajeno cuando el que termina pagando los platos rotos, la fiesta y los despilfarros es siempre exactamente el mismo laburante común que se levanta de madrugada para tomarse dos colectivos.",
+      "pantalla": "Paga el laburante",
+      "acentos": [],
+      "actuacion": "canchero, mirando fijo a cámara",
+      "imagen": {
+       "escena": "buenos aires street commuter morning"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-0",
+      "tramo": 3,
+      "pantalla": "Aumento para todos en el Senado",
+      "texto_parte": "decretó aumento para todos en el Senado. ¿Por qué no tenemos una Villarruel acá? Es un chiste.",
+      "_corte": [
+       10.58,
+       18.06
+      ],
+      "_nombrados": [
+       [
+        62.74,
+        "villarruel"
+       ]
+      ],
+      "voz": "«Aumento para todos en el Senado»"
+     },
+     {
+      "visual": "golpe",
+      "voz": "Aplaudís el despilfarro porque total, la cuenta la paga el boludo de laburo.",
+      "pantalla": "La cuenta la pagás vos",
+      "sello": "Con la tuya",
+      "actuacion": "remate seco, mirando desafiante",
+      "imagen": {
+       "escena": "empty wallet close up"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Villarruel metió bonos millonarios en el Senado y el peronismo aplaude, ¿te quedan dudas de que son todos socios?",
+      "pantalla": "¿Son todos socios?",
+      "actuacion": "cierre filoso conectando con el principio",
+      "imagen": {
+       "persona": "victoria-villarruel"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "BONOS EN EL SENADO",
+     "acento": "MILLONARIOS"
+    },
+    "caption": "Villarruel habilitó bonos y aguinaldo extra en el Senado y la casta festeja con la nuestra. Mientras tanto te piden ajuste.",
+    "hashtags": [
+     "villarruel",
+     "senado",
+     "casta",
+     "politica",
+     "argentina"
+    ],
+    "titulo_youtube": "Villarruel metió bonos millonarios en el Senado y el peronismo aplaude",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "contradiccion",
+    "tono": "contradiccion",
+    "motor": "v2",
+    "idea": {
+     "formato": "contradiccion",
+     "estructura": "",
+     "fuente": "M0",
+     "clip": "clip-rivadavia-20261210-1619-0",
+     "gancho_voz": "Villarruel metió bonos en el Senado y el peronismo aplaude.",
+     "gancho_pantalla": "Bonos en el Senado con la nuestra",
+     "conflicto": "Jonatan Viale destapó en Radio Rivadavia que Villarruel habilitó el pago de dos bonos de fin de año y un doble aguinaldo para los trabajadores del Senado.",
+     "giro": "Te quejás del ajuste, pero cuando la casta legislativa se reparte millones con la tuya, te hacés el sordo.",
+     "remate": "Aplaudís el despilfarro porque total, la cuenta la paga el boludo de laburo.",
+     "por_que_comentan_los_rivales": "Van a saltar a decir que es un derecho adquirido y que la casta no es solo de ellos.",
+     "por_que_comparten_los_propios": "Ideal para mandárselo al amigo que defiende a los políticos sin mirar el bolsillo ajeno.",
+     "datos": [
+      "Villarruel habilitó el pago de dos bonos de fin de año para los trabajadores del Senado",
+      "Sueldo categoría A1 de un asesor: 2.500.000 pesos",
+      "Bono de diciembre de 500.000 pesos y bono de enero de 150.000 pesos"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 23,
+       "motivo": "Frena el dedo: 7, Claridad: 8, Novedad: 8, Comentarios rival: 7, Compartidos: 7, Respaldo: 7. Supera el corte de respaldo."
+      },
+      {
+       "i": 1,
+       "total": 22,
+       "motivo": "Frena el dedo: 7, Claridad: 7, Novedad: 6, Comentarios rival: 7, Compartidos: 7, Respaldo: 7. Supera el corte de respaldo."
+      },
+      {
+       "i": 2,
+       "total": 21,
+       "motivo": "Frena el dedo: 7, Claridad: 6, Novedad: 7, Comentarios rival: 7, Compartidos: 6, Respaldo: 7. Supera el corte de respaldo."
+      },
+      {
+       "i": 3,
+       "total": 20,
+       "motivo": "Frena el dedo: 6, Claridad: 7, Novedad: 5, Comentarios rival: 6, Compartidos: 6, Respaldo: 8. Tema ya visitado con variaciones."
+      },
+      {
+       "i": 4,
+       "total": 20,
+       "motivo": "Frena el dedo: 7, Claridad: 7, Novedad: 6, Comentarios rival: 6, Compartidos: 6, Respaldo: 7. Supera el corte de respaldo."
+      },
+      {
+       "i": 5,
+       "total": 23,
+       "motivo": "Frena el dedo: 7, Claridad: 8, Novedad: 6, Comentarios rival: 7, Compartidos: 7, Respaldo: 8. Supera el corte de respaldo."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Villarruel metió bonos millonarios en el Senado y el peronismo aplaude.",
+     "gancho_pantalla_mejorado": "Bonos y aguinaldo extra en el Senado",
+     "notas_para_el_guionista": "Arrancar directo con el sueldo de 2.5 millones y el bono de medio palo para contrastar con el ajuste. Ir al grano sin vueltas."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 77.15,
+   "potencial": null,
+   "caption": "Villarruel habilitó bonos y aguinaldo extra en el Senado y la casta festeja con la nuestra. Mientras tanto te piden ajuste.\n\n📰 Fuente: Pan y circo (Jonatan Viale), Radio Rivadavia\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n\n#villarruel #senado #casta #Milei #VaraLibertaria",
+   "titulo_youtube": "Villarruel metió bonos millonarios en el Senado y el peronismo aplaude",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "contradiccion"
+    ],
+    [
+     "hora",
+     "17:58"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 67
   }
  },
  "brazos": {
@@ -5924,7 +6187,7 @@
    "largo": {
     "ok": 3.2019,
     "mal": 0.6980999999999999,
-    "usos": 7,
+    "usos": 8,
     "sembrado": true
    },
    "extendido": {
@@ -6093,7 +6356,7 @@
    "17:58": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "18:30": {
     "ok": 0.2019,
@@ -6220,7 +6483,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 11
+    "usos": 12
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -6346,7 +6609,7 @@
    "contradiccion": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "dato_bomba": {
     "ok": 0.0,
@@ -6398,7 +6661,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 8
+    "usos": 9
    }
   }
  },
@@ -9202,6 +9465,69 @@
    ],
    "fondo": "foto",
    "issue": 65
+  },
+  "placa-20261210-175816-se-dictamino-el-presupue": {
+   "id": "placa-20261210-175816-se-dictamino-el-presupue",
+   "estado": "muestra",
+   "creado": "2026-12-10T17:58:39-03:00",
+   "programado": "2026-12-10T17:57:38-03:00",
+   "hora": "17:57",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades",
+    "titulo": "",
+    "pregunta": "¿Mérito del gobierno o casualidad?",
+    "caption": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Perfil, TN\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "d846ba67d1",
+    "titulo": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Perfil",
+     "TN",
+     "La Noticia Web",
+     "Diario Río Negro",
+     "Nexofin",
+     "Canal 12 Web",
+     "AIM Digital",
+     "BHInfo",
+     "Infonews"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 66
   }
  },
  "fotos_pedidas": {
