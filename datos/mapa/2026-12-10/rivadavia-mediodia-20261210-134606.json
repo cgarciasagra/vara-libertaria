@@ -1,0 +1,40 @@
+{
+"id": "rivadavia-mediodia-20261210-134606",
+"fecha": "2026-12-10T13:46:06-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 10/12 a las 13:45",
+"resumen": "En el programa se analizan los datos mixtos de la economía con sectores en recuperación y otros estancados, se expone un caso de corrupción en la policía bonaerense y se repasan encuestas de imagen de dirigentes políticos.",
+"hablantes": [
+"la conductora Cristina Pérez",
+"un columnista Gustavo"
+],
+"argumentos": [
+{
+"tesis": "El equilibrio fiscal es fundamental para evitar una crisis mayor y lograr estabilidad económica.",
+"quien": "Mauricio Macri",
+"postura": "a_favor_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "13:32",
+"fin": "14:10",
+"quien": "la conductora Cristina Pérez",
+"cita": "Hay varias cosas en el trasfondo de la detención de seis policías en la superintendencia de la policía en Puente 12 y aparentemente hay escuchas policiales, escuchas judiciales, obviamente, donde esto queda demostrado. Son dos cuestiones. Recaudación ilegal en eventos públicos, que esto no sorprende, no sorprende. Pero la otra cuestión es que al parecer se quedaban con viandas que eran para los policías.",
+"tipo": "indignacion",
+"tema": "Corrupción policial en la Bonaerense",
+"por_que_explota": "Genera mucha bronca ver que jefes policiales corruptos le roben la comida y los viáticos a los subalternos que están en la calle.",
+"respuesta_posible": "La casta policial de siempre que maneja la Bonaerense. Con mano dura y orden esto se termina.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 812.0,
+"fin_s": 850.0,
+"clip": "clip-rivadavia-mediodia-20261210-1346-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
