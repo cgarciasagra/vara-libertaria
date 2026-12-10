@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 10/12/2026 05:07_
+_Actualizado: 10/12/2026 11:42_
 
 **Reels publicados:** 7 · **Reels por día ahora:** 3
 
@@ -9,9 +9,9 @@ _Actualizado: 10/12/2026 05:07_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | gremios | 1 | 50% |
-| economia | 7 | 43% |
 | politica | 7 | 40% |
 | kirchnerismo | 6 | 40% |
+| economia | 8 | 39% |
 
 ## Tono
 
@@ -21,7 +21,7 @@ _Actualizado: 10/12/2026 05:07_
 | burla_exagerada | 2 | 50% |
 | cargada_futbolera | 5 | 47% |
 | relato_suspenso | 5 | 40% |
-| dato_frio | 6 | 33% |
+| dato_frio | 7 | 29% |
 
 ## Tipo de gancho
 
@@ -31,14 +31,14 @@ _Actualizado: 10/12/2026 05:07_
 | dato_shock | 4 | 50% |
 | pregunta_incomoda | 3 | 47% |
 | te_acordas | 8 | 40% |
-| spoiler | 3 | 33% |
+| spoiler | 4 | 29% |
 
 ## Cierre
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| desafio_dato | 7 | 52% |
 | pregunta_directa | 5 | 50% |
+| desafio_dato | 8 | 44% |
 | dedicatoria | 4 | 40% |
 | eleccion_binaria | 5 | 33% |
 
@@ -46,10 +46,10 @@ _Actualizado: 10/12/2026 05:07_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| largo | 6 | 71% |
+| largo | 7 | 71% |
 | extendido | 8 | 71% |
-| medio | 2 | 42% |
 | corto | 5 | 39% |
+| medio | 3 | 36% |
 
 ## Horarios
 
@@ -71,6 +71,8 @@ _Actualizado: 10/12/2026 05:07_
 | 22:16 | 1 | 50% |
 | 22:27 | 1 | 50% |
 | 22:42 | 1 | 50% |
+| 08:30 | 1 | 50% |
+| 11:22 | 1 | 50% |
 | 23:27 | 1 | 48% |
 | 18:30 | 2 | 41% |
 | 21:30 | 2 | 39% |
@@ -80,18 +82,18 @@ _Actualizado: 10/12/2026 05:07_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | es-AR-ElenaNeural | 1 | 50% |
-| gemini:Fenrir | 3 | 50% |
+| gemini:Fenrir | 4 | 50% |
 | gemini:Charon | 6 | 50% |
 | gemini:Orus | 0 | 50% |
 | gemini:Zephyr | 1 | 50% |
-| gemini:Laomedeia | 3 | 50% |
+| gemini:Laomedeia | 4 | 50% |
 | gemini:Puck | 7 | 39% |
 
 ## Estilo visual
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| violeta | 3 | 50% |
+| violeta | 4 | 50% |
 | diario | 3 | 50% |
 | pizarra | 2 | 49% |
 | alerta | 4 | 48% |
