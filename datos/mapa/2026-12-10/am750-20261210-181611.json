@@ -1,0 +1,94 @@
+{
+"id": "am750-20261210-181611",
+"fecha": "2026-12-10T18:16:11-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 18:15",
+"resumen": "Programa de la tarde de AM 750 donde el conductor y su equipo interactúan con oyentes y leen mensajes críticos hacia el gobierno de Javier Milei, centrados en la situación económica, la industria y los despidos.",
+"hablantes": [
+"Diego García Saez (conductor)",
+"Balmi (productor/equipo)",
+"Manu (productor/equipo)",
+"Chiqui (columnista/equipo)",
+"Caro de Río Cuarto (oyente)",
+"Juan de Santa Silvina, Chaco (oyente)",
+"Oscar de San Martín (oyente)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Javier Milei está destruyendo la industria nacional, el empleo y los salarios.",
+"quien": "el conductor y oyentes",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"trabajadores que cobran en cuotas",
+"pequeños emprendimientos que cierran",
+"inflación de la ciudad de Buenos Aires de 1,6% en noviembre"
+]
+}
+],
+"momentos": [
+{
+"inicio": "05:28",
+"fin": "06:13",
+"quien": "un oyente",
+"cita": "Veo que a pesar de trabajar en una radio con periodistas grosos... no aprendes nada, seguís siendo un boludo adolescente que grita y como en un aula de tercer año. Decime la verdad, ¿quién te banca para que tengas un programa de 3 horas en la 750?",
+"tipo": "pelea",
+"tema": "Crítica feroz de oyente al conductor",
+"por_que_explota": "Un oyente destroza al aire al conductor tratándolo de inútil y cuestionando su financiamiento, lo que expone la tensión con la audiencia opositora.",
+"respuesta_posible": "Exponer el nivel de agresividad de los propios oyentes del medio que piden periodismo serio y solo reciben operadores.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 328.0,
+"fin_s": 373.0,
+"clip": "clip-am750-20261210-1816-0"
+},
+{
+"inicio": "06:33",
+"fin": "06:58",
+"quien": "el conductor",
+"cita": "¿Es verdad que sos hijo de Víctor Hugo, no reconocido? Sí, claro. Y él dijo, bueno, denle un puesto. Denle un puesto. Y por eso la esposa de Víctor Hugo no se escucha siempre.",
+"tipo": "humor",
+"tema": "Ironía sobre acomodos en los medios",
+"por_que_explota": "El conductor ironiza al aire sobre los acomodos políticos y familiares en los medios kirchneristas.",
+"respuesta_posible": "Confirmar entre risas que en C5N y AM 750 los puestos se heredan por obsecuencia.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 393.0,
+"fin_s": 418.0,
+"clip": "clip-am750-20261210-1816-1"
+},
+{
+"inicio": "00:27",
+"fin": "00:44",
+"quien": "el conductor",
+"cita": "¿Qué te pasó en estos tres años de mi ley? Se ríe, Caro. Se ríe, Caro, claro. ¿Cómo no nos vamos a reír, Caro?",
+"tipo": "chicana",
+"tema": "Burla sobre los años de gestión",
+"por_que_explota": "Busca ridiculizar la gestión actual generando complicidad risueña con una oyente opositora.",
+"respuesta_posible": "Remarcar que los tres años muestran el ordenamiento macroeconómico y la baja de la inflación que no quieren ver.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 27.0,
+"fin_s": 44.0,
+"clip": "clip-am750-20261210-1816-2"
+},
+{
+"inicio": "19:33",
+"fin": "19:46",
+"quien": "un oyente",
+"cita": "Hola Diego, este es el gobierno, yo soy de Chaco, de Santa Silvina, me llamo Juan. Este es el peor gobierno que tuvimos 40 años, este tipo es más corrupto que tenemos los 40 años de educación",
+"tipo": "exageracion",
+"tema": "Insulto desmedido al gobierno actual",
+"por_que_explota": "Califica al gobierno actual como el peor y más corrupto en 40 años utilizando generalizaciones incomprobables.",
+"respuesta_posible": "Recordar los niveles de corrupción estructural y pobreza récord de las administraciones anteriores en el Chaco.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 1173.0,
+"fin_s": 1186.0,
+"clip": "clip-am750-20261210-1816-3"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
