@@ -197,8 +197,11 @@ def _elegir_fragmento(meta, fuente, segs, c):
     prompt = """Sos editor de VARA LIBERTARIA (página argentina de humor político a favor de Milei).
 Video: "%s" · canal: %s (%s).
 Abajo está la transcripción con el segundo de inicio de cada línea. Elegí EL fragmento más jugoso para un reel:
-una frase política fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio), que se entienda
-sola, de 7 a 25 segundos. Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
+una IDEA POLÍTICA COMPLETA, fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio).
+REGLA DE ORO: la idea no se corta. Empieza donde empieza la oración que la plantea y termina cuando el que habla
+TERMINÓ de decirla (su argumento y su remate), nunca a mitad de frase. Tiene que entenderse sola, sin lo de antes.
+Duración: de 6 a 25 segundos. Si la idea necesita más de 25 s, buscá otra más concreta del mismo video.
+Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
 Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
@@ -211,6 +214,112 @@ TRANSCRIPCIÓN:
     return _gemini_json(prompt, c)
 
 
+# ---------------------------------------------------------------------------
+# VIDEO DEL CLIP: la cita se VE (la persona diciéndolo), no solo se escucha
+# ---------------------------------------------------------------------------
+# Criterio (YouTube y Meta, 2026): usar fragmentos ajenos se permite si el reel AGREGA análisis propio; lo que se castiga
+# es pegar clips o narrar lo que ya se ve. Por eso la cita va entera pero es minoría del reel (la regla de proporción
+# está en fx/guionista.py) y siempre con crédito. El riesgo que queda es el reclamo automático de un medio que registró
+# su contenido: cada fuente se puede apagar con "video": false en config.json → clips.fuentes, y las bloqueadas en
+# clips.video_bloqueadas (por nombre) no bajan video nunca.
+def con_video(f, C):
+    if not C.get("video", True) or f.get("video") is False:
+        return False
+    return norm(f.get("nombre", "")) not in {norm(x) for x in (C.get("video_bloqueadas") or [])}
+
+
+def bajar_video(url, rango, cid, f, C):
+    """Baja SOLO el tramo elegido en hasta 720p y lo recomprime liviano (se guarda en el repositorio). None si falla."""
+    crudo = os.path.join(AUTO, cid + ".crudo.%(ext)s")
+    try:
+        _ytdlp(["-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b",
+                "--download-sections", rango, "--merge-output-format", "mp4", "-o", crudo, url], 300)
+    except Bloqueado:
+        raise
+    except Exception as e:
+        log("Clips: sin video para %s (%s): queda solo el audio" % (cid, str(e)[:120]))
+        return None
+    hecho = next(iter(glob.glob(os.path.join(AUTO, cid + ".crudo.*"))), None)
+    if not hecho:
+        return None
+    final = os.path.join(AUTO, cid + ".mp4")
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", hecho, "-vf", "scale=-2:'min(720,ih)'", "-c:v", "libx264",
+                        "-preset", "veryfast", "-crf", str(C.get("video_crf", 28)), "-g", "15", "-c:a", "aac", "-b:a", "128k",
+                        "-movflags", "+faststart", final], check=True, stdin=subprocess.DEVNULL, timeout=300)
+    except Exception as e:
+        log("Clips: no pude recomprimir el video de %s (%s)" % (cid, str(e)[:120]))
+        final = None
+    for x in glob.glob(os.path.join(AUTO, cid + ".crudo.*")):
+        os.remove(x)
+    return final if final and os.path.exists(final) else None
+
+
+def C_video(c):
+    return bool((c.get("clips") or {}).get("video", True))
+
+
+def limpiar_videos(horas=96):
+    """Los videos pesan: se borran los de clips ya usados o vencidos (el audio y la transcripción quedan)."""
+    ind, n = catalogo(), 0
+    for k, v in ind.items():
+        ruta = os.path.join(RAIZ, v.get("video") or "")
+        if v.get("video") and os.path.exists(ruta) and (v.get("usado") or edad_horas(v) > horas):
+            os.remove(ruta); v["video"] = ""; n += 1
+    if n:
+        _guardar(ind)
+    return n
+
+
+# ---------------------------------------------------------------------------
+# TRAMOS: la idea entera, partida SOLO donde el que habla hace una pausa o termina una oración
+# ---------------------------------------------------------------------------
+def tramos(cid, maximo=8.5, minimo=2.5):
+    """[{n, a, z, dur, texto}] que cubren el clip completo. Cada tramo termina en un final de oración (o, si no hay,
+    en la pausa más larga) y dura como mucho ~'maximo' s, así entre tramo y tramo entra la respuesta sin cortar ninguna
+    frase. Se calculan una sola vez y quedan en el catálogo."""
+    ind = catalogo()
+    cl = ind.get(cid) or {}
+    if cl.get("tramos") and cl.get("_tramos_max") == maximo:
+        return cl["tramos"]
+    pal = palabras_de(cid)
+    if not pal:
+        return []
+    ind = catalogo()                                 # palabras_de() pudo guardar el catálogo: se relee
+    cl = ind.get(cid) or {}
+    fin_txt = lambda w: w.rstrip().endswith((".", "?", "!", "…"))
+    out, ini = [], 0
+    while ini < len(pal):
+        a = pal[ini][1]
+        if pal[-1][2] - a <= maximo + 1.5:          # lo que queda entra entero
+            fin = len(pal) - 1
+        else:
+            cands = []
+            for j in range(ini, len(pal) - 1):
+                d = pal[j][2] - a
+                if d > maximo:
+                    break
+                if d < minimo:
+                    continue
+                pausa = pal[j + 1][1] - pal[j][2]
+                peso = (3 if fin_txt(pal[j][0]) else 0) + (2 if pausa > 0.45 else 1 if pausa > 0.25 else 0) + \
+                       (1 if pal[j][0].rstrip().endswith((",", ";", ":")) else 0)
+                if peso:
+                    cands.append((peso, d, j))
+            if cands:
+                fin = max(cands)[2]                  # el mejor corte (oración > pausa larga > coma), y entre iguales el más largo
+            else:                                    # nadie hace pausa: se corta en la última palabra antes del máximo
+                fin = max(ini, next((j - 1 for j in range(ini, len(pal)) if pal[j][2] - a > maximo), len(pal) - 1))
+        z = pal[fin][2]
+        out.append({"n": len(out) + 1, "a": round(max(0.0, a - 0.12), 3), "z": round(z + 0.2, 3),
+                    "dur": round(z + 0.2 - max(0.0, a - 0.12), 2), "texto": " ".join(w for w, _, _ in pal[ini:fin + 1])})
+        ini = fin + 1
+    cl["tramos"], cl["_tramos_max"] = out, maximo
+    ind[cid] = cl
+    _guardar(ind)
+    return out
+
+
 def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     """Revisa los canales y deja listos hasta 'maximo' clips nuevos. Nunca rompe la producción si falla."""
     import time
@@ -218,6 +327,10 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     C = c.get("clips", {})
     if not C.get("activo") or not C.get("youtube_auto") or not os.environ.get("GEMINI_API_KEY"):
         return 0
+    try:
+        limpiar_videos(float(C.get("video_horas", 96)))
+    except Exception as e:
+        log("Clips: limpieza de videos no aplicada (%s)" % str(e)[:100])
     est = leer_estado()
     vistos = set(est.get("clips_revisados", []))
     ind, nuevos, t0 = catalogo(), 0, time.time()
@@ -265,9 +378,14 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 cid = "clip-" + slug(f["nombre"], 14) + "-" + vid[:8]
                 os.makedirs(AUTO, exist_ok=True)
                 destino = os.path.join(AUTO, cid + ".%(ext)s")
-                _ytdlp(["-f", "bestaudio", "--download-sections", "*%.1f-%.1f" % (max(0, a - 0.3), b + 0.6), "-x",
-                        "--audio-format", "mp3", "-o", destino, url], 240)
+                rango = "*%.1f-%.1f" % (max(0, a - 0.3), b + 0.6)
                 mp3 = os.path.join(AUTO, cid + ".mp3")
+                video = bajar_video(url, rango, cid, f, C) if con_video(f, C) else None
+                if video:    # el audio sale del MISMO archivo: video, audio y subtítulos comparten la línea de tiempo
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-vn", "-ac", "1", "-b:a", "128k", mp3],
+                                   check=True, stdin=subprocess.DEVNULL, timeout=120)
+                else:
+                    _ytdlp(["-f", "bestaudio", "--download-sections", rango, "-x", "--audio-format", "mp3", "-o", destino, url], 240)
                 if not os.path.exists(mp3):
                     continue
                 try:
@@ -279,6 +397,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                             "canal": f["nombre"], "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
                             "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
+                            "video": os.path.relpath(video, RAIZ) if video else "",
                             "emitido": iso(datetime.datetime.fromtimestamp(fecha, ahora().tzinfo)) if fecha else iso()}
                 _guardar(ind)
                 nuevos += 1
@@ -314,14 +433,26 @@ def propios(c=None):
             continue
         os.makedirs(AUTO, exist_ok=True)
         mp3 = os.path.join(AUTO, cid + ".mp3")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(CARPETA, f), "-t", "30", "-vn", "-ac", "1", mp3], check=True)
+        src = os.path.join(CARPETA, f)
+        video = ""
+        if f.lower().endswith((".mp4", ".webm")) and C_video(c):        # un video propio: se guarda también la imagen
+            vf = os.path.join(AUTO, cid + ".mp4")
+            try:
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-t", "30", "-vf", "scale=-2:'min(720,ih)'", "-c:v", "libx264",
+                                "-preset", "veryfast", "-crf", "28", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", vf],
+                               check=True, stdin=subprocess.DEVNULL, timeout=300)
+                video, src = os.path.relpath(vf, RAIZ), vf
+            except Exception as e:
+                log("Clip propio %s: sin video (%s)" % (f, str(e)[:100]))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-t", "30", "-vn", "-ac", "1", mp3], check=True)
         try:
             texto = transcribir(mp3, c)
         except Exception as e:
             log("No pude transcribir %s: %s" % (f, e)); continue
         quien = " ".join(w.capitalize() for w in base.split("-")[:2])
         ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": quien, "canal": "", "bando": "",
-                    "titulo": f, "url": "", "texto": texto, "tema": "", "dur": round(duracion(mp3), 1), "fecha": iso()}
+                    "titulo": f, "url": "", "texto": texto, "tema": "", "dur": round(duracion(mp3), 1), "fecha": iso(),
+                    "video": video}
         n += 1
         log("Clip propio listo: %s → \"%s\"" % (f, texto[:90]))
     if n:
