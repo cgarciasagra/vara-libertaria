@@ -470,10 +470,7 @@ def verificar_cita(beats, mats, en=False):
         if ns != list(range(ns[0], ns[0] + len(ns))):
             pr.append(("the tramos of %s must be consecutive and in order (you used %s)" if en else
                        "los tramos de %s tienen que ser consecutivos y en orden (usaste %s)") % (k, ", ".join("T%d" % n for n in ns)))
-        total = len((por_id.get(k) or {}).get("tramos") or [])
-        if ns and ns[0] > 1 and len(ns) == 1 and total > 1:
-            pr.append(("a single tramo from the middle cuts the idea: start at the tramo where the idea starts and play it to its end" if en else
-                       "un solo tramo del medio corta la idea: empezá en el tramo donde arranca la idea y seguí hasta el final"))
+        # un tramo solo está bien: los tramos ya están cortados en oraciones completas (la idea la elige el guionista)
     S = _cita_s(beats, mats)
     if S > CITA_MAX_S + 1:
         pr.append(("the quote plays %.0f s: max %.0f s; use a shorter complete idea (consecutive tramos)" if en else
@@ -501,8 +498,11 @@ def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None
     if jefe:
         txt += [("HEAD OF CONTENT NOTES: " if en else "NOTAS DEL JEFE DE CONTENIDO: ") + json.dumps(
             {k: jefe.get(k) for k in ("gancho_voz_mejorado", "gancho_pantalla_mejorado", "notas_para_el_guionista")}, ensure_ascii=False)]
-    txt += ["", ("LENGTH: between %d and %d spoken words in total (without counting the clips)." if en else
-                 "LARGO: entre %d y %d palabras habladas en total (sin contar los clips).") % (lo, hi), "",
+    txt += ["", ("LENGTH: between %d and %d spoken words in total (without counting the clips). IF YOU USE A CLIP, the length follows "
+                 "the quote instead: at least %d of your words per second of the tramos you use (e.g. tramos totaling 12 s → 108+ words)." if en else
+                 "LARGO: entre %d y %d palabras habladas en total (sin contar los clips). SI USÁS UN CLIP, el largo lo manda la cita: "
+                 "al menos %d palabras tuyas por cada segundo de los tramos que uses (ej. tramos que suman 12 s → 108 palabras o más).")
+            % (lo, hi, PALABRAS_POR_SEG_CITA), "",
             (FORMATO_GUION_EN if en else FORMATO_GUION_ES).replace("{PPC}", str(PALABRAS_POR_SEG_CITA))]
     if problemas:
         txt += ["", ("YOUR PREVIOUS SCRIPT WAS REJECTED. Fix this and return the full JSON:" if en else
@@ -674,8 +674,8 @@ def verificar(g, mats, c, p, dur):
     palabras = sum(len((b.get("voz") or "").split()) for b in beats if b.get("visual") != "clip")
     lo, hi = dur
     S = _cita_s(beats, mats)
-    if S:                                            # con cita, el largo lo manda la cita (ver verificar_cita)
-        lo, hi = max(lo, int(PALABRAS_POR_SEG_CITA * S * 0.9)), max(hi, int(PALABRAS_POR_SEG_CITA * S * 1.6) + 20)
+    if S:                                            # con cita, el largo lo manda LA CITA QUE SE USA (no el clip entero)
+        lo, hi = max(55, int(PALABRAS_POR_SEG_CITA * S * 0.9)), max(dur[1], int(PALABRAS_POR_SEG_CITA * S * 1.6) + 20)
     if palabras < lo * 0.8 or palabras > hi * 1.2:
         pr.append(("it has %d spoken words: it must be between %d and %d" if en else "tiene %d palabras habladas: tienen que ser entre %d y %d") % (palabras, lo, hi))
     # números
@@ -835,8 +835,8 @@ def escribir(c, est, forzar_formato=None):
     m_idea = next((m for m in mats["momentos"] if m.get("clip") and m.get("clip") == str(idea.get("clip") or "").strip()), None)
     if m_idea and m_idea.get("tramos"):
         S = min(CITA_MAX_S, sum(float(x["dur"]) for x in m_idea["tramos"]))
-        dur = (max(dur[0], int(PALABRAS_POR_SEG_CITA * S)), max(dur[1], int(PALABRAS_POR_SEG_CITA * S * 1.4) + 20))
-        log("⏱️ Cita de %.1f s en %d tramos → %d a %d palabras propias" % (S, len(m_idea["tramos"]), dur[0], dur[1]))
+        log("⏱️ Clip de %.1f s en %d tramos: el largo del reel sale de los tramos que use el guion (%d palabras propias por segundo de cita)"
+            % (S, len(m_idea["tramos"]), PALABRAS_POR_SEG_CITA))
     problemas, previo, modelo = None, None, m1
     for intento in range(3):
         g, modelo = _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas, previo)
