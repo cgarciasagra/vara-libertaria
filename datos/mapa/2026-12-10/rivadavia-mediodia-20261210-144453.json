@@ -1,0 +1,46 @@
+{
+"id": "rivadavia-mediodia-20261210-144453",
+"fecha": "2026-12-10T14:44:53-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 10/12 a las 14:44",
+"resumen": "El programa repasa noticias generales, la situación económica y el ajuste cotidiano, y se centra en un escándalo de corrupción en la policía bonaerense donde altos jefes robaban viandas y el 50% de las horas extras a sus subordinados.",
+"hablantes": [
+"el conductor",
+"una columnista",
+"una oyente",
+"periodista movilera"
+],
+"argumentos": [
+{
+"tesis": "La corrupción y precarización afectan duramente a los trabajadores y sectores operativos, desde la policía hasta el ciudadano común.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"seis altos jefes de la policía bonaerense detenidos",
+"se quedaban con el 50% de las horas extras",
+"se robaban las viandas de los subordinados"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:04",
+"fin": "19:56",
+"quien": "el conductor",
+"cita": "Son seis los altos jefes de la policía bonaerense que fueron detenidos este jueves por ser parte de una organización ilícita que entre otras cosas, además de quedarse con las viandas de sus subordinados para llevarlas a repartir a su familia se quedaban con parte de las horas extras de sus subordinados, en algunos casos hasta 50% falsificaban papeles para revender la nafta de los patrulleros y también se quedaban con dinero que tenía que ver con los presupuestos para eventos deportivos en este caso ahí es donde jugaban las horas extras que tenían que de alguna manera cobrar para participar en recitales imagínense, si ya cobran poco los policías y cuando hacían horas extras les parasitaban el 50% no, no tiene nombre o sí, pero no quiero decir malas palabras",
+"tipo": "indignacion",
+"tema": "Corrupción policial en la bonaerense",
+"por_que_explota": "Indigna ver cómo los altos mandos robaban a sus propios subordinados que ya cobran sueldos bajos, llegando a robarles hasta la comida y las horas extras.",
+"respuesta_posible": "Esto demuestra la necesidad de una reforma profunda y mano dura contra las castas corruptas en las fuerzas de seguridad.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 1144.0,
+"fin_s": 1196.0,
+"clip": "clip-rivadavia-mediodia-20261210-1444-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
