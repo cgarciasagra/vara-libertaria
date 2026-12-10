@@ -21,7 +21,7 @@ def _cuerpo(r, url_video):
             "silencio": "Si no respondés en %d minutos, se publica solo." % c["aprobacion"]["minutos_silencio"],
             "automatico": "Modo automático: se publica solo."}[c["aprobacion"]["modo"]]
     n = r["noticia"]
-    guion = "\n".join("%d. [%s] %s" % (i + 1, b["visual"], b["voz"]) for i, b in enumerate(r["guion"]["beats"]))
+    guion = "\n".join("%d. [%s] %s" % (i + 1, b.get("visual", ""), b.get("voz") or b.get("cita") or "") for i, b in enumerate(r["guion"]["beats"]))
     return "\n".join([
         "### 🎬 [Ver el video](%s)" % url_video, "",
         "**Sale:** %s a las %s · **Duración:** %.0f s · **Guion:** %s · **Tono:** %s · **Voz:** %s%s" % (
