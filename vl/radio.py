@@ -180,6 +180,8 @@ Poné una nota del 1 al 10 de qué tan bueno es para el reel (7 o más = vale la
 Si no hay nada que llegue a 7, devolvé {"nada": true, "temas_del_tramo": [...]}.
 SIEMPRE agregá "temas_del_tramo": de 2 a 6 temas políticos o económicos de los que se habló en esta media hora
 (3 a 8 palabras cada uno, con nombres propios; ej: "veto de Milei al presupuesto universitario"). Sirve para saber de qué habla hoy la radio.
+Y "humor_del_tramo": de 0 a 3 ironías, chicanas o chistes políticos que se dijeron al aire y causaron risa (máximo 20 palabras cada uno,
+tal cual se dijeron). Sirve para aprender qué hace reír. Si no hubo, lista vacía.
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si en el propio audio queda clarísimo (se presenta, lo nombran justo antes); si no, vacío>",
 "entrevistador": "<si es una entrevista: nombre de quien pregunta, SOLO si queda clarísimo en el audio; si no, vacío>",
@@ -246,10 +248,10 @@ def procesar_tramo(r, ruta, n_tramo, c):
             log("Radio %s: transcripción no guardada (%s)" % (r["radio"], str(e)[:100]))
         elec, prog = _elegir(r, segs, cuando, c)
         try:     # de qué se habló en esta media hora, haya o no fragmento: alimenta el temario del día
-            if isinstance(elec, dict) and elec.get("temas_del_tramo"):
+            if isinstance(elec, dict) and (elec.get("temas_del_tramo") or elec.get("humor_del_tramo")):
                 from . import temario
                 with _lock:
-                    temario.guardar_temas("%s, %s" % (prog, r["radio"]), elec["temas_del_tramo"])
+                    temario.guardar_temas("%s, %s" % (prog, r["radio"]), elec.get("temas_del_tramo") or [], humor=elec.get("humor_del_tramo"))
                     _subir("Temas de radio: " + r["radio"])
         except Exception as e:
             log("Radio %s: temas del tramo no guardados (%s)" % (r["radio"], str(e)[:100]))

@@ -262,6 +262,35 @@ def _de_hechos(problema):
     return not _FORMA.search(problema)
 
 
+def aprendido(est, minimo_usos=3):
+    """Qué técnicas rinden en NUESTRA página (medido con vistas, retención y comentarios de cada reel)."""
+    b = (est.get("brazos") or {}).get("tecnica") or {}
+    filas = [(k, v["ok"] / max(0.01, v["ok"] + v["mal"]), int(v.get("usos", 0))) for k, v in b.items() if v.get("usos", 0) >= minimo_usos and (v["ok"] + v["mal"]) > 0]
+    if len(filas) < 2:
+        return ""
+    filas.sort(key=lambda x: -x[1])
+    mej = ", ".join("%s (%d%%)" % (k, round(100 * t)) for k, t, _ in filas[:3])
+    peo = ", ".join("%s (%d%%)" % (k, round(100 * t)) for k, t, _ in filas[3:][-2:]) or "-"
+    return 'LO QUE MEJOR RINDE EN NUESTRA PÁGINA (medido en nuestros reels; usalo más): %s. LO QUE MENOS RINDE (evitalo): %s.' % (mej, peo)
+
+
+def humor_al_aire(horas=30, maximo=6):
+    """Ironías y chistes que hicieron reír hoy en las radios/podcasts (para aprender el mecanismo, no para copiarlos)."""
+    try:
+        from . import temario
+        import datetime
+        lim = (ahora() - datetime.timedelta(hours=horas)).isoformat()[:19]
+        out = []
+        for x in reversed(json.load(open(temario.AGENDA, encoding="utf-8"))):
+            if str(x.get("fecha", ""))[:19] >= lim:
+                out += ["%s (%s)" % (h, x.get("canal", "")) for h in x.get("humor", [])]
+            if len(out) >= maximo:
+                break
+        return out[:maximo]
+    except Exception:
+        return []
+
+
 CEBO_FRASE = re.compile(r"\b(comenta|comenten|dale like|comparti|compartan|etiqueta|etiqueten|segui la pagina|seguinos|mandaselo|pasaselo|guardalo|suscribite)\b")
 
 
@@ -566,6 +595,12 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
     ap = _aprendido_para_prompt(est)
     if ap:
         partes += [ap, ""]
+    _ap = aprendido(est)
+    if _ap:
+        partes += ["", _ap]
+    _hu = humor_al_aire()
+    if _hu:
+        partes += ["", 'IRONÍAS Y CHISTES QUE HOY HICIERON REÍR AL AIRE (aprendé el MECANISMO: exageración, comparación absurda, dar vuelta la frase del otro; NO los copies ni los atribuyas):'] + ["- " + x for x in _hu]
     partes.append(MODELOS)
     partes.append(FORMATO)
     if problemas:
@@ -681,7 +716,7 @@ def elegir_estilo(est, c, forzar=None):
 # ---------------------------------------------------------------------------
 # CONTROL DE CALIDAD (09/12): el guion se pone nota antes de publicarse; si saca menos de 7, se reescribe
 # ---------------------------------------------------------------------------
-JUEZ = 'Sos el editor más exigente de reels políticos de Argentina. Te paso el guion de un reel vertical de 30 a 90 segundos.\nPonele una nota del 1 al 10 con este criterio (10 = imposible de dejar de mirar, como los mejores canales):\n1. GANCHO (0-2): máximo 14 palabras, nombra a alguien conocido, plantea un choque y abre una pregunta que se paga al final.\n2. COLUMNA (0-2): gira alrededor de lo que se dijo al aire o de un conflicto con nombres; NO es un resumen de diario.\n3. RITMO (0-2): una idea por bloque, frases cortas, cero relleno, ningún bloque vacío o repetido; cada bloque sube la apuesta.\n4. RESPUESTA (0-2): rebate o remata con UN dato concreto que tenga que ver, con ironía que tenga gracia, y usa al menos DOS técnicas del\n   método Feinmann (sentencia de apertura, hablarle directo al protagonista, repetición enfática, chicana con memoria, cierre sentencia).\n   Si no usa ninguna, este punto vale 0.\n5. CIERRE (0-2): lo más fuerte cerca del final, la última frase engancha con la primera y la pregunta se contesta fácil desde el celular.\nSé duro: un guion correcto pero chato es un 5. Devolvé SOLO JSON:\n{"nota": <número>, "fallas": ["<falla concreta>", ...], "arreglos": ["<cómo arreglarla, concreto: qué frase cambiar y por qué>", ...]}'
+JUEZ = 'Sos el editor más exigente de reels políticos de Argentina. Te paso el guion de un reel vertical de 30 a 90 segundos.\nPonele una nota del 1 al 10 con este criterio (10 = imposible de dejar de mirar, como los mejores canales):\n1. GANCHO (0-2): máximo 14 palabras, nombra a alguien conocido, plantea un choque y abre una pregunta que se paga al final.\n2. COLUMNA (0-2): gira alrededor de lo que se dijo al aire o de un conflicto con nombres; NO es un resumen de diario.\n3. RITMO (0-2): una idea por bloque, frases cortas, cero relleno, ningún bloque vacío o repetido; cada bloque sube la apuesta.\n4. RESPUESTA (0-2): rebate o remata con UN dato concreto que tenga que ver, con ironía que tenga gracia, y usa al menos DOS técnicas del\n   método Feinmann (sentencia de apertura, hablarle directo al protagonista, repetición enfática, chicana con memoria, cierre sentencia).\n   Si no usa ninguna, este punto vale 0.\n5. CIERRE (0-2): lo más fuerte cerca del final, la última frase engancha con la primera y la pregunta se contesta fácil desde el celular.\nSé duro: un guion correcto pero chato es un 5. Devolvé SOLO JSON:\n{"nota": <número>, "fallas": ["<falla concreta>", ...], "arreglos": ["<cómo arreglarla, concreto: qué frase cambiar y por qué>", ...], "tecnicas": [<de esta lista, las que el guion USA de verdad: curiosidad, sentencia, directo, repeticion, chicana, giro, audio_respuesta, cierre_sentencia, comparacion_datos, humor_absurdo>]}'
 
 
 def _calidad(g, n, elec, c):
@@ -727,6 +762,7 @@ def _calidad(g, n, elec, c):
         r, _m = _gemini(txt, c, sistema=JUEZ)
         nota = float(r.get("nota") or 0)
         g["_nota_calidad"] = nota
+        g["_tecnicas"] = [t for t in (r.get("tecnicas") or []) if t in ['curiosidad', 'sentencia', 'directo', 'repeticion', 'chicana', 'giro', 'audio_respuesta', 'cierre_sentencia', 'comparacion_datos', 'humor_absurdo']][:6]     # para medir qué técnica rinde
         log('Control de calidad del guion: %.1f/10 · %s' % (nota, "; ".join(r.get("fallas") or [])[:300]))
         if nota >= minima:
             return []
