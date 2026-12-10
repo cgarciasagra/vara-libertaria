@@ -6450,6 +6450,11 @@
    "fecha": "2026-12-10T14:48:24-03:00",
    "tipo": "v2_sin_guion",
    "detalle": "el verificador rechazó 3 guiones: tiene 61 palabras habladas: tienen que ser entre 85 y 140"
+  },
+  {
+   "fecha": "2026-12-10T17:44:10-03:00",
+   "tipo": "v2_sin_guion",
+   "detalle": "el verificador rechazó 3 guiones: el gancho muestra a victoria-villarruel pero no lo nombra: decí su apellido en el gancho hablado o en pantalla | un solo tramo del medio corta la idea: empezá en el tramo donde arranca la idea y seguí hasta el final | tiene 163 palabras habladas: tienen que ser entr"
   }
  ],
  "usadas": [
@@ -9068,6 +9073,67 @@
    ],
    "fondo": "foto",
    "issue": 62
+  },
+  "placa-20261210-174328-por-dnu-milei-habilito-d": {
+   "id": "placa-20261210-174328-por-dnu-milei-habilito-d",
+   "estado": "muestra",
+   "creado": "2026-12-10T17:43:31-03:00",
+   "programado": "2026-12-10T17:43:16-03:00",
+   "hora": "17:43",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 6,
+    "tipo": "frase",
+    "contexto": "El gobierno de Milei transparenta las notas y los gremios K denuncian estigmatización",
+    "titulo": "Los *gremios K* militan el secreto",
+    "frase": "Los *gremios K* prefieren ocultar la realidad para no mostrar cómo enseñan.",
+    "pregunta": "¿Por qué a los gremios les molesta que los padres sepan la verdad?",
+    "buscar_imagen": "Roberto Baradel marcha docente",
+    "caption": "Milei habilitó por decreto publicar las notas de las pruebas Aprender escuela por escuela. Los gremios dicen que la transparencia es estigmatizar.\n\n¿Por qué a los gremios les molesta que los padres sepan la verdad?"
+   },
+   "caption": "Milei habilitó por decreto publicar las notas de las pruebas Aprender escuela por escuela. Los gremios dicen que la transparencia es estigmatizar.\n\n¿Por qué a los gremios les molesta que los padres sepan la verdad?\n\n📰 Fuente: El Cronista, La Gaceta, La Derecha Diario\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "b3a9e73337",
+    "titulo": "Por DNU, Milei habilitó difundir los resultados de las pruebas Aprender por escuela y los gremios denunciaron estigmatización",
+    "fuente": "El Cronista",
+    "fuentes": [
+     "El Cronista",
+     "La Gaceta",
+     "La Derecha Diario",
+     "El Destape",
+     "Data Diario",
+     "Radio Profesional 89.9",
+     "C5N"
+    ],
+    "link": "https://www.cronista.com/economia-politica/pruebas-aprender-el-gobierno-habilito-que-se-publiquen-los-resultados-de-cada-escuela/",
+    "tema": "estado"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "estado"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 64
   }
  },
  "fotos_pedidas": {
