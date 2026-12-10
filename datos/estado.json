@@ -4516,6 +4516,251 @@
    "prueba": false,
    "portada": true,
    "issue": 50
+  },
+  "20261210-121317-el-senado-de-la-provincia-gast": {
+   "id": "20261210-121317-el-senado-de-la-provincia-gast",
+   "estado": "pendiente",
+   "creado": "2026-12-10T12:18:39-03:00",
+   "programado": "2026-12-10T13:00:00-03:00",
+   "hora": "13:00",
+   "noticia": {
+    "id": "fx-el-senado-de-la-provincia-gasta-una-fort",
+    "titulo": "414 MILLONES POR DÍA: El escándalo del Senado bonaerense",
+    "fuente": "Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre",
+    "fuentes": [
+     "Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre"
+    ],
+    "link": "",
+    "tema": "Propuesta de eliminar el Senado bonaerense"
+   },
+   "guion": {
+    "formato": "refuerzo",
+    "estructura": "",
+    "fuente_id": "M8",
+    "noticia": null,
+    "tesis": "El Senado de la provincia gasta una fortuna descomunal por día para tener solo cuatro sesiones reales en todo el año.",
+    "argumentos": [
+     "El costo de mantenimiento diario del Senado bonaerense asciende a 414 millones de pesos.",
+     "De seis sesiones en el año, dos fueron actos conmemorativos y solo cuatro trabajaron en leyes."
+    ],
+    "datos_usados": [
+     "414 millones de pesos por día",
+     "seis sesiones en el año, dos de ellas para actos conmemorativos"
+    ],
+    "personas": [
+     "sebastian-pareja",
+     "axel-kicillof"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Queman 414 millones por día en el Senado para sesionar cuatro veces al año.",
+      "pantalla": "414 MILLONES POR DÍA",
+      "acentos": [
+       "414 MILLONES"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "sobrador, arranca bien fuerte",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine senate building legislature exterior"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-mitre-20261210-0902-2",
+      "frase": "estamos pagando 414 millones de pesos por día por tener mantenido abierto el Senado de la provincia",
+      "pantalla": "414 MILLONES DE PESOS DIARIOS",
+      "texto_parte": "nosotros estamos pagando 414 millones de pesos por día eh este por tener mantenido abierto el Senado de la provincia,",
+      "_nombrados": [],
+      "voz": "«414 MILLONES DE PESOS DIARIOS»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Escuchaste bien. En la provincia de Buenos Aires pagan una fortuna diaria por un edificio donde casi no laburan.",
+      "pantalla": "UNA FORTUNA DIARIA",
+      "acentos": [
+       "FORTUNA"
+      ],
+      "actuacion": "indignado, marcando el absurdo",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "En todo el año sesionaron seis veces y dos fueron únicamente para meter actos conmemorativos.",
+      "dato": {
+       "valor": "6 veces",
+       "label": "Sesiones en todo el año",
+       "fuente": "Radio Mitre / Senado Prov. Buenos Aires"
+      },
+      "actuacion": "con tono burlón, contando las sesiones",
+      "imagen": {
+       "persona": "",
+       "escena": "empty legislative chamber seats"
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Cuatro sesiones reales en doce meses significa que cada sesión nos costó una montaña incalculable de guita.",
+      "comparacion": {
+       "izq": {
+        "titulo": "Sesiones reales",
+        "valor": "4 en el año"
+       },
+       "der": {
+        "titulo": "Costo por día",
+        "valor": "414 millones"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "bajando el tono, irónico",
+      "imagen": {
+       "persona": "",
+       "escena": "stack of argentinian pesos cash"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Mientras te militan el Estado presente y la justicia social, sostienen la cueva más cara del país.",
+      "pantalla": "EL ESTADO PRESENTE",
+      "acentos": [
+       "ESTADO PRESENTE"
+      ],
+      "actuacion": "filoso, mirando a cámara",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Acá tenés la prueba de que el verdadero ajuste lo pagan los curros de la política.",
+      "pantalla": "LOS CURROS DE LA POLÍTICA",
+      "sello": "SE ACABÓ",
+      "actuacion": "contundente, firme",
+      "imagen": {
+       "persona": "",
+       "escena": "gavel striking wooden block"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Decime si no da bronca saber cuánta plata nos cuesta mantener abierto este Senado.",
+      "pantalla": "MANTENER ABIERTO EL SENADO",
+      "actuacion": "sobrador, guiño a cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "argentina parliament facade sunset"
+      }
+     }
+    ],
+    "caption": "414 millones de pesos por día nos cuesta el Senado bonaerense para que trabajen 4 veces en el año. La casta en su máxima expresión.",
+    "hashtags": [
+     "#PoliticaArgentina",
+     "#BuenosAires",
+     "#GastoPublico",
+     "#LaLibertadAvanza"
+    ],
+    "titulo_youtube": "414 MILLONES POR DÍA: El escándalo del Senado bonaerense",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "refuerzo",
+    "tono": "refuerzo",
+    "motor": "v2",
+    "idea": {
+     "formato": "refuerzo",
+     "estructura": "dato_bomba",
+     "fuente": "M8",
+     "clip": "clip-mitre-20261210-0902-2",
+     "gancho_voz": "¿Sabés cuánta plata nos cuesta mantener abierto el Senado de la provincia?",
+     "gancho_pantalla": "414 MILLONES POR DÍA",
+     "conflicto": "Sebastián Pareja reveló el costo millonario de un Senado provincial que sesionó cuatro veces en el año.",
+     "giro": "Mientras militan el gasto público, queman millones en legislaturas que no sesionan.",
+     "remate": "El verdadero ajuste lo pagan los curros de la política.",
+     "por_que_comentan_los_rivales": "Van a saltar a defender el empleo estatal y las estructuras militantes.",
+     "por_que_comparten_los_propios": "Porque expone a dónde se iba la plata de los impuestos.",
+     "datos": [
+      "El Senado de la provincia paga 414 millones de pesos por día",
+      "En el año se sesionó seis veces, dos de ellas para actos conmemorativos"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 13,
+       "motivo": "Frena bien por el enojo inicial, pero el respaldo con tres datos métricos es sólido (riesgo país e inflación). Cumple pero hay mejores."
+      },
+      {
+       "i": 1,
+       "total": 17,
+       "motivo": "Excelente contraste antes/ahora. Los datos de 25,5% vs 2,2% matan cualquier relato. Muy buen nivel de compartidos."
+      },
+      {
+       "i": 2,
+       "total": 14,
+       "motivo": "Buen nivel de comentarios por la chicana de los bolsos, pero el respaldo usa condenas/hechos históricos en vez de datos duros económicos directos. Pasa el corte por poco."
+      },
+      {
+       "i": 3,
+       "total": 21,
+       "motivo": "¡Imbatible! 414 millones por día y sesionar 4 veces es una bomba atómica para el algoritmo. Claridad absoluta en 3 segundos, bronca instantánea, compartidos asegurados y 100% respaldado."
+      },
+      {
+       "i": 4,
+       "total": 15,
+       "motivo": "Buen gancho sobre ATE, pero el respaldo depende de percepciones políticas generales más que de un dato duro contundente en el cuerpo."
+      },
+      {
+       "i": 5,
+       "total": 16,
+       "motivo": "Muy sólido en datos (211% vs 33%). El gancho del INDEC frena bien el dedo a los opositores."
+      }
+     ],
+     "elegida": 3,
+     "gancho_voz_mejorado": "Queman 414 millones de pesos por día en el Senado para sesionar cuatro veces al año.",
+     "gancho_pantalla_mejorado": "414 MILLONES POR DÍA",
+     "notas_para_el_guionista": "Ir directo al hueso. Sin preámbulos. Arrancar con el número en pantalla gigante y la voz cortante. Mostrar la placa con las 4 sesiones anuales a los 2 segundos para no darle tiempo al usuario a scrollear."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 46.16,
+   "potencial": null,
+   "caption": "414 millones de pesos por día nos cuesta el Senado bonaerense para que trabajen 4 veces en el año. La casta en su máxima expresión.\n\n📰 Fuente: Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre\n🎧 Audio: Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre · 10/12/2026\n\n#PoliticaArgentina #BuenosAires #GastoPublico #Milei #VaraLibertaria",
+   "titulo_youtube": "414 MILLONES POR DÍA: El escándalo del Senado bonaerense",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "refuerzo"
+    ],
+    [
+     "hora",
+     "13:00"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 51
   }
  },
  "brazos": {
@@ -4540,7 +4785,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 4
+    "usos": 5
    }
   },
   "tono": {
@@ -4732,7 +4977,7 @@
    "13:00": {
     "ok": 0.2373,
     "mal": 0.1627,
-    "usos": 1
+    "usos": 2
    },
    "16:07": {
     "ok": 0.0,
@@ -4794,7 +5039,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 5
+    "usos": 6
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -4915,7 +5160,7 @@
    "refuerzo": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "contradiccion": {
     "ok": 0.0,
@@ -4947,7 +5192,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   }
  },
@@ -5011,7 +5256,8 @@
   "6b0f7e6745",
   "fea1bfb1f2",
   "0d2288daeb",
-  "5db2353aa4"
+  "5db2353aa4",
+  "fx-el-senado-de-la-provincia-gasta-una-fort"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -7387,12 +7633,11 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 11,
+  "publicaciones": 1,
   "nuevos": 0,
   "respondidos": 0,
-  "errores_lectura": 1,
-  "ocultos_por_la_api": 12,
-  "t": "2026-12-10T11:42:14-03:00"
+  "errores_lectura": 0,
+  "t": "2026-12-10T12:10:07-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-09",
