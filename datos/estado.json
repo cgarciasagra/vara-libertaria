@@ -3026,6 +3026,160 @@
    "prueba": false,
    "portada": true,
    "issue": 33
+  },
+  "20261209-220439-milei-encabezo-el-acto-de-refo": {
+   "id": "20261209-220439-milei-encabezo-el-acto-de-refo",
+   "estado": "muestra",
+   "creado": "2026-12-09T22:07:46-03:00",
+   "programado": "2026-12-09T22:09:05-03:00",
+   "hora": "22:04",
+   "noticia": {
+    "id": "878359645c",
+    "titulo": "Milei encabezó el acto de reforma del BCRA y clamó: “Carta Orgánica kirchnerista, ¡afuera!” | 9 de diciembre",
+    "fuente": "Perfil",
+    "fuentes": [
+     "Perfil",
+     "Agencia Noticias Argentinas",
+     "Hoy Día Córdoba",
+     "El Ciudadano",
+     "Diario La Capital de Mar del Plata"
+    ],
+    "link": "https://www.perfil.com/politica/reaparecen-las-fuerzas-del-cielo-para-el-acto-de-milei-en-el-bcra-amrLQ6S0Ncjj",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "OTRA VEZ LA BRONCA K",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Diego García Sáez en la tarde de la AM 750 se enojó al aire con la gente.",
+      "imagen": "cgt-dirigentes-haciendo-la-v-foto"
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-am750-20261209-1848",
+      "parte": 1,
+      "voz": "",
+      "texto_parte": "perdóneme, me estoy recalentando porque lo estoy viendo acá al tribunero, el preservativo este que está agarrando y vivando ahí a la gente, además acaban de bajar, como si fuera que esto es como bajar los cuadros, ¿vieron? De bajar un cartel que había puesto el Kirchnerismo y estos pelotudos",
+      "_nombrados": []
+     },
+     {
+      "visual": "ironia",
+      "voz": "Claro, para ellos festejar que se baje una norma kirchnerista es una ofensa.",
+      "pantalla": "NO LES GUSTA AFUERA",
+      "sello": "OTRA VEZ"
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-am750-20261209-1848",
+      "parte": 2,
+      "voz": "",
+      "texto_parte": "creen que con esto a la señora que no llega a fin de mes, al tipo que está viendo a ver cómo compra un maple de huevos a cinco lucas, esto lo llena, y son toda una caterba de hijos de puta que les pagaron para ir ahí. No sé si habrán cobrado, están todos con los celulares filmando, filmando.",
+      "_nombrados": []
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Mientras ellos se indignan en el estudio, el dólar oficial con Alberto subía al tres coma nueve por ciento mensual y hoy se mantiene calmo.",
+      "izq": {
+       "titulo": "Con Alberto",
+       "valor": "3,9% mensual"
+      },
+      "der": {
+       "titulo": "Con Milei",
+       "valor": "Estable"
+      },
+      "imagen": "luis-toto-caputo-pulgares-para-arriba-sonriendo-foto",
+      "extras": [
+       "toma-caputo-u3093e2f0",
+       "auto-santiago-caputo-2"
+      ]
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Te molesta más ver a la gente festejando en la calle o que te expliquen la economía desde la radio?",
+      "pantalla": "¿CUÁNDO LA CORTAN?",
+      "imagen": "luis-toto-caputo-pensativo-foto",
+      "extras": [
+       "toma-caputo-ub5af3666",
+       "auto-luis-caputo-ministro-de-economia"
+      ]
+     }
+    ],
+    "caption": "En la AM 750 se armó debate por la gente festejando en la calle.\n\n¿Te molesta más ver a la gente festejando en la calle o que te expliquen la economía desde la radio?",
+    "hashtags": [
+     "#Milei",
+     "#BancoCentral",
+     "#AM750",
+     "#Politica"
+    ],
+    "titulo_youtube": "Se enojaron en la radio por los festejos en el Banco Central",
+    "es_humor": false,
+    "foto_que_falta": "",
+    "_nota_calidad": 5.0
+   },
+   "estilo": {
+    "tono": "ironia_seca",
+    "gancho": "pregunta_incomoda",
+    "cierre": "pregunta_directa",
+    "duracion": "medio",
+    "angulo": "clip",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Zephyr",
+   "tema_visual": "violeta",
+   "duracion": 58.8,
+   "potencial": 0.827,
+   "caption": "En la AM 750 se armó debate por la gente festejando en la calle.\n\n¿Te molesta más ver a la gente festejando en la calle o que te expliquen la economía desde la radio?\n\n📰 Fuente: Perfil, Agencia Noticias Argentinas, Hoy Día Córdoba\n🎧 Audio: la tarde de la AM 750, AM 750 · 09/12/2026\n🎧 Audio: la tarde de la AM 750, AM 750 · 09/12/2026\n\n#Milei #BancoCentral #AM750 #Argentina #VaraLibertaria",
+   "titulo_youtube": "Se enojaron en la radio por los festejos en el Banco Central",
+   "trial": true,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "ironia_seca"
+    ],
+    [
+     "gancho_tipo",
+     "pregunta_incomoda"
+    ],
+    [
+     "cierre",
+     "pregunta_directa"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "hora",
+     "22:04"
+    ],
+    [
+     "voz",
+     "gemini:Zephyr"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ],
+    [
+     "angulo",
+     "clip"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 35
   }
  },
  "brazos": {
@@ -3033,7 +3187,7 @@
    "largo": {
     "ok": 3.2019,
     "mal": 0.6980999999999999,
-    "usos": 3,
+    "usos": 4,
     "sembrado": true
    },
    "extendido": {
@@ -3057,7 +3211,7 @@
    "ironia_seca": {
     "ok": 0.2373,
     "mal": 0.1627,
-    "usos": 2
+    "usos": 3
    },
    "burla_exagerada": {
     "ok": 0.2019,
@@ -3084,7 +3238,7 @@
    "pregunta_incomoda": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "dato_shock": {
     "ok": 0.5981000000000001,
@@ -3111,7 +3265,7 @@
    "pregunta_directa": {
     "ok": 0.2019,
     "mal": 0.1981,
-    "usos": 4
+    "usos": 5
    },
    "eleccion_binaria": {
     "ok": 0.0,
@@ -3153,7 +3307,7 @@
    "violeta": {
     "ok": 0.1009,
     "mal": 0.0991,
-    "usos": 1
+    "usos": 2
    },
    "alerta": {
     "ok": 0.0,
@@ -3170,7 +3324,7 @@
    "politica": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 5
+    "usos": 6
    },
    "gremios": {
     "ok": 0.0,
@@ -3258,6 +3412,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "22:04": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -3289,7 +3448,7 @@
    "gemini:Zephyr": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "gemini:Laomedeia": {
     "ok": 0.0,
@@ -3353,7 +3512,7 @@
    "clip": {
     "ok": 2.1523,
     "mal": 0.2477,
-    "usos": 4,
+    "usos": 5,
     "sembrado": true
    }
   },
@@ -3361,7 +3520,7 @@
    "con": {
     "ok": 0.8,
     "mal": 1.3,
-    "usos": 12
+    "usos": 13
    },
    "sin": {
     "ok": 0.0,
@@ -4901,6 +5060,65 @@
     "total_interactions": 9,
     "fb_comments": 0
    }
+  },
+  "placa-20261209-220354-milei-quito-el-cartel-de": {
+   "id": "placa-20261209-220354-milei-quito-el-cartel-de",
+   "estado": "muestra",
+   "creado": "2026-12-09T22:04:03-03:00",
+   "programado": "2026-12-09T22:03:52-03:00",
+   "hora": "22:03",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash-lite",
+   "placa": {
+    "elegida": 1,
+    "tipo": "frase",
+    "contexto": "Milei barrió *otra vez* con la herencia de los 90 años K en el Banco Central",
+    "titulo": "Afuera la *estafa* K del Central",
+    "frase": "Sacaron el *infame* cartel que nos costó una trillada de puntos",
+    "pregunta": "¿Qué cartel te dolió más sacar: el de la inflación o el de la puerta?",
+    "buscar_imagen": "Javier Milei Banco Central",
+    "caption": "Bajo la lluvia y con las Fuerzas del Cielo, el Presidente le puso un cepo a la decadencia monetaria. 🌧️🇦🇷\n\n¿Qué cartel te dolió más sacar: el de la inflación o el de la puerta?"
+   },
+   "caption": "Bajo la lluvia y con las Fuerzas del Cielo, el Presidente le puso un cepo a la decadencia monetaria. 🌧️🇦🇷\n\n¿Qué cartel te dolió más sacar: el de la inflación o el de la puerta?\n\n📰 Fuente: Infobae, Clarin.com, MDZ Online\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a3ac808115",
+    "titulo": "Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción\"",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "MDZ Online",
+     "Análisis Digital",
+     "iProfesional"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 34
   }
  },
  "fotos_pedidas": {
