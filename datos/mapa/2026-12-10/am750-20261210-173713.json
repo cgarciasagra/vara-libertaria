@@ -1,0 +1,83 @@
+{
+"id": "am750-20261210-173713",
+"fecha": "2026-12-10T17:37:13-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 17:36",
+"resumen": "Editorial furibunda contra el gobierno de Javier Milei en su tercer aniversario. El conductor acusa a la gestión de crueldad, destrucción económica, pérdida de empleo y desquicio institucional, cerrando con críticas a los festejos oficialistas bajo la lluvia.",
+"hablantes": [
+"el conductor (Diego García Sáez)",
+"una columnista (Flora)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Javier Milei se basa en la crueldad, la destrucción del empleo y el ajuste permanente.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"5,7% de desocupación inicial frente al 7,9% actual",
+"495 mil puestos de laburo registrados menos",
+"32 mil 429 empleadores menos"
+]
+},
+{
+"tesis": "El ajuste con shock y déficit cero era el único camino inevitable para frenar una década de decadencia e inflación reprimida.",
+"quien": "Javier Milei (fragmento reproducido)",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"PBI per cápita ha caído 15%",
+"5000% de inflación acumulada en los últimos 12 años"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:41",
+"fin": "11:05",
+"quien": "el conductor",
+"cita": "Ya que el pueblo se equivoca, tenemos a este instrumento que es crueldad, que es sumado a su tozudez mental y a su chiquitaje mental para un país, para venderlo, rifarlo, hacernos pelota, diezmar a una generación y creer que en algún momento la economía va a repuntar.",
+"tipo": "indignacion",
+"tema": "Ataque a la legitimidad del voto y al presidente",
+"por_que_explota": "Indigna a los votantes de Milei porque subestima la decisión democrática de la mayoría y descalifica con insultos personales al presidente.",
+"respuesta_posible": "El pueblo no se equivocó, votó terminar con la inflación y los privilegios de la casta que ustedes defienden.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 641.0,
+"fin_s": 665.0,
+"clip": "clip-am750-20261210-1737-0"
+},
+{
+"inicio": "11:51",
+"fin": "12:14",
+"quien": "el conductor",
+"cita": "Están marcando que en la próxima elección el 65% de la gente quiere este gobierno afuera. O no lo quiere, o no lo desea, o no sé si no va a ir a votar, o le va a importar tres pepinos, pero no lo quiere a Milley. El 65% de la gente no lo quiere a Milley.",
+"tipo": "exageracion",
+"tema": "Encuestas y rechazo electoral al gobierno",
+"por_que_explota": "Genera debate y reacción inmediata por tirar un porcentaje arbitrario sin sustento técnico para instalar clima de derrota anticipada.",
+"respuesta_posible": " tiran números inventados para la tribuna porque no soportan que las reformas estructurales vinieron para quedarse.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 711.0,
+"fin_s": 734.0,
+"clip": "clip-am750-20261210-1737-1"
+},
+{
+"inicio": "15:00",
+"fin": "15:24",
+"quien": "el conductor",
+"cita": "Los salarios y las jubilaciones también otro desastre. Porque a los viejos sí, a nuestros viejos, a los mayores, a esos que vos no querés porque vos odias a tu familia y odias a un mayor, perdieron poder adquisitivo a lo loco, a lo pavote.",
+"tipo": "exageracion",
+"tema": "Pérdida de poder adquisitivo de jubilados",
+"por_que_explota": "Usa el costado emocional y familiar de los jubilados para culpar directamente al presidente de insensibilidad social.",
+"respuesta_posible": "Se olvidan de que licuaron las jubilaciones durante décadas y hoy se indexan por fórmula real sin la inflación trucha que nos dejaron.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 900.0,
+"fin_s": 924.0,
+"clip": "clip-am750-20261210-1737-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
