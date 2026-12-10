@@ -6015,6 +6015,11 @@
    "fecha": "2026-12-10T11:40:26-03:00",
    "tipo": "v2_sin_guion",
    "detalle": "el verificador rechazó 3 guiones: el clip 'M4' no existe: usá un id exacto del material"
+  },
+  {
+   "fecha": "2026-12-10T14:48:24-03:00",
+   "tipo": "v2_sin_guion",
+   "detalle": "el verificador rechazó 3 guiones: tiene 61 palabras habladas: tienen que ser entre 85 y 140"
   }
  ],
  "usadas": [
@@ -8450,6 +8455,64 @@
    ],
    "fondo": "foto",
    "issue": 56
+  },
+  "placa-20261210-144647-tres-anos-de-milei-estan": {
+   "id": "placa-20261210-144647-tres-anos-de-milei-estan",
+   "estado": "muestra",
+   "creado": "2026-12-10T14:46:49-03:00",
+   "programado": "2026-12-10T14:46:34-03:00",
+   "hora": "14:46",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: GN Noticias, Región Mar del Plata, Novedades del Sur\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "71710ec22b",
+    "titulo": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales",
+    "fuente": "GN Noticias",
+    "fuentes": [
+     "GN Noticias",
+     "Región Mar del Plata",
+     "Novedades del Sur",
+     "Elonce.com",
+     "Diario Neuquino"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXBsVFhhQWtYUjBKbGwzejVaMlFFVzc0SUlHWmNDT0k0aHFNX0lrby12VU0tT1hGeDY5cnpqcU50LXkwSzdURDNkcHo1UlJPU3BibkVueHV3cVdGa3NEclZYTHgxVC1xVUhPRmdPQ1VrNEdKWXJodnNVNFM2YWdHZHNzWHBRaEI2LUFFVl8yMENTNFZ3enFfX1BJTXpRWkgzZlE0LXdaZHYzOExEclpBZzhZRThsWjJWY3VBWjNDSQ?oc=5",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 58
   }
  },
  "fotos_pedidas": {
