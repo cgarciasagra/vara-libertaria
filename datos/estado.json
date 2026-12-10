@@ -5009,6 +5009,232 @@
    "prueba": false,
    "portada": true,
    "issue": 53
+  },
+  "20261210-125410-pablo-duggan-califica-de-bocho": {
+   "id": "20261210-125410-pablo-duggan-califica-de-bocho",
+   "estado": "muestra",
+   "creado": "2026-12-10T12:57:37-03:00",
+   "programado": "2026-12-10T12:57:57-03:00",
+   "hora": "12:52",
+   "noticia": {
+    "id": "a7efbcf724",
+    "titulo": "Eufórico festejo de Javier Milei al quitar un histórico cartel de entrada del Banco Central",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Lmneuquen.com",
+     "www.examedia.com.ar",
+     "Somos Jujuy"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/",
+    "tema": "economia"
+   },
+   "guion": {
+    "formato": "pausa_rebate",
+    "estructura": "",
+    "fuente_id": "M7",
+    "noticia": 3,
+    "tesis": "Pablo Duggan califica de bochorno el festejo del Gobierno en el Banco Central, ignorando la catástrofe monetaria que dejaron.",
+    "argumentos": [
+     "El kirchnerismo critica los festejos mientras dejó una inflación anual descontrolada y un cepo asfixiante.",
+     "La reforma del Banco Central entierra décadas de emisión desmedida que destruyó el salario."
+    ],
+    "datos_usados": [
+     "Inflación 2023 anual: 211,4%",
+     "Brecha cambiaria al 9/12/2023: 147%"
+    ],
+    "personas": [
+     "pablo-duggan"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Duggan llora por el Banco Central. Te dejo los números reales.",
+      "pantalla": "Lloran por el Central",
+      "acentos": [
+       "Banco Central"
+      ],
+      "etiqueta": "OJO",
+      "actuacion": "canchero, sobrador, arranca con una sonrisa",
+      "imagen": {
+       "persona": "pablo-duggan"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-radio10-20261210-1032",
+      "frase": "qué bochorno lo de ayer en el Banco Central. Todo una vergüenza el acting de tirar las letras",
+      "pantalla": "Bochorno por las letras",
+      "texto_parte": "No no no tengo otra manera de decirlo, qué bochorno lo de ayer en el Banco Central.",
+      "_nombrados": [],
+      "voz": "«Bochorno por las letras»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Pará, bochorno fue dejar una economía totalmente fundida y mirar para otro lado.",
+      "pantalla": "Bochorno fue la herencia",
+      "acentos": [
+       "economía totalmente fundida"
+      ],
+      "actuacion": "baja la voz, serio, directo a cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine pesos bills close up"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Te dejaron una inflación de 211,4 por ciento anual y una brecha cambiaria del 147 por ciento.",
+      "pantalla": "La bomba que dejaron",
+      "acentos": [
+       "211,4 por ciento",
+       "147 por ciento"
+      ],
+      "actuacion": "rápido, tirando los datos con firmeza",
+      "imagen": {
+       "persona": "",
+       "escena": "financial data charts dropping"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Ahora se rasgan las vestiduras porque cortaron con noventa y un años de estafa monetaria.",
+      "pantalla": "Fin de la estafa",
+      "acentos": [
+       "estafa monetaria"
+      ],
+      "actuacion": "irónico, señalando a la pantalla",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine bank exterior"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Les duele en el alma que les saquen la maquinita para siempre.",
+      "pantalla": "Chau maquinita",
+      "sello": "Se acabó",
+      "actuacion": "firme, contundente",
+      "imagen": {
+       "persona": "",
+       "escena": "central bank building buenos aires"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Te acordás quién te arruinó el sueldo antes de irse del poder?",
+      "pantalla": "¿Te acordás quién fue?",
+      "actuacion": "desafiante, esperando la respuesta del rival",
+      "imagen": {
+       "persona": "",
+       "escena": "buenos aires street view"
+      }
+     }
+    ],
+    "caption": "Duggan se desvive defendiendo el antro del Banco Central pero se olvida de la herencia que dejaron.",
+    "hashtags": [
+     "#VaraLibertaria",
+     "#BancoCentral",
+     "#Inflacion",
+     "#PoliticaArgentina"
+    ],
+    "titulo_youtube": "Duggan llora por el Banco Central y le tiran los datos en la cara",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "pausa_rebate",
+    "tono": "pausa_rebate",
+    "motor": "v2",
+    "idea": {
+     "formato": "pausa_rebate",
+     "estructura": "4313 vistas",
+     "fuente": "N3",
+     "clip": "clip-radio10-20261210-1032",
+     "gancho_voz": "Duggan llora por el Banco Central. Mirá lo que dice.",
+     "gancho_pantalla": "Lloran por el Central",
+     "conflicto": "Pablo Duggan califica de bochorno el festejo del Gobierno al retirar los carteles y reformar la carta orgánica del Banco Central.",
+     "giro": "Pará, bochorno fue dejar una inflación del 211,4% anual y un cepo con 147% de brecha cambiaria.",
+     "remate": "Les duele que les saquen la maquinita de imprimir pobreza para siempre.",
+     "por_que_comentan_los_rivales": "Van a salir a defender el rol histórico del Banco Central y criticar los festejos bajo la lluvia como un circo mediático.",
+     "por_que_comparten_los_propios": "Para recordar el desastre monetario que dejó el kirchnerismo antes de irse.",
+     "datos": [
+      "Inflación 2023 anual: 211,4%",
+      "Brecha cambiaria al 9/12/2023: 147%"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 31,
+       "motivo": "Frena el dedo: 8, Claridad: 9, Novedad: 8, Comentarios rival: 8, Compartidos: 9, Respaldo: 9. Excelente contraste entre el relato pesimista de Duggan y los datos duros de inflación y riesgo país. Respaldo sólido."
+      },
+      {
+       "i": 1,
+       "total": 21,
+       "motivo": "Frena el dedo: 6, Claridad: 7, Novedad: 6, Comentarios rival: 6, Compartidos: 6, Respaldo: 5. El respaldo es flojo porque se centra en insultos personales y usa los datos de inflación como coletilla sin conectar directamente con la agresión."
+      },
+      {
+       "i": 2,
+       "total": 20,
+       "motivo": "Frena el dedo: 6, Claridad: 6, Novedad: 5, Comentarios rival: 6, Compartidos: 5, Respaldo: 5. Descartada por respaldo menor a 7; los datos del riesgo país están mencionados de forma muy genérica frente al arrebato del periodista."
+      },
+      {
+       "i": 3,
+       "total": 32,
+       "motivo": "Frena el dedo: 9, Claridad: 9, Novedad: 8, Comentarios rival: 8, Compartidos: 9, Respaldo: 9. Muy fuerte. Ataca el relato sobre el Banco Central contrastándolo con la herencia de brecha e inflación récord de 2023."
+      },
+      {
+       "i": 4,
+       "total": 20,
+       "motivo": "Frena el dedo: 6, Claridad: 6, Novedad: 5, Comentarios rival: 6, Compartidos: 5, Respaldo: 5. Descartada por respaldo menor a 7; el dato del dólar con Alberto no encaja bien en la métrica salarial que intenta plantear el conflicto de ATE."
+      },
+      {
+       "i": 5,
+       "total": 20,
+       "motivo": "Frena el dedo: 6, Claridad: 6, Novedad: 5, Comentarios rival: 5, Compartidos: 5, Respaldo: 5. Descartada por respaldo menor a 7; mezcla una amenaza al aire con datos sueltos de CABA que no sostienen con solidez el conflicto principal."
+      }
+     ],
+     "elegida": 3,
+     "gancho_voz_mejorado": "Duggan llora por el Banco Central. Te dejo los números reales.",
+     "gancho_pantalla_mejorado": "Lloran por el Central",
+     "notas_para_el_guionista": "Ir directo al hueso sin vueltas. Arrancar con el audio de Duggan victimizándose y cortar abruptamente con el 'Pará' para tirar los datos de inflación (211%) y brecha (147%). Mantener el ritmo cortante."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 31.83,
+   "potencial": 0.7705,
+   "caption": "Duggan se desvive defendiendo el antro del Banco Central pero se olvida de la herencia que dejaron.\n\n📰 Fuente: Infobae, Lmneuquen.com, www.examedia.com.ar\n🎧 Audio: la mañana de Radio 10, Radio 10 · 10/12/2026\n\n#BancoCentral #Inflacion #Milei #Argentina #VaraLibertaria",
+   "titulo_youtube": "Duggan llora por el Banco Central y le tiran los datos en la cara",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "pausa_rebate"
+    ],
+    [
+     "hora",
+     "12:52"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 55
   }
  },
  "brazos": {
@@ -5028,7 +5254,7 @@
    "corto": {
     "ok": 0.13,
     "mal": 0.77,
-    "usos": 5
+    "usos": 6
    },
    "medio": {
     "ok": 0.2085,
@@ -5281,6 +5507,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "12:52": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -5292,7 +5523,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 7
+    "usos": 8
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -5408,7 +5639,7 @@
    "pausa_rebate": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "refuerzo": {
     "ok": 0.0,
@@ -5439,13 +5670,38 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   },
+   "historia": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "ironia": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "pregunta_incomoda": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "profecia": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "detras": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   },
   "motor": {
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    }
   }
  },
@@ -7792,6 +8048,79 @@
     ]
    ],
    "fondo": "foto"
+  },
+  "placa-20261210-125252-milei-cumple-tres-anos-d": {
+   "id": "placa-20261210-125252-milei-cumple-tres-anos-d",
+   "estado": "muestra",
+   "creado": "2026-12-10T12:52:54-03:00",
+   "programado": "2026-12-10T12:52:44-03:00",
+   "hora": "12:52",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei cumple tres años de gobierno con un acto en Pilar",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Milei cumple tres años de gobierno con un acto en Pilar 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei cumple tres años de gobierno con un acto en Pilar 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: La Nación, Perfil, TN\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "af61e5835a",
+    "titulo": "Milei cumple tres años de gobierno con un acto en Pilar",
+    "fuente": "La Nación",
+    "fuentes": [
+     "La Nación",
+     "Perfil",
+     "TN",
+     "Agencia Noticias Argentinas",
+     "Radio 3 Cadena Patagonia",
+     "Fm La Boca",
+     "InfoYa",
+     "Economis",
+     "Diario El Debate Pregón",
+     "Neuquen Post",
+     "Política Argentina",
+     "Radio Hache 97.7",
+     "Novedades del Sur",
+     "Cenital",
+     "Punto Noticias",
+     "Reporte Indigo",
+     "Diario Río Negro",
+     "MinutoUno",
+     "Info del Estero",
+     "Diario Neuquino"
+    ],
+    "link": "https://www.lanacion.com.ar/politica/como-evoluciono-la-imagen-de-milei-en-sus-tres-anos-de-gobierno-y-como-cambiaron-las-inquietudes-de-nid10122026/",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 54
   }
  },
  "fotos_pedidas": {
