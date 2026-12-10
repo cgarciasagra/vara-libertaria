@@ -332,14 +332,24 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     except Exception as e:
         log("Clips: limpieza de videos no aplicada (%s)" % str(e)[:100])
     est = leer_estado()
-    vistos = set(est.get("clips_revisados", []))
+    # El ayudante de la notebook (ayudante/ayudante.py) no toca datos/estado.json (lo escribe GitHub todo el tiempo):
+    # lleva SU lista de videos revisados en un archivo propio (VL_VISTOS_LOCAL).
+    local = os.environ.get("VL_VISTOS_LOCAL")
+    if local:
+        try:
+            vistos = set(json.load(open(local, encoding="utf-8")))
+        except Exception:
+            vistos = set()
+    else:
+        vistos = set(est.get("clips_revisados", []))
+    tope = int(os.environ.get("VL_CLIPS_MAX") or max(maximo, 3))
     ind, nuevos, t0 = catalogo(), 0, time.time()
     fuentes = list(C.get("fuentes", []))
     import random
     random.shuffle(fuentes)
     for f in fuentes:
         # se revisa todo lo que entra en el tiempo y se guardan TODOS los buenos (hasta 3): el ranking elige después el mejor
-        if nuevos >= max(maximo, 3) or time.time() - t0 > presupuesto_seg:
+        if nuevos >= tope or time.time() - t0 > presupuesto_seg:
             break
         try:
             lista = json.loads(_ytdlp(["--flat-playlist", "--playlist-end", "4", "-J", f["url"]], 90))
@@ -376,6 +386,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 if not (5 <= b - a <= 30):
                     continue
                 cid = "clip-" + slug(f["nombre"], 14) + "-" + vid[:8]
+                if cid in ind:
+                    continue                  # ya está en el catálogo (quizás ya usado): nunca se vuelve a cargar
                 os.makedirs(AUTO, exist_ok=True)
                 destino = os.path.join(AUTO, cid + ".%(ext)s")
                 rango = "*%.1f-%.1f" % (max(0, a - 0.3), b + 0.6)
@@ -407,12 +419,18 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
             except Bloqueado:
                 log("Clips: YouTube pide verificación 'no soy un robot' a este servidor; no se intenta esquivar. "
                     "Usá la carpeta clips/ para subir audios.")
+                if local:
+                    json.dump(sorted(vistos)[-2000:], open(local, "w", encoding="utf-8"))
+                    raise
                 est["clips_bloqueado"] = iso()
                 guardar_estado(est)
                 return nuevos
             except Exception as ex:
                 vistos.add(vid)
                 log("Clips: %s falló (%s)" % (vid, str(ex)[:150]))
+    if local:
+        json.dump(sorted(vistos)[-2000:], open(local, "w", encoding="utf-8"))
+        return nuevos
     est["clips_revisados"] = list(vistos)[-500:]
     guardar_estado(est)
     return nuevos
@@ -492,7 +510,7 @@ if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else "buscar"
     c = cfg()
     if a == "buscar":
-        print(propios(c), buscar_nuevos(c, maximo=2, presupuesto_seg=600))
+        print(propios(c), buscar_nuevos(c, maximo=2, presupuesto_seg=int(os.environ.get("VL_CLIPS_SEG") or 600)))
 
 
 # ---------------------------------------------------------------------------
