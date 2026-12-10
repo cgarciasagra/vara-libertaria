@@ -1,0 +1,68 @@
+{
+ "tema": "Agradecimiento a las fuerzas de seguridad por el operativo de visita papal por Javier Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "A todos los hombres y mujeres de las fuerzas federales y de las fuerzas policiales",
+  "visual": "Javier Milei hablando frente a un monitor con otras autoridades alrededor",
+  "tipo": "otro",
+  "por_que_engancha": "Introduce directamente a la figura presidencial en un tono institucional pero enfático."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Milei empieza hablando a las fuerzas de seguridad."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Muestra imágenes de fuerzas de seguridad y multitudes durante la visita papal."
+  },
+  {
+   "seg": 15,
+   "funcion": "escalada",
+   "que_pasa": "Mensaje de agradecimiento y magnitud del operativo."
+  },
+  {
+   "seg": 29,
+   "funcion": "remate",
+   "que_pasa": "Cierre con la consigna '¡Viva la libertad, carajo!' y tomas del Papa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 46,
+  "cortes_por_10s": 10,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Solemne, fuerte, institucional"
+ },
+ "recursos": [
+  "tomas aéreas de multitudes",
+  "secuencias rápidas de distintos cuerpos policiales y militares",
+  "subtitulación dinámica palabra por palabra",
+  "marca de agua de medio periodístico"
+ ],
+ "tono": "Solemnemente patriótico",
+ "remate": "¡Que Dios bendiga a la Argentina y viva la libertad, carajo!",
+ "que_comentan": "Genera división entre apoyo incondicional al gobierno y comentarios sobre el uso político de la figura papal.",
+ "formula": "reconocimiento a fuerzas + magnitud del evento + cierre eufórico icónico",
+ "por_que_funciono": "Combina la figura de máxima autoridad con un evento masivo y emotivo (visita papal), sumando ritmo dinámico con secuencias de fuerzas de seguridad.",
+ "chicanas": [],
+ "transcripcion": "[0:00] A todos los hombres y mujeres de las fuerzas federales y de las fuerzas policiales que están trabajando en el operativo por la visita apostólica de su santidad León XIV, quiero agradecerles por su profesionalismo y poner el cuerpo en cada tarea asignada. Gracias por cuidar a los argentinos. Este es el operativo de seguridad más grande de nuestra historia. Que viva el Santo Padre, que viva nuestra fuerza de seguridad, que las fuerzas del cielo nos acompañen. Que Dios bendiga a la Argentina y viva la libertad, carajo. Muchas gracias a todos.",
+ "id": "5VTdwlIVESU",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🇦🇷👏 Milei felicitó a las Fuerzas de Seguridad por el operativo durante la visita de León XIV",
+ "fecha": "2026-11-11T21:00:22Z",
+ "vistas": 33892,
+ "likes": 3338,
+ "comentarios": 220,
+ "dur": 49,
+ "formato": "corto",
+ "x": 7.87,
+ "x_debate": 1.1,
+ "url": "https://www.youtube.com/watch?v=5VTdwlIVESU",
+ "analizado": "2026-12-10T20:49:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,72 @@
+{
+ "tema": "YPF y un plan financiero para pymes proveedoras con bancos asociados",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Qué anuncio querés hacer?",
+  "visual": "Conductor de Neura con auriculares y micrófono frente a una tablet, en pantalla dividida con mapa de Argentina",
+  "tipo": "pregunta",
+  "por_que_engancha": "Abre directamente con una pregunta directa y dinámica que genera expectativa sobre un anuncio económico importante."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "¿Qué anuncio querés hacer?"
+  },
+  {
+   "seg": 1,
+   "funcion": "contexto",
+   "que_pasa": "Explicación del riesgo de quiebra de pymes por crecimiento sin capital de trabajo."
+  },
+  {
+   "seg": 11,
+   "funcion": "prueba",
+   "que_pasa": "Diálogo sobre plazos de pago y aumento de producción."
+  },
+  {
+   "seg": 33,
+   "funcion": "giro",
+   "que_pasa": "Presentación del acuerdo con Finova y tres bancos para ayudar a pymes."
+  },
+  {
+   "seg": 111,
+   "funcion": "remate",
+   "que_pasa": "Explicación de la garantía de YPF y por qué baja el riesgo y la tasa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 145,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Conversacional, firme, explicativa y de debate periodístico"
+ },
+ "recursos": [
+  "pantalla dividida con mapa de empresas contratadas",
+  "primer plano del entrevistado con micrófono de estudio",
+  "gesticulación enfática con las manos"
+ ],
+ "tono": "Informativo y de debate económico",
+ "remate": "Eso es una decisión tuya, no nuestra.",
+ "que_comentan": "Debate sobre el rol de YPF, el financiamiento a pymes y la gestión económica.",
+ "formula": "Pregunta inicial directa + explicación de problema real + solución con acuerdo bancario y garantía institucional",
+ "por_que_funciono": "Aborda un problema económico cotidiano de las pymes (plazos de pago y capital de trabajo) con una solución concreta explicada paso a paso.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Qué anuncio querés hacer? [0:01] Bueno, estuvimos trabajando en YPF porque el crecimiento puede generar una pyme, un problema de quebrarla por problemas financieros no económicos. [0:04] ¿Qué te digo con esto? [0:11] Un tipo que le triplicas el trabajo tiene que tener capital de trabajo. [0:15] Te saco chapa para lo que a mí en YPF. [0:16] Y vos me estás pagando los certificados a 30 días, 60. [0:17] Yo estaba fabricando 50 chapas por semana, te digo, necesito ahora en vez de 50, necesito 150. [0:24] Yo tengo que tomar gente y tengo que traer tornos y de dónde sacar la guita. [0:27] Tengo que pedir un banco que me rompa el gete. [0:31] Entonces, ¿qué hicimos? [0:33] Dijimos, vamos a ayudar a las pymes en eso. [0:35] Ayudar no significa subvencionar. [0:37] Acordamos con Finova, que es una empresa, va a trabajar tres bancos por lo menos. [0:43] Está el Macro, está el Galicia, el banco Neuquén y algunos más. [0:47] Empezamos el 1 de diciembre con un piloto y después lo extendemos. [0:50] Es una decisión de la pyme, no nuestra. [0:52] Con la orden de compra, vos vas acá, YPF sale como garantía, porque si yo te doy un contrato, es porque lo voy a hacer. [0:55] Te dan el 50% de todo el contrato a una tasa, estábamos en el orden de los 32, cuando hoy está en otro lado, guarda 45, 50, una cosa así. [1:08] Tiene como 12, 15 puntos menos, pero a que no terminó ahí. [1:11] Ponle que vos seas una pyme, vas con mi contrato, vas ahí y decís, che, me conviene para tener capital de trabajo, lo decidís vos, hacé lo que quieras y no nos metemos nosotros. [1:18] Te queda 50%. [1:22] El otro 50% puedes ir al mismo lugar a pedirlo con la certificación de un trabajo realizado. [1:27] ¿Sí? [1:30] Hacer de cuenta que vos te ganaste un contrato de 1 millón de dólares y vas con el contrato, te dan 500.000 dólares. [1:35] Los 500.000 dólares va a ser a el 32%, te lo pasan a pesos, es en pesos, depende si son contratos en dólares o son pesos. [1:43] Vos salís eso. [1:44] Después cuando certificás y te que no querés esperar 60 días hasta que hiciste el trabajo, vas y te pueden dar el otro medio millón de dólares también a una tasa, eso es una decisión tuya. [1:57] Lo que hacemos nosotros es dar la garantía de que si YPF te da una orden de compra es binding, es obligación que tengo, la seguridad del pago de YPF es tan grande, baja el riesgo y baja la tasa. [2:11] Entonces tiene una tasa más lógica con lo que es Argentina.",
+ "id": "La632h74Hk8",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "Un nuevo esquema de financiamiento para las pymes proveedoras de YPF 🤝🏼",
+ "fecha": "2026-11-17T03:25:40Z",
+ "vistas": 41559,
+ "likes": 1384,
+ "comentarios": 136,
+ "dur": 148,
+ "formato": "corto",
+ "x": 21.25,
+ "x_debate": 2.15,
+ "url": "https://www.youtube.com/watch?v=La632h74Hk8",
+ "analizado": "2026-12-10T20:49:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

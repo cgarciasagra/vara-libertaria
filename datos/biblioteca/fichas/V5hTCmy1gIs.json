@@ -1,0 +1,106 @@
+{
+ "tema": "Denuncia en un móvil de televisión sobre supuestos abusos laborales en un local comercial, vinculados al contexto político nacional",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¡EL CHISTE SE CUENTA SOLO!! ESTO VOTARON..",
+  "visual": "Una movilera discutiendo fuertemente con una mujer en medio de un tumulto en un lugar público, con un banner de texto grande en la parte inferior.",
+  "tipo": "indignacion",
+  "por_que_engancha": "Utiliza un título provocativo en pantalla (\"El chiste se cuenta solo!! Esto votaron..\") que polariza de inmediato a la audiencia y conecta un problema laboral cotidiano con una decisión política nacional."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Cartel en pantalla interpelando al espectador y móvil en vivo con gritos."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "La movilera explica la situación de la sobrina de una entrevistada trabajando en un local."
+  },
+  {
+   "seg": 17,
+   "funcion": "prueba",
+   "que_pasa": "Intervención de personal policial (PFA) en el local mientras continúa la discusión."
+  },
+  {
+   "seg": 38,
+   "funcion": "escalada",
+   "que_pasa": "La entrevistada detalla montos y condiciones laborales precarias frente al micrófono."
+  },
+  {
+   "seg": 51,
+   "funcion": "remate",
+   "que_pasa": "La movilera resume la queja con indignación sobre el salario y los descuentos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 67,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Alta energía, tono de confrontación, gritos y discusión cruzada."
+ },
+ "recursos": [
+  "Banner inferior permanente con texto fuerte y comillas",
+  "Cámara en mano con movimiento inestable",
+  "Encuadre caótico en lugar público con presencia policial"
+ ],
+ "tono": "Denunciante, indignado y confrontativo",
+ "remate": "Esta es la situación, 35 mil pesos por 9 horas de trabajo, Tomás. Y acá...",
+ "que_comentan": "Genera debate político polarizado entre partidarios del gobierno y críticos, discutiendo sobre leyes laborales, salarios y responsabilidad estatal.",
+ "formula": "Título provocativo + conflicto en vivo con autoridad + testimonio dramático de precariedad laboral",
+ "por_que_funciono": [
+  "Mezcla un caso humano de injusticia laboral con la grieta política nacional.",
+  "El formato de móvil en vivo caótico genera alta tensión y sensación de autenticidad.",
+  "El título en pantalla orienta la lectura política del hecho desde el primer segundo."
+ ],
+ "chicanas": [
+  {
+   "texto": "¡El chiste se cuenta solo!! Esto votaron..",
+   "autor": "Canal / Edición (Revolución Popular)",
+   "blanco": "Votantes del gobierno actual",
+   "minuto": "0:00",
+   "contexto": "Inicio del video presentando la situación laboral precaria como consecuencia de la política.",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa una frase hecha despectiva para burlarse de la decisión electoral de un sector de la ciudadanía."
+  }
+ ],
+ "transcripcion": "[0:00] ¡El chiste se cuenta solo!! Esto votaron.. Esto no tiene nada que ver con el país. Yo soy de Milei.. Le paga 35 mil pesos a los chicos y le descuentan 10 mil pesos si llegan tarde. [0:07] Mira Tomás, estábamos aquí... [0:10] La Argentina de hoy... [0:23] No les quieren pagar a la sobrina de esta chica... [0:38] ¡El dueño les paga 35 mil pesos a los chicos y les descuenta 10 mil si llegan tarde!",
+ "afirmaciones": [
+  {
+   "texto": "Le paga 35 mil pesos a los chicos y le descuentan 10 mil pesos si llegan tarde",
+   "quien": "Entrevistada",
+   "minuto": "0:40",
+   "dato": "35000 pesos de sueldo y 10000 de descuento por tardanza",
+   "se_puede_contrastar": false,
+   "con_que": "Recibos de sueldo oficiales del local"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Las condiciones laborales precarias actuales son consecuencia del modelo político gobernante",
+   "quien": "Canal / Conductor",
+   "datos_citados": [
+    "Sueldos de 35 mil pesos",
+    "Descuentos de 10 mil pesos por llegada tarde"
+   ]
+  }
+ ],
+ "id": "V5hTCmy1gIs",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "EL CHISTE SE CUENTA SOLO, ESTO VOTARON!!",
+ "fecha": "2026-12-03T21:00:04Z",
+ "vistas": 147566,
+ "likes": 2864,
+ "comentarios": 666,
+ "dur": 68,
+ "formato": "corto",
+ "x": 17.17,
+ "x_debate": 1.66,
+ "url": "https://www.youtube.com/watch?v=V5hTCmy1gIs",
+ "analizado": "2026-12-10T20:48:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

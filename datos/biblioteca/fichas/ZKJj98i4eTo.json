@@ -1,0 +1,113 @@
+{
+ "tema": "Entrevista a un ciudadano en la calle por C5N donde critica al canal y habla de inversiones",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Hola, ¿cómo te va? ¿Bien? Todo bien, aborrezco C5N",
+  "visual": "Un hombre con barba y camisa oscura es entrevistado en la calle con un micrófono rojo de C5N",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera sorpresa inmediata porque el entrevistado ataca directamente al medio que lo está entrevistando en los primeros segundos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistado saluda y ataca directamente a C5N diciendo que los aborrece."
+  },
+  {
+   "seg": 6,
+   "funcion": "prueba",
+   "que_pasa": "El periodista interrumpe sobre los planos y el entrevistado sigue con su postura."
+  },
+  {
+   "seg": 18,
+   "funcion": "escalada",
+   "que_pasa": "El entrevistado habla de la llegada de una empresa importante extranjera y la confianza en Argentina."
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "El entrevistado se despide y se va."
+  },
+  {
+   "seg": 33,
+   "funcion": "cierre",
+   "que_pasa": "Placa final con el logo de C5N.com"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 33,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida, con tonos irónicos y directos"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "corte rápido entre entrevistador y entrevistado",
+  "subtítulos dinámicos palabra por palabra"
+ ],
+ "tono": "Ácido, confrontativo e irónico",
+ "remate": "Suerte, hasta luego, ahí entra.",
+ "que_comentan": "Genera debate entre partidarios y detractores del medio y del gobierno actual.",
+ "formula": "Entrevista casual en la calle + ataque frontal al medio en el inicio + declaración económica optimista",
+ "por_que_funciono": [
+  "Rompe las expectativas al insultar al canal entrevistador en su propia pantalla.",
+  "El ritmo es vertiginoso con cortes rápidos y subtítulos llamativos.",
+  "Mantiene la tensión constante entre el periodista y el entrevistado."
+ ],
+ "chicanas": [
+  {
+   "texto": "Aborrezco C5N y todo lo que dicen y cómo mienten 24/7 todos los días.",
+   "autor": "Entrevistado",
+   "blanco": "C5N",
+   "minuto": "0:01",
+   "contexto": "Cuando el periodista lo saluda al inicio de la nota",
+   "tipo": "ironia",
+   "por_que_funciona": "Ataca frontalmente a la línea editorial del canal en su propio espacio."
+  }
+ ],
+ "transcripcion": "[0:00] Hola, ¿cómo te va? ¿Bien? [0:01] Todo bien, aborrezco C5N y todo lo que dicen y cómo mienten 24/7 todos los días. [0:06] Pero los planos no nos salen inclinados. [0:08] No, a mí también me salen mierda. [0:09] Eso es Argentina que quisieron enfocar para los falsos enemigos, es gracioso. [0:14] Vamos a hablar de este tema. [0:15] ¿Qué van a hacer acá? ¿Qué se va a presentar? [0:18] Se va a pasar algo que no pasaba nunca durante el kirchnerismo, que es que se va a presentar una empresa importante del exterior a instalarse acá en la Argentina, porque ahora hay confianza y se puede invertir en Argentina. [0:30] Gracias. [0:30] Gracias. [0:31] Suerte, hasta luego, ahí entra.",
+ "afirmaciones": [
+  {
+   "texto": "Se va a presentar una empresa importante del exterior a instalarse acá en la Argentina",
+   "quien": "Entrevistado",
+   "minuto": "0:19",
+   "dato": "Inversión empresaria extranjera",
+   "se_puede_contrastar": true,
+   "con_que": "Anuncios oficiales de radicación de empresas o registros de inversión extranjera directa."
+  },
+  {
+   "texto": "Ahora hay confianza y se puede invertir en Argentina",
+   "quien": "Entrevistado",
+   "minuto": "0:27",
+   "dato": "Clima de confianza inversora",
+   "se_puede_contrastar": true,
+   "con_que": "Indicadores de riesgo país, IED y boletines estadísticos económicos."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El actual gobierno genera confianza para la llegada de inversiones extranjeras que antes no venían.",
+   "quien": "Entrevistado",
+   "datos_citados": [
+    "Llegada de una empresa importante del exterior"
+   ]
+  }
+ ],
+ "id": "ZKJj98i4eTo",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "\"Aborrezco a C5N\"",
+ "fecha": "2026-11-20T22:02:04Z",
+ "vistas": 55590,
+ "likes": 948,
+ "comentarios": 217,
+ "dur": 36,
+ "formato": "corto",
+ "x": 8.06,
+ "x_debate": 2.01,
+ "url": "https://www.youtube.com/watch?v=ZKJj98i4eTo",
+ "analizado": "2026-12-10T20:49:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

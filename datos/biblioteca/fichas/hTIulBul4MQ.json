@@ -1,0 +1,72 @@
+{
+ "tema": "Muerte de un músico en Córdoba tras accidente vial",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Conmoción en la provincia de Córdoba tras el fallecimiento de un reconocido músico en un accidente vial fatal.",
+  "visual": "Vehículo volcado a un costado de la ruta con texto en pantalla.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera impacto inmediato al mencionar una muerte trágica y conmoción provincial."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la conmoción por el músico fallecido."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Detalla el hecho en la ruta provincial dos y la identidad."
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Da la edad y circunstancias de la víctima."
+  },
+  {
+   "seg": 41,
+   "funcion": "escalada",
+   "que_pasa": "Explica las hipótesis principales de la policía."
+  },
+  {
+   "seg": 54,
+   "funcion": "cierre",
+   "que_pasa": "Despide al artista y menciona la investigación en curso."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 65,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución informativa seria, pausada y clara."
+ },
+ "recursos": [
+  "Zócalos destacados en rojo y amarillo",
+  "Imágenes de archivo del accidente",
+  "Placas con datos estadísticos"
+ ],
+ "tono": "Trágico e informativo",
+ "remate": "La justicia continúa trabajando para esclarecer las circunstancias precisas que derivaron en este lamentable desenlace fatal.",
+ "que_comentan": "Comentarios de pesar y condolencias de la comunidad local.",
+ "formula": "dato_shock + detalles del hecho + hipótesis de la investigación + cierre emotivo",
+ "por_que_funciono": "Aborda un hecho trágico local con datos claros, ritmo dinámico y diseño visual llamativo propio de medios informativos modernos.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Conmoción en la provincia de Córdoba tras el fallecimiento de un reconocido músico en un accidente vial fatal. [0:07] Un músico de cuarenta y nueve años murió. El vehículo volcó en la ruta provincial dos. [0:12] Walter Acevedo, un querido artista de Río Tercero, perdió el control de su camioneta y volcó mientras se dirigía hacia Villa Ascasubi. [0:21] La víctima tenía cuarenta y nueve años al momento del siniestro. Walter Acevedo perdió la vida al volcar su camioneta en la madrugada del sábado. [0:31] Las causas por las que salió de la calzada se encuentran en investigación por el momento. [0:42] Los investigadores analizan como principales hipótesis una posible distracción al volante o la presencia de un animal sobre la calzada. [0:54] La comunidad de Río Tercero despide con profundo dolor al artista. La justicia continúa trabajando para esclarecer las circunstancias precisas que derivaron en este lamentable desenlace fatal.",
+ "id": "hTIulBul4MQ",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Conmoción en Córdoba: murió un querido músico tras perder el control de su camioneta en la Ruta 2",
+ "fecha": "2026-12-06T01:30:38Z",
+ "vistas": 65113,
+ "likes": 912,
+ "comentarios": 56,
+ "dur": 68,
+ "formato": "corto",
+ "x": 35.04,
+ "x_debate": 0.97,
+ "url": "https://www.youtube.com/watch?v=hTIulBul4MQ",
+ "analizado": "2026-12-10T20:48:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,64 @@
+{
+ "tema": "Conversación informal y divertida entre dos mujeres sobre sus perros bulldog francés.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Vi que tenés un perrito como el mío, un bulldog francés.",
+  "visual": "Mujer rubia hablando sonriente frente a otra mujer.",
+  "tipo": "otro",
+  "por_que_engancha": "Genera interés inmediato al conectar a las personas a través de un tema común y tierno como las mascotas."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Mencionan tener el mismo tipo de perro."
+  },
+  {
+   "seg": 3,
+   "funcion": "prueba",
+   "que_pasa": "Muestran imágenes de los perros con intervenciones divertidas."
+  },
+  {
+   "seg": 15,
+   "funcion": "remate",
+   "que_pasa": "Acuerdan juntar a los perros para una tarde de perritos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 21,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, amigable, con energía alta y tono simpático."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "imágenes insertadas de perros con accesorios",
+  "efectos visuales de chispas y animaciones"
+ ],
+ "tono": "Divertido, ligero y amigable",
+ "remate": "Dale.",
+ "que_comentan": "Comentarios positivos sobre los perros y la interacción simpática entre las personas.",
+ "formula": "interés común sobre mascotas + imágenes adorables + propuesta de encuentro",
+ "por_que_funciono": "Combina la ternura de los animales con un diálogo casual y dinámico, manteniendo alta la retención visual gracias a la edición rápida.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Vi que tenés un perrito como el mío, un bulldog francés. Un día los podemos juntar. [0:04] Royce. [0:05] Ay, amo, es nene. [0:06] Nena. [0:07] Nena, bueno las podemos juntar. [0:09] La mía se llama B, pueden ser amigas. [0:11] ¿Vos tenés con pelo o sin pelo? [0:13] No, sin pelo la mía. [0:14] Ah, bueno, yo tengo Diesel, que es sin pelo. [0:16] Ay, bueno, juntémoslos, un día una tarde de perritos. [0:19] Dale.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "iLfXnKLI8lM",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Charlotte Caniggia está para cruzar los perros #FortNightShow",
+ "fecha": "2026-11-19T00:30:20Z",
+ "vistas": 231988,
+ "likes": 0,
+ "comentarios": 198,
+ "dur": 22,
+ "formato": "corto",
+ "x": 61.58,
+ "x_debate": 1.4,
+ "url": "https://www.youtube.com/watch?v=iLfXnKLI8lM",
+ "analizado": "2026-12-10T20:49:28-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
