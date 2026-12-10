@@ -211,7 +211,7 @@ def _elegir_fragmento(meta, fuente, segs, c):
     if actual:
         partes.append(actual)
     mejores = []
-    for k, lineas in enumerate(partes[:8]):          # hasta ~6 horas de programa
+    for k, lineas in enumerate(partes[:6]):          # hasta ~4,5 horas de programa (cuida el cupo diario de la IA)
         try:
             r = _elegir_en(meta, fuente, lineas, c, k + 1, len(partes))
         except Exception as e:
