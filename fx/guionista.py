@@ -391,7 +391,7 @@ LA CITA (bloques clip): la idea del otro va ENTERA y en su orden, nunca recortad
   El largo del reel sale de la cita: idea corta, reel corto; idea larga, reel más largo.
 IMAGEN: "persona" es SOLO quien protagoniza lo que se dice en ESE bloque. Nunca muestres a alguien al lado de una frase
 que no dijo ni de un hecho que no le corresponde (en un clip con voz anónima no va ninguna persona).
-Bloques: entre 6 y 13 (con cita en varios tramos, los que hagan falta hasta 13). Usá los tipos que sirvan (no hace falta usar todos). Escribí las cifras con números (25,5%), no en letras.
+Bloques: entre 6 y 13 (con cita en varios tramos: 11 + 2 por tramo como máximo). Usá los tipos que sirvan (no hace falta usar todos). Escribí las cifras con números (25,5%), no en letras.
 En "voz" no pongas indicaciones entre paréntesis: eso va en "actuacion"."""
 
 FORMATO_GUION_EN = """Write the FULL script for the chosen idea. Return ONLY JSON:
@@ -421,7 +421,7 @@ THE QUOTE (clip blocks): the other side's idea plays WHOLE and in order, never c
   The reel's length follows the quote: short idea, short reel; longer idea, longer reel.
 IMAGE: "persona" is ONLY whoever is the subject of what is said in THAT block. Never show someone next to a line they did
 not say or a fact that is not theirs (an anonymous voice clip shows no person).
-Between 6 and 13 blocks (with a multi-tramo quote, as many as needed up to 13). Use the types that help (no need to use all). Write numbers as digits. No stage directions in "voz": those go in "actuacion"."""
+Between 6 and 13 blocks (with a multi-tramo quote: at most 11 + 2 per tramo). Use the types that help (no need to use all). Write numbers as digits. No stage directions in "voz": those go in "actuacion"."""
 
 
 # La cita es como mucho el 25 % del reel: por cada segundo de cita, 3 s de análisis propio ≈ 9 palabras (a ~3 palabras/s).
@@ -477,10 +477,44 @@ def verificar_cita(beats, mats, en=False):
                    "la cita suena %.0f s: como mucho %.0f s; usá una idea completa más corta (tramos consecutivos)") % (S, CITA_MAX_S))
     habladas = sum(len((b.get("voz") or "").split()) for b in beats if b.get("visual") != "clip")
     if S and habladas < PALABRAS_POR_SEG_CITA * S * 0.9:
-        pr.append(("the quote plays %.0f s and you only have %d spoken words: you need at least %d so the quote stays under 25%% of the reel" if en else
-                   "la cita suena %.0f s y tenés solo %d palabras habladas: hacen falta al menos %d para que la cita quede en el 25%% del reel o menos")
-                  % (S, habladas, int(PALABRAS_POR_SEG_CITA * S)))
+        falta = int(PALABRAS_POR_SEG_CITA * S) - habladas
+        propios = max(1, sum(1 for b in beats if b.get("visual") not in ("clip", "gancho")))
+        pr.append(("the quote plays %.0f s and you only have %d spoken words: you need at least %d (ADD %d words: lengthen each of "
+                   "your %d non-hook blocks by about %d words with new facts, context and punchlines — or use fewer tramos if a "
+                   "shorter range is still one complete idea)" if en else
+                   "la cita suena %.0f s y tenés solo %d palabras habladas: hacen falta al menos %d (AGREGÁ %d palabras: alargá cada "
+                   "uno de tus %d bloques que no son el gancho unas %d palabras con datos, contexto y remates nuevos — o usá menos "
+                   "tramos si un rango más corto sigue siendo una idea completa)")
+                  % (S, habladas, int(PALABRAS_POR_SEG_CITA * S), falta, propios, -(-falta // propios)))
     return pr
+
+
+def _plan_cita(mats, idea, en=False):
+    """Números concretos para la cita elegida: cuántas palabras propias exige cada rango de tramos y una estructura
+    que llega solo. Los modelos no calculan bien '9 por segundo'; con la tabla delante, sí cumplen."""
+    m = next((m for m in (mats.get("momentos") or []) if m.get("clip") and m.get("clip") == str(idea.get("clip") or "").strip()), None)
+    trs = (m or {}).get("tramos") or []
+    if not trs:
+        return ""
+    filas, acu = [], 0.0
+    for i, x in enumerate(trs):
+        acu += float(x["dur"])
+        if acu > CITA_MAX_S + 1:
+            break
+        filas.append(("- T1%s (%.0f s of quote): at least %d words of yours, %d blocks of yours between/around tramos" if en else
+                      "- T1%s (%.0f s de cita): al menos %d palabras tuyas, en %d bloques tuyos alrededor de los tramos")
+                     % ("" if i == 0 else "–T%d" % (i + 1), acu, int(PALABRAS_POR_SEG_CITA * acu), i + 3))
+    if en:
+        return ("QUOTE PLAN for clip %s (count your words before answering; the verifier rejects short scripts):\n%s\n"
+                "Shape: hook (max 12 words, name the person) → context block 25-40 words → T1 → your block 30-45 words → T2 → "
+                "your block 30-45 words → … → last tramo → punch block 25-35 words → close 15-25 words. Every block of yours "
+                "brings something NEW (fact, earlier quote, consequence). The hook is short; ALL your other blocks are long."
+                % (m["clip"], "\n".join(filas)))
+    return ("PLAN DE LA CITA del clip %s (contá tus palabras antes de responder; el verificador rechaza los guiones cortos):\n%s\n"
+            "Forma: gancho (máx 12 palabras, nombrando a la persona) → bloque de contexto de 25 a 40 palabras → T1 → bloque tuyo "
+            "de 30 a 45 palabras → T2 → bloque tuyo de 30 a 45 palabras → … → último tramo → golpe de 25 a 35 palabras → cierre "
+            "de 15 a 25 palabras. Cada bloque tuyo trae algo NUEVO (dato, lo que dijo antes, la consecuencia). El gancho es "
+            "corto; TODOS tus otros bloques son largos." % (m["clip"], "\n".join(filas)))
 
 
 def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None):
@@ -502,13 +536,17 @@ def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None
                  "the quote instead: at least %d of your words per second of the tramos you use (e.g. tramos totaling 12 s → 108+ words)." if en else
                  "LARGO: entre %d y %d palabras habladas en total (sin contar los clips). SI USÁS UN CLIP, el largo lo manda la cita: "
                  "al menos %d palabras tuyas por cada segundo de los tramos que uses (ej. tramos que suman 12 s → 108 palabras o más).")
-            % (lo, hi, PALABRAS_POR_SEG_CITA), "",
+            % (lo, hi, PALABRAS_POR_SEG_CITA)]
+    plan = _plan_cita(mats, idea, en)
+    if plan:
+        txt += ["", plan]
+    txt += ["",
             (FORMATO_GUION_EN if en else FORMATO_GUION_ES).replace("{PPC}", str(PALABRAS_POR_SEG_CITA))]
     if problemas:
         txt += ["", ("YOUR PREVIOUS SCRIPT WAS REJECTED. Fix this and return the full JSON:" if en else
                      "TU GUION ANTERIOR FUE RECHAZADO. Corregí esto y devolvé el JSON completo:")] + ["- " + x for x in problemas]
         txt += [("Previous script:" if en else "Guion anterior:"), json.dumps(previo, ensure_ascii=False)[:5000]]
-    return ia.json_(c, "\n".join(txt), sistema=_sistema(p, c), tipo="texto" if not problemas else "rapido",
+    return ia.json_(c, "\n".join(txt), sistema=_sistema(p, c), tipo="texto",
                     temperatura=0.85 if not problemas else 0.6)
 
 
@@ -578,8 +616,10 @@ def verificar(g, mats, c, p, dur):
     en = p["idioma"] == "en"
     pr = []
     beats = g.get("beats") or []
-    if not (5 <= len(beats) <= 13):
-        pr.append(("the script needs 6 to 11 blocks (it has %d)" if en else "el guion tiene que tener de 6 a 11 bloques (tiene %d)") % len(beats))
+    n_clip = sum(1 for b in beats if b.get("visual") == "clip")
+    tope = 13 if n_clip < 3 else 11 + 2 * n_clip     # cita en varios tramos: cada tramo trae su bloque de análisis
+    if not (5 <= len(beats) <= tope):
+        pr.append(("the script needs 6 to %d blocks (it has %d)" if en else "el guion tiene que tener de 6 a %d bloques (tiene %d)") % (tope, len(beats)))
     if not beats:
         return pr
     if beats[0].get("visual") != "gancho":
@@ -838,7 +878,7 @@ def escribir(c, est, forzar_formato=None):
         log("⏱️ Clip de %.1f s en %d tramos: el largo del reel sale de los tramos que use el guion (%d palabras propias por segundo de cita)"
             % (S, len(m_idea["tramos"]), PALABRAS_POR_SEG_CITA))
     problemas, previo, modelo = None, None, m1
-    for intento in range(3):
+    for intento in range(4):
         g, modelo = _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas, previo)
         if not isinstance(g, dict):
             problemas, previo = ["return a JSON object" if p["idioma"] == "en" else "devolvé un objeto JSON"], g
@@ -859,4 +899,4 @@ def escribir(c, est, forzar_formato=None):
                        "formato_sugerido": formato}
         log("Verificador (intento %d): %s" % (intento + 1, " | ".join(problemas[:5])))
         previo = g
-    raise RuntimeError("el verificador rechazó 3 guiones: " + " | ".join((problemas or [])[:4]))
+    raise RuntimeError("el verificador rechazó 4 guiones: " + " | ".join((problemas or [])[:4]))
