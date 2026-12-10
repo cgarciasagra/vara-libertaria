@@ -1,0 +1,46 @@
+{
+"id": "observador-20261210-151413",
+"fecha": "2026-12-10T15:14:13-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 10/12 a las 15:13",
+"resumen": "El programa transcurre entre música navideña, saludos de oyentes y una entrevista al presidente de la Cámara Argentina del Juguete sobre las ventas y las expectativas para las fiestas.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"la productora",
+"un oyente",
+"Matías Furió"
+],
+"argumentos": [
+{
+"tesis": "Las ventas navideñas y de eventos especiales traccionan a pesar de un año económico complicado.",
+"quien": "Matías Furió",
+"postura": "neutral",
+"datos_citados": [
+"Los accesorios navideños se vendieron hasta 5.000 pesos",
+"Halloween creció un 40% respecto al año pasado"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:47",
+"fin": "16:11",
+"quien": "Matías Furió",
+"cita": "la verdad que el armado del arbolito fue bueno, el año pasado había sido muy bueno, este año fue bueno, se vendieron productos muy baratos comparado al año anterior, o sea, los accesorios navideños hasta 5.000 pesos, así que estuvo austero el armado del arbolito, pero bueno, algo se vendió, eso es lo bueno, lo positivo.",
+"tipo": "dato",
+"tema": "Ventas austeras para el arbolito navideño",
+"por_que_explota": "Muestra cómo la gente ajustó el bolsillo en detalles navideños comprando productos más económicos.",
+"respuesta_posible": "El consumo se reacomoda hacia la austeridad pero sigue presente gracias a la baja de la inflación.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 947.0,
+"fin_s": 971.0,
+"clip": "clip-observador-20261210-1514-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
