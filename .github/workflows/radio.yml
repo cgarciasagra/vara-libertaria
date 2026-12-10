@@ -2,7 +2,7 @@ name: Vara Libertaria · Radio en vivo
 # Escucha completos los programas de radio y saca clips reales. Va aparte para no frenar los reels.
 on:
   schedule:
-    - cron: "50 8 * * 1-5"    # 05:50 Argentina · Mitre (Feinmann) y Radio 10, hasta el final
+    - cron: "10 8 * * 1-5"    # 05:10 Argentina · Mitre (Feinmann) y Radio 10. 10/12: GitHub la arrancó con 2 h de atraso y se perdió el editorial de 6 a 8; ahora se pide 50 min antes (el programa espera solo hasta las 6)
     - cron: "50 15 * * 1-5"   # 12:50 · El Observador (#Majul1079, 13 a 16)
     - cron: "50 14 * * 1-5"   # 11:50 · mediodía de Rivadavia
     - cron: "50 17 * * 1-5"   # 14:50 · Rivadavia (Viale) y AM 750
@@ -25,7 +25,7 @@ concurrency: { group: "radio-${{ github.event.schedule || github.run_id }}", can
 jobs:
   radio:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 360
     permissions:
       contents: write
       issues: write
