@@ -3385,6 +3385,186 @@
    "prueba": false,
    "portada": true,
    "issue": 37
+  },
+  "20261209-222842-universidades-los-rectores-cal": {
+   "id": "20261209-222842-universidades-los-rectores-cal",
+   "estado": "muestra",
+   "creado": "2026-12-09T22:31:48-03:00",
+   "programado": "2026-12-09T22:32:56-03:00",
+   "hora": "22:27",
+   "noticia": {
+    "id": "ea439615d8",
+    "titulo": "Universidades: los rectores califican de ‘insuficiente’ oferta del gobierno",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "La Nación",
+     "Clarin.com",
+     "Perfil",
+     "El Cronista",
+     "La Gaceta",
+     "La Voz del Interior",
+     "Diario El Atlántico",
+     "Neuquen Post",
+     "Letra P",
+     "Radio Provincia",
+     "Sol Play 91.5",
+     "El Comercial",
+     "DataClave",
+     "HOY ROJAS",
+     "El Litoral",
+     "VOXPOPULI - Noticias que entretienen",
+     "Diario Digital Conclusión",
+     "Corta",
+     "InfoYa",
+     "De la Tribuna TV",
+     "Análisis Digital",
+     "Crónica",
+     "Radio LV11",
+     "Mendoza Today",
+     "Enterate Noticias",
+     "A24.com",
+     "Contexto Tucumán"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/universidades-el-gobierno-se-planta-en-la-ultima-oferta-advierte-que-no-hay-mas-plata-y-vuelve-a-reclamar-auditorias/",
+    "tema": "politica"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "UNIVERSIDADES: PEDÍAN MÁS",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "El gobierno le ofreció 9,3 billones a las universidades y en El Observador Majul destapó la olla.",
+      "imagen": "auto-recinto-del-congreso-de-la-nacion",
+      "extras": [
+       "auto-classroom-students-school"
+      ]
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-observador-20261209-1601",
+      "parte": 1,
+      "voz": "",
+      "texto_parte": "los con polémica y con discusión, que es el capítulo universidades. Así que el capítulo universidades tiene una novedad, el gobierno les ofreció más de 9 billones de pesos a las universidades, el presupuesto decía 7, las universidades piden 11, el gobierno negoció 9.3 billones",
+      "_nombrados": []
+     },
+     {
+      "visual": "ironia",
+      "voz": "Alto ahí. El esfuerzo presupuestario está sobre la mesa.",
+      "pantalla": "OFERTA DE 9,3 BILLONES",
+      "sello": "ESPERÁ",
+      "imagen": "auto-recinto-del-congreso-de-la-nacion"
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-observador-20261209-1601",
+      "parte": 2,
+      "voz": "",
+      "texto_parte": "para las universidades, pero por ahora los rectores consideran insuficiente la propuesta, quieren mantener este monto de 11 billones que se aprobó ya en diputados con media sanción y que resta que el Senado también lo apruebe. Ya cosa que Bartolache se quede sin chófer y sin empleado para chófer, ¿no?",
+      "_nombrados": []
+     },
+     {
+      "visual": "ironia",
+      "voz": "Piden 11 billones, pero le escapan a la rendición de cuentas.",
+      "pantalla": "Quieren 11 billones sin rendir",
+      "sello": "CHAN"
+     },
+     {
+      "visual": "dato",
+      "voz": "El Ejecutivo fijó 9,3 billones exigiendo auditorías por cada peso.",
+      "valor": "$9,3 billones",
+      "etiqueta": "Oferta universitaria",
+      "direccion": "sube"
+     },
+     {
+      "visual": "ironia",
+      "voz": "Para pedir plata son veloces. Para mostrar los gastos, le huyen al control.",
+      "pantalla": "Auditoría no, plata sí",
+      "sello": "CAST",
+      "imagen": "auto-recinto-del-congreso-de-la-nacion"
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Plata para las universidades con auditoría: sí o no?",
+      "pantalla": "¿Universidades con auditoría: sí o no?"
+     }
+    ],
+    "caption": "El gobierno ofreció 9,3 billones de pesos para las universidades, pero los rectores los rechazaron y siguen exigiendo 11 billones sin rendir cuentas.\n\n¿Plata para las universidades con auditoría: sí o no?",
+    "hashtags": [
+     "#Universidades",
+     "#Presupuesto",
+     "#AuditoriaYa",
+     "#Gobierno",
+     "#Argentina"
+    ],
+    "titulo_youtube": "Universidades rechazaron 9,3 billones y piden 11 billones sin auditoría",
+    "es_humor": false,
+    "foto_que_falta": "",
+    "_nota_calidad": 5.5
+   },
+   "estilo": {
+    "tono": "cargada_futbolera",
+    "gancho": "mientras_tanto",
+    "cierre": "dedicatoria",
+    "duracion": "largo",
+    "angulo": "clip",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Laomedeia",
+   "tema_visual": "diario",
+   "duracion": 65.23,
+   "potencial": 1.03,
+   "caption": "El gobierno ofreció 9,3 billones de pesos para las universidades, pero los rectores los rechazaron y siguen exigiendo 11 billones sin rendir cuentas.\n\n¿Plata para las universidades con auditoría: sí o no?\n\n📰 Fuente: Infobae, La Nación, Clarin.com\n🎧 Audio: #Majul1079 (Luis Majul), El Observador 107.9 · 09/12/2026\n🎧 Audio: #Majul1079 (Luis Majul), El Observador 107.9 · 09/12/2026\n\n#Universidades #Presupuesto #AuditoriaYa #Milei #VaraLibertaria",
+   "titulo_youtube": "Universidades rechazaron 9,3 billones y piden 11 billones sin auditoría",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tono",
+     "cargada_futbolera"
+    ],
+    [
+     "gancho_tipo",
+     "mientras_tanto"
+    ],
+    [
+     "cierre",
+     "dedicatoria"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "hora",
+     "22:27"
+    ],
+    [
+     "voz",
+     "gemini:Laomedeia"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ],
+    [
+     "angulo",
+     "clip"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": false,
+   "issue": 39
   }
  },
  "brazos": {
@@ -3392,7 +3572,7 @@
    "largo": {
     "ok": 3.2019,
     "mal": 0.6980999999999999,
-    "usos": 4,
+    "usos": 5,
     "sembrado": true
    },
    "extendido": {
@@ -3436,7 +3616,7 @@
    "cargada_futbolera": {
     "ok": 0.3608,
     "mal": 0.43920000000000003,
-    "usos": 4
+    "usos": 5
    }
   },
   "gancho_tipo": {
@@ -3453,7 +3633,7 @@
    "mientras_tanto": {
     "ok": 0.2019,
     "mal": 0.1981,
-    "usos": 2
+    "usos": 3
    },
    "te_acordas": {
     "ok": 0.0,
@@ -3485,7 +3665,7 @@
    "dedicatoria": {
     "ok": 0.1523,
     "mal": 0.2477,
-    "usos": 2
+    "usos": 3
    }
   },
   "tema_visual": {
@@ -3497,7 +3677,7 @@
    "diario": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "neon": {
     "ok": 0.1043,
@@ -3529,7 +3709,7 @@
    "politica": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 6
+    "usos": 7
    },
    "gremios": {
     "ok": 0.0,
@@ -3627,6 +3807,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "22:27": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -3663,7 +3848,7 @@
    "gemini:Laomedeia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   },
   "placa_tipo": {
@@ -3722,7 +3907,7 @@
    "clip": {
     "ok": 2.1523,
     "mal": 0.2477,
-    "usos": 6,
+    "usos": 7,
     "sembrado": true
    }
   },
@@ -3730,7 +3915,7 @@
    "con": {
     "ok": 0.8,
     "mal": 1.3,
-    "usos": 14
+    "usos": 15
    },
    "sin": {
     "ok": 0.0,
@@ -5407,6 +5592,64 @@
    ],
    "fondo": "foto",
    "issue": 36
+  },
+  "placa-20261209-222749-milei-quito-el-cartel-de": {
+   "id": "placa-20261209-222749-milei-quito-el-cartel-de",
+   "estado": "muestra",
+   "creado": "2026-12-09T22:27:53-03:00",
+   "programado": "2026-12-09T22:27:43-03:00",
+   "hora": "22:27",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción\"",
+    "titulo": "",
+    "pregunta": "¿Vamos bien o vamos mal?",
+    "caption": "Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción\" 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción\" 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, MDZ Online\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a3ac808115",
+    "titulo": "Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción\"",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "MDZ Online",
+     "Análisis Digital",
+     "iProfesional"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 38
   }
  },
  "fotos_pedidas": {
