@@ -48,12 +48,37 @@ def conf(c):
 # ---------------------------------------------------------------------------
 # 1. CANALES Y CATÁLOGO
 # ---------------------------------------------------------------------------
+HANDLES = os.path.join(BASE, "handles.json")
+
+
+def _id_de(v):
+    """'UC…' tal cual; '@usuario' se convierte en su id con la YouTube Data API (una sola vez: queda guardado)."""
+    v = (v or "").strip()
+    if v.startswith("UC") or not v.startswith("@"):
+        return v
+    memo = leer_json(HANDLES, {})
+    if v in memo:
+        return memo[v]
+    try:
+        j = _yt("channels", part="id", forHandle=v)
+        uc = ((j.get("items") or [{}])[0]).get("id", "")
+    except Exception as e:
+        log("Biblioteca: no pude resolver %s (%s)" % (v, str(e)[:80]))
+        return ""
+    if uc:
+        memo[v] = uc
+        guardar_json(HANDLES, memo)
+    return uc
+
+
 def canales(c):
-    """Referentes: config.json → fx.biblioteca.canales {nombre: {id, bando}} o, si no está, los del termómetro y el estudio."""
+    """Referentes: config.json → fx.biblioteca.canales {nombre: {id, bando}} o, si no está, los del termómetro y el estudio,
+    MÁS fx.biblioteca.extra (acepta '@usuario'). Los referentes se ESTUDIAN (método), nunca se citan."""
     b = conf(c)
     if b.get("canales"):
-        return [{"nombre": k, "id": v["id"] if isinstance(v, dict) else v, "bando": (v.get("bando") if isinstance(v, dict) else "") or ""}
-                for k, v in b["canales"].items()]
+        return [{"nombre": k, "id": _id_de(v["id"] if isinstance(v, dict) else v),
+                 "bando": (v.get("bando") if isinstance(v, dict) else "") or ""}
+                for k, v in b["canales"].items() if _id_de(v["id"] if isinstance(v, dict) else v)]
     out = []
     t = c.get("termometro") or {}
     for bando in ("afines", "opositores"):
@@ -61,6 +86,12 @@ def canales(c):
             if isinstance(v, str) and v.startswith("UC"):
                 out.append({"nombre": k, "id": v, "bando": "afin" if bando == "afines" else "opositor"})
     ya = {x["id"] for x in out}
+    for k, v in (b.get("extra") or {}).items():
+        uc = _id_de(v.get("id") if isinstance(v, dict) else v)
+        if uc and uc not in ya:
+            out.append({"nombre": k, "id": uc, "bando": (v.get("bando") if isinstance(v, dict) else "") or "",
+                        "tipo": (v.get("tipo") if isinstance(v, dict) else "") or ""})
+            ya.add(uc)
     for k, v in leer_json(os.path.join(DATOS, "estudio_canales.json"), {}).items():
         if isinstance(v, str) and v.startswith("UC") and v not in ya:
             out.append({"nombre": k.lstrip("@"), "id": v, "bando": ""})
