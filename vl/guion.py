@@ -119,12 +119,21 @@ RETENCIÓN (técnicas actuales de los reels que más se ven; esto es lo que sepa
    d) CHICANA CON MEMORIA: un remate que engancha con algo que todo el mundo recuerda (solo hechos de HECHOS VERIFICADOS o de las noticias).
    e) AUDIO Y RESPUESTA: poner lo que dijo el otro y contestarle en la cara, con un dato.
    f) CIERRE SENTENCIA: la última línea antes de la pregunta es una frase corta que queda resonando.
+24. LO QUE RINDE (medido en YouTube el 09/12 con ~50 videos de Feinmann): sus editoriales tranquilos en el canal de Radio Mitre
+   hacen 35.000 a 155.000 vistas; los CRUCES EN VIVO subidos por canales libertarios de recortes hacen 900.000 a 1.800.000
+   (10 veces más). Los títulos que explotan tienen siempre: un NOMBRE contra otro NOMBRE + un verbo de choque + EN VIVO:
+   "Feinmann ESTALLÓ con Pergolini", "DESTROZÓ a una joven zurda y la ECHÓ del programa EN VIVO", "LE PEGÓ FLOR DOMADA a…",
+   "FILTRÓ la denuncia BOMBA y PRENDIÓ FUEGO todo". Por eso:
+   - el 'gancho_pantalla' y el 'titulo_youtube' llevan quién contra quién y un verbo de choque (estalló, explotó, destrozó, le
+     respondió, lo dejó sin palabras, se fue a los gritos, lo cruzó en vivo) — SOLO si es verdad lo que pasa en el audio o en la
+     noticia: si fue tranquilo, no digas que estalló;
+   - si hay un cruce al aire (alguien que se enoja, insulta o discute en vivo), ese es el reel: el cruce primero, nuestra respuesta después.
 """
 
 FORMATO = """Devolvé SOLO un JSON con esta forma:
 {
  "elegida": <número de la noticia elegida>,
- "gancho_pantalla": "<3 a 7 palabras, MAYÚSCULAS permitidas, lo que se ve gigante en el primer segundo>",
+ "gancho_pantalla": "<3 a 7 palabras, MAYÚSCULAS permitidas, lo que se ve gigante en el primer segundo: quién + verbo de choque, ej. 'EN AM 750 EXPLOTARON EN VIVO'>",
  "beats": [
    {"visual": "gancho", "voz": "<primera frase: el gancho, máximo 14 palabras>"},
    {"visual": "titular", "voz": "<qué pasó, contado claro>", "titular": "<la noticia en 6 a 12 palabras>"},
@@ -139,7 +148,7 @@ FORMATO = """Devolvé SOLO un JSON con esta forma:
  ],
  "caption": "<texto de la publicación: 2 a 4 líneas con emojis, termina con la pregunta. Sin hashtags>",
  "hashtags": ["#...", "... máximo 5, específicos de la noticia"],
- "titulo_youtube": "<título para YouTube Shorts, máximo 80 caracteres>",
+ "titulo_youtube": "<título para YouTube Shorts, máximo 80 caracteres: NOMBRE + verbo de choque + EN VIVO si es audio real, ej. 'MILEI SACÓ EL CARTEL K Y EN AM 750 EXPLOTARON EN VIVO'>",
  "es_humor": <true si es cuento/chiste con partes inventadas; false si es noticia>,
  "foto_que_falta": "<persona y gesto (o lugar) cuya foto le hubiera sumado a ESTE video y no está en IMÁGENES DISPONIBLES, ej. 'Adorni riéndose'. Vacío si no hace falta>"
 }
