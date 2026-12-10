@@ -61,12 +61,24 @@ def puntaje(v, ref=None):
     return round(n - next(d for lim, d in DESCUENTO if h < lim), 2)
 
 
+def fuente_vigente(v, nombres=None):
+    """Un clip de YouTube se usa SOLO si su canal sigue en config.json → clips.fuentes. Si una fuente se saca de la lista
+    (por ejemplo, un creador que pasa a 'solo estudio'), sus clips ya bajados dejan de ofrecerse."""
+    if "youtube.com" not in (v.get("url") or ""):
+        return True                     # radio grabada por el sistema o clip propio
+    if nombres is None:
+        nombres = {norm(f.get("nombre", "")) for f in ((cfg().get("clips") or {}).get("fuentes") or [])}
+    return norm(v.get("canal", "")) in nombres
+
+
 def ranking(horas=None):
     """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor."""
     horas = horas or float((cfg().get("clips") or {}).get("vigencia_horas", 48))
     ref = ahora()
+    nombres = {norm(f.get("nombre", "")) for f in ((cfg().get("clips") or {}).get("fuentes") or [])}
     out = [(k, v, puntaje(v, ref)) for k, v in catalogo().items()
-           if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))]
+           if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))
+           and fuente_vigente(v, nombres)]
     return sorted(out, key=lambda x: (-x[2], -float(x[1].get("nota") or 7), edad_horas(x[1], ref)))   # empate: el más nuevo
 
 
