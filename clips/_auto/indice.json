@@ -15435,7 +15435,11 @@
     "texto": "a los policías para que firmaran y 50% se quedaban ellos"
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_intentos": 2,
+  "video_estado": "buscando",
+  "video_motivo": "error: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso: 'C:\\\\Users\\\\Abril\\\\VaraAyudante\\\\vara-libertaria\\\\c",
+  "video_revisado": "2026-12-10T19:46:57-03:00"
  },
  "clip-rivadavia-mediodia-20261210-1500-0": {
   "archivo": "clips/_auto/clip-rivadavia-mediodia-20261210-1500-0.mp3",
@@ -17032,7 +17036,10 @@
     "texto": "Senado. ¿Doble aguinaldo? ¿Qué aplaudís, boludo, con la tuya? Con la nuestra."
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_estado": "buscando",
+  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
+  "video_revisado": "2026-12-10T19:22:41-03:00"
  },
  "clip-rivadavia-20261210-1619-1": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-1.mp3",
@@ -17377,7 +17384,10 @@
     "texto": "merecen"
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_estado": "buscando",
+  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
+  "video_revisado": "2026-12-10T19:22:42-03:00"
  },
  "clip-rivadavia-20261210-1619-2": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-2.mp3",
@@ -17655,7 +17665,10 @@
     "texto": "27 asesores."
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_estado": "buscando",
+  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
+  "video_revisado": "2026-12-10T19:22:41-03:00"
  },
  "clip-am750-20261210-1638-0": {
   "archivo": "clips/_auto/clip-am750-20261210-1638-0.mp3",
@@ -24413,5 +24426,56 @@
   "licencia": "",
   "video": "clips\\_auto\\clip-gelatina-pMwnpep0.mp4",
   "emitido": "2026-12-10T10:31:01-03:00"
+ },
+ "clip-el-observador--IZuff76G": {
+  "archivo": "clips\\_auto\\clip-el-observador--IZuff76G.mp3",
+  "quien": "Yanina Latorre",
+  "entrevistador": "",
+  "canal": "El Observador 107.9",
+  "bando": "afin",
+  "titulo": "LOS PADRES DE TINI QUIEREN BOICOTEAR SU CASAMIENTO CON DE PAUL | #Yanina1079",
+  "url": "https://www.youtube.com/watch?v=IZuff76GrUs&t=6611",
+  "texto": "todo el trámite es una verga y sobre todo en este país que está todo mal hecho. Yo ahora, por ejemplo, vendía autos. ¿Podés creer que si, a ver, si en mi Argentina te aparecen naturalmente, viste, vos te comprás un auto, lo patentás, lo ponés a tu nombre y cuando vas a mi Argentina está. Vos sacás un seguro del auto, vas a mi Argentina, no sé cómo, está bien, aparece, el DNI aparece. Bueno, vendidos autos los sigo teniendo yo. Mejor A mí me pasó eso para borrarlos. Dos años y pico tardó en desaparecer.",
+  "tema": "Burocracia estatal y problemas con trámites",
+  "nota": 8,
+  "dur": 27.9,
+  "fecha": "2026-12-10T19:48:55-03:00",
+  "licencia": "",
+  "video": "clips\\_auto\\clip-el-observador--IZuff76G.mp4",
+  "emitido": "2026-12-10T18:09:50-03:00"
+ },
+ "clip-neura-AoTPai-Y": {
+  "archivo": "clips\\_auto\\clip-neura-AoTPai-Y.mp3",
+  "quien": "Esteban Wolf",
+  "entrevistador": "",
+  "canal": "Neura",
+  "bando": "afin",
+  "titulo": "Ideas en Acción: Esteban Wolf y Claudio Zuchovicki",
+  "url": "https://www.youtube.com/watch?v=AoTPai-Yp34&t=748",
+  "texto": "¿Cómo puede ser que vos te tengas que ajustar el cinturón y el gobernador de tu provincia no? El intendente de tu municipio",
+  "tema": "Gasto político vs ajuste privado",
+  "nota": 8,
+  "dur": 7.9,
+  "fecha": "2026-12-10T19:50:39-03:00",
+  "licencia": "",
+  "video": "clips\\_auto\\clip-neura-AoTPai-Y.mp4",
+  "emitido": "2026-12-10T19:13:52-03:00"
+ },
+ "clip-neura-jRdhqHhr": {
+  "archivo": "clips\\_auto\\clip-neura-jRdhqHhr.mp3",
+  "quien": "",
+  "entrevistador": "",
+  "canal": "Neura",
+  "bando": "afin",
+  "titulo": "ArgenData: Julieta Tarrés y Malena de los Ríos",
+  "url": "https://www.youtube.com/watch?v=jRdhqHhrf5c&t=6379",
+  "texto": "bueno, ellos lo cuentan si si quieren entrar al video después búsquenlo en TikTok o en Instagram y están los montos de todos los medios que reciben pauta de la provincia de Buenos Aires. Así ya saben por qué opinan a favor o en contra de distintas cosas. Este es un caso de un ejemplo que se puede usar para entender cómo funciona el mundo periodístico que usa la pauta oficial, en este caso provincial, a favor de el beneficio del medio.",
+  "tema": "Pauta oficial y complicidad periodística",
+  "nota": 9,
+  "dur": 26.9,
+  "fecha": "2026-12-10T19:51:42-03:00",
+  "licencia": "",
+  "video": "clips\\_auto\\clip-neura-jRdhqHhr.mp4",
+  "emitido": "2026-12-10T18:00:45-03:00"
  }
 }
