@@ -1451,7 +1451,7 @@
      "ig_reels_avg_watch_time": 12124,
      "reels_skip_rate": 38.5
     },
-    "t": "2026-12-10T14:15:20-03:00",
+    "t": "2026-12-10T17:13:36-03:00",
     "fb": {
      "views": 11,
      "reach": 0,
@@ -1486,11 +1486,36 @@
     "_error": null
    },
    "puntaje_24h": 0.5213,
-   "puntaje": 0.5213,
-   "pendiente_acreditar": [],
+   "puntaje": 0.5,
+   "pendiente_acreditar": [
+    "72h"
+   ],
    "acreditado": [
     "24h"
-   ]
+   ],
+   "metricas_72h": {
+    "reach": 186,
+    "views": 267,
+    "saved": 1,
+    "shares": 1,
+    "comments": 13,
+    "likes": 9,
+    "total_interactions": 27,
+    "ig_reels_avg_watch_time": 12124,
+    "reels_skip_rate": 38.5,
+    "respuestas_pagina": 6
+   },
+   "fb_72h": {
+    "views": 11,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 20481,
+    "_error": null
+   },
+   "puntaje_72h": 0.5
   },
   "20261207-232829-cristina-y-maximo-kirchner-ser": {
    "id": "20261207-232829-cristina-y-maximo-kirchner-ser",
@@ -1729,7 +1754,7 @@
      "ig_reels_avg_watch_time": 19970,
      "reels_skip_rate": 32.4
     },
-    "t": "2026-12-10T14:15:21-03:00",
+    "t": "2026-12-10T17:13:37-03:00",
     "fb": {
      "views": 14,
      "reach": 0,
@@ -1950,15 +1975,15 @@
      "ig_reels_avg_watch_time": 25731,
      "reels_skip_rate": 46.9
     },
-    "t": "2026-12-10T14:15:23-03:00",
+    "t": "2026-12-10T17:13:38-03:00",
     "fb": {
-     "views": 45,
+     "views": 46,
      "reach": 0,
-     "likes": 3,
+     "likes": 4,
      "comments": 0,
      "shares": 1,
      "saved": 0,
-     "avg_ms": 16400,
+     "avg_ms": 16101,
      "_error": null
     }
    },
@@ -2210,15 +2235,15 @@
      "ig_reels_avg_watch_time": 26349,
      "reels_skip_rate": 27.8
     },
-    "t": "2026-12-10T14:15:24-03:00",
+    "t": "2026-12-10T17:13:39-03:00",
     "fb": {
-     "views": 28,
+     "views": 31,
      "reach": 0,
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 29035,
+     "avg_ms": 26727,
      "_error": null
     }
    },
@@ -2436,16 +2461,16 @@
    "vivo": {
     "ig": {
      "reach": 1100,
-     "views": 1395,
+     "views": 1396,
      "saved": 2,
      "shares": 0,
      "comments": 1,
      "likes": 31,
      "total_interactions": 36,
-     "ig_reels_avg_watch_time": 10816,
-     "reels_skip_rate": 34
+     "ig_reels_avg_watch_time": 10827,
+     "reels_skip_rate": 33.9
     },
-    "t": "2026-12-10T14:15:25-03:00",
+    "t": "2026-12-10T17:13:40-03:00",
     "fb": {
      "views": 0,
      "reach": 0,
@@ -2681,35 +2706,69 @@
    "respuestas": 2,
    "vivo": {
     "ig": {
-     "reach": 246,
-     "views": 322,
-     "saved": 1,
+     "reach": 312,
+     "views": 408,
+     "saved": 2,
      "shares": 1,
      "comments": 0,
-     "likes": 3,
-     "total_interactions": 6,
-     "ig_reels_avg_watch_time": 28032,
-     "reels_skip_rate": 29.6
+     "likes": 5,
+     "total_interactions": 9,
+     "ig_reels_avg_watch_time": 27988,
+     "reels_skip_rate": 31.9
     },
-    "t": "2026-12-10T14:15:26-03:00",
+    "t": "2026-12-10T17:13:42-03:00",
     "yt": {
-     "viewCount": 1314,
+     "viewCount": 1313,
      "likeCount": 18,
      "dislikeCount": 0,
      "favoriteCount": 0,
      "commentCount": 5
     },
     "fb": {
-     "views": 88,
+     "views": 104,
      "reach": 0,
      "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 26811,
+     "avg_ms": 24278,
      "_error": null
     }
-   }
+   },
+   "metricas_24h": {
+    "reach": 312,
+    "views": 408,
+    "saved": 2,
+    "shares": 1,
+    "comments": 0,
+    "likes": 5,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 27988,
+    "reels_skip_rate": 31.9,
+    "respuestas_pagina": 2
+   },
+   "fb_24h": {
+    "views": 104,
+    "reach": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 24278,
+    "_error": null
+   },
+   "youtube_24h": {
+    "viewCount": 1313,
+    "likeCount": 18,
+    "dislikeCount": 0,
+    "favoriteCount": 0,
+    "commentCount": 5
+   },
+   "puntaje_24h": 0.5732,
+   "puntaje": 0.5732,
+   "acreditado": [
+    "24h"
+   ]
   },
   "20261209-172657-el-dolar-sube-tras-el-fin-de-l": {
    "id": "20261209-172657-el-dolar-sube-tras-el-fin-de-l",
@@ -2872,25 +2931,25 @@
    "respuestas": 2,
    "vivo": {
     "ig": {
-     "reach": 1370,
-     "views": 1834,
+     "reach": 1378,
+     "views": 1855,
      "saved": 2,
      "shares": 0,
      "comments": 4,
-     "likes": 27,
-     "total_interactions": 36,
-     "ig_reels_avg_watch_time": 14715,
-     "reels_skip_rate": 34.3
+     "likes": 28,
+     "total_interactions": 38,
+     "ig_reels_avg_watch_time": 14720,
+     "reels_skip_rate": 34.2
     },
-    "t": "2026-12-10T14:15:28-03:00",
+    "t": "2026-12-10T17:13:43-03:00",
     "fb": {
-     "views": 51,
+     "views": 56,
      "reach": 0,
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "avg_ms": 15678,
+     "avg_ms": 14732,
      "_error": null
     }
    }
@@ -4772,7 +4831,7 @@
    "respuestas": 0,
    "vivo": {
     "ig": {},
-    "t": "2026-12-10T14:15:30-03:00",
+    "t": "2026-12-10T17:13:45-03:00",
     "yt": {},
     "fb": {
      "views": 0,
@@ -5718,8 +5777,8 @@
  "brazos": {
   "duracion": {
    "largo": {
-    "ok": 3.2019,
-    "mal": 0.6980999999999999,
+    "ok": 3.4312,
+    "mal": 0.8687999999999999,
     "usos": 7,
     "sembrado": true
    },
@@ -5752,8 +5811,8 @@
     "usos": 2
    },
    "dato_frio": {
-    "ok": 0.0,
-    "mal": 1.5,
+    "ok": 0.2293,
+    "mal": 1.6707,
     "usos": 7
    },
    "relato_suspenso": {
@@ -5784,8 +5843,8 @@
     "usos": 3
    },
    "te_acordas": {
-    "ok": 0.0,
-    "mal": 0.5,
+    "ok": 0.2293,
+    "mal": 0.6707,
     "usos": 8
    },
    "spoiler": {
@@ -5806,8 +5865,8 @@
     "usos": 5
    },
    "desafio_dato": {
-    "ok": 0.4458,
-    "mal": 0.8542000000000001,
+    "ok": 0.6751,
+    "mal": 1.0249000000000001,
     "usos": 8
    },
    "dedicatoria": {
@@ -5843,15 +5902,15 @@
     "usos": 4
    },
    "alerta": {
-    "ok": 0.065,
-    "mal": 0.135,
+    "ok": 0.17959999999999998,
+    "mal": 0.2204,
     "usos": 4
    }
   },
   "tema": {
    "kirchnerismo": {
-    "ok": 0.1523,
-    "mal": 0.7477,
+    "ok": 0.3816,
+    "mal": 0.9184,
     "usos": 6
    },
    "politica": {
@@ -5932,8 +5991,8 @@
     "usos": 2
    },
    "16:07": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2293,
+    "mal": 0.1707,
     "usos": 1
    },
    "17:26": {
@@ -6009,8 +6068,8 @@
     "usos": 1
    },
    "gemini:Fenrir": {
-    "ok": 0.0,
-    "mal": 0.0,
+    "ok": 0.2293,
+    "mal": 0.1707,
     "usos": 10
    },
    "gemini:Puck": {
@@ -6093,16 +6152,16 @@
     "usos": 3
    },
    "clip": {
-    "ok": 2.1523,
-    "mal": 0.7477,
+    "ok": 2.3815999999999997,
+    "mal": 0.9184,
     "usos": 8,
     "sembrado": true
    }
   },
   "imagenes": {
    "con": {
-    "ok": 0.93,
-    "mal": 2.5700000000000003,
+    "ok": 1.1593,
+    "mal": 2.7407000000000004,
     "usos": 17
    },
    "sin": {
@@ -7514,7 +7573,7 @@
  ],
  "respuestas_dia": {
   "fecha": "2026-12-10",
-  "n": 5
+  "n": 9
  },
  "comentarios_vistos": [
   "ig:18083721431719915",
@@ -7550,7 +7609,11 @@
   "fb:122134981952847642_1195130723035921",
   "fb:122134981952847642_2285573496172805",
   "fb:122134981952847642_1800379707892469",
-  "fb:122134981952847642_3541347139381241"
+  "fb:122134981952847642_3541347139381241",
+  "fb:122134981952847642_2277342092825386",
+  "fb:122134981952847642_1659932785149597",
+  "fb:122134981952847642_1475237351441779",
+  "fb:122134981952847642_2429087681201312"
  ],
  "placas": {
   "placa-20261206-193920-la-cgt-defendio-el-paro-": {
@@ -7914,7 +7977,7 @@
      "likes": 27,
      "total_interactions": 65
     },
-    "t": "2026-12-10T14:15:34-03:00"
+    "t": "2026-12-10T17:13:48-03:00"
    },
    "metricas_24h": {
     "reach": 239,
@@ -8013,15 +8076,15 @@
    "respuestas": 4,
    "vivo": {
     "ig": {
-     "reach": 54,
-     "views": 91,
+     "reach": 55,
+     "views": 92,
      "saved": 0,
      "shares": 0,
      "comments": 8,
      "likes": 1,
      "total_interactions": 9
     },
-    "t": "2026-12-10T14:15:37-03:00"
+    "t": "2026-12-10T17:13:50-03:00"
    },
    "metricas_24h": {
     "reach": 49,
@@ -8378,18 +8441,18 @@
    "permalink": "https://www.instagram.com/p/DgxYD9CkYg6/",
    "facebook_id": "122134981934847642",
    "publicado": "2026-12-10T11:32:38-03:00",
-   "respuestas": 5,
+   "respuestas": 9,
    "vivo": {
     "ig": {
-     "reach": 22,
-     "views": 32,
+     "reach": 29,
+     "views": 46,
      "saved": 0,
-     "shares": 0,
+     "shares": 1,
      "comments": 0,
      "likes": 1,
-     "total_interactions": 1
+     "total_interactions": 2
     },
-    "t": "2026-12-10T14:15:40-03:00"
+    "t": "2026-12-10T17:13:52-03:00"
    }
   },
   "placa-20261210-113912-euforico-festejo-de-javi": {
@@ -9214,6 +9277,30 @@
    "reel": "placa-20261210-095629-javier-milei-en-el-banco",
    "ultima": "¡Totalmente! Se armó lindo debate con eso. ¿Coincidís en que chau maquinita?",
    "t": "2026-12-10T16:12:59-03:00"
+  },
+  "fb:122134981952847642_2277342092825386": {
+   "n": 1,
+   "reel": "placa-20261210-095629-javier-milei-en-el-banco",
+   "ultima": "¡Qué bueno tenerte por acá! ¿Viste el discurso bajo la lluvia?",
+   "t": "2026-12-10T17:12:21-03:00"
+  },
+  "fb:122134981952847642_1659932785149597": {
+   "n": 1,
+   "reel": "placa-20261210-095629-javier-milei-en-el-banco",
+   "ultima": "¡Gracias por sumarte! ¿Qué te pareció el discurso en el Banco Central?",
+   "t": "2026-12-10T17:12:39-03:00"
+  },
+  "fb:122134981952847642_1475237351441779": {
+   "n": 1,
+   "reel": "placa-20261210-095629-javier-milei-en-el-banco",
+   "ultima": "¡Un abrazo grande! ¿Te gustó cómo le sacaron la maquinita?",
+   "t": "2026-12-10T17:12:49-03:00"
+  },
+  "fb:122134981952847642_2429087681201312": {
+   "n": 1,
+   "reel": "placa-20261210-095629-javier-milei-en-el-banco",
+   "ultima": "¡Gracias por el aguante! ¿Viste la que se armó con la Carta Orgánica?",
+   "t": "2026-12-10T17:13:13-03:00"
   }
  },
  "ultimas_respuestas": [
@@ -9250,18 +9337,23 @@
   "¡Gracias por el aguante con ese emoji! ¿Viste cómo llovió mientras hablaba?",
   "¡Vade retro los que quieren volver a imprimir billetes! ¿Viste la fuerza con la que habló?",
   "Acá nos divertimos un rato con la realidad. ¿Qué parte no te causó gracia?",
-  "¡Totalmente! Se armó lindo debate con eso. ¿Coincidís en que chau maquinita?"
+  "¡Totalmente! Se armó lindo debate con eso. ¿Coincidís en que chau maquinita?",
+  "¡Qué bueno tenerte por acá! ¿Viste el discurso bajo la lluvia?",
+  "¡Gracias por sumarte! ¿Qué te pareció el discurso en el Banco Central?",
+  "¡Un abrazo grande! ¿Te gustó cómo le sacaron la maquinita?",
+  "¡Gracias por el aguante! ¿Viste la que se armó con la Carta Orgánica?"
  ],
  "comentarios_reintentos": {},
  "vistos_v2": true,
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 4,
-  "nuevos": 3,
-  "respondidos": 2,
-  "errores_lectura": 3,
-  "t": "2026-12-10T16:13:20-03:00"
+  "publicaciones": 11,
+  "nuevos": 4,
+  "respondidos": 4,
+  "errores_lectura": 4,
+  "ocultos_por_la_api": 11,
+  "t": "2026-12-10T17:13:34-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-10",
