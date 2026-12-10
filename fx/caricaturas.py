@@ -258,7 +258,9 @@ def _chico(png):
 # caricaturista. Se usan 3 a la vez para que el dibujo no salga de ninguna foto en particular.
 VERIFICAR = """Estas {n} caras salen de miniaturas de videos de YouTube cuyo título nombra a {nombre}.
 {desc}Agrupá las caras que son claramente la MISMA persona. Devolvé el grupo más grande (mínimo 2) que corresponde a {nombre}
-según el título{y_desc}. Descartá caras borrosas, de perfil, tapadas o de otras personas. Si no hay un grupo claro, devolvé [].
+según el título{y_desc}. Descartá caras borrosas, de perfil, tapadas o de otras personas. Si hay descripción, EXCLUÍ toda cara
+que no coincida en pelo (largo, color, calvicie), barba o anteojos, aunque esté en el mismo video: suele ser un invitado o
+el compañero de programa. Si no hay un grupo claro, devolvé [].
 Respondé SOLO este JSON: {{"misma_persona": [<índices empezando en 0, la mejor primero>], "seguro": true/false, "motivo": "..."}}"""
 
 
@@ -311,7 +313,28 @@ sexo, edad aproximada, contextura, forma de la cara, pelo (color, largo, peinado
 (forma y color), cejas, nariz, anteojos (forma y color del marco), ropa típica en el programa y su gesto o postura típica.
 Respondé SOLO este JSON:
 {{"aparece": true/false, "seguro": true/false, "como_lo_identificaste": "...", "minuto": "mm:ss",
+ "pelo": "<largo, color y peinado, ej. corto, gris, peinado hacia atrás / calvo>", "barba": "<no / barba candado gris / bigote…>",
+ "anteojos": "<no / sí: forma y color>",
  "rasgos_en": "<50 a 80 palabras en inglés, frases cortas, empezando por sexo y edad>", "rasgos_es": "<lo mismo en castellano>"}}"""
+
+
+CONTROL = """Esta caricatura tiene que representar a {nombre}, cuya descripción (sacada de un video donde un zócalo lo identifica) es:
+{desc}
+Compará SOLO lo verificable: pelo (largo, color, peinado o calvicie), barba o bigote, anteojos, edad aproximada y sexo.
+La exageración de caricatura está permitida; contradecir la descripción no (ej. pelo largo si es corto, barba si está afeitado,
+anteojos si no usa). Respondé SOLO este JSON: {{"coincide": true/false, "diferencias": "<en inglés, cortas, para corregir el dibujo>"}}"""
+
+
+def coincide(png, desc, nombre, c):
+    """La IA compara el dibujo con la descripción. (True, '') si coincide. Si la IA no responde, no se frena."""
+    from . import ia
+    try:
+        j, _ = ia.llamar(c, [{"inlineData": {"mimeType": "image/png", "data": base64.b64encode(_chico(png)).decode()}},
+                             {"text": CONTROL.format(nombre=nombre, desc=desc)}], tipo="rapido", temperatura=0.1)
+        return bool(j.get("coincide")), str(j.get("diferencias", ""))
+    except Exception as e:
+        log("  (control del dibujo sin IA: %s)" % str(e)[:80])
+        return True, ""
 
 
 def videos_youtube(nombre, n=4):
@@ -347,8 +370,11 @@ def rasgos(nombre, c):
             continue
         if isinstance(j, dict) and j.get("aparece") and j.get("seguro") and len(j.get("rasgos_en", "")) > 60:
             log("  rasgos sacados de %s (%s)" % (url, str(j.get("como_lo_identificaste", ""))[:80]))
-            return j["rasgos_en"], {"fuente": "%s (min %s)" % (url, j.get("minuto", "?")), "rasgos_es": j.get("rasgos_es", ""),
-                                    "identificado": j.get("como_lo_identificaste", "")}
+            clave = "Hair: %s. Facial hair: %s. Glasses: %s." % (j.get("pelo", "?"), j.get("barba", "?"), j.get("anteojos", "?"))
+            return j["rasgos_en"], {"fuente": "%s (min %s)" % (url, j.get("minuto", "?")),
+                                    "rasgos_es": "%s Pelo: %s. Barba: %s. Anteojos: %s." % (j.get("rasgos_es", ""), j.get("pelo", "?"),
+                                                                                           j.get("barba", "?"), j.get("anteojos", "?")),
+                                    "clave_en": clave, "identificado": j.get("como_lo_identificaste", "")}
     return None, ("no encontré un video donde se lo identifique con seguridad: escribí sus rasgos en config.json → "
                   "fx.caricaturas.rasgos")
 
@@ -462,18 +488,22 @@ def hacer(nombre, clave, c, cupo, pedida=False):
     else:
         txt, meta = rasgos(nombre, c)                  # descripción: ayuda a verificar las fotos y es el plan B
         refs, urls, motivo = fotos_modelo(nombre, c, (meta or {}).get("rasgos_es", "") if txt else "")
+        regla = ""
+        if txt:
+            regla = ("MANDATORY appearance (this overrides the images): %s %s " % ((meta or {}).get("clave_en", ""), txt.strip().rstrip(".") + "."))
         if refs:
             n = len(refs)
             nombres = ", ".join("image %d" % i for i in range(n))
-            prompts = [(gestos[0], ESTILO_REFS.format(refs=nombres, gesto=GESTOS[gestos[0]]), refs)]
-            prompts += [(g, ESTILO_GESTO.format(gesto=GESTOS[g]) + "Images 1 and 2 show the real person, for reference only. ", ["BASE"] + refs[:2])
-                        for g in gestos[1:]]
-            datos = {"modo": "fotos_modelo", "fuente": " ".join(urls), "rasgos_es": (meta or {}).get("rasgos_es", "") if txt else ""}
+            prompts = [(gestos[0], ESTILO_REFS.format(refs=nombres, gesto=GESTOS[gestos[0]]) + regla, refs)]
+            prompts += [(g, ESTILO_GESTO.format(gesto=GESTOS[g]) + "Images 1 and 2 show the real person, for reference only. " + regla,
+                         ["BASE"] + refs[:2]) for g in gestos[1:]]
+            datos = {"modo": "fotos_modelo", "fuente": " ".join(urls), "rasgos_es": (meta or {}).get("rasgos_es", "") if txt else "",
+                     "rasgos_en": txt or ""}
             log("  modelo: %d miniaturas verificadas" % n)
         elif txt:
             log("  sin fotos de modelo (%s): dibujo desde la descripción" % motivo)
             prompts = [(gestos[0], ESTILO_TEXTO.format(rasgos=txt.strip().rstrip("."), gesto=GESTOS[gestos[0]]), None)]
-            prompts += [(g, ESTILO_GESTO.format(gesto=GESTOS[g]), ["BASE"]) for g in gestos[1:]]
+            prompts += [(g, ESTILO_GESTO.format(gesto=GESTOS[g]) + regla, ["BASE"]) for g in gestos[1:]]
             datos = dict(meta, modo="rasgos", rasgos_en=txt)
         else:
             est["personas"][nombre] = {"estado": "sin_referencia", "motivo": "%s; %s" % (motivo, meta), "fecha": iso()}
@@ -493,6 +523,18 @@ def hacer(nombre, clave, c, cupo, pedida=False):
             ref = [_chico(base_png) if x == "BASE" else x for x in ref]
         try:
             png = dibujar(prompt, ref, seed=seed)
+            if base_png is None and datos.get("rasgos_es"):          # el primer dibujo define al personaje: se controla
+                ok, dif = coincide(png, datos["rasgos_es"], nombre, c)
+                if not ok:
+                    log("  ✗ el dibujo no coincide (%s): lo rehago" % dif[:120])
+                    png = dibujar(prompt + "Fix these differences: %s. " % dif, ref, seed=seed + 1)
+                    ok, dif = coincide(png, datos["rasgos_es"], nombre, c)
+                    if not ok:
+                        log("  ✗ tampoco coincide (%s): no entrego caricaturas que no se parecen" % dif[:120])
+                        est["personas"][nombre] = {"estado": "sin_referencia", "fecha": iso(),
+                                                   "motivo": "el dibujo no coincidió con la descripción: escribí sus rasgos en config.json"}
+                        guardar_json(ESTADO, est)
+                        return 0
         except Exception as e:
             log("  ✗ %s: %s" % (gesto, str(e)[:160]))
             if "cupo" in str(e):
