@@ -4007,6 +4007,272 @@
    "portada": true,
    "issue": 43,
    "motivo_descarte": "imagen de 1/3 de pantalla, vuelve hablar de la inflacion\r\nmensual, vuelve a comparar con alberto feenandez\r\n\r\nEl jue, 10 dic 2026, 8:18, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #43 <https://github.com/cgarciasagra/vara-libertaria/issues/43>\r\n> to @cgarciasagra <https://github.com/c"
+  },
+  "20261210-112458-radio-10-habla-de-tres-anos-de": {
+   "id": "20261210-112458-radio-10-habla-de-tres-anos-de",
+   "estado": "muestra",
+   "creado": "2026-12-10T11:31:32-03:00",
+   "programado": "2026-12-10T11:27:54-03:00",
+   "hora": "11:22",
+   "noticia": {
+    "id": "fx-radio-10-habla-de-tres-anos-de-desgracia",
+    "titulo": "PABLO DUGGAN LLORA TRES AÑOS Y LOS DATOS LO DESTROZAN",
+    "fuente": "la mañana de Radio 10, Radio 10",
+    "fuentes": [
+     "la mañana de Radio 10, Radio 10"
+    ],
+    "link": "",
+    "tema": "Balance crítico de los tres años de gestión de Milei"
+   },
+   "guion": {
+    "formato": "dato_bomba",
+    "estructura": "",
+    "fuente_id": "M5",
+    "noticia": null,
+    "tesis": "Radio 10 habla de tres años de desgracia para ocultar la devastación económica que dejó el kirchnerismo al irse.",
+    "argumentos": [
+     "Pablo Duggan afirma en Radio 10 que se cumplen tres años de desgracia con el gobierno de Milei.",
+     "El kirchnerismo entregó el dólar blue a 990 pesos y el riesgo país en 1.920 puntos en diciembre de 2023.",
+     "Hoy el riesgo país bajó a 911 puntos, la brecha cambiaria al 1,5% y la inflación mensual al 2,2%."
+    ],
+    "datos_usados": [
+     "Inflación mensual de octubre de 2026: 2,2%",
+     "Riesgo país el 9 de diciembre de 2023: 1.920 puntos",
+     "Riesgo país hoy: 911 puntos",
+     "Dólar blue con Alberto Fernández: $990 al irse",
+     "Brecha entre el dólar blue y el oficial: 1,5% hoy"
+    ],
+    "personas": [
+     "pablo-duggan",
+     "alberto-fernandez",
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Te mintieron durante tres años seguidos. Mirá los datos reales.",
+      "pantalla": "DESTRUCCIÓN K VS REALIDAD",
+      "acentos": [
+       "REALIDAD"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "sobrador, arranca picante",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-radio10-20261210-1101",
+      "parte": 1,
+      "pantalla": "3 AÑOS DE DESGRACIA",
+      "texto_parte": "Bueno, muy buen día hoy para hacer un balance, porque hoy se cumplen 3 años de desgracia de este gobierno, 3 años exactos, 10 de diciembre, 3 años de gobierno de Javier Milei. Y por lo menos, no vamos a estar todo el día evaluando porque no es deprimente, pero en economía me gustó ayer Natalia Motil, lo contamos acá, hizo un muy buen análisis en Twitter,",
+      "_nombrados": [
+       [
+        17.1,
+        "javier-milei"
+       ],
+       [
+        24.0,
+        "nombre:Natalia Motil"
+       ]
+      ]
+     },
+     {
+      "visual": "frase",
+      "voz": "En Radio 10 dicen que vivimos tres años de desgracia. Se olvidaron de contar el incendio.",
+      "pantalla": "RELATO VS DATOS",
+      "acentos": [
+       "DATOS"
+      ],
+      "actuacion": "ironía pura, bajando el tono",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Cuando se fueron en diciembre de 2023 dejaron el dólar blue a 990 pesos, y hoy la inflación mensual bajó al 2,2%.",
+      "comparacion": {
+       "izq": {
+        "titulo": "DÓLAR BLUE HERENCIA",
+        "valor": "$990"
+       },
+       "der": {
+        "titulo": "INFLACIÓN OCTUBRE",
+        "valor": "2,2%"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "firme, clavando el dato",
+      "imagen": {
+       "persona": "alberto-fernandez",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "En diciembre de 2023 el riesgo país volaba por los aires marcando 1.920 puntos.",
+      "dato": {
+       "valor": "1.920 pts",
+       "label": "Riesgo país herencia K",
+       "fuente": "BCRA"
+      },
+      "actuacion": "con tono de advertencia",
+      "imagen": {
+       "persona": "",
+       "escena": "financial charts collapsing drop down red graph"
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Hoy ese riesgo país cayó a 911 puntos y la brecha cambiaria bajó al 1,5%.",
+      "comparacion": {
+       "izq": {
+        "titulo": "HERENCIA K",
+        "valor": "1.920 PTS"
+       },
+       "der": {
+        "titulo": "RIESGO HOY",
+        "valor": "911 PTS"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "satisfecho, mostrando los datos",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "La verdadera desgracia fue la fiesta populista que nos destruyó el bolsillo.",
+      "pantalla": "LA BOMBA K EXPLOTÓ",
+      "sello": "DATOS",
+      "actuacion": "tajante, picante",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine pesos stacks of cash burning"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Por eso, si vas a escuchar a los militantes de la radio...",
+      "pantalla": "MIRÁ LOS DATOS REALES",
+      "actuacion": "sobrador, hilando con el arranque",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     }
+    ],
+    "caption": "En Radio 10 salieron a llorar tres años de gobierno libertario, pero los datos duros destrozan el relato kirchnerista.",
+    "hashtags": [
+     "#VaraLibertaria",
+     "#Milei",
+     "#Kirchnerismo",
+     "#Radio10",
+     "#DatosMatanRelato"
+    ],
+    "titulo_youtube": "PABLO DUGGAN LLORA TRES AÑOS Y LOS DATOS LO DESTROZAN",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "dato_bomba",
+    "motor": "v2",
+    "idea": {
+     "formato": "dato_bomba",
+     "estructura": "",
+     "fuente": "M5",
+     "clip": "clip-radio10-20261210-1101",
+     "gancho_voz": "¿Tres años de qué, Pablo? Mirá los datos reales.",
+     "gancho_pantalla": "3 AÑOS DE DESGRACIA K",
+     "conflicto": "En Radio 10 dicen que se cumplen tres años de desgracia del gobierno de Milei y festejan un supuesto balance negativo.",
+     "giro": "Se olvidan de que heredaron un país prendido fuego con 211% de inflación anual y un riesgo país que pisaba los 2.000 puntos.",
+     "remate": "Hoy el riesgo país está en 911 puntos y la inflación mensual bajó al 2,2%. ¿De qué 3 años hablan?",
+     "por_que_comentan_los_rivales": "Necesitan sostener que el gobierno actual fracasó para tapar el desastre económico que dejaron en diciembre de 2023.",
+     "por_que_comparten_los_propios": "Porque les da el dato exacto para cerrarle la boca al cuñado que repite el relato de Radio 10.",
+     "datos": [
+      "Riesgo país hoy: 911 puntos",
+      "Riesgo país el 9 de diciembre de 2023: 1.920 puntos",
+      "Inflación mensual de octubre de 2026: 2,2%",
+      "Inflación de 2023 con Alberto Fernández: 211,4% anual"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 35,
+       "motivo": "Excelente. Frena el dedo por el contraste directo. Claridad inmediata, gran novedad, los K saltan a discutir y los propios lo comparten. Respaldo total en datos duros."
+      },
+      {
+       "i": 1,
+       "total": 31,
+       "motivo": "Muy sólido, buen manejo de datos económicos, pero el gancho es flojo y no frena el pulgar con la fuerza del anterior."
+      },
+      {
+       "i": 2,
+       "total": 31,
+       "motivo": "El dato de los 414 palos es buenísimo para generar bronca, pero el gancho en voz es aburrido ('¿Sabés cuántos millones...'). Le falta filo inicial."
+      },
+      {
+       "i": 3,
+       "total": 19,
+       "motivo": "Descartado por respaldo insuficiente. Hablar de que Milei 'camina la calle y vuelve a ganar' es opinión pura, no tiene datos duros que lo sostengan de forma categórica."
+      },
+      {
+       "i": 4,
+       "total": 31,
+       "motivo": "Muy buenos datos, pero la estructura 'antes y ahora' arranca tibia. Falta golpe directo."
+      },
+      {
+       "i": 5,
+       "total": 29,
+       "motivo": "Buen potencial por la bronca a los gremios, pero el respaldo sobre los paros de la CGT necesita más precisión en el clip para no quedar flojo."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Te mintieron durante tres años. Mirá los datos reales.",
+     "gancho_pantalla_mejorado": "DESTRUCCIÓN K VS REALIDAD",
+     "notas_para_el_guionista": "Arrancá seco, sin saludos. Poné el zócalo rojo bien grande desde el segundo cero. A los 3 segundos tirá el número del riesgo país y no los sueltes. El remate tiene que ser sobrador."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 61.06,
+   "potencial": null,
+   "caption": "En Radio 10 salieron a llorar tres años de gobierno libertario, pero los datos duros destrozan el relato kirchnerista.\n\n📰 Fuente: la mañana de Radio 10, Radio 10\n🎧 Audio: la mañana de Radio 10, Radio 10 · 10/12/2026\n\n#Milei #Kirchnerismo #Argentina #politicaargentina #VaraLibertaria",
+   "titulo_youtube": "PABLO DUGGAN LLORA TRES AÑOS Y LOS DATOS LO DESTROZAN",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "dato_bomba"
+    ],
+    [
+     "hora",
+     "11:22"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true
   }
  },
  "brazos": {
@@ -4014,7 +4280,7 @@
    "largo": {
     "ok": 3.2019,
     "mal": 0.6980999999999999,
-    "usos": 6,
+    "usos": 7,
     "sembrado": true
    },
    "extendido": {
@@ -4264,6 +4530,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "11:22": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -4275,7 +4546,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -4385,6 +4656,50 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 0
+   }
+  },
+  "formato": {
+   "pausa_rebate": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "refuerzo": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "contradiccion": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "dato_bomba": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "antes_ahora": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "ranking": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "cuento": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   }
+  },
+  "motor": {
+   "v2": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   }
  },
@@ -6346,6 +6661,78 @@
    ],
    "fondo": "foto",
    "issue": 45
+  },
+  "placa-20261210-112241-el-balance-de-la-economi": {
+   "id": "placa-20261210-112241-el-balance-de-la-economi",
+   "estado": "muestra",
+   "creado": "2026-12-10T11:22:51-03:00",
+   "programado": "2026-12-10T11:21:28-03:00",
+   "hora": "11:21",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "El balance de la economía a tres años del gobierno de Javier Milei",
+    "titulo": "",
+    "pregunta": "¿Vamos bien o vamos mal?",
+    "caption": "El balance de la economía a tres años del gobierno de Javier Milei 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "El balance de la economía a tres años del gobierno de Javier Milei 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Perfil, El Cronista, TN\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "ec96a1ee66",
+    "titulo": "El balance de la economía a tres años del gobierno de Javier Milei",
+    "fuente": "Perfil",
+    "fuentes": [
+     "Perfil",
+     "El Cronista",
+     "TN",
+     "La Gaceta",
+     "Agencia Noticias Argentinas",
+     "Radio Hache 97.7",
+     "Cenital",
+     "quediario.com.ar",
+     "Info del Estero",
+     "Diario El Norte - San Nicolás",
+     "Punto Noticias",
+     "Diario Río Negro",
+     "Diario de Cuyo",
+     "MinutoUno",
+     "HolaSalta Noticias",
+     "Noticias de Bariloche",
+     "Diario Neuquino",
+     "Rosario Finanzas",
+     "Izquierda Socialista"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXhpVnVTM3NtZGk5aHJLaE5tN1J0bUFYeVNMbFZwWTFjbjJrYzVCcnZQa0tfYndkLVN2UUlCbUNrYloxeHVLMUhlVUF4VU9wbHpPdkwxTlZ4ZThnSENSOWFxRzNaeno1RmhqcF9lTWdFOW1Eb0V0Q1FJR2VnTnVnYU14MWVzUmRiS0tkcWtsY0dKZkJLZktJa1hDdUxGamNvbXozTDRlUjlSLWJBRlJMNQ?oc=5",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 46
   }
  },
  "fotos_pedidas": {
