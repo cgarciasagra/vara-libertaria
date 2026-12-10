@@ -315,6 +315,10 @@ def completar_guion(g, cat):
         q = b.pop("buscar_imagen", None)
         if b.get("imagen") or not q:
             continue
+        if not re.search(r"\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+", str(q)):
+            # 09/12: búsqueda genérica ("supermarket aisle", "stock market screen") → traía fotos de stock con carteles en
+            # inglés que no tenían que ver. Sin nombre propio no se busca: el bloque sigue con la foto anterior.
+            continue
         usadas = {x.get("imagen") for x in g.get("beats", []) if x.get("imagen")}
         n = buscar(str(q), evitar=usadas)
         if n:
