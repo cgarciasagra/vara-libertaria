@@ -3808,7 +3808,7 @@
   },
   "20261210-080729-milei-celebro-la-reforma-de-la": {
    "id": "20261210-080729-milei-celebro-la-reforma-de-la",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-10T08:18:17-03:00",
    "programado": "2026-12-10T08:30:00-03:00",
    "hora": "08:30",
@@ -4005,7 +4005,8 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 43
+   "issue": 43,
+   "motivo_descarte": "imagen de 1/3 de pantalla, vuelve hablar de la inflacion\r\nmensual, vuelve a comparar con alberto feenandez\r\n\r\nEl jue, 10 dic 2026, 8:18, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #43 <https://github.com/cgarciasagra/vara-libertaria/issues/43>\r\n> to @cgarciasagra <https://github.com/c"
   }
  },
  "brazos": {
@@ -4029,7 +4030,7 @@
    },
    "medio": {
     "ok": 0.2085,
-    "mal": 0.6915,
+    "mal": 1.1915,
     "usos": 3
    }
   },
@@ -4046,7 +4047,7 @@
    },
    "dato_frio": {
     "ok": 0.0,
-    "mal": 1.0,
+    "mal": 1.5,
     "usos": 7
    },
    "relato_suspenso": {
@@ -4083,7 +4084,7 @@
    },
    "spoiler": {
     "ok": 0.0,
-    "mal": 1.0,
+    "mal": 1.5,
     "usos": 4
    }
   },
@@ -4100,7 +4101,7 @@
    },
    "desafio_dato": {
     "ok": 0.4458,
-    "mal": 0.3542,
+    "mal": 0.8542000000000001,
     "usos": 8
    },
    "dedicatoria": {
@@ -4159,7 +4160,7 @@
    },
    "economia": {
     "ok": 0.7777,
-    "mal": 1.3223,
+    "mal": 1.8223,
     "usos": 8
    }
   },
@@ -4352,7 +4353,7 @@
    },
    "antes_ahora": {
     "ok": 0.4104,
-    "mal": 0.3896,
+    "mal": 0.8896,
     "usos": 3
    },
    "clip": {
@@ -4365,7 +4366,7 @@
   "imagenes": {
    "con": {
     "ok": 0.93,
-    "mal": 2.0700000000000003,
+    "mal": 2.5700000000000003,
     "usos": 17
    },
    "sin": {
@@ -6594,11 +6595,11 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 0,
+  "publicaciones": 2,
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 0,
-  "t": "2026-12-10T07:59:55-03:00"
+  "t": "2026-12-10T09:29:43-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-09",
