@@ -248,15 +248,25 @@ def directos(url_canal):
 # ---------------------------------------------------------------------------
 # BAJAR Y ARMAR EL VIDEO
 # ---------------------------------------------------------------------------
-def _bajar(url, a, b, base, solo_audio=False):
+def _borrar(base):
     for x in glob.glob(base + ".*"):
-        os.remove(x)
-    fmt = "ba[abr<=96]/worstaudio/ba" if solo_audio else \
+        try:
+            os.remove(x)
+        except Exception:
+            pass
+
+
+def _bajar(url, a, b, base, solo_audio=False, timeout=300):
+    _borrar(base)
+    fmt = "worstaudio[acodec!=none]/ba" if solo_audio else \
         "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b"
     args = ["-f", fmt, "--download-sections", "*%.1f-%.1f" % (max(0.0, a), b), "-o", base + ".%(ext)s", url]
     if not solo_audio:
         args[4:4] = ["--merge-output-format", "mp4"]
-    clips._ytdlp(args, 900)
+    try:
+        clips._ytdlp(args, timeout)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError("YouTube tardó más de %d s en dar ese tramo" % timeout)
     hecho = [x for x in glob.glob(base + ".*") if not x.endswith((".part", ".ytdl"))]
     if not hecho:
         raise RuntimeError("yt-dlp no dejó archivo")
@@ -323,7 +333,8 @@ def buscar_video(cid, cl, c):
     if cl.get("video_intentos", 0) >= INTENTOS_MAX:
         return "sin_video", "no encontré el momento en el video después de %d intentos" % INTENTOS_MAX, {}
 
-    tmp = os.path.join(clips.AUTO, "_rv_" + cid)
+    tmp = os.path.join(clips.AUTO, "_rv_%d_%s" % (os.getpid(), cid))
+    t_inicio = time.time()
     for vid, ini, fin, m in cands:
         url = "https://www.youtube.com/watch?v=" + vid
         # dónde debería estar, en segundos del video (la radio y YouTube tienen unos segundos de diferencia)
@@ -337,9 +348,22 @@ def buscar_video(cid, cl, c):
         if t_txt is None and subs and not exacta:
             t_txt = por_texto(cl.get("texto", ""), subs)      # clip viejo sin hora exacta: en todo el video
         if t_txt is not None:
-            ventanas.append((t_txt - 60, t_txt + dur + 60, "subtítulos"))
-        ventanas.append((e0 - (VENTANA_S if exacta else 180), e1 + (VENTANA_S if exacta else 180) + dur, "horario"))
+            ventanas.append((t_txt - 45, t_txt + dur + 45, "subtítulos"))
+        # por horario: de a 5 minutos, empezando por donde es más probable y alejándose (para apenas coincide)
+        margen = VENTANA_S if exacta else 180
+        lo, hi = e0 - margen, e1 + margen + dur
+        centro = (e0 + e1) / 2 if exacta else e1 - 20 * 60          # clip viejo: suele estar en la 2ª mitad del tramo
+        TROZO = 300
+        trozos = []
+        x = lo
+        while x < hi:
+            trozos.append((x, min(hi, x + TROZO + dur + 5)))
+            x += TROZO
+        trozos.sort(key=lambda w: abs((w[0] + w[1]) / 2 - centro))
+        ventanas += [(a, b, "horario") for a, b in trozos[:14]]
         for a, b, como in ventanas:
+            if time.time() - t_inicio > 600:
+                return "buscando", "se acabó el tiempo para este clip; sigo en la próxima pasada", {"_intento": True}
             a = max(0.0, a)
             b = min(float(m.get("duration") or b), b)
             if b - a < dur + 2:
@@ -350,15 +374,15 @@ def buscar_video(cid, cl, c):
             except clips.Bloqueado:
                 raise
             except Exception as ex:
-                log("  %s: no pude bajar el audio de %s (%s)" % (cid, vid, str(ex)[:120]))
+                log("  %s: no pude bajar el audio de %s, minuto %d (%s)" % (cid, vid, a // 60, str(ex)[-160:]))
                 continue
             finally:
-                for x in glob.glob(tmp + "_a.*"):
-                    os.remove(x)
-            log("  %s: %s en %s → segundo %s del video, coincidencia %.2f%s" % (
-                cid, como, vid, "%.1f" % t if t is not None else "—", r, "" if ok else " (no alcanza)"))
+                _borrar(tmp + "_a")
             if not ok:
+                if como == "subtítulos":
+                    log("  %s: los subtítulos marcaban el segundo %.0f de %s pero la voz no coincide (%.2f)" % (cid, t or 0, vid, r))
                 continue
+            log("  %s: encontrado por %s en %s → segundo %.1f del video, coincidencia %.2f" % (cid, como, vid, t, r))
             # el video: un margen de 4 s y se vuelve a medir sobre su propio audio (el corte de YouTube no es exacto)
             try:
                 crudo = _bajar(url, t - 4, t + dur + 4, tmp + "_v")
@@ -378,8 +402,7 @@ def buscar_video(cid, cl, c):
             except Exception as ex:
                 log("  %s: falló el video (%s)" % (cid, str(ex)[:150]))
             finally:
-                for x in glob.glob(tmp + "_v.*"):
-                    os.remove(x)
+                _borrar(tmp + "_v")
     return "buscando", "el audio no coincidió en ningún video de ese horario", {"_intento": True}
 
 
