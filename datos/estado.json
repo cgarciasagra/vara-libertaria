@@ -4741,6 +4741,11 @@
    "fecha": "2026-12-10T01:26:46-03:00",
    "tipo": "comentarios_ocultos",
    "detalle": "Instagram muestra 12 comentario(s) que la API de Meta no deja leer: revisalos en la app"
+  },
+  {
+   "fecha": "2026-12-10T11:40:26-03:00",
+   "tipo": "v2_sin_guion",
+   "detalle": "el verificador rechazó 3 guiones: el clip 'M4' no existe: usá un id exacto del material"
   }
  ],
  "usadas": [
@@ -6666,6 +6671,79 @@
    "facebook_id": "122134981934847642",
    "publicado": "2026-12-10T11:32:38-03:00",
    "respuestas": 0
+  },
+  "placa-20261210-113912-euforico-festejo-de-javi": {
+   "id": "placa-20261210-113912-euforico-festejo-de-javi",
+   "estado": "muestra",
+   "creado": "2026-12-10T11:39:14-03:00",
+   "programado": "2026-12-10T11:38:41-03:00",
+   "hora": "11:38",
+   "tipo": "comparacion",
+   "motor": "gemini-3.5-flash-lite",
+   "placa": {
+    "elegida": 7,
+    "tipo": "comparacion",
+    "contexto": "Milei sacó la placa del Banco Central puesta en 2012",
+    "titulo": "Chau *cartel* kirchnerista",
+    "opcion_a": "Antes",
+    "opcion_b": "Ahora",
+    "valor": "2012",
+    "etiqueta": "Fin del relato",
+    "izq": {
+     "titulo": "Relato K",
+     "valor": "Placa vieja"
+    },
+    "der": {
+     "titulo": "Moneda sana",
+     "valor": "Nueva placa"
+    },
+    "titular": "Eufórico festejo de Javier Milei al quitar un histórico cartel de entrada del Banco Central",
+    "frase": "Limpiando el *kirchnerismo* de las instituciones",
+    "pregunta": "¿Qué otra placa sacaras del Estado?",
+    "buscar_imagen": "Javier Milei Banco Central",
+    "caption": "El Presidente encabezó el acto donde se removió la leyenda kirchnerista del Banco Central y se colocó una nueva inscripción sobre la preservación de la moneda.\n\n¿Qué otra placa sacaras del Estado?"
+   },
+   "caption": "El Presidente encabezó el acto donde se removió la leyenda kirchnerista del Banco Central y se colocó una nueva inscripción sobre la preservación de la moneda.\n\n¿Qué otra placa sacaras del Estado?\n\n📰 Fuente: Infobae, Ámbito, Lmneuquen.com\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a7efbcf724",
+    "titulo": "Eufórico festejo de Javier Milei al quitar un histórico cartel de entrada del Banco Central",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Ámbito",
+     "Lmneuquen.com",
+     "www.examedia.com.ar",
+     "Radio Mitre",
+     "Somos Jujuy"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/",
+    "tema": "kirchnerismo"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "comparacion"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 48
   }
  },
  "fotos_pedidas": {
