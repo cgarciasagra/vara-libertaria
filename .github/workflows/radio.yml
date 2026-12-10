@@ -56,11 +56,13 @@ jobs:
           git config user.name "vara-libertaria"
           git config user.email "vara-libertaria@users.noreply.github.com"
       - name: Escuchar
-        run: python -m vl.radio ${{ github.event.inputs.tarea || 'grabar' }}
+        # v2: la IA arma el mapa de argumentos con lo que se dice al aire (si falla, usa el método anterior sola)
+        run: |
+          if [ "${{ github.event.inputs.tarea || 'grabar' }}" = "grabar" ]; then python -m fx.escucha radio; else python -m vl.radio prueba; fi
       - name: Guardar
         if: always()
         run: |
-          for p in clips/_auto/ datos/radios_prueba.json; do [ -e "$p" ] && git add "$p" || true; done   # cada ruta por separado: si una no existe, las demás igual se guardan
+          for p in clips/_auto/ datos/mapa/ datos/gasto/ datos/radios_prueba.json; do [ -e "$p" ] && git add "$p" || true; done   # cada ruta por separado: si una no existe, las demás igual se guardan
           python -m vl.fusionar || true; for p in clips/_auto/; do [ -e "$p" ] && git add "$p" || true; done
           git diff --cached --quiet && exit 0
           git commit -m "Radio $(date -u '+%F %H:%M')"
