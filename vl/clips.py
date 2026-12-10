@@ -113,6 +113,15 @@ def marcar_usado(cid):
         _guardar(ind)
 
 
+def datos_aire(radio_id, grabado_desde, inicio_en_tramo):
+    """Campos de un clip de radio grabado en vivo: a qué hora EXACTA salió al aire y que todavía le falta el video.
+    El ayudante de la notebook (vl/radio_video.py) usa la hora para buscar ese mismo momento en el YouTube de la radio."""
+    out = {"radio_id": radio_id, "falta_video": True}
+    if grabado_desde:
+        out["aire"] = iso(datetime.datetime.fromtimestamp(float(grabado_desde) + float(inicio_en_tramo), ahora().tzinfo))
+    return out
+
+
 class Bloqueado(RuntimeError):
     pass
 
@@ -543,7 +552,19 @@ if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else "buscar"
     c = cfg()
     if a == "buscar":
+        if os.environ.get("VL_VISTOS_LOCAL"):
+            # en la notebook, PRIMERO lo prioritario: ponerle video a las citas de radio que grabó GitHub
+            from . import radio_video
+            try:
+                radio_video.completar(c)
+            except Exception as e:
+                if type(e).__name__ == "Bloqueado":   # (como __main__, la clase de vl.clips es otra: se compara el nombre)
+                    raise
+                log("Radio con video: falló la pasada (%s)" % str(e)[:200])
         print(propios(c), buscar_nuevos(c, maximo=2, presupuesto_seg=int(os.environ.get("VL_CLIPS_SEG") or 600)))
+    elif a == "radio-video":
+        from . import radio_video
+        print(radio_video.completar(c))
 
 
 # ---------------------------------------------------------------------------

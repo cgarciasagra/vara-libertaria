@@ -241,7 +241,17 @@ def _fragmentos(elec, minima):
     return [f for _, _, f in ok][:MAX_POR_TRAMO]
 
 
+def inicio_grabacion(ruta):
+    """Hora (epoch) en que arrancó la grabación del tramo: el archivo se termina de escribir al final, así que es la hora
+    de modificación menos lo que dura. None si no se puede saber."""
+    try:
+        return round(os.path.getmtime(ruta) - duracion(ruta), 1)
+    except Exception:
+        return None
+
+
 def procesar_tramo(r, ruta, n_tramo, c):
+    t_grab = inicio_grabacion(ruta)
     try:
         segs = _transcribir_largo(ruta)
         if len(segs) < 15:
@@ -309,6 +319,7 @@ def procesar_tramo(r, ruta, n_tramo, c):
                             # la charla alrededor del fragmento: el guion entiende la discusión y sale más rico
                             "contexto_antes": " ".join(t for s, f, t in segs if s >= a - 480 and f <= a + 0.5)[-4500:],
                             "contexto_despues": " ".join(t for s, f, t in segs if b - 0.5 <= s <= b + 300)[:3000]}
+                ind[cid].update(clips.datos_aire(r["id"], t_grab, max(0, a - 0.25)))   # para buscar el video en YouTube
                 clips._guardar(ind)
                 _subir("Clip de radio: " + canal)
             log("Clip de radio listo (nota %s): %s → \"%s\"" % (elec.get("nota"), canal, texto[:100]))
