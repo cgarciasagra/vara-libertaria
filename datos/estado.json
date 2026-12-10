@@ -5497,6 +5497,222 @@
    "prueba": false,
    "portada": true,
    "issue": 57
+  },
+  "20261210-145739-la-cupula-de-la-policia-bonaer": {
+   "id": "20261210-145739-la-cupula-de-la-policia-bonaer",
+   "estado": "muestra",
+   "creado": "2026-12-10T15:02:53-03:00",
+   "programado": "2026-12-10T15:01:32-03:00",
+   "hora": "14:56",
+   "noticia": {
+    "id": "fx-la-cupula-de-la-policia-bonaerense-opera",
+    "titulo": "LA POLICÍA BONAERENSE LE ROBABA LAS VIANDAS A SUS PROPIOS SUBORDINADOS",
+    "fuente": "el mediodía de Rivadavia, Radio Rivadavia",
+    "fuentes": [
+     "el mediodía de Rivadavia, Radio Rivadavia"
+    ],
+    "link": "",
+    "tema": "Corrupción policial en la bonaerense"
+   },
+   "guion": {
+    "formato": "detras",
+    "estructura": "",
+    "fuente_id": "M0",
+    "noticia": null,
+    "tesis": "La cúpula de la policía bonaerense operaba una red de corrupción robándole las viandas y la mitad de las horas extras a sus propios subordinados.",
+    "argumentos": [
+     "Seis altos jefes de la policía bonaerense fueron detenidos por liderar una asociación ilícita.",
+     "Se quedaban con el 50% de las horas extras y hasta la comida de los subalternos."
+    ],
+    "datos_usados": [
+     "Seis altos jefes de la policía bonaerense detenidos este jueves",
+     "Se quedaban con el 50% de las horas extras de sus subordinados",
+     "Se robaban las viandas destinadas al personal subordinado para repartir a su familia"
+    ],
+    "personas": [
+     "conductor-rivadavia"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "El conductor de Rivadavia destapó el robo de viandas en la bonaerense.",
+      "pantalla": "POLICÍAS Y VIANDAS ROBADAS",
+      "acentos": [
+       "VIANDAS ROBADAS"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "incrédulo, sobrador, arranca fuerte con tono indignado",
+      "imagen": {
+       "persona": "conductor-rivadavia",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-mediodia-20261210-1444-0",
+      "frase": "Son seis los altos jefes de la policía bonaerense que fueron detenidos este jueves por ser parte de una organización ilícita",
+      "pantalla": "6 ALTOS JEFES DETENIDOS",
+      "texto_parte": "Son seis los altos jefes de la policía bonaerense que fueron detenidos este jueves por ser parte de una organización ilícita que entre otras cosas,",
+      "_nombrados": [],
+      "voz": "«6 ALTOS JEFES DETENIDOS»"
+     },
+     {
+      "visual": "dato",
+      "voz": "Tremendo: les afanaban hasta el 50% de las horas extras y la comida para la familia.",
+      "dato": {
+       "valor": "50%",
+       "label": "de las horas extras robadas",
+       "fuente": "RADIO RIVADAVIA"
+      },
+      "actuacion": "baja la voz para soltar el dato con total seriedad y bronca",
+      "imagen": {
+       "persona": "",
+       "escena": "police patrol cars parked in buenos aires"
+      }
+     },
+     {
+      "visual": "titular",
+      "voz": "Mientras abajo los laburantes se rompen el lomo, los jefes armaban el negocio.",
+      "titular": {
+       "medio": "RADIO RIVADAVIA",
+       "texto": "Detuvieron a seis altos jefes de la policía bonaerense por una asociación ilícita",
+       "marcar": [
+        "asociación ilícita"
+       ]
+      },
+      "actuacion": "canchero, mirando fijo a cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine police officers on duty"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Defienden el Estado presente, pero de robarle la vianda al subalterno no se priva nadie.",
+      "pantalla": "ESTADO PRESENTE",
+      "sello": "CINISMO PURO",
+      "actuacion": "remata filoso y con ironía",
+      "imagen": {
+       "persona": "",
+       "escena": "buenos aires street sign"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Te acordás cuando decían que cuidaban a los que laburan? Si tenés un dato que explique esto, te leo.",
+      "pantalla": "¿Cuidaban a los que laburan?",
+      "actuacion": "provocador, dejando la pregunta picando para que respondan",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine police badge close up"
+      }
+     }
+    ],
+    "caption": "La cúpula de la bonaerense le robaba la comida y las horas extras a su propia policía. Defienden el relato pero a los subalternos no les dejan ni las viandas.",
+    "hashtags": [
+     "policia",
+     "bonaerense",
+     "corrupcion",
+     "argentina"
+    ],
+    "titulo_youtube": "LA POLICÍA BONAERENSE LE ROBABA LAS VIANDAS A SUS PROPIOS SUBORDINADOS",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "detras",
+    "tono": "detras",
+    "motor": "v2",
+    "idea": {
+     "formato": "detras",
+     "estructura": "gancho + titular + comparacion + dato + ironia + pregunta",
+     "fuente": "M0",
+     "clip": "clip-rivadavia-mediodia-20261210-1444-0",
+     "gancho_voz": "¿Sabías que la bonaerense le robaba la comida a sus propios policías?",
+     "gancho_pantalla": "POLICÍAS K Y VIANDAS ROBADAS",
+     "conflicto": "Seis altos jefes de la policía bonaerense fueron detenidos por liderar una asociación ilícita que se quedaba con las viandas y hasta el 50% de las horas extras de los subalternos.",
+     "giro": "Mientras abajo los laburantes se rompen el lomo por dos mangos, la cúpula les afanaba la cena para llevarla a la familia.",
+     "remate": "Defienden el Estado presente, pero de robarle la vianda al subalterno no se priva nadie.",
+     "por_que_comentan_los_rivales": "Van a intentar minimizar el escándalo en la provincia o decir que pasa en todos lados para no hacerse cargo del desmanejo.",
+     "por_que_comparten_los_propios": "Es el ejemplo perfecto para mostrar la verdadera cara de la corrupción estructural en la provincia de Buenos Aires.",
+     "datos": [
+      "Seis altos jefes de la policía bonaerense detenidos este jueves",
+      "Se quedaban con el 50% de las horas extras de sus subordinados",
+      "Se robaban las viandas destinadas al personal subordinado para repartir a su familia"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 23,
+       "motivo": "Frena el dedo: 7 (tema policial fuerte), Claridad: 7, Novedad: 8 (fuera del eje económico repetido), Comentarios rival: 7, Compartidos: 7, Respaldo: 9 (datos sólidos sobre jefes detenidos)."
+      },
+      {
+       "i": 1,
+       "total": 17,
+       "motivo": "Frena el dedo: 6, Claridad: 7, Novedad: 3 (repite la temática de Duggan y medios opositores), Comentarios rival: 6, Compartidos: 5, Respaldo: 8. Descartado por baja novedad respecto a lo ya dicho."
+      },
+      {
+       "i": 2,
+       "total": 20,
+       "motivo": "Frena el dedo: 7, Claridad: 8, Novedad: 6, Comentarios rival: 7, Compartidos: 7, Respaldo: 8. Buen dato pero roza temas ya tratados sobre economía cotidiana."
+      },
+      {
+       "i": 3,
+       "total": 19,
+       "motivo": "Frena el dedo: 6, Claridad: 6, Novedad: 8, Comentarios rival: 7, Compartidos: 6, Respaldo: 7. Interesante el cruce con la UCA, pero complejo para los primeros 3 segundos."
+      },
+      {
+       "i": 4,
+       "total": 18,
+       "motivo": "Frena el dedo: 6, Claridad: 7, Novedad: 5, Comentarios rival: 7, Compartidos: 6, Respaldo: 8. Muy similar a otras placas de aprobación ya usadas."
+      },
+      {
+       "i": 5,
+       "total": 16,
+       "motivo": "Frena el dedo: 6, Claridad: 6, Novedad: 4, Comentarios rival: 6, Compartidos: 5, Respaldo: 8. El tema del Banco Central ya fue explotado en varias entregas anteriores."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "La cúpula de la bonaerense le robaba la comida y las horas extras a su propia policía.",
+     "gancho_pantalla_mejorado": "POLICÍAS K Y VIANDAS ROBADAS",
+     "notas_para_el_guionista": "Ir directo al grano sin preámbulos. Mostrar indignación con datos duros: 6 jefes detenidos, robaban viandas y el 50% de horas extras. Cerrar con la contradicción del Estado presente."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 35.3,
+   "potencial": null,
+   "caption": "La cúpula de la bonaerense le robaba la comida y las horas extras a su propia policía. Defienden el relato pero a los subalternos no les dejan ni las viandas.\n\n📰 Fuente: el mediodía de Rivadavia, Radio Rivadavia\n🎧 Audio: el mediodía de Rivadavia, Radio Rivadavia · 10/12/2026\n\n#policia #bonaerense #corrupcion #Milei #VaraLibertaria",
+   "titulo_youtube": "LA POLICÍA BONAERENSE LE ROBABA LAS VIANDAS A SUS PROPIOS SUBORDINADOS",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "detras"
+    ],
+    [
+     "hora",
+     "14:56"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 60
   }
  },
  "brazos": {
@@ -5521,7 +5737,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 7
+    "usos": 8
    }
   },
   "tono": {
@@ -5779,6 +5995,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "14:56": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -5790,7 +6011,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 9
+    "usos": 10
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -5961,14 +6182,14 @@
    "detras": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "motor": {
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 6
+    "usos": 7
    }
   }
  },
@@ -8513,6 +8734,64 @@
    ],
    "fondo": "foto",
    "issue": 58
+  },
+  "placa-20261210-145626-tres-anos-de-milei-estan": {
+   "id": "placa-20261210-145626-tres-anos-de-milei-estan",
+   "estado": "muestra",
+   "creado": "2026-12-10T14:56:28-03:00",
+   "programado": "2026-12-10T14:55:26-03:00",
+   "hora": "14:55",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: GN Noticias, Región Mar del Plata, Novedades del Sur\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "71710ec22b",
+    "titulo": "Tres años de Milei: estancamiento de la inflación, ajuste salarial y reformas electorales",
+    "fuente": "GN Noticias",
+    "fuentes": [
+     "GN Noticias",
+     "Región Mar del Plata",
+     "Novedades del Sur",
+     "Elonce.com",
+     "Diario Neuquino"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXBsVFhhQWtYUjBKbGwzejVaMlFFVzc0SUlHWmNDT0k0aHFNX0lrby12VU0tT1hGeDY5cnpqcU50LXkwSzdURDNkcHo1UlJPU3BibkVueHV3cVdGa3NEclZYTHgxVC1xVUhPRmdPQ1VrNEdKWXJodnNVNFM2YWdHZHNzWHBRaEI2LUFFVl8yMENTNFZ3enFfX1BJTXpRWkgzZlE0LXdaZHYzOExEclpBZzhZRThsWjJWY3VBWjNDSQ?oc=5",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 59
   }
  },
  "fotos_pedidas": {
