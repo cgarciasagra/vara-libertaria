@@ -53,6 +53,27 @@ def main():
         print("  %s tercera clave (respaldo de todo, sobre todo de la voz): %s"
               % ("✓" if r3.status_code == 200 else "✗", "anda" if r3.status_code == 200 else "error %s" % r3.status_code))
 
+    print("\n== Dibujos (Cloudflare) ==")
+    try:
+        from . import dibujos
+        if not dibujos.activo():
+            print("  — sin CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN: los bloques sin foto usan la del bloque anterior")
+        else:
+            d = dibujos.escena_en_ingles('Milei sacó el cartel del Banco Central y dijo que un cartel no llena la heladera')
+            print("  ✓ escena:", d)
+            k = dibujos.dibujar(d) if d else None
+            if k:
+                from . import bancos, github
+                ruta = os.path.join(bancos.RAIZ, bancos.catalogo()[k]["archivo"])
+                print("  ✓ dibujo generado:", k)
+                if github.activo():
+                    a = github.subir_asset(ruta)
+                    github.avisar("🎨 Prueba de dibujo (no se publica)", "![dibujo](%s)\n\nEscena: %s" % (a["browser_download_url"], d))
+            else:
+                print("  ✗ no se pudo generar el dibujo")
+    except Exception as e:
+        print("  ✗ dibujos:", e)
+
     print("\n== Voz ==")
     try:
         from . import voz
