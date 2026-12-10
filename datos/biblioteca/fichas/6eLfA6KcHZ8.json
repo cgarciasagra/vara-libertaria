@@ -1,0 +1,92 @@
+{
+ "tema": "Entrevista a Toto Caputo sobre el oro argentino y la reacción de El Destape",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Fue el video del día, no porque haya hablado hoy Toto Caputo, sino porque hicieron un edit perfecto",
+  "visual": "Conductor hablando con micrófono en estudio",
+  "tipo": "conflicto",
+  "por_que_engancha": "Promete un contenido de humor político ya validado por otros canales."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación del video del día y el error de Caputo"
+  },
+  {
+   "seg": 11,
+   "funcion": "prueba",
+   "que_pasa": "Fragmento de la entrevista a Toto Caputo"
+  },
+  {
+   "seg": 59,
+   "funcion": "remate",
+   "que_pasa": "Reacción final de los conductores"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 72,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida y comentada"
+ },
+ "recursos": [
+  "corte rápido",
+  "subtítulos dinámicos",
+  "zoom en la cara",
+  "pantalla dividida"
+ ],
+ "tono": "Burlón y crítico",
+ "remate": "Pero ese oro es argentino, está totalmente todo...",
+ "que_comentan": "Los usuarios discuten sobre la veracidad del manejo económico y critican a Caputo.",
+ "formula": "presentación de video ajeno + fragmento editado para ridiculizar + comentarios de estudio",
+ "por_que_funciono": "Usa material ya viralizado, recorta las partes más dudosas del funcionario y agrega reacciones en vivo.",
+ "chicanas": [
+  {
+   "texto": "Ministro, ¿dónde está hoy el oro de los argentinos?",
+   "autor": "Feinmann",
+   "blanco": "Toto Caputo",
+   "minuto": "0:12",
+   "contexto": "Pregunta directa sobre reservas",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Pone al funcionario en aprietos públicos."
+  }
+ ],
+ "transcripcion": "[0:00] fue el video del día... [0:12] ministro, ¿dónde está hoy el oro de los argentinos? [0:17] del de... en donde... [0:24] yo ni hablo con Bausili... [0:59] pero ese oro es argentino",
+ "afirmaciones": [
+  {
+   "texto": "El oro está en Basilea",
+   "quien": "Toto Caputo",
+   "minuto": "0:47",
+   "dato": "Ubicación de reservas",
+   "se_puede_contrastar": true,
+   "con_que": "Informes oficiales del Banco Central"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno no sabe o no quiere decir dónde está el oro argentino",
+   "quien": "El Destape",
+   "datos_citados": [
+    "Declaraciones de Caputo"
+   ]
+  }
+ ],
+ "id": "6eLfA6KcHZ8",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "El riesgo país pasó los 1000 puntos: Caputo no puede explicar dónde está el oro argentino",
+ "fecha": "2026-11-20T17:30:00Z",
+ "vistas": 313854,
+ "likes": 8006,
+ "comentarios": 1219,
+ "dur": 72,
+ "formato": "corto",
+ "x": 19.1,
+ "x_debate": 1.27,
+ "url": "https://www.youtube.com/watch?v=6eLfA6KcHZ8",
+ "analizado": "2026-12-10T17:54:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

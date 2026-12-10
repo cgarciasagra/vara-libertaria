@@ -1,0 +1,70 @@
+{
+ "tema": "Análisis de una escena de ficción donde se debate sobre relaciones y matrimonios con tono humorístico.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Vos crees que yo soy una boluda, no?",
+  "visual": "Primer plano de una actriz seria mirando a cámara.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera intriga inmediata con una pregunta directa y desafiante."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "¿Vos crees que yo soy una boluda, no?"
+  },
+  {
+   "seg": 1,
+   "funcion": "contexto",
+   "que_pasa": "Diálogo dramático sobre un matrimonio de cinco años."
+  },
+  {
+   "seg": 40,
+   "funcion": "giro",
+   "que_pasa": "La actriz se ríe recordando un chiste improvisado."
+  },
+  {
+   "seg": 108,
+   "funcion": "remate",
+   "que_pasa": "Comentarios en set sobre la complicidad actoral y el proceso de improvisación."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 136,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, cambiante entre lo dramático y la risa espontánea."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "subtitulos dinámicos",
+  "risa en cámara"
+ ],
+ "tono": "Humorístico y distendido",
+ "remate": "Ella es impresionante ¿no?",
+ "que_comentan": "Comentarios positivos sobre la química entre actrices y el humor del blooper.",
+ "formula": "escena dramática + blooper de risa real + análisis posterior en entrevista",
+ "por_que_funciono": "Combina la tensión de una escena de ficción con la naturalidad y simpatía de los bloopers detrás de cámara.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Vos crees que yo soy una boluda, no?\n[0:02] Ay, ella. No.\n[0:05] Yo sí.\n[0:07] Estuve cinco años pensando que tenía un matrimonio que funcionaba.\n[0:12] Y su matrimonio funcionaba, Elena.\n[0:15] ¿Ah, sí?\n[0:16] Sí, él decía que no podía vivir sin usted, que no se imaginaba la vida sin usted.\n[0:20] ¿Y dónde entrás vos?\n[0:23] Querida hermosa Graciela, Dios, no sé.\n[0:29] ¿Y qué hacía con vos?\n[0:34] ¿Vos lo cogías bien?\n[0:36] ¿Vos cogés mejor que yo?\n[0:37] No sé cómo coge usted.\n[0:40] (Risas)\n[0:46] ¿De qué mierda te reís?\n[0:50] Perdón, porque me acordé de un chiste del Rengo...\n[1:02] Nos reíamos mucho, a lo mejor es eso.\n[1:08] Ese chiste fue... o sea, el chiste es conocido, pero lo dije ahí...",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "J9B6Vvy5BMg",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Valeria Bertuccelli en Comedia",
+ "fecha": "2026-11-08T23:00:23Z",
+ "vistas": 438476,
+ "likes": 16877,
+ "comentarios": 436,
+ "dur": 138,
+ "formato": "corto",
+ "x": 53.26,
+ "x_debate": 0.89,
+ "url": "https://www.youtube.com/watch?v=J9B6Vvy5BMg",
+ "analizado": "2026-12-10T17:54:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,74 @@
+{
+ "tema": "Dos mujeres charlan sobre viajes de compras a Japón y experiencias en China con tono distendido y humorístico.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Dónde te gustaría ir de compras algún día?",
+  "visual": "Una mujer rubia sentada en un sillón hablando frente a cámara mientras la maquillan.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Abre directamente con una pregunta aspiracional y de estilo de vida que genera curiosidad sobre la respuesta."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "¿Dónde te gustaría ir de compras algún día?"
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Propone ir a Japón por las piezas vintage y únicas."
+  },
+  {
+   "seg": 12,
+   "funcion": "giro",
+   "que_pasa": "La otra responde que no le gusta Japón y que fue a China por un tratamiento de chica."
+  },
+  {
+   "seg": 40,
+   "funcion": "escalada",
+   "que_pasa": "Intercambian anécdotas sobre lo feo o picante que era estar en China frente a Japón."
+  },
+  {
+   "seg": 127,
+   "funcion": "remate",
+   "que_pasa": "Concluyen entre risas que son jóvenes y lindas, y que se van a Japón."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 99,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Rápida, informal, coloquial y humorística."
+ },
+ "recursos": [
+  "cortes rápidos entre personajes",
+  "subtitulos en pantalla destacados",
+  "conversación cruzada tipo streaming"
+ ],
+ "tono": "Humorístico, relajado y cotidiano",
+ "remate": "Somos jóvenes y lindas, vamos a Japón.",
+ "que_comentan": "Comentarios de usuarios riéndose de las anécdotas y la complicidad de las protagonistas.",
+ "formula": "Pregunta aspiracional sobre viajes + anécdota bizarra del pasado + remate cómplice",
+ "por_que_funciono": "La naturalidad de las protagonistas, el contraste entre la fantasía de ir a Japón y la anécdota bizarra en China, y el ritmo ágil de edición.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Dónde te gustaría ir de compras algún día? [0:02] Y a mí me encantaría que vayamos tipo a Japón. [0:05] ¿Viste que allá hay mucho vintage? Hay piezas únicas, está muy bueno. ¿No te gustaría ir a Japón? [0:12] Mi hermano es fanático de Japón. Yo he ido, no a Japón, a China. [0:17] ¿Y no te gustó? [0:18] No, horrible. [0:19] Fui a China un mes. [0:23] No por disfrute, sino por un tratamiento que me tenía que hacer de chica. [0:29] Pero claro, como era un tratamiento muy pesado para mi edad, después paseábamos y era tan feo. [0:42] Era todo picante. ¿Dónde carajo te llevaron? [0:46] En letrinas. [0:53] Podríamos ir a Japón que dicen que es más limpio, hacer la ceremonia del té. [0:59] Mi hermano me quiso llevar dos veces a Japón y le dije que cuando termine de recorrer el mundo entero, voy. [1:16] Pero lo de China me fulminó. [1:19] China es muy diferente a Japón. En Japón la gente es súper respetuosa, hay moda, la gente es muy cool. [1:27] ¿Cuánto son, 36 horas de viaje? [1:29] Bueno, no pasa nada, vos tenés tiempo y yo también. Vamos a Japón, nena. Somos jóvenes y lindas, vamos a Japón. [1:37] Podría ir por vos. [1:39] Bueno, vamos.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "k5e__4OwPzI",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Imaginate ir a Japón con Charlotte Caniggia y Martita Fort #FNS #BLENDER",
+ "fecha": "2026-11-22T17:00:17Z",
+ "vistas": 274096,
+ "likes": 0,
+ "comentarios": 172,
+ "dur": 100,
+ "formato": "corto",
+ "x": 72.75,
+ "x_debate": 1.03,
+ "url": "https://www.youtube.com/watch?v=k5e__4OwPzI",
+ "analizado": "2026-12-10T17:54:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

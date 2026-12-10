@@ -1,0 +1,100 @@
+{
+ "tema": "Sergio Massa responde sobre la unidad del peronismo, las PASO y la estrategia electoral",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Eso es optimista en lo que pueda llegar a pasar con la unidad, qué pasa si se suspenden las PASO",
+  "visual": "Primer plano de Sergio Massa hablando a la cámara con micrófono de C5N",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea un escenario de tensión política inmediata sobre la unidad del peronismo y la continuidad de las PASO."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Periodista de C5N pregunta sobre las PASO y la unidad."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Massa responde que algunos buscan usar la suspensión de las PASO para fracturar."
+  },
+  {
+   "seg": 28,
+   "funcion": "escalada",
+   "que_pasa": "Massa plantea la necesidad de sumar a sectores más allá del peronismo."
+  },
+  {
+   "seg": 116,
+   "funcion": "giro",
+   "que_pasa": "Massa destaca que la responsabilidad con la sociedad es más grande que la vanidad dirigente."
+  },
+  {
+   "seg": 126,
+   "funcion": "remate",
+   "que_pasa": "Cierre con agradecimiento y despedida de la entrevista."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 128,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tono calmo, reflexivo, con énfasis político medido"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto flotante destacando palabras clave",
+  "corte directo entre planos del entrevistado y el entrevistador"
+ ],
+ "tono": "Reflexivo, político, propositivo",
+ "remate": "Muchas gracias Sergio. Bueno...",
+ "que_comentan": "Debate entre seguidores y detractores sobre la unidad del peronismo y la figura de Massa.",
+ "formula": "pregunta picante sobre interna + respuesta reflexiva llamando a la unidad amplia + llamado a superar vanidades",
+ "por_que_funciono": "Porque aborda el tema más candente de la interna oficialista en boca de uno de sus principales referentes, con un mensaje claro de amplitud.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Eso es optimista en lo que pueda llegar a pasar con la unidad, qué pasa si se suspenden las PASO. [0:04] Yo creo que el deseo de aquellos que por ahí quieren defender el Gobierno es el de tratar de que la suspensión de las PASO sea una herramienta que fracture al peronismo. [0:14] Y me parece que la obligación que tenemos con millones de argentinos que tienen una lista de problemas que ustedes reflejan todos los días en la pantalla son suficiente argumento para que no prime ni la mezquindad, ni el egoísmo ni la vanidad. [0:28] Hay que trabajar por la unidad y hay que trabajar para que los más preparados ocupen los lugares. [0:33] Hoy acá había tres candidatos a presidente: Gerardo Zamora, Sergio Uñac, Natalia de la Sota... [0:39] Bueno, ¿te sumás ahí? [0:41] Yo creo que hoy me toca más la responsabilidad de ayudar a otros y después en todo caso que se decida, pero cuatro candidatos a gobernadores, gente que tiene ganas de ser. [0:52] Ahora, siempre tiene que ser privilegiando la unidad y no pretendiéndose llevarse al otro por delante, tratando de abrazar, de unir y además de sumar. [1:00] No alcanza solo con el peronismo, hay que ir a buscar a sectores del radicalismo, hay que ir a buscar a sectores independientes, de la producción, del campo. [1:08] El año pasado te acordás que también dijeron 'se rompe, se rompe, se rompe, se rompe' y un día se encontraron con que había lista de unidad y la responsabilidad que tenemos frente a la sociedad es más grande que la vanidad de cualquier dirigente. [1:20] Había muchos referentes de diferentes espacios, faltaban otros, en el próximo acto ¿hay chances de que... [1:25] Estaban todos invitados, eh, todos. Chau. [1:27] Muchas gracias Sergio. Bueno...",
+ "afirmaciones": [
+  {
+   "texto": "Hoy acá había tres candidatos a presidente: Gerardo Zamora, Sergio Uñac, Natalia de la Sota",
+   "quien": "Sergio Massa",
+   "minuto": "0:33",
+   "dato": "Mención de dirigentes presentes",
+   "se_puede_contrastar": true,
+   "con_que": "Listado de asistentes al evento"
+  },
+  {
+   "texto": "El año pasado dijeron se rompe, se rompe, y un día se encontraron con que había lista de unidad",
+   "quien": "Sergio Massa",
+   "minuto": "1:09",
+   "dato": "Precedente de unidad frente a pronósticos de ruptura",
+   "se_puede_contrastar": true,
+   "con_que": "Archivos periodísticos del año anterior"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La suspensión de las PASO no debe usarse para fracturar al peronismo; la prioridad es la unidad amplia para resolver los problemas de los argentinos.",
+   "quien": "Sergio Massa",
+   "datos_citados": [
+    "Existencia de múltiples problemas sociales reflejados en los medios",
+    "Presencia de diversos dirigentes y gobernadores en el espacio"
+   ]
+  }
+ ],
+ "id": "571PMPgV12U",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "Sergio Massa mencionó a tres posibles candidatos a presidente del peronismo",
+ "fecha": "2026-11-18T01:13:37Z",
+ "vistas": 98243,
+ "likes": 2137,
+ "comentarios": 388,
+ "dur": 92,
+ "formato": "corto",
+ "x": 14.25,
+ "x_debate": 2.04,
+ "url": "https://www.youtube.com/watch?v=571PMPgV12U",
+ "analizado": "2026-12-10T17:54:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,83 @@
+{
+ "tema": "Visita a una mansión o casa lujosa deshabitada o nunca utilizada",
+ "es_politico": true,
+ "gancho": {
+  "texto": "SE NOTA QUE NO SE USARON NUNCA",
+  "visual": "Una mujer con micrófono en una habitación amplia de una casa",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga y curiosidad inmediata sobre el origen y estado de la propiedad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra los cuartos y camas sin usar"
+  },
+  {
+   "seg": 13,
+   "funcion": "contexto",
+   "que_pasa": "Muestra los baños de la casa"
+  },
+  {
+   "seg": 40,
+   "funcion": "prueba",
+   "que_pasa": "Recorrido por otra habitación vacía"
+  },
+  {
+   "seg": 110,
+   "funcion": "escalada",
+   "que_pasa": "Muestra más baños idénticos y destaca los lujos"
+  },
+  {
+   "seg": 140,
+   "funcion": "giro",
+   "que_pasa": "Habitación con vista panorámica y prueba de la cama"
+  },
+  {
+   "seg": 216,
+   "funcion": "remate",
+   "que_pasa": "Refuerza que no hay sábanas ni uso previo en la propiedad"
+  },
+  {
+   "seg": 240,
+   "funcion": "cierre",
+   "que_pasa": "Cierre con llamados a la acción de Radio Mitre"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 252,
+  "cortes_por_10s": 3,
+  "texto_in_pantalla": true,
+  "subtitulos": true,
+  "voz": "dinámica, con tono de sorpresa e ironía"
+ },
+ "recursos": [
+  "movimiento de cámara constante",
+  "primer plano de habitaciones",
+  "zoom sobre detalles de los baños",
+  "cámara en mano"
+ ],
+ "tono": "irónico y revelador",
+ "remate": "Te estoy mostrando todas las habitaciones de abajo, que son varias más todavía.",
+ "que_comentan": "Comentarios divididos sobre el lujo, el origen de la propiedad y reacciones irónicas.",
+ "formula": "recorrido de exclusividad + revelación de falta de uso + tono irónico",
+ "por_que_funciono": "El contraste entre el lujo de la propiedad y la evidencia de que nunca fue habitada genera morbo e indignación.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Te muestro acá las piezas de abajo, los cuartos de abajo todos iguales con los sommiers individuales... [0:38] Acá hay otro cuarto... [1:10] A este baño no lo conocía, a ver... [2:16] Bueno y acá... otro baño más, no lo puedo creer, cuánto baño tiene esta casa...",
+ "id": "77ILuXWc8yY",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Mercedes Ninci mostró en detalle una de las habitaciones de la Estancia Alquinta de Lázaro Baez",
+ "fecha": "2026-12-04T15:20:31Z",
+ "vistas": 65115,
+ "likes": 1035,
+ "comentarios": 228,
+ "dur": 173,
+ "formato": "corto",
+ "x": 35.05,
+ "x_debate": 3.95,
+ "url": "https://www.youtube.com/watch?v=77ILuXWc8yY",
+ "analizado": "2026-12-10T17:53:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,107 @@
+{
+ "tema": "Reacción en streaming a la clausura de un restaurante temática peronista (Santa Evita) y las declaraciones de su dueño sobre la crisis y el Estado.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Mala noticia para la mesa... Uh qué pasó? Cerró el restaurante de Evita.",
+  "visual": "Conductor en primer plano con auriculares, café y micrófono, con texto en pantalla resaltado.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Usa una falsa tragedia (\"mala noticia\") y un tema de alta polarización política que genera curiosidad inmediata en la audiencia afín."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncian el cierre del restaurante Santa Evita."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Muestran fragmentos de la entrevista al dueño del restaurante lamentándose."
+  },
+  {
+   "seg": 18,
+   "funcion": "prueba",
+   "que_pasa": "El dueño admite que durante la pandemia el Estado le pagaba los sueldos."
+  },
+  {
+   "seg": 26,
+   "funcion": "escalada",
+   "que_pasa": "El dueño se queja de la caída del consumo actual y los impuestos."
+  },
+  {
+   "seg": 211,
+   "funcion": "remate",
+   "que_pasa": "Los streamers ironizan sobre la psicopateada de los impuestos y el llanto por cerrar."
+  },
+  {
+   "seg": 232,
+   "funcion": "cierre",
+   "que_pasa": "Desean que cierre el local y rematan con humor."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 153,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida, con risas constantes, ironía marcada y tono burlón hacia el entrevistado."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "repetición de fragmentos de entrevista",
+  "texto en pantalla resaltado",
+  "risas en off"
+ ],
+ "tono": "Sátira política, burlón, irónico.",
+ "remate": "Ojalá que cierre. Es el hombre gris.",
+ "que_comentan": "Genera burlas hacia el dueño del restaurante, debate sobre subsidios estatales y apoyo a la postura de los streamers.",
+ "formula": "Falsa mala noticia sobre icono opositor + contraste entre quejas del dueño y ayuda estatal recibida + burla coral de los streamers.",
+ "por_que_funciono": "Combina material ajeno de televisión (entrevista bizarra) con reacción en vivo de streamers carismáticos, burla directa a contradicciones del oponente y ritmo acelerado.",
+ "chicanas": [
+  {
+   "texto": "El tipo admitió que antes el Estado le pagaba los sueldos... Y se puso a llorar porque por culpa de Milei tiene que cerrar.",
+   "autor": "Streamer (voz en off / zócalo)",
+   "blanco": "Dueño de restaurante Santa Evita",
+   "minuto": "0:05",
+   "contexto": "Declaración del dueño sobre el cierre del local.",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone la contradicción de quejarse del libre mercado cuando vivías de subsidios estatales."
+  },
+  {
+   "texto": "¿Se jijea el loco, puede ser? El tipo está feliz el loco, es la felicidad de mirá cómo lo estoy culpando al gobierno.",
+   "autor": "Streamer central",
+   "blanco": "Dueño de Santa Evita",
+   "minuto": "0:39",
+   "contexto": "Analizando la expresión del dueño en la entrevista.",
+   "tipo": "exageracion",
+   "por_que_funciona": "Atribuye falsa alegría al llanto del entrevistado, ridiculizándolo."
+  },
+  {
+   "texto": "No hay ni un solo impuesto que estés pagando ahora que no hayas pagado antes.",
+   "autor": "Streamer con lentes de sol",
+   "blanco": "Dueño de Santa Evita / discurso opositor",
+   "minuto": "2:17",
+   "contexto": "Discusión sobre las quejas impositivas del gastronómico.",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Desarma con un argumento lógico la narrativa de que los impuestos nuevos ahogan al comerciante."
+  }
+ ],
+ "transcripcion": "[0:00] Mala noticia para la mesa... Uh, ¿qué pasó? Cerró el restaurante de Evita. No, y nunca fuimos. [0:06] Aparte siempre están en Palermo, nunca están en La Matanza. No, ni en pe... Hay uno en Palermo Chico que creo que es el museo de Evita, que es también otro... otro restaurante peron... pero peronista peron negro. [0:17] El tipo admitió que antes el Estado le pagaba los sueldos... Y se volvió insostenible... [0:25] Y ahora voy a abrir un nuevo restaurante al lado, San el Javo, pueden venir todos los libertarios mañana... [0:54] En la cuarentena donde no tenía ni un cliente... [1:20] El consumo hoy está peor que en la pandemia... [1:39] La psicopateada de los impuestos es impresionante... [2:13] No voy a cerrar en un mes, así que ahora estoy haciendo el llanto para ver si alguno de los kukas va a decir 'ah, no, cómo va a cerrar'... [2:21]",
+ "id": "9srpIX5z6N0",
+ "canal": "Carajo",
+ "canal_id": "UC4mdhKZXjrKoq5aVG6juHEg",
+ "bando": "afin",
+ "titulo": "EL GORDO DAN TRISTE PORQUE CERRÓ EL RESTAURANTE “EVITA”",
+ "fecha": "2026-09-03T16:27:09Z",
+ "vistas": 77940,
+ "likes": 3616,
+ "comentarios": 227,
+ "dur": 154,
+ "formato": "corto",
+ "x": 7.92,
+ "x_debate": 1.03,
+ "url": "https://www.youtube.com/watch?v=9srpIX5z6N0",
+ "analizado": "2026-12-10T17:53:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
