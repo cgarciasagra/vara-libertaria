@@ -800,7 +800,15 @@ def escribir(c, est, forzar_formato=None):
     numerico_antes = any(r.get("formato") in NUMERICOS or "comparacion" in (r.get("tipos") or []) for r in ult[-1:])
     variadas = [f for f in opciones if f not in usados and not (numerico_antes and f in NUMERICOS)]
     opciones = variadas or opciones
-    formato = forzar_formato or vl_aprender.elegir(est, "formato", opciones, 0.15)
+    # CITA CON VIDEO: si hay un clip fresco que se puede VER y el reel anterior no fue de cita, va un formato de cita
+    # (la persona diciéndolo + análisis). Nunca dos reels de cita seguidos: la variedad también retiene.
+    hay_video = any(m.get("audio") and m.get("video") and m.get("tramos") for m in mats["momentos"])
+    if hay_video and not any(r.get("formato") in CON_CLIP for r in ult[-1:]):
+        de_cita = [f for f in opciones if f in CON_CLIP]
+        if de_cita:
+            opciones = de_cita
+            mats["momentos"].sort(key=lambda m: not (m.get("video") and m.get("tramos")))   # los clips con video, primero
+    formato = forzar_formato or os.environ.get("VL_FORMATO") or vl_aprender.elegir(est, "formato", opciones, 0.15)
     mats["_evitar"] = {"formatos": usados, "comparacion": numerico_antes,
                        "ganchos": [r.get("gancho", "") for r in ult]}
     dur = tuple(((c.get("fx") or {}).get("palabras") or {}).get(p["idioma"], [70, 135] if p["idioma"] == "es" else [65, 125]))
