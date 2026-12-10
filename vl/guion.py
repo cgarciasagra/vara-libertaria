@@ -946,6 +946,14 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
                 return _ortografia(g2), n, {"motor": modelo, "intentos": intento + 1, "reparado": True}
         log("Verificador rechazó el guion (intento %d): %s" % (intento + 1, "; ".join(problemas[:4])))
         previo = g
+    _piso = float(c["ia"].get("nota_piso", 6))
+    if mejor is not None and mejor[0] < _piso:
+        # 09/12, pedido del dueño: "un puntaje así no puede salir". Por debajo del piso no se publica: se reintenta en la
+        # próxima pasada (con noticias y audio más frescos) en vez de sacar un reel flojo.
+        log('El mejor guion sacó %.1f/10, debajo del piso de %.1f: no se publica, se reintenta en la próxima pasada' % (mejor[0], _piso))
+        mejor = None
+        if not permitir_plantilla:
+            raise SinIA('ningún guion llegó al puntaje mínimo para publicar')
     if mejor is not None:
         log('Ninguno llegó a la nota mínima: publico el MEJOR guion verificado (%.1f/10, intento %d)' % (mejor[0], mejor[3]["intentos"]))
         try:
