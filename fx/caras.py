@@ -12,9 +12,29 @@ LinkedIn prohíbe la descarga automática. Una denuncia de derechos baja el reel
 (lo que pone en riesgo la monetización). Si el dueño consigue una foto que puede usar, la deja en fotos/ con el
 nombre de la persona y el sistema la toma sola.
 """
-import re
+import os, re
 import requests
-from vl.comun import norm, log
+from vl.comun import DATOS, norm, log, iso, leer_json, guardar_json
+
+FALTANTES = os.path.join(DATOS, "caras_faltantes.json")
+
+
+def anotar_faltante(nombre):
+    """Lleva la cuenta de quién habla seguido y no tiene foto libre: el informe semanal te lo lista,
+    así no tenés que adivinar qué foto conseguir."""
+    try:
+        d = leer_json(FALTANTES, {})
+        x = d.setdefault(nombre, {"veces": 0})
+        x["veces"] += 1
+        x["ultima"] = iso()
+        guardar_json(FALTANTES, d)
+    except Exception:
+        pass
+
+
+def faltantes(minimo=1):
+    d = leer_json(FALTANTES, {})
+    return sorted(((k, v) for k, v in d.items() if v.get("veces", 0) >= minimo), key=lambda kv: -kv[1]["veces"])
 
 OFICIOS = re.compile(r"periodist|journalist|presentador|conductor|locutor|columnist|politic|diputad|senador|gobernador|"
                      r"ministr|intendent|sindical|economist|abogad|activist|host|commentator|pundit|broadcaster|"
@@ -80,6 +100,12 @@ def buscar(nombre):
         return None
     hechas = bancos.variantes(nombre)
     if hechas:
+        try:
+            d = leer_json(FALTANTES, {})
+            if d.pop(nombre, None) is not None:
+                guardar_json(FALTANTES, d)
+        except Exception:
+            pass
         from vl.imagenes import menos_usada
         return menos_usada(hechas)
     for motores in ((motor_wikidata(bancos), motor_categoria(bancos)), None):
@@ -93,4 +119,5 @@ def buscar(nombre):
         except Exception as e:
             log("Caras (%s): %s" % (nombre, str(e)[:120]))
     log("🙈 Sin foto libre y verificada de %s: se muestra su nombre con monograma" % nombre)
+    anotar_faltante(nombre)
     return None
