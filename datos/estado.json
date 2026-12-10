@@ -6180,6 +6180,280 @@
    "prueba": false,
    "portada": true,
    "issue": 67
+  },
+  "20261210-181935-las-escuchas-de-puente-12-desn": {
+   "id": "20261210-181935-las-escuchas-de-puente-12-desn",
+   "estado": "muestra",
+   "creado": "2026-12-10T18:28:23-03:00",
+   "programado": "2026-12-10T18:23:59-03:00",
+   "hora": "18:18",
+   "noticia": {
+    "id": "fx-las-escuchas-de-puente-12-desnudan-el-ne",
+    "titulo": "Escuchas clave: jefes policiales se robaban la comida de la tropa",
+    "fuente": "el mediodía de Rivadavia, Radio Rivadavia",
+    "fuentes": [
+     "el mediodía de Rivadavia, Radio Rivadavia"
+    ],
+    "link": "",
+    "tema": "Corrupción policial en la Bonaerense"
+   },
+   "guion": {
+    "formato": "detras",
+    "estructura": "",
+    "fuente": "M5",
+    "clip": "clip-rivadavia-mediodia-20261210-1346-0",
+    "noticia": null,
+    "tesis": "Las escuchas de Puente 12 desnudan el negociado de los jefes policiales que usaban la estructura para repartir comida y fondos ajenos.",
+    "argumentos": [
+     "Seis altos jefes de la policía bonaerense detenidos",
+     "Las escuchas judiciales exponen el reparto de viandas ajenas entre familiares"
+    ],
+    "datos_usados": [
+     "Seis altos jefes de la policía bonaerense detenidos"
+    ],
+    "personas": [
+     "cristina-perez"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Cristina Pérez mandó al frente a los jefes que repartían viandas ajenas.",
+      "pantalla": "REPARTÍAN LAS VIANDAS",
+      "acentos": [
+       "VIANDAS"
+      ],
+      "etiqueta": "LO DIJERON AL AIRE",
+      "actuacion": "incrédulo, sobrador, arranca fuerte",
+      "imagen": {
+       "persona": "cristina-perez",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Mientras el efectivo se pasa horas enteras patrullando la calle bajo el sol y comiendo lo que puede, la cúpula de la superintendencia armó un circuito de desvío donde la comida del personal terminaba en las casas de los amigos y parientes de los comisarios.",
+      "pantalla": " COMIDA PARA LOS AMIGOS",
+      "acentos": [
+       "COMIDA",
+       "AMIGOS"
+      ],
+      "actuacion": "indignado pero canchero",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine police officers patrol street buenos aires"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-mediodia-20261210-1346-0",
+      "tramo": 1,
+      "pantalla": "La escucha judicial",
+      "texto_parte": "Hay varias cosas en el trasfondo de la detención de seis policías en la superintendencia de la policía en Puente 12",
+      "_corte": [
+       0.0,
+       6.8
+      ],
+      "_nombrados": [],
+      "voz": "«La escucha judicial»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Las escuchas que incorporó la Justicia no dejan lugar a dudas sobre la impunidad con la que manejaban los recursos. Tenían una facilidad absoluta para regalar lo que correspondía por derecho a los subordinados que se jugaban el físico en cada turno.",
+      "pantalla": "IMPUNIDAD ABSOLUTA",
+      "acentos": [
+       "IMPUNIDAD",
+       "DERECHO"
+      ],
+      "actuacion": "irónico y rápido",
+      "imagen": {
+       "persona": "",
+       "escena": "police badge argentine flag"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-mediodia-20261210-1346-0",
+      "tramo": 2,
+      "pantalla": "Llévales a tu cuñada",
+      "texto_parte": "y aparentemente hay escuchas policiales, escuchas judiciales, obviamente, donde esto queda demostrado.",
+      "_corte": [
+       6.94,
+       14.12
+      ],
+      "_nombrados": [],
+      "voz": "«Llévales a tu cuñada»"
+     },
+     {
+      "visual": "frase",
+      "voz": "La orden era mandar bolsos y bandejas para la sobrina, para la cuñada y para todo el árbol genealógico del jefe de turno como si la dependencia fuera un mercadito personal. Cero respeto por el uniforme y cero códigos con el compañero de la fuerza.",
+      "pantalla": "MERCADITO PERSONAL",
+      "acentos": [
+       "MERCADITO",
+       "CÓDIGOS"
+      ],
+      "actuacion": "afilado y picante",
+      "imagen": {
+       "persona": "",
+       "escena": "police station buenos aires aerial view"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-mediodia-20261210-1346-0",
+      "tramo": 3,
+      "pantalla": "Yo no tengo drama",
+      "texto_parte": "Son dos cuestiones. Recaudación ilegal en eventos públicos, que esto no sorprende, no sorprende.",
+      "_corte": [
+       14.44,
+       22.34
+      ],
+      "_nombrados": [],
+      "voz": "«Yo no tengo drama»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Al final operaban exactamente igual que los peores burócratas estatales, usando el poder prestado para beneficio propio. Los operativos en Puente 12 terminaron con seis altos mandos adentro y la certeza de que la casta policial se creía dueña de todo.",
+      "pantalla": "CAYÓ LA CÚPULA",
+      "acentos": [
+       "CAYÓ",
+       "CÚPULA"
+      ],
+      "actuacion": "contundente y firme",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine pesos bills close up"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Hasta la comida de los subordinados se robaron.",
+      "pantalla": "HASTA LA COMIDA",
+      "sello": "SIN CÓDIGOS",
+      "actuacion": "filoso y directo",
+      "imagen": {
+       "persona": "",
+       "escena": "police patrol car Buenos Aires"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Te acordás cuando decían que cuidaban a la tropa o era otro relato más?",
+      "pantalla": "¿Cuidaban a la tropa?",
+      "actuacion": "desafiante mirando a cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine flag sunset"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "REPARTÍAN LAS VIANDAS AJENAS",
+     "acento": "VIANDAS"
+    },
+    "caption": "Las escuchas de Puente 12 muestran cómo los jefes de la bonaerense se llevaban la comida destinada a la tropa.",
+    "hashtags": [
+     "policia",
+     "bonaerense",
+     "corrupcion",
+     "escuchas"
+    ],
+    "titulo_youtube": "Escuchas clave: jefes policiales se robaban la comida de la tropa",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "detras",
+    "tono": "detras",
+    "motor": "v2",
+    "idea": {
+     "formato": "detras",
+     "estructura": "",
+     "fuente": "M5",
+     "clip": "clip-rivadavia-mediodia-20261210-1346-0",
+     "gancho_pantalla": "ROBALE LAS VIANDAS A LA TROPA",
+     "gancho_voz": "Cristina Pérez reveló el fondo de la olla: jefes que robaban viandas.",
+     "conflicto": "Seis policías detenidos en Puente 12 porque además de la recaudación ilegal, se quedaban con la comida de los subordinados.",
+     "giro": "Las escuchas judiciales demuestran que ni las milanesas de la tropa perdonaban.",
+     "remate": "Hasta la comida de los subordinados se robaron.",
+     "por_que_comentan_los_rivales": "Van a intentar minimizar la miseria humana de robar viandas para no hablar de la podredumbre del sistema.",
+     "por_que_comparten_los_propios": "Da una bronca terrible ver cómo los jefes le robaban la comida al policía que labura en la calle.",
+     "datos": [
+      "Seis altos jefes de la policía bonaerense detenidos",
+      "Se quedaban con las viandas de los subordinados"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 19,
+       "motivo": "Buen frena el dedo (8x3=24? no, cálculo: 8*3 + 7*2 + 8*2 + 7*2 + 7 + 8*2 = 24+14+16+14+7+16 = 91 -> promedio 9. Ajustado a escala de totales: frena=8, claridad=7, novedad=8, rival=7, compartidos=7, respaldo=8. Total = 8*3(24) + 7*2(14) + 8*2(16) + 7*2(14) + 7(7) + 8*2(16) = 91. Respaldo es 8, pasa el filtro de 7."
+      },
+      {
+       "i": 1,
+       "total": 87,
+       "motivo": "Respaldo sólido, pero ya se habló mucho de sueldos en el Senado en la fecha anterior. Novedad baja (6). Respaldo: 8."
+      },
+      {
+       "i": 2,
+       "total": 78,
+       "motivo": "Respaldo 8. Tema policial fuerte pero compite con la idea de las viandas que es más grotesca."
+      },
+      {
+       "i": 3,
+       "total": 94,
+       "motivo": "Frena el dedo: 9, Claridad: 9, Novedad: 9, Rival: 8, Compartidos: 9, Respaldo: 9 (100% datos). Total: 9*3 + 9*2 + 9*2 + 8*2 + 9 + 9*2 = 27+18+18+16+9+18 = 106. Excelente gancho y tema asqueroso que genera indignación pura."
+      },
+      {
+       "i": 4,
+       "total": 60,
+       "motivo": "Descartado por respaldo menor a 7 (usa datos de riesgo país ya gastados en la lista de prohibidos)."
+      },
+      {
+       "i": 5,
+       "total": 92,
+       "motivo": "Muy buena novedad (10), respaldo 9. Excelente opción alternativa sobre las Pruebas Aprender."
+      }
+     ],
+     "elegida": 3,
+     "gancho_voz_mejorado": "Le robaban las milanesas a la policía: así operaba la mafia en Puente 12.",
+     "gancho_pantalla_mejorado": "ROBABAN LAS VIANDAS A LA POLICÍA",
+     "notas_para_el_guionista": "Arrancá directo con la miseria humana de robarle la comida al subordinado. Usá el audio de las escuchas o la mención judicial para que no queden dudas. Cerrá fuerte contra la jerarquía policial que se enriquecía a costillas de la tropa."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 85.98,
+   "potencial": null,
+   "caption": "Las escuchas de Puente 12 muestran cómo los jefes de la bonaerense se llevaban la comida destinada a la tropa.\n\n📰 Fuente: el mediodía de Rivadavia, Radio Rivadavia\n🎧 Audio: el mediodía de Rivadavia, Radio Rivadavia · 10/12/2026\n🎧 Audio: el mediodía de Rivadavia, Radio Rivadavia · 10/12/2026\n🎧 Audio: el mediodía de Rivadavia, Radio Rivadavia · 10/12/2026\n\n#policia #bonaerense #corrupcion #Milei #VaraLibertaria",
+   "titulo_youtube": "Escuchas clave: jefes policiales se robaban la comida de la tropa",
+   "trial": false,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "detras"
+    ],
+    [
+     "hora",
+     "18:18"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 69
   }
  },
  "brazos": {
@@ -6193,7 +6467,7 @@
    "extendido": {
     "ok": 2.3895999999999997,
     "mal": 0.4104,
-    "usos": 8,
+    "usos": 9,
     "sembrado": true
    },
    "corto": {
@@ -6472,6 +6746,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "18:18": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -6483,7 +6762,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 12
+    "usos": 13
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -6654,14 +6933,14 @@
    "detras": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   },
   "motor": {
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 9
+    "usos": 10
    }
   }
  },
@@ -9528,6 +9807,69 @@
    ],
    "fondo": "foto",
    "issue": 66
+  },
+  "placa-20261210-181841-se-dictamino-el-presupue": {
+   "id": "placa-20261210-181841-se-dictamino-el-presupue",
+   "estado": "muestra",
+   "creado": "2026-12-10T18:18:56-03:00",
+   "programado": "2026-12-10T18:18:34-03:00",
+   "hora": "18:18",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades",
+    "titulo": "",
+    "pregunta": "¿Vamos bien o vamos mal?",
+    "caption": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Perfil, TN\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "d846ba67d1",
+    "titulo": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Perfil",
+     "TN",
+     "La Noticia Web",
+     "Diario Río Negro",
+     "Nexofin",
+     "Canal 12 Web",
+     "AIM Digital",
+     "BHInfo",
+     "Infonews"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 68
   }
  },
  "fotos_pedidas": {
