@@ -1,0 +1,87 @@
+name: Caricaturas
+# Dibuja caricaturas de los protagonistas que NO tienen foto libre (ej. Pablo Duggan), con Cloudflare Workers AI (cupo gratis).
+# Quedan en caricaturas/pendientes/ hasta que las apruebes: Run workflow → aprobar → nombres separados por coma (o "todas").
+on:
+  schedule:
+    - cron: "17 4 * * *"      # 01:17 Argentina, una vez por día (el cupo gratis de Cloudflare se renueva 21:00 AR)
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [generar, aprobar, rechazar, estado]
+        default: generar
+      personas:
+        description: "Nombres separados por coma (ej: Eduardo Feinmann, Jonatan Viale). Vacío = las más nombradas. Para aprobar todo: todas"
+        required: false
+        default: ""
+concurrency: { group: caricaturas, cancel-in-progress: false }
+jobs:
+  caricaturas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_ESTUDIO: ${{ secrets.GEMINI_API_KEY_ESTUDIO }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TAREA: ${{ github.event.inputs.tarea || 'generar' }}
+      PERSONAS: ${{ github.event.inputs.personas }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar herramientas
+        run: pip install -q requests pillow numpy "opencv-python-headless>=4.8,<5"
+      - name: Caricaturas
+        run: |
+          case "$TAREA" in
+            generar)  python -m fx.caricaturas "$PERSONAS" ;;
+            aprobar)  python -m fx.caricaturas aprobar "$PERSONAS" ;;
+            rechazar) python -m fx.caricaturas rechazar "$PERSONAS" ;;
+            estado)   python -m fx.caricaturas estado ;;
+          esac
+      - name: Guardar
+        if: always() && env.TAREA != 'estado'
+        run: |
+          git config user.name "caricaturas-bot"
+          git config user.email "caricaturas-bot@users.noreply.github.com"
+          for p in caricaturas/ fotos/ datos/caricaturas.json datos/gasto/; do [ -e "$p" ] && git add -A "$p" || true; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Caricaturas: $TAREA $(date -u '+%F %H:%M')"
+          for i in 1 2 3 4 5 6; do
+            if git pull --rebase --autostash -X theirs && git push; then break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+      - name: Avisar (con las imágenes para revisar)
+        if: env.TAREA == 'generar'
+        run: |
+          ls caricaturas/pendientes/*-caricatura-*.png >/dev/null 2>&1 || exit 0
+          URL="https://github.com/${{ github.repository }}/blob/${{ github.ref_name }}/caricaturas/pendientes"
+          {
+            echo "Mirá cada caricatura (y el video que usó la IA para los rasgos). Si se parece y no es ofensiva, aprobala:"
+            echo "**Actions → Caricaturas → Run workflow → aprobar** y escribí los nombres (o \`todas\`). Si no, **rechazar**."
+            echo
+            for base in $(ls caricaturas/pendientes/*-caricatura-*.png | xargs -n1 basename | sed 's/-caricatura-.*//' | sort -u); do
+              echo "### $base"
+              [ -f "caricaturas/pendientes/$base-fuente.txt" ] && { echo '```'; cat "caricaturas/pendientes/$base-fuente.txt"; echo '```'; }
+              [ -f "caricaturas/pendientes/$base-referencia.png" ] && echo -n "<img src=\"$URL/$base-referencia.png?raw=true\" width=\"150\"> "
+              for f in caricaturas/pendientes/$base-caricatura-*.png; do
+                echo -n "<img src=\"$URL/$(basename "$f")?raw=true\" width=\"150\"> "
+              done
+              echo; echo
+            done
+          } > aviso.md
+          N=$(gh issue list --state open --search "in:title 🎨 Caricaturas para aprobar" --json number -q '.[0].number')
+          if [ -n "$N" ]; then gh issue edit "$N" --body-file aviso.md; gh issue comment "$N" --body "Hay caricaturas nuevas para revisar."
+          else gh issue create --title "🎨 Caricaturas para aprobar" --body-file aviso.md; fi
