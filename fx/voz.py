@@ -134,6 +134,10 @@ def _clip_corto(b, rid, i, t, c):
     cl = clips.catalogo()[b["clip"]]
     orig = os.path.join(RAIZ, cl["archivo"])
     dt = duracion(orig)
+    if b.get("tramo"):                       # la idea se pasa ENTERA, en sus tramos naturales (nunca a mitad de frase)
+        r = _tramo(b, rid, i, t, c, cl, orig, dt)
+        if r:
+            return r
     pal = clips.palabras_de(b["clip"]) or []
     if dt <= maximo + 2 or len(pal) < 6:
         return vp._parte_clip(b, rid, i, t)
@@ -185,12 +189,43 @@ def _clip_corto(b, rid, i, t, c):
     d = duracion(mp3)
     sel = [(w, x - a, y - a) for w, x, y in pal[ini:fin_idx + 1]]
     b["texto_parte"] = " ".join(w for w, _, _ in sel)
+    b["_corte"] = [round(a, 3), round(z, 3)]
     try:
         b["_nombrados"] = vp._nombrados(sel, t, d, cl.get("quien", ""))
     except Exception:
         pass
     log("✂️ Clip %s: %.1f s de %.1f s (%s…)" % (b["clip"], d, dt, b["texto_parte"][:60]))
     return mp3, d, [{"w": w, "a": round(t + max(0, x), 3), "b": round(t + min(d, y), 3)} for w, x, y in sel]
+
+
+def _tramo(b, rid, i, t, c, cl, orig, dt):
+    """Un tramo exacto de la cita (ver vl.clips.tramos). Deja en b['_corte'] = [a, z] para que el video muestre ESE momento."""
+    from vl import clips
+    tr = clips.tramos(b["clip"], float((c.get("fx") or {}).get("tramo_max_s", 8.5)))
+    x = next((x for x in tr if int(x["n"]) == int(b["tramo"])), None)
+    if not x:
+        log("⚠️ El clip %s no tiene tramo %s: uso el corte clásico" % (b["clip"], b["tramo"]))
+        return None
+    a, z = float(x["a"]), min(dt, float(x["z"]))
+    mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
+    fundido = "afade=t=in:st=0:d=0.05,afade=t=out:st=%.3f:d=0.12" % max(0, z - a - 0.12)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.3f" % a, "-t", "%.3f" % (z - a), "-i", orig,
+                    "-af", "loudnorm=I=-15:TP=-1.5," + fundido, "-ar", "48000", mp3],
+                   check=True, stdin=subprocess.DEVNULL, timeout=120)
+    if mudo(mp3):
+        log("⚠️ El tramo %s del clip %s salió mudo: uso el corte clásico" % (b["tramo"], b["clip"]))
+        return None
+    d = duracion(mp3)
+    sel = [(w, x0 - a, y0 - a) for w, x0, y0 in (clips.palabras_de(b["clip"]) or []) if a <= (x0 + y0) / 2 < z]
+    b["texto_parte"] = " ".join(w for w, _, _ in sel) or x["texto"]
+    b["_corte"] = [round(a, 3), round(z, 3)]
+    try:
+        from vl import producir as vp
+        b["_nombrados"] = vp._nombrados(sel, t, d, cl.get("quien", ""))
+    except Exception:
+        pass
+    log("🎬 Clip %s, tramo %s/%d: %.1f s (%s…)" % (b["clip"], b["tramo"], len(tr), d, b["texto_parte"][:60]))
+    return mp3, d, [{"w": w, "a": round(t + max(0, x0), 3), "b": round(t + min(d, y0), 3)} for w, x0, y0 in sel]
 
 
 def _lufs(mp3):

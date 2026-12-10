@@ -309,6 +309,18 @@ def _clip_quien(cl):
     return q
 
 
+def _video_clip(cl, b):
+    """El video del mismo tramo que suena (vl.clips guarda video y audio del mismo archivo, así comparten el tiempo).
+    'inicio' = segundo del archivo donde arranca el tramo; el motor busca cuadro a cuadro desde ahí."""
+    from vl import clips
+    rel = cl.get("video") or ""
+    ruta = os.path.join(RAIZ, rel) if rel else ""
+    if not rel or not os.path.exists(ruta) or not b.get("_corte"):
+        return None
+    return {"src": ruta, "tipo": "video", "inicio": float(b["_corte"][0]), "foco": [.5, .38], "marco": [0, 0, 0, 0],
+            "credito": clips.credito(cl, "Video: "), "_k": "clip:" + os.path.basename(rel), "sin_bucle": True}
+
+
 def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
     from vl import clips
     p = canal.persona(c)
@@ -344,11 +356,17 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
             # quien habla, con nombre claro y foto verificada de ESA persona → su cara dentro de la onda de radio.
             # Si no se sabe con certeza (o no hay foto suya), micrófono: nunca la cara de otro.
             x["media"] = []
-            if quien:
-                cara = el.foto(slug(quien, 40)) or el.foto(slug(quien, 40), recorte=True) or el.foto_web(quien)
-                if cara:
-                    x["clip"]["cara"] = cara
-            x["credito"] = clips.credito(cl, "Audio: " if p["idioma"] == "es" else "Audio: ")
+            vid = _video_clip(cl, b)
+            if vid:      # la cita se VE: la persona diciéndolo, en el segundo exacto del audio
+                x["media"] = [vid]
+                x["clip"]["video"] = True
+                x["credito"] = vid["credito"]
+            else:
+                if quien:
+                    cara = el.foto(slug(quien, 40)) or el.foto(slug(quien, 40), recorte=True) or el.foto_web(quien)
+                    if cara:
+                        x["clip"]["cara"] = cara
+                x["credito"] = clips.credito(cl, "Audio: " if p["idioma"] == "es" else "Audio: ")
         else:
             im = dict(b.get("imagen") or {})
             if im.get("persona") and not _nombrada(im["persona"], b):
@@ -375,7 +393,7 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         if not x["media"] and beats and x["tipo"] != "clip":   # sin imagen propia: sigue la anterior (NUNCA en un clip: parecería que lo dijo otro)
             # se hereda UNA sola vez: la misma foto 15 segundos aburre (muestra 4: el supermercado en 6 bloques seguidos).
             # Si el anterior ya era heredado, va el fondo animado de la marca, que cambia con la palabra en pantalla.
-            prev = [m for m in beats[-1].get("media", []) if not m.get("_heredada")
+            prev = [m for m in beats[-1].get("media", []) if not m.get("_heredada") and not m.get("sin_bucle")
                     and (not m.get("_persona") or _nombrada(m["_persona"], b))]
             if prev:
                 m = dict(prev[-1]); m["inicio"] = (m.get("inicio") or 0) + 1.7; m["foco"] = [0.42, 0.38]
