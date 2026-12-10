@@ -5259,6 +5259,244 @@
    "prueba": false,
    "portada": true,
    "issue": 55
+  },
+  "20261210-142731-pablo-duggan-califica-el-gobie": {
+   "id": "20261210-142731-pablo-duggan-califica-el-gobie",
+   "estado": "muestra",
+   "creado": "2026-12-10T14:30:42-03:00",
+   "programado": "2026-12-10T14:29:28-03:00",
+   "hora": "14:24",
+   "noticia": {
+    "id": "fx-pablo-duggan-califica-el-gobierno-de-mil",
+    "titulo": "Duggan dice que vivimos un infierno: los números lo dejan expuesto",
+    "fuente": "la mañana de Radio 10, Radio 10",
+    "fuentes": [
+     "la mañana de Radio 10, Radio 10"
+    ],
+    "link": "",
+    "tema": "Balance crítico de los tres años de gestión de Milei"
+   },
+   "guion": {
+    "formato": "dato_bomba",
+    "estructura": "",
+    "fuente_id": "M7",
+    "noticia": null,
+    "tesis": "Pablo Duggan califica el gobierno de Milei como tres años de desgracia pero los indicadores de riesgo país demuestran lo contrario.",
+    "argumentos": [
+     "Duggan ataca la gestión calificándola de desgracia en Radio 10.",
+     "El riesgo país se redujo a menos de la mitad pasando de 1.920 puntos a 911."
+    ],
+    "datos_usados": [
+     "Riesgo país hoy: 911 puntos",
+     "Riesgo país el 9 de diciembre de 2023: 1.920 puntos"
+    ],
+    "personas": [
+     "pablo-duggan",
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Duggan dice que vivimos un infierno. El riesgo país bajó a la mitad.",
+      "pantalla": "Duggan llora en la radio: mirá los datos",
+      "acentos": [
+       "Duggan llora"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "sobrador, canchero, irónico",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-radio10-20261210-1101",
+      "frase": "hoy se cumplen 3 años de desgracia de este gobierno, 3 años exactos, 10 de diciembre",
+      "pantalla": "3 años de desgracia",
+      "texto_parte": "hoy se cumplen 3 años de desgracia de este gobierno, 3 años exactos, 10 de diciembre, 3 años de gobierno de Javier Milei.",
+      "_nombrados": [
+       [
+        13.14,
+        "javier-milei"
+       ]
+      ],
+      "voz": "«3 años de desgracia»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Mirá vos qué tragedia che. El periodismo militante sale a llorar desgracia mientras se les cae el relato a pedazos.",
+      "pantalla": "Se les cae el relato",
+      "acentos": [
+       "relato"
+      ],
+      "actuacion": "risueño, irónico",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Cuando se fueron en 2023 nos dejaron el riesgo país explotado en 1.920 puntos. Hoy cayó a 911.",
+      "comparacion": {
+       "izq": {
+        "titulo": "Diciembre 2023",
+        "valor": "1.920 pts"
+       },
+       "der": {
+        "titulo": "Hoy",
+        "valor": "911 pts"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "enfático, marcando los números",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Lo que les duele no son los números. Les duele que ya no pueden usar el Estado para pagar la fiesta.",
+      "pantalla": "Les duele perder la caja",
+      "acentos": [
+       "perder la caja"
+      ],
+      "actuacion": "punzante, directo",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "La única desgracia real es que todavía extrañan la maquinita de billetes.",
+      "pantalla": "Extrañan la maquinita",
+      "sello": "DESGRACIA",
+      "actuacion": "baja el tono, remate filoso",
+      "imagen": {
+       "persona": "",
+       "escena": "money printing machine stopping"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Decime si no es obvio por qué Duggan dice que vivimos un infierno.",
+      "pantalla": "¿Vivimos un infierno o extrañan la pauta?",
+      "actuacion": "desafiante, conecta con el principio",
+      "imagen": {
+       "persona": "pablo-duggan",
+       "escena": ""
+      }
+     }
+    ],
+    "caption": "Pablo Duggan salió a calificar la gestión de Javier Milei como 'tres años de desgracia'. Mientras tanto, el riesgo país cayó de 1.920 a 911 puntos.",
+    "hashtags": [
+     "#PabloDuggan",
+     "#JavierMilei",
+     "#RiesgoPaís",
+     "#Radio10",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "Duggan dice que vivimos un infierno: los números lo dejan expuesto",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "dato_bomba",
+    "tono": "dato_bomba",
+    "motor": "v2",
+    "idea": {
+     "formato": "dato_bomba",
+     "estructura": "",
+     "fuente": "M7",
+     "clip": "clip-radio10-20261210-1101",
+     "gancho_voz": "Duggan dice tres años de desgracia. Los números dicen otra cosa.",
+     "gancho_pantalla": "3 años de gobierno: la verdad",
+     "conflicto": "Pablo Duggan sale a decir en Radio 10 que se cumplen tres años de desgracia del gobierno de Javier Milei.",
+     "giro": "Mientras lloran en la radio por los tres años de gestión, el riesgo país y la inflación se desploman comparados con la herencia que dejaron.",
+     "remate": "La única desgracia es que todavía extrañan la maquinita de billetes.",
+     "por_que_comentan_los_rivales": "Van a saltar a defender el relato y decir que los números de la calle no cierran.",
+     "por_que_comparten_los_propios": "Es ideal para mandárselo al cuñado que repite el discurso de C5N y Radio 10.",
+     "datos": [
+      "Riesgo país hoy: 911 puntos",
+      "Riesgo país el 9 de diciembre de 2023: 1.920 puntos",
+      "Inflación mensual de octubre de 2026: 2,2%"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 52,
+       "motivo": "Frena el dedo: 8, Claridad 3s: 8, Novedad: 7, Comentarios rival: 8, Compartidos: 9, Respaldo: 9. Excelente contraste entre el relato de Radio 10 y los datos duros de riesgo país e inflación. Respaldo sólido superior a 7."
+      },
+      {
+       "i": 1,
+       "total": 41,
+       "motivo": "Frena el dedo: 6, Claridad 3s: 7, Novedad: 6, Comentarios rival: 7, Compartidos: 6, Respaldo: 6. El dato de Amado Boudou queda forzado como respaldo directo de la placa del BCRA. Respaldo menor a 7, descartado."
+      },
+      {
+       "i": 2,
+       "total": 42,
+       "motivo": "Frena el dedo: 6, Claridad 3s: 6, Novedad: 5, Comentarios rival: 7, Compartidos: 7, Respaldo: 8. Muy similar al concepto de la idea 0 en cuanto a criticar a Duggan, lo que pisa la novedad."
+      },
+      {
+       "i": 3,
+       "total": 42,
+       "motivo": "Frena el dedo: 7, Claridad 3s: 7, Novedad: 6, Comentarios rival: 7, Compartidos: 6, Respaldo: 7. El cruce con la UCA es interesante pero el respaldo con la inflación de Massa de 2023 es un poco débil para el foco actual."
+      },
+      {
+       "i": 4,
+       "total": 40,
+       "motivo": "Frena el dedo: 6, Claridad 3s: 6, Novedad: 6, Comentarios rival: 7, Compartidos: 6, Respaldo: 6. Bastante genérico sobre 'relator K en la AM 750'. Respaldo flojo."
+      },
+      {
+       "i": 5,
+       "total": 51,
+       "motivo": "Frena el dedo: 9, Claridad 3s: 9, Novedad: 8, Comentarios rival: 7, Compartidos: 8, Respaldo: 8. Muy fuerte el caso de la Bonaerense robando viandas, pero la idea 0 tiene mejor tracción para el algoritmo nacional."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Duggan dice que vivimos un infierno. El riesgo país bajó a la mitad.",
+     "gancho_pantalla_mejorado": "Duggan llora en la radio: mirá los datos",
+     "notas_para_el_guionista": "Arrancá directo con el audio de Duggan en Radio 10 y cortá abruptamente con los datos de riesgo país (de 1920 a 911 puntos) y la inflación de octubre (2,2%). Sin vueltas. Pegá el golpe antes de los 3 segundos."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 41.97,
+   "potencial": null,
+   "caption": "Pablo Duggan salió a calificar la gestión de Javier Milei como 'tres años de desgracia'. Mientras tanto, el riesgo país cayó de 1.920 a 911 puntos.\n\n📰 Fuente: la mañana de Radio 10, Radio 10\n🎧 Audio: la mañana de Radio 10, Radio 10 · 10/12/2026\n\n#PabloDuggan #JavierMilei #RiesgoPaís #Milei #VaraLibertaria",
+   "titulo_youtube": "Duggan dice que vivimos un infierno: los números lo dejan expuesto",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "dato_bomba"
+    ],
+    [
+     "hora",
+     "14:24"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 57
   }
  },
  "brazos": {
@@ -5283,7 +5521,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 6
+    "usos": 7
    }
   },
   "tono": {
@@ -5536,6 +5774,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "14:24": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -5547,7 +5790,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 8
+    "usos": 9
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -5678,7 +5921,7 @@
    "dato_bomba": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "antes_ahora": {
     "ok": 0.0,
@@ -5725,7 +5968,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 5
+    "usos": 6
    }
   }
  },
@@ -8148,6 +8391,65 @@
    ],
    "fondo": "foto",
    "issue": 54
+  },
+  "placa-20261210-142416-milei-tres-anos-de-gesti": {
+   "id": "placa-20261210-142416-milei-tres-anos-de-gesti",
+   "estado": "muestra",
+   "creado": "2026-12-10T14:24:25-03:00",
+   "programado": "2026-12-10T14:22:13-03:00",
+   "hora": "14:22",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 2,
+    "tipo": "frase",
+    "contexto": "A tres años de gestión en la *era Milei*",
+    "titulo": "Supera la *aprobación* de Cristina, Macri y Alberto",
+    "frase": "El *orden* tiene más apoyo que la fiesta kirchnerista",
+    "pregunta": "¿Creés que Milei llega con más apoyo a las elecciones de 2027?",
+    "buscar_imagen": "Javier Milei",
+    "caption": "A tres años de gobierno, los datos ubican al Presidente con mayor respaldo que los últimos tres mandatos a la misma altura.\n\n¿Creés que Milei llega con más apoyo a las elecciones de 2027?"
+   },
+   "caption": "A tres años de gobierno, los datos ubican al Presidente con mayor respaldo que los últimos tres mandatos a la misma altura.\n\n¿Creés que Milei llega con más apoyo a las elecciones de 2027?\n\n📰 Fuente: El Cronista, Diario la Ventana, Urgente24\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "94ceeffb05",
+    "titulo": "Milei, tres años de gestión: logros y deudas pendientes",
+    "fuente": "El Cronista",
+    "fuentes": [
+     "El Cronista",
+     "Diario la Ventana",
+     "Urgente24",
+     "Reporte Indigo",
+     "Diario Neuquino"
+    ],
+    "link": "https://www.cronista.com/economia-politica/a-tres-anos-de-gestion-milei-supera-a-cristina-macri-y-alberto-en-un-dato-clave-para-2027-como-se-planta-para-las-elecciones/",
+    "tema": "kirchnerismo"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 56
   }
  },
  "fotos_pedidas": {
