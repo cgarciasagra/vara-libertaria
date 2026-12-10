@@ -202,6 +202,33 @@ def _datos_hoy(lista=False):
     return l if lista else " ".join(l)
 
 
+def _nums(txt):
+    """Números de un texto, normalizados (sin años ni fechas): '1.920' → '1920', '2,2%' → '2.2'."""
+    out = set()
+    for m in re.findall(r"(?<![\d/])\d[\d.,]*(?![\d/])", txt or ""):
+        x = m.rstrip(".,")
+        if re.fullmatch(r"(19|20)\d\d", x):
+            continue
+        x = x.replace(".", "").replace(",", ".") if ("," in x or re.search(r"\.\d{3}\b", x)) else x
+        if x not in ("0", "1", "2", "3"):
+            out.add(x)
+    return out
+
+
+def datos_frescos(est, ultimos=3):
+    """Datos oficiales del día separados en (sin usar, ya usados en los últimos reels). 09/12: la inflación de octubre salía
+    en cada reel; ahora un dato que ya salió en uno de los últimos 3 reels no se ofrece de nuevo."""
+    lineas = _datos_hoy(lista=True)
+    usados = set()
+    for r in sorted((r for r in est.get("reels", {}).values() if r.get("estado") in ("pendiente", "aprobado", "publicado") and not r.get("prueba")),
+                    key=lambda r: r.get("programado") or "")[-ultimos:]:
+        usados |= _nums(" ".join(str(b.get("voz", "")) for b in (r.get("guion") or {}).get("beats", [])))
+    frescos, gastados = [], []
+    for l in lineas:
+        (gastados if _nums(l) & usados else frescos).append(l)
+    return frescos, gastados
+
+
 CEBO_FRASE = re.compile(r"\b(comenta|comenten|dale like|comparti|compartan|etiqueta|etiqueten|segui la pagina|seguinos|mandaselo|pasaselo|guardalo|suscribite)\b")
 
 
@@ -468,9 +495,12 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
         else:
             partes += ["", clips.para_el_guion(clips.disponibles())]
     partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + calendario()]
-    _dh = _datos_hoy(lista=True)
+    _dh, _dg = datos_frescos(est)
     if _dh:
-        partes += ["", "DATOS OFICIALES DEL DÍA (verificados; podés usarlos tal cual, con los números exactos):"] + ["- " + x for x in _dh]
+        partes += ["", "DATOS OFICIALES DEL DÍA (verificados; podés usarlos tal cual, con los números exactos). Usá un dato SOLO si tiene que ver "
+                   "con el tema del reel: si el tema no es de economía, no metas dólar, inflación ni riesgo país de relleno:"] + ["- " + x for x in _dh]
+    if _dg:
+        partes += ["NO REPITAS estos datos: ya salieron en los últimos reels y la gente se cansa: " + " · ".join(_dg)]
     if c["ia"].get("hechos_historicos"):
         frescos, gastados = hechos_frescos(est, c)
         partes += ["", "HECHOS HISTÓRICOS VERIFICADOS (último recurso: como mucho UNO por reel; primero los datos de hoy). Los únicos datos del pasado que podés usar, tal cual:"]
