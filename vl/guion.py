@@ -33,13 +33,11 @@ ANGULOS = {
              "y mostrá en un bloque 'cita' una frase TEXTUAL que esté en la noticia (copiada tal cual). Después respondela: "
              "si es de un opositor, rebatila con ironía y datos (o con su propia contradicción); si es de Milei o un aliado, "
              "remarcá por qué pega y a quién le duele. Elegí la frase más filosa de las noticias de hoy"),
-    "clip": ("AUDIO REAL: armá el reel alrededor de uno de los CLIPS DE AUDIO REALES DISPONIBLES. Gancho: '¿Escuchaste lo que dijo X?' "
-             "(o 'mirá lo que se dijo en <canal>' si no se sabe quién habla). Después el bloque 'clip' (suena la voz real) y "
-             "a continuación tu respuesta: si es un opositor, rebatilo con ironía y datos verificados; si es afín, remarcá por qué pega. "
-             "Si el clip tiene 2 o más partes: 'PAUSA Y REBATE' → gancho · clip parte 1 · bloque corto que lo frena (sello 'ALTO AHÍ' o 'PAUSA') "
-             "con un dato o chicana · clip parte 2 · otro freno · … · remate · pregunta. "
-             "El sistema corta el audio en sus pausas naturales: no se pierde nada de lo que se dijo. El audio ajeno nunca "
-             "puede durar más que tu respuesta: lo que manda es lo nuestro"),
+    "clip": ("AUDIO REAL: el reel gira alrededor de UN fragmento real de radio/podcast. Estructura fija: "
+             "1) gancho que diga QUIÉN lo dijo y DÓNDE, con el choque ('Majul lo dijo en El Observador: …') · "
+             "2) el bloque 'clip' (suena la voz real) · 3) la respuesta estilo Vara: ironía + UN dato verificado QUE TENGA QUE VER con lo que se dijo · "
+             "4) si el clip tiene 2 partes, la parte 2 y un remate más fuerte (UNA sola interrupción, con palabras distintas cada vez: nada de 'alto ahí' repetido) · "
+             "5) pregunta final de un lado o del otro. El audio ajeno nunca dura más que nuestra respuesta: lo que manda es lo nuestro"),
     "antes_ahora": ("ANTES Y AHORA: tomá una noticia de hoy donde la oposición o un medio K se queje de la economía (o donde se hable de "
                     "dólar, inflación o riesgo país) y contestala con la comparación diciembre 2023 vs hoy de DATOS OFICIALES DEL DÍA, "
                     "usando bloques 'comparacion' (izq = 'Dic 2023 · con los K', der = 'Hoy') o 'dato'. Los números van EXACTOS como "
@@ -624,7 +622,7 @@ def elegir_estilo(est, c, forzar=None):
             from . import clips
             lim = (ahora() - __import__("datetime").timedelta(hours=6)).isoformat()[:19]
             disp = clips.disponibles().values()
-            if any(float(v.get("nota") or 0) >= 8 and str(v.get("fecha", ""))[:19] >= lim for v in disp):
+            if any(float(v.get("nota") or 0) >= float(c["video"].get("clip_nota_urgente", 9)) and str(v.get("fecha", ""))[:19] >= lim for v in disp):
                 e["angulo"] = "clip"
             # LA RADIO PRIMERO (decisión del dueño, 09/12): si hay un fragmento bueno sin usar, el reel se arma con él
             elif c["video"].get("radio_primero", True) and any(float(v.get("nota") or 0) >= float(c["video"].get("clip_nota_rotacion", 7)) for v in disp):
