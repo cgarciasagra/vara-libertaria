@@ -1,0 +1,59 @@
+{
+"id": "rivadavia-20261210-163923",
+"fecha": "2026-12-10T16:39:23-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 10/12 a las 16:39",
+"resumen": "Jonatan Viale y su equipo debaten sobre los costos de vacacionar en Mar del Plata versus Brasil (Búzios), criticando los altos precios locales, las multas viales en la provincia de Buenos Aires y la falta de apoyo de los intendentes al turismo nacional.",
+"hablantes": [
+"Jonatan Viale (conductor)",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "Vacacionar en Brasil puede salir un poco más caro en el total, pero la relación precio-calidad y el trato al turista son superiores a la costa argentina.",
+"quien": "Jonatan Viale",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"1.442.000 pesos para dos personas 15 días en Mar del Plata",
+"3.200.000 total estimado Mar del Plata",
+"5.000.000 total en Búzios"
+]
+}
+],
+"momentos": [
+{
+"inicio": "03:24",
+"fin": "04:10",
+"quien": "Jonatan Viale",
+"cita": "Señores amigos de la provincia de Buenos Aires, intendentes, traten bien al turista local. Tienen entre la ruta 2 y la ruta 11, 76 cámaras fijas registradas... le quieren cagar las vacaciones a la gente, cágansela así",
+"tipo": "indignacion",
+"tema": "Multas y cámaras en rutas bonaerenses",
+"por_que_explota": "Indigna a cualquier automovilista que viaja a la costa y sufre una industria del fotomultas recaudadora por parte de los municipios bonaerenses.",
+"respuesta_posible": "Es el modelo recaudatorio de siempre: te matan a impuestos y multas para mantener privilegios de la casta política.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 204.0,
+"fin_s": 250.0,
+"clip": "clip-rivadavia-20261210-1639-0"
+},
+{
+"inicio": "07:20",
+"fin": "08:02",
+"quien": "Jonatan Viale",
+"cita": "El tipo agarra, se pone debajo de una sombrillita tomando mate y dice, argentinos los invito acá... tenemos 2.450 intendentes en esta bendita tierra, nos matan con las tazas y no vi a uno solo difundiendo una plaza local",
+"tipo": "chicana",
+"tema": "Intendentes brasileños vs. argentinos",
+"por_que_explota": "Deja en evidencia la inutilidad y falta de gestión de los intendentes argentinos que solo sirven para cobrar tasas abusivas.",
+"respuesta_posible": "Acá te cobran tasas municipales millonarias pero no te ponen ni un baño químico en la playa.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 440.0,
+"fin_s": 482.0,
+"clip": "clip-rivadavia-20261210-1639-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
