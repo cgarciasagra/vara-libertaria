@@ -4761,6 +4761,254 @@
    "prueba": false,
    "portada": true,
    "issue": 51
+  },
+  "20261210-122332-el-kirchnerismo-critica-los-ca": {
+   "id": "20261210-122332-el-kirchnerismo-critica-los-ca",
+   "estado": "muestra",
+   "creado": "2026-12-10T12:28:43-03:00",
+   "programado": "2026-12-10T12:26:56-03:00",
+   "hora": "12:21",
+   "noticia": {
+    "id": "8e174eb391",
+    "titulo": "Javier Milei encabezó un acto bajo la lluvia y celebró cambios en el Banco Central",
+    "fuente": "La Nación",
+    "fuentes": [
+     "La Nación",
+     "Página 12",
+     "Página|12",
+     "Mirá El Norte",
+     "el tucumano",
+     "Agenda Salta",
+     "El Liberal",
+     "» Cholila Online",
+     "Canal26",
+     "Diario Popular",
+     "Diario Qué!",
+     "iProfesional"
+    ],
+    "link": "https://www.lanacion.com.ar/politica/las-perlitas-del-acto-de-milei-en-el-banco-central-del-pogo-entre-los-funcionarios-al-look-mojado-nid09122026/",
+    "tema": "economia"
+   },
+   "guion": {
+    "formato": "antes_ahora",
+    "estructura": "",
+    "fuente_id": "N2",
+    "noticia": 2,
+    "tesis": "El kirchnerismo critica los cambios en el Banco Central mientras oculta que con su gestión el dólar y la brecha explotaron.",
+    "argumentos": [
+     "El dólar blue subió 1.314% con Alberto Fernández y solo 69% con Milei.",
+     "La brecha cambiaria bajó del 147% al 1,5%."
+    ],
+    "datos_usados": [
+     "Dólar blue con Alberto Fernández: $70 al asumir (10/12/2019) y $990 al irse (9/12/2023): subió 1.314% en 48 meses",
+     "Dólar blue con Milei: de $990 (9/12/2023) a $1.675 hoy: subió 69% en 36 meses",
+     "Brecha entre el dólar blue y el oficial: 147% el 9/12/2023 y 1,5% hoy"
+    ],
+    "personas": [
+     "axel-kicillof"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "La destruyeron con los datos. ¿Por qué Kicillof no habla del dólar?",
+      "pantalla": "El dólar: antes vs. hoy",
+      "acentos": [
+       "antes",
+       "hoy"
+      ],
+      "etiqueta": "DATOS DUROS",
+      "actuacion": "canchero, sobrador, arranca directo al hueso",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-am750-20261209-1848",
+      "frase": "estos pelotudos creen que con esto a la señora que no llega a fin de mes, al tipo que está viendo a ver cómo compra un maple de huevos",
+      "pantalla": "CRÍTICA K EN RADIO",
+      "texto_parte": "bajar un cartel que había puesto el Kirchnerismo y estos pelotudos creen que con esto a la señora que no llega a fin de mes,",
+      "_nombrados": [],
+      "voz": "«CRÍTICA K EN RADIO»"
+     },
+     {
+      "visual": "comparacion",
+      "voz": "Comparen los números reales: el dólar blue durante los cuatro años del gobierno de Alberto Fernández subió un 1.314 por ciento sin parar.",
+      "comparacion": {
+       "izq": {
+        "titulo": "ALBERTO FERNÁNDEZ",
+        "valor": "1.314%"
+       },
+       "der": {
+        "titulo": "MILEI",
+        "valor": "69%"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "baja la voz, marca cada cifra con desprecio por el relato",
+      "imagen": {
+       "escena": "argentine pesos bills close up"
+      }
+     },
+     {
+      "visual": "comparacion",
+      "voz": "En cambio, con Milei en 36 meses de gestión subió apenas un 69 por ciento, demostrando otra realidad en la economía diaria.",
+      "comparacion": {
+       "izq": {
+        "titulo": "ALBERTO (48 MESES)",
+        "valor": "1.314%"
+       },
+       "der": {
+        "titulo": "MILEI (36 MESES)",
+        "valor": "69%"
+       },
+       "ganador": "der"
+      },
+      "actuacion": "puntero, datos precisos en mano",
+      "imagen": {
+       "escena": "graph going down finance screen"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Y la brecha cambiaria que ahogaba por completo a todo el país se desplomó de manera histórica hasta quedar en un piso mínimo.",
+      "dato": {
+       "valor": "1,5%",
+       "label": "Brecha cambiaria actual",
+       "fuente": "BCRA"
+      },
+      "actuacion": "remata firme, mirando fijo a cámara",
+      "imagen": {
+       "escena": "central bank buapistado buenos aires"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "La maquinita se paró para siempre y terminaron con el festival de emisión.",
+      "pantalla": "Chau emisión",
+      "sello": "FIN",
+      "actuacion": "cortante, seco, sin dar vueltas",
+      "imagen": {
+       "escena": "argentina flag wind economy"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Cuándo van a admitir de una vez por todas que rompieron todo antes de irse?",
+      "pantalla": "¿Y el dólar?",
+      "actuacion": "retador, dejando picando la respuesta para los que defienden el modelo anterior",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     }
+    ],
+    "caption": "Los datos del dólar antes y después de la gestión kirchnerista. Los números no mienten y la brecha cambiaria se desplomó.",
+    "hashtags": [
+     "#VaraLibertaria",
+     "#Dolar",
+     "#Argentina",
+     "#Datos"
+    ],
+    "titulo_youtube": "Kicillof oculta los datos del dólar y la realidad",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "antes_ahora",
+    "tono": "antes_ahora",
+    "motor": "v2",
+    "idea": {
+     "formato": "antes_ahora",
+     "estructura": "comparacion",
+     "fuente": "N2",
+     "clip": "",
+     "gancho_voz": "¿Por qué Kicillof y los K ocultan cómo bajó el dólar?",
+     "gancho_pantalla": "El dólar con los K",
+     "conflicto": "Mientras el kirchnerismo ataca los festejos oficialistas en el Banco Central, los datos del dólar muestran una estabilidad inédita frente al festival de emisión anterior.",
+     "giro": "Pasamos de un cepo asfixiante con brecha del 147% a un mercado normalizado.",
+     "remate": "La maquinita se paró para siempre.",
+     "por_que_comentan_los_rivales": "Van a argumentar que el dólar oficial subió nominalmente sin reconocer la desaparición de la brecha cambiaria.",
+     "por_que_comparten_los_propios": "Para cerrar el debate sobre la estabilidad cambiaria con datos duros del INDEC y del mercado.",
+     "datos": [
+      "Dólar blue con Alberto Fernández: $70 al asumir (10/12/2019) y $990 al irse (9/12/2023): subió 1.314% en 48 meses",
+      "Dólar blue con Milei: de $990 (9/12/2023) a $1.675 hoy: subió 69% en 36 meses",
+      "Brecha entre el dólar blue y el oficial: 147% el 9/12/2023 y 1,5% hoy"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 13,
+       "motivo": "Frena el dedo por nombrar a Duggan, pero el respaldo (inflación 2,2% y riesgo país 911) es sólido pero repetido en otras formas. Le falta un giro más punzante."
+      },
+      {
+       "i": 1,
+       "total": 12,
+       "motivo": "El dato de la inflación de 2023 (211,4%) es letal, pero el gancho es flojo y la estructura no termina de explotar el contraste inmediato."
+      },
+      {
+       "i": 2,
+       "total": 18,
+       "motivo": "Excelente. Contraste brutal y directo entre el dólar con Alberto y con Milei. Datos duros inapelables (1.314% vs 69% y brecha del 147% al 1,5%). Respaldado 100% y genera alto nivel de compartidos y comentarios."
+      },
+      {
+       "i": 3,
+       "total": 10,
+       "motivo": "Basado en insultos de radio, bajo respaldo analítico duro. Se queda en la pelea mediática barata."
+      },
+      {
+       "i": 4,
+       "total": 9,
+       "motivo": "El respaldo es flojo porque se basa en una métrica genérica de encuestas sin especificar la consultora ni la ficha técnica completa en los datos."
+      },
+      {
+       "i": 5,
+       "total": 14,
+       "motivo": "Muy bueno para generar indignación y comentarios de rivales, pero la idea 2 tiene un dominio absoluto por los datos macroeconómicos del dólar."
+      }
+     ],
+     "elegida": 2,
+     "gancho_voz_mejorado": "La destruyeron con los datos. ¿Por qué Kicillof no habla del dólar?",
+     "gancho_pantalla_mejorado": "El dólar: antes vs. hoy",
+     "notas_para_el_guionista": "Ir directo al grano sin preámbulos. Mostrar en placa los números del dólar blue con Alberto (subió 1.314%) y con Milei (subió 69%) y rematar con la brecha cayendo del 147% al 1,5%. Cero opinión, solo datos pesados."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 40.55,
+   "potencial": 0.8014,
+   "caption": "Los datos del dólar antes y después de la gestión kirchnerista. Los números no mienten y la brecha cambiaria se desplomó.\n\n📰 Fuente: La Nación, Página 12, Página|12\n🎧 Audio: la tarde de la AM 750, AM 750 · 09/12/2026\n\n#Dolar #Argentina #Milei #politicaargentina #VaraLibertaria",
+   "titulo_youtube": "Kicillof oculta los datos del dólar y la realidad",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "antes_ahora"
+    ],
+    [
+     "hora",
+     "12:21"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 53
   }
  },
  "brazos": {
@@ -4785,7 +5033,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 5
+    "usos": 6
    }
   },
   "tono": {
@@ -5028,6 +5276,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "12:21": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -5039,7 +5292,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 6
+    "usos": 7
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -5175,7 +5428,7 @@
    "antes_ahora": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "ranking": {
     "ok": 0.0,
@@ -5192,7 +5445,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    }
   }
  },
@@ -7310,6 +7563,67 @@
    ],
    "fondo": "foto",
    "issue": 49
+  },
+  "placa-20261210-122150-milei-tres-anos-de-gesti": {
+   "id": "placa-20261210-122150-milei-tres-anos-de-gesti",
+   "estado": "muestra",
+   "creado": "2026-12-10T12:21:53-03:00",
+   "programado": "2026-12-10T12:20:41-03:00",
+   "hora": "12:20",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei, tres años de gestión: logros y deudas pendientes",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Milei, tres años de gestión: logros y deudas pendientes 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei, tres años de gestión: logros y deudas pendientes 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: El Cronista, Diario la Ventana, Neuquen Post\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "94ceeffb05",
+    "titulo": "Milei, tres años de gestión: logros y deudas pendientes",
+    "fuente": "El Cronista",
+    "fuentes": [
+     "El Cronista",
+     "Diario la Ventana",
+     "Neuquen Post",
+     "Urgente24",
+     "Reporte Indigo",
+     "MinutoUno",
+     "HolaSalta Noticias",
+     "Diario Neuquino"
+    ],
+    "link": "https://www.cronista.com/economia-politica/a-tres-anos-de-gestion-milei-supera-a-cristina-macri-y-alberto-en-un-dato-clave-para-2027-como-se-planta-para-las-elecciones/",
+    "tema": "kirchnerismo"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 52
   }
  },
  "fotos_pedidas": {
