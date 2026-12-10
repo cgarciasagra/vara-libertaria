@@ -2870,7 +2870,7 @@
   },
   "20261209-213506-milei-saludo-a-la-militancia-y": {
    "id": "20261209-213506-milei-saludo-a-la-militancia-y",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-09T21:39:07-03:00",
    "programado": "2026-12-09T21:38:57-03:00",
    "hora": "21:33",
@@ -3025,7 +3025,8 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 33
+   "issue": 33,
+   "motivo_descarte": "repite datos de otros reels (inflación de octubre) y no se entiende quién habla"
   },
   "20261209-220439-milei-encabezo-el-acto-de-refo": {
    "id": "20261209-220439-milei-encabezo-el-acto-de-refo",
@@ -3800,7 +3801,7 @@
    },
    "medio": {
     "ok": 0.2085,
-    "mal": 0.1915,
+    "mal": 0.6915,
     "usos": 2
    }
   },
@@ -3817,7 +3818,7 @@
    },
    "dato_frio": {
     "ok": 0.0,
-    "mal": 0.5,
+    "mal": 1.0,
     "usos": 6
    },
    "relato_suspenso": {
@@ -3849,7 +3850,7 @@
    },
    "te_acordas": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 8
    },
    "spoiler": {
@@ -3876,7 +3877,7 @@
    },
    "dedicatoria": {
     "ok": 0.1523,
-    "mal": 0.2477,
+    "mal": 0.7477,
     "usos": 4
    }
   },
@@ -3930,7 +3931,7 @@
    },
    "economia": {
     "ok": 0.6476999999999999,
-    "mal": 0.5523,
+    "mal": 1.0523,
     "usos": 7
    }
   },
@@ -4123,7 +4124,7 @@
    },
    "clip": {
     "ok": 2.1523,
-    "mal": 0.2477,
+    "mal": 0.7477,
     "usos": 8,
     "sembrado": true
    }
@@ -4131,7 +4132,7 @@
   "imagenes": {
    "con": {
     "ok": 0.8,
-    "mal": 1.3,
+    "mal": 1.8,
     "usos": 16
    },
    "sin": {
@@ -6250,12 +6251,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 3,
+  "publicaciones": 10,
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 1,
-  "ocultos_por_la_api": 1,
-  "t": "2026-12-09T21:39:49-03:00"
+  "ocultos_por_la_api": 12,
+  "t": "2026-12-09T23:21:31-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-09",
