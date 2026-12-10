@@ -850,6 +850,9 @@ def escribir(c, est, forzar_formato=None):
         if de_cita:
             opciones = de_cita
             mats["momentos"].sort(key=lambda m: not (m.get("video") and m.get("tramos")))   # los clips con video, primero
+            for m in mats["momentos"]:              # en reels de cita, solo valen clips que se VEN
+                if m.get("clip") and not m.get("video"):
+                    m["audio"], m["_clip_audio"], m["clip"] = False, m["clip"], None   # queda como cita para rebatir
     formato = forzar_formato or os.environ.get("VL_FORMATO") or vl_aprender.elegir(est, "formato", opciones, 0.15)
     mats["_evitar"] = {"formatos": usados, "comparacion": numerico_antes,
                        "ganchos": [r.get("gancho", "") for r in ult]}
@@ -871,6 +874,17 @@ def escribir(c, est, forzar_formato=None):
         log("Jefe de contenido no disponible (%s): elijo la primera idea" % str(e)[:100])
     k = jefe.get("elegida", 0)
     idea = ideas[k] if isinstance(k, int) and 0 <= k < len(ideas) else ideas[0]
+    if hay_video:                                    # hay cita que se puede VER: no elegir una de solo audio
+        _vid = {m.get("clip") for m in mats["momentos"] if m.get("clip") and m.get("video") and m.get("tramos")}
+        _es_clip = {m.get("clip") or m.get("_clip_audio") for m in mats["momentos"] if m.get("clip") or m.get("_clip_audio")}
+        def _ok(i):
+            cl = str(i.get("clip") or "").strip()
+            return cl in _vid or cl not in _es_clip
+        if not _ok(idea):
+            alt = [i for i in ideas if str(i.get("clip") or "").strip() in _vid]
+            if alt:
+                log("🎥 La idea elegida era de solo audio: paso a una con VIDEO de la persona")
+                idea = alt[0]
     log("💡 Idea elegida (%s): %s" % (idea.get("formato"), idea.get("gancho_voz", "")[:120]))
     m_idea = next((m for m in mats["momentos"] if m.get("clip") and m.get("clip") == str(idea.get("clip") or "").strip()), None)
     if m_idea and m_idea.get("tramos"):
