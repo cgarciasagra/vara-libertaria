@@ -1,8 +1,8 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 10/12/2026 11:42_
+_Actualizado: 10/12/2026 14:15_
 
-**Reels publicados:** 7 · **Reels por día ahora:** 3
+**Reels publicados:** 8 · **Reels por día ahora:** 3
 
 ## Temas de noticia
 
@@ -48,14 +48,14 @@ _Actualizado: 10/12/2026 11:42_
 |---|---|---|
 | largo | 7 | 71% |
 | extendido | 8 | 71% |
-| corto | 5 | 39% |
-| medio | 3 | 36% |
+| corto | 6 | 39% |
+| medio | 6 | 36% |
 
 ## Horarios
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| 13:00 | 1 | 52% |
+| 13:00 | 2 | 52% |
 | 16:00 | 1 | 50% |
 | 14:34 | 1 | 50% |
 | 15:09 | 1 | 50% |
@@ -73,6 +73,9 @@ _Actualizado: 10/12/2026 11:42_
 | 22:42 | 1 | 50% |
 | 08:30 | 1 | 50% |
 | 11:22 | 1 | 50% |
+| 11:49 | 1 | 50% |
+| 12:21 | 1 | 50% |
+| 12:52 | 1 | 50% |
 | 23:27 | 1 | 48% |
 | 18:30 | 2 | 41% |
 | 21:30 | 2 | 39% |
@@ -82,7 +85,7 @@ _Actualizado: 10/12/2026 11:42_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | es-AR-ElenaNeural | 1 | 50% |
-| gemini:Fenrir | 4 | 50% |
+| gemini:Fenrir | 8 | 50% |
 | gemini:Charon | 6 | 50% |
 | gemini:Orus | 0 | 50% |
 | gemini:Zephyr | 1 | 50% |
