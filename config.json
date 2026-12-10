@@ -378,6 +378,10 @@
   "clips": {
     "activo": true,
     "horas": 48,
+    "youtube_auto": true,
+    "video": true,
+    "video_bloqueadas": ["C5N", "Argenzuela (Jorge Rial, C5N)"],
+    "_video": "La cita se ve y se escucha (video del mismo tramo). Un medio que reclama derechos va a video_bloqueadas: de ese medio solo se usa el audio.",
     "fuentes": [
       {
         "nombre": "Casa Rosada",
