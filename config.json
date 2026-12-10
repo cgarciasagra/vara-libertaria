@@ -280,7 +280,14 @@
       "extendido": 2
     },
     "_ventaja": "arranca dándole ventaja a los videos de más de 1 minuto (Facebook les puede poner anuncios en el medio). Si después rinden peor, el aprendizaje igual los baja.",
-    "_duraciones": "segundos aproximados de cada tipo. 'largo' (más de 1 minuto) es el que suma para la monetización de TikTok y de YouTube."
+    "_duraciones": "segundos aproximados de cada tipo. 'largo' (más de 1 minuto) es el que suma para la monetización de TikTok y de YouTube.",
+    "radio_primero": false,
+    "clip_nota_urgente": 9,
+    "formato_por_horario": {
+      "08:30": "antes_ahora",
+      "13:00": "clip"
+    },
+    "_formato_por_horario": "09/12: mañana = golpe de datos (herencia contra hoy, el formato que más rindió), mediodía = fragmento de radio comentado; el resto de los horarios los elige el aprendizaje. Para sacarlo: borrar 'formato_por_horario'."
   },
   "largo": {
     "activo": true,
