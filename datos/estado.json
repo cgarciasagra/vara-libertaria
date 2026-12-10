@@ -6455,6 +6455,11 @@
    "fecha": "2026-12-10T17:44:10-03:00",
    "tipo": "v2_sin_guion",
    "detalle": "el verificador rechazó 3 guiones: el gancho muestra a victoria-villarruel pero no lo nombra: decí su apellido en el gancho hablado o en pantalla | un solo tramo del medio corta la idea: empezá en el tramo donde arranca la idea y seguí hasta el final | tiene 163 palabras habladas: tienen que ser entr"
+  },
+  {
+   "fecha": "2026-12-10T17:51:03-03:00",
+   "tipo": "v2_sin_guion",
+   "detalle": "el verificador rechazó 3 guiones: el gancho muestra a victoria-villarruel pero no lo nombra: decí su apellido en el gancho hablado o en pantalla | dos bloques clip seguidos: entre tramo y tramo va un bloque tuyo que agregue algo nuevo | la cita suena 25 s y tenés solo 119 palabras habladas: hacen fa"
   }
  ],
  "usadas": [
@@ -9134,6 +9139,69 @@
    ],
    "fondo": "foto",
    "issue": 64
+  },
+  "placa-20261210-174950-se-dictamino-el-presupue": {
+   "id": "placa-20261210-174950-se-dictamino-el-presupue",
+   "estado": "muestra",
+   "creado": "2026-12-10T17:49:59-03:00",
+   "programado": "2026-12-10T17:49:38-03:00",
+   "hora": "17:49",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades",
+    "titulo": "",
+    "pregunta": "¿Mérito del gobierno o casualidad?",
+    "caption": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Perfil, TN\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "d846ba67d1",
+    "titulo": "Se dictaminó el Presupuesto 2027 en el Senado y se aproxima un acuerdo con las universidades",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Perfil",
+     "TN",
+     "La Noticia Web",
+     "Diario Río Negro",
+     "Nexofin",
+     "Canal 12 Web",
+     "AIM Digital",
+     "BHInfo",
+     "Infonews"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 65
   }
  },
  "fotos_pedidas": {
