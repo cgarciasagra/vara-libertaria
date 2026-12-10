@@ -87,6 +87,14 @@ canvas#cv{position:absolute;inset:0;width:1080px;height:1920px}
 .cierre{position:absolute;left:60px;right:60px;top:330px;height:600px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .cierre .q{max-width:940px;font-family:Anton;text-transform:uppercase;font-size:110px;line-height:1;background:var(--ac);color:var(--ink);padding:26px 34px 20px;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.5);transform:rotate(-1.5deg)}
 .lay{position:absolute;inset:0;opacity:0}
+/* miniatura (portada): cara a pantalla completa + 2 a 5 palabras gigantes dentro de la zona que muestra la grilla 4:5 */
+#portadaCapa{position:absolute;left:0;right:0;top:285px;height:1350px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 54px 90px}
+#portadaCapa .ptxt{width:100%;font-family:Anton;text-transform:uppercase;line-height:.92;text-align:center;color:#fff;letter-spacing:1px;
+  -webkit-text-stroke:7px #000;paint-order:stroke fill;text-shadow:0 12px 46px rgba(0,0,0,.85)}
+#portadaCapa .ptxt .ac{color:var(--ac)}
+#portadaCapa .pchip{position:absolute;top:40px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;white-space:nowrap;
+  font-family:Anton;font-size:40px;letter-spacing:1.5px;background:#E0161E;color:#fff;padding:8px 24px 6px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+#portadaCapa .pchip i{width:16px;height:16px;border-radius:50%;background:#fff}
 </style></head>
 <body><div id="R">
 <canvas id="cv" width="1080" height="1920"></canvas>
@@ -494,11 +502,40 @@ async function render(t) {
   return true;
 }
 window.render = render;
+window.portada = async function () {
+  const P = S.portada; if (!P || !P.texto) return false;
+  beats.forEach(x => { x.lay.style.opacity = 0; });
+  $('subs').style.opacity = 0; $('fin').style.opacity = 0; $('cred').textContent = ''; $('prog').style.width = '0'; $('flash').style.opacity = 0;
+  cx = cxMain; cx.clearRect(0, 0, W, H);
+  const m = P.imagen;
+  if (m && m.el && !m.err) {
+    if (m.tipo === 'video') await buscarExacto(m, 0);
+    if (m.tipo === 'recorte') {
+      fondoMarca();
+      const alto = 1500, ancho = alto * m.w / m.h;
+      cx.save(); cx.shadowColor = 'rgba(0,0,0,.6)'; cx.shadowBlur = 50; cx.drawImage(m.el, W / 2 - ancho / 2, H - alto - 120, ancho, alto); cx.restore();
+    } else {
+      pintar(m, 0, [0, 0, W, H], 1.12, m.foco || [.5, .36], 'saturate(1.25) contrast(1.12)');
+    }
+  } else fondoVivo(0, P.texto);
+  const g = cx.createLinearGradient(0, H * .42, 0, H * .9);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.88)');
+  cx.fillStyle = g; cx.fillRect(0, 0, W, H);
+  let d = $('portadaCapa');
+  if (!d) { d = h('div', ''); d.id = 'portadaCapa'; $('R').insertBefore(d, $('marca')); }
+  const ac = String(P.acento || '').replace(/[¿?¡!.,;:"]/g, '').toLowerCase();
+  const txt = String(P.texto).split(/\s+/).filter(Boolean).map(w => '<span class="' + (w.replace(/[¿?¡!.,;:"]/g, '').toLowerCase() === ac ? 'ac' : '') + '">' + esc(w) + '</span>').join(' ');
+  d.innerHTML = (P.etiqueta ? '<div class="pchip"><i></i>' + esc(P.etiqueta) + '</div>' : '') + '<div class="ptxt">' + txt + '</div>';
+  const t = d.querySelector('.ptxt'); ajustar(t, 980, 620, 250, 96);
+  await new Promise(r => requestAnimationFrame(() => r()));
+  return true;
+};
 (async () => {
   await document.fonts.ready;
   const todos = [];
   S.beats.forEach(b => { (b.media || []).forEach(m => { todos.push(cargar(m)); if (m.fondo) todos.push(cargar(m.fondo)); });
     if (b.clip && b.clip.cara) todos.push(cargar(b.clip.cara)); });
+  if (S.portada && S.portada.imagen) todos.push(cargar(S.portada.imagen));
   await Promise.all(todos);
   beats.forEach(o => { o.lay.style.opacity = 1; if (o.fit) o.fit(); o.lay.style.opacity = 0; });
   await render(0);
