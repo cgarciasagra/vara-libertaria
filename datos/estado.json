@@ -3565,6 +3565,218 @@
    "prueba": false,
    "portada": false,
    "issue": 39
+  },
+  "20261209-224344-cristina-kirchner-exhibio-su-t": {
+   "id": "20261209-224344-cristina-kirchner-exhibio-su-t",
+   "estado": "muestra",
+   "creado": "2026-12-09T22:47:39-03:00",
+   "programado": "2026-12-09T22:47:42-03:00",
+   "hora": "22:42",
+   "noticia": {
+    "id": "15ff164057",
+    "titulo": "Cristina Kirchner exhibió su tobillera electrónica desde el balcón ante una multitud de militantes",
+    "fuente": "La Nación",
+    "fuentes": [
+     "La Nación",
+     "Clarin.com",
+     "Clarín",
+     "Perfil",
+     "El Cronista",
+     "La Voz del Interior",
+     "Radio Rafaela",
+     "Primera Edición",
+     "infopico.com",
+     "Diario Huarpe",
+     "El Argentino Diario",
+     "Radio Popular San Luis",
+     "Identidad Correntina",
+     "Labuenainfo",
+     "Misiones Cuatro",
+     "El Litoral",
+     "Radio Sudamericana",
+     "La Plata 1",
+     "Nexofin",
+     "Data eNe",
+     "OPI Santa Cruz",
+     "Radio Mitre",
+     "Diario 13 San Juan",
+     "LA17",
+     "La Nueva Provincia",
+     "Diario El Debate Pregón",
+     "Radio Profesional 89.9",
+     "InfoTec 4.0",
+     "Contexto Tucumán",
+     "Aries On Line",
+     "Impacto Castex",
+     "Tendencia de Noticias"
+    ],
+    "link": "https://www.lanacion.com.ar/politica/cristina-kirchner-salio-al-balcon-de-san-jose-1111-para-saludar-a-la-militancia-y-mostro-la-nid08122026/",
+    "tema": "kirchnerismo"
+   },
+   "guion": {
+    "elegida": 0,
+    "gancho_pantalla": "CRISTINA SACÓ LA TOBILLERA Y EN RIVADAVIA LA DESTROZARON",
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Cristina sacó a pasear la tobillera y en Rivadavia la destrozaron. ¿Es heroína o condenada?",
+      "imagen": "cristina-kirchner-sonriente-en-traje-caro-foto",
+      "tono": "byn",
+      "extras": [
+       "toma-cristina-kirchner-u0b3796d4",
+       "auto-cristina-kirchner-2"
+      ]
+     },
+     {
+      "visual": "titular",
+      "voz": "Tras tres rechazos de la Justicia, salió al balcón a exhibir el dispositivo electrónico.",
+      "titular": "Cristina Kirchner exhibió su tobillera electrónica desde el balcón ante una multitud de militantes",
+      "imagen": "auto-tribunales-comodoro-py-juicio-hotesur",
+      "extras": [
+       "cristina-kirchner-primer-plano-seria-foto"
+      ],
+      "lee_titular": true
+     },
+     {
+      "visual": "ironia",
+      "voz": "Escuchá lo que decían al aire en Radio Rivadavia sobre este show patético:",
+      "pantalla": "EL SHOW DE LA VICTIMIZACIÓN",
+      "sello": "ESCUCHÁ"
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261209-1654",
+      "parte": 1,
+      "voz": "",
+      "texto_parte": "Primera vez desde que Cristina está presa que muestra la famosa tobillera electrónica que tiene en su tobillo izquierdo. ¿Sabés por qué hace eso? No, ¿por qué? ¿Qué pensás? Hipótesis. Yo pienso que se está victimizando.",
+      "_nombrados": [
+       [
+        23.52,
+        "cristina-kirchner"
+       ]
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Pura especulación política para armar épica trucha donde solo hay condenas firmes.",
+      "pantalla": "ÉPICA TRUCHA",
+      "sello": "PAUSA",
+      "imagen": "cristina-kirchner-cara-decepcion-foto",
+      "tono": "byn",
+      "extras": [
+       "toma-cristina-kirchner-uaa3e6a52"
+      ]
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261209-1654",
+      "parte": 2,
+      "voz": "",
+      "texto_parte": "Claro, ella le está pidiendo a la justicia que le saque la tobillera. Ajá. Entonces me imagino que al mostrarla públicamente está tratando de que los militantes de ella digan \"ay, qué barbaridad, mira pobre mujer, tiene una tobillera en el coso\". Me parece que va por ahí, no tengo información al respecto. Yo pienso que es como una gesta política, como una épica de la victimización.",
+      "_nombrados": []
+     },
+     {
+      "visual": "ironia",
+      "voz": "Cristina, te lo digo sin vueltas: tapar la realidad con un balcón no borra Comodoro Py.",
+      "pantalla": "LAS CONDENAS SE CUMPLEN",
+      "sello": "SIN VUELTAS",
+      "imagen": "cristina-kirchner-enojada-congreso-foto",
+      "tono": "byn",
+      "extras": [
+       "cristina-kirchner-en-el-balcon-con-la-v-foto"
+      ]
+     },
+     {
+      "visual": "ironia",
+      "voz": "Esto es para el que todavía compra que la corrupción es persecución.",
+      "pantalla": "NO ES PERSECUCIÓN, ES CORRUPCIÓN",
+      "sello": "DEDICATORIA",
+      "imagen": "cristina-kirchner-seria-mano-en-el-corazon-foto",
+      "extras": [
+       "auto-envelope-cash-bribe-hand-2"
+      ]
+     },
+     {
+      "visual": "pregunta",
+      "voz": "¿Mostrar la tobillera fue un papelón político o una tomada de pelo a la Justicia?",
+      "pantalla": "¿Papelón o tomada de pelo?"
+     }
+    ],
+    "caption": "Cristina Kirchner sacó a pasear la tobillera electrónica desde el balcón y en Radio Rivadavia la destrozaron por completo. ¿Qué pensás de este show?",
+    "hashtags": [
+     "#CristinaKirchner",
+     "#TobilleraElectronica",
+     "#RadioRivadavia",
+     "#Justicia",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "JONATAN VIALE DESTROZÓ A CRISTINA KIRCHNER Y SU TOBILLERA EN VIVO",
+    "es_humor": false,
+    "foto_que_falta": "Cristina Kirchner mostrando la tobillera electrónica en el balcón",
+    "_nota_calidad": 6.0
+   },
+   "estilo": {
+    "tono": "relato_suspenso",
+    "gancho": "te_acordas",
+    "cierre": "dedicatoria",
+    "duracion": "largo",
+    "angulo": "clip",
+    "imagenes": "con"
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "violeta",
+   "duracion": 69.04,
+   "potencial": 0.8,
+   "caption": "Cristina Kirchner sacó a pasear la tobillera electrónica desde el balcón y en Radio Rivadavia la destrozaron por completo. ¿Qué pensás de este show?\n\n📰 Fuente: La Nación, Clarin.com, Clarín\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 09/12/2026\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 09/12/2026\n\n#CristinaKirchner #TobilleraElectronica #RadioRivadavia #Milei #VaraLibertaria",
+   "titulo_youtube": "JONATAN VIALE DESTROZÓ A CRISTINA KIRCHNER Y SU TOBILLERA EN VIVO",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tono",
+     "relato_suspenso"
+    ],
+    [
+     "gancho_tipo",
+     "te_acordas"
+    ],
+    [
+     "cierre",
+     "dedicatoria"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "hora",
+     "22:42"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ],
+    [
+     "angulo",
+     "clip"
+    ],
+    [
+     "imagenes",
+     "con"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 41
   }
  },
  "brazos": {
@@ -3572,7 +3784,7 @@
    "largo": {
     "ok": 3.2019,
     "mal": 0.6980999999999999,
-    "usos": 5,
+    "usos": 6,
     "sembrado": true
    },
    "extendido": {
@@ -3611,7 +3823,7 @@
    "relato_suspenso": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 4
+    "usos": 5
    },
    "cargada_futbolera": {
     "ok": 0.3608,
@@ -3638,7 +3850,7 @@
    "te_acordas": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 7
+    "usos": 8
    },
    "spoiler": {
     "ok": 0.0,
@@ -3665,7 +3877,7 @@
    "dedicatoria": {
     "ok": 0.1523,
     "mal": 0.2477,
-    "usos": 3
+    "usos": 4
    }
   },
   "tema_visual": {
@@ -3692,7 +3904,7 @@
    "violeta": {
     "ok": 0.1009,
     "mal": 0.0991,
-    "usos": 2
+    "usos": 3
    },
    "alerta": {
     "ok": 0.0,
@@ -3704,7 +3916,7 @@
    "kirchnerismo": {
     "ok": 0.1523,
     "mal": 0.7477,
-    "usos": 5
+    "usos": 6
    },
    "politica": {
     "ok": 0.0,
@@ -3812,6 +4024,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "22:42": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -3823,7 +4040,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "gemini:Puck": {
     "ok": 0.8,
@@ -3907,7 +4124,7 @@
    "clip": {
     "ok": 2.1523,
     "mal": 0.2477,
-    "usos": 7,
+    "usos": 8,
     "sembrado": true
    }
   },
@@ -3915,7 +4132,7 @@
    "con": {
     "ok": 0.8,
     "mal": 1.3,
-    "usos": 15
+    "usos": 16
    },
    "sin": {
     "ok": 0.0,
@@ -5650,6 +5867,78 @@
    ],
    "fondo": "foto",
    "issue": 38
+  },
+  "placa-20261209-224237-milei-quito-el-cartel-de": {
+   "id": "placa-20261209-224237-milei-quito-el-cartel-de",
+   "estado": "muestra",
+   "creado": "2026-12-09T22:42:39-03:00",
+   "programado": "2026-12-09T22:42:29-03:00",
+   "hora": "22:42",
+   "tipo": "titular",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "contexto": "Milei cambió la Carta Orgánica del Banco Central y retiró la placa kirchnerista",
+    "titulo": "*Afuera* el cartel de la máquina de emisión K",
+    "opcion_a": "Cuidar el peso",
+    "opcion_b": "Financiar a la política",
+    "valor": "211,4%",
+    "etiqueta": "Inflación anual en 2023",
+    "izq": {
+     "titulo": "Inflación K 2023",
+     "valor": "211,4%"
+    },
+    "der": {
+     "titulo": "Inflación Oct 2026",
+     "valor": "2,2%"
+    },
+    "titular": "Milei modificó la Carta Orgánica del Banco Central para prohibir el financiamiento al Estado",
+    "frase": "Le pusimos un *cepo definitivo* a la máquina de imprimir billetes",
+    "pregunta": "¿Creés que el Banco Central debe ocuparse solo de cuidar el valor del peso?",
+    "buscar_imagen": "Javier Milei Banco Central",
+    "caption": "El Presidente encabezó la reforma de la Carta Orgánica del Banco Central y retiró la placa puesta durante el kirchnerismo. 🇦🇷🏛️\n\n¿Creés que el Banco Central debe ocuparse solo de cuidar el valor del peso?"
+   },
+   "caption": "El Presidente encabezó la reforma de la Carta Orgánica del Banco Central y retiró la placa puesta durante el kirchnerismo. 🇦🇷🏛️\n\n¿Creés que el Banco Central debe ocuparse solo de cuidar el valor del peso?\n\n📰 Fuente: Infobae, Clarin.com, MDZ Online\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a3ac808115",
+    "titulo": "Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción\"",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "MDZ Online",
+     "Análisis Digital",
+     "iProfesional"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 40
   }
  },
  "fotos_pedidas": {
@@ -5712,6 +6001,11 @@
    "texto": "Mercedes Marcó del Pont en el Banco Central",
    "n": 1,
    "ultima": "2026-12-09T22:18:05-03:00"
+  },
+  "cristina kirchner mostrando la tobillera electronica en el balcon": {
+   "texto": "Cristina Kirchner mostrando la tobillera electrónica en el balcón",
+   "n": 1,
+   "ultima": "2026-12-09T22:43:44-03:00"
   }
  },
  "clips_vistos": [
