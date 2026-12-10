@@ -107,6 +107,11 @@ RETENCIÓN (técnicas actuales de los reels que más se ven; esto es lo que sepa
 19. FINAL EN LAZO: la última frase engancha con la primera y deja una pregunta de un lado o del otro, fácil de contestar.
 20. REBATÍ CON LA REALIDAD DE HOY: para responder usá datos actuales (DATOS OFICIALES DEL DÍA, números de las noticias de hoy,
    lo que dijo el otro lado al aire). Los HECHOS HISTÓRICOS son último recurso: como mucho uno por reel, y nunca el mismo de los reels anteriores.
+21. CONTEXTO PRIMERO: quien ve el reel no sabe nada. El gancho dice QUÉ PASÓ y con quién CONOCIDO (Milei, Cristina, Bullrich, el
+   gobierno…). A alguien poco conocido (un conductor, un funcionario de segunda línea) nunca lo nombres solo: decí quién es
+   ('un conductor de AM 750', 'el vocero de la UCA').
+22. FOTOS: cada bloque (menos 'clip') lleva 'imagen' o 'buscar_imagen' de la persona o el lugar del que habla ESE bloque. En el
+   gancho, la foto del protagonista conocido. Nunca una foto de otra cosa.
 """
 
 FORMATO = """Devolvé SOLO un JSON con esta forma:
@@ -140,6 +145,8 @@ IMÁGENES DE APOYO (cada bloque idealmente con una imagen que muestre LO QUE SE 
 Usá entre 4 y 8 beats (hasta 12 si la duración pide más de 200 palabras; en ese caso desarrollá contexto, antecedentes y un segundo remate, sin relleno). El primero siempre 'gancho' y el último siempre 'pregunta'. 'dato' y 'comparacion' solo si la noticia trae los números.
 La última frase tiene que poder conectar con la primera (así la gente lo mira dos veces)."""
 
+
+MODELOS = 'GUIONES MODELO (09/12) — ESTE es el nivel. Copiá la ESTRUCTURA, el ritmo y la forma de pensar, NO los datos: los números y hechos\nde estos ejemplos no son de hoy; usá solo los de las noticias, el audio y los DATOS de arriba.\nAntes de escribir, pensá en 5 líneas (no las devuelvas): 1) qué pasó y con quién CONOCIDO · 2) quién dijo qué (el choque) ·\n3) la contradicción · 4) el UNICO dato que la rompe (que tenga que ver con el tema) · 5) el giro final que da vuelta lo que dijeron.\n\nMODELO 1 · audio de radio (gira alrededor de lo dicho al aire):\n gancho: "Milei sacó el cartel K del Banco Central y en AM 750 explotaron."   ← QUÉ PASÓ + protagonista conocido + choque. El conductor\n          poco conocido se presenta por el programa (\'un conductor de AM 750\'), nunca solo con su nombre.\n clip: (suena: "…bajar un cartel que había puesto el kirchnerismo… a la señora que no llega a fin de mes…")\n ironia: "Y tiene razón en algo: un cartel no llena la heladera."   ← giro inesperado: le das la razón para dar vuelta el argumento\n titular: "Lo colgó Marcó del Pont en 2012."   (el recorte del diario con la fecha respalda)\n dato: "Mientras estuvo colgado, la inflación acumulada fue de 43.000%."   ← UN solo dato y del MISMO tema\n ironia: "El maple de huevos no lo encareció el que sacó el cartel. Lo encareció el que lo colgó."   ← remate con SUS propias palabras\n pregunta: "¿El cartel tenía que quedarse: sí o no?"\n\nMODELO 2 · golpe de datos (herencia contra hoy, el formato que más rindió: 4.313 vistas):\n gancho: "Mientras el kirchnerismo rezaba por una crisis, el riesgo país se derrumbó."\n titular: "Milei anunció que va a recomprar deuda."\n comparacion: "Riesgo país: 1.920 cuando se fue Alberto. Hoy, 898."\n comparacion: "La brecha del dólar: 147% con cepo. Hoy, menos del 1%."\n ironia: "Los que dejaron la bomba ahora dan clases de economía en la tele."\n pregunta: "¿Algún día van a reconocer lo que dejaron: sí o no?"\n\nMODELO 3 · titular con reacción (una noticia con dos bandos):\n gancho: "Bullrich ofreció 9,3 billones a las universidades y los rectores dijeron que no."\n titular: "Los rectores piden 11 billones y rechazan la oferta."\n ironia: "Pidieron más plata. Lo que no ofrecieron fue rendir cuentas."\n dato: "El gobierno pide auditar cada peso antes de girarlo."\n ironia: "Para pedir son rápidos. Para mostrar en qué lo gastan, no tanto."\n pregunta: "¿Plata sin auditoría: sí o no?"\n\nEn los tres: frases de 4 a 12 palabras, un dato y no cinco, nada de relleno, la foto de cada bloque es la de la persona o el lugar\ndel que se habla en ESE bloque (en el gancho, el protagonista conocido).'
 
 # ---------------------------------------------------------------------------
 # VERIFICADOR
@@ -543,6 +550,7 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
     ap = _aprendido_para_prompt(est)
     if ap:
         partes += [ap, ""]
+    partes.append(MODELOS)
     partes.append(FORMATO)
     if problemas:
         partes += ["", "TU GUION ANTERIOR FUE RECHAZADO POR EL VERIFICADOR. Corregí esto y devolvé el JSON completo:"] + ["- " + p for p in problemas]
@@ -683,6 +691,11 @@ def _calidad(g, n, elec, c):
             prob.append('Relleno que hace perder segundos: «%s». Arrancá directo con el golpe.' % _r.group(0))
     if beats and (str(beats[-1].get("voz", "")).count("?") > 1 or str(beats[-1].get("voz", "")).count("¿") > 1):
         prob.append('La pregunta final tiene que ser UNA sola pregunta, fácil de contestar (sí/no o elegir entre dos).')
+    _sin_foto = [b.get("visual") for b in beats if b.get("visual") not in ("clip",) and not b.get("imagen")]
+    if len(_sin_foto) > 1:
+        prob.append("Faltan fotos en %d bloques (%s): cada bloque lleva la foto de la persona o el lugar del que habla." % (len(_sin_foto), ", ".join(_sin_foto[:4])))
+    if beats and not beats[0].get("imagen"):
+        prob.append("El gancho no tiene foto: tiene que mostrar al protagonista conocido del que se habla.")
     if beats and len(str(beats[-1].get("voz", "")).split()) > 18:
         prob.append('La pregunta final es larga: máximo 18 palabras, que se conteste fácil (sí/no o elegir entre dos).')
     if prob:
