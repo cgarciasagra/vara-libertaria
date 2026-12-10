@@ -187,15 +187,34 @@ def _subtitulos(meta):
 
 
 def _elegir_fragmento(meta, fuente, segs, c):
-    lineas, total = [], 0
+    """El programa ENTERO: la transcripción se lee por partes (~40.000 caracteres cada una, unos 40-50 minutos de radio)
+    y de cada parte sale su mejor idea; después gana la de mejor nota. Antes se leía solo la primera parte y en un
+    programa de 3 horas quedaban afuera las 2 últimas."""
+    partes, actual, total = [], [], 0
     for s, t in segs:
         l = "[%d] %s" % (int(s), t)
-        total += len(l)
-        if total > 45000:
-            break
-        lineas.append(l)
+        if total + len(l) > 40000 and actual:
+            partes.append(actual); actual, total = [], 0
+        actual.append(l); total += len(l)
+    if actual:
+        partes.append(actual)
+    mejores = []
+    for k, lineas in enumerate(partes[:8]):          # hasta ~6 horas de programa
+        try:
+            r = _elegir_en(meta, fuente, lineas, c, k + 1, len(partes))
+        except Exception as e:
+            log("Clips: la parte %d/%d de %s no se pudo leer (%s)" % (k + 1, len(partes), fuente["nombre"], str(e)[:80]))
+            continue
+        if isinstance(r, dict) and not r.get("nada") and r.get("inicio") is not None:
+            mejores.append(r)
+    if not mejores:
+        return {"nada": True}
+    return max(mejores, key=lambda r: float(r.get("nota") or 0))
+
+
+def _elegir_en(meta, fuente, lineas, c, parte=1, partes=1):
     prompt = """Sos editor de VARA LIBERTARIA (página argentina de humor político a favor de Milei).
-Video: "%s" · canal: %s (%s).
+Video: "%s" · canal: %s (%s). Parte %d de %d del programa.
 Abajo está la transcripción con el segundo de inicio de cada línea. Elegí EL fragmento más jugoso para un reel:
 una IDEA POLÍTICA COMPLETA, fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio).
 REGLA DE ORO: la idea no se corta. Empieza donde empieza la oración que la plantea y termina cuando el que habla
@@ -210,7 +229,7 @@ Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "tex
 "tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>"}
 
 TRANSCRIPCIÓN:
-%s""" % (meta.get("title", ""), fuente["nombre"], fuente.get("bando", "afin"), "\n".join(lineas))
+%s""" % (meta.get("title", ""), fuente["nombre"], fuente.get("bando", "afin"), parte, partes, "\n".join(lineas))
     return _gemini_json(prompt, c)
 
 
@@ -368,7 +387,9 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 fecha = meta.get("timestamp") or 0
                 if fecha and (time.time() - fecha) > C.get("horas", 48) * 3600:
                     continue
-                if (meta.get("duration") or 0) > 4 * 3600:
+                if meta.get("live_status") in ("is_live", "is_upcoming", "post_live"):
+                    continue      # todavía al aire o procesándose: se revisa cuando el programa ya está completo
+                if (meta.get("duration") or 0) > 7 * 3600:
                     continue
                 segs = _subtitulos(meta)
                 if len(segs) < 5:
