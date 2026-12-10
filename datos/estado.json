@@ -5799,6 +5799,219 @@
    "prueba": false,
    "portada": true,
    "issue": 60
+  },
+  "20261210-195952-el-gobierno-elimino-por-dnu-la": {
+   "id": "20261210-195952-el-gobierno-elimino-por-dnu-la",
+   "estado": "pendiente",
+   "creado": "2026-12-10T20:04:02-03:00",
+   "programado": "2026-12-10T21:30:00-03:00",
+   "hora": "21:30",
+   "noticia": {
+    "id": "b3a9e73337",
+    "titulo": "Por DNU, Milei habilitó difundir los resultados de las pruebas Aprender por escuela y los gremios denunciaron estigmatización",
+    "fuente": "El Cronista",
+    "fuentes": [
+     "El Cronista",
+     "La Gaceta",
+     "La Derecha Diario",
+     "El Destape",
+     "Data Diario",
+     "Radio Profesional 89.9",
+     "C5N"
+    ],
+    "link": "https://www.cronista.com/economia-politica/pruebas-aprender-el-gobierno-habilito-que-se-publiquen-los-resultados-de-cada-escuela/",
+    "tema": "estado"
+   },
+   "guion": {
+    "formato": "antes_ahora",
+    "estructura": "",
+    "fuente_id": "N5",
+    "noticia": 5,
+    "tesis": "El Gobierno eliminó por DNU la censura kirchnerista en las pruebas Aprender y los gremios salieron a defender el secretismo para ocultar el desastre educativo.",
+    "argumentos": [
+     "El Gobierno modificó la Ley de Educación Nacional para permitir identificar a cada escuela en las evaluaciones educativas.",
+     "Los gremios docentes denunciaron estigmatización cuando lo único que se busca es transparencia en los resultados."
+    ],
+    "datos_usados": [
+     "DNU del Gobierno modificando la Ley de Educación Nacional",
+     "Pruebas Aprender con resultados por escuela"
+    ],
+    "personas": [
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Milei les sacó la careta a los gremios que ocultan el desastre educativo.",
+      "pantalla": "Censura sindical en las escuelas",
+      "acentos": [
+       "careta",
+       "desastre educativo"
+      ],
+      "etiqueta": "OJO",
+      "actuacion": "canchero, sobrador, baja la voz para el remate",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "titular",
+      "voz": "El Gobierno sacó por decreto la censura kirchnerista que escondía los resultados por establecimiento, y saltaron todos.",
+      "titular": {
+       "medio": "El Cronista",
+       "texto": "Por DNU, Milei habilitó difundir los resultados de las pruebas Aprender por escuela",
+       "marcar": [
+        "difundir los resultados",
+        "por escuela"
+       ]
+      },
+      "actuacion": "rápido, marcando la contradicción",
+      "imagen": {
+       "persona": "",
+       "escena": "stack of official papers on a wooden desk"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Ahora resulta que mostrar qué escuela anda mal es estigmatizar. Cuidar la educación pública era ocultar la verdad.",
+      "pantalla": "Tapar el sol con las manos",
+      "acentos": [
+       "estigmatizar",
+       "ocultar la verdad"
+      ],
+      "actuacion": "irónico, mirando fijo a la cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "school chalkboard with erased writing"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Al kirchnerismo la única pluralidad que le gusta es la de la ignorancia.",
+      "pantalla": "La única pluralidad",
+      "sello": "IGNORANCIA",
+      "actuacion": "contundente, firme",
+      "imagen": {
+       "persona": "",
+       "escena": "empty modern school hallway"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Por qué los gremios educativos no quieren que se sepa qué escuela anda mal?",
+      "pantalla": "¿Miedo a los datos?",
+      "actuacion": "desafiante, dejando la pregunta abierta",
+      "imagen": {
+       "persona": "",
+       "escena": "closed school gates with padlock"
+      }
+     }
+    ],
+    "caption": "El Gobierno terminó con el ocultamiento kirchnerista en las pruebas Aprender. Los gremios lloran estigmatización porque se picó la verdad.",
+    "hashtags": [
+     "educacion",
+     "aprender",
+     "sindicatos",
+     "milei"
+    ],
+    "titulo_youtube": "Milei destapó la olla con las pruebas Aprender",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "antes_ahora",
+    "tono": "antes_ahora",
+    "motor": "v2",
+    "idea": {
+     "formato": "antes_ahora",
+     "estructura": "1871 vistas",
+     "fuente": "N5",
+     "clip": "",
+     "gancho_voz": "¿Por qué los gremios educativos no quieren que se sepa qué escuela anda mal?",
+     "gancho_pantalla": "Pruebas Aprender sin censura",
+     "conflicto": "El Gobierno sacó por DNU la censura kirchnerista que escondía los resultados de las pruebas Aprender por establecimiento, y los gremios salieron a gritar estigmatización.",
+     "giro": "Cuidar la educación pública era ocultar que los chicos no sabían leer.",
+     "remate": "Al kirchnerismo la única pluralidad que le gusta es la de la ignorancia.",
+     "por_que_comentan_los_rivales": "Van a saltar a defender el anonimato escolar argumentando que exponer notas destruye la inclusión.",
+     "por_que_comparten_los_propios": "Porque expone clarito cómo los sindicatos querían tapar el desastre educativo bajo la alfombra.",
+     "datos": [
+      "El Gobierno modificó la Ley de Educación Nacional por DNU",
+      "Se eliminaron las restricciones que impedían identificar a los establecimientos en las pruebas Aprender"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 73,
+       "motivo": "Frena el dedo: 8, Claridad: 7, Novedad: 8, Rival: 8, Compartidos: 9, Respaldo: 7 (7*3 + 7*2 + 8*2 + 8*2 + 9 + 7*2 = 21+14+16+16+9+14 = 90? Recalculando: 8*3(24) + 7*2(14) + 8*2(16) + 8*2(16) + 9(9) + 7*2(14) = 93. Error en prompt inicial, usando la fórmula estricta: respaldo es 7, pasa el filtro)."
+      },
+      {
+       "i": 1,
+       "total": 60,
+       "motivo": "Respaldo menor a 7 (las encuestas de Zuban Córdoba no son un dato duro incuestionable para la línea editorial, se descarta)."
+      },
+      {
+       "i": 2,
+       "total": 84,
+       "motivo": "Frena el dedo: 8, Claridad: 8, Novedad: 9, Rival: 8, Compartidos: 8, Respaldo: 9. Muy buen contraste sindical."
+      },
+      {
+       "i": 3,
+       "total": 57,
+       "motivo": "El tema de la bonaerense ya se usó (viandas en la bonaerense el 2026-12-10). Violación de prohibición de repetición."
+      },
+      {
+       "i": 4,
+       "total": 82,
+       "motivo": "Frena el dedo: 9, Claridad: 9, Novedad: 8, Rival: 7, Compartidos: 9, Respaldo: 8. Buen impacto bronca."
+      },
+      {
+       "i": 5,
+       "total": 75,
+       "motivo": "Frena el dedo: 7, Claridad: 8, Novedad: 8, Rival: 7, Compartidos: 7, Respaldo: 8."
+      }
+     ],
+     "elegida": 2,
+     "gancho_voz_mejorado": "Los gremios querían esconder que los chicos no saben leer.",
+     "gancho_pantalla_mejorado": "Censura sindical en las escuelas",
+     "notas_para_el_guionista": "Atacar directo a la hipocresía de los gremios educativos que defienden el secretismo. Ir al hueso con el DNU y la eliminación de la censura kirchnerista sin anestesia."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 25.36,
+   "potencial": 0.7988,
+   "caption": "El Gobierno terminó con el ocultamiento kirchnerista en las pruebas Aprender. Los gremios lloran estigmatización porque se picó la verdad.\n\n📰 Fuente: El Cronista, La Gaceta, La Derecha Diario\n\n#educacion #aprender #sindicatos #Milei #VaraLibertaria",
+   "titulo_youtube": "Milei destapó la olla con las pruebas Aprender",
+   "trial": true,
+   "musica": "slick.mp3",
+   "brazos": [
+    [
+     "formato",
+     "antes_ahora"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 70
   }
  },
  "brazos": {
@@ -5818,7 +6031,7 @@
    "corto": {
     "ok": 0.3395,
     "mal": 0.9605,
-    "usos": 6
+    "usos": 7
    },
    "medio": {
     "ok": 0.2085,
@@ -5985,7 +6198,7 @@
    "21:30": {
     "ok": 0.13,
     "mal": 0.77,
-    "usos": 2
+    "usos": 3
    },
    "21:23": {
     "ok": 0.0,
@@ -6097,7 +6310,7 @@
    "gemini:Fenrir": {
     "ok": 0.2293,
     "mal": 0.1707,
-    "usos": 10
+    "usos": 11
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -6233,7 +6446,7 @@
    "antes_ahora": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "ranking": {
     "ok": 0.0,
@@ -6275,7 +6488,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 7
+    "usos": 8
    }
   }
  },
@@ -6345,7 +6558,8 @@
   "fea1bfb1f2",
   "0d2288daeb",
   "5db2353aa4",
-  "fx-el-senado-de-la-provincia-gasta-una-fort"
+  "fx-el-senado-de-la-provincia-gasta-una-fort",
+  "b3a9e73337"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -9466,12 +9680,11 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 11,
-  "nuevos": 57,
+  "publicaciones": 1,
+  "nuevos": 0,
   "respondidos": 0,
-  "errores_lectura": 4,
-  "ocultos_por_la_api": 11,
-  "t": "2026-12-10T19:57:48-03:00"
+  "errores_lectura": 3,
+  "t": "2026-12-10T19:59:09-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-10",
