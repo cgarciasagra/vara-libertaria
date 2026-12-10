@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T11:38:41-03:00",
+ "actualizado": "2026-12-10T12:29:12-03:00",
  "ids": {
   "@NeuraMedia": "UC-40U87JsevMIMn7PMw4jPw",
   "@LaDerechaDiario": "UCONsn2mRB7JypSlCZ451gaA",
@@ -7,6 +7,10 @@
   "@c5n": "UCFgk2Q2mVO1BklRQhSv6p0w"
  },
  "afines": [
+  {
+   "canal": "Agarrá la Pala",
+   "titulo": "ROBERTITO CELEBRÓ LA REFORMA DEL BANCO CENTRAL Y LE DEJÓ UN MENSAJE A OPOSITORES: \"SE DEBE MANTENER\""
+  },
   {
    "canal": "Agarrá la Pala",
    "titulo": "GASULLA FILTRÓ BOMBA DE ATE CON MOTÍN EN PROVINCIA DE KICILLOF: \"SUS AFILIADOS ESTÁN INVOLUCRADOS\""
@@ -34,10 +38,6 @@
   {
    "canal": "Agarrá la Pala",
    "titulo": "VOCERO RAVIER LE DIO UNA CERRADA DE TRASTE AL PERIOKUKA FABIÁN WALDMAN: \"NO HABRÁ PLAN PLATITA\""
-  },
-  {
-   "canal": "Agarrá la Pala",
-   "titulo": "MINISTRO DE MILEI LE TIRÓ PALAZO HISTÓRICO A LOS K Y A LULA: \"SABEMOS QUE CAMISETA TENEMOS PUESTA\""
   },
   {
    "canal": "Carajo",
@@ -175,6 +175,10 @@
   },
   {
    "canal": "C5N",
+   "titulo": "TRES AÑOS DE MILEI: los datos de una ECONOMÍA en CRISIS"
+  },
+  {
+   "canal": "C5N",
    "titulo": "Encontraron el CUERPO de la NIÑA de 9 años que era buscada en CÓRDOBA"
   },
   {
@@ -202,10 +206,6 @@
    "titulo": "MILEI reemplazó el cartel del hall de entrada del BCRA | El análisis en DURO DE DOMAR"
   },
   {
-   "canal": "C5N",
-   "titulo": "\"La ULTRADERECHA quiere un ESTADO CHICO\" | Marco Enríquez-Ominami habló con Gustavo Sylvestre"
-  },
-  {
    "canal": "El Destape",
    "titulo": "¿LA DEMOCRACIA LIBERAL ESTÁ EN CRISIS? | LA PREVIA con Ari Lijalad y Nicolás Lantos"
   },
@@ -219,7 +219,7 @@
   },
   {
    "canal": "El Destape",
-   "titulo": "MILEI, BOCHORNO BAJO LA LLUVIA 🌧️ EL PASE DE ROBERTO NAVARRO EN VIVO | El Destape"
+   "titulo": "MILEI, BOCHORNO BAJO LA LLUVIA 🌧️ VERDADES AFILADAS EN VIVO CON ADRIÁN MURANO | El Destape"
   },
   {
    "canal": "El Destape",
@@ -236,6 +236,14 @@
   {
    "canal": "El Destape",
    "titulo": "El repudiable comentario de un libertario en un acto de MileI: \"A los peronegros hay que vi0larlos\""
+  },
+  {
+   "canal": "Revolución Popular",
+   "titulo": "\"Milei el que sigue manteniendo impunes los casos importantes, como por ejemplo la AMIA\""
+  },
+  {
+   "canal": "Revolución Popular",
+   "titulo": "¡¡LA CALLE SIN FILTRO A 3 AÑOS DE MILEI!! DURO RECLAMO \"NO ALCANZA LA PLATA Y ES INSOSTENIBLE VIVIR\""
   },
   {
    "canal": "Revolución Popular",
@@ -260,22 +268,14 @@
   {
    "canal": "Revolución Popular",
    "titulo": "¡¡ALERTA!! La fiscalía anticorrupción no suelta el caso $LIBRA y acorrala A MILEI"
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "BONELLI SIGUE VENGÁNDOSE DE JAVO"
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "SE RE PICÓ Y EL LIBERTARIO QUEDÓ APLASTADO"
   }
  ],
  "tendencias": [
+  "game awards 2026",
   "kelsey grammer",
   "iman vellani",
   "supermercado",
   "salario minimo vital y movil diciembre 2026",
-  "lotería",
   "gaël monfils",
   "anisacate",
   "plus ultra líneas aéreas",
@@ -283,7 +283,7 @@
   "10 de diciembre"
  ],
  "estado": {
-  "Agarrá la Pala": 14,
+  "Agarrá la Pala": 15,
   "Carajo": 1,
   "Neura": 15,
   "La Derecha Diario TV": 15,
@@ -298,64 +298,66 @@
  "calientes": {
   "joaqui": 6.0,
   "bcra": 4.4,
+  "anos": 4.0,
   "fortnightshow": 4.0,
+  "duro": 4.0,
   "bajo": 3.4,
   "mati": 3.0,
   "domar": 3.0,
-  "duro": 3.0,
+  "filtro": 2.8,
   "nico": 2.8,
+  "adrian": 2.8,
+  "central": 2.6,
   "ravier": 2.6,
   "debate": 2.6,
   "gobierno": 2.6,
   "lluvia": 2.6,
   "ruckauf": 2.4,
+  "2026": 2.4,
   "diciembre": 2.4,
-  "salario": 2.0,
   "minimo": 2.0,
+  "salario": 2.0,
   "guthmann": 2.0,
   "perdio": 2.0,
   "rosemblat": 2.0,
   "pedro": 2.0,
-  "anos": 2.0,
   "sharap": 2.0,
   "pelliccioni": 2.0,
   "mano": 2.0,
-  "pablo": 2.0,
   "juan": 2.0,
+  "pablo": 2.0,
   "fns": 2.0,
   "martafort": 2.0,
-  "show": 2.0,
   "marta": 2.0,
   "fort": 2.0,
+  "show": 2.0,
+  "crisis": 2.0,
   "cordoba": 2.0,
   "rio": 2.0,
   "ari": 2.0,
   "lijalad": 2.0,
-  "libertario": 2.0,
   "libra": 2.0,
-  "filtro": 1.8,
-  "grabois": 1.8,
   "entrevista": 1.8,
+  "grabois": 1.8,
   "cartel": 1.8,
-  "quedo": 1.8,
-  "central": 1.8,
   "acto": 1.8,
-  "lula": 1.8,
   "aumento": 1.8,
   "tambien": 1.8,
   "argentina": 1.8,
-  "adrian": 1.8,
   "aura": 1.8,
   "mojado": 1.8,
   "caputo": 1.8,
-  "ate": 1.6,
+  "reforma": 1.6,
+  "celebro": 1.6,
+  "banco": 1.6,
   "kicillof": 1.6,
+  "ate": 1.6,
   "risa": 1.6,
   "casa": 1.6,
   "rosada": 1.6,
   "cambia": 1.6,
   "dio": 1.6,
-  "multiverso": 1.6,
-  "neura": 1.6
+  "neura": 1.6,
+  "multiverso": 1.6
  }
 }
