@@ -321,6 +321,29 @@ def _video_clip(cl, b):
             "credito": clips.credito(cl, "Video: "), "_k": "clip:" + os.path.basename(rel), "sin_bucle": True}
 
 
+def _portada(g, beats):
+    """La miniatura: la cara del protagonista a pantalla completa + 2 a 5 palabras gigantes.
+    Si hay cita con video, la imagen es un cuadro de la persona diciéndolo (a mitad del primer tramo: boca abierta, gesto);
+    si no, la imagen del gancho o la primera con persona."""
+    pt = g.get("portada") if isinstance(g.get("portada"), dict) else {}
+    texto = (pt.get("texto") or g["beats"][0].get("pantalla") or "").strip()
+    if not texto:
+        return None
+    imagen, etiqueta = None, ""
+    for x in beats:
+        if x["tipo"] == "clip" and (x.get("clip") or {}).get("video") and x.get("media"):
+            m = dict(x["media"][0])
+            m["inicio"] = float(m.get("inicio") or 0) + max(0.5, 0.4 * max(0.5, x["t1"] - max(0, x["t0"])))
+            imagen = m
+            etiqueta = "%s · %s" % (x["clip"].get("medio", ""), x["clip"].get("quien", ""))
+            break
+    if not imagen:
+        con_persona = [m for x in beats for m in (x.get("media") or []) if m.get("_persona")]
+        imagen = (con_persona or [m for x in beats for m in (x.get("media") or [])] or [None])[0]
+    return {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "imagen": dict(imagen) if imagen else None,
+            "etiqueta": etiqueta.strip(" ·")}
+
+
 def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
     from vl import clips
     p = canal.persona(c)
@@ -410,9 +433,12 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         sig = next((b["media"][0] for b in beats[1:] if b.get("media")), None)
         if sig:
             beats[0]["media"] = [dict(sig)]
+    spec_portada = _portada(g, beats)
     usados = [m.get("_k") for b in beats for m in b.get("media", []) if m.get("_k")]
     words = [{"w": w["w"], "a": w["a"], "b": w["b"], "ajena": bool(w.get("ajena"))} for w in palabras]
     spec = {"id": rid, "dur": fin, "outro": float((c.get("fx") or {}).get("final", 1.7)), "words": words, "beats": beats,
             "canal": {"marca": p["marca"], "logo": os.path.join(RAIZ, "motor", "logo.png"), "mayus": p.get("mayus", True), "tema": p["tema"],
                       "idioma": p["idioma"]}}
+    if spec_portada:
+        spec["portada"] = spec_portada
     return spec, usados

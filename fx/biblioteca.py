@@ -239,12 +239,19 @@ Zingers: every sharp line worth keeping (0 to 6), verbatim. Never invent anythin
 
 
 EXTRA = {
-    "es": {"transcribir": '\nAgregá al JSON "transcripcion": "<TODO lo que se dice en el tramo que miraste, palabra por palabra, con [m:ss] cada tanto>".',
+    "es": {"miniatura": ('\nTambién te paso la MINIATURA. Agregá al JSON "miniatura": {"texto": "<las palabras escritas en la miniatura, textual, o vacío>", '
+                         '"palabras": <cuántas>, "cara": "<de quién y con qué gesto, o ninguna>", "encuadre": "<primer plano, plano medio, dos caras enfrentadas...>", '
+                         '"colores": "<colores dominantes y de las letras>", "recursos": ["<flecha, círculo, logo del medio, captura de tuit, emoji...>"], '
+                         '"por_que_hace_tocar": "<qué curiosidad o emoción despierta>"}.'),
+           "transcribir": '\nAgregá al JSON "transcripcion": "<TODO lo que se dice en el tramo que miraste, palabra por palabra, con [m:ss] cada tanto>".',
            "oposicion": ('\nEste canal es del bando CONTRARIO: agregá también "afirmaciones": [{"texto": "<lo que afirma, TEXTUAL>", "quien": "...", '
                          '"minuto": "m:ss", "dato": "<la cifra o hecho que sostiene, si hay>", "se_puede_contrastar": true|false, '
                          '"con_que": "<qué dato oficial lo confirmaría o desmentiría>"}] (todas las afirmaciones políticas importantes, hasta 10) '
                          'y "argumentos": [{"tesis": "...", "quien": "...", "datos_citados": ["..."]}].')},
-    "en": {"transcribir": '\nAdd "transcripcion": "<EVERYTHING said in the part you watched, verbatim, with [m:ss] markers>".',
+    "en": {"miniatura": ('\nThe THUMBNAIL is attached too. Add to the JSON "miniatura": {"texto": "<verbatim words on it, or empty>", "palabras": <how many>, '
+                         '"cara": "<whose face and expression, or none>", "encuadre": "...", "colores": "...", "recursos": ["..."], '
+                         '"por_que_hace_tocar": "<what curiosity or emotion it triggers>"}.'),
+           "transcribir": '\nAdd "transcripcion": "<EVERYTHING said in the part you watched, verbatim, with [m:ss] markers>".',
            "oposicion": ('\nThis channel is on the OTHER side: also add "afirmaciones": [{"texto": "<the claim, VERBATIM>", "quien": "...", '
                          '"minuto": "m:ss", "dato": "<number or fact it relies on>", "se_puede_contrastar": true|false, '
                          '"con_que": "<which official data would confirm or refute it>"}] (all important political claims, up to 10) '
@@ -271,6 +278,19 @@ def dichos(tope=None):
     return out[:tope] if tope else out
 
 
+def _miniatura(vid):
+    """La miniatura del video (base64), para aprender qué portada hace tocar. None si no se puede bajar."""
+    import base64
+    for calidad in ("maxresdefault", "hqdefault"):
+        try:
+            r = requests.get("https://i.ytimg.com/vi/%s/%s.jpg" % (vid, calidad), timeout=30)
+            if r.status_code == 200 and len(r.content) > 5000:
+                return base64.b64encode(r.content).decode()
+        except Exception:
+            pass
+    return None
+
+
 def desarmar(v, c):
     p = canal.persona(c)
     b = conf(c)
@@ -286,7 +306,18 @@ def desarmar(v, c):
     if v.get("bando") == "opositor":
         pedido += EXTRA[idi]["oposicion"]
     fin = None if v.get("formato") == "corto" else int(b["minutos_largos"]) * 60
-    f, modelo = ia.video_json(c, "https://www.youtube.com/watch?v=" + v["id"], pedido, hasta_seg=fin)
+    mini = _miniatura(v["id"])
+    if mini:
+        pedido += EXTRA[idi]["miniatura"]
+        partes = [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + v["id"]}}]
+        if fin:
+            partes[0]["videoMetadata"] = {"startOffset": "0s", "endOffset": "%ds" % int(fin)}
+        partes += [{"text": "MINIATURA del video (la imagen que se ve antes de tocarlo):"},
+                   {"inlineData": {"mimeType": "image/jpeg", "data": mini}}, {"text": pedido}]
+        f, modelo = ia.llamar(c, partes, tipo="estudio", temperatura=0.3, timeout=600,
+                              extra_gen={"mediaResolution": "MEDIA_RESOLUTION_LOW"}, solo=ia.claves_estudio() or None)
+    else:
+        f, modelo = ia.video_json(c, "https://www.youtube.com/watch?v=" + v["id"], pedido, hasta_seg=fin)
     if not isinstance(f, dict):
         raise RuntimeError("respuesta inesperada")
     f.update({k: v.get(k) for k in ("id", "canal", "canal_id", "bando", "titulo", "fecha", "vistas", "likes", "comentarios", "dur", "formato", "x", "x_debate")})
@@ -441,7 +472,8 @@ def sintetizar(c=None, forzar=False):
                          "politico": f.get("es_politico", True),
                          "x_debate": f.get("x_debate"), "dur": f.get("dur"), "gancho": f.get("gancho"), "formula": f.get("formula"),
                          "estructura": [e.get("funcion") for e in (f.get("estructura") or []) if isinstance(e, dict)][:12],
-                         "recursos": (f.get("recursos") or [])[:6], "por_que": f.get("por_que_funciono"), "comentan": f.get("que_comentan")})
+                         "recursos": (f.get("recursos") or [])[:6], "por_que": f.get("por_que_funciono"), "comentan": f.get("que_comentan"),
+                         "miniatura": f.get("miniatura")})
     pr = ("Sos el director creativo de %s (%s). Estas son %d fichas de videos de referentes que superaron con creces el promedio "
           "de su propio canal ('x' = cuántas veces). Sintetizá un MANUAL DE ESTRUCTURAS COMPROBADAS para reels de 25 a 60 segundos.\n"
           "Agrupá las fórmulas que se repiten entre canales distintos (una técnica que funciona en varios canales vale más que un "
@@ -453,7 +485,8 @@ def sintetizar(c=None, forzar=False):
           '"provoca": "<qué reacción logra: comentarios del rival, compartidos del propio...>"}],\n'
           ' "reglas_de_oro": ["<10 a 15 reglas concretas que se cumplen en casi todos los éxitos>"],\n'
           ' "ganchos": [{"patron": "...", "fuerza": <x promedio>}],\n'
-          ' "errores": ["<lo que NO aparece nunca en los éxitos>"]}\n'
+          ' "errores": ["<lo que NO aparece nunca en los éxitos>"],\n'
+          ' "reglas_miniatura": ["<6 a 10 reglas de portada sacadas de las miniaturas de los éxitos: cuántas palabras, qué gesto, qué encuadre, qué colores, qué recursos>"]}\n'
           "Entre 12 y 20 estructuras, de la más fuerte a la más débil. Escribí en castellano rioplatense.\n\nFICHAS:\n%s") % (
         p["nombre"], p["publico"], len(compacto), json.dumps(compacto, ensure_ascii=False))
     r, modelo = ia.llamar(c, [{"text": pr}], temperatura=0.4, solo=ia.claves_estudio() or None)
@@ -507,6 +540,9 @@ def para_el_guion(idioma="es", tema=""):
         L.append(("GOLDEN RULES: " if en else "REGLAS DE ORO: ") + " | ".join(man["reglas_de_oro"][:15]))
     if man.get("errores"):
         L.append(("NEVER: " if en else "NUNCA: ") + " | ".join(man["errores"][:8]))
+    if man.get("reglas_miniatura"):
+        L.append(("THUMBNAIL RULES (learned from the hits' thumbnails; apply them to \"portada\"): " if en else
+                  "REGLAS DE MINIATURA (aprendidas de las miniaturas de los éxitos; aplicalas en \"portada\"): ") + " | ".join(man["reglas_miniatura"][:10]))
     ds = dichos()
     if ds:
         tt = set(re.findall(r"[a-z]{5,}", norm(tema)))

@@ -109,6 +109,8 @@ def main():
     arg = sys.argv[1] if len(sys.argv) > 1 else ""
     if c.get("pausado") and arg not in ("muestra",):
         log("Sistema en pausa (config.json → \"pausado\": true)."); return None
+    if arg == "muestra":
+        os.environ.setdefault("VL_PREFERIR_CITA", "1")     # la muestra prueba lo nuevo: si hay cita con video, va cita
     if arg in ("ahora", "muestra"):
         hora, dt = ahora().strftime("%H:%M"), ahora() + datetime.timedelta(minutes=5)
     else:

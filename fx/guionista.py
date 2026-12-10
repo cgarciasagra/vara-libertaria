@@ -379,6 +379,7 @@ FORMATO_GUION_ES = """Escribí el guion COMPLETO de la idea elegida. Devolvé SO
   {"visual": "golpe", "voz": "<el remate>", "pantalla": "<máx 5 palabras>", "sello": "<opcional: 1-2 palabras que caen como sello>", "actuacion": "...", "imagen": {...}},
   {"visual": "cierre", "voz": "<la frase final que conecta con el principio y provoca respuesta>", "pantalla": "<máx 8 palabras>", "actuacion": "...", "imagen": {...}}
  ],
+ "portada": {"texto": "<MINIATURA: 2 a 5 palabras que obligan a tocar, distintas del gancho hablado; con el apellido del protagonista si suma>", "acento": "<la palabra del texto que va resaltada>"},
  "caption": "<texto de la publicación: 1-2 líneas con gancho + contexto, sin pedir comentarios>", "hashtags": ["<3 a 5>"],
  "titulo_youtube": "<título de Short, máx 70 caracteres, con nombre propio>"}
 LA CITA (bloques clip): la idea del otro va ENTERA y en su orden, nunca recortada a mitad de frase.
@@ -408,6 +409,7 @@ FORMATO_GUION_EN = """Write the FULL script for the chosen idea. Return ONLY JSO
   {"visual": "golpe", "voz": "<the punchline>", "pantalla": "<max 5 words>", "sello": "<optional 1-2 word stamp: ROASTED, YIKES>", "actuacion": "...", "imagen": {...}},
   {"visual": "cierre", "voz": "<final line that loops back to the start and provokes a reply>", "pantalla": "<max 8 words>", "actuacion": "...", "imagen": {...}}
  ],
+ "portada": {"texto": "<THUMBNAIL: 2 to 5 words that force a tap, different from the spoken hook; include the protagonist's last name if it helps>", "acento": "<the word to highlight>"},
  "caption": "<post text: 1-2 lines, hook + context, never ask for comments>", "hashtags": ["<3 to 5>"],
  "titulo_youtube": "<Shorts title, max 70 chars, with a proper name>"}
 THE QUOTE (clip blocks): the other side's idea plays WHOLE and in order, never cut mid-sentence.
@@ -803,7 +805,7 @@ def escribir(c, est, forzar_formato=None):
     # CITA CON VIDEO: si hay un clip fresco que se puede VER y el reel anterior no fue de cita, va un formato de cita
     # (la persona diciéndolo + análisis). Nunca dos reels de cita seguidos: la variedad también retiene.
     hay_video = any(m.get("audio") and m.get("video") and m.get("tramos") for m in mats["momentos"])
-    if hay_video and not any(r.get("formato") in CON_CLIP for r in ult[-1:]):
+    if hay_video and (os.environ.get("VL_PREFERIR_CITA") or not any(r.get("formato") in CON_CLIP for r in ult[-1:])):
         de_cita = [f for f in opciones if f in CON_CLIP]
         if de_cita:
             opciones = de_cita
