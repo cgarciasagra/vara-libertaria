@@ -112,7 +112,10 @@ RETENCIÓN (técnicas actuales de los reels que más se ven; esto es lo que sepa
    ('un conductor de AM 750', 'el vocero de la UCA').
 22. FOTOS: cada bloque (menos 'clip') lleva 'imagen' o 'buscar_imagen' de la persona o el lugar del que habla ESE bloque. En el
    gancho, la foto del protagonista conocido. Nunca una foto de otra cosa.
-23. EL MÉTODO FEINMANN (el periodista más escuchado de la mañana, más del 40% de la audiencia). Usá AL MENOS DOS en cada guion:
+23. EL MÉTODO FEINMANN (el periodista más escuchado de la mañana, más del 40% de la audiencia). Usá AL MENOS DOS en cada guion.
+   MEDIDO el 10/12 en 5,5 horas de radio transcripta (Mitre y Radio 10): 1 de cada 5 frases tiene de 2 a 4 palabras (nuestros
+   guiones: 1 de cada 15), repiten la palabra clave y le hablan al oyente el doble que nosotros. Es el ritmo de TODA la radio que
+   rinde, no algo exclusivo de Feinmann: metelo siempre (al menos 2 frases cortas y una vez 'vos'/'escuchá'/'mirá').
    a) SENTENCIA DE APERTURA: 2 a 4 palabras que ya son el veredicto, y recién después el qué pasó ("Volvieron peores." / "Otra vez la caja.").
    b) HABLARLE DIRECTO al protagonista, de vos: "Cristina, te lo digo sin vueltas: …" / "Rectores, una pregunta simple: …".
    c) REPETICIÓN ENFÁTICA: repetir la palabra clave para clavarla ("Es una vergüenza. Una vergüenza.").
@@ -241,7 +244,7 @@ def datos_frescos(est, ultimos=3):
     en cada reel; ahora un dato que ya salió en uno de los últimos 3 reels no se ofrece de nuevo."""
     lineas = _datos_hoy(lista=True)
     usados = set()
-    for r in sorted((r for r in est.get("reels", {}).values() if r.get("estado") in ("pendiente", "aprobado", "publicado") and not r.get("prueba")),
+    for r in sorted((r for r in est.get("reels", {}).values() if r.get("estado") in ("pendiente", "aprobado", "publicado", "descartado") and not r.get("prueba")),
                     key=lambda r: r.get("programado") or "")[-ultimos:]:
         usados |= _nums(" ".join(str(b.get("voz", "")) for b in (r.get("guion") or {}).get("beats", [])))
     frescos, gastados = [], []
@@ -702,7 +705,7 @@ def elegir_estilo(est, c, forzar=None):
             # 3 reels no hubo ninguno con clip y hay un fragmento bueno (nota 7+), este reel se arma con audio real.
             elif any(float(v.get("nota") or 0) >= float(c["video"].get("clip_nota_rotacion", 7)) for v in disp):
                 ult = sorted((r for r in est.get("reels", {}).values()
-                              if r.get("estado") in ("pendiente", "aprobado", "publicado") and not r.get("prueba")),
+                              if r.get("estado") in ("pendiente", "aprobado", "publicado", "descartado") and not r.get("prueba")),
                              key=lambda r: r.get("programado") or "")[-3:]
                 if len(ult) == 3 and not any(b.get("visual") == "clip" for r in ult for b in (r.get("guion") or {}).get("beats", [])):
                     e["angulo"] = "clip"
@@ -747,6 +750,13 @@ def _calidad(g, n, elec, c):
         prob.append("Faltan fotos en %d bloques (%s): cada bloque lleva la foto de la persona o el lugar del que habla." % (len(_sin_foto), ", ".join(_sin_foto[:4])))
     if beats and not beats[0].get("imagen"):
         prob.append("El gancho no tiene foto: tiene que mostrar al protagonista conocido del que se habla.")
+    # 10/12 MEDIDO en la radio (no opinión): 1 de cada 5 frases es de 2 a 4 palabras y se le habla al oyente; nosotros, 1 de cada 15.
+    _frs = [f for b in beats[:-1] if b.get("visual") != "clip" for f in re.split(r"(?<=[.!?])\s+", str(b.get("voz", ""))) if f.strip()]
+    _cortas = sum(1 for f in _frs if 2 <= len(f.split()) <= 4)
+    if len(_frs) >= 4 and _cortas < 2:
+        prob.append("Faltan frases cortas de 2 a 4 palabras que peguen ('Otra vez la caja.', 'Volvieron peores.'): la radio que rinde usa 1 de cada 5 (medido); este guion tiene %d. Meté al menos 2." % _cortas)
+    if beats and not re.search(r"\b(vos|escuch[aá]|mir[aá]|sab[eé]s|fijate|te digo|decime|pens[aá])\b", " ".join(str(b.get("voz", "")) for b in beats), re.I):
+        prob.append("No le hablás a nadie: la radio que rinde le habla al oyente o al protagonista ('Mirá este dato', 'Cristina, escuchá'). Hacelo al menos una vez.")
     if beats and len(str(beats[-1].get("voz", "")).split()) > 18:
         prob.append('La pregunta final es larga: máximo 18 palabras, que se conteste fácil (sí/no o elegir entre dos).')
     if prob:
@@ -911,6 +921,15 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
         g["elegida"] = idx
         n = cands[idx] if 0 <= idx < len(cands) else cands[0]
         problemas = verificar(g, n, elec["duracion"], c)
+        try:   # 10/12: tope DURO contra repetir datos (antes solo se pedía en el prompt y la IA lo ignoraba)
+            _, _gast = datos_frescos(est)
+            _ng = set().union(*[_nums(x) for x in _gast]) if _gast else set()
+            _ng -= _nums(" ".join(str(n.get(k, "")) for k in ("titulo", "resumen", "texto")))   # si la noticia ES ese dato, vale
+            _rep = sorted(_nums(" ".join(str(b.get("voz", "")) for b in g.get("beats", []))) & _ng)
+            if _rep:
+                problemas.append("Repetís datos que ya salieron en los últimos reels (%s): la gente se cansa y lo marcó el dueño. Usá OTRO dato de hoy o ninguno." % ", ".join(_rep))
+        except Exception:
+            pass
         try:   # LO MEJOR: no se elige una noticia mucho más floja que la de mayor potencial (menos del 75 % de la mejor)
             _mejor = max(range(len(cands)), key=lambda i: cands[i].get("puntaje", 0))
             _pm, _pe = cands[_mejor].get("puntaje", 0), n.get("puntaje", 0)
