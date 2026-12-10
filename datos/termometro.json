@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T17:09:43-03:00",
+ "actualizado": "2026-12-10T17:34:18-03:00",
  "ids": {
   "@NeuraMedia": "UC-40U87JsevMIMn7PMw4jPw",
   "@LaDerechaDiario": "UCONsn2mRB7JypSlCZ451gaA",
@@ -7,6 +7,10 @@
   "@c5n": "UCFgk2Q2mVO1BklRQhSv6p0w"
  },
  "afines": [
+  {
+   "canal": "Agarrá la Pala",
+   "titulo": "FÓSIL INTENDENTE DE KICILLOF BUSCA ATENTAR CONTRA LA DEMOCRACIA EN PROVINCIA \"REELECCIÓN INDEFINIDA\""
+  },
   {
    "canal": "Agarrá la Pala",
    "titulo": "FANTINO ENFRENTÓ AL SINDIGARKA KUKA AGUIAR POR SU PARO ANTI-MILEI: \"NO ARRUGUÉS, NO SEAS CAG*N\""
@@ -34,10 +38,6 @@
   {
    "canal": "Agarrá la Pala",
    "titulo": "JONI VIALE NO AGUANTÓ LA RISA POR TOMA DE CÁRCEL QUE NO SE PUEDE CREER: \"CARTEL DE CRISTINA LIBRE\""
-  },
-  {
-   "canal": "Agarrá la Pala",
-   "titulo": "FEINMAN QUEDÓ EN SHOCK CON MILEI Y LAS FUERZAS DEL CIELO EN CASA ROSADA: \"LES RESPONDIÓ A TODOS\""
   },
   {
    "canal": "Carajo",
@@ -85,6 +85,10 @@
   },
   {
    "canal": "La Derecha Diario TV",
+   "titulo": "🚨🇨🇴ANDREI SERBIN EXPLICA QUÉ SE SABE DEL PRESUNTO ATENTADO CONTRA DE LA ESPRIELLA"
+  },
+  {
+   "canal": "La Derecha Diario TV",
    "titulo": "🇦🇷🏆 ¡LA MEJOR DEL MUNDO! Horacio Marín destacó el premio que recibió la YPF de Nordelta"
   },
   {
@@ -110,10 +114,6 @@
   {
    "canal": "La Derecha Diario TV",
    "titulo": "🇮🇷🇺🇸 RUCKAUF ADVIRTIÓ QUE IRÁN BUSCA ROMPER EL BLOQUEO DE TRUMP E ISRAEL CAMBIA DE GOBIERNO"
-  },
-  {
-   "canal": "La Derecha Diario TV",
-   "titulo": "🇦🇷 ANTONIO LAJE CELEBRÓ EL CAMBIO EN EL BCRA: \"ESTO ES MUY IMPORTANTE PARA LA ARGENTINA\""
   }
  ],
  "opositores": [
@@ -215,6 +215,14 @@
   },
   {
    "canal": "El Destape",
+   "titulo": "💥 BATALLA CULTURAL con Gabriel Sued y Noelia Barral Grigera EN VIVO"
+  },
+  {
+   "canal": "El Destape",
+   "titulo": "🚨 EL PASE DE LA TARDE con Cande Botto"
+  },
+  {
+   "canal": "El Destape",
    "titulo": "El editorial de Ari Lijalad: \"El daño central de Milei\""
   },
   {
@@ -238,12 +246,16 @@
    "titulo": "¿LA DEMOCRACIA LIBERAL ESTÁ EN CRISIS? | LA PREVIA con Ari Lijalad y Nicolás Lantos"
   },
   {
-   "canal": "El Destape",
-   "titulo": "EL DAÑO CENTRAL DE MILEI | El editorial de Ari Lijalad"
+   "canal": "Revolución Popular",
+   "titulo": "¡¡La chicana de Recalde por los $1,7 billones que faltan para las universidades!!: “Les dejo una ..."
   },
   {
-   "canal": "El Destape",
-   "titulo": "Alberto Fernández se reunió con Ian Moche y Juan Pablo Nehin, y le enseñaron lengua de señas"
+   "canal": "Revolución Popular",
+   "titulo": "MAYANS ARRANCÓ A LAS PIÑAS “USTED DE QUE SE RÍE?”"
+  },
+  {
+   "canal": "Revolución Popular",
+   "titulo": "¡SALINO MAGISTRAL DEJÓ EN RIDÍCULO A LOS LIBERTARIOS EN EL SENADO!!"
   },
   {
    "canal": "Revolución Popular",
@@ -264,31 +276,19 @@
   {
    "canal": "Revolución Popular",
    "titulo": "MAYANS SE PLANTO EN EL SENADO ¡No es para reírse, Presidente!"
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "LA MENTIRA Y EL ENGAÑO TIENEN FECHA DE VENCIMIENTO: \"YO NO FIRMÉ NADA\""
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "A 3 AÑOS DE MILEI, 3M CIERRA SU FÁBRICA"
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "¡¡Histórico!! Cae la era Netanyahu Y MILEI SE QUEDA SIN ALIADOS"
   }
  ],
  "tendencias": [
-  "posiciones de olympique de marsella contra celta de vigo",
-  "bournemouth - viktoria plzeň",
-  "diego milito",
-  "benfica - ofi",
-  "hielo",
-  "leverkusen - beşiktaş",
-  "real sociedad - sport clube união torreense",
-  "stellantis",
-  "milan - sunderland afc",
-  "influencer"
+  "maxi lópez",
+  "lockheed martin f-16 fighting falcon",
+  "bournemouth",
+  "bayer leverkusen",
+  "lyon fc",
+  "netanyahu",
+  "posiciones de jagiellonia białystok contra crystal palace",
+  "que paso en paraguay",
+  "ejército",
+  "lyon - union saint-gilloise"
  ],
  "estado": {
   "Agarrá la Pala": 15,
@@ -305,58 +305,57 @@
  },
  "calientes": {
   "joaqui": 5.0,
-  "central": 4.6,
-  "editorial": 4.0,
-  "anos": 3.8,
+  "central": 3.6,
   "gobierno": 3.2,
+  "paraguay": 3.2,
   "presidente": 3.0,
   "fortnightshow": 3.0,
-  "lijalad": 3.0,
-  "ari": 3.0,
+  "botto": 3.0,
+  "cande": 3.0,
+  "editorial": 3.0,
+  "dejo": 2.8,
+  "anos": 2.8,
   "banco": 2.6,
   "cristina": 2.6,
-  "bcra": 2.6,
+  "kicillof": 2.4,
   "reforma": 2.4,
   "ruckauf": 2.4,
   "trump": 2.4,
+  "lyon": 2.4,
   "fns": 2.0,
   "martafort": 2.0,
-  "paraguay": 2.0,
   "crisis": 2.0,
-  "era": 2.0,
-  "dano": 2.0,
-  "botto": 2.0,
-  "cande": 2.0,
+  "ari": 2.0,
+  "lijalad": 2.0,
   "importa": 2.0,
   "lantos": 2.0,
   "nicolas": 2.0,
-  "casa": 1.8,
+  "mayans": 2.0,
+  "arranco": 2.0,
+  "senado": 2.0,
+  "democracia": 1.8,
   "julieta": 1.8,
   "universitario": 1.8,
   "tambien": 1.8,
   "amenaza": 1.8,
   "datos": 1.8,
-  "fantino": 1.6,
+  "bcra": 1.8,
+  "provincia": 1.6,
+  "busca": 1.6,
   "paro": 1.6,
   "aguiar": 1.6,
-  "laje": 1.6,
-  "celebro": 1.6,
+  "fantino": 1.6,
   "mensaje": 1.6,
   "ate": 1.6,
-  "kicillof": 1.6,
   "risa": 1.6,
-  "respondio": 1.6,
-  "cielo": 1.6,
-  "fuerzas": 1.6,
-  "sheinbaum": 1.6,
   "cambia": 1.6,
-  "israel": 1.6,
   "iran": 1.6,
+  "israel": 1.6,
+  "sheinbaum": 1.6,
   "debate": 1.6,
-  "horacio": 1.6,
+  "atentado": 1.6,
+  "espriella": 1.6,
   "marin": 1.6,
-  "argentina": 1.6,
-  "cambio": 1.6,
-  "importante": 1.6
+  "horacio": 1.6
  }
 }
