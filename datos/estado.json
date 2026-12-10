@@ -4312,7 +4312,7 @@
    "frase": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "dato": {
     "ok": 0.0,
@@ -4442,7 +4442,8 @@
   "99db706b08",
   "6b0f7e6745",
   "fea1bfb1f2",
-  "0d2288daeb"
+  "0d2288daeb",
+  "5db2353aa4"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -6272,6 +6273,79 @@
    ],
    "fondo": "foto",
    "issue": 40
+  },
+  "placa-20261210-095629-javier-milei-en-el-banco": {
+   "id": "placa-20261210-095629-javier-milei-en-el-banco",
+   "estado": "pendiente",
+   "creado": "2026-12-10T09:56:31-03:00",
+   "programado": "2026-12-10T10:30:00-03:00",
+   "hora": "10:30",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 2,
+    "tipo": "frase",
+    "contexto": "Milei presentó la reforma del Banco Central para terminar con la inflación K",
+    "titulo": "Milei liquidó la *estafa* de la maquinita K",
+    "opcion_a": null,
+    "opcion_b": null,
+    "valor": null,
+    "etiqueta": null,
+    "izq": null,
+    "der": null,
+    "titular": "Milei oficializó la nueva Carta Orgánica del Banco Central y apuntó contra el kirchnerismo",
+    "frase": "Milei le quitó la *maquinita* de imprimir a la política para siempre",
+    "pregunta": "¿El peronismo va a entender alguna vez que emitir genera inflación?",
+    "buscar_imagen": "Javier Milei Banco Central",
+    "caption": "Milei presentó la nueva Carta Orgánica del Banco Central y le puso punto final a décadas de emisión descontrolada.\n\n¿El peronismo va a entender alguna vez que emitir genera inflación?"
+   },
+   "caption": "Milei presentó la nueva Carta Orgánica del Banco Central y le puso punto final a décadas de emisión descontrolada.\n\n¿El peronismo va a entender alguna vez que emitir genera inflación?\n\n📰 Fuente: Infobae, TN, Agenda Salta\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "5db2353aa4",
+    "titulo": "Javier Milei en el Banco Central: cánticos contra el kirchnerismo, tensiones internas y discurso bajo la lluvia",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "TN",
+     "Agenda Salta",
+     "Enterate Noticias",
+     "Tendencia de Noticias",
+     "Identidad Correntina",
+     "El Liberal",
+     "» Cholila Online",
+     "RedBoing",
+     "Cadena 3 Argentina",
+     "iProfesional",
+     "qpasó"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd0kxYWpHQjhmNmwwZ2xtdDFWUldIYmlZY21RTUdaWlcteVZ1aU9UcldjckJGb1VfbktUd0p0WVlNOXlWbjNKQ3MxNDFiUDVsbFBuRHNzZUpfLVRHZWUwMjZkSmFhUlBqNDA3d1hudjUwYVVHUjBaRzdtY0dVVmF4RXROWUhzRzNWN0pmZTVwaEFhSWNzYnloVW1zWGt2MmZnYldYdXhKcmpKTkpwWnBqS2FvNWVjMUN2eGprYm5SVEk0UWUzclpDZlFWblNMYWtVSUEwS0J6bURqVXBM0gH3AUFVX3lxTE5EWHVXdkhkWHpka3AzQnJfRTA3WjBVQ2U3bFZqR05PMEwzSV9fRk16YnpzUHpZaHJqVm9lcy1CYlJCODlzNW03bUoyTHZmaWdnVmh1S1Blam5WWGRSZmhMWnoxZGI2dHAtalZxMjN4aVNMNzdZczFsMjF1alV6YUt5OWpGZUw1MXBiOVZVWk5FWllMTU5oWmNBLTdtZUV6RjhWNVNMM1NLMlZ5YXBWSENsMDZjOU9NRzFxSF9MX1ptWkJuRUdaem1KZG5wTFhmR21jajVnNlBtOEpKLU5fa0xXckFXdXFhU3lXQVl1VWFpYTFXai0xZk0?oc=5",
+    "tema": "economia"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "economia"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 45
   }
  },
  "fotos_pedidas": {
@@ -6595,11 +6669,11 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 2,
+  "publicaciones": 0,
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 0,
-  "t": "2026-12-10T09:29:43-03:00"
+  "t": "2026-12-10T09:54:27-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-09",
