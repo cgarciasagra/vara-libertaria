@@ -1,0 +1,73 @@
+{
+"id": "mitre-20261211-091026",
+"fecha": "2026-12-11T09:10:26-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 09:10",
+"resumen": "Entrevista a un empresario de la construcción que destaca el éxito de su compañía industrial a pesar de la crisis sectorial, elogiando además las reformas laborales y criticando el pesimismo general.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Guillermo Laborda (columnista)",
+"Pablo Ostapovich (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "La reforma laboral y los cambios impositivos son necesarios y positivos para el país, frenando la industria del juicio.",
+"quien": "Pablo Ostapovich",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"cerca de dos mil empleados, mil doscientos de la metal"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:00",
+"fin": "13:35",
+"quien": "Pablo Ostapovich",
+"cita": "realmente se están haciendo cambios estratégicos para adelante, que van a dejar consecuencias muy buenas, el cambio de la ley laboral realmente fue excelente, porque la industria del juicio es tremenda, arruina muchísima gente y todos los extremos de la vida son malos. Que haz la justicia laboral me parece razonable, pero extralimitarse no, extralimitarse.",
+"tipo": "dato",
+"tema": "Elogio a la reforma laboral",
+"por_que_explota": "Indigna a los sindicalistas y defensores de la industria del juicio, pero es oro puro para mostrar que el sector privado productivo avala la flexibilización.",
+"respuesta_posible": "El que arruina al laburante es el juicio laboral inventado, no el empresario que quiere invertir.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 780.0,
+"fin_s": 815.0,
+"clip": "clip-mitre-20261211-0910-0"
+},
+{
+"inicio": "11:41",
+"fin": "12:12",
+"quien": "Pablo Ostapovich",
+"cita": "se comunica mucho la mala onda en vez de lo bueno por eso parezco un bicho raro yo pero dije lo que siento la verdad que pero de chiquito, que de chiquito me explicaban que no podemos porque sos pobre, porque no podés porque no estudiaste, me explicaban y yo decía, ¿por qué no? entonces apliqué, lo aprendí de cuando era chiquito la mejor fuerza, que es la fuerza de la voluntad siempre se puede",
+"tipo": "confesion",
+"tema": "Cultura del esfuerzo y superación",
+"por_que_explota": "Genera empatía masiva y rompe con la narrativa victimista instalada en los medios tradicionales.",
+"respuesta_posible": "Meritocracia pura y dura contra la ideología del pobrismo estatal.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 701.0,
+"fin_s": 732.0,
+"clip": "clip-mitre-20261211-0910-1"
+},
+{
+"inicio": "14:10",
+"fin": "14:36",
+"quien": "Pablo Ostapovich",
+"cita": "yo no quiero ser como el argentino, como el tango, que llora, que llora, no lloro, y bueno, esta es la realidad, vemos cómo nos adaptamos, nuestro argentino es alto, que con el tiempo va a ir decreciendo",
+"tipo": "chicana",
+"tema": "Crítica a la queja argentina",
+"por_que_explota": "Descoloca a los eternos quejosos de la crisis y choca contra el relato de terraplén económico.",
+"respuesta_posible": "Menos llorar, más adaptarse y laburar.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 850.0,
+"fin_s": 876.0,
+"clip": "clip-mitre-20261211-0910-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
