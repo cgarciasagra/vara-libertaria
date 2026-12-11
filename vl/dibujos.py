@@ -18,6 +18,7 @@ from .comun import RAIZ, log, slug
 # siempre ("Imagen generada con IA") y YouTube las recibe declaradas como contenido sintético (vl/youtube.py).
 CREDITO = "Imagen generada con IA"
 MODELO_IMG = "@cf/black-forest-labs/flux-1-schnell"
+PASOS = 4      # flux-schnell está hecho para 1-4 pasos: con 8 cada imagen costaba casi el doble del cupo diario, sin mejora visible
 # Todo en POSITIVO: el modelo (flux) no entiende negaciones y lo que se nombra aparece ("not a cartoon" invoca caricaturas,
 # "no faces" pone caras). Muestra #341: "never the US Capitol" dibujó el Capitolio.
 ESTILO = ("hyperrealistic photograph, photorealistic cinematic still, shot on a full-frame cinema camera, 35mm lens, natural motivated lighting, "
@@ -67,7 +68,7 @@ def dibujar(descripcion):
     from io import BytesIO
     from . import bancos
     try:
-        r = requests.post(_url(MODELO_IMG), headers=_h(), json={"prompt": descripcion + ". " + ESTILO, "steps": 8}, timeout=120)
+        r = requests.post(_url(MODELO_IMG), headers=_h(), json={"prompt": descripcion + ". " + ESTILO, "steps": PASOS}, timeout=120)
         r.raise_for_status()
         im = Image.open(BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
     except Exception as e:
