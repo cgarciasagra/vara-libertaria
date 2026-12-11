@@ -58,7 +58,78 @@ def puntaje(v, ref=None):
     except Exception:
         n = 7.0
     h = edad_horas(v, ref)
-    return round(n - next(d for lim, d in DESCUENTO if h < lim), 2)
+    return round(n - next(d for lim, d in DESCUENTO if h < lim) + bono_rinde(v), 2)
+
+
+def bono_rinde(v):
+    """11/12 (dueño): lo que ya le funcionó al canal sube. 'rinde' = vistas por hora del corte contra la mediana de los
+    últimos videos de ese canal (1 = normal). x2 → +1 punto, x4 o más → +2; si rindió menos de la mitad, -0,5."""
+    import math
+    try:
+        r = float(v.get("rinde") or 0)
+    except Exception:
+        return 0.0
+    if not r:
+        return 0.0
+    return -0.5 if r < 0.5 else round(min(2.0, max(0.0, math.log2(r))), 2)
+
+
+def rendimiento(c=None, horas=36):
+    """Corre en GitHub (YOUTUBE_API_KEY, gratis: ~2 unidades por canal de 10.000 diarias). Para los cortes de YouTube de
+    las últimas 'horas' (sobre todo la TV de anoche): vistas, me gusta y comentarios de ahora, y cuánto rindieron contra
+    lo normal de su canal. Así a la mañana sube el que más funcionó y el reel propio sale de eso."""
+    import statistics
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if not key:
+        log("Rendimiento de cortes: sin YOUTUBE_API_KEY"); return 0
+    api = "https://www.googleapis.com/youtube/v3/"
+    ind, ref = catalogo(), ahora()
+    elegidos = {k: v for k, v in ind.items() if v.get("yt_id") and not v.get("usado") and edad_horas(v, ref) <= horas}
+    if not elegidos:
+        return 0
+
+    def stats(ids):
+        out = {}
+        for i in range(0, len(ids), 50):
+            j = requests.get(api + "videos", params={"part": "statistics,snippet", "id": ",".join(ids[i:i + 50]), "key": key},
+                             timeout=30).json()
+            for it in j.get("items", []):
+                st, sn = it.get("statistics", {}), it.get("snippet", {})
+                try:
+                    from .comun import desde_iso
+                    horas_sub = max(1.0, (ref - desde_iso(sn["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)
+                except Exception:
+                    horas_sub = 12.0
+                out[it["id"]] = {"vistas": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)),
+                                 "comentarios": int(st.get("commentCount", 0)), "horas": round(horas_sub, 1),
+                                 "canal_id": sn.get("channelId", "")}
+        return out
+    try:
+        propios_ = stats([v["yt_id"] for v in elegidos.values()])
+        base = {}
+        for canal_id in {x["canal_id"] for x in propios_.values() if x["canal_id"]}:
+            j = requests.get(api + "playlistItems", params={"part": "contentDetails", "playlistId": "UU" + canal_id[2:],
+                                                             "maxResults": 25, "key": key}, timeout=30).json()
+            ids = [it["contentDetails"]["videoId"] for it in j.get("items", [])]
+            vel = [x["vistas"] / x["horas"] for x in stats(ids).values() if x["horas"] >= 2]
+            if len(vel) >= 5:
+                base[canal_id] = statistics.median(vel) or 1.0
+    except Exception as e:
+        log("Rendimiento de cortes: YouTube no respondió (%s)" % str(e)[:120]); return 0
+    n = 0
+    for k, v in elegidos.items():
+        x = propios_.get(v["yt_id"])
+        if not x:
+            continue
+        v["stats"] = {kk: x[kk] for kk in ("vistas", "likes", "comentarios", "horas")}
+        if x["canal_id"] in base and x["horas"] >= 2:
+            v["rinde"] = round((x["vistas"] / x["horas"]) / base[x["canal_id"]], 2)
+            n += 1
+    _guardar(ind)
+    top = sorted(((k, v) for k, v in elegidos.items() if v.get("rinde")), key=lambda kv: -kv[1]["rinde"])[:5]
+    log("📈 Rendimiento de cortes: %d medidos. Los que más funcionaron: %s" % (n, " | ".join(
+        "%s x%.1f (%s, %d vistas)" % (v.get("canal", "")[:30], v["rinde"], (v.get("tema") or "")[:40], v["stats"]["vistas"]) for k, v in top)))
+    return n
 
 
 def fuente_vigente(v, nombres=None):
@@ -526,7 +597,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": (elec.get("quien") or "").strip(),
                             "entrevistador": (elec.get("entrevistador") or "").strip(),
                             "canal": (("%s, %s" % (elec["programa"].strip(), f["nombre"])) if (elec.get("programa") or "").strip() else f["nombre"]),
-                            "fuente": f["nombre"], "tipo_fuente": f.get("tipo", ""), "capturas": caps,
+                            "fuente": f["nombre"], "tipo_fuente": f.get("tipo", ""), "capturas": caps, "yt_id": vid,
                             "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
                             "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
@@ -641,6 +712,8 @@ if __name__ == "__main__":
                     raise
                 log("Radio con video: falló la pasada (%s)" % str(e)[:200])
         print(propios(c), buscar_nuevos(c, maximo=2, presupuesto_seg=int(os.environ.get("VL_CLIPS_SEG") or 600)))
+    elif a == "rendimiento":
+        print(rendimiento(c))
     elif a == "radio-video":
         from . import radio_video
         print(radio_video.completar(c))

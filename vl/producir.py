@@ -808,6 +808,19 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
     # día flojo de noticias: en vez de un reel tibio, (11/12, dueño) lo mejor que se dijo al aire en las radios y la TV
     # desde anoche (los programas políticos nocturnos); si tampoco hay un fragmento bueno, humor (cuentito o chiste sobre un condenado K)
     flojas = not (forzar_cands or guion_dado) and (not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35))
+    # 11/12 (dueño): a la mañana, si un corte de anoche (TV o radio) le funcionó MUY bien a su canal (x2 o más de vistas
+    # por hora que lo normal), el reel de la mañana sale de eso, contado con nuestro estilo
+    if not (forzar_cands or guion_dado or prueba) and ahora().hour < 12 and elec.get("angulo") != "clip":
+        try:
+            from . import clips as _cl, temario
+            top = _cl.ranking()[:1]
+            if top and float(top[0][1].get("rinde") or 0) >= 2 and float(top[0][1].get("nota") or 0) >= 7:
+                cc = temario.con_clip(cands, c)
+                if cc:
+                    cands, elec["angulo"], flojas = cc, "clip", False
+                    log("Mañana: el reel sale del corte que más funcionó anoche (%s, x%.1f)" % (top[0][1].get("canal", "")[:40], float(top[0][1]["rinde"])))
+        except Exception as e:
+            log("Corte de anoche no aplicado:", str(e)[:120])
     if flojas and not prueba:
         try:
             from . import temario
