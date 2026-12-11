@@ -297,9 +297,12 @@ class Elector:
         desc = (desc or "").strip()
         if not desc or n <= 0:
             return []
-        # 10/12 (dueño): para cosas y escenas, PRIMERO la imagen IA hiperrealista (como mucho 2 por escena, por el cupo
-        # diario de Cloudflare); solo si no sale o no hay crédito, una toma de video o una foto real, siempre verificadas
-        out = self._dibujos(desc, min(self.IA_POR_ESCENA, n))
+        # 11/12 (dueño): PRIMERO las fotos de la biblioteca de escenas que él aprobó a mano (fx/escenas.py): no gastan cupo.
+        # 10/12 (dueño): después la imagen IA hiperrealista (como mucho 2 por escena, por el cupo diario de Cloudflare);
+        # solo si no sale o no hay crédito, una toma de video o una foto real, siempre verificadas
+        out = self._biblioteca(desc, n)
+        if len(out) < n:
+            out += self._dibujos(desc, min(self.IA_POR_ESCENA, n - len(out)))
         if len(out) < n:
             v = self.video_hd(escena=desc) or self.vieja(escena=desc)
             if v:
@@ -394,6 +397,19 @@ class Elector:
             ruta = os.path.join(RAIZ, cat[k]["archivo"])
             out.append(self._tomar({"src": ruta, "tipo": "foto", "credito": dibujos.CREDITO, "_k": k, "dibujo": True}))
         return out
+
+    def _biblioteca(self, desc, n):
+        if self.idioma != "es":
+            return []          # la biblioteca es de escenas argentinas
+        try:
+            from . import escenas
+            fotos = escenas.elegir(desc, self.usados, n)
+        except Exception as e:
+            log("Biblioteca de escenas: %s" % str(e)[:100])
+            return []
+        if fotos:
+            log("📚 Escena de la biblioteca aprobada (%s): %d foto(s) para «%s»" % (fotos[0]["tema"], len(fotos), desc[:50]))
+        return [self._tomar({"src": f["src"], "tipo": "foto", "credito": f["credito"]}) for f in fotos]
 
     def _fotos_escena(self, desc, n):
         out = []
