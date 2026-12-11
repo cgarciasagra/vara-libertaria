@@ -33,6 +33,10 @@ def preparar_medios(rid, spec):
     for b in spec["beats"]:
         if (b.get("clip") or {}).get("cara"):
             copia(b["clip"]["cara"])
+        for m in (b.get("clip") or {}).get("caras") or []:      # varias caras de quien habla: rotan en la cita de audio
+            copia(m)
+        if (b.get("clip") or {}).get("caras"):
+            b["clip"]["caras"] = [m for m in b["clip"]["caras"] if m.get("src")]
         for m in b.get("media") or []:
             copia(m)
             if m.get("fondo"):

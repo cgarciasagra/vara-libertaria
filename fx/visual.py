@@ -309,6 +309,34 @@ def _clip_quien(cl):
     return q
 
 
+def _caras_de(el, quien, cat, c, n=4):
+    """Varias fotos FIJAS de quien habla, para rotarlas en una cita de solo audio (que no quede quieta):
+    fotos libres verificadas + cuadros congelados de sus propios videos (verificados por la IA). Nunca la cara de otro."""
+    out, vistos = [], set()
+
+    def sumar(m):
+        if m and m.get("src") and m["src"] not in vistos:
+            vistos.add(m["src"]); out.append(m)
+    try:
+        sumar(el.foto(slug(quien, 40)))
+        sumar(el.foto(slug(quien, 40)))                  # otra del catálogo, si hay (la anterior quedó usada)
+        sumar(el.foto(slug(quien, 40), recorte=True))
+        if not out:
+            sumar(el.foto_web(quien))
+    except Exception as e:
+        log("Fotos de %s: %s" % (quien, str(e)[:80]))
+    try:
+        from . import caras_video
+        ref = next((m["src"] for m in out if m.get("tipo") == "foto"), None)
+        for ruta in caras_video.de_videos(quien, cat, c, referencia=ref, n=max(1, n - len(out))):
+            sumar({"src": ruta, "tipo": "foto", "foco": [.5, .42], "credito": "", "_k": "cara:" + os.path.basename(ruta)})
+    except Exception as e:
+        log("Cuadros de %s: %s" % (quien, str(e)[:80]))
+    if len(out) > 1:
+        log("🧑 %d imágenes de %s para rotar en la cita" % (len(out), quien))
+    return out[:n]
+
+
 def _video_clip(cl, b):
     """El video del mismo tramo que suena (vl.clips guarda video y audio del mismo archivo, así comparten el tiempo).
     'inicio' = segundo del archivo donde arranca el tramo; el motor busca cuadro a cuadro desde ahí."""
@@ -386,9 +414,10 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
                 x["credito"] = vid["credito"]
             else:
                 if quien:
-                    cara = el.foto(slug(quien, 40)) or el.foto(slug(quien, 40), recorte=True) or el.foto_web(quien)
-                    if cara:
-                        x["clip"]["cara"] = cara
+                    caras = _caras_de(el, quien, cat, c)
+                    if caras:
+                        x["clip"]["cara"] = caras[0]
+                        x["clip"]["caras"] = caras      # el motor las rota (fotos FIJAS: nunca video de otro momento)
                 x["credito"] = clips.credito(cl, "Audio: " if p["idioma"] == "es" else "Audio: ")
         else:
             im = dict(b.get("imagen") or {})
