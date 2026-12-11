@@ -1,0 +1,43 @@
+{
+"id": "mitre-20261211-095939",
+"fecha": "2026-12-11T09:59:39-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 09:59",
+"resumen": "El programa transcurre entre comentarios de espectáculos, anécdotas de perros y videos virales de famosos, cerrando con un breve análisis económico sobre la caída en los mercados financieros de Nueva York.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Un columnista (comentarios de espectáculos y economía)"
+],
+"argumentos": [
+{
+"tesis": "Los mercados financieros en Estados Unidos atraviesan un diciembre muy negativo por tasas de la Reserva Federal y dudas sobre inteligencia artificial.",
+"quien": "un columnista",
+"postura": "neutral",
+"datos_citados": [
+"El peor inicio de diciembre desde 1980",
+"La tasa de 10 años está en 4.92"
+]
+}
+],
+"momentos": [
+{
+"inicio": "05:31",
+"fin": "06:21",
+"quien": "el columnista",
+"cita": "¿Sabes cuál es la mentira más grande que nos vendieron sobre el amor? ¿Cuál? Que debe ser perfecto, como en las películas. Pero la verdad es muy diferente. No es una explosión de fuegos artificiales que nunca se apaga. Es despertarte cada día y elegir a esa persona.",
+"tipo": "chicana",
+"tema": "Operativo lavandina de políticos",
+"por_que_explota": "Ironiza sobre los videos románticos de políticos intentando lavar su imagen pública en redes sociales.",
+"respuesta_posible": "El kirchnerismo usa puesta en escena romántica para tapar la corrupción.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 331.0,
+"fin_s": 381.0,
+"clip": "clip-mitre-20261211-0959-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
