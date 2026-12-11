@@ -1,0 +1,43 @@
+{
+"id": "am750-20261211-161412",
+"fecha": "2026-12-11T16:14:12-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 16:13",
+"resumen": "En este tramo de la tarde de AM 750, se entrevista al exsecretario de Malvinas Guillermo Carmona sobre las amenazas británicas de represalias económicas a la Argentina. Carmona critica duramente la gestión exterior del gobierno de Milei, calificándola de torpe y autolesiva.",
+"hablantes": [
+"la conductora (Nora Veiras)",
+"el entrevistado (Guillermo Carmona, exsecretario de Malvinas)",
+"oyentes (a través de mensajes leídos)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Milei maneja la política exterior sobre Malvinas de manera temeraria y perniciosa.",
+"quien": "Guillermo Carmona",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"informe del medio británico Telegraph sobre represalias económicas"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:48",
+"fin": "18:31",
+"quien": "Guillermo Carmona",
+"cita": "Yo tengo la impresión, Nora, de que se está escalando la situación de confrontación de una manera que resulta inconveniente a los intereses argentinos. Es más, creo que mi ley les da pretextos a los británicos para adoptar posiciones y medidas en contra de nuestro país, tratando de aprovechar las torpezas, la mala praxis diplomática, tratando de aprovechar los malos pasos que ha dado el gobierno de mi ley.",
+"tipo": "critica",
+"tema": "Crítica a la diplomacia de Milei con Malvinas",
+"por_que_explota": "El exfuncionario K responsabiliza directamente a Javier Milei de darle excusas a los británicos por su supuesta mala praxis.",
+"respuesta_posible": "El kirchnerismo gobernó décadas sin recuperar nada y ahora culpan al gobierno actual por defender la soberanía con firmeza.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1068.0,
+"fin_s": 1111.0,
+"clip": "clip-am750-20261211-1614-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
