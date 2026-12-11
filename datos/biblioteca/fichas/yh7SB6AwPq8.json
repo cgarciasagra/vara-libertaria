@@ -68,5 +68,36 @@
  "x_debate": 3.04,
  "url": "https://www.youtube.com/watch?v=yh7SB6AwPq8",
  "analizado": "2026-12-10T15:05:19-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "La explicación sobre la caída de la base monetaria, la falta de demanda de pesos y por qué el gobierno no emite más dinero para reactivar el consumo.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Sectores que defienden el consumo popular y jubilados",
+    "que_los_enoja": "Se argumente que la gente no quiere pesos o compra dólares, cuando el 70% o 90% de la población no tiene ahorros, está endeudada, no le alcanza para comer y gasta todo su ingreso en la economía real.",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Ciudadanos críticos de la carga fiscal",
+    "que_los_enoja": "Los altos impuestos, la falta de reducción del gasto provincial y los sueldos elevados de los políticos.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Otros usuarios argumentan que emitir más pesos solo generaría más inflación, que la gente ya consume lo que necesita, y que la caída del consumo se debe a un cambio en la propensión al ahorro o a la falta de confianza histórica en la moneda.",
+  "pelea": "Discuten sobre si la falta de demanda de pesos es generalizada o si aplica solo al sector que puede ahorrar, y si emitir dinero para jubilados o sectores vulnerables reactivaría la economía real o desataría nuevamente la inflación.",
+  "palabras_del_publico": [
+   "No hay plata",
+   "La gente común consumiría mas",
+   "No hay demanda de pesos",
+   "El 70% de la población no le alcanza para comer",
+   "Jubilados de la minima no compran dolares",
+   "Dólar regalado",
+   "Falta de confianza",
+   "La economia real",
+   "Propension al ahorro"
+  ],
+  "que_se_comparte": "La visión sobre la diferencia entre el sector de la población que puede dolarizar/ahorrar y la gran mayoría que está endeudada y no le alcanza para comer.",
+  "humor": "Ironías sobre la desconexión entre la macroeconomía y la realidad diaria de los ciudadanos ('El dólar está regalado', 'Este tipo de cambio me acerca a Miami y me aleja de Bariloche')."
+ }
 }

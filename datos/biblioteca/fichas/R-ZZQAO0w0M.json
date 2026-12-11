@@ -1,0 +1,119 @@
+{
+ "tema": "Denuncia sobre el robo de ayuda humanitaria por parte de la dictadura venezolana durante una catástrofe",
+ "es_politico": true,
+ "gancho": {
+  "texto": "están robando la mercadería, los medicamentos y que no nos dejan llegar a los grupos de socorro",
+  "visual": "Pantalla dividida con un hombre mayor gesticulando con enojo arriba, el streamer atento abajo a la izquierda y videos de catástrofes y saqueos a la derecha",
+  "tipo": "indignacion",
+  "por_que_engancha": "Ataca directamente con una acusación grave de robo en medio de una situación de sufrimiento extremo, generando rechazo instantáneo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Denuncia que se roban la mercadería y medicamentos en zonas de catástrofe."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Señala el mal funcionamiento del sistema de rescate de la narcodictadura venezolana."
+  },
+  {
+   "seg": 12,
+   "funcion": "prueba",
+   "que_pasa": "Menciona que Donald Trump tiene información secreta de la CIA en su escritorio."
+  },
+  {
+   "seg": 16,
+   "funcion": "cierre",
+   "que_pasa": "Llamado a mirar el video completo mediante flecha indicadora y CTA."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 22,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Voz grave, firme, con tono de denuncia e indignación continua"
+ },
+ "recursos": [
+  "pantalla dividida en tres",
+  "texto dinámico resaltado palabra por palabra en la parte inferior",
+  "flecha roja gigante apuntando al llamado a la acción",
+  "reacción en vivo de streamer"
+ ],
+ "tono": "Denuncia indignada",
+ "remate": "adiós dado cabello",
+ "que_comentan": "La gente expresa indignación absoluta contra el régimen venezolano, tildándolos de ruines, ladrones e inhumanos, y piden intervención o justicia.",
+ "formula": "denuncia de robo en crisis + complicidad del régimen + mención a poder internacional + CTA",
+ "por_que_funciono": [
+  "Combina una tragedia humanitaria con la denuncia de corrupción flagrante.",
+  "Utiliza un formato dinámico de pantalla dividida que mantiene la atención dividida entre la denuncia, la reacción y las imágenes impactantes.",
+  "El ritmo es acelerado y la edición de subtítulos resalta los conceptos clave."
+ ],
+ "chicanas": [
+  {
+   "texto": "sistema de rescate de la narcodictadura venezolana",
+   "autor": "Orador principal",
+   "blanco": "Gobierno de Venezuela",
+   "minuto": "0:09",
+   "contexto": "Hablando de la ineficiencia y corrupción en emergencias",
+   "tipo": "apodo",
+   "por_que_funciona": "Define al gobierno directamente como un cartel criminal dedicado al narcotráfico y la opresión."
+  }
+ ],
+ "transcripcion": "[0:00] están robando la mercadería, los medicamentos y que no nos dejan llegar a los grupos de socorro a los lugares donde está la gente, [0:07] que está actuando muy mal el sistema de rescate de la narcodictadura venezolana. [0:12] Donald Trump tiene en su escritorio una información dada por la Secretaría de Estado, [0:18] entiendo que la va a ser confirmar por la estructura de la CIA. [0:21] adiós dado cabello",
+ "publico": {
+  "que_dispara": "El robo de ayuda humanitaria y medicamentos a personas afectadas por catástrofes.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y simpatizantes opositores al régimen",
+    "que_los_enoja": "La falta de empatía y el lucro con la desgracia ajena por parte de los gobernantes y policías",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Aparecen cuestionamientos aislados sobre si Maduro ya no estaba o dudas sobre la intervención extranjera.",
+  "pelea": "Discusión sobre la maldad intrínseca del socialismo/comunismo y la necesidad de intervención internacional.",
+  "palabras_del_publico": [
+   "corrupción",
+   "narcodictadores",
+   "inhumanos",
+   "ladrones",
+   "malditos",
+   "sociolistos"
+  ],
+  "que_se_comparte": "La denuncia sobre el robo a los damnificados y la complicidad de los policías.",
+  "humor": "Ironías sobre la inutilidad y maldad de los gobernantes socialistas."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Hombre mayor sonriendo arriba y streamer serio abajo",
+  "encuadre": "pantalla dividida vertical con tres recuadros",
+  "colores": "rojo, negro, blanco",
+  "recursos": [
+   "logo de suscripción",
+   "campana de notificaciones",
+   "imagen de ruinas"
+  ],
+  "por_que_hace_tocar": "El contraste entre una cara sonriente y una catástrofe genera curiosidad y desconcierto."
+ },
+ "id": "R-ZZQAO0w0M",
+ "canal": "Fran Fijap",
+ "canal_id": "UC0sLSGnT5u_yChwKjBSJ8jw",
+ "bando": "afin",
+ "titulo": "¡TRUMP LO SABE! CHAVISTAS ROBAN AYUDA HUMANITARIA TRAS EL TERREMOTO",
+ "fecha": "2026-06-27T01:54:10Z",
+ "vistas": 402995,
+ "likes": 9786,
+ "comentarios": 347,
+ "dur": 23,
+ "formato": "corto",
+ "x": 11.21,
+ "x_debate": 0.58,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=R-ZZQAO0w0M",
+ "analizado": "2026-12-11T15:00:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

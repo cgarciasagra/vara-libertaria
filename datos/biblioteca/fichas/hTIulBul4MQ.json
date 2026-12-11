@@ -68,5 +68,35 @@
  "x_debate": 0.97,
  "url": "https://www.youtube.com/watch?v=hTIulBul4MQ",
  "analizado": "2026-12-10T20:48:49-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "La muerte del músico Walter Acevedo en un accidente en la Ruta 2 y la falta de mención de su nombre o detalles en algunos fragmentos del video.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Parte de la audiencia",
+    "que_los_enoja": "La falta de información clara sobre la identidad del músico en la nota periodística y la ligereza o falta de desarrollo de la noticia.",
+    "nivel": 7
+   },
+   {
+    "quien_se_enoja": "Usuarios críticos",
+    "que_los_enoja": "La imprudencia al conducir a alta velocidad o la especulación con teorías sobre el accidente.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Se especula sobre las causas del siniestro, sugiriendo desde cansancio, sueño, uso de celular, consumo de alcohol, hasta efectos de las vacunas o fallas humanas.",
+  "pelea": "Discuten sobre las causas reales del accidente vial (exceso de velocidad, distracciones, problemas de salud o teorías conspirativas) y la mala calidad informativa del medio al no nombrar al artista rápidamente.",
+  "palabras_del_publico": [
+   "QDEP",
+   "MIS CONDOLENCIAS A SÚS FAMILIARES",
+   "Qué Verga perdes el control",
+   "Falta desarrollo de la noticia",
+   "Pueden decir el nombre del músico",
+   "Si andan como locos a toda velocidad",
+   "Un volantazo con una 4X4 es vuelco seguro",
+   "Xq carajjjo no dicen el nombre"
+  ],
+  "que_se_comparte": "El pésame a la familia y la consternación por la tragedia, así como los interrogantes sobre cómo perdió el control de la camioneta.",
+  "humor": "Comentarios irónicos sobre la pérdida de control del vehículo y las múltiples hipótesis que maneja la gente para justificar el accidente."
+ }
 }

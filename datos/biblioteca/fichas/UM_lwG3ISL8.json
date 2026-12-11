@@ -1,0 +1,119 @@
+{
+ "tema": "Flor Vigna responde con humor y naturalidad a un intento de exponerla por usar ropa y accesorios 'truchos' comprados en Once.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Uso todas cosas truchas que compro en ONCE",
+  "visual": "Una de las conductoras con anteojos negros y pelo rojo gesticula hablando cerca del micrófono.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga inmediata por la admisión desinhibida de usar imitaciones en un entorno de famosos donde se suele caretearla."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se introduce el tema central con la placa de texto sobre el uso de cosas truchas."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Nati Jota cuestiona a Flor Vigna sobre sus accesorios y marcas."
+  },
+  {
+   "seg": 11,
+   "funcion": "giro",
+   "que_pasa": "Flor Vigna reafirma con orgullo que le encanta comprar cosas truchas de Once."
+  },
+  {
+   "seg": 20,
+   "funcion": "remate",
+   "que_pasa": "Flor le revolea los anteojos en broma a la mesa generando risas y distensión."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 26,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, energética, divertida y relajada."
+ },
+ "recursos": [
+  "texto destacado en pantalla",
+  "zoom rápido en la cara",
+  "interacción física con objetos (tirar anteojos)",
+  "risas de fondo"
+ ],
+ "tono": "Humorístico, relajado, irónico.",
+ "remate": "No hace falta que tires el anteojo.",
+ "que_comentan": "Debaten sobre la mala onda o actitud pasivo-agresiva de Nati Jota al intentar exponerla, y celebran la soltura, simpatía y autenticidad de Flor Vigna para esquivar la mala leche.",
+ "formula": "Pregunta malintencionada + respuesta sin filtro y con humor + remate gestual disruptivo.",
+ "por_que_funciono": [
+  "Expone una situación cotidiana y de clase relatable (comprar en Once).",
+  "Muestra una dinámica interpersonal tensa pero resuelta con carisma.",
+  "La autenticidad de Flor Vigna desarma por completo la chicana."
+ ],
+ "chicanas": [
+  {
+   "texto": "Uso todas cosas truchas que compro en ONCE",
+   "autor": "Flor Vigna",
+   "blanco": "Los consumos caretas de marcas",
+   "minuto": "0:01",
+   "contexto": "Ante la consulta sobre si usa cosas de marca.",
+   "tipo": "ironia",
+   "por_que_funciona": "Se adelanta y se ríe de sí misma antes de que la juzguen."
+  }
+ ],
+ "transcripcion": "[0:00] Te vio con muchas cosas de marca [0:01] Todas truchas [0:02] ¿En serio? [0:03] ¿Sabés qué te iba a volar? [0:04] Porque te veo el cinturón también [0:07] Todas truchas [0:08] Nada es verdadero [0:09] Me encanta comprar cosas truchas [0:10] O sea... [0:13] O sea, no cosas que no sean de marca, cosas truchas, falsa marca [0:15] Cosas de Once que vas y haces... [0:17] Y tienen la misma, la misma marquita [0:18] Pasa chivo, pasa chivo [0:21] Que los tiras y no pasa nada [0:23] No hace falta que tires el anteojo [0:25]",
+ "publico": {
+  "que_dispara": "La actitud pasivo-agresiva de la entrevistadora al intentar dejar en evidencia a Flor Vigna y la forma en que esta última lo maneja.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "La mala onda y la pregunta pasivo-agresiva de Nati Jota para intentar hacer quedar mal a Flor Vigna.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Algunos comentan sobre el peligro de usar anteojos truchos que no protegen la vista.",
+  "pelea": "Si Nati Jota tuvo mala leche o envidia hacia Flor Vigna, y si está bien o mal usar cosas truchas.",
+  "palabras_del_publico": [
+   "trunca",
+   "pasivo agresiva",
+   "envidia",
+   "auténtica",
+   "careta",
+   "Once"
+  ],
+  "que_se_compartte": "La naturalidad de Flor Vigna para contestar y descolocar a la mesa.",
+  "humor": "Las bromas sobre revolear los anteojos y comprar en Once."
+ },
+ "miniatura": {
+  "texto": "Uso todas cosas TRUCHAS que compro en ONCE",
+  "palabras": 7,
+  "cara": "Flor Vigna con anteojos negros y sonrisa amplia.",
+  "encuadre": "Plano medio corto en estudio de streaming.",
+  "colores": "Blanco, negro, fucsia y celeste.",
+  "recursos": [
+   "micrófono de estudio",
+   "auriculares",
+   "texto resaltado en la parte inferior"
+  ],
+  "por_que_hace_tocar": "La frase desafiante y divertida sobre comprar cosas truchas en Once genera curiosidad inmediata por saber el contexto de la charla."
+ },
+ "id": "UM_lwG3ISL8",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "LA INESPERADA CONFESIÓN DE FLOR VIGNA",
+ "fecha": "2026-11-16T14:00:34Z",
+ "vistas": 997386,
+ "likes": 10058,
+ "comentarios": 221,
+ "dur": 26,
+ "formato": "corto",
+ "x": 21.51,
+ "x_debate": 0.9,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=UM_lwG3ISL8",
+ "analizado": "2026-12-11T15:03:58-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

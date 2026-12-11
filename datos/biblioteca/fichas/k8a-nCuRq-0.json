@@ -1,0 +1,108 @@
+{
+ "tema": "Motociclista se salva milagrosamente de ser arrollado por un tren gracias a un transeúnte que lo rescata segundos antes",
+ "es_politico": false,
+ "gancho": {
+  "texto": "LA MUERTE LE PASÓ DE COSTADO. DRAMÁTICO RESCATE. MOTOCICLISTA CAE EN LAS VÍAS DEL TREN. ¡SE SALVÓ DE MILAGRO!",
+  "visual": "Placa roja característica de Crónica TV con grandes letras blancas sobre fondo rojo y locución dramática.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera una tensión inmediata combinando imágenes de alto impacto con un título alarmante sobre la vida y la muerte."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Placas rojas con titulares de alto impacto sobre un milagroso rescate."
+  },
+  {
+   "seg": 16,
+   "funcion": "prueba",
+   "que_pasa": "Video de cámara de seguridad que muestra al motociclista tendido sobre las vías."
+  },
+  {
+   "seg": 40,
+   "funcion": "escalada",
+   "que_pasa": "Aparece un hombre corriendo, arriesgando su vida para arrastrar al motociclista justo cuando pasa el tren."
+  },
+  {
+   "seg": 52,
+   "funcion": "giro",
+   "que_pasa": "El tren pasa a milímetros de ambos, mostrando la brutalidad del impacto evitado por segundos."
+  },
+  {
+   "seg": 102,
+   "funcion": "remate",
+   "que_pasa": "Análisis en piso del estudio con repeticiones desde distintos ángulos y reflexión sobre el milagro."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 120,
+  "cortes_por_10s": 1,
+  "texto_in_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dramática, enfática, acelerada y con tono de asombro constante."
+ },
+ "recursos": [
+  "placas rojas de Crónica TV",
+  "repetición en cámara lenta",
+  "zoom sobre las cámaras de seguridad",
+  "pantalla partida con análisis en estudio"
+ ],
+ "tono": "Sensacionalista, de asombro y milagro",
+ "remate": "Obviamente a ese hombre le debe todo ahora, volvió a nacer gracias a él.",
+ "que_comentan": "La gente destaca la heroicidad del rescatista, califica el hecho como un milagro divino y menciona la imprudencia del motociclista.",
+ "formula": "imágenes de alto impacto mundial + relato ultra dramático + rescate in extremis + análisis en piso",
+ "por_que_funciono": [
+  "La crudeza y el suspenso extremo del video de seguridad original.",
+  "El factor heroico inesperado que conmueve a la audiencia.",
+  "El estilo inconfundible y exagerado de Crónica TV para narrar hechos insólitos."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] La muerte le pasó de costado. Dramático rescate. Motociclista cae en las vías del tren. ¡Se salvó de milagro! [0:16] Dios mío, ahí está cae el motociclista... [0:40] Mira, un ángel. Siempre hay un ángel que te salva. [0:48] Lo retira y pasa el tren. El tren que frena pero que no llega a frenar justo. [1:35] Y viene el héroe, el ángel de la guarda que también se puso en riesgo él.",
+ "publico": {
+  "que_dispara": "El salvataje milagroso del motociclista por parte de un transeúnte segundos antes de ser atropellado por el tren.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No aplica",
+  "pelea": "Discusión entre si fue un milagro divino, un ángel enviado por Dios o pura casualidad, sumado a críticas por la imprudencia al manejar.",
+  "palabras_del_publico": [
+   "Esa persona merece una medalla",
+   "héroe",
+   "milagro",
+   "Destino Final",
+   "nació de nuevo",
+   "un ángel enviado por Dios"
+  ],
+  "que_se_compartte": "El fragmento exacto donde el hombre rescata al motociclista en el último segundo.",
+  "humor": "Comentarios comparando la escena con la película Destino Final o bromeando con que la muerte no tenía ganas de trabajar."
+ },
+ "miniatura": {
+  "texto": "DRAMÁTICO RESCATE ¡SE SALVÓ DE MILAGRO! LA MUERTE LE PASÓ DE COSTADO",
+  "palabras": 11,
+  "cara": "ninguna",
+  "encuadre": "plano general de cámara de seguridad mostrando el tren a centímetros de atropellar al motociclista y al rescatista",
+  "colores": "azul, rojo, blanco y gris",
+  "recursos": [
+   "logo del medio en la esquina superior derecha",
+   "cintillo informativo inferior rojo",
+   "miniatura superpuesta de actualidad"
+  ],
+  "por_que_hace_tocar": "Muestra el clímax exacto del peligro con el tren encima de la persona, generando una urgencia visual irresistible."
+ },
+ "id": "k8a-nCuRq-0",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Cayó inconsciente sobre las vías y fue rescatado un segundo antes de ser arrollado",
+ "fecha": "2026-12-04T11:38:22Z",
+ "vistas": 150302,
+ "likes": 866,
+ "comentarios": 156,
+ "dur": 119,
+ "formato": "corto",
+ "x": 30.67,
+ "x_debate": 1.06,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=k8a-nCuRq-0",
+ "analizado": "2026-12-11T15:02:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

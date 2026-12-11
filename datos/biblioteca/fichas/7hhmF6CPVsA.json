@@ -1,0 +1,109 @@
+{
+ "tema": "Fallecimiento en un siniestro vial del arquero juvenil Santino Molina en Catamarca",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Consternación en el fútbol de Catamarca tras el fallecimiento del joven arquero Benjamín Santino Molina a los dieciocho años.",
+  "visual": "Foto del joven arquero con una copa y fondo rojo institucional de la señal MTR.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera impacto inmediato al informar sobre la muerte trágica de un deportista muy joven y destacado en su comunidad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la noticia principal sobre la muerte del arquero Santino Molina a los 18 años."
+  },
+  {
+   "seg": 8,
+   "funcion": "contexto",
+   "que_pasa": "Detalla que ocurrió en un siniestro vial en La Tercena y menciona su consagración como campeón."
+  },
+  {
+   "seg": 21,
+   "funcion": "escalada",
+   "que_pasa": "Enfatiza la corta edad del deportista y el dolor en la comunidad del fútbol chacarero."
+  },
+  {
+   "seg": 44,
+   "funcion": "cierre",
+   "que_pasa": "Indica que las autoridades investigan las causas del accidente y cierra con un mensaje de acompañamiento a la familia."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 65,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución sobria, pausada y respetuosa, con tono formal y solemne."
+ },
+ "recursos": [
+  "transición con placa roja",
+  "tipografía destacada en mayúsculas",
+  "logo institucional permanente",
+  "fotografía del deportista"
+ ],
+ "tono": "Solemne y luctuoso",
+ "remate": "Acompañamos a la familia y a sus compañeros en este difícil momento de profundo dolor y tristeza.",
+ "que_comentan": "La comunidad expresa profundo dolor, envía condolencias a la familia, reza por el descanso del joven y algunos usuarios cuestionan qué está pasando con tantos jóvenes fallecidos.",
+ "formula": "Dato shock sobre tragedia local + contexto deportivo + llamado al respeto y dolor comunitario",
+ "por_que_funciono": [
+  "Trata sobre la pérdida trágica de una joven promesa deportiva, lo cual moviliza emocionalmente a la audiencia.",
+  "El uso de placas visuales claras y música o tono adecuado potencia la empatía y la difusión."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Consternación en el fútbol de Catamarca tras el fallecimiento del joven arquero Benjamín Santino Molina a los dieciocho años.\n[0:08] El deportista perdió la vida este domingo durante un siniestro vial ocurrido en la localidad de La Tercena. El joven arquero era una figura destacada tras consagrarse campeón del torneo anual 2026 en primera división.\n[0:21] La tragedia golpea a la comunidad con la pérdida de un joven de apenas dieciocho años de edad, quien era una promesa del fútbol chacarero en la provincia de Catamarca.\n[0:30] La comunidad del fútbol chacarero atraviesa horas de profundo dolor tras la muerte de Benjamín Santino Molina, informó la prensa local sobre el trágico suceso ocurrido durante la madrugada del domingo en el departamento Fray Mamerto Esquiú.\n[0:45] El fallecimiento del joven deportista genera un fuerte impacto en todo el ámbito deportivo regional. La investigación del siniestro vial continúa bajo la órbita de las autoridades judiciales de la provincia.\n[0:56] La noticia conmueve a todo el ambiente futbolístico local. Acompañamos a la familia y a sus compañeros en este difícil momento de profundo dolor y tristeza.",
+ "publico": {
+  "que_dispara": "La juventud del deportista y la tragedia repentina del accidente vial.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios generales",
+    "que_los_enoja": "La frecuencia con la que jóvenes fallecen en accidentes o sucesos trágicos.",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "No hay confrontación, todos coinciden en el dolor y la solidaridad.",
+  "pelea": "No hay discusiones ideológicas ni peleas en los comentarios.",
+  "palabras_del_publico": [
+   "QEPD",
+   "Q.E.P.D.",
+   "pobre hijo",
+   "tan jovencito",
+   "fuerzas del cielo",
+   "dolor tan grande",
+   "Dios lo tenga en sus brazos",
+   "Qué está pasando con los jóvenes que juegan al fútbol"
+  ],
+  "que_se_compartte": "El mensaje de condolencias y la noticia de la pérdida del joven arquero.",
+  "humor": "Ninguno, el tono es estrictamente de pésame."
+ },
+ "miniatura": {
+  "texto": "DOLOR EN EL FÚTBOL: MURIÓ EL ARQUERO SANTINO MOLINA A LOS 18 AÑOS",
+  "palabras": 12,
+  "cara": "Santino Molina con expresión seria mirando a cámara",
+  "encuadre": "Primer plano",
+  "colores": "Fondo rojo, letras blancas y marco naranja",
+  "recursos": [
+   "logo del medio",
+   "fotografía del deportista"
+  ],
+  "por_que_hace_tocar": "Genera impacto visual inmediato con la foto de un joven deportista y un titular de tragedia que despierta curiosidad y consternación."
+ },
+ "id": "7hhmF6CPVsA",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Dolor en el fútbol: murió el arquero Santino Molina a los 18 años",
+ "fecha": "2026-12-08T15:15:17Z",
+ "vistas": 49705,
+ "likes": 940,
+ "comentarios": 98,
+ "dur": 68,
+ "formato": "corto",
+ "x": 23.06,
+ "x_debate": 2.33,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=7hhmF6CPVsA",
+ "analizado": "2026-12-11T15:04:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
