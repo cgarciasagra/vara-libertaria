@@ -6312,7 +6312,7 @@
   },
   "20261211-110552-en-radio-10-aseguran-que-el-go": {
    "id": "20261211-110552-en-radio-10-aseguran-que-el-go",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-11T11:10:33-03:00",
    "programado": "2026-12-11T13:00:00-03:00",
    "hora": "13:00",
@@ -6523,7 +6523,8 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 88
+   "issue": 88,
+   "motivo_descarte": "el gancho no es bueno no aparece dugan en el video\r\n\r\nEl vie, 11 dic 2026, 11:11, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #88 <https://github.com/cgarciasagra/vara-libertaria/issues/88>\r\n> to @cgarciasagra <https://github.com/cgarciasagra>.\r\n>\r\n> —\r\n> Reply to this email directly, "
   }
  },
  "brazos": {
@@ -6542,7 +6543,7 @@
    },
    "corto": {
     "ok": 0.3395,
-    "mal": 0.9605,
+    "mal": 1.4605000000000001,
     "usos": 8
    },
    "medio": {
@@ -6937,7 +6938,7 @@
   "formato": {
    "pausa_rebate": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 2
    },
    "refuerzo": {
@@ -6999,14 +7000,14 @@
   "motor": {
    "v2": {
     "ok": 0.0,
-    "mal": 0.5,
+    "mal": 1.0,
     "usos": 10
    }
   },
   "estructura": {
    "indignacion_dato_shock": {
     "ok": 4.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1,
     "sembrado": true
    },
@@ -10627,13 +10628,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 11,
-  "nuevos": 159,
-  "respondidos": 4,
-  "errores_lectura": 4,
-  "sin_cupo": 155,
-  "ocultos_por_la_api": 11,
-  "t": "2026-12-11T11:37:38-03:00"
+  "publicaciones": 2,
+  "nuevos": 0,
+  "respondidos": 0,
+  "errores_lectura": 3,
+  "sin_cupo": 0,
+  "t": "2026-12-11T11:45:18-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
