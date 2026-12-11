@@ -278,6 +278,93 @@ def dichos(tope=None):
     return out[:tope] if tope else out
 
 
+# ---------------------------------------------------------------------------
+# HEMEROTECA (11/12, dueño): "lo que dijo la oposición, en tal fecha y en tal programa", para siempre
+# ---------------------------------------------------------------------------
+def _es_rol(q):
+    return not q or bool(re.match(r"^(el|la|un|una|los|las)\b", norm(q))) or norm(q) in ("conductor", "columnista", "oyente")
+
+
+def dichos_del_mapa(horas=24 * 13):
+    """Pasa al archivo permanente lo que dijo la oposición en radio, streams y TV (el mapa se borra a los 14 días).
+    Entra: todo lo dicho en medios opositores y los argumentos 'en contra del gobierno' de cualquier medio, con fecha,
+    programa y medio. Sin IA (no gasta cupo). No se repite: cada dicho tiene su clave."""
+    from . import escucha
+    n = 0
+    for r in escucha.leer_mapa(horas):
+        fecha = str(r.get("fecha", ""))[:10]
+        base = {"fecha": fecha, "programa": r.get("programa", ""), "fuente": r.get("medio", ""), "bando": r.get("bando", ""),
+                "origen": "radio", "cuando": r.get("cuando", "")}
+        if r.get("bando") == "opositor":
+            for m in r.get("momentos") or []:
+                if m.get("cita") and len(m["cita"].split()) >= 8:
+                    guardar_dicho(dict(base, texto=m["cita"], quien=m.get("quien", ""), tema=m.get("tema", ""), tipo=m.get("tipo", ""),
+                                       minuto=m.get("inicio", ""), clip=m.get("clip", ""), fuerza=m.get("nota")),
+                                  "h-%s-%s" % (r["id"], m.get("inicio", "")))
+                    n += 1
+        for i, a in enumerate(r.get("argumentos") or []):
+            if a.get("tesis") and str(a.get("postura", "")).startswith(("en_contra", "anti")):
+                guardar_dicho(dict(base, texto=a["tesis"], quien=a.get("quien", ""), tipo="argumento",
+                                   dato="; ".join(a.get("datos_citados") or [])), "ha-%s-%d" % (r["id"], i))
+                n += 1
+    try:   # los cortes de radio y TV de medios opositores (texto textual, con el día que salió al aire)
+        from vl import clips
+        for k, v in clips.catalogo().items():
+            if v.get("bando") == "opositor" and v.get("texto"):
+                guardar_dicho({"texto": v["texto"], "quien": v.get("quien", ""), "tema": v.get("tema", ""), "programa": v.get("canal", ""),
+                               "fuente": v.get("fuente") or v.get("canal", ""), "fecha": str(v.get("emitido") or v.get("fecha") or "")[:10],
+                               "bando": "opositor", "origen": "corte", "clip": k, "fuerza": v.get("nota")}, "hc-" + k)
+                n += 1
+    except Exception as e:
+        log("Hemeroteca: cortes no disponibles:", str(e)[:100])
+    return n
+
+
+def _fecha_larga(f):
+    MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+    try:
+        a, m, d = f[:10].split("-")
+        return "%d de %s de %s" % (int(d), MES[int(m) - 1], a)
+    except Exception:
+        return f or "fecha sin dato"
+
+
+def hemeroteca(texto, n=8, dias_minimo=2):
+    """Lo que dijeron ANTES las personas y los temas de hoy (al menos 'dias_minimo' días atrás): para 'lo que dijeron vs
+    lo que pasó'. Devuelve (líneas para el guion, textos para el verificador de citas)."""
+    try:
+        from vl import imagenes
+        from vl.imagenes import OFICIALISMO
+        personas = [k for k in imagenes.personas_en(texto or "") if k not in OFICIALISMO]
+    except Exception:
+        personas = []
+    apellidos = [p.split("-")[-1] for p in personas]
+    comunes = {"gobierno", "presidente", "argentina", "argentinos", "nacional", "millones", "entonces", "tambien", "despues",
+               "porque", "cuando", "siempre", "ministro", "diciembre", "noviembre", "anuncio", "politica", "politico", "semana"}
+    palabras = {w for w in re.findall(r"[a-z]{6,}", norm(texto or ""))} - comunes
+    hasta = (ahora() - datetime.timedelta(days=dias_minimo)).strftime("%Y-%m-%d")
+    puntaje = []
+    for d in dichos():
+        if not d.get("texto") or not d.get("fecha") or d["fecha"] > hasta:
+            continue
+        quien, cuerpo = norm(d.get("quien", "")), norm(d.get("texto", "") + " " + d.get("tema", ""))
+        p = 3 * sum(1 for a in apellidos if a in quien) + sum(1 for a in apellidos if a in cuerpo)
+        p += 0.6 * len(palabras & set(re.findall(r"[a-z]{6,}", cuerpo)))
+        if p >= 1.2:               # su apellido, o al menos 2 palabras del tema
+            puntaje.append((p, d))
+    puntaje.sort(key=lambda x: (-x[0], x[1].get("fecha", "")))
+    L, textos = [], []
+    for _, d in puntaje[:n]:
+        quien = d.get("quien", "") if not _es_rol(d.get("quien", "")) else (d.get("quien") or "alguien")
+        prog, fuente = d.get("programa") or "", d.get("fuente") or ""
+        L.append('- El %s, %s dijo en %s%s: "%s"%s' % (
+            _fecha_larga(d["fecha"]), quien, prog or fuente,
+            (" (%s)" % fuente) if prog and fuente and norm(fuente) not in norm(prog) else "",
+            d["texto"][:300], (" · dato: " + d["dato"][:120]) if d.get("dato") else ""))
+        textos.append(d["texto"])
+    return "\n".join(L), textos
+
+
 def _miniatura(vid):
     """La miniatura del video (base64), para aprender qué portada hace tocar. None si no se puede bajar."""
     import base64
@@ -592,6 +679,7 @@ def main():
     desarmar_tanda(c)
     try:
         chicanas_del_mapa()
+        dichos_del_mapa()
     except Exception as e:
         log("Chicanas de la radio:", str(e)[:100])
     try:

@@ -152,6 +152,13 @@ def material(c, est):
                 mats["argumentos"] = mats["argumentos"][:8]      # el argumentario ya los trae ordenados: no repetir
         except Exception as ex:
             log("Argumentario no disponible:", str(ex)[:100])
+        # 11/12 (dueño): lo que la oposición dijo ANTES (con fecha y programa), de las personas y temas de hoy
+        try:
+            from . import biblioteca
+            mats["hemeroteca"], mats["dichos_antes"] = biblioteca.hemeroteca(temas)
+        except Exception as ex:
+            mats["hemeroteca"], mats["dichos_antes"] = "", []
+            log("Hemeroteca no disponible:", str(ex)[:100])
     mats["hechos"] = list((c.get("ia") or {}).get("hechos_historicos") or []) + list((c.get("fx") or {}).get("hechos_extra") or [])
     mats["trampas"] = list(p.get("trampas") or [])
     try:
@@ -197,6 +204,11 @@ def _bloque_material(m, idioma):
                  "—atribuilos: 'según dijo X'—, puntos flojos del rival y cómo rebatirlo). Usalo para darle CONTEXTO y "
                  "ARGUMENTOS al guion, no solo el titular:")
         L.append(m["argumentario"])
+    if m.get("hemeroteca"):
+        L.append("")
+        L.append("HEMEROTECA: lo que la oposición dijo ANTES (textual, con fecha y programa). Sirve para 'lo que dijeron vs lo "
+                 "que pasó' o para mostrar que se contradicen. Si lo usás, decí SIEMPRE cuándo y dónde lo dijo:")
+        L.append(m["hemeroteca"])
     if m["noticias"]:
         L.append("")
         L.append("TODAY'S NEWS:" if en else "NOTICIAS DE HOY:")
@@ -660,7 +672,7 @@ def corpus(mats, g):
     for a in mats["argumentos"]:
         partes.append(a["tesis"] + " " + " ".join(a["datos"]))
     partes += list(mats.get("chicanas") or [])
-    partes += list(mats.get("datos_aire") or [])      # datos dichos al aire (ya filtrados: sus cifras están en lo escuchado)
+    partes += list(mats.get("datos_aire") or []) + list(mats.get("dichos_antes") or [])      # datos dichos al aire (ya filtrados: sus cifras están en lo escuchado)
     cat = clips.catalogo()
     for b in g.get("beats", []):
         if b.get("visual") == "clip" and b.get("clip") in cat:
