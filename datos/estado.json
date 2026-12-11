@@ -6309,6 +6309,221 @@
    "portada": true,
    "issue": 82,
    "motivo_descarte": "no tiene imagen la voz y no vi el promer frame con la portada\r\nsolicitada\r\n\r\nEl vie, 11 dic 2026, 7:41, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #82 <https://github.com/cgarciasagra/vara-libertaria/issues/82>\r\n> to @cgarciasagra <https://github.com/cgarciasagra>.\r\n>\r\n> —\r\n> Reply to"
+  },
+  "20261211-110552-en-radio-10-aseguran-que-el-go": {
+   "id": "20261211-110552-en-radio-10-aseguran-que-el-go",
+   "estado": "pendiente",
+   "creado": "2026-12-11T11:10:33-03:00",
+   "programado": "2026-12-11T13:00:00-03:00",
+   "hora": "13:00",
+   "noticia": {
+    "id": "fx-en-radio-10-aseguran-que-el-gobierno-se-",
+    "titulo": "Duggan llora operetas y los datos lo destrozan",
+    "fuente": "la mañana de Radio 10, Radio 10",
+    "fuentes": [
+     "la mañana de Radio 10, Radio 10"
+    ],
+    "link": "",
+    "tema": "Desafío del conductor al gobierno por la UCA"
+   },
+   "guion": {
+    "formato": "pausa_rebate",
+    "estructura": "indignacion_dato_shock",
+    "fuente_id": "M0",
+    "noticia": null,
+    "tesis": "En Radio 10 aseguran que el Gobierno se achicó frente a la Iglesia, pero la realidad económica demuestra que el relato K se pinchó.",
+    "argumentos": [
+     "El conductor de Radio 10 aseguró que el Gobierno se comió los mocos tras el informe de la UCA.",
+     "Frente a las operetas de la radio, los datos de inflación muestran una baja sostenida que contrasta con el desastre que dejaron."
+    ],
+    "datos_usados": [
+     "Inflación mensual de octubre de 2026: 2,2%"
+    ],
+    "personas": [
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Duggan dijo que Milei se comió los mocos. Mirá la inflación real.",
+      "pantalla": "Se comieron los datos",
+      "acentos": [
+       "se comieron"
+      ],
+      "etiqueta": "OJO",
+      "actuacion": "sobrador, rápido y directo al mentón",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-radio10-20261211-1031-0",
+      "frase": "Era todo mentira. Perdieron. La UCA tenía razón. Hay 44% de pobres.",
+      "pantalla": "Lloran en Radio 10",
+      "texto_parte": "Era todo mentira. Perdieron. La UCA tenía razón. Hay 44% de pobres.",
+      "_nombrados": [],
+      "voz": "«Lloran en Radio 10»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Te arman un operativo berreta en la radio para militar la pobreza que nos legaron.",
+      "pantalla": "Opereta en la radio",
+      "acentos": [
+       "operativo berreta"
+      ],
+      "actuacion": "canchero, cargando al operador de turno",
+      "imagen": {
+       "persona": "",
+       "escena": "radio microphone closeup red lighting"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Mientras lloran en los estudios, la inflación mensual ya bajó a 2,2%.",
+      "dato": {
+       "valor": "2,2%",
+       "label": "Inflación mensual actual",
+       "fuente": "INDEC"
+      },
+      "actuacion": "bajando la voz para tirar el dato duro",
+      "imagen": {
+       "persona": "",
+       "escena": "digital price board dropping arrows"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "El único moco que se tragaron fue volver a perder.",
+      "pantalla": "Se tragaron el relato",
+      "sello": "CHICANA",
+      "actuacion": "filoso y cortante",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Creés que algún día se van a hacer cargo del desastre que dejaron?",
+      "pantalla": "¿Se harán cargo?",
+      "actuacion": "mirando fijo a cámara esperando la respuesta",
+      "imagen": {
+       "persona": "",
+       "escena": "empty desk in newsroom background"
+      }
+     }
+    ],
+    "caption": "En Radio 10 lloran y arman operaciones, pero los datos económicos los dejan en offside. ¿Te quedan dudas de quién gobierna?",
+    "hashtags": [
+     "#Radio10",
+     "#Milei",
+     "#Inflacion",
+     "#KirchnerismoNuncaMas",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "Duggan llora operetas y los datos lo destrozan",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "pausa_rebate",
+    "tono": "indignacion_dato_shock",
+    "motor": "v2",
+    "idea": {
+     "formato": "pausa_rebate",
+     "estructura": "indignacion_dato_shock",
+     "fuente": "M0",
+     "clip": "clip-radio10-20261211-1031-0",
+     "gancho_voz": "Dijo que Milei se comió los mocos. Mirá los datos.",
+     "gancho_pantalla": "Se comió los mocos",
+     "conflicto": "En Radio 10 aseguran que el Gobierno hizo una operación política trucha y que el Presidente se achicó frente a la UCA.",
+     "giro": "Te tiran operativos berretas para militar la pobreza mientras ignoran que bajaron la inflación y el dólar.",
+     "remate": "El único moco que se tragaron fue volver a perder.",
+     "por_que_comentan_los_rivales": "Saltan a defender el informe de la UCA y a putear la gestión económica.",
+     "por_que_comparten_los_propios": "Ideal para mandar al grupo de WhatsApp cuando el kuka repite el relato de la radio.",
+     "datos": [
+      "Inflación mensual de octubre de 2026: 2,2%",
+      "Inflación acumulada de los últimos 12 meses: 33,2%"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 19,
+       "motivo": "Frena bien con frase desafiante de radio, datos duros sólidos de inflación (33,2% anual), genera bronca en rivales y fácil reenvío en WhatsApp."
+      },
+      {
+       "i": 1,
+       "total": 15,
+       "motivo": "Buen tema pero el dato es abstracto (falta número exacto de juicios o costo fiscal), lo que debilita el respaldo."
+      },
+      {
+       "i": 2,
+       "total": 16,
+       "motivo": "Frena por el contraste con la austeridad, pero el respaldo se queda corto al no detallar montos exactos de los bonos del Senado."
+      },
+      {
+       "i": 3,
+       "total": 18,
+       "motivo": "Excelente novedad y respaldo legal firme (Ley 26.659), aunque requiere un segundo más para procesar el impacto geopolítico."
+      },
+      {
+       "i": 4,
+       "total": 11,
+       "motivo": "Demasiado genérico, falta de datos duros específicos. Respaldo menor a 7, descartado por regla estricta."
+      },
+      {
+       "i": 5,
+       "total": 14,
+       "motivo": "Tema político relevante pero carece de un dato documental contundente o fechado exacto en el cuerpo."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Duggan dijo que Milei se comió los mocos. Mirá la inflación real.",
+     "gancho_pantalla_mejorado": "Se comieron los datos",
+     "notas_para_el_guionista": "Ir directo al choque con el audio de Radio 10 sin anestesia. Poner en placa el 33,2% de inflación anual en tipografía gigante para desarticular el relato en menos de 3 segundos. Rematar con la ironía de que los únicos que se ahogan en su propio fracaso son ellos."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 27.6,
+   "potencial": null,
+   "caption": "En Radio 10 lloran y arman operaciones, pero los datos económicos los dejan en offside. ¿Te quedan dudas de quién gobierna?\n\n📰 Fuente: la mañana de Radio 10, Radio 10\n🎧 Audio: la mañana de Radio 10, Radio 10 · 11/12/2026\n\n#Radio10 #Milei #Inflacion #Argentina #VaraLibertaria",
+   "titulo_youtube": "Duggan llora operetas y los datos lo destrozan",
+   "trial": true,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "pausa_rebate"
+    ],
+    [
+     "hora",
+     "13:00"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "estructura",
+     "indignacion_dato_shock"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 88
   }
  },
  "brazos": {
@@ -6328,7 +6543,7 @@
    "corto": {
     "ok": 0.3395,
     "mal": 0.9605,
-    "usos": 7
+    "usos": 8
    },
    "medio": {
     "ok": 0.2085,
@@ -6525,7 +6740,7 @@
    "13:00": {
     "ok": 0.2373,
     "mal": 0.1627,
-    "usos": 2
+    "usos": 3
    },
    "16:07": {
     "ok": 0.2293,
@@ -6607,7 +6822,7 @@
    "gemini:Fenrir": {
     "ok": 0.2293,
     "mal": 0.1707,
-    "usos": 12
+    "usos": 13
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -6723,7 +6938,7 @@
    "pausa_rebate": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "refuerzo": {
     "ok": 0.0,
@@ -6785,14 +7000,14 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.5,
-    "usos": 9
+    "usos": 10
    }
   },
   "estructura": {
    "indignacion_dato_shock": {
     "ok": 4.0,
     "mal": 0.0,
-    "usos": 0,
+    "usos": 1,
     "sembrado": true
    },
    "pregunta_canchera_tabu": {
@@ -6931,7 +7146,8 @@
   "fx-el-senado-de-la-provincia-gasta-una-fort",
   "b3a9e73337",
   "fx-la-casta-politica-mantiene-estructuras-s",
-  "2a68659dea"
+  "2a68659dea",
+  "fx-en-radio-10-aseguran-que-el-gobierno-se-"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -10373,13 +10589,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 11,
-  "nuevos": 139,
-  "respondidos": 1,
-  "errores_lectura": 4,
-  "sin_cupo": 138,
-  "ocultos_por_la_api": 11,
-  "t": "2026-12-11T10:16:17-03:00"
+  "publicaciones": 0,
+  "nuevos": 0,
+  "respondidos": 0,
+  "errores_lectura": 0,
+  "sin_cupo": 0,
+  "t": "2026-12-11T11:02:51-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
