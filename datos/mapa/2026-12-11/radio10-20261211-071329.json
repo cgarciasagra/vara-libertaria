@@ -1,0 +1,46 @@
+{
+"id": "radio10-20261211-071329",
+"fecha": "2026-12-11T07:13:29-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 07:13",
+"resumen": "En este tramo de Radio 10 se analizan las críticas económicas al gobierno, centrándose en el supuesto blanqueo de la tasa de morosidad bancaria que el oficialismo presenta como un logro y los analistas cuestionan por un artificio contable.",
+"hablantes": [
+"el conductor",
+"un columnista económico",
+"Roberto Kachanosky (entrevistado)",
+"Miriam Bregman (entrevistada)"
+],
+"argumentos": [
+{
+"tesis": "La baja de la tasa de morosidad bancaria que festeja el gobierno es un relato basado en artilugios contables.",
+"quien": "el columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la morosidad real estaría ubicada en 16,8% frente al 11,7% oficial",
+"223.335 personas entraron en mora en solo un mes",
+"1.650.000 personas salieron de los balances por tiempo prolongado"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:29",
+"fin": "15:56",
+"quien": "el columnista",
+"cita": "El dato del Banco Central va a dar una leve retracción al 11,7%, desde el 12,2%, último dato disponible, al 11,7%. Pero en realidad, si no se despejaran esas deudas, que no mejoraron su situación, sino que simplemente salieron del balance de los bancos por una situación de que se prolongó en el tiempo su situación crítica, en realidad estaría ubicada en 16,8%.",
+"tipo": "contradiccion",
+"tema": "Morosidad bancaria y dibujo estadístico",
+"por_que_explota": "Desarma el relato oficial de que baja la morosidad demostrando que solo se debe a un truco contable de sacar a los morosos viejos del balance.",
+"respuesta_posible": "Los bancos limpian carpetas incobrables de la gestión anterior, la economía se acomoda y el crédito vuelve a fluir sanamente.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 929.0,
+"fin_s": 956.0,
+"clip": "clip-radio10-20261211-0713-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
