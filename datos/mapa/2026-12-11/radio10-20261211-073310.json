@@ -1,0 +1,59 @@
+{
+"id": "radio10-20261211-073310",
+"fecha": "2026-12-11T07:33:10-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 07:33",
+"resumen": "En este tramo de Radio 10 se informa sobre un presunto caso de corrupción y coimas en el PAMI Santa Cruz que derivó en la trágica muerte de un funcionario, y se repasan datos económicos y sociales críticos como la caída del empleo formal en Tierra del Fuego.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"el doctor Sergio Macagno (abogado)"
+],
+"argumentos": [
+{
+"tesis": "Existen graves hechos de corrupción, coimas y persecución laboral en el PAMI Santa Cruz.",
+"quien": "el doctor Sergio Macagno",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"un proveedor por un trabajo de un día habría facturado 6.800.000",
+"habían pagado una parte, sobre esa parte le han pedido... un depósito en una cuenta justo del responsable del área de administración"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:38",
+"fin": "01:54",
+"quien": "el conductor",
+"cita": "bueno, estábamos comentando, es la noticia se ha convertido en la noticia de las últimas horas este suicidio lo mandaron a suicidar ¿qué pasó con el representante del gobierno en el PAMI Santa Cruz que apareció muerto ayer en medio de denuncias de coimas, de corrupción dentro del PAMI, ¿no?",
+"tipo": "indignacion",
+"tema": "Muerte de funcionario de PAMI",
+"por_que_explota": "Sugiere de forma maliciosa y directa un homicidio político ('lo mandaron a suicidar') en una causa de corrupción, operando contra la gestión.",
+"respuesta_posible": "Buscan victimizar y ensuciar a la gestión nacional usando un hecho trágicos sin ninguna prueba.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 98.0,
+"fin_s": 114.0,
+"clip": "clip-radio10-20261211-0733-0"
+},
+{
+"inicio": "17:18",
+"fin": "17:42",
+"quien": "el conductor",
+"cita": "Alertan que en las panaderías entra más gente a pedir que a comprar Lo afirmó Martín Pinto, referente de la Cámara de Industriales Panaderos Es algo que se viene hablando habitualmente, hoy hay más gente que la que viene a pedir Por eso decimos que es un problema económico del país Yo en mi negocio tengo 10 ventas y tengo 15 personas que vinieron a pedir Lo vivimos y lo palpamos todo el tiempo",
+"tipo": "dato",
+"tema": "Aumento de gente pidiendo en panaderías",
+"por_que_explota": "Busca golpear fuertemente con la situación social y económica apelando a la sensibilidad de la audiencia contra el modelo económico.",
+"respuesta_posible": "El ajuste duele porque se están sacando de encima a los intermediarios y curros de siempre que empobrecieron al país.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1038.0,
+"fin_s": 1062.0,
+"clip": "clip-radio10-20261211-0733-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
