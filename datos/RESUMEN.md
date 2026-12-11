@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 11/12/2026 04:59_
+_Actualizado: 11/12/2026 11:37_
 
 **Reels publicados:** 9 · **Reels por día ahora:** 3
 
@@ -48,14 +48,14 @@ _Actualizado: 11/12/2026 04:59_
 |---|---|---|
 | extendido | 8 | 71% |
 | largo | 7 | 70% |
-| corto | 7 | 41% |
-| medio | 8 | 36% |
+| corto | 8 | 41% |
+| medio | 9 | 31% |
 
 ## Horarios
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| 13:00 | 2 | 52% |
+| 13:00 | 3 | 52% |
 | 16:07 | 1 | 51% |
 | 17:26 | 1 | 50% |
 | 16:00 | 1 | 50% |
@@ -71,7 +71,7 @@ _Actualizado: 11/12/2026 04:59_
 | 22:16 | 1 | 50% |
 | 22:27 | 1 | 50% |
 | 22:42 | 1 | 50% |
-| 08:30 | 1 | 50% |
+| 08:30 | 2 | 50% |
 | 11:22 | 1 | 50% |
 | 11:49 | 1 | 50% |
 | 12:21 | 1 | 50% |
@@ -86,7 +86,7 @@ _Actualizado: 11/12/2026 04:59_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| gemini:Fenrir | 11 | 51% |
+| gemini:Fenrir | 13 | 51% |
 | gemini:Laomedeia | 4 | 50% |
 | es-AR-ElenaNeural | 1 | 50% |
 | gemini:Charon | 6 | 50% |
