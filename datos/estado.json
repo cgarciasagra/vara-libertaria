@@ -2728,7 +2728,7 @@
    "youtube_id": "-tyYRY5P6D8",
    "youtube_t": "2026-12-09T16:25:03-03:00",
    "publicado": "2026-12-09T16:25:06-03:00",
-   "respuestas": 14,
+   "respuestas": 16,
    "vivo": {
     "ig": {
      "reach": 331,
@@ -6045,7 +6045,7 @@
    "youtube_id": "4vlzPFw0HUI",
    "youtube_t": "2026-12-10T21:28:07-03:00",
    "publicado": "2026-12-10T21:28:10-03:00",
-   "respuestas": 1,
+   "respuestas": 2,
    "vivo": {
     "ig": {
      "reach": 175,
@@ -8519,7 +8519,7 @@
  ],
  "respuestas_dia": {
   "fecha": "2026-12-11",
-  "n": 37
+  "n": 40
  },
  "comentarios_vistos": [
   "ig:18083721431719915",
@@ -8600,7 +8600,10 @@
   "fb:122135021750847642_1627064302078053",
   "fb:122134800056847642_4093854434256607",
   "fb:122134800056847642_2404963756932484",
-  "fb:122134800056847642_1047003471785169"
+  "fb:122134800056847642_1047003471785169",
+  "fb:122135021750847642_1205913145200708",
+  "fb:122134800056847642_1183008341035117",
+  "fb:122134800056847642_2169996783633943"
  ],
  "placas": {
   "placa-20261206-193920-la-cgt-defendio-el-paro-": {
@@ -10555,12 +10558,27 @@
    "reel": "20261209-160856-la-defensa-de-cristina-kirchne",
    "ultima": "La bronca con la justicia viene de lejos. ¿Te parece bien que recurran a un organismo de afuera?",
    "t": "2026-12-11T11:37:03-03:00"
+  },
+  "fb:122135021750847642_1205913145200708": {
+   "n": 1,
+   "reel": "20261210-195952-el-gobierno-elimino-por-dnu-la",
+   "ultima": "Totalmente, ocultar los datos no era cuidar a nadie. ¿Vos te enteraste cómo andan las escuelas de tu zona?",
+   "t": "2026-12-11T12:07:22-03:00"
+  },
+  "fb:122134800056847642_1183008341035117": {
+   "n": 1,
+   "reel": "20261209-160856-la-defensa-de-cristina-kirchne",
+   "ultima": "¡Qué grande! ¿Te gustó cómo lo explicaron? Sumate al equipo y seguinos.",
+   "t": "2026-12-11T12:08:01-03:00"
+  },
+  "fb:122134800056847642_2169996783633943": {
+   "n": 1,
+   "reel": "20261209-160856-la-defensa-de-cristina-kirchne",
+   "ultima": "La jugada en la ONU dio que hablar. ¿Pensás que la justicia local se va a apurar?",
+   "t": "2026-12-11T12:08:18-03:00"
   }
  },
  "ultimas_respuestas": [
-  "Las diferencias entre la medición técnica y los cuestionamientos presidenciales abren un debate complejo. ¿Cómo creés que debería resolverse esta discusión de datos?",
-  "¡Hola Edu! Con los bonos recomprándose y el riesgo país a 951, se armó otro panorama. ¿Te imaginabas estos números hace un año?",
-  "Máxima, es tal cual decís sobre cuidar las reservas mientras la brecha bajó al 0,9%. ¿Pensás que esos ataques pueden frenar la baja de la inflación al 2,2%?",
   "Acá se lee de todo y nadie persigue a nadie. ¿Qué prueba tenés de lo que decís?",
   "¡Gracias por el aguante, Hugo! ¿Ves posible que vuelvan a presentarse en 2027?",
   "¡Claro que sí, Máximo! ¿Sumamos un período más desde ahora?",
@@ -10617,7 +10635,10 @@
   "Se ve que el tema genera mucha calentura. ¿A vos te parece bien que se muestre la nota de cada escuela, sí o no?",
   "Parece una locura pero el reclamo llegó hasta la ONU. ¿Vos decís que esto les va a funcionar?",
   "¡Abrazo enorme y gracias por estar ahí!",
-  "La bronca con la justicia viene de lejos. ¿Te parece bien que recurran a un organismo de afuera?"
+  "La bronca con la justicia viene de lejos. ¿Te parece bien que recurran a un organismo de afuera?",
+  "Totalmente, ocultar los datos no era cuidar a nadie. ¿Vos te enteraste cómo andan las escuelas de tu zona?",
+  "¡Qué grande! ¿Te gustó cómo lo explicaron?",
+  "La jugada en la ONU dio que hablar. ¿Pensás que la justicia local se va a apurar?"
  ],
  "comentarios_reintentos": {
   "fb:122134981952847642_2417797002320856": 1,
@@ -10628,12 +10649,13 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 2,
-  "nuevos": 0,
-  "respondidos": 0,
-  "errores_lectura": 3,
-  "sin_cupo": 0,
-  "t": "2026-12-11T11:45:18-03:00"
+  "publicaciones": 10,
+  "nuevos": 161,
+  "respondidos": 3,
+  "errores_lectura": 4,
+  "sin_cupo": 158,
+  "ocultos_por_la_api": 6,
+  "t": "2026-12-11T12:08:49-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
@@ -10643,11 +10665,12 @@
  },
  "vistos_v4": true,
  "vistos_v5": true,
- "seguir_cuenta": 5,
+ "seguir_cuenta": 0,
  "invitaciones_seguir": [
   "¡Seguinos para no perderte nada!",
   "¡Sumate para ver las próximas publicaciones!",
   "Sumate a la página que hay posteos nuevos seguido 😉",
-  "Seguinos que hay más contenido diario."
+  "Seguinos que hay más contenido diario.",
+  "Sumate al equipo y seguinos."
  ]
 }
