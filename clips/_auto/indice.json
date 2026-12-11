@@ -14855,8 +14855,9 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "rivadavia-mediodia-20261210-144453",
   "video_estado": "buscando",
-  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
-  "video_revisado": "2026-12-10T22:35:07-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-11T00:40:29-03:00",
+  "video_intentos": 1
  },
  "clip-observador-20261210-1454-0": {
   "archivo": "clips/_auto/clip-observador-20261210-1454-0.mp3",
@@ -15113,10 +15114,10 @@
    }
   ],
   "_tramos_max": 8.5,
-  "video_intentos": 3,
+  "video_intentos": 4,
   "video_estado": "buscando",
   "video_motivo": "se acabó el tiempo para este clip; sigo en la próxima pasada",
-  "video_revisado": "2026-12-10T23:35:16-03:00"
+  "video_revisado": "2026-12-11T00:40:03-03:00"
  },
  "clip-observador-20261210-1454-1": {
   "archivo": "clips/_auto/clip-observador-20261210-1454-1.mp3",
@@ -16335,7 +16336,17 @@
     "texto": "Creo que a Majul le mandé el año pasado. Pero solo de compromiso. Cero corazón."
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video": "clips/_auto/clip-observador-20261210-1534-0.mp4",
+  "falta_video": false,
+  "audio_de": "youtube",
+  "video_url": "https://www.youtube.com/watch?v=Dls_E_hinFM&t=7472",
+  "video_seg": 7471.96,
+  "video_r": 0.979,
+  "video_titulo": "LAS DECLARACIONES DE THELMA FARDÍN SOBRE LA MATERNIDAD | #MERCURIALI1079",
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-11T00:42:57-03:00"
  },
  "clip-observador-20261210-1534-1": {
   "archivo": "clips/_auto/clip-observador-20261210-1534-1.mp3",
@@ -16701,7 +16712,10 @@
     "texto": "tema."
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_estado": "buscando",
+  "video_motivo": "todavía no aparece el video de ese horario (9 h)",
+  "video_revisado": "2026-12-11T00:41:11-03:00"
  },
  "clip-rivadavia-20261210-1619-0": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-0.mp3",
@@ -17173,8 +17187,9 @@
   ],
   "_tramos_max": 8.5,
   "video_estado": "buscando",
-  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
-  "video_revisado": "2026-12-10T19:22:41-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-11T00:23:20-03:00",
+  "video_intentos": 1
  },
  "clip-rivadavia-20261210-1619-1": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-1.mp3",
@@ -17521,8 +17536,9 @@
   ],
   "_tramos_max": 8.5,
   "video_estado": "buscando",
-  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
-  "video_revisado": "2026-12-10T19:22:42-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-11T00:24:15-03:00",
+  "video_intentos": 1
  },
  "clip-rivadavia-20261210-1619-2": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-2.mp3",
@@ -17802,8 +17818,9 @@
   ],
   "_tramos_max": 8.5,
   "video_estado": "buscando",
-  "video_motivo": "el directo de la radio sigue al aire; se prueba en la próxima pasada",
-  "video_revisado": "2026-12-10T19:22:41-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-11T00:23:49-03:00",
+  "video_intentos": 1
  },
  "clip-am750-20261210-1638-0": {
   "archivo": "clips/_auto/clip-am750-20261210-1638-0.mp3",
