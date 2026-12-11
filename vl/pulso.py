@@ -117,5 +117,23 @@ def para_el_guion():
     return "\n".join(lin)
 
 
+def calor(texto):
+    """0 a 1: cuánto se parece una noticia a lo que indigna o gusta a NUESTRO público (suma al puntaje del radar)."""
+    p = leer_json(ARCHIVO, {})
+    a = p.get("analisis") or {}
+    if not a or not p.get("fecha") or (ahora() - desde_iso(p["fecha"])).total_seconds() > 3 * 86400:
+        return 0.0
+    from . import termometro
+    pal = set(termometro.palabras(texto))
+    temas = [(x.get("tema", "") + " " + x.get("que_los_enoja", ""), min(1.0, float(x.get("nivel") or 5) / 10)) for x in a.get("indigna", [])]
+    temas += [(x, 0.5) for x in a.get("gusta", []) if isinstance(x, str)]
+    best = 0.0
+    for tema, peso in temas:
+        tp = set(termometro.palabras(tema))
+        if tp:
+            best = max(best, peso * len(pal & tp) / min(len(tp), 4))
+    return round(min(1.0, best), 3)
+
+
 if __name__ == "__main__":
     medir()
