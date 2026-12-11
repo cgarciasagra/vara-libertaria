@@ -347,7 +347,7 @@ def verificar(g, noticia, dur_tipo, c):
             _pal = [w for w in re.findall(r"[a-z]{5,}", _m.group(2))]
             _fw = {w[:5] for w in re.findall(r"[a-z]{5,}", _fn)}
             if len(_pal) >= 2 and sum(1 for w in _pal if w[:5] in _fw) < 0.7 * len(_pal):
-                prob.append('Le atribuís a alguien algo que no está en la noticia ni en el audio: «%s». Sacalo o usá algo que sí esté en la fuente.' % _m.group(0)[:90])
+                prob.append('Le atribuís a alguien algo que no está en la noticia ni en el audio: «%s». Sacalo o usá algo que sí esté en la fuente. Si querés ironizar, cerrá lo que dijo con un PUNTO y poné tu ironía en otra frase.' % _m.group(0)[:90])
     hechos = " ".join(c["ia"].get("hechos_historicos", [])) + " " + calendario() + " " + _datos_hoy()
     nums_fuente = {_num_norm(n) for n in _numeros(_con_cifras(fuente + " " + hechos))}
     g0 = norm(str(beats[0].get("voz", "")) + " " + str(g.get("gancho_pantalla", "")))

@@ -67,7 +67,10 @@ Usá el tipo indicado. 'dato' y 'comparacion' SOLO si la noticia trae los númer
 
 
 def verificar(p, n, c):
-    g = {"gancho_pantalla": p.get("titulo", ""), "beats": [
+    # 11/12: la frase principal de una placa "titular" o "frase" va en esos campos (el título suele ir vacío): antes el control
+    # de "nombrar a un protagonista conocido" miraba solo el título y rechazaba placas que sí nombraban a Milei
+    _principal = " ".join(str(p.get(k) or "") for k in ("titulo", "titular", "frase", "opcion_a", "opcion_b")).replace("*", "")
+    g = {"gancho_pantalla": _principal, "beats": [
         {"visual": "gancho", "voz": "x " * 50},
         {"visual": "ironia", "voz": " ".join(str(p.get(k, "")) for k in ("pregunta", "opcion_a", "opcion_b", "titular", "frase", "caption")),
          "valor": p.get("valor", ""), "etiqueta": p.get("etiqueta", ""), "izq": p.get("izq") if isinstance(p.get("izq"), dict) else None,
