@@ -1,0 +1,42 @@
+{
+"id": "am750-20261211-171245",
+"fecha": "2026-12-11T17:12:45-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 17:12",
+"resumen": "Editorial y programa de la tarde en AM 750 donde se critica con dureza el modelo económico de Javier Milei, la visita del presidente a Mar del Plata y los índices de desocupación.",
+"hablantes": [
+"el conductor"
+],
+"argumentos": [
+{
+"tesis": "El gobierno destruye la industria y empobrece a los argentinos.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"cada cuatro minutos un argentino pierde su laburo",
+"riesgo país 932 puntos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:13",
+"fin": "17:25",
+"quien": "el conductor",
+"cita": "todas esas cosas que te conté a mi ley no le pasan, todas esas cosas que te conté a mi ley jamás le pasaron. Y tampoco le van a pasar, porque si fuera un presidente que pensara en la Argentina, no estaría ya literalmente habiendo firmado el pase, yo les diría, a vender o a rifar las usinas de energía.",
+"tipo": "exageracion",
+"tema": "Critica personal a Milei",
+"por_que_explota": "Ataca el costado personal del presidente con falacias y dramatismo para generar rechazo emocional.",
+"respuesta_posible": "El presidente vive trabajando para sacar al país adelante, no necesita pasear para gobernar bien.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 1033.0,
+"fin_s": 1045.0,
+"clip": "clip-am750-20261211-1712-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
