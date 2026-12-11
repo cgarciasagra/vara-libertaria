@@ -2028,7 +2028,10 @@
     "texto": "Ya está, degenerado matemático, cualquier cifra, cualquier cosa le viene bien, ¿no? Y después con"
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_estado": "buscando",
+  "video_motivo": "el directo sigue al aire pero ese momento ya salió de las 11 h que YouTube deja volver atrás; se espera el video grabado",
+  "video_revisado": "2026-12-11T08:24:19-03:00"
  },
  "clip-radio10-20261209-1034": {
   "archivo": "clips/_auto/clip-radio10-20261209-1034.mp3",
@@ -17198,9 +17201,9 @@
   ],
   "_tramos_max": 8.5,
   "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T00:23:20-03:00",
-  "video_intentos": 1
+  "video_motivo": "error: ble to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (c",
+  "video_revisado": "2026-12-11T08:23:50-03:00",
+  "video_intentos": 2
  },
  "clip-rivadavia-20261210-1619-1": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-1.mp3",
@@ -17547,9 +17550,9 @@
   ],
   "_tramos_max": 8.5,
   "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T00:24:15-03:00",
-  "video_intentos": 1
+  "video_motivo": "error: ble to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (c",
+  "video_revisado": "2026-12-11T08:23:55-03:00",
+  "video_intentos": 2
  },
  "clip-rivadavia-20261210-1619-2": {
   "archivo": "clips/_auto/clip-rivadavia-20261210-1619-2.mp3",
