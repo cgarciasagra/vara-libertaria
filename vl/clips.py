@@ -2,7 +2,7 @@
 CLIPS DE AUDIO REALES · "¿Escuchaste lo que dijo…?"
 ===================================================
 Busca, en los canales de YouTube configurados (config.json → clips.fuentes), el fragmento más jugoso de los
-videos recientes: lee los subtítulos automáticos, la IA elige 7 a 25 segundos que se entiendan solos y
+videos recientes: lee los subtítulos automáticos, la IA elige la idea completa (6 a 60 s) que se entienda sola y
 el sistema baja SOLO ese pedazo de audio. En el reel suena la voz real, con fotos de quien habla, subtítulos
 y una barra de audio animada; después la respuesta irónica de la página.
 
@@ -58,15 +58,116 @@ def puntaje(v, ref=None):
     except Exception:
         n = 7.0
     h = edad_horas(v, ref)
-    return round(n - next(d for lim, d in DESCUENTO if h < lim), 2)
+    return round(n - next(d for lim, d in DESCUENTO if h < lim) + bono_rinde(v), 2)
 
 
-def ranking(horas=None):
-    """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor."""
-    horas = horas or float((cfg().get("clips") or {}).get("vigencia_horas", 48))
+def bono_rinde(v):
+    """11/12 (dueño): lo que ya le funcionó al canal sube. 'rinde' = vistas por hora del corte contra la mediana de los
+    últimos videos de ese canal (1 = normal). x2 → +1 punto, x4 o más → +2; si rindió menos de la mitad, -0,5."""
+    import math
+    try:
+        r = float(v.get("rinde") or 0)
+    except Exception:
+        return 0.0
+    if not r:
+        return 0.0
+    return -0.5 if r < 0.5 else round(min(2.0, max(0.0, math.log2(r))), 2)
+
+
+def rendimiento(c=None, horas=36):
+    """Corre en GitHub (YOUTUBE_API_KEY, gratis: ~2 unidades por canal de 10.000 diarias). Para los cortes de YouTube de
+    las últimas 'horas' (sobre todo la TV de anoche): vistas, me gusta y comentarios de ahora, y cuánto rindieron contra
+    lo normal de su canal. Así a la mañana sube el que más funcionó y el reel propio sale de eso."""
+    import statistics
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if not key:
+        log("Rendimiento de cortes: sin YOUTUBE_API_KEY"); return 0
+    api = "https://www.googleapis.com/youtube/v3/"
+    ind, ref = catalogo(), ahora()
+    elegidos = {k: v for k, v in ind.items() if v.get("yt_id") and not v.get("usado") and edad_horas(v, ref) <= horas}
+    if not elegidos:
+        return 0
+
+    def stats(ids):
+        out = {}
+        for i in range(0, len(ids), 50):
+            j = requests.get(api + "videos", params={"part": "statistics,snippet", "id": ",".join(ids[i:i + 50]), "key": key},
+                             timeout=30).json()
+            for it in j.get("items", []):
+                st, sn = it.get("statistics", {}), it.get("snippet", {})
+                try:
+                    from .comun import desde_iso
+                    horas_sub = max(1.0, (ref - desde_iso(sn["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)
+                except Exception:
+                    horas_sub = 12.0
+                out[it["id"]] = {"vistas": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0)),
+                                 "comentarios": int(st.get("commentCount", 0)), "horas": round(horas_sub, 1),
+                                 "canal_id": sn.get("channelId", "")}
+        return out
+    try:
+        propios_ = stats([v["yt_id"] for v in elegidos.values()])
+        base = {}
+        for canal_id in {x["canal_id"] for x in propios_.values() if x["canal_id"]}:
+            j = requests.get(api + "playlistItems", params={"part": "contentDetails", "playlistId": "UU" + canal_id[2:],
+                                                             "maxResults": 25, "key": key}, timeout=30).json()
+            ids = [it["contentDetails"]["videoId"] for it in j.get("items", [])]
+            vel = [x["vistas"] / x["horas"] for x in stats(ids).values() if x["horas"] >= 2]
+            if len(vel) >= 5:
+                base[canal_id] = statistics.median(vel) or 1.0
+    except Exception as e:
+        log("Rendimiento de cortes: YouTube no respondió (%s)" % str(e)[:120]); return 0
+    n = 0
+    for k, v in elegidos.items():
+        x = propios_.get(v["yt_id"])
+        if not x:
+            continue
+        v["stats"] = {kk: x[kk] for kk in ("vistas", "likes", "comentarios", "horas")}
+        if x["canal_id"] in base and x["horas"] >= 2:
+            v["rinde"] = round((x["vistas"] / x["horas"]) / base[x["canal_id"]], 2)
+            n += 1
+    _guardar(ind)
+    top = sorted(((k, v) for k, v in elegidos.items() if v.get("rinde")), key=lambda kv: -kv[1]["rinde"])[:5]
+    log("📈 Rendimiento de cortes: %d medidos. Los que más funcionaron: %s" % (n, " | ".join(
+        "%s x%.1f (%s, %d vistas)" % (v.get("canal", "")[:30], v["rinde"], (v.get("tema") or "")[:40], v["stats"]["vistas"]) for k, v in top)))
+    return n
+
+
+def fuente_vigente(v, nombres=None):
+    """Un clip de YouTube se usa SOLO si su canal sigue en config.json → clips.fuentes. Si una fuente se saca de la lista
+    (por ejemplo, un creador que pasa a 'solo estudio'), sus clips ya bajados dejan de ofrecerse."""
+    if "youtube.com" not in (v.get("url") or ""):
+        return True                     # radio grabada por el sistema o clip propio
+    if nombres is None:
+        nombres = {norm(f.get("nombre", "")) for f in ((cfg().get("clips") or {}).get("fuentes") or [])}
+    return norm(v.get("fuente") or v.get("canal", "")) in nombres or norm((v.get("canal") or "").split(",")[-1].strip()) in nombres
+
+
+def esperando_video(k, v, c=None):
+    """11/12 (dueño): una radio que transmite CON CÁMARA (Pan y circo en Rivadavia, etc.) va con el video real del
+    conductor hablando, no con una foto fija. Mientras el ayudante todavía busca ese video, el fragmento no se ofrece
+    a los reels; si el video no aparece nunca, ese fragmento no se usa. La foto fija queda para la TV (solo audio por
+    ahora) y para las radios sin cámara."""
+    if v.get("video"):
+        return False
+    try:
+        from . import radio_video
+        if not radio_video._rid_de_id(k):
+            return False
+        return bool(radio_video.canal_youtube(dict(v, _id=k), c or cfg()))
+    except Exception:
+        return False
+
+
+def ranking(horas=None, reel=True):
+    """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor.
+    reel=True (lo que se ofrece a los reels): sin los de radio con cámara que todavía esperan su video."""
+    c = cfg()
+    horas = horas or float((c.get("clips") or {}).get("vigencia_horas", 48))
     ref = ahora()
+    nombres = {norm(f.get("nombre", "")) for f in ((c.get("clips") or {}).get("fuentes") or [])}
     out = [(k, v, puntaje(v, ref)) for k, v in catalogo().items()
-           if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))]
+           if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))
+           and fuente_vigente(v, nombres) and not (reel and esperando_video(k, v, c))]
     return sorted(out, key=lambda x: (-x[2], -float(x[1].get("nota") or 7), edad_horas(x[1], ref)))   # empate: el más nuevo
 
 
@@ -99,6 +200,15 @@ def marcar_usado(cid):
     if cid in ind:
         ind[cid]["usado"] = iso()
         _guardar(ind)
+
+
+def datos_aire(radio_id, grabado_desde, inicio_en_tramo):
+    """Campos de un clip de radio grabado en vivo: a qué hora EXACTA salió al aire y que todavía le falta el video.
+    El ayudante de la notebook (vl/radio_video.py) usa la hora para buscar ese mismo momento en el YouTube de la radio."""
+    out = {"radio_id": radio_id, "falta_video": True}
+    if grabado_desde:
+        out["aire"] = iso(datetime.datetime.fromtimestamp(float(grabado_desde) + float(inicio_en_tramo), ahora().tzinfo))
+    return out
 
 
 class Bloqueado(RuntimeError):
@@ -187,28 +297,212 @@ def _subtitulos(meta):
 
 
 def _elegir_fragmento(meta, fuente, segs, c):
-    lineas, total = [], 0
+    """El programa ENTERO: la transcripción se lee por partes (~40.000 caracteres cada una, unos 40-50 minutos de radio)
+    y de cada parte sale su mejor idea; después gana la de mejor nota. Antes se leía solo la primera parte y en un
+    programa de 3 horas quedaban afuera las 2 últimas."""
+    partes, actual, total = [], [], 0
     for s, t in segs:
         l = "[%d] %s" % (int(s), t)
-        total += len(l)
-        if total > 45000:
-            break
-        lineas.append(l)
+        if total + len(l) > 40000 and actual:
+            partes.append(actual); actual, total = [], 0
+        actual.append(l); total += len(l)
+    if actual:
+        partes.append(actual)
+    mejores = []
+    for k, lineas in enumerate(partes[:6]):          # hasta ~4,5 horas de programa (cuida el cupo diario de la IA)
+        try:
+            r = _elegir_en(meta, fuente, lineas, c, k + 1, len(partes))
+        except Exception as e:
+            log("Clips: la parte %d/%d de %s no se pudo leer (%s)" % (k + 1, len(partes), fuente["nombre"], str(e)[:80]))
+            continue
+        if isinstance(r, dict) and not r.get("nada") and r.get("inicio") is not None:
+            mejores.append(r)
+    if not mejores:
+        return {"nada": True}
+    return max(mejores, key=lambda r: float(r.get("nota") or 0))
+
+
+def _elegir_en(meta, fuente, lineas, c, parte=1, partes=1):
     prompt = """Sos editor de VARA LIBERTARIA (página argentina de humor político a favor de Milei).
-Video: "%s" · canal: %s (%s).
+Video: "%s" · canal: %s (%s). Parte %d de %d del programa.
 Abajo está la transcripción con el segundo de inicio de cada línea. Elegí EL fragmento más jugoso para un reel:
-una frase política fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio), que se entienda
-sola, de 7 a 25 segundos. Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
+una IDEA POLÍTICA COMPLETA, fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio).
+REGLA DE ORO: la idea no se corta. Empieza donde empieza la oración que la plantea y termina cuando el que habla
+TERMINÓ de decirla (su argumento y su remate), nunca a mitad de frase. Tiene que entenderse sola, sin lo de antes.
+Duración: LO QUE DURE LA IDEA COMPLETA (de 6 a 60 segundos). No la recortes para que sea más corta: el guion se arma
+alrededor de lo que dure. Si pasa de 60 s es más de una idea: elegí la más fuerte, entera.
+Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
 Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si el título o la propia frase lo dejan clarísimo; si no, vacío>",
 "entrevistador": "<quien hace las preguntas, SOLO si queda clarísimo; si no, vacío>",
+"programa": "<nombre del programa SOLO si el título lo dice (ej. 'Odisea Argentina'); si no, vacío>",
 "tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>"}
 
 TRANSCRIPCIÓN:
-%s""" % (meta.get("title", ""), fuente["nombre"], fuente.get("bando", "afin"), "\n".join(lineas))
+%s""" % (meta.get("title", ""), fuente["nombre"], fuente.get("bando", "afin"), parte, partes, "\n".join(lineas))
     return _gemini_json(prompt, c)
+
+
+# ---------------------------------------------------------------------------
+# VIDEO DEL CLIP: la cita se VE (la persona diciéndolo), no solo se escucha
+# ---------------------------------------------------------------------------
+# Criterio (YouTube y Meta, 2026): usar fragmentos ajenos se permite si el reel AGREGA análisis propio; lo que se castiga
+# es pegar clips o narrar lo que ya se ve. Por eso la cita va entera pero es minoría del reel (la regla de proporción
+# está en fx/guionista.py) y siempre con crédito. El riesgo que queda es el reclamo automático de un medio que registró
+# su contenido: cada fuente se puede apagar con "video": false en config.json → clips.fuentes, y las bloqueadas en
+# clips.video_bloqueadas (por nombre) no bajan video nunca.
+def con_video(f, C):
+    if not C.get("video", True) or f.get("video") is False:
+        return False
+    return norm(f.get("nombre", "")) not in {norm(x) for x in (C.get("video_bloqueadas") or [])}
+
+
+def bajar_video(url, rango, cid, f, C):
+    """Baja SOLO el tramo elegido en hasta 720p y lo recomprime liviano (se guarda en el repositorio). None si falla."""
+    crudo = os.path.join(AUTO, cid + ".crudo.%(ext)s")
+    try:
+        _ytdlp(["-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b",
+                "--download-sections", rango, "--merge-output-format", "mp4", "-o", crudo, url], 300)
+    except Bloqueado:
+        raise
+    except Exception as e:
+        log("Clips: sin video para %s (%s): queda solo el audio" % (cid, str(e)[:120]))
+        return None
+    hecho = next(iter(glob.glob(os.path.join(AUTO, cid + ".crudo.*"))), None)
+    if not hecho:
+        return None
+    final = os.path.join(AUTO, cid + ".mp4")
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", hecho, "-vf", "scale=-2:'min(720,ih)'", "-c:v", "libx264",
+                        "-preset", "veryfast", "-crf", str(C.get("video_crf", 28)), "-g", "15", "-c:a", "aac", "-b:a", "128k",
+                        "-movflags", "+faststart", final], check=True, stdin=subprocess.DEVNULL, timeout=300)
+    except Exception as e:
+        log("Clips: no pude recomprimir el video de %s (%s)" % (cid, str(e)[:120]))
+        final = None
+    for x in glob.glob(os.path.join(AUTO, cid + ".crudo.*")):
+        os.remove(x)
+    return final if final and os.path.exists(final) else None
+
+
+TV_HORAS = (19, 23)        # 11/12 (dueño): de la TV solo los programas políticos de 19 a 23
+TV_CAPTURAS = 6
+
+
+def es_tv(f):
+    return (f or {}).get("tipo") == "tv"
+
+
+def en_horario_tv(meta):
+    """El corte se subió durante o después del programa de 19 a 23 (los canales suben los segmentos en el momento
+    o al rato): hora de subida entre las 19:00 y las 02:59 de Argentina."""
+    ts = meta.get("release_timestamp") or meta.get("timestamp")
+    if not ts:
+        return False
+    h = datetime.datetime.fromtimestamp(ts, ahora().tzinfo).hour
+    return TV_HORAS[0] <= h <= 23 or h <= 2
+
+
+def capturas(url, rango, cid, n=TV_CAPTURAS):
+    """Cita de TV (solo audio): n capturas FIJAS de la pantalla del canal en ese mismo tramo, para que la imagen vaya
+    cambiando mientras suena. Se baja un video chico solo para sacar los cuadros y se borra. [] si falla."""
+    crudo = os.path.join(AUTO, cid + ".cap.%(ext)s")
+    out = []
+    try:
+        _ytdlp(["-f", "bv*[height<=480][ext=mp4]/b[height<=480][ext=mp4]/bv*[height<=480]/b",
+                "--download-sections", rango, "-o", crudo, url], 300)
+        hecho = next(iter(glob.glob(os.path.join(AUTO, cid + ".cap.*"))), None)
+        if hecho:
+            dur = max(1.0, duracion(hecho))
+            for i in range(n):
+                jpg = os.path.join(AUTO, "%s-cap%d.jpg" % (cid, i + 1))
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % (dur * (i + 0.5) / n), "-i", hecho,
+                                "-frames:v", "1", "-q:v", "3", jpg], check=True, stdin=subprocess.DEVNULL, timeout=60)
+                if os.path.exists(jpg) and os.path.getsize(jpg) > 5000:
+                    out.append(os.path.relpath(jpg, RAIZ))
+    except Bloqueado:
+        raise
+    except Exception as e:
+        log("Clips: sin capturas para %s (%s)" % (cid, str(e)[:120]))
+    for x in glob.glob(os.path.join(AUTO, cid + ".cap.*")):
+        os.remove(x)
+    return out
+
+
+def C_video(c):
+    return bool((c.get("clips") or {}).get("video", True))
+
+
+def limpiar_videos(horas=96):
+    """Los videos pesan: se borran los de clips ya usados o vencidos (el audio y la transcripción quedan)."""
+    ind, n = catalogo(), 0
+    for k, v in ind.items():
+        ruta = os.path.join(RAIZ, v.get("video") or "")
+        if v.get("video") and os.path.exists(ruta) and (v.get("usado") or edad_horas(v) > horas):
+            os.remove(ruta); v["video"] = ""; n += 1
+    if n:
+        _guardar(ind)
+    return n
+
+
+# ---------------------------------------------------------------------------
+# TRAMOS: la idea entera, partida SOLO donde el que habla hace una pausa o termina una oración
+# ---------------------------------------------------------------------------
+def rango_tramos(valor):
+    """"T2" → (2, 2); "T1-T3" / "1 a 3" → (1, 3); lo que no se entiende → None. Un rango suena de corrido (10/12, dueño:
+    la cita no se interrumpe cada dos frases)."""
+    n = [int(x) for x in re.findall(r"\d+", str(valor or ""))][:2]
+    if not n:
+        return None
+    a, z = n[0], n[-1]
+    return (a, z) if 0 < a <= z else None
+
+
+def tramos(cid, maximo=8.5, minimo=2.5):
+    """[{n, a, z, dur, texto}] que cubren el clip completo. Cada tramo termina en un final de oración (o, si no hay,
+    en la pausa más larga) y dura como mucho ~'maximo' s, así entre tramo y tramo entra la respuesta sin cortar ninguna
+    frase. Se calculan una sola vez y quedan en el catálogo."""
+    ind = catalogo()
+    cl = ind.get(cid) or {}
+    if cl.get("tramos") and cl.get("_tramos_max") == maximo:
+        return cl["tramos"]
+    pal = palabras_de(cid)
+    if not pal:
+        return []
+    ind = catalogo()                                 # palabras_de() pudo guardar el catálogo: se relee
+    cl = ind.get(cid) or {}
+    fin_txt = lambda w: w.rstrip().endswith((".", "?", "!", "…"))
+    out, ini = [], 0
+    while ini < len(pal):
+        a = pal[ini][1]
+        if pal[-1][2] - a <= maximo + 1.5:          # lo que queda entra entero
+            fin = len(pal) - 1
+        else:
+            cands = []
+            for j in range(ini, len(pal) - 1):
+                d = pal[j][2] - a
+                if d > maximo:
+                    break
+                if d < minimo:
+                    continue
+                pausa = pal[j + 1][1] - pal[j][2]
+                peso = (3 if fin_txt(pal[j][0]) else 0) + (2 if pausa > 0.45 else 1 if pausa > 0.25 else 0) + \
+                       (1 if pal[j][0].rstrip().endswith((",", ";", ":")) else 0)
+                if peso:
+                    cands.append((peso, d, j))
+            if cands:
+                fin = max(cands)[2]                  # el mejor corte (oración > pausa larga > coma), y entre iguales el más largo
+            else:                                    # nadie hace pausa: se corta en la última palabra antes del máximo
+                fin = max(ini, next((j - 1 for j in range(ini, len(pal)) if pal[j][2] - a > maximo), len(pal) - 1))
+        z = pal[fin][2]
+        out.append({"n": len(out) + 1, "a": round(max(0.0, a - 0.12), 3), "z": round(z + 0.2, 3),
+                    "dur": round(z + 0.2 - max(0.0, a - 0.12), 2), "texto": " ".join(w for w, _, _ in pal[ini:fin + 1])})
+        ini = fin + 1
+    cl["tramos"], cl["_tramos_max"] = out, maximo
+    ind[cid] = cl
+    _guardar(ind)
+    return out
 
 
 def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
@@ -218,21 +512,36 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     C = c.get("clips", {})
     if not C.get("activo") or not C.get("youtube_auto") or not os.environ.get("GEMINI_API_KEY"):
         return 0
+    try:
+        limpiar_videos(float(C.get("video_horas", 96)))
+    except Exception as e:
+        log("Clips: limpieza de videos no aplicada (%s)" % str(e)[:100])
     est = leer_estado()
-    vistos = set(est.get("clips_revisados", []))
+    # El ayudante de la notebook (ayudante/ayudante.py) no toca datos/estado.json (lo escribe GitHub todo el tiempo):
+    # lleva SU lista de videos revisados en un archivo propio (VL_VISTOS_LOCAL).
+    local = os.environ.get("VL_VISTOS_LOCAL")
+    if local:
+        try:
+            vistos = set(json.load(open(local, encoding="utf-8")))
+        except Exception:
+            vistos = set()
+    else:
+        vistos = set(est.get("clips_revisados", []))
+    tope = int(os.environ.get("VL_CLIPS_MAX") or max(maximo, 3))
     ind, nuevos, t0 = catalogo(), 0, time.time()
     fuentes = list(C.get("fuentes", []))
     import random
     random.shuffle(fuentes)
     for f in fuentes:
         # se revisa todo lo que entra en el tiempo y se guardan TODOS los buenos (hasta 3): el ranking elige después el mejor
-        if nuevos >= max(maximo, 3) or time.time() - t0 > presupuesto_seg:
+        if nuevos >= tope or time.time() - t0 > presupuesto_seg:
             break
         try:
-            lista = json.loads(_ytdlp(["--flat-playlist", "--playlist-end", "4", "-J", f["url"]], 90))
+            cuantos = 10 if es_tv(f) else 4       # los canales de TV suben muchos cortes por noche
+            lista = json.loads(_ytdlp(["--flat-playlist", "--playlist-end", str(cuantos), "-J", f["url"]], 90))
         except Exception as e:
             log("Clips: no pude leer %s (%s)" % (f["nombre"], str(e)[:120])); continue
-        for e in (lista.get("entries") or [])[:4]:
+        for e in (lista.get("entries") or [])[:cuantos]:
             vid = e.get("id")
             if not vid or vid in vistos:
                 continue
@@ -245,7 +554,11 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 fecha = meta.get("timestamp") or 0
                 if fecha and (time.time() - fecha) > C.get("horas", 48) * 3600:
                     continue
-                if (meta.get("duration") or 0) > 4 * 3600:
+                if meta.get("live_status") in ("is_live", "is_upcoming", "post_live"):
+                    continue      # todavía al aire o procesándose: se revisa cuando el programa ya está completo
+                if es_tv(f) and not en_horario_tv(meta):
+                    continue      # de la TV solo los programas políticos de 19 a 23
+                if (meta.get("duration") or 0) > 7 * 3600:
                     continue
                 segs = _subtitulos(meta)
                 if len(segs) < 5:
@@ -260,25 +573,36 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 if elec.get("nada") or float(elec.get("nota") or 0) < float(C.get("nota_minima_radio", 7)):
                     continue      # mismo nivel de exigencia que la radio: solo material de 7 o más
                 a, b = float(elec["inicio"]), float(elec["fin"])
-                if not (5 <= b - a <= 30):
+                if not (5 <= b - a <= 65):     # 11/12 (dueño): la idea se deja terminar; el guion se arma según lo que dure
                     continue
                 cid = "clip-" + slug(f["nombre"], 14) + "-" + vid[:8]
+                if cid in ind:
+                    continue                  # ya está en el catálogo (quizás ya usado): nunca se vuelve a cargar
                 os.makedirs(AUTO, exist_ok=True)
                 destino = os.path.join(AUTO, cid + ".%(ext)s")
-                _ytdlp(["-f", "bestaudio", "--download-sections", "*%.1f-%.1f" % (max(0, a - 0.3), b + 0.6), "-x",
-                        "--audio-format", "mp3", "-o", destino, url], 240)
+                rango = "*%.1f-%.1f" % (max(0, a - 0.3), b + 0.6)
                 mp3 = os.path.join(AUTO, cid + ".mp3")
+                video = bajar_video(url, rango, cid, f, C) if con_video(f, C) else None
+                if video:    # el audio sale del MISMO archivo: video, audio y subtítulos comparten la línea de tiempo
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-vn", "-ac", "1", "-b:a", "128k", mp3],
+                                   check=True, stdin=subprocess.DEVNULL, timeout=120)
+                else:
+                    _ytdlp(["-f", "bestaudio", "--download-sections", rango, "-x", "--audio-format", "mp3", "-o", destino, url], 240)
                 if not os.path.exists(mp3):
                     continue
+                caps = capturas(url, rango, cid) if (es_tv(f) and not video) else []
                 try:
                     texto = transcribir(mp3, c) or elec.get("texto", "")
                 except Exception:
                     texto = elec.get("texto", "")
                 ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": (elec.get("quien") or "").strip(),
                             "entrevistador": (elec.get("entrevistador") or "").strip(),
-                            "canal": f["nombre"], "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
+                            "canal": (("%s, %s" % (elec["programa"].strip(), f["nombre"])) if (elec.get("programa") or "").strip() else f["nombre"]),
+                            "fuente": f["nombre"], "tipo_fuente": f.get("tipo", ""), "capturas": caps, "yt_id": vid,
+                            "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
                             "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
+                            "video": os.path.relpath(video, RAIZ) if video else "",
                             "emitido": iso(datetime.datetime.fromtimestamp(fecha, ahora().tzinfo)) if fecha else iso()}
                 _guardar(ind)
                 nuevos += 1
@@ -288,12 +612,18 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
             except Bloqueado:
                 log("Clips: YouTube pide verificación 'no soy un robot' a este servidor; no se intenta esquivar. "
                     "Usá la carpeta clips/ para subir audios.")
+                if local:
+                    json.dump(sorted(vistos)[-2000:], open(local, "w", encoding="utf-8"))
+                    raise
                 est["clips_bloqueado"] = iso()
                 guardar_estado(est)
                 return nuevos
             except Exception as ex:
                 vistos.add(vid)
                 log("Clips: %s falló (%s)" % (vid, str(ex)[:150]))
+    if local:
+        json.dump(sorted(vistos)[-2000:], open(local, "w", encoding="utf-8"))
+        return nuevos
     est["clips_revisados"] = list(vistos)[-500:]
     guardar_estado(est)
     return nuevos
@@ -314,14 +644,26 @@ def propios(c=None):
             continue
         os.makedirs(AUTO, exist_ok=True)
         mp3 = os.path.join(AUTO, cid + ".mp3")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(CARPETA, f), "-t", "30", "-vn", "-ac", "1", mp3], check=True)
+        src = os.path.join(CARPETA, f)
+        video = ""
+        if f.lower().endswith((".mp4", ".webm")) and C_video(c):        # un video propio: se guarda también la imagen
+            vf = os.path.join(AUTO, cid + ".mp4")
+            try:
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-t", "30", "-vf", "scale=-2:'min(720,ih)'", "-c:v", "libx264",
+                                "-preset", "veryfast", "-crf", "28", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", vf],
+                               check=True, stdin=subprocess.DEVNULL, timeout=300)
+                video, src = os.path.relpath(vf, RAIZ), vf
+            except Exception as e:
+                log("Clip propio %s: sin video (%s)" % (f, str(e)[:100]))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-t", "30", "-vn", "-ac", "1", mp3], check=True)
         try:
             texto = transcribir(mp3, c)
         except Exception as e:
             log("No pude transcribir %s: %s" % (f, e)); continue
         quien = " ".join(w.capitalize() for w in base.split("-")[:2])
         ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": quien, "canal": "", "bando": "",
-                    "titulo": f, "url": "", "texto": texto, "tema": "", "dur": round(duracion(mp3), 1), "fecha": iso()}
+                    "titulo": f, "url": "", "texto": texto, "tema": "", "dur": round(duracion(mp3), 1), "fecha": iso(),
+                    "video": video}
         n += 1
         log("Clip propio listo: %s → \"%s\"" % (f, texto[:90]))
     if n:
@@ -361,7 +703,21 @@ if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else "buscar"
     c = cfg()
     if a == "buscar":
-        print(propios(c), buscar_nuevos(c, maximo=2, presupuesto_seg=600))
+        if os.environ.get("VL_VISTOS_LOCAL"):
+            # en la notebook, PRIMERO lo prioritario: ponerle video a las citas de radio que grabó GitHub
+            from . import radio_video
+            try:
+                radio_video.completar(c)
+            except Exception as e:
+                if type(e).__name__ == "Bloqueado":   # (como __main__, la clase de vl.clips es otra: se compara el nombre)
+                    raise
+                log("Radio con video: falló la pasada (%s)" % str(e)[:200])
+        print(propios(c), buscar_nuevos(c, maximo=2, presupuesto_seg=int(os.environ.get("VL_CLIPS_SEG") or 600)))
+    elif a == "rendimiento":
+        print(rendimiento(c))
+    elif a == "radio-video":
+        from . import radio_video
+        print(radio_video.completar(c))
 
 
 # ---------------------------------------------------------------------------

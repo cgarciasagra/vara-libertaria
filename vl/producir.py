@@ -465,6 +465,45 @@ def eventos_sonido(spec):
 
 
 
+def _cara_rival(rid, g, c):
+    """Ruta (relativa a motor/) de una foto libre y verificada de la figura pública que representa al OTRO LADO de la
+    noticia (quien la critica o la sufre), o None. La IA elige el nombre; la foto sale de fx.caras (Wikidata/Commons)."""
+    try:
+        from .portadas import _gemini_vision
+        n = g.get("noticia") or {}
+        tema = "%s. %s" % (n.get("titulo", "") if isinstance(n, dict) else str(n), g.get("tesis", ""))
+        ya = ", ".join(g.get("personas") or [])
+        pedido = ("Noticia argentina: «%s». Ya aparece: %s.\nPara la portada del video necesito la CARA DEL OTRO LADO: la figura "
+                  "pública argentina más conocida que encarna a quienes critican, resisten o sufren esta medida (por ejemplo, para "
+                  "los gremios docentes, Roberto Baradel; para la CGT, su secretario general). Tiene que ser una persona real, "
+                  "conocida y directamente relacionada con ESTE tema. Si no hay una clara, NADIE.\nRespondé SOLO un JSON "
+                  "{\"nombre\": \"Nombre Apellido\" o \"NADIE\", \"motivo\": \"...\"}" % (tema[:400], ya or "nadie"))
+        txt = _gemini_vision([{"text": pedido}], c)
+        m = re.search(r"\{.*\}", txt or "", re.S)
+        nombre = (json.loads(m.group(0)).get("nombre") or "").strip() if m else ""
+        if not nombre or nombre.upper() == "NADIE" or len(nombre.split()) < 2:
+            return None
+        if any(norm(nombre.split()[-1]) in norm(p) for p in (g.get("personas") or [])):
+            return None
+        from fx import caras
+        from . import bancos
+        k = caras.buscar(nombre)
+        v = bancos.catalogo().get(k) if k else None
+        ruta = os.path.join(RAIZ, v["archivo"]) if v else ""
+        if not ruta or not os.path.exists(ruta):
+            log("Portada: no encontré foto libre de %s" % nombre)
+            return None
+        import shutil
+        os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+        dest = os.path.join(MOTOR, "spec", "rival_%s%s" % (rid, os.path.splitext(ruta)[1].lower() or ".jpg"))
+        shutil.copyfile(ruta, dest)
+        log("Portada: abajo va %s (el otro lado de la noticia)" % nombre)
+        return "spec/" + os.path.basename(dest)
+    except Exception as e:
+        log("Portada: sin cara del otro lado (%s)" % str(e)[:100])
+        return None
+
+
 def portada_reel(rid, spec, g, c, destino, _intento=0, _evitar=()):
     """PORTADA VERTICAL DEL REEL (Instagram, Facebook y YouTube Shorts): la misma lógica que las miniaturas de YouTube de
     los canales que más crecen. Foto REAL grande de la persona con emoción, la otra persona o la escena del tema, flecha
@@ -490,8 +529,13 @@ def portada_reel(rid, spec, g, c, destino, _intento=0, _evitar=()):
     cara = caras[0]
     # no siempre dos caras: muchas veces va la cara + lo que se nombra en el video (la celda, los billetes, el Congreso)
     segunda = next((s for s in caras[1:] if s != cara), None)
+    if not segunda and not _intento:
+        # 10/12 (dueño): las portadas con DOS imágenes (arriba y abajo) son las que más vistas sacan ("Cristina y su ancla"
+        # 1.874, "¿Atletismo olímpico…?" 1.403 contra 98 de una sola cara). Si el guion no trae otra persona, va la cara
+        # del OTRO LADO de la noticia (los gremios docentes → Baradel), con foto libre verificada.
+        segunda = _cara_rival(rid, g, c)
     k0 = int(hashlib.md5((rid + "x").encode()).hexdigest(), 16)
-    if escenas and (not segunda or k0 % 3):
+    if escenas and not segunda:
         otro = escenas[0]
     else:
         otro = segunda or (escenas[0] if escenas else None)
@@ -761,8 +805,40 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
         except Exception as e:
             log("Temario con clip no aplicado:", str(e)[:150])
     elec["imagenes"] = "con"   # decisión del dueño: siempre con imágenes de apoyo (propias o de bancos libres)
-    # día flojo de noticias: en vez de un reel tibio, humor (cuentito o chiste sobre un condenado K)
-    if not (forzar_cands or guion_dado) and (not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35)):
+    # día flojo de noticias: en vez de un reel tibio, (11/12, dueño) lo mejor que se dijo al aire en las radios y la TV
+    # desde anoche (los programas políticos nocturnos); si tampoco hay un fragmento bueno, humor (cuentito o chiste sobre un condenado K)
+    flojas = not (forzar_cands or guion_dado) and (not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35))
+    # 11/12 (dueño), REGLA: lo PRIORITARIO sale de la radio y la TV (el guion sobre audio real sale mejor y se aprende);
+    # los diarios quedan de respaldo. Va primero lo mejor de la franja anterior (anoche → mañana, mañana → siesta,
+    # tarde → noche); si no hay nada de esa franja, lo mejor de las últimas 24 h. Solo material de nota 7 o más (las radios
+    # con cámara, solo con su video: lo filtra clips.ranking). Entre los fragmentos, sube lo que más le funcionó a su canal.
+    if not (forzar_cands or guion_dado or prueba) and elec.get("angulo") != "clip":
+        try:
+            from . import clips as _cl, temario
+            ventana = float((c.get("clips") or {}).get("ventana_franja_horas", 10))
+            rk = [x for x in _cl.ranking() if float(x[1].get("nota") or 0) >= 7]
+            top = [x for x in rk if _cl.edad_horas(x[1]) <= ventana][:1] or [x for x in rk if _cl.edad_horas(x[1]) <= 24][:1]
+            if top:
+                cc = temario.con_clip(cands, c)
+                if cc:
+                    v = top[0][1]
+                    cands, elec["angulo"], flojas = cc, "clip", False
+                    log("Radio/TV primero: el reel sale de lo dicho al aire (%s · nota %s%s)" % (
+                        v.get("canal", "")[:40], v.get("nota"), (" · x%.1f en su canal" % float(v["rinde"])) if v.get("rinde") else ""))
+            else:
+                log("Radio/TV primero: no hay fragmento de nota 7+ disponible → noticia de los diarios")
+        except Exception as e:
+            log("Radio/TV primero no aplicado:", str(e)[:120])
+    if flojas and not prueba:
+        try:
+            from . import temario
+            cc = temario.con_clip(cands, c)
+            if cc:
+                cands, elec["angulo"], flojas = cc, "clip", False
+                log("Noticias flojas: este reel sale de lo que se dijo al aire (radio/TV desde anoche)")
+        except Exception as e:
+            log("Sin fragmento de radio/TV para el día flojo:", str(e)[:120])
+    if flojas:
         elec["angulo"] = "cuento"
         log("Noticias flojas: este reel va de humor (cuento/chiste)")
         if not cands:

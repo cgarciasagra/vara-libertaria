@@ -486,7 +486,18 @@ def estudiar(c=None, forzar=False):
 
 
 def para_el_guion(e=None, c=None):
-    """Bloque de texto para la IA del guion: pista de lo que funciona afuera (solo si tiene menos de 4 días)."""
+    """Bloque para la IA del guion y de las placas: lo que funciona afuera (referentes) + lo que dice nuestro propio público."""
+    afuera = _para_el_guion(e, c)
+    try:
+        from . import pulso
+        propio = pulso.para_el_guion() if _idioma(c or cfg()) == "es" else ""
+    except Exception as ex:
+        log("Pulso: %s" % str(ex)[:100]); propio = ""
+    return "\n\n".join(x for x in (afuera, propio) if x)
+
+
+def _para_el_guion(e=None, c=None):
+    """Pista de lo que funciona afuera (solo si tiene menos de 4 días)."""
     e = e if e is not None else leer()
     a = e.get("analisis") or {}
     if not a or (ahora() - desde_iso(e["fecha"])).total_seconds() > 4 * 86400:

@@ -130,6 +130,15 @@ def catalogo():
                 if os.path.exists(orig):
                     cat[k + "-foto"] = dict(v, tipo="fondo", archivo=os.path.relpath(orig, RAIZ))
                     break
+    try:   # 11/12: fotos del stock (fx/stock.py) que el dueño aprobó: su crédito de Commons queda en fotos/creditos.json
+        with open(os.path.join(FOTOS, "creditos.json"), encoding="utf-8") as f:
+            cred = json.load(f)
+        for k, v in cat.items():
+            base = k[:-5] if k.endswith("-foto") else k
+            if not v.get("credito") and cred.get(base):
+                v["credito"] = cred[base]
+    except (OSError, ValueError):
+        pass
     for v in cat.values():     # créditos de Commons en castellano ("Foto: X from Madrid" → "Foto: X de Madrid")
         if v.get("credito"):
             c2 = re.sub(r"^Photo:", "Foto:", v["credito"])
@@ -198,8 +207,8 @@ if __name__ == "__main__":
 OFICIALISMO = ("javier-milei", "karina-milei", "caputo", "bullrich", "adorni", "sturzenegger", "francos", "pettovello",
                "santilli", "quirno", "monteoliva", "presti", "lugones", "petri", "martin-menem", "cuneo-libarona",
                "espert", "horacio-marin", "trump", "bukele")
-GESTO_GANA = r"sonr|content|bravo|guin|pulgar|feliz|brazo|arenga|risa|balcon|canchero"
-GESTO_PIERDE = r"enoj|decepcion|llor|serio|seria|diciendo-no|asco|frunc|pensativ|corazon|callar"
+GESTO_GANA = r"sonr|content|bravo|guin|pulgar|feliz|brazo|arenga|risa|balcon|canchero|festej|saluda"
+GESTO_PIERDE = r"enoj|decepcion|llor|serio|seria|diciendo-no|asco|frunc|pensativ|corazon|callar|sorprend"
 
 
 def _fotos_de(clave, cat):
@@ -218,7 +227,7 @@ def _de_banco(q, cat):
         return None
 
 
-def foto_en_gancho(g, cat, solo_si_nombra=False):
+def foto_en_gancho(g, cat, solo_si_nombra=False, preferir_rival=False):
     """Si el primer bloque no trae foto, le pone la del protagonista que nombra (con un gesto acorde)."""
     beats = g.get("beats") or []
     if not beats or not cat:
@@ -230,9 +239,16 @@ def foto_en_gancho(g, cat, solo_si_nombra=False):
     texto = norm(" ".join(str(x) for x in (b0.get("voz"), g.get("gancho_pantalla"),
                                            beats[1].get("voz") if len(beats) > 1 else "")))
     elegida = None
-    for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items()):
-        if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat):
-            elegida = clave; break
+    nombradas = [clave for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items())
+                 if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat)]
+    if nombradas:
+        elegida = nombradas[0]
+        # 11/12 (dueño): en una placa "Milei apuntó contra Kicillof" va la cara de KICILLOF (a quien se critica), no la de
+        # Milei: antes ganaba siempre el primero de la lista (Milei) y todas las placas salían con la misma foto suya.
+        if preferir_rival:
+            rival = next((k for k in nombradas if k not in OFICIALISMO and k in {v[0] for v in PERSONAS.values()}), None)
+            if rival:
+                elegida = rival
     if not elegida:
         for nombre, (clave, pats) in PERSONAS.items():
             if any(re.search(norm(p), texto) for p in pats):
@@ -886,7 +902,12 @@ def _mirar(im, cat, texto, clave, c, memo, cuenta):
                   % (nombre, ("La SEGUNDA foto es una foto segura de %s: compará las caras. " % nombre) if ref else "", nombre))
     else:
         pedido = ("Esta foto se va a mostrar en un video de humor político mientras la voz dice: «%s».\n"
-                  "¿La foto tiene que ver con lo que se dice (la persona, el lugar, el objeto o la situación)? Si muestra a una persona "
+                  "¿La foto ILUSTRA de forma directa y reconocible lo que se dice (la persona, el lugar, el objeto o la situación)? "
+                  "Sé exigente: el espectador la ve 2 segundos en el celular y tiene que entender al instante qué es y por qué está. "
+                  "Es NO si: es un paisaje, un camino, árboles o algo de campo que no tiene que ver; es un primer plano de un objeto "
+                  "que no se reconoce (un borrador, una textura, un detalle); está abandonada, rota o con grafitis sin que el texto "
+                  "lo diga; es de otro país sin motivo; o solo se relaciona de forma vaga o forzada. Ante la duda, es NO "
+                  "(en ese caso el sistema pone un dibujo hecho a medida, que es mejor que una foto que no se entiende). Si muestra a una persona "
                   "reconocible que no se nombra ni tiene que ver, es NO. Si el texto nombra a alguien y la foto muestra a una persona, "
                   "tiene que ser EXACTAMENTE esa persona: cuidado con los homónimos (el José López exfuncionario argentino NO es "
                   "José López Portillo). Si no estás seguro de quién es, es NO. ¿Hay algo ofensivo o de mal gusto (víctimas, desaparecidos, "

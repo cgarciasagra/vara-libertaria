@@ -28,9 +28,16 @@ def preparar_medios(rid, spec):
         shutil.copyfile(src, dst)
         m["src"] = "_media/%s/%s" % (rid, os.path.basename(dst))
 
+    for clave in ("imagen", "imagen2", "tachado"):     # portada: arriba, abajo y lo que va tachado
+        if (spec.get("portada") or {}).get(clave):
+            copia(spec["portada"][clave])
     for b in spec["beats"]:
         if (b.get("clip") or {}).get("cara"):
             copia(b["clip"]["cara"])
+        for m in (b.get("clip") or {}).get("caras") or []:      # varias caras de quien habla: rotan en la cita de audio
+            copia(m)
+        if (b.get("clip") or {}).get("caras"):
+            b["clip"]["caras"] = [m for m in b["clip"]["caras"] if m.get("src")]
         for m in b.get("media") or []:
             copia(m)
             if m.get("fondo"):
@@ -78,7 +85,14 @@ def render(rid, spec, audio, destino, fps=30, calidad=20, portada=None, t_portad
                 pg.evaluate("t => render(t)", i / fps)
                 ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
             if portada:
-                pg.evaluate("t => render(t)", t_portada)
+                hecha = False
+                if spec.get("portada"):      # miniatura diseñada (cara + 2 a 5 palabras); si falla, el cuadro del gancho
+                    try:
+                        hecha = bool(pg.evaluate("() => window.portada()"))
+                    except Exception as e:
+                        print("Portada diseñada no disponible:", str(e)[:120])
+                if not hecha:
+                    pg.evaluate("t => render(t)", t_portada)
                 pg.screenshot(path=portada, type="jpeg", quality=92)
             ff.stdin.close(); ff.wait()
             nav.close()

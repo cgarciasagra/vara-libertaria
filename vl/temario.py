@@ -90,11 +90,29 @@ def ajustar(cands, est, c=None):
             n["en_radio"] = progs[:4]
         if pena:
             n["repetido"] = True
+    # REGLA DEL DUEÑO (10/12): nunca dos reels seguidos del mismo tema, aunque sea con otro enfoque (salieron dos del DNU
+    # de las pruebas Aprender uno atrás del otro). La noticia que repite el tema del ÚLTIMO reel va al fondo de la lista:
+    # solo se usa si no queda ninguna otra.
+    if ult:
+        previo = ult[-1]
+        rp = _raices(previo)
+        for n in cands:
+            rn = _raices("%s %s" % (n.get("titulo", ""), " ".join(n.get("otros_titulos", [])[:3])))
+            if len(rn & rp) >= 2 or (n.get("id") and n.get("id") == _id_ultimo(est)):
+                n["puntaje"] = round(n["puntaje"] - 10, 3)
+                n["mismo_tema_que_el_anterior"] = True
+                log("Temario: «%s» es el mismo tema que el reel anterior («%s»): va al final" % (n.get("titulo", "")[:60], previo[:50]))
     cands.sort(key=lambda n: -n.get("puntaje", 0))
     for n in cands[:5]:
         log("Temario: %.2f (diarios %.2f%s%s) · %s" % (n["puntaje"], n["puntaje_diarios"],
             (" · radio: " + ", ".join(n["en_radio"])) if n.get("en_radio") else "", " · ya repetido" if n.get("repetido") else "", n["titulo"][:80]))
     return cands
+
+
+def _id_ultimo(est):
+    rs = sorted((r for r in est.get("reels", {}).values() if r.get("estado") in ("pendiente", "aprobado", "publicado")
+                 and not r.get("prueba")), key=lambda r: r.get("programado") or "")
+    return (rs[-1].get("noticia") or {}).get("id") if rs else None
 
 
 def con_clip(cands, c=None):

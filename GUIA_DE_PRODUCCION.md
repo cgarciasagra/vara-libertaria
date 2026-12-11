@@ -79,3 +79,28 @@ Cada formato tiene que verse distinto (ver la sección 5), para que la página n
 - **Cada reel se mide** (retención, comentarios y vistas) y el aprendizaje sube lo que rinde y baja lo que no.
 - **Las transcripciones completas de radio** (Feinmann en Mitre, Radio 10, AM 750 y las demás) se analizan con números: largo de frase, sentencias, interpelaciones, datos por minuto.
 - **Esta guía solo cambia cuando los números lo indican.**
+
+---
+
+## Reglas del dueño (10/12/2026, no se negocian)
+
+Cada una está en el código; si una muestra no la cumple, es un error a corregir, no una opción.
+
+| Regla | Dónde vive en el código |
+|---|---|
+| **Personas** (políticos, periodistas, cualquiera): siempre su foto de Commons/Casa Rosada o un cuadro de su propio video. Nunca imagen generada. | `fx/visual.py` → `Elector.para` / `foto` |
+| **Cosas y escenas** (pizarrón, escuela, plataforma petrolera): PRIMERO las fotos de la **biblioteca de escenas aprobadas a mano por el dueño** (11/12, no gastan cupo); si el tema no está, imagen IA hiperrealista de Cloudflare con el contexto; si no sale o no hay crédito, toma de video o foto real **verificada**, como última opción. | `fx/visual.py` → `Elector.escena` / `_biblioteca`; lista de temas en `fx/escenas.py`; estilo en `vl/dibujos.py` |
+| **El pedido a la IA de imágenes va solo en positivo**: el modelo no entiende "no"/"never" y dibuja lo que se nombra (el "never the US Capitol" dibujó el Capitolio). | `vl/dibujos.py` → `ESTILO`; `fx/visual.py` → `PAIS` |
+| **Ambientado en Argentina**. Bandera argentina = celeste, blanca y celeste, **con el sol dorado en el centro de la franja blanca**. Sin sol, con azul oscuro, o con símbolos de EE. UU. → se descarta. Cada imagen IA se verifica (no solo la primera). | `fx/visual.py` → `PAIS`, `VERIFICAR`, `_dibujos` |
+| Si la frase nombra un lugar concreto (Malvinas, Patagonia, el Obelisco), la imagen muestra ESE lugar. | `vl/dibujos.py` → `escena_en_ingles` |
+| **Nada quieto más de 3 s**, en TODOS los bloques (dato, titular, comparación incluidos). Si faltan imágenes, la misma foto vuelve con otro recorte y transición. | `fx/visual.py` → `armar_spec` (n), `_recuadrar` |
+| **Portada SIEMPRE de pantalla dividida**: arriba el tema (lugar u objeto, imagen IA) con lo que se combate tachado con X roja; abajo la cara del protagonista; en el medio la frase gigante con una palabra en amarillo; marco amarillo. Es también la primera imagen del video. | `fx/visual.py` → `_portada`; `fx/motor/reel.html` → `portadaDoble` |
+| **Gancho**: arranca con QUIÉN hizo QUÉ y por qué le importa al que mira. Si el audio es de un periodista afín, el gancho arranca por el denunciado, no por el periodista. Muletillas prohibidas: "te muestra", "reveló", "te dejo los números reales", "la realidad los aplastó"… | `fx/guionista.py` → `RETENCION_ES`, `_gancho_flojo` |
+| **Citas de audio**: antes de que suene se presenta a quien habla (nombre, programa, de qué habla). Después se lo deja hablar: uno o dos pedazos de 6 s o más (rango "T1-T3" de corrido), como mucho una interrupción. | `fx/guionista.py` → `verificar_cita`; `fx/voz.py` → `_tramo` |
+| Comentarios: si la IA contesta en otra forma, igual se entiende; si no se puede usar, queda escrito en el log (nunca más falla en silencio). | `vl/comentarios.py` → `_propuestas` |
+| **Radio con cámara** (Pan y circo, Majul, AM 750, Radio 10…): la cita va con el VIDEO real del conductor hablando. Mientras el ayudante busca ese video, la cita espera; si nunca aparece, no se usa (11/12). | `vl/clips.py` → `esperando_video`, `ranking`; `vl/radio_video.py` |
+| **TV** (C5N, A24, TN, LN+, Canal 26, Crónica): solo los cortes de los programas políticos de 19 a 23 que suben los canales (subtítulos de YouTube, sin gastar transcripción). Solo audio, con 6 capturas fijas del canal de ese mismo tramo que van rotando, siempre con nombre, programa, canal y fecha (11/12). | `vl/clips.py` → `en_horario_tv`, `capturas`; `fx/visual.py` (cita de TV) |
+| **Día flojo de noticias**: primero lo mejor que se dijo al aire en radio/TV desde anoche; si tampoco hay, humor. Para un reel de noticia hace falta puntaje 0,70 o más (11/12). | `vl/producir.py`; `config.json` → `noticias.puntaje_minimo_noticia` |
+| **Pulso del público**: la IA lee los comentarios de nuestras publicaciones (72 h) y de los referentes; lo que más indigna sube el puntaje de las noticias y le llega al guion y a las placas (nunca acusaciones sin pruebas ni insultos del público). | `vl/pulso.py`, `vl/estudio.py`, `vl/noticias.py` |
+| **Biblioteca de escenas** aprobadas a mano por el dueño: van antes que la imagen IA; las borradas nunca vuelven. | `fx/escenas.py` |
+| **Radio y TV primero (regla del dueño, 11/12)**: cada reel sale de lo mejor que se dijo al aire (nota 7+, radios con cámara solo con su video), primero de la franja anterior (anoche → mañana, mañana → siesta, tarde → noche), si no de las últimas 24 h; entre los fragmentos sube lo que más le funcionó a su canal. Los diarios quedan de respaldo; si tampoco hay noticia fuerte, humor. | `vl/producir.py`; `vl/clips.py` → `ranking`, `rendimiento`, `bono_rinde` |

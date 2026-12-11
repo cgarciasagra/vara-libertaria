@@ -14,13 +14,19 @@ import os, base64
 import requests
 from .comun import RAIZ, log, slug
 
-CREDITO = "Ilustración"
+# 10/12 (dueño): nada de dibujos ni caricaturas: imágenes REALISTAS, de cine. Como son generadas, el crédito lo dice
+# siempre ("Imagen generada con IA") y YouTube las recibe declaradas como contenido sintético (vl/youtube.py).
+CREDITO = "Imagen generada con IA"
 MODELO_IMG = "@cf/black-forest-labs/flux-1-schnell"
-ESTILO = ("professional editorial illustration for a news video, clean modern digital painting, cinematic dramatic lighting, "
-          "rich saturated colors, strong depth, high detail, vertical composition, single clear subject. "
-          "Absolutely no text, no letters, no words, no numbers, no signs with writing, no logos, no watermark. "
-          "No recognizable real people and no faces: people only as anonymous silhouettes seen from behind or far away.")
-POR_VIDEO = 3
+PASOS = 4      # flux-schnell está hecho para 1-4 pasos: con 8 cada imagen costaba casi el doble del cupo diario, sin mejora visible
+# Todo en POSITIVO: el modelo (flux) no entiende negaciones y lo que se nombra aparece ("not a cartoon" invoca caricaturas,
+# "no faces" pone caras). Muestra #341: "never the US Capitol" dibujó el Capitolio.
+ESTILO = ("hyperrealistic photograph, photorealistic cinematic still, shot on a full-frame cinema camera, 35mm lens, natural motivated lighting, "
+          "shallow depth of field, subtle film grain, realistic skin, textures and colors, documentary news photography, vertical "
+          "composition, single clear subject. "
+          "Plain unmarked surfaces and blank walls. People appear only as anonymous figures seen from behind or "
+          "softly blurred in the background.")
+POR_VIDEO = 5      # 10/12: con el control de fotos más exigente, más bloques quedan para dibujo
 NOTA_SUCIA = 45      # fotos de banco por debajo de esta nota (borrosas, oscuras, chicas) se cambian por un dibujo
 
 
@@ -42,6 +48,8 @@ def escena_en_ingles(texto):
     esc = escenas.escena(texto)
     pedido = ("Describe in 8 to 18 English words ONE concrete visual scene that illustrates this sentence from a political news "
               "video. Only objects, places or situations (e.g. 'a central bank building at dusk with an empty frame on the wall'). "
+              "If the sentence names a specific place, region or landmark (e.g. the Malvinas Islands, Patagonia, the Obelisco), "
+              "the scene MUST show that exact place. "
               "Never a real person's face or name, never text or signs with writing, nothing gory or tragic. "
               "Reply with the description only.\nSentence: " + texto[:500])
     try:
@@ -50,7 +58,7 @@ def escena_en_ingles(texto):
         if d and len(d[0].split()) >= 4:
             return d[0][:200]
     except Exception as e:
-        log("Dibujo: sin descripción de la IA de apoyo (%s)" % str(e)[:100])
+        log("Imagen IA: sin descripción de la IA de apoyo (%s)" % str(e)[:100])
     return esc["q"] if esc else None
 
 
@@ -60,11 +68,11 @@ def dibujar(descripcion):
     from io import BytesIO
     from . import bancos
     try:
-        r = requests.post(_url(MODELO_IMG), headers=_h(), json={"prompt": descripcion + ". " + ESTILO, "steps": 8}, timeout=120)
+        r = requests.post(_url(MODELO_IMG), headers=_h(), json={"prompt": descripcion + ". " + ESTILO, "steps": PASOS}, timeout=120)
         r.raise_for_status()
         im = Image.open(BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
     except Exception as e:
-        log("Dibujo no disponible (%s)" % str(e)[:150])
+        log("Imagen IA no disponible (%s)" % str(e)[:150])
         return None
     ind = bancos.catalogo()
     base = "dibujo-" + slug(descripcion, 36)
@@ -77,7 +85,7 @@ def dibujar(descripcion):
     ind[nombre] = {"tipo": "fondo", "archivo": os.path.relpath(dest, RAIZ), "credito": CREDITO, "dibujo": True,
                    "busqueda": descripcion}
     bancos._guardar(ind)
-    log("🎨 Dibujo: %s → %s" % (descripcion, nombre))
+    log("📷 Imagen IA: %s → %s" % (descripcion, nombre))
     return nombre
 
 
@@ -115,10 +123,10 @@ def rellenar(g, c, contexto="", verificar=True):
         if verificar and os.environ.get("GEMINI_API_KEY"):
             ok = imagenes.verificada(k, cat, None, texto + " " + contexto[:200], c)
             if ok is not True:
-                log("🎨 Dibujo descartado por la verificación: %s" % k)
+                log("📷 Imagen IA descartada por la verificación: %s" % k)
                 continue
         b["imagen"] = k
         hechos += 1
     if hechos:
-        log("🎨 %d bloque(s) con dibujo en vez de quedar sin foto" % hechos)
+        log("📷 %d bloque(s) con imagen IA en vez de quedar sin foto" % hechos)
     return hechos

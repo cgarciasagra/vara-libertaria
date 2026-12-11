@@ -188,6 +188,11 @@ def agrupar(notas, c, aprendido=None, termo=None):
             g["calor"] = round(min(1.0, g["calor"] + 0.6 * estudio.calor(txt)), 3)
         except Exception:
             pass
+        try:   # 11/12 (dueño): lo que indigna o gusta a NUESTRO público en los comentarios (vl/pulso.py) también suma
+            from . import pulso
+            g["calor"] = round(min(1.0, g["calor"] + 0.6 * pulso.calor(txt)), 3)
+        except Exception:
+            pass
         g["puntaje"] = round(0.28 * frescura + 0.24 * cobertura + 0.16 * polemica + 0.12 * tema_w + 0.20 * g["calor"], 4)
         # una nota que solo publicó un medio partidario es más riesgosa (puede no estar confirmada): baja un poco
         if len(g["fuentes"]) == 1 and g["fuentes"][0] in c["noticias"].get("medios_partidarios", []):

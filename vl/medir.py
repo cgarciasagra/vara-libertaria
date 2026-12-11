@@ -80,6 +80,8 @@ def main():
                     r["vivo"]["fb"] = meta.metricas_facebook(r["facebook_id"], tok)
             except Exception as e:
                 log("Métricas en vivo:", e)
+    if aprender.recalcular(est):
+        log("🧠 Aprendizaje recalculado con la forma de puntuar v%d (sin ventajas regaladas de arranque)" % aprender.VERSION)
     aprender.reacreditar_pendientes(est)
     ajustar_frecuencia(c, est)
     guardar_estado(est)

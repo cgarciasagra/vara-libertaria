@@ -59,6 +59,13 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 .min .frase{font-size:110px;line-height:1.0}
 .min #pie{font-size:22px;opacity:.75}
 .min #cred{top:180px;bottom:auto;right:64px}
+#duelo{position:absolute;inset:0;z-index:-2;background:#050505}
+#duelo .pan{position:absolute;inset:0;overflow:hidden}
+#duelo .pan img{position:absolute;filter:saturate(1.1) contrast(1.06) brightness(1.04)}
+#duelo .pan.b img{filter:saturate(.8) contrast(1.08) brightness(.92)}
+#duelo svg{position:absolute;inset:0}
+#duelo .sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 20%,rgba(0,0,0,0) 48%,rgba(0,0,0,.8) 68%,rgba(0,0,0,.96))}
+.dijo{align-self:flex-start;font-family:Anton;font-size:36px;letter-spacing:2px;background:var(--ac2);color:#fff;padding:6px 20px;border-radius:8px;transform:rotate(-2deg);box-shadow:0 6px 0 rgba(0,0,0,.4);margin-bottom:-14px}
 </style></head>
 <body><div id="P"><div id="bg"></div><div id="foto"></div><div id="rayas"></div>
 <div id="top"><div id="marca"><img id="logo" src="logo.png" alt=""><span id="marcaT"></span></div><div id="tag"></div></div>
@@ -79,7 +86,28 @@ function h(cls,html){const e=document.createElement('div');e.className=cls;e.inn
 function aj(el,maxW,maxH,ini,min){let f=ini;el.style.fontSize=f+'px';while(f>min&&(el.scrollHeight>maxH||el.scrollWidth>maxW)){f-=3;el.style.fontSize=f+'px'}}
 const AJ=[],AJ2=[];
 const MIN=S.tipo!=='tierlist'&&S.simple!==false;if(MIN){P.classList.add('min');if(S.foto)P.classList.add('confoto')}
-const HMAX=S.foto?470:720;
+const HMAX=(S.foto||S.duelo)?440:720;
+// 11/12 (dueño): DUELO. El que habla a la izquierda, a quien apunta a la derecha, una grieta en el medio
+function duelo(D){
+  const W=1080,H=1350,G=18,box=[[0,560],[520,560]],cy=H*0.36;
+  const d=document.createElement('div');d.id='duelo';P.insertBefore(d,P.firstChild);
+  const pts=[];let x=540;for(let y=-20,i=0;y<=H+40;y+=95,i++){pts.push([x+(i%2?34:-34)+((i*37)%23-11),y])}
+  const pol=(dx,izq)=>{const z=pts.map(([x,y])=>(x+dx)+'px '+y+'px');return 'polygon('+(izq?['0 0',...z,'0 '+H+'px']:[W+'px 0',...z,W+'px '+H+'px']).join(',')+')'};
+  [[D.a,'a',-G/2,true],[D.b,'b',G/2,false]].forEach(([L,k,dx,izq],j)=>{
+    const p=document.createElement('div');p.className='pan '+k;p.style.clipPath=pol(dx,izq);d.appendChild(p);
+    const im=new Image();im.src=L.foto;p.appendChild(im);
+    im.addEventListener('load',()=>{const [bx,bw]=box[j],iw=im.naturalWidth,ih=im.naturalHeight,c=L.cara;
+      const s0=Math.max(bw/iw,H/ih);let s=s0,fx=.5,fy=.3;
+      if(c){fx=c[0];fy=c[1];s=Math.max(s0,Math.min(H*0.17/(c[3]*ih),s0*2.2))}
+      let l=bx+bw/2-fx*iw*s,t=cy-fy*ih*s;
+      l=Math.min(bx,Math.max(bx+bw-iw*s,l));t=Math.min(0,Math.max(H-ih*s,t));
+      Object.assign(im.style,{width:iw*s+'px',height:ih*s+'px',left:l+'px',top:t+'px'})})});
+  const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('viewBox','0 0 '+W+' '+H);
+  sv.innerHTML='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="#D62828" stroke-width="5" stroke-linejoin="miter" style="filter:drop-shadow(0 0 10px rgba(214,40,40,.9))"/>';
+  d.appendChild(sv);const so=document.createElement('div');so.className='sombra';d.appendChild(so);
+  ['foto','rayas','bg'].forEach(i=>document.getElementById(i).style.display='none');
+}
+if(S.duelo&&S.duelo.a&&S.duelo.b){duelo(S.duelo);P.classList.add('confoto')}
 if(S.credito){const cr=document.createElement('div');cr.id='cred';cr.textContent=S.credito;document.getElementById('P').appendChild(cr)}
 if(S.contexto&&!MIN)AJ.push([h('ctx',acento(S.contexto)),950,170,44,30]);
 if(S.tipo==='versus'){
@@ -110,6 +138,7 @@ if(S.tipo==='versus'){
   const p=h('papel','<div class="cab">'+esc(S.medio||'Diario')+'<span>HOY</span></div><div class="h"><mark>'+esc(S.titular||S.titulo)+'</mark></div>');
   AJ.push([p.querySelector('.h'),880,520,76,40]);
 }
+if(S.duelo&&S.duelo.etiqueta&&S.tipo!=='tierlist')C.insertBefore(Object.assign(document.createElement('div'),{className:'dijo',textContent:S.duelo.etiqueta}),C.firstChild);
 if(!MIN){const q=h('preg',esc(S.pregunta));AJ.push([q,1000,260,84,40])}
 Promise.all([...document.images].map(im=>im.complete?1:new Promise(r=>{im.onload=im.onerror=r}))).then(()=>document.fonts.ready).then(()=>{AJ.forEach(a=>aj(...a));AJ2.forEach(ch=>{let f=38;while(f>18&&(ch.scrollHeight>ch.clientHeight+1||ch.scrollWidth>ch.clientWidth+1)){f-=2;ch.style.fontSize=f+'px'}});
     window.__ready=true});

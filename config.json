@@ -262,27 +262,24 @@
     "duraciones": {
       "corto": [
         20,
-        30
+        32
       ],
       "medio": [
-        31,
-        48
+        33,
+        45
       ],
       "largo": [
-        61,
-        80
+        46,
+        60
       ],
       "extendido": [
-        90,
+        61,
         120
       ]
     },
-    "ventaja_inicial": {
-      "largo": 3,
-      "extendido": 2
-    },
-    "_ventaja": "arranca dándole ventaja a los videos de más de 1 minuto (Facebook les puede poner anuncios en el medio). Si después rinden peor, el aprendizaje igual los baja.",
-    "_duraciones": "segundos aproximados de cada tipo. 'largo' (más de 1 minuto) es el que suma para la monetización de TikTok y de YouTube.",
+    "ventaja_inicial": {},
+    "_ventaja": "Sin ventaja de arranque desde el 11/12: con datos reales, los reels de menos de 1 minuto rindieron 4 a 20 veces más vistas. Decide el aprendizaje.",
+    "_duraciones": "segundos de cada tipo, sin huecos entre uno y otro (11/12: antes 49-60 s no tenía casillero y el mejor reel, de 56 s, se contaba como 'largo' de 61-80). El aprendizaje elige según cómo rinde cada uno.",
     "radio_primero": false,
     "clip_nota_urgente": 9,
     "formato_por_horario": {
@@ -339,6 +336,9 @@
   },
   "placas": {
     "activo": true,
+    "exitos": {
+      "placa-20261210-095629-javier-milei-en-el-banco": "más de 100 mil vistas y 97 comentarios (la mejor hasta ahora, según el dueño)"
+    },
     "horarios": [
       "10:30",
       "20:00"
@@ -378,76 +378,195 @@
   "clips": {
     "activo": true,
     "horas": 48,
+    "youtube_auto": true,
+    "video": true,
+    "video_bloqueadas": [
+      "C5N",
+      "Argenzuela (Jorge Rial, C5N)"
+    ],
+    "_video": "La cita se ve y se escucha (video del mismo tramo). Un medio que reclama derechos va a video_bloqueadas: de ese medio solo se usa el audio.",
+    "_fuentes": "SOLO fuentes primarias: radios y programas de streaming completos (pestaña En vivo), y fuentes oficiales. Los creadores que editan contenido ajeno (Agarrá la Pala, Mate con Mote, Fran Fijap, Tipito Enojado, La Derecha Diario...) NO se citan: se estudian en fx.biblioteca para aprender el método.",
     "fuentes": [
+      {
+        "nombre": "Radio 10",
+        "url": "https://www.youtube.com/@Radio10am/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Mitre",
+        "url": "https://www.youtube.com/@radiomitre/streams",
+        "bando": "afin",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "El Observador 107.9",
+        "url": "https://www.youtube.com/@ElObservador107.9/streams",
+        "bando": "afin",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Rivadavia",
+        "url": "https://www.youtube.com/@RadioRivadaviaAM630/streams",
+        "bando": "afin",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "AM 750",
+        "url": "https://www.youtube.com/@Radio.750/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio La Red",
+        "url": "https://www.youtube.com/@radiolared/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Con Vos",
+        "url": "https://www.youtube.com/@RadioConVos89.9/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Urbana Play",
+        "url": "https://www.youtube.com/@urbanaplayfm/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Futurock",
+        "url": "https://www.youtube.com/@futurock/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Gelatina",
+        "url": "https://www.youtube.com/@SomosGelatina/streams",
+        "bando": "opositor",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Blender",
+        "url": "https://www.youtube.com/@estoesblender/streams",
+        "bando": "opositor",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Carajo",
+        "url": "https://www.youtube.com/@CarajoStream/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Neura",
+        "url": "https://www.youtube.com/@NeuraMedia/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "El Destape",
+        "url": "https://www.youtube.com/@ElDestapeTV/streams",
+        "bando": "opositor",
+        "tipo": "stream"
+      },
       {
         "nombre": "Casa Rosada",
         "url": "https://www.youtube.com/@casarosada/videos",
         "bando": "afin",
-        "licencia": "CC BY 2.5 AR"
-      },
-      {
-        "nombre": "Neura",
-        "url": "https://www.youtube.com/channel/UC-40U87JsevMIMn7PMw4jPw/videos",
-        "bando": "afin"
-      },
-      {
-        "nombre": "Carajo",
-        "url": "https://www.youtube.com/channel/UC4mdhKZXjrKoq5aVG6juHEg/videos",
-        "bando": "afin"
-      },
-      {
-        "nombre": "Agarrá la Pala",
-        "url": "https://www.youtube.com/channel/UCnejI42HK6cKapzJRWZXCbQ/videos",
-        "bando": "afin"
-      },
-      {
-        "nombre": "La Derecha Diario",
-        "url": "https://www.youtube.com/channel/UCONsn2mRB7JypSlCZ451gaA/videos",
-        "bando": "afin"
-      },
-      {
-        "nombre": "Mate con Mote",
-        "url": "https://www.youtube.com/@mateconmote/videos",
-        "bando": "afin"
-      },
-      {
-        "nombre": "Tipito Enojado",
-        "url": "https://www.youtube.com/channel/UCzmvTwRkUUsd-RguaMl2V1g/videos",
-        "bando": "afin"
+        "licencia": "CC BY 2.5 AR",
+        "tipo": "oficial"
       },
       {
         "nombre": "C5N",
         "url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/videos",
-        "bando": "opositor"
-      },
-      {
-        "nombre": "Gelatina",
-        "url": "https://www.youtube.com/channel/UCWSfXECGo1qK_H7SXRaUSMg/videos",
-        "bando": "opositor"
-      },
-      {
-        "nombre": "Blender",
-        "url": "https://www.youtube.com/channel/UC6pJGaMdx5Ter_8zYbLoRgA/videos",
-        "bando": "opositor"
-      },
-      {
-        "nombre": "Argenzuela (Jorge Rial, C5N)",
-        "url": "ytsearchdate6:Argenzuela Jorge Rial C5N",
         "bando": "opositor",
-        "solo_canales": [
-          "UCFgk2Q2mVO1BklRQhSv6p0w"
-        ],
-        "_explicacion": "Jorge Rial no tiene canal propio: se buscan los videos de Argenzuela y solo se aceptan los del canal oficial de C5N"
+        "tipo": "tv",
+        "video": false
       },
       {
-        "nombre": "Revolución Popular",
-        "url": "https://www.youtube.com/channel/UCY4SCn6o-5Oc1SRk2J-i1Gg/videos",
-        "bando": "opositor"
+        "nombre": "Splendid AM 990",
+        "url": "https://www.youtube.com/@splendidam990/streams",
+        "bando": "",
+        "tipo": "radio"
       },
       {
-        "nombre": "El Destape",
-        "url": "https://www.youtube.com/channel/UC5wAqJ9NF0fpGH9dVf3h6HA/videos",
-        "bando": "opositor"
+        "nombre": "Radio Continental",
+        "url": "https://www.youtube.com/@radiocontinental590/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Del Plata AM 1030",
+        "url": "https://www.youtube.com/@DelPlataAM1030/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Nacional",
+        "url": "https://www.youtube.com/@nacionalam870/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Bondi Live",
+        "url": "https://www.youtube.com/@Bondi_liveok/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Derecha Diario TV",
+        "url": "https://www.youtube.com/@DerechaDiarioTV/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Agustín Laje",
+        "url": "https://www.youtube.com/@AgustinLajeOk/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Cenital",
+        "url": "https://www.youtube.com/@Cenitalcom/streams",
+        "bando": "opositor",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "A24",
+        "url": "https://www.youtube.com/@A24com/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "TN",
+        "url": "https://www.youtube.com/@todonoticias/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "LN+",
+        "url": "https://www.youtube.com/@lanacion/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "Canal 26",
+        "url": "https://www.youtube.com/@canal26/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "Crónica TV",
+        "url": "https://www.youtube.com/@cronicatv/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
       }
     ]
   },
@@ -462,5 +581,40 @@
     "hora": "21:30",
     "hora_dicha": "a las nueve y media de la noche",
     "_explicacion": "serie diaria con nombre, número y horario fijos: el reel de esa hora sale con el sello 'EL PARTE · Nº N', el cierre hablado con la cita de mañana y el nombre en el texto y en YouTube. 'hora' tiene que ser uno de los horarios. Para apagarla: activo=false"
+  },
+  "fx": {
+    "biblioteca": {
+      "_explicacion": "Referentes que se ESTUDIAN para aprender el método (ganchos, estructura, ritmo, qué hace comentar). Nunca se citan ni se recortan: el trabajo de edición es de ellos.",
+      "extra": {
+        "Mate con Mote": {
+          "id": "@MateconMote",
+          "bando": "afin",
+          "tipo": "creador"
+        },
+        "Fran Fijap": {
+          "id": "@FranFijap",
+          "bando": "afin",
+          "tipo": "creador"
+        },
+        "Tipito Enojado": {
+          "id": "@TipitoEnojado",
+          "bando": "afin",
+          "tipo": "creador"
+        },
+        "Crónica TV": {
+          "id": "@cronicatv",
+          "bando": "",
+          "tipo": "tv"
+        },
+        "Olga": {
+          "id": "@olgaenvivo_",
+          "bando": "",
+          "tipo": "stream"
+        }
+      }
+    }
+  },
+  "aprender_plataformas": {
+    "facebook_minimo": 300
   }
 }

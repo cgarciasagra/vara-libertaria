@@ -24,7 +24,7 @@ on:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
+        options: [diagnostico, escenas, stock, pulso, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Para 'borrar': número de issue o id · Para 'autorizar-youtube-codigo': la dirección que dejó Google (oauthplayground/?code=...)"
@@ -86,7 +86,7 @@ jobs:
       - name: Instalar herramientas
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            producir*|placa|muestra|diagnostico|fotos|clips|semanal|tomas)
+            producir*|placa|muestra|diagnostico|fotos|clips|semanal|tomas|stock)
               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
               pip install -q -r requirements.txt ;;
             publicar|comentarios-rapido)   # publican: la portada al principio del video necesita ffmpeg
@@ -99,8 +99,11 @@ jobs:
           OBJ: ${{ github.event.inputs.objetivo }}
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            radar)          (python -m vl.estudio || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && (python -m vl.clips rendimiento || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            pulso)          python -m vl.pulso ;;   # qué gusta y qué indigna en NUESTROS comentarios (también corre con el radar)
             estudio)        python -m vl.estudio forzar ;;
+            escenas)        python -m fx.escenas aplicar; python -m fx.escenas bajar ;;
+            stock)          python -m fx.stock aplicar; python -m fx.stock bajar; VL_FOTOS_SEG=1500 python -m vl.fotos preparar ;;   # stock de caras: fotos libres para que el dueño las revise   # biblioteca de escenas: fotos libres para que el dueño las revise
             fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
             clips)          python -m vl.clips buscar ;;
             tomas)          python -m vl.tomas buscar ;;
@@ -144,7 +147,7 @@ jobs:
           git config user.name "vara-libertaria"
           git config user.email "vara-libertaria@users.noreply.github.com"
           git add datos/ || true
-          for p in fotos/_recortes/ fotos/_auto/ clips/_auto/ tomas/; do [ -e "$p" ] && git add "$p" || true; done   # cada ruta por separado: si una no existe, las demás igual se guardan
+          for p in fotos/ clips/_auto/ tomas/ escenas/ stock/; do [ -e "$p" ] && git add "$p" || true; done   # cada ruta por separado: si una no existe, las demás igual se guardan
           python -m vl.fusionar || true; for p in clips/_auto/; do [ -e "$p" ] && git add "$p" || true; done
           git diff --cached --quiet && exit 0
           git commit -m "Memoria $(date -u '+%F %H:%M')"

@@ -234,6 +234,8 @@ def analizar(ruta, fuente, c=None, desfase=0.0, minima=None, tope=4):
                                 "respuesta": m.get("respuesta_posible", ""), "dur": round(duracion(mp3), 1), "fecha": iso(),
                                 "emitido": fuente.get("emitido") or iso(), "licencia": "fragmento breve con comentario",
                                 "mapa": reg["id"]}
+                    if fuente.get("radio_vivo"):      # radio grabada en vivo: falta el video (lo busca el ayudante en YouTube)
+                        ind[cid].update(clips.datos_aire(fuente["id"], fuente.get("grabado_desde"), max(0, a2 - 0.2)))
                     clips._guardar(ind)
                 mm["clip"] = cid
                 hechos.append(cid)
@@ -253,7 +255,9 @@ def _procesar_tramo_radio(r, ruta, n, c):
     from vl import radio
     fuente = {"id": r["id"], "programa": r["programa"] + (" (%s)" % r["conductor"] if r.get("conductor") else ""),
               "medio": r["radio"], "bando": r.get("bando", ""), "conductor": r.get("conductor", ""),
-              "cuando": radio.hora_ar().strftime("el %d/%m a las %H:%M")}
+              "cuando": radio.hora_ar().strftime("el %d/%m a las %H:%M"),
+              # hora real en que arrancó la grabación: con ella el ayudante encuentra el MISMO momento en el video de YouTube
+              "grabado_desde": radio.inicio_grabacion(ruta), "radio_vivo": True}
     try:
         analizar(ruta, fuente, c)
         subir("Mapa y clips: %s" % r["radio"])

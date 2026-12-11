@@ -5,7 +5,7 @@ Prioridad de imagen para una persona: toma de video HD aprobada (tomas_hd/) → 
 Para una escena: toma HD por tema → toma vieja por tema → foto de banco libre (Pexels/Commons, buscada en el momento).
 Nunca la misma imagen dos veces en un reel; entre reels, la menos usada.
 """
-import os, re, json, glob, random
+import os, re, json, glob, math, random
 from vl.comun import RAIZ, norm, slug, log
 from . import canal, nombres
 
@@ -256,25 +256,193 @@ class Elector:
             return None
 
     def para(self, imagen, tipo_bloque, n=1):
+        """Las n imágenes de un bloque. Si el bloque es de una PERSONA: sus fotos reales (nunca dibujos de personas reales).
+        Si es de una ESCENA (objeto, lugar, situación): self.escena(), que las arma del mismo tema y distintas entre sí."""
         imagen = imagen or {}
         persona = slug(imagen.get("persona") or "", 40) if imagen.get("persona") else ""
         escena = imagen.get("escena") or ""
         out = []
-        for j in range(n):
-            m = None
-            if persona:
+        if persona:
+            for j in range(n):
                 quiere_recorte = tipo_bloque in ("gancho", "golpe", "cierre") and j == 0
                 m = (self.foto(persona, recorte=True) if quiere_recorte else None) or self.video_hd(persona=persona) \
                     or self.foto(persona) or self.foto(persona, recorte=True) or self.vieja(persona=persona) \
                     or (self.foto_web(nombres.legible(persona)) if j == 0 else None)
-                if m and m["tipo"] == "recorte":
-                    m["fondo"] = self.video_hd(escena=escena) or self.banco(escena) if escena else None
+                if not m:
+                    break
+                if m["tipo"] == "recorte":
+                    m["fondo"] = (self.escena(escena, n=1) or [None])[0] if escena else None
                     m["lado"] = random.choice([-1, 0, 1]) if tipo_bloque != "gancho" else 0
-            if not m and escena:
-                m = self.video_hd(escena=escena) or self.vieja(escena=escena) or self.banco(escena)
-            if m:
                 out.append(m)
+        if len(out) < n and escena:
+            out += self.escena(escena, n=n - len(out))
         return out
+
+    # ------------------------------------------------------------------
+    # ESCENAS: lo que no es una persona (10/12, pedido del dueño)
+    # ------------------------------------------------------------------
+    # Antes: una foto de banco por bloque, buscada con la descripción literal del guionista. Los bancos libres casi nunca
+    # tienen "un portón de escuela con candado": salían cosas que no tenían que ver (un tronco en un camino de campo) y una
+    # sola foto quieta 6 segundos. Ahora, en este orden, y siempre con el control de la IA:
+    #   1. tomas de video reales ya aprobadas de esa escena (movimiento real);
+    #   2. DIBUJOS a medida (Cloudflare Workers AI): 2 o 3 variantes de la MISMA escena con distinto encuadre, para que el
+    #      bloque cambie de imagen sin cambiar de tema. Se verifica la primera: si no ilustra lo que se dice, no va ninguna;
+    #   3. si no hay dibujos (sin claves o sin cupo del día): fotos libres de los bancos, con la descripción completa y,
+    #      si no aparece nada, con lo esencial ("school blackboard" en vez de "...with failing grades in red ink").
+    IA_POR_ESCENA = 2
+    ENCUADRES = ("", "wide establishing shot, seen from a distance", "close-up detail shot, shallow depth of field",
+                 "low angle view, dramatic perspective")
+
+    def escena(self, desc, n=1):
+        desc = (desc or "").strip()
+        if not desc or n <= 0:
+            return []
+        # 11/12 (dueño): PRIMERO las fotos de la biblioteca de escenas que él aprobó a mano (fx/escenas.py): no gastan cupo.
+        # 10/12 (dueño): después la imagen IA hiperrealista (como mucho 2 por escena, por el cupo diario de Cloudflare);
+        # solo si no sale o no hay crédito, una toma de video o una foto real, siempre verificadas
+        out = self._biblioteca(desc, n)
+        if len(out) < n:
+            out += self._dibujos(desc, min(self.IA_POR_ESCENA, n - len(out)))
+        if len(out) < n:
+            v = self.video_hd(escena=desc) or self.vieja(escena=desc)
+            if v:
+                out.append(v)
+        if len(out) < n:
+            out += self._fotos_escena(desc, n - len(out))
+        return out[:n]
+
+    def completar(self, media, n, texto, escena=""):
+        """Un bloque nunca se queda con menos imágenes que las que pide su duración (10/12: en la muestra #74 el recinto
+        quedó 19 segundos quieto: el bloque tenía una sola foto del lugar y el siguiente la heredaba). Completa con otra
+        foto del lugar que se nombra y, si falta, con la escena de lo que se dice (pedida o descripta por la IA)."""
+        media = list(media or [])
+        while len(media) < n:
+            lg = self.lugar(texto)
+            if not lg:
+                break
+            media.append(lg)
+        if len(media) < n:
+            desc = escena or self.describir(texto)
+            if desc:
+                media += self.escena(desc, n=n - len(media))
+        return self._recuadrar(media, n)
+
+    RECUADROS = ([.28, .36], [.72, .44], [.5, .62], [.5, .3])
+
+    def _recuadrar(self, media, n):
+        """Si faltan imágenes, las fotos que hay vuelven con OTRO recorte (otra parte de la foto, con transición) en vez
+        de quedar quietas. Muestra #343: sin cupo de imágenes IA, un embotellamiento quedó 19 s fijo."""
+        fotos = [m for m in media if m.get("tipo") == "foto"]
+        i = 0
+        while fotos and len(media) < n:
+            m = dict(fotos[i % len(fotos)])
+            k = m.get("_k")
+            es_persona = bool(k and self.im and self.im.persona_de(k, self.cat))
+            if not es_persona:     # una cara no se corre de cuadro: vuelve igual, con otro movimiento de cámara
+                m["foco"] = list(self.RECUADROS[i % len(self.RECUADROS)])
+            media.append(m)
+            i += 1
+        return media
+
+    def describir(self, texto):
+        """La escena (en inglés, para el dibujo o la búsqueda) que ilustra una frase del guion. Una vez por frase."""
+        if not hasattr(self, "_descr"):
+            self._descr = {}
+        if texto not in self._descr:
+            try:
+                from vl import dibujos
+                self._descr[texto] = dibujos.escena_en_ingles(texto) if len((texto or "").split()) >= 4 else None
+            except Exception:
+                self._descr[texto] = None
+        return self._descr[texto]
+
+    # dónde transcurre la escena: sin esto, "privilegios de la casta" salió con el Capitolio de EE. UU. (muestra #74)
+    # Solo en POSITIVO: el modelo de imagen no entiende "never"/"no"; en la muestra #341 "never the United States
+    # Capitol or US flags" dibujó justamente el Capitolio y la bandera de EE. UU. (nombrarlo lo invoca).
+    PAIS = {"es": "in Argentina, Argentine architecture and streets; any flag is the Argentine flag flying from a flagpole: "
+                  "three HORIZONTAL stripes stacked top to bottom, sky blue on top, white in the middle, sky blue at the bottom, "
+                  "with a golden Sun of May in the center of the white stripe",
+            "en": "in Washington D.C., United States, American flag"}
+    VERIFICAR = {"es": " Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
+                       "una bandera argentina SIN el sol dorado en el centro de la franja blanca, con azul oscuro en vez de "
+                       "celeste, con las franjas en VERTICAL (11/12: salió una así colgada de un atril; la argentina tiene las "
+                       "tres franjas HORIZONTALES: celeste arriba, blanca al medio, celeste abajo), o una cara reconocible, NO sirve.",
+                 "en": " It must look like the United States; if it shows another country's landmarks or flags, or a "
+                       "recognizable face, it does NOT work."}
+
+    def _dibujos(self, desc, n):
+        if getattr(self, "_sin_dibujos", False):
+            return []
+        try:
+            from vl import dibujos, bancos
+        except Exception:
+            self._sin_dibujos = True
+            return []
+        if not dibujos.activo() or os.environ.get("VL_SIN_RED"):
+            self._sin_dibujos = True
+            return []
+        out = []
+        for j in range(n):
+            k = dibujos.dibujar(", ".join(x for x in (desc, self.ENCUADRES[j % len(self.ENCUADRES)],
+                                                     self.PAIS.get(self.idioma, "")) if x))
+            if not k:
+                self._sin_dibujos = True       # sin cupo o sin servicio: el resto del reel va con fotos, sin insistir
+                log("📷 Sin imágenes IA por hoy (cupo o servicio): sigo con fotos libres")
+                break
+            cat = bancos.catalogo()
+            if self.im and os.environ.get("GEMINI_API_KEY"):
+                # se verifica CADA variante (muestra #341: la segunda, sin verificar, traía el Capitolio de EE. UU.)
+                ctx = "%s (escena pedida: %s).%s" % (self.contexto, desc, self.VERIFICAR.get(self.idioma, ""))
+                if not self.im.verificada(k, cat, None, ctx, self.c):
+                    log("📷 Imagen IA descartada por la verificación (%s)" % desc[:60])
+                    continue
+            ruta = os.path.join(RAIZ, cat[k]["archivo"])
+            out.append(self._tomar({"src": ruta, "tipo": "foto", "credito": dibujos.CREDITO, "_k": k, "dibujo": True}))
+        return out
+
+    def _biblioteca(self, desc, n):
+        if self.idioma != "es":
+            return []          # la biblioteca es de escenas argentinas
+        try:
+            from . import escenas
+            fotos = escenas.elegir(desc, self.usados, n)
+        except Exception as e:
+            log("Biblioteca de escenas: %s" % str(e)[:100])
+            return []
+        if fotos:
+            log("📚 Escena de la biblioteca aprobada (%s): %d foto(s) para «%s»" % (fotos[0]["tema"], len(fotos), desc[:50]))
+        return [self._tomar({"src": f["src"], "tipo": "foto", "credito": f["credito"]}) for f in fotos]
+
+    def _fotos_escena(self, desc, n):
+        out = []
+        for q in [desc] + _simplificar(desc):
+            while len(out) < n:
+                m = self.banco(q)
+                if not m:
+                    break
+                out.append(m)
+            if len(out) >= n:
+                break
+        return out
+
+
+_RELLENO = set("""a an the of with in on at by for to from and or while looking walking standing sitting holding
+argentine argentinian argentina american usa us old new empty wooden red blue green yellow black white dark bright
+nervous angry happy sad worried smiling crying close-up closeup up shot photo image picture scene view background
+modern vintage dramatic busy crowded small large big huge little ink grades failing""".split())
+
+
+def _simplificar(escena):
+    """De "argentine school blackboard with failing grades in red ink" → ["school blackboard", "blackboard"]."""
+    base = re.split(r"\b(?:with|while|looking|walking|standing|sitting|holding|during|at|in|on)\b", escena or "", 1)[0]
+    pal = [w for w in re.findall(r"[a-zA-Záéíóúñ'-]+", base.lower()) if w not in _RELLENO and len(w) > 2]
+    if not pal:
+        pal = [w for w in re.findall(r"[a-zA-Záéíóúñ'-]+", (escena or "").lower()) if w not in _RELLENO and len(w) > 2]
+    out = []
+    for q in (" ".join(pal[-3:]), " ".join(pal[-2:]), pal[0] if len(pal) == 1 else ""):
+        if q and q not in out and q != (escena or "").lower():
+            out.append(q)
+    return out[:2]
 
 
 def _vieja_o_gris(ruta, credito=""):
@@ -303,10 +471,144 @@ def _nombrada(persona, b):
 
 
 def _clip_quien(cl):
+    """Nombre y apellido de quien habla, o "". Si el catálogo dice "el conductor" y el programa lleva el nombre de su
+    conductor entre paréntesis ("Pan y circo (Jonatan Viale)"), es él (muestra #345: se vio un micrófono 7 s en vez de
+    la cara de Viale). Un columnista, oyente o invitado sin nombre sigue sin cara: nunca la de otro."""
     q = (cl.get("quien") or "").strip()
-    if not q or re.search(r"\b(conductor|columnista|oyente|host|guest|caller|panelist|un |una |the |a )\b", norm(q)):
+    if q and re.search(r"\b(conductor|conductora|host)\b", norm(q)):
+        m = re.search(r"\(([^()]+)\)", (cl.get("canal") or "").split(",")[0])
+        n = (m.group(1).strip() if m else "")
+        return n if len(n.split()) >= 2 and not re.search(r"\d|#", n) else ""
+    if not q or re.search(r"\b(columnista|oyente|guest|caller|panelist|un |una |the |a )\b", norm(q)):
         return ""
     return q
+
+
+def _caras_de(el, quien, cat, c, n=4):
+    """Varias fotos FIJAS de quien habla, para rotarlas en una cita de solo audio (que no quede quieta):
+    fotos libres verificadas + cuadros congelados de sus propios videos (verificados por la IA). Nunca la cara de otro."""
+    out, vistos = [], set()
+
+    def sumar(m):
+        if m and m.get("src") and m["src"] not in vistos:
+            vistos.add(m["src"]); out.append(m)
+    try:
+        sumar(el.foto(slug(quien, 40)))
+        sumar(el.foto(slug(quien, 40)))                  # otra del catálogo, si hay (la anterior quedó usada)
+        sumar(el.foto(slug(quien, 40), recorte=True))
+        if not out:
+            sumar(el.foto_web(quien))
+    except Exception as e:
+        log("Fotos de %s: %s" % (quien, str(e)[:80]))
+    try:
+        from . import caras_video
+        ref = next((m["src"] for m in out if m.get("tipo") == "foto"), None)
+        for ruta in caras_video.de_videos(quien, cat, c, referencia=ref, n=max(1, n - len(out))):
+            sumar({"src": ruta, "tipo": "foto", "foco": [.5, .42], "credito": "", "_k": "cara:" + os.path.basename(ruta)})
+    except Exception as e:
+        log("Cuadros de %s: %s" % (quien, str(e)[:80]))
+    if len(out) > 1:
+        log("🧑 %d imágenes de %s para rotar en la cita" % (len(out), quien))
+    return out[:n]
+
+
+def _video_clip(cl, b):
+    """El video del mismo tramo que suena (vl.clips guarda video y audio del mismo archivo, así comparten el tiempo).
+    'inicio' = segundo del archivo donde arranca el tramo; el motor busca cuadro a cuadro desde ahí."""
+    from vl import clips
+    rel = cl.get("video") or ""
+    ruta = os.path.join(RAIZ, rel) if rel else ""
+    if not rel or not os.path.exists(ruta) or not b.get("_corte"):
+        return None
+    return {"src": ruta, "tipo": "video", "inicio": float(b["_corte"][0]), "foco": [.5, .38], "marco": [0, 0, 0, 0],
+            "credito": clips.credito(cl, "Video: "), "_k": "clip:" + os.path.basename(rel), "sin_bucle": True}
+
+
+RIVAL = """Noticia argentina: «{tema}». En el video aparece: {ya}.
+Para la portada (dos caras: una arriba y otra abajo) necesito la CARA DEL OTRO LADO: la figura pública argentina más
+conocida que hoy encarna a quienes critican, resisten o sufren esto (ej.: los gremios docentes → Roberto Baradel; la CGT →
+su secretario general actual). Tiene que ser una persona real, muy conocida y relacionada directamente con ESTE tema. Si el otro lado se ve mejor como
+GRUPO (el bloque de diputados peronistas en el recinto, un gremio marchando), devolvé además "grupo": una búsqueda corta en
+inglés para Wikimedia Commons (ej. "Unión por la Patria deputies Argentina Congress").
+Si no hay nada claro, "NADIE". Respondé SOLO este JSON:
+{{"nombre": "Nombre Apellido" o "NADIE", "grupo": "búsqueda en inglés" o "", "motivo": "..."}}"""
+
+
+def _cara_rival(el, g, noticia, c, protagonista):
+    """La foto (libre y verificada, de Wikipedia/Commons) de quien representa al otro lado de la noticia, o None."""
+    try:
+        from . import ia
+        tema = "%s. %s" % ((noticia or {}).get("titulo", ""), g.get("tesis", ""))
+        j, _ = ia.llamar(c, [{"text": RIVAL.format(tema=tema[:400], ya=nombres.legible(protagonista) or "nadie")}],
+                         tipo="rapido", temperatura=0.2)
+        nombre = str((j or {}).get("nombre") or "").strip()
+        grupo = str((j or {}).get("grupo") or "").strip()
+        m = None
+        if nombre and nombre.upper() != "NADIE" and len(nombre.split()) >= 2 and \
+                not (protagonista and norm(nombre.split()[-1]) in norm(protagonista)):
+            m = el.foto(slug(nombre, 40)) or el.foto_web(nombre)
+            if m:
+                m["_persona"] = slug(nombre, 40)
+                log("Portada: abajo va %s (el otro lado de la noticia)" % nombre)
+        if not m and grupo:
+            m = el.banco(grupo)          # foto REAL de Commons, con el control de la IA (que ilustre el tema)
+            if m:
+                log("Portada: abajo va el grupo «%s»" % grupo)
+        if m:
+            m["_rival"] = True
+        return m
+    except Exception as e:
+        log("Portada: sin cara del otro lado (%s)" % str(e)[:100])
+        return None
+
+
+def _portada(g, beats, el=None, c=None, noticia=None):
+    """La miniatura, SIEMPRE de pantalla dividida (10/12, dueño: es lo que atrae; "Cristina y su ancla" 1.874 vistas contra
+    98 de una sola cara). Arriba, el TEMA: el lugar u objeto de la noticia, en imagen IA hiperrealista (las Malvinas), con lo
+    que el protagonista combate TACHADO con una X roja (la petrolera). Abajo, el PROTAGONISTA: un cuadro de su video si hay
+    cita con video, si no su foto de Commons. En el medio, la frase gigante con la palabra clave en amarillo. Nunca dos
+    imágenes iguales ni dos escenas parecidas."""
+    pt = g.get("portada") if isinstance(g.get("portada"), dict) else {}
+    texto = (pt.get("texto") or g["beats"][0].get("pantalla") or "").strip()
+    if not texto:
+        return None
+    if el is not None:
+        el.contexto = "%s. %s" % (texto, g.get("tesis", ""))
+    # abajo: el protagonista
+    cara, etiqueta = None, ""
+    for x in beats:
+        if x["tipo"] == "clip" and (x.get("clip") or {}).get("video") and x.get("media"):
+            cara = dict(x["media"][0])
+            cara["inicio"] = float(cara.get("inicio") or 0) + max(0.5, 0.4 * max(0.5, x["t1"] - max(0, x["t0"])))
+            etiqueta = "%s · %s" % (x["clip"].get("medio", ""), x["clip"].get("quien", ""))
+            break
+    todos = [m for x in beats for m in (x.get("media") or []) if m.get("tipo") != "video"]
+    if not cara:
+        cara = next((m for m in todos if m.get("_persona")), None)
+    usadas = {(cara or {}).get("src")}
+    # arriba: el tema (imagen IA pedida por el guion → otra persona del video o el otro lado → una escena del video)
+    arriba = None
+    if el is not None and (pt.get("arriba") or "").strip():
+        arriba = next(iter(el.escena(pt["arriba"].strip(), n=1)), None)
+    if not arriba:
+        arriba = next((m for m in todos if m.get("_persona") and m["_persona"] != (cara or {}).get("_persona")), None)
+    if not arriba and el is not None and c is not None:
+        arriba = _cara_rival(el, g, noticia, c, (cara or {}).get("_persona") or "")
+    if not arriba or arriba.get("src") in usadas:
+        arriba = next((m for m in todos if not m.get("_persona") and m.get("src") not in usadas), None)
+    if not cara:      # sin cara del protagonista: abajo, otra escena distinta de la de arriba
+        cara = next((m for m in todos if m.get("src") not in usadas | {(arriba or {}).get("src")}), None)
+    tachado = None
+    if el is not None and arriba and (pt.get("tachado") or "").strip():
+        tachado = next(iter(el.escena(pt["tachado"].strip(), n=1)), None)
+    out = {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "etiqueta": etiqueta.strip(" ·")}
+    if arriba and cara:
+        out["imagen"], out["imagen2"] = dict(arriba), dict(cara)
+        if tachado and tachado.get("src") not in (arriba.get("src"), cara.get("src")):
+            out["tachado"] = dict(tachado)
+    else:
+        out["imagen"] = dict(arriba or cara) if (arriba or cara) else None
+    return out
 
 
 def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
@@ -331,7 +633,9 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         if x["tipo"] == "frase" and not b.get("pantalla"):
             x["tipo"] = "frase"
         dur = max(0.5, x["t1"] - max(0, x["t0"]))
-        n = 1 if dur < 3.6 or x["tipo"] in ("dato", "comparacion", "titular") else (2 if dur < 7 else 3)
+        # una imagen cada 3 s como mucho, en TODOS los bloques (muestra #341: el dato "32" quedó 7 s con la misma
+        # plataforma y el titular 4,5 s con la misma toma, porque dato/titular/comparación recibían siempre una sola)
+        n = max(1, min(7, math.ceil(dur / 3.0)))
         if x["tipo"] == "clip":
             cl = cat.get(b.get("clip"), {})
             quien = nombres.corregir(_clip_quien(cl), p["idioma"])
@@ -344,11 +648,23 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
             # quien habla, con nombre claro y foto verificada de ESA persona → su cara dentro de la onda de radio.
             # Si no se sabe con certeza (o no hay foto suya), micrófono: nunca la cara de otro.
             x["media"] = []
-            if quien:
-                cara = el.foto(slug(quien, 40)) or el.foto(slug(quien, 40), recorte=True) or el.foto_web(quien)
-                if cara:
-                    x["clip"]["cara"] = cara
-            x["credito"] = clips.credito(cl, "Audio: " if p["idioma"] == "es" else "Audio: ")
+            vid = _video_clip(cl, b)
+            if vid:      # la cita se VE: la persona diciéndolo, en el segundo exacto del audio
+                x["media"] = [vid]
+                x["clip"]["video"] = True
+                x["credito"] = vid["credito"]
+            else:
+                caps = [os.path.join(RAIZ, r) for r in (cl.get("capturas") or []) if os.path.exists(os.path.join(RAIZ, r))]
+                if caps:     # 11/12 (dueño): cita de TV → capturas FIJAS del canal en ese tramo, que van rotando
+                    x["clip"]["cara"] = {"src": caps[0], "tipo": "foto", "foco": [.5, .45], "credito": "", "_k": "cap:" + os.path.basename(caps[0])}
+                    x["clip"]["caras"] = [{"src": r, "tipo": "foto", "foco": [.5, .45], "credito": "", "_k": "cap:" + os.path.basename(r)} for r in caps]
+                    log("📺 %d capturas del canal para rotar en la cita de TV" % len(caps))
+                elif quien:
+                    caras = _caras_de(el, quien, cat, c)
+                    if caras:
+                        x["clip"]["cara"] = caras[0]
+                        x["clip"]["caras"] = caras      # el motor las rota (fotos FIJAS: nunca video de otro momento)
+                x["credito"] = clips.credito(cl, "Audio y capturas: " if caps else "Audio: ")
         else:
             im = dict(b.get("imagen") or {})
             if im.get("persona") and not _nombrada(im["persona"], b):
@@ -365,17 +681,13 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
                         im["persona"] = nombrados[0]
                 except Exception:
                     pass
-            x["media"] = el.para(im, x["tipo"], n=n)
-            if not x["media"]:
-                lg = el.lugar(texto)
-                if lg:
-                    x["media"] = [lg]
+            x["media"] = el.completar(el.para(im, x["tipo"], n=n), n, texto, im.get("escena") or "")
             for m in x["media"]:
                 m["_persona"] = im.get("persona") or ""
         if not x["media"] and beats and x["tipo"] != "clip":   # sin imagen propia: sigue la anterior (NUNCA en un clip: parecería que lo dijo otro)
             # se hereda UNA sola vez: la misma foto 15 segundos aburre (muestra 4: el supermercado en 6 bloques seguidos).
             # Si el anterior ya era heredado, va el fondo animado de la marca, que cambia con la palabra en pantalla.
-            prev = [m for m in beats[-1].get("media", []) if not m.get("_heredada")
+            prev = [m for m in beats[-1].get("media", []) if not m.get("_heredada") and not m.get("sin_bucle")
                     and (not m.get("_persona") or _nombrada(m["_persona"], b))]
             if prev:
                 m = dict(prev[-1]); m["inicio"] = (m.get("inicio") or 0) + 1.7; m["foco"] = [0.42, 0.38]
@@ -392,9 +704,12 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         sig = next((b["media"][0] for b in beats[1:] if b.get("media")), None)
         if sig:
             beats[0]["media"] = [dict(sig)]
+    spec_portada = _portada(g, beats, el, c, noticia)
     usados = [m.get("_k") for b in beats for m in b.get("media", []) if m.get("_k")]
     words = [{"w": w["w"], "a": w["a"], "b": w["b"], "ajena": bool(w.get("ajena"))} for w in palabras]
     spec = {"id": rid, "dur": fin, "outro": float((c.get("fx") or {}).get("final", 1.7)), "words": words, "beats": beats,
             "canal": {"marca": p["marca"], "logo": os.path.join(RAIZ, "motor", "logo.png"), "mayus": p.get("mayus", True), "tema": p["tema"],
                       "idioma": p["idioma"]}}
+    if spec_portada:
+        spec["portada"] = spec_portada
     return spec, usados
