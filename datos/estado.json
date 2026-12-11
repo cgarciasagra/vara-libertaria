@@ -6672,6 +6672,297 @@
    "prueba": false,
    "portada": true,
    "issue": 72
+  },
+  "20261210-222421-jonatan-viale-expone-en-radio-": {
+   "id": "20261210-222421-jonatan-viale-expone-en-radio-",
+   "estado": "muestra",
+   "creado": "2026-12-10T22:32:18-03:00",
+   "programado": "2026-12-10T22:29:01-03:00",
+   "hora": "22:24",
+   "noticia": {
+    "id": "fx-jonatan-viale-expone-en-radio-rivadavia-",
+    "titulo": "Jonatan Viale destapó el curro de los 27 asesores en el Senado",
+    "fuente": "Pan y circo (Jonatan Viale), Radio Rivadavia",
+    "fuentes": [
+     "Pan y circo (Jonatan Viale), Radio Rivadavia"
+    ],
+    "link": "",
+    "tema": "Cantidad absurda de asesores políticos"
+   },
+   "guion": {
+    "formato": "ranking",
+    "estructura": "",
+    "fuente_id": "M0",
+    "noticia": null,
+    "tesis": "Jonatan Viale expone en Radio Rivadavia que un solo senador tiene una tropa de 27 asesores mientras la casta gasta sin límite.",
+    "argumentos": [
+     "Un solo senador contrata 27 asesores sin control ni límites.",
+     "El sueldo de un asesor categoría A1 llega a 2.500.000 pesos.",
+     "La casta política financia su estructura faraónica con el esfuerzo de los argentinos."
+    ],
+    "datos_usados": [
+     "27 asesores contratados por un solo senador",
+     "Sueldo categoría A1 de 2.500.000 pesos"
+    ],
+    "personas": [
+     "jonatan-viale"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Jonatan Viale te muestra cómo un solo senador mete 27 asesores.",
+      "pantalla": "27 ASESORES POR SENADOR",
+      "acentos": [
+       "ASESORES"
+      ],
+      "etiqueta": "OJO",
+      "actuacion": "canchero, sobrador, arranca fuerte",
+      "imagen": {
+       "persona": "jonatan-viale"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Mientras a vos te piden que te ajustes y hagas malabares para llegar a fin de mes, en el Congreso se arman aguantaderos de lujo con la tuya. Escuchá al conductor de Radio Rivadavia cómo se sorprende con la cantidad de vagos que meten adentro.",
+      "pantalla": "FIESTA CON TU PLATA",
+      "acentos": [
+       "AGUANTADERO"
+      ],
+      "actuacion": "indignado pero picante",
+      "imagen": {
+       "escena": "argentine pesos bills close up"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-2",
+      "tramo": 1,
+      "pantalla": "¡Este es terrible!",
+      "texto_parte": "¡Uf, este! ¡No! Este es terrible.",
+      "_corte": [
+       0.0,
+       4.15
+      ],
+      "_nombrados": [],
+      "voz": "«¡Este es terrible!»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Te ponen parientes, amigos de la política y militantes pagos que no saben hacer la O con un vaso de agua pero cobran fortuna. Y el tipo sigue sumando gente como si el Estado fuera el boliche propio.",
+      "pantalla": "NO HAY LÍMITE",
+      "acentos": [
+       "FORTUNA"
+      ],
+      "actuacion": "rápido, al hueso",
+      "imagen": {
+       "escena": "argentine congress building buenos aires"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-2",
+      "tramo": 2,
+      "pantalla": "Cuenta hasta veintisiete",
+      "texto_parte": "¡Te dije! 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,",
+      "_corte": [
+       5.48,
+       12.42
+      ],
+      "_nombrados": [],
+      "voz": "«Cuenta hasta veintisiete»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Vuelven a arrancar con la joda de los nombramientos masivos porque total la plata sale del bolsillo del laburante que se levanta a las cinco de la mañana. No tienen vergüenza, te roban en la cara y te piden solidaridad.",
+      "pantalla": "PAGÁS VOS LA FIESTA",
+      "acentos": [
+       "VERGÜENZA"
+      ],
+      "actuacion": "socarrón, puro fuego",
+      "imagen": {
+       "escena": "angry argentine worker close up"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-2",
+      "tramo": 3,
+      "pantalla": "Prepará, no hay límite",
+      "texto_parte": "17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27 asesores. Prepará, no hay límite. No hay límite.",
+      "_corte": [
+       12.46,
+       19.43
+      ],
+      "_nombrados": [],
+      "voz": "«Prepará, no hay límite»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Veintisiete tipos rascándose a cuatro manos cobrando sueldos que un empleado privado ni siquiera ve en sus sueños más húmedos. Defienden sus privilegios a costa del sacrificio de todo un país.",
+      "pantalla": "PRIVILEGIOS DE LA CASTA",
+      "acentos": [
+       "PRIVILEGIOS"
+      ],
+      "actuacion": "irónico",
+      "imagen": {
+       "escena": "politicians sleeping in congress"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-2",
+      "tramo": 4,
+      "pantalla": "27 asesores",
+      "texto_parte": "27 asesores.",
+      "_corte": [
+       19.46,
+       24.4
+      ],
+      "_nombrados": [],
+      "voz": "«27 asesores»"
+     },
+     {
+      "visual": "dato",
+      "voz": "Un solo asesor categoría A1 te sale dos millones y medio de pesos por mes, más aguinaldo y bonos navideños para completar el combo.",
+      "dato": {
+       "valor": "2.500.000",
+       "label": "sueldo de asesor categoría A1",
+       "fuente": "Radio Rivadavia"
+      },
+      "actuacion": "tirando el dato pesado",
+      "imagen": {
+       "escena": "calculator and money bills"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "No hay plata... salvo para los amigos de la política.",
+      "pantalla": "NO HAY PLATA",
+      "sello": "¡AFUERA!",
+      "actuacion": "secreto, bajando la voz al final",
+      "imagen": {
+       "escena": "empty vault door open"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿Creés que algún día se van a bajar los sueldos por voluntad propia o van a seguir viviendo de arriba?",
+      "pantalla": "¿VIVIR DE ARRIBA?",
+      "actuacion": "desafiante",
+      "imagen": {
+       "persona": "jonatan-viale"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "27 ASESORES PARA UN SENADOR",
+     "acento": "27 ASESORES"
+    },
+    "caption": "Jonatan Viale destapó en Radio Rivadavia el aguantadero del Senado: un solo legislador tiene 27 asesores cobrando millones.",
+    "hashtags": [
+     "#VaraLibertaria",
+     "#Senado",
+     "#Casta",
+     "#PoliticaArgentina",
+     "#Milei"
+    ],
+    "titulo_youtube": "Jonatan Viale destapó el curro de los 27 asesores en el Senado",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "ranking",
+    "tono": "ranking",
+    "motor": "v2",
+    "idea": {
+     "formato": "ranking",
+     "estructura": "4313 vistas",
+     "fuente": "M0",
+     "clip": "clip-rivadavia-20261210-1619-2",
+     "gancho_voz": "¿Por qué un senador se gasta 27 asesores?",
+     "gancho_pantalla": "27 ASESORES Y CONTANDO",
+     "conflicto": "Jonatan Viale destapó en Radio Rivadavia que un solo senador tiene una tropa de 27 asesores sin límite.",
+     "giro": "Mientras el laburante se rompe el lomo, la casta mete parientes y amigos en el Estado a costa del esfuerzo ajeno.",
+     "remate": "No hay plata... salvo para los amigos del poder.",
+     "por_que_comentan_los_rivales": "Van a saltar a decir que es legal y que todo legislador necesita estructura para justificar el curro.",
+     "por_que_comparten_los_propios": "Ideal para mandárselo al cuñado que te defiende el gasto público y los curros legislativos.",
+     "datos": [
+      "27 asesores contratados por un solo senador",
+      "Sueldo categoría A1 de 2.500.000 pesos"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 24,
+       "motivo": "Buen gancho, datos sólidos de asesores, genera bronca para comentar y compartir."
+      },
+      {
+       "i": 1,
+       "total": 21,
+       "motivo": "Tema similar al anterior pero con enfoque de sueldos millonarios. Pasa el filtro de respaldo."
+      },
+      {
+       "i": 2,
+       "total": 19,
+       "motivo": "Buen dato sobre la bonaerense, pero ya se habló de la policía corrupta en otros ganchos recientes."
+      },
+      {
+       "i": 3,
+       "total": 19,
+       "motivo": "El ángulo de las viandas ya fue explotado en contenidos anteriores de la misma causa."
+      },
+      {
+       "i": 4,
+       "total": 13,
+       "motivo": "Respaldo bajo y poco concreto. Descartado por no superar el umbral de 7 en respaldo."
+      },
+      {
+       "i": 5,
+       "total": 12,
+       "motivo": "Respaldo débil, se basa en interpretaciones de encuestas. Descartado."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Un solo senador mete 27 asesores y vos pagás la fiesta.",
+     "gancho_pantalla_mejorado": "27 ASESORES POR SENADOR",
+     "notas_para_el_guionista": "Ir directo al grano con el contraste entre el sueldo de 2.5 millones del asesor y el esfuerzo del contribuyente. Mantener ritmo cortante."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 94.75,
+   "potencial": null,
+   "caption": "Jonatan Viale destapó en Radio Rivadavia el aguantadero del Senado: un solo legislador tiene 27 asesores cobrando millones.\n\n📰 Fuente: Pan y circo (Jonatan Viale), Radio Rivadavia\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n\n#Senado #Casta #Milei #Argentina #VaraLibertaria",
+   "titulo_youtube": "Jonatan Viale destapó el curro de los 27 asesores en el Senado",
+   "trial": false,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "ranking"
+    ],
+    [
+     "hora",
+     "22:24"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "extendido"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 74
   }
  },
  "brazos": {
@@ -6685,7 +6976,7 @@
    "extendido": {
     "ok": 2.3895999999999997,
     "mal": 0.4104,
-    "usos": 9,
+    "usos": 10,
     "sembrado": true
    },
    "corto": {
@@ -6974,6 +7265,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "22:24": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -6985,7 +7281,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 14
+    "usos": 15
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -7126,7 +7422,7 @@
    "ranking": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "cuento": {
     "ok": 0.0,
@@ -7163,7 +7459,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 11
+    "usos": 12
    }
   }
  },
@@ -10166,6 +10462,70 @@
    ],
    "fondo": "foto",
    "issue": 71
+  },
+  "placa-20261210-222356-milei-lanzo-la-campana-b": {
+   "id": "placa-20261210-222356-milei-lanzo-la-campana-b",
+   "estado": "muestra",
+   "creado": "2026-12-10T22:23:59-03:00",
+   "programado": "2026-12-10T22:23:48-03:00",
+   "hora": "22:23",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei lanzó la campaña bonaerense de LLA",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a80ead5e9a",
+    "titulo": "Milei lanzó la campaña bonaerense de LLA",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "El Destape",
+     "La Prensa Digital",
+     "La Noticia Web",
+     "Diario Popular",
+     "Diario El Norte - San Nicolás",
+     "A24.com",
+     "Diario Panorama",
+     "Semanario Argentino Miami",
+     "Flipr.news"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/milei-hizo-un-retorno-a-las-bases-y-lanzo-su-campana-por-la-reeleccion-confrontando-con-el-kirchnerismo/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 73
   }
  },
  "fotos_pedidas": {
