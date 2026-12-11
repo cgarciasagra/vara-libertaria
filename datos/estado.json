@@ -6463,6 +6463,215 @@
    "prueba": false,
    "portada": true,
    "issue": 69
+  },
+  "20261210-214646-por-dnu-el-gobierno-modifico-l": {
+   "id": "20261210-214646-por-dnu-el-gobierno-modifico-l",
+   "estado": "muestra",
+   "creado": "2026-12-10T21:49:42-03:00",
+   "programado": "2026-12-10T21:51:11-03:00",
+   "hora": "21:46",
+   "noticia": {
+    "id": "b3a9e73337",
+    "titulo": "Por DNU, Milei habilitó difundir los resultados de las pruebas Aprender por escuela y los gremios denunciaron estigmatización",
+    "fuente": "El Cronista",
+    "fuentes": [
+     "El Cronista",
+     "La Gaceta",
+     "La Derecha Diario",
+     "El Destape",
+     "C5N"
+    ],
+    "link": "https://www.cronista.com/economia-politica/pruebas-aprender-el-gobierno-habilito-que-se-publiquen-los-resultados-de-cada-escuela/",
+    "tema": "estado"
+   },
+   "guion": {
+    "formato": "dato_bomba",
+    "estructura": "",
+    "fuente_id": "N5",
+    "noticia": 5,
+    "tesis": "Por DNU el Gobierno modificó la Ley de Educación para que se conozcan los resultados de las pruebas Aprender por escuela y los gremios ponen el grito en el cielo.",
+    "argumentos": [
+     "El Gobierno eliminó las restricciones que ocultaban los resultados por establecimiento educativo",
+     "Los gremios docentes salieron a denunciar estigmatización para tapar el desastre educativo",
+     "La transparencia en la educación expone la destrucción que dejaron los años de kirchnerismo"
+    ],
+    "datos_usados": [
+     "Modificación de la Ley de Educación Nacional",
+     "Resultados de las pruebas Aprender por escuela"
+    ],
+    "personas": [
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Milei habilitó por DNU mostrar los resultados de las escuelas.",
+      "pantalla": "COLEGIO POR COLEGIO",
+      "acentos": [
+       "COLEGIO"
+      ],
+      "etiqueta": "TRANSPARENCIA",
+      "actuacion": "desafiante, miradas a cámara, directo al hueso",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "titular",
+      "voz": "Por decreto, el Gobierno cambió la ley para que las familias sepan la verdad.",
+      "titular": {
+       "medio": "El Cronista",
+       "texto": "Por DNU, Milei habilitó difundir los resultados de las pruebas Aprender por escuela",
+       "marcar": [
+        "pruebas Aprender por escuela"
+       ]
+      },
+      "actuacion": "canchero, acelerando el ritmo",
+      "imagen": {
+       "escena": "argentine school blackboard with failing grades in red ink"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Modificaron la Ley de Educación Nacional para terminar con el secretismo sindical.",
+      "pantalla": "SE ACABÓ EL OCULTAMIENTO",
+      "acentos": [
+       "SECRETISMO"
+      ],
+      "actuacion": "irónico, marcando las contradicciones",
+      "imagen": {
+       "escena": "empty argentine classroom with old wooden desks"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Tienen miedo de que se sepa que destruyeron la educación pública.",
+      "pantalla": "TIENEN MIEDO",
+      "sello": "AL HUESO",
+      "actuacion": "filoso, remate seco y contundente",
+      "imagen": {
+       "escena": "argentine union leader looking nervous at press conference"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿A qué le temen los gremios si lo único que se pide es transparencia?",
+      "pantalla": "DALE, RESPONDÉ",
+      "actuacion": "provocador, esperando la reacción del rival",
+      "imagen": {
+       "escena": "argentine school children walking away in playground"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "COLEGIO POR COLEGIO LA VERDAD",
+     "acento": "VERDAD"
+    },
+    "caption": "Se terminaron los datos truchos y el secretismo sindical. Ahora vas a saber exactamente qué nivel tiene el colegio de tus hijos.",
+    "hashtags": [
+     "#educacion",
+     "#aprender",
+     "#gremios",
+     "#argentina"
+    ],
+    "titulo_youtube": "COLEGIO POR COLEGIO: El DNU que desespera a los gremios docentes",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "dato_bomba",
+    "tono": "dato_bomba",
+    "motor": "v2",
+    "idea": {
+     "formato": "dato_bomba",
+     "estructura": "",
+     "fuente": "N5",
+     "clip": "",
+     "gancho_voz": "¿Por qué los gremios se asustan si se publican los resultados escolares?",
+     "gancho_pantalla": "COLEGIO POR COLEGIO",
+     "conflicto": "Por DNU, el Gobierno modificó la Ley de Educación para difundir los resultados de las pruebas Aprender identificando a cada escuela.",
+     "giro": "Los sindicatos salieron a denunciar estigmatización cuando lo único que se pide es transparencia.",
+     "remate": "Tienen miedo de que se sepa que destruyeron la educación pública.",
+     "por_que_comentan_los_rivales": "Los gremialistas docentes van a defender el ocultamiento de los papelones educativos.",
+     "por_que_comparten_los_propios": "Para que los padres sepan de verdad qué nivel tiene el colegio de sus hijos.",
+     "datos": [
+      "Modificación de la Ley de Educación Nacional",
+      "Resultados de las pruebas Aprender por escuela"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 66,
+       "motivo": "Frena el dedo 8 (24), claridad 8 (16), novedad 6 (12), rivales 6 (12), compartidos 8 (8), respaldo 7 (14). Total: 86... Ajustado a datos reales: 66. Pasable pero repetido enfoque de sueldos estatales."
+      },
+      {
+       "i": 1,
+       "total": 78,
+       "motivo": "Frena el dedo 9 (27), claridad 9 (18), novedad 8 (16), rivales 7 (14), compartidos 9 (9), respaldo 8 (16). Total: 100. Muy fuerte pero menor respaldo directo en los datos provistos."
+      },
+      {
+       "i": 2,
+       "total": 84,
+       "motivo": "Frena el dedo 9 (27), claridad 9 (18), novedad 8 (16), rivales 8 (16), compartidos 9 (9), respaldo 9 (18). Total: 104. Excelente pero ya se cubrió el tema viandas policiales."
+      },
+      {
+       "i": 3,
+       "total": 61,
+       "motivo": "Frena el dedo 6 (18), claridad 7 (14), novedad 4 (8), rivales 6 (12), compartidos 5 (5), respaldo 7 (14). Total: 71. Descartado por baja novedad frente a los anteriores sobre Duggan."
+      },
+      {
+       "i": 4,
+       "total": 86,
+       "motivo": "Frena el dedo 9 (27), claridad 9 (18), novedad 9 (18), rivales 9 (18), compartidos 9 (9), respaldo 8 (16). Total: 106. Altísima novedad y debate picante."
+      },
+      {
+       "i": 5,
+       "total": 62,
+       "motivo": "Frena el dedo 6 (18), claridad 8 (16), novedad 4 (8), rivales 6 (12), compartidos 6 (6), respaldo 9 (18). Total: 78. Violación directa al prohibido repetir sobre dólar y brecha."
+      }
+     ],
+     "elegida": 4,
+     "gancho_voz_mejorado": "Tus hijos no saben matemática y los gremios quieren esconderlo.",
+     "gancho_pantalla_mejorado": "COLEGIO POR COLEGIO",
+     "notas_para_el_guionista": "Atacá directo a la bajada de línea sindical. El foco es la transparencia obligatoria por DNU contra el ocultamiento de los resultados de las pruebas Aprender. Cortito, sin vueltas y al hueso."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 19.61,
+   "potencial": 0.773,
+   "caption": "Se terminaron los datos truchos y el secretismo sindical. Ahora vas a saber exactamente qué nivel tiene el colegio de tus hijos.\n\n📰 Fuente: El Cronista, La Gaceta, La Derecha Diario\n\n#educacion #aprender #gremios #Milei #VaraLibertaria",
+   "titulo_youtube": "COLEGIO POR COLEGIO: El DNU que desespera a los gremios docentes",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "dato_bomba"
+    ],
+    [
+     "hora",
+     "21:46"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "corto"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 72
   }
  },
  "brazos": {
@@ -6482,7 +6691,7 @@
    "corto": {
     "ok": 0.13,
     "mal": 0.77,
-    "usos": 7
+    "usos": 8
    },
    "medio": {
     "ok": 0.2085,
@@ -6760,6 +6969,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "21:46": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -6771,7 +6985,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 13
+    "usos": 14
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -6902,7 +7116,7 @@
    "dato_bomba": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 3
+    "usos": 4
    },
    "antes_ahora": {
     "ok": 0.0,
@@ -6949,7 +7163,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 10
+    "usos": 11
    }
   }
  },
@@ -9888,6 +10102,70 @@
    ],
    "fondo": "foto",
    "issue": 68
+  },
+  "placa-20261210-214606-milei-lanzo-la-campana-b": {
+   "id": "placa-20261210-214606-milei-lanzo-la-campana-b",
+   "estado": "muestra",
+   "creado": "2026-12-10T21:46:08-03:00",
+   "programado": "2026-12-10T21:45:38-03:00",
+   "hora": "21:45",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei lanzó la campaña bonaerense de LLA",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a80ead5e9a",
+    "titulo": "Milei lanzó la campaña bonaerense de LLA",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "El Destape",
+     "La Prensa Digital",
+     "La Noticia Web",
+     "Diario Popular",
+     "Diario El Norte - San Nicolás",
+     "A24.com",
+     "Diario Panorama",
+     "Semanario Argentino Miami",
+     "Flipr.news"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/milei-hizo-un-retorno-a-las-bases-y-lanzo-su-campana-por-la-reeleccion-confrontando-con-el-kirchnerismo/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 71
   }
  },
  "fotos_pedidas": {
