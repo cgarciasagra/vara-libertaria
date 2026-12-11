@@ -603,6 +603,16 @@ async function portadaDoble(P, m, m2) {
   let g = cx.createLinearGradient(0, 860, 0, 1360);                         // franja del texto
   g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.3, 'rgba(0,0,0,.86)'); g.addColorStop(.7, 'rgba(0,0,0,.86)'); g.addColorStop(1, 'rgba(0,0,0,0)');
   cx.fillStyle = g; cx.fillRect(0, 860, W, 500);
+  const tx = P.tachado;                                                      // lo que se combate, tachado con una X roja
+  if (tx && tx.el && !tx.err) {
+    const L = 360, x0 = W - L - 50, y0 = 600;
+    cx.save(); cx.shadowColor = 'rgba(0,0,0,.7)'; cx.shadowBlur = 40; redondo(x0, y0, L, L, 28); cx.fillStyle = '#000'; cx.fill(); cx.restore();
+    cx.save(); redondo(x0, y0, L, L, 28); cx.clip(); pintar(tx, 0, [x0, y0, L, L], 1.05, tx.foco || [.5, .5], 'saturate(1.2) contrast(1.1)'); cx.restore();
+    cx.save(); redondo(x0, y0, L, L, 28); cx.lineWidth = 10; cx.strokeStyle = '#fff'; cx.stroke(); cx.restore();
+    const cruz = (w, col) => { cx.save(); cx.lineCap = 'round'; cx.lineWidth = w; cx.strokeStyle = col; cx.beginPath();
+      cx.moveTo(x0 + 40, y0 + 40); cx.lineTo(x0 + L - 40, y0 + L - 40); cx.moveTo(x0 + L - 40, y0 + 40); cx.lineTo(x0 + 40, y0 + L - 40); cx.stroke(); cx.restore(); };
+    cruz(48, '#000'); cruz(32, T.ac2 || '#E3141B');
+  }
   cx.save(); cx.lineWidth = 32; cx.strokeStyle = T.ac || '#FFD400'; cx.strokeRect(0, 0, W, H); cx.restore();   // marco
   let d = $('portadaCapa');
   if (!d) { d = h('div', ''); d.id = 'portadaCapa'; $('R').insertBefore(d, $('marca')); }
@@ -627,6 +637,7 @@ async function portadaDoble(P, m, m2) {
     (b.clip && b.clip.caras || []).forEach(m => { if (m !== b.clip.cara) todos.push(cargar(m)); }); });
   if (S.portada && S.portada.imagen) todos.push(cargar(S.portada.imagen));
   if (S.portada && S.portada.imagen2) todos.push(cargar(S.portada.imagen2));
+  if (S.portada && S.portada.tachado) todos.push(cargar(S.portada.tachado));
   await Promise.all(todos);
   beats.forEach(o => { o.lay.style.opacity = 1; if (o.fit) o.fit(); o.lay.style.opacity = 0; });
   await render(0);
