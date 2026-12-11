@@ -1,0 +1,59 @@
+{
+"id": "observador-20261211-142652",
+"fecha": "2026-12-11T14:26:52-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 11/12 a las 14:26",
+"resumen": "En el programa se repasan los mensajes de los oyentes sobre la situación económica de diciembre, se entrevista a un creador de cartas de Papá Noel con IA solidarias, y se analizan las internas políticas del peronismo tras un acto en Chascomús.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Gianluca Chiesa Pastor (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "El peronismo está completamente roto y sus principales referentes tienen una imagen negativa insostenible.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Sergio está con 60 puntos de imagen negativa",
+"Mide 18 positivas"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:51",
+"fin": "10:06",
+"quien": "un columnista",
+"cita": "Sergio está con 60 puntos de imagen negativa. Mide 18 positivas, según Boutier. Está complicado. Néstor Kirchner creo que decía, si tenés más del 60 de imagen negativa no podés ser candidato a presidente.",
+"tipo": "dato",
+"tema": "La pésima imagen negativa de Sergio Massa",
+"por_que_explota": "Muestra el colapso político y de imagen del excandidato kirchnerista según sus propias mediciones internas.",
+"respuesta_posible": "Están desesperados por lavar la imagen de alguien que ya fracasó y hundió al país.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 591.0,
+"fin_s": 606.0,
+"clip": "clip-observador-20261211-1426-0"
+},
+{
+"inicio": "11:40",
+"fin": "11:45",
+"quien": "un columnista",
+"cita": "en la charla se mencionó que ni Kicillof ni Grabois ayudan a la imagen del peronismo, que no es por ahí.",
+"tipo": "confesion",
+"tema": "Interna feroz en el peronismo K",
+"por_que_explota": "Expone cómo los propios referentes peronistas admiten que sus principales figuras espantan a los votantes.",
+"respuesta_posible": "Se pelean entre ellos porque saben que el modelo populista ya no da para más.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 700.0,
+"fin_s": 705.0,
+"clip": "clip-observador-20261211-1426-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
