@@ -1,0 +1,41 @@
+{
+"id": "radio10-20261211-083229",
+"fecha": "2026-12-11T08:32:29-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 08:32",
+"resumen": "En este tramo de Radio 10 se critican las medidas y el rumbo del gobierno de Javier Milei, abarcando temas económicos, desregulación de importaciones de autos y la situación social.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"un oyente"
+],
+"argumentos": [
+{
+"tesis": "El gobierno actual ejerce un autoritarismo peligroso tolerado por ciertos sectores.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "00:00",
+"fin": "00:28",
+"quien": "el conductor",
+"cita": "vergonzoso silencio cuando antes no paraban de sacar comunicados y le han permitido a este gobierno que traspase todos los límites que se les permiten a un presidente en el marco de la democracia por eso ayer lo de la UCA y lo de la iglesia es un límite al autoritarismo cada vez mayor y peligroso que tiene este gobierno",
+"tipo": "indignacion",
+"tema": "Critica duramente al gobierno por supuesto autoritarismo",
+"por_que_explota": "Genera indignación en la audiencia opositora al tildar al gobierno de autoritario utilizando a la iglesia como vara.",
+"respuesta_posible": "La democracia funciona a pleno y las instituciones operan sin censura previa.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 0.0,
+"fin_s": 28.0,
+"clip": "clip-radio10-20261211-0832-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
