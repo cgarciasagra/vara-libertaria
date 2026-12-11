@@ -359,12 +359,14 @@ class Elector:
     # dónde transcurre la escena: sin esto, "privilegios de la casta" salió con el Capitolio de EE. UU. (muestra #74)
     # Solo en POSITIVO: el modelo de imagen no entiende "never"/"no"; en la muestra #341 "never the United States
     # Capitol or US flags" dibujó justamente el Capitolio y la bandera de EE. UU. (nombrarlo lo invoca).
-    PAIS = {"es": "in Argentina, Argentine architecture and streets; any flag is the Argentine flag: three horizontal "
-                  "stripes sky blue, white, sky blue, with a golden Sun of May in the center of the white stripe",
+    PAIS = {"es": "in Argentina, Argentine architecture and streets; any flag is the Argentine flag flying from a flagpole: "
+                  "three HORIZONTAL stripes stacked top to bottom, sky blue on top, white in the middle, sky blue at the bottom, "
+                  "with a golden Sun of May in the center of the white stripe",
             "en": "in Washington D.C., United States, American flag"}
     VERIFICAR = {"es": " Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
-                       "una bandera argentina SIN el sol dorado en el centro de la franja blanca o con azul oscuro en vez de "
-                       "celeste, o una cara reconocible, NO sirve.",
+                       "una bandera argentina SIN el sol dorado en el centro de la franja blanca, con azul oscuro en vez de "
+                       "celeste, con las franjas en VERTICAL (11/12: salió una así colgada de un atril; la argentina tiene las "
+                       "tres franjas HORIZONTALES: celeste arriba, blanca al medio, celeste abajo), o una cara reconocible, NO sirve.",
                  "en": " It must look like the United States; if it shows another country's landmarks or flags, or a "
                        "recognizable face, it does NOT work."}
 

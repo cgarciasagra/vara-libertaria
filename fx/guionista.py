@@ -395,8 +395,8 @@ FORMATO_GUION_ES = """Escribí el guion COMPLETO de la idea elegida. Devolvé SO
   {"visual": "cierre", "voz": "<la frase final que conecta con el principio y provoca respuesta>", "pantalla": "<máx 8 palabras>", "actuacion": "...", "imagen": {...}}
  ],
  "portada": {"texto": "<MINIATURA: 2 a 5 palabras que obligan a tocar, distintas del gancho hablado; con el apellido del protagonista si suma>", "acento": "<la palabra del texto que va resaltada>",
-              "arriba": "<EN INGLÉS, 6 a 14 palabras: el LUGAR u OBJETO concreto del que trata la noticia, para la mitad de arriba (ej. 'the Malvinas Islands seen from the sea at dawn'); nunca una persona>",
-              "tachado": "<EN INGLÉS, 2 a 6 palabras: lo que el protagonista combate o rechaza, que va tachado con una X roja (ej. 'offshore oil rig'); vacío si no hay>"},
+              "arriba": "<EN INGLÉS, 6 a 14 palabras: el LUGAR u OBJETO concreto del que trata la noticia, para la mitad de arriba, reconocible al instante y a pleno día, bien iluminado y de cerca (ej. 'the rocky coast of the Malvinas Islands on a bright sunny day, close view'); nunca una persona, nunca una vista satelital ni de noche>",
+              "tachado": "<EN INGLÉS, 2 a 6 palabras: el OBJETO concreto que el protagonista combate o rechaza, que va tachado con una X roja; tiene que reconocerse solo, en un recuadro chico (ej. 'offshore oil drilling platform'); vacío si no hay>"},
  "caption": "<texto de la publicación: 1-2 líneas con gancho + contexto, sin pedir comentarios>", "hashtags": ["<3 a 5>"],
  "titulo_youtube": "<título de Short, máx 70 caracteres, con nombre propio>"}
 LA CITA (bloques clip): la idea del otro va ENTERA y en su orden, nunca recortada a mitad de frase.
@@ -922,17 +922,16 @@ def escribir(c, est, forzar_formato=None):
     numerico_antes = any(r.get("formato") in NUMERICOS or "comparacion" in (r.get("tipos") or []) for r in ult[-1:])
     variadas = [f for f in opciones if f not in usados and not (numerico_antes and f in NUMERICOS)]
     opciones = variadas or opciones
-    # CITA CON VIDEO: si hay un clip fresco que se puede VER y el reel anterior no fue de cita, va un formato de cita
-    # (la persona diciéndolo + análisis). Nunca dos reels de cita seguidos: la variedad también retiene.
+    # 11/12 (dueño), REGLA: lo PRIORITARIO sale de la radio y la TV (guion sobre audio real: mejor y se aprende); los
+    # diarios quedan de respaldo. Si hay un fragmento de nota 7+ (las radios con cámara ya vienen con su video: vl.clips
+    # filtra los que esperan video; la TV viene con sus capturas), el reel es de cita. Los que se VEN van primero.
+    aire = [m for m in mats["momentos"] if m.get("audio") and m.get("clip") and float(m.get("nota") or 0) >= 7]
     hay_video = any(m.get("audio") and m.get("video") and m.get("tramos") for m in mats["momentos"])
-    if hay_video and (os.environ.get("VL_PREFERIR_CITA") or not any(r.get("formato") in CON_CLIP for r in ult[-1:])):
-        de_cita = [f for f in opciones if f in CON_CLIP]
+    if aire and not forzar_formato:
+        de_cita = [f for f in opciones if f in CON_CLIP] or [f for f in FORMATOS["en" if p["idioma"] == "en" else "es"] if f in CON_CLIP]
         if de_cita:
             opciones = de_cita
-            mats["momentos"].sort(key=lambda m: not (m.get("video") and m.get("tramos")))   # los clips con video, primero
-            for m in mats["momentos"]:              # en reels de cita, solo valen clips que se VEN
-                if m.get("clip") and not m.get("video"):
-                    m["audio"], m["_clip_audio"], m["clip"] = False, m["clip"], None   # queda como cita para rebatir
+            mats["momentos"].sort(key=lambda m: (not m.get("audio"), not (m.get("video") and m.get("tramos")), -float(m.get("nota") or 0)))
     formato = forzar_formato or os.environ.get("VL_FORMATO") or vl_aprender.elegir(est, "formato", opciones, 0.15)
     mats["_evitar"] = {"formatos": usados, "comparacion": numerico_antes,
                        "ganchos": [r.get("gancho", "") for r in ult]}
@@ -954,6 +953,13 @@ def escribir(c, est, forzar_formato=None):
         log("Jefe de contenido no disponible (%s): elijo la primera idea" % str(e)[:100])
     k = jefe.get("elegida", 0)
     idea = ideas[k] if isinstance(k, int) and 0 <= k < len(ideas) else ideas[0]
+    if aire and not forzar_formato and not str(idea.get("clip") or "").strip():
+        # el jefe eligió una idea de diario habiendo material al aire: va la mejor idea con clip (regla del dueño)
+        pts = {int(x.get("i", -1)): float(x.get("total") or 0) for x in (jefe.get("puntajes") or []) if isinstance(x, dict)}
+        con_clip = sorted([(pts.get(i, 0), i) for i, x in enumerate(ideas) if str(x.get("clip") or "").strip()], reverse=True)
+        if con_clip:
+            idea = ideas[con_clip[0][1]]
+            log("📻 Radio/TV primero: en vez de la idea de diario va la mejor idea con audio real")
     if hay_video:                                    # hay cita que se puede VER: no elegir una de solo audio
         _vid = {m.get("clip") for m in mats["momentos"] if m.get("clip") and m.get("video") and m.get("tramos")}
         _es_clip = {m.get("clip") or m.get("_clip_audio") for m in mats["momentos"] if m.get("clip") or m.get("_clip_audio")}
