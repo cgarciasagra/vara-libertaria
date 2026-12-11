@@ -99,7 +99,7 @@ jobs:
           OBJ: ${{ github.event.inputs.objetivo }}
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && (python -m vl.clips rendimiento || true) && python -m vl.noticias && python -m vl.fotos informe ;;
             pulso)          python -m vl.pulso ;;   # qué gusta y qué indigna en NUESTROS comentarios (también corre con el radar)
             estudio)        python -m vl.estudio forzar ;;
             escenas)        python -m fx.escenas aplicar; python -m fx.escenas bajar ;;   # biblioteca de escenas: fotos libres para que el dueño las revise
