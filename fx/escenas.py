@@ -25,6 +25,8 @@ REVISAR = os.path.join(BASE, "revisar")
 APROBADAS = os.path.join(BASE, "aprobadas")
 CREDITOS = os.path.join(BASE, "creditos.json")
 LISTA_OK = os.path.join(BASE, "aprobadas.json")
+DESCARTADAS = os.path.join(BASE, "descartadas.json")   # direcciones de las fotos que el dueño borró: nunca vuelven
+REVISADOS = os.path.join(BASE, "revisados.json")       # temas ya revisados: no se vuelven a buscar solos
 POR_TEMA = 6
 
 # tema: (búsquedas en Commons, con lugar argentino · búsqueda en Pexels, en inglés · claves en inglés que trae la escena)
@@ -108,11 +110,12 @@ def bajar():
     from PIL import Image
     from vl import bancos
     cred = _leer(CREDITOS, {})
-    vistas = {v.get("url") for v in cred.values()}
+    vistas = {v.get("url") for v in cred.values()} | set(_leer(DESCARTADAS, []))
+    revisados = set(_leer(REVISADOS, []))
     total = 0
     for tema, (commons, pexels, _claves) in LISTA.items():
-        if _fotos(os.path.join(REVISAR, tema)) or _fotos(os.path.join(APROBADAS, tema)):
-            continue          # ya tiene para revisar o ya se revisó
+        if tema in revisados or _fotos(os.path.join(REVISAR, tema)) or _fotos(os.path.join(APROBADAS, tema)):
+            continue          # ya tiene para revisar o el dueño ya lo revisó (aunque haya borrado todas)
         cands = []
         for q in commons:
             try:
@@ -160,6 +163,8 @@ def aplicar():
         log("Escenas: no hay escenas/aprobadas.json todavía")
         return
     cred = _leer(CREDITOS, {})
+    descartadas = _leer(DESCARTADAS, [])
+    revisados = set(_leer(REVISADOS, []))
     movidas = borradas = 0
     for tema in sorted(os.listdir(REVISAR)) if os.path.isdir(REVISAR) else []:
         for f in _fotos(os.path.join(REVISAR, tema)):
@@ -170,13 +175,18 @@ def aplicar():
                 movidas += 1
             else:
                 os.remove(src)
-                cred.pop(f, None)
+                u = (cred.pop(f, None) or {}).get("url")
+                if u:
+                    descartadas.append(u)
                 borradas += 1
+        revisados.add(tema)
         try:
             os.rmdir(os.path.join(REVISAR, tema))
         except OSError:
             pass
     _guardar(CREDITOS, cred)
+    _guardar(DESCARTADAS, sorted(set(descartadas)))
+    _guardar(REVISADOS, sorted(revisados))
     os.remove(LISTA_OK)
     log("Escenas: %d aprobadas, %d descartadas" % (movidas, borradas))
 
