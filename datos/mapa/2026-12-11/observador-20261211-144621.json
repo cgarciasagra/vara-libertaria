@@ -1,0 +1,58 @@
+{
+"id": "observador-20261211-144621",
+"fecha": "2026-12-11T14:46:21-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 11/12 a las 14:45",
+"resumen": "En el programa se analiza una investigación por corrupción contra jefes de la policía bonaerense que robaban viandas, nafta y adicionales. También se repasa la agenda legislativa de la semana próxima, incluyendo la ley de soberanía frente a tensiones con Gran Bretaña por Malvinas, y se cierra comentando la entrevista de Mario Pergolini a Lali Espósito.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una columnista"
+],
+"argumentos": [
+{
+"tesis": "La cúpula de la policía bonaerense está completamente corrompida y operaba un sistema de recaudación ilegal con nafta, viandas y horas extras.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"seis jefes policiales detenidos e indagados",
+"cargas de patrulleros de 10.000 pesos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "04:02",
+"fin": "04:12",
+"quien": "un columnista",
+"cita": "mostramos un audio, Tommy, donde uno de los jefes le pide a otro policía que lleve a una mujer cogible, que sea cogible, le dice",
+"tipo": "escandalo",
+"tema": "Audios comprometedores de jefes policiales",
+"por_que_explota": "Muestra la absoluta degradación y vulgaridad en la cúpula de la policía bonaerense.",
+"respuesta_posible": "La casta policial de Kicillof destrozada: corrupción, negocios turbios y lenguaje tumbero.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 242.0,
+"fin_s": 252.0,
+"clip": "clip-observador-20261211-1446-0"
+},
+{
+"inicio": "12:36",
+"fin": "13:13",
+"quien": "un columnista",
+"cita": "si nos llevamos bien con Chile, todo bien porque están de derecha, qué sé yo, y puntar en así haciendo lo que quieres, y está todo bien con Israel y bancamos el modelo y la inteligencia de Israel, pero sigue invirtiendo en hábitats que es una presa israelí en Malvinas",
+"tipo": "contradiccion",
+"tema": "Inversión israelí en Malvinas",
+"por_que_explota": "Expone una supuesta contradicción geopolítica en las alianzas internacionales del gobierno.",
+"respuesta_posible": "Las relaciones comerciales privadas no contradicen la firmeza geopolítica de la cancillería.",
+"nota": 7,
+"se_entiende_solo": false,
+"inicio_s": 756.0,
+"fin_s": 793.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
