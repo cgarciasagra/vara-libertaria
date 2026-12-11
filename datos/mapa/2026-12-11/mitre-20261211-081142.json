@@ -1,0 +1,72 @@
+{
+"id": "mitre-20261211-081142",
+"fecha": "2026-12-11T08:11:42-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 08:11",
+"resumen": "Eduardo Feinmann conduce su programa en Radio Mitre entrevistando a estudiantes y docentes sobre un proyecto tecnológico y satelital, mientras que más adelante en el pase se deslizan comentarios irónicos sobre jóvenes libertarios y militancia.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"María Gema Pont (docente entrevistada)",
+"Sofía Rojas (estudiante entrevistada)",
+"el columnista (voz en el pase)"
+],
+"argumentos": [
+{
+"tesis": "Los jóvenes libertarios buscan espacios de poder y cargos estatales por acomodo.",
+"quien": "el columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "18:14",
+"fin": "18:33",
+"quien": "el columnista",
+"cita": "esos liberbirgos que estaban ahí aplaudiendo quieren copar cargos en el estado, por favor... son todas novia de rolo las que entran al congreso",
+"tipo": "chicana",
+"tema": "Crítica a la juventud libertaria",
+"por_que_explota": "Genera bronca en las bases libertarias porque descalifica con ironía y términos despectivos a los jóvenes militantes y su rol en la política.",
+"respuesta_posible": "Contestar con datos de mérito y marcar el resentimiento de la vieja política ante el protagonismo juvenil.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 1094.0,
+"fin_s": 1113.0,
+"clip": "clip-mitre-20261211-0811-0"
+},
+{
+"inicio": "09:27",
+"fin": "09:32",
+"quien": "un alumno entrevistado",
+"cita": "nosotros no vamos a lanzar el espacio, hay que aclararlo",
+"tipo": "contradiccion",
+"tema": "Aclaración técnica del satélite",
+"por_que_explota": "El alumno frena al conductor en vivo y le aclara que no lanzan nada al espacio, desmitificando la introducción periodística.",
+"respuesta_posible": "Destacar la honestidad y los pies sobre la tierra del estudiante técnico frente al relato armado.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 567.0,
+"fin_s": 572.0,
+"clip": "clip-mitre-20261211-0811-1"
+},
+{
+"inicio": "08:11",
+"fin": "08:23",
+"quien": "Eduardo Feinmann",
+"cita": "No sé, ¿alguno de ellos que me pueda contar cómo hicieron este proyecto y cómo lanzaron estos satélites, cinco satélites en el espacio?",
+"tipo": "exageracion",
+"tema": "Lanzamiento de satélites escolares",
+"por_que_explota": "El conductor confunde o exagera el alcance de un proyecto escolar de CANSAT presentándolo como si hubieran lanzado satélites reales al espacio exterior.",
+"respuesta_posible": "Aclarar con orgullo el mérito técnico de los chicos sin caer en la exageración periodística espacial.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 491.0,
+"fin_s": 503.0,
+"clip": "clip-mitre-20261211-0811-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
