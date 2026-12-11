@@ -7688,6 +7688,251 @@
    "prueba": false,
    "portada": true,
    "issue": 81
+  },
+  "20261211-085522-el-gobierno-presento-acciones-": {
+   "id": "20261211-085522-el-gobierno-presento-acciones-",
+   "estado": "muestra",
+   "creado": "2026-12-11T09:06:31-03:00",
+   "programado": "2026-12-11T08:58:31-03:00",
+   "hora": "08:53",
+   "noticia": {
+    "id": "f4ed5ac1be",
+    "titulo": "Malvinas: el Gobierno denunciará a 32 directivos de cinco petroleras por operar sin permiso argentino",
+    "fuente": "La Nación",
+    "fuentes": [
+     "La Nación",
+     "Perfil",
+     "Ámbito",
+     "El Cronista",
+     "Canal26",
+     "Corrientes Hoy",
+     "qpasó"
+    ],
+    "link": "https://www.lanacion.com.ar/politica/el-gobierno-denunciara-penalmente-a-directivos-de-cinco-petroleras-por-la-explotacion-de-nid10122026/",
+    "tema": "politica"
+   },
+   "guion": {
+    "formato": "ironia",
+    "estructura": "",
+    "fuente_id": "N3",
+    "noticia": 3,
+    "tesis": "El Gobierno presentó acciones penales contra 32 directivos de petroleras extranjeras por operar en Malvinas sin autorización argentina.",
+    "argumentos": [
+     "Cinco petroleras internacionales violaron la Ley 26.659 al explorar hidrocarburos con licencias británicas.",
+     "La defensa de la soberanía se demuestra con demandas penales concretas en los tribunales y no con discursos de televisión."
+    ],
+    "datos_usados": [
+     "El Gobierno anunció acciones penales contra directores, gerentes y representantes de Navitas, Borders & Southern, Eco (Atlantic) y Rockhopper por operar sin permiso argentino en Malvinas",
+     "Violación de la Ley 26.659"
+    ],
+    "personas": [
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Cinco petroleras operaban en Malvinas y el Gobierno denunció a 32 directivos.",
+      "pantalla": "Denuncia penal a 32 directivos",
+      "acentos": [
+       "Denuncia penal",
+       "32 directivos"
+      ],
+      "etiqueta": "DEFENSA REAL",
+      "actuacion": "serio, directo, marcando la cancha",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "titular",
+      "voz": "Se les acabó el circo de explotar recursos argentinos con permisos del Reino Unido.",
+      "titular": {
+       "medio": "La Nación",
+       "texto": "Malvinas: el Gobierno denunciará a 32 directivos de cinco petroleras por operar sin permiso argentino",
+       "marcar": [
+        "32 directivos",
+        "operar sin permiso argentino"
+       ]
+      },
+      "actuacion": "indignado, con fuerza",
+      "imagen": {
+       "persona": "",
+       "escena": "Falkland Islands offshore oil rig in open sea"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Empresas como Navitas, Borders y Southern, Eco Atlantic y Rockhopper violaron la ley 26.659.",
+      "pantalla": "Violaban la ley nacional 26.659",
+      "acentos": [
+       "ley nacional 26.659"
+      ],
+      "actuacion": "firmatorio, preciso",
+      "imagen": {
+       "persona": "",
+       "escena": "legal court gavel hitting sound block close up"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "La soberanía no se defiende gritando en la televisión ni armando actos para la foto.",
+      "dato": {
+       "valor": "32",
+       "label": "directivos y gerentes denunciados",
+       "fuente": "Justicia Argentina"
+      },
+      "actuacion": "sobrador, incisivo",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Se actúa con demandas penales concretas contra ejecutivos que creyeron que acá nadie controlaba.",
+      "pantalla": "Demandas penales a ejecutivos",
+      "acentos": [
+       "Demandas penales"
+      ],
+      "actuacion": "seguro, enfático",
+      "imagen": {
+       "persona": "",
+       "escena": "oil platform in southern Atlantic ocean"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "La viveza británica en nuestras islas se termina cuando la justicia aplica la ley de verdad.",
+      "pantalla": "Se termina la viveza",
+      "sello": "JUSTICIA REAL",
+      "actuacion": "bajando el tono pero punzante",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Cinco petroleras operaban en Malvinas y pensaban que no había consecuencias.",
+      "pantalla": "¿Pensaban que no había consecuencias?",
+      "actuacion": "irónico, conecta con el gancho",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine flag waving proudly over ocean blue sky"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "Denuncia a petroleras en Malvinas",
+     "acento": "Malvinas",
+     "arriba": "Malvinas Islands scene with ocean wave at dawn",
+     "tachado": "illegal oil rig"
+    },
+    "caption": "Acciones penales reales contra 32 directivos de petroleras por operar sin permiso argentino en Malvinas. La soberanía se defiende con la ley en la mano.",
+    "hashtags": [
+     "#Malvinas",
+     "#Milei",
+     "#Argentina",
+     "#Soberania",
+     "#Justicia"
+    ],
+    "titulo_youtube": "Denuncian a 32 ejecutivos petroleros por operar en Malvinas sin permiso",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "ironia",
+    "tono": "ironia",
+    "motor": "v2",
+    "idea": {
+     "formato": "ironia",
+     "estructura": "",
+     "fuente": "N3",
+     "clip": "",
+     "gancho_voz": "32 directivos de petroleras operaban en Malvinas sin permiso. Ahora pagan.",
+     "gancho_pantalla": "Operaban en Malvinas sin permiso",
+     "conflicto": "Cinco petroleras extranjeras exploraban ilegalmente con licencia británica en zona argentina.",
+     "giro": "La soberanía no se defiende con discursos vacíos en la tele, se hace con demandas penales concretas.",
+     "remate": "La viveza británica se termina cuando llega la justicia de verdad.",
+     "por_que_comentan_los_rivales": "Van a buscar cualquier excusa para decir que es tarde o que la medida no sirve para nada.",
+     "por_que_comparten_los_propios": "Da orgullo ver que se defiende el territorio nacional sin chamuyo y con herramientas legales.",
+     "datos": [
+      "El Gobierno anunció acciones penales contra directores, gerentes y representantes de Navitas, Borders & Southern, Eco (Atlantic) y Rockhopper por operar sin permiso argentino en Malvinas"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 37,
+       "motivo": "Frena el dedo: 6, Claridad: 7, Novedad: 6, Rival: 6, Compartidos: 6, Respaldo: 4. Descartada por respaldo menor a 7."
+      },
+      {
+       "i": 1,
+       "total": 85,
+       "motivo": "Frena el dedo: 9 (choque directo), Claridad: 9, Novedad: 9, Rival: 9, Compartidos: 9, Respaldo: 9 (respaldado por la denuncia penal oficial a directivos)."
+      },
+      {
+       "i": 2,
+       "total": 67,
+       "motivo": "Frena el dedo: 7, Claridad: 7, Novedad: 5, Rival: 7, Compartidos: 7, Respaldo: 6. Descartada por respaldo menor a 7."
+      },
+      {
+       "i": 3,
+       "total": 70,
+       "motivo": "Frena el dedo: 7, Claridad: 8, Novedad: 7, Rival: 7, Compartidos: 7, Respaldo: 7 (respaldado por el intento de habilitar reelecciones indefinidas)."
+      },
+      {
+       "i": 4,
+       "total": 52,
+       "motivo": "Frena el dedo: 5, Claridad: 6, Novedad: 4, Rival: 5, Compartidos: 5, Respaldo: 6. Descartada por respaldo menor a 7."
+      },
+      {
+       "i": 5,
+       "total": 69,
+       "motivo": "Frena el dedo: 7, Claridad: 7, Novedad: 7, Rival: 7, Compartidos: 7, Respaldo: 6. Descartada por respaldo menor a 7."
+      }
+     ],
+     "elegida": 1,
+     "gancho_voz_mejorado": "Cinco petroleras operaban ilegalmente en Malvinas y el Gobierno les metió demanda penal a 32 directivos para frenarles el negocio.",
+     "gancho_pantalla_mejorado": "Denuncia penal a 32 directivos por operar en Malvinas",
+     "notas_para_el_guionista": "Arrancá directo con la acción judicial y los nombres de las petroleras. Mostrá cómo se pasa de las palabras a las demandas reales para defender la soberanía."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 35.33,
+   "potencial": 0.7702,
+   "caption": "Acciones penales reales contra 32 directivos de petroleras por operar sin permiso argentino en Malvinas. La soberanía se defiende con la ley en la mano.\n\n📰 Fuente: La Nación, Perfil, Ámbito\n\n#Malvinas #Milei #Argentina #politicaargentina #VaraLibertaria",
+   "titulo_youtube": "Denuncian a 32 ejecutivos petroleros por operar en Malvinas sin permiso",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "ironia"
+    ],
+    [
+     "hora",
+     "08:53"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 85
   }
  },
  "brazos": {
@@ -7712,7 +7957,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 10
+    "usos": 11
    }
   },
   "tono": {
@@ -8010,6 +8255,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "08:53": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -8021,7 +8271,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 18
+    "usos": 19
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -8177,7 +8427,7 @@
    "ironia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "pregunta_incomoda": {
     "ok": 0.0,
@@ -8199,7 +8449,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 15
+    "usos": 16
    }
   }
  },
@@ -11612,6 +11862,73 @@
    ],
    "fondo": "foto",
    "issue": 83
+  },
+  "placa-20261211-085327-milei-apunto-contra-kici": {
+   "id": "placa-20261211-085327-milei-apunto-contra-kici",
+   "estado": "muestra",
+   "creado": "2026-12-11T08:53:28-03:00",
+   "programado": "2026-12-11T08:52:27-03:00",
+   "hora": "08:52",
+   "tipo": "titular",
+   "motor": "gemini-3.7-flash",
+   "placa": {
+    "elegida": 1,
+    "tipo": "titular",
+    "contexto": "Según Clarín y Perfil, Javier Milei cuestionó a Axel Kicillof por seguridad",
+    "titulo": "Debate entre *Milei* y *Kicillof* por seguridad",
+    "titular": "Según Clarín y Perfil, Milei criticó en Pilar la seguridad bajo la gobernación de Kicillof",
+    "pregunta": "¿Cómo evalúa las distintas posturas sobre la seguridad en la Provincia?",
+    "buscar_imagen": "Javier Milei Axel Kicillof",
+    "caption": "Según publicaron Clarín y Perfil, Javier Milei cuestionó la política de seguridad bonaerense de Axel Kicillof en un acto partidario, abriendo un debate entre el oficialismo nacional y la gobernación provincial sobre la gestión del delito. ¿Cómo evalúa las distintas posturas sobre la seguridad en la Provincia?"
+   },
+   "caption": "Según publicaron Clarín y Perfil, Javier Milei cuestionó la política de seguridad bonaerense de Axel Kicillof en un acto partidario, abriendo un debate entre el oficialismo nacional y la gobernación provincial sobre la gestión del delito. ¿Cómo evalúa las distintas posturas sobre la seguridad en la Provincia?\n\n📰 Fuente: Clarin.com, Perfil, Zona Norte Hoy\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "2a68659dea",
+    "titulo": "Milei apuntó contra Kicillof desde Pilar: \"La provincia de Buenos Aires hoy es un baño de sangre\"",
+    "fuente": "Clarin.com",
+    "fuentes": [
+     "Clarin.com",
+     "Perfil",
+     "Zona Norte Hoy",
+     "Que Pasa Web",
+     "LA17",
+     "El Argentino Diario",
+     "Nexofin",
+     "Tendencia de Noticias",
+     "HOY ROJAS",
+     "Diario La Capital de Mar del Plata",
+     "Informate Salta",
+     "Zona Norte Diario Online",
+     "Filo News"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWpoVGtsdmR2N0JPcHdZMVo3RFBGYWx3WjdmelVWbnh5U2hxUG1PM21xSG5tMGpCY1ZJblNvYVdvRHd3Z0tRcVBoMEVqLURtYmdFNzdGWElVdW9sV21zVnZYbnNZWl8xaGxhNC1VSnAtT1JiVmIzQlF0ZndKejRlZlB4TWpHRDNJb3dEWjhyR3A?oc=5",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 84
   }
  },
  "fotos_pedidas": {
