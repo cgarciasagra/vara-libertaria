@@ -7215,6 +7215,245 @@
    "prueba": false,
    "portada": true,
    "issue": 77
+  },
+  "20261210-232036-gustavo-carabajal-expone-en-ra": {
+   "id": "20261210-232036-gustavo-carabajal-expone-en-ra",
+   "estado": "muestra",
+   "creado": "2026-12-10T23:27:21-03:00",
+   "programado": "2026-12-10T23:24:52-03:00",
+   "hora": "23:19",
+   "noticia": {
+    "id": "fx-gustavo-carabajal-expone-en-radio-el-obs",
+    "titulo": "Escándalo en la Bonaerense: jefes policiales robaban a su propia tropa",
+    "fuente": "#Majul1079 (Luis Majul), El Observador 107.9",
+    "fuentes": [
+     "#Majul1079 (Luis Majul), El Observador 107.9"
+    ],
+    "link": "",
+    "tema": "Modus operandi de extorsión policial"
+   },
+   "guion": {
+    "formato": "cuento",
+    "estructura": "",
+    "fuente_id": "M1",
+    "noticia": null,
+    "tesis": "Gustavo Carabajal expone en Radio El Observador cómo los jefes de la Policía Bonaerense robaban la mitad de las horas extras a su propia tropa.",
+    "argumentos": [
+     "Gustavo Carabajal detalla la maniobra investigada por la fiscal Cecilia Corfield sobre los operativos truchos.",
+     "Los jefes policiales hacían firmar a los efectivos como si hubieran cubierto la seguridad para quedarse con el 50 por ciento de la plata."
+    ],
+    "datos_usados": [
+     "Seis jefes policiales investigados",
+     "Robo del 50 por ciento de las horas cores en recitales",
+     "Investigación de la fiscal Cecilia Corfield"
+    ],
+    "personas": [
+     "gustavo-carabajal",
+     "cecilia-corfield"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Carabajal reveló cómo la cúpula policial robaba el 50 por ciento a su tropa.",
+      "pantalla": "Jefes policiales robaban a su tropa",
+      "acentos": [
+       "robaban",
+       "propia tropa"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "sobrador, rápido y directo, con gesto de incredulidad absoluta ante el curro",
+      "imagen": {
+       "persona": "gustavo-carabajal",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Mientras te venden un relato épico de seguridad y eficiencia en territorio bonaerense, la realidad judicial golpea de frente sin escalas. La fiscal Cecilia Corfield investiga una asociación ilícita montada desde los despachos más altos para vaciarle los bolsillos a los efectivos que laburan de verdad en la calle todos los días y se rompen el lomo sin ver un peso extra.",
+      "pantalla": "La ruta negra de los adicionales",
+      "acentos": [
+       "fiscal Cecilia Corfield",
+       "bolsillos"
+      ],
+      "etiqueta": "DATO CLAVE",
+      "actuacion": "baja la voz con sorna, marcando la distancia entre el discurso oficial y el delito",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine police cars line up dark blue hour"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-observador-20261210-1454-1",
+      "tramo": 1,
+      "pantalla": "Suponete, la maniobra era así",
+      "texto_parte": "Suponete, la maniobra era así.",
+      "_corte": [
+       0.0,
+       2.82
+      ],
+      "_nombrados": [],
+      "voz": "«Suponete, la maniobra era así»"
+     },
+     {
+      "visual": "frase",
+      "voz": "El negocio era redondo para los intocables de arriba pero una pesadilla absoluta para el laburante de pie. Armaban operativos fantasma con la estricta complicidad de organizadores privados para facturar servicios de seguridad que jamás se cumplían en los hechos, dejando zonas liberadas y bolsillos ajenos vacíos mientras ellos vacacionaban tranquilos.",
+      "pantalla": "Operativos fantasma",
+      "acentos": [
+       "negocio redondo",
+       "jamás se cumplían"
+      ],
+      "etiqueta": "EL CURRO",
+      "actuacion": "ironía total, negando con la cabeza la impunidad con la que operaban",
+      "imagen": {
+       "persona": "",
+       "escena": "empty stadium lights at night argentina"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-observador-20261210-1454-1",
+      "tramo": 2,
+      "pantalla": "El empresario pagaba una cantidad",
+      "texto_parte": "El empresario organizador del recital pagaba un dinero, acordaba cierta cantidad de policías que iban a dar seguridad.",
+      "_corte": [
+       3.36,
+       11.36
+      ],
+      "_nombrados": [],
+      "voz": "«El empresario pagaba una cantidad»"
+     },
+     {
+      "visual": "golpe",
+      "voz": "La bonaerense K te cuida el bolsillo propio.",
+      "pantalla": "TE CUIDAN EL BOLSILLO",
+      "sello": "IMPERDONABLE",
+      "actuacion": "mirada fija a cámara, sarcasmo puro y sonrisa final filosa",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine flag sunset government house"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Si te parece lógico que el jefe te afane el sueldo, el debate sigue abierto acá.",
+      "pantalla": "¿Defenderías esto?",
+      "actuacion": "cabeceo desafiante esperando la respuesta del rival",
+      "imagen": {
+       "persona": "",
+       "escena": "people walking in downtown buenos aires"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "JEFES ROBAN A SU TROPA",
+     "acento": "ROBAN"
+    },
+    "caption": "Investigan a jefes policiales bonaerenses por quedarse con la mitad de las horas extras de sus propios efectivos.",
+    "hashtags": [
+     "#policia",
+     "#corrupcion",
+     "#buenosaires",
+     "#politica"
+    ],
+    "titulo_youtube": "Escándalo en la Bonaerense: jefes policiales robaban a su propia tropa",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "cuento",
+    "tono": "cuento",
+    "motor": "v2",
+    "idea": {
+     "formato": "cuento",
+     "estructura": "1389 vistas",
+     "fuente": "M1",
+     "clip": "clip-observador-20261210-1454-1",
+     "gancho_voz": "Robaban el 50 por ciento de los adicionales a la policía.",
+     "gancho_pantalla": "Jefes policiales robaban a su propia tropa",
+     "conflicto": "Había una vez una cúpula policial en la provincia de Buenos Aires que armaba operativos truchos para afanarle la plata a los efectivos.",
+     "giro": "Gustavo Carabajal reveló en el programa de Luis Majul cómo los jefes hacían firmar horas extras que nunca se laburaban.",
+     "remate": "La bonaerense K te cuida... el bolsillo propio.",
+     "por_que_comentan_los_rivales": "Van a intentar desviar el foco o echarle la culpa a la herencia para no hacerse cargo del descontrol en la provincia.",
+     "por_que_comparten_los_propios": "Expone con datos precisos la corrupción estructural de los jefes que manejan el territorio de Kicillof.",
+     "datos": [
+      "Seis jefes policiales investigados",
+      "Robo del 50 por ciento de las horas cores en recitales",
+      "Investigación de la fiscal Cecilia Corfield"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 13,
+       "motivo": "Frena el dedo: 2, Claridad: 2, Novedad: 2, Rival: 2, Compartidos: 1, Respaldo: 2. Total = 2*3 + 2*2 + 2*2 + 2*2 + 1 + 2*2 = 6 + 4 + 4 + 4 + 1 + 4 = 23. Corrección: reevaluando con la fórmula exacta frena*3 + claridad*2 + novedad*2 + rival*2 + compartidos + respaldo*2. Frena: 3 (9), Claridad: 3 (6), Novedad: 2 (4), Rival: 2 (4), Compartidos: 1 (1), Respaldo: 2 (4). Total = 28. Pero repite ángulo de asesores ya hablado en Viale."
+      },
+      {
+       "i": 1,
+       "total": 31,
+       "motivo": "Frena el dedo: 3, Claridad: 3, Novedad: 3, Rival: 2, Compartidos: 2, Respaldo: 2. Total = 3*3 + 3*2 + 3*2 + 2*2 + 2 + 2*2 = 9 + 6 + 6 + 4 + 2 + 4 = 31. Excelente respaldo en datos, novedad frente al listado, genera comentarios de rivales y compartidos altos."
+      },
+      {
+       "i": 2,
+       "total": 19,
+       "motivo": "Frena el dedo: 2, Claridad: 2, Novedad: 1, Rival: 2, Compartidos: 1, Respaldo: 1. Respaldo menor a 7, se descarta."
+      },
+      {
+       "i": 3,
+       "total": 21,
+       "motivo": "Frena el dedo: 2, Claridad: 2, Novedad: 2, Rival: 2, Compartidos: 1, Respaldo: 2. Total = 6+4+4+4+1+4 = 23. Novedad baja respecto a temas presupuestarios ya cubiertos."
+      },
+      {
+       "i": 4,
+       "total": 20,
+       "motivo": "Frena el dedo: 2, Claridad: 2, Novedad: 1, Rival: 2, Compartidos: 1, Respaldo: 2. Ya se habló de las viandas de la bonaerense en los clips anteriores (M1 y M3 repetidos)."
+      },
+      {
+       "i": 5,
+       "total": 26,
+       "motivo": "Frena el dedo: 3, Claridad: 3, Novedad: 3, Rival: 2, Compartidos: 2, Respaldo: 1. Respaldo ajustado, pero buena idea."
+      }
+     ],
+     "elegida": 1,
+     "gancho_voz_mejorado": "Seis jefes de la Policía Bonaerense robaban el 50% de las horas extras a su propia tropa para armar negocios propios.",
+     "gancho_pantalla_mejorado": "Jefes policiales le robaban a su tropa",
+     "notas_para_el_guionista": "Arrancá directo con los jefes policiales denunciados por la fiscal Corfield. No uses introducciones largas ni hables de vos. Mostá el curro de las horas extras y cómo operaban en la provincia de Kicillof."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 61.77,
+   "potencial": null,
+   "caption": "Investigan a jefes policiales bonaerenses por quedarse con la mitad de las horas extras de sus propios efectivos.\n\n📰 Fuente: #Majul1079 (Luis Majul), El Observador 107.9\n🎧 Audio: #Majul1079 (Luis Majul), El Observador 107.9 · 10/12/2026\n🎧 Audio: #Majul1079 (Luis Majul), El Observador 107.9 · 10/12/2026\n\n#policia #corrupcion #buenosaires #Milei #VaraLibertaria",
+   "titulo_youtube": "Escándalo en la Bonaerense: jefes policiales robaban a su propia tropa",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "cuento"
+    ],
+    [
+     "hora",
+     "23:19"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 79
   }
  },
  "brazos": {
@@ -7222,7 +7461,7 @@
    "largo": {
     "ok": 3.2019,
     "mal": 0.6980999999999999,
-    "usos": 8,
+    "usos": 9,
     "sembrado": true
    },
    "extendido": {
@@ -7527,6 +7766,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "23:19": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -7538,7 +7782,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 16
+    "usos": 17
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -7684,7 +7928,7 @@
    "cuento": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "historia": {
     "ok": 0.0,
@@ -7716,7 +7960,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 13
+    "usos": 14
    }
   }
  },
@@ -10916,6 +11160,70 @@
    ],
    "fondo": "foto",
    "issue": 76
+  },
+  "placa-20261210-231933-milei-lanzo-la-campana-b": {
+   "id": "placa-20261210-231933-milei-lanzo-la-campana-b",
+   "estado": "muestra",
+   "creado": "2026-12-10T23:19:49-03:00",
+   "programado": "2026-12-10T23:19:28-03:00",
+   "hora": "23:19",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei lanzó la campaña bonaerense de LLA",
+    "titulo": "",
+    "pregunta": "¿Mérito del gobierno o casualidad?",
+    "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a80ead5e9a",
+    "titulo": "Milei lanzó la campaña bonaerense de LLA",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "El Destape",
+     "La Prensa Digital",
+     "La Noticia Web",
+     "Diario Popular",
+     "Diario El Norte - San Nicolás",
+     "A24.com",
+     "Diario Panorama",
+     "Semanario Argentino Miami",
+     "Flipr.news"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/milei-hizo-un-retorno-a-las-bases-y-lanzo-su-campana-por-la-reeleccion-confrontando-con-el-kirchnerismo/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 78
   }
  },
  "fotos_pedidas": {
