@@ -8214,8 +8214,8 @@
   }
  },
  "fotos_informe": {
-  "actualizado": "2026-12-11T12:16:00-03:00",
-  "total_fotos": 127,
+  "actualizado": "2026-12-11T13:03:26-03:00",
+  "total_fotos": 211,
   "filas": [
    {
     "nombre": "Congreso (fachada o recinto)",
@@ -8257,20 +8257,6 @@
     "faltan": [],
     "nivel": "urgente",
     "persona": false
-   },
-   {
-    "nombre": "Federico Sturzenegger",
-    "clave": "sturzenegger",
-    "menciones": 10,
-    "fotos": 0,
-    "faltan": [
-     "contento / festejando",
-     "enojado / serio",
-     "pensativo / preocupado"
-    ],
-    "nivel": "urgente",
-    "persona": true,
-    "libre": true
    },
    {
     "nombre": "Santiago Caputo",
@@ -8366,7 +8352,8 @@
      "pensativo / preocupado"
     ],
     "nivel": "urgente",
-    "persona": true
+    "persona": true,
+    "libre": true
    },
    {
     "nombre": "Gildo Insfrán",
@@ -8411,7 +8398,7 @@
     "nombre": "Cristina Kirchner",
     "clave": "cristina-kirchner",
     "menciones": 61,
-    "fotos": 13,
+    "fotos": 20,
     "faltan": [
      "pensativo / preocupado",
      "sorprendido"
@@ -8423,10 +8410,23 @@
     "nombre": "Karina Milei",
     "clave": "karina-milei",
     "menciones": 27,
-    "fotos": 6,
+    "fotos": 12,
     "faltan": [
      "pensativo / preocupado",
      "sorprendido"
+    ],
+    "nivel": "sumaria",
+    "persona": true
+   },
+   {
+    "nombre": "Federico Sturzenegger",
+    "clave": "sturzenegger",
+    "menciones": 10,
+    "fotos": 5,
+    "faltan": [
+     "contento / festejando",
+     "enojado / serio",
+     "pensativo / preocupado"
     ],
     "nivel": "sumaria",
     "persona": true
