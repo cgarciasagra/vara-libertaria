@@ -6077,6 +6077,237 @@
      "_error": null
     }
    }
+  },
+  "20261211-072929-la-casta-politica-mantiene-est": {
+   "id": "20261211-072929-la-casta-politica-mantiene-est",
+   "estado": "pendiente",
+   "creado": "2026-12-11T07:41:14-03:00",
+   "programado": "2026-12-11T08:30:00-03:00",
+   "hora": "08:30",
+   "noticia": {
+    "id": "fx-la-casta-politica-mantiene-estructuras-s",
+    "titulo": "27 ASESORES EN UN SOLO DESPACHO: La caja negra del Senado al descubierto",
+    "fuente": "Pan y circo (Jonatan Viale), Radio Rivadavia",
+    "fuentes": [
+     "Pan y circo (Jonatan Viale), Radio Rivadavia"
+    ],
+    "link": "",
+    "tema": "Cantidad absurda de asesores políticos"
+   },
+   "guion": {
+    "formato": "cuento",
+    "estructura": "testimonio_primer_plano_drama",
+    "fuente_id": "M9",
+    "noticia": null,
+    "tesis": "La casta política mantiene estructuras sobredimensionadas en el Senado con hasta 27 asesores por despacho pagados con impuestos.",
+    "argumentos": [
+     "Un legislador contrató 27 asesores con sueldos millonarios y múltiples bonos extras.",
+     "Un asesor categoría A1 cobra 2.500.000 pesos de básico más bonos festivos."
+    ],
+    "datos_usados": [
+     "27 asesores",
+     "Sueldo categoría A1 de $2.500.000"
+    ],
+    "personas": [
+     "jonatan-viale"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Viale te muestra cómo un solo despacho metió 27 asesores tuyos.",
+      "pantalla": "27 ASESORES EN UN DESPACHO",
+      "acentos": [
+       "27",
+       "ASESORES"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "arranca fuerte, directo y picante",
+      "imagen": {
+       "persona": "jonatan-viale",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-2",
+      "frase": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27 asesores.",
+      "pantalla": "27 ASESORES EN UN DESPACHO",
+      "texto_parte": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27 asesores. Prepará, no hay límite.",
+      "_nombrados": [],
+      "voz": "«27 ASESORES EN UN DESPACHO»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Mirá cómo te cuidan la plata mientras vos te rompés el lomo laburando.",
+      "pantalla": "CON LA TUYA EN EL SENADO",
+      "acentos": [
+       "LA TUYA"
+      ],
+      "actuacion": "sobrador, con mucha ironía",
+      "imagen": {
+       "persona": "",
+       "escena": "stack of argentine pesos bills"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Cada asesor cobra un sueldo básico de 2.500.000 pesos.",
+      "dato": {
+       "valor": "$2.500.000",
+       "label": "SUELDO BÁSICO CATEGORÍA A1",
+       "fuente": "Radio Rivadavia"
+      },
+      "actuacion": "subiendo el tono con el dato duro",
+      "imagen": {
+       "persona": "",
+       "escena": "calculator and paycheck documents"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Y por si te parecía poco, les encajan bonos extras todos los meses.",
+      "pantalla": "BONOS EXTRAS SIN FIN",
+      "acentos": [
+       "BONOS",
+       "EXTRAS"
+      ],
+      "actuacion": "escalando en indignación",
+      "imagen": {
+       "persona": "",
+       "escena": "money counting machine close up"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Multiplicá todo eso por 27 y vas a entender para qué querían el Estado presente.",
+      "pantalla": "EL VERDADERO AGUANTADERO",
+      "sello": "LA CASTA",
+      "actuacion": "remate seco y tajante",
+      "imagen": {
+       "persona": "",
+       "escena": "empty senate seats background"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Un solo despacho armó un ejército de militantes que mantenés vos con tus impuestos.",
+      "pantalla": "¿TODAVÍA DEFENDÉS ESTE GASTO?",
+      "actuacion": "cierre desafiante mirando a cámara",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine flag waving"
+      }
+     }
+    ],
+    "caption": "27 asesores en un solo despacho del Congreso. Sueldos de 2,5 millones y bonos extras pagados con la tuya.",
+    "hashtags": [
+     "#LaCasta",
+     "#Senado",
+     "#Milei",
+     "#VaraLibertaria"
+    ],
+    "titulo_youtube": "27 ASESORES EN UN SOLO DESPACHO: La caja negra del Senado al descubierto",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "cuento",
+    "tono": "testimonio_primer_plano_drama",
+    "motor": "v2",
+    "idea": {
+     "formato": "cuento",
+     "estructura": "testimonio_primer_plano_drama",
+     "fuente": "M9",
+     "clip": "clip-rivadavia-20261210-1619-2",
+     "gancho_voz": "Érase una vez un político que metió veintisiete asesores en el Senado.",
+     "gancho_pantalla": "27 ASESORES EN EL SENADO",
+     "conflicto": "Había una vez un curro mágico donde un solo legislador contrataba 27 vagos cobrando millones de pesos de la tuya.",
+     "giro": "Y lo más gracioso es que la culpa era de los duendes del presupuesto que multiplicaban los cargos.",
+     "remate": "Menos mal que el cuento del Estado presente era solo una comedia de terror.",
+     "por_que_comentan_los_rivales": "Van a saltar a justificar que los asesores son necesarios para la democracia y los debates legislativos.",
+     "por_que_comparten_los_propios": "Ideal para mandárselo al cuñado peronista que te habla de ajuste mientras la casta labura de parásito.",
+     "datos": [
+      "27 asesores",
+      "sueldo categoría A1",
+      "bono de diciembre y enero"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 60,
+       "motivo": "Frena bien con el absurdo de 27 asesores, excelente claridad y debate asegurado con los rivales, totalmente respaldado por los datos."
+      },
+      {
+       "i": 1,
+       "total": 52,
+       "motivo": "Muy buen tema pero el respaldo en los datos sueltos es un poco flojo para la exigencia editorial."
+      },
+      {
+       "i": 2,
+       "total": 49,
+       "motivo": "Ya se trató un ángulo similar sobre la bonaerense el 10 de diciembre, roza la repetición de tesis."
+      },
+      {
+       "i": 3,
+       "total": 38,
+       "motivo": "Respaldo bajo y falta de impacto masivo en la audiencia local."
+      },
+      {
+       "i": 4,
+       "total": 40,
+       "motivo": "Tema menor, bajo respaldo comparado con los grandes ejes de gasto político."
+      },
+      {
+       "i": 5,
+       "total": 45,
+       "motivo": "Entra en colisión con temas de gastos legislativos ya tocados anteriormente."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Un solo legislador metió 27 asesores tuyos a cobrar millones.",
+     "gancho_pantalla_mejorado": "27 VAGOS PAGADOS POR VOS",
+     "notas_para_el_guionista": "Ir directo al hueso del curro en el primer segundo. Mostrar la categoría del sueldo y los bonos de fin de año como una tomada de pelo al laburante. No usar introducciones lentas."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 37.54,
+   "potencial": null,
+   "caption": "27 asesores en un solo despacho del Congreso. Sueldos de 2,5 millones y bonos extras pagados con la tuya.\n\n📰 Fuente: Pan y circo (Jonatan Viale), Radio Rivadavia\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n\n#LaCasta #Senado #Milei #Argentina #VaraLibertaria",
+   "titulo_youtube": "27 ASESORES EN UN SOLO DESPACHO: La caja negra del Senado al descubierto",
+   "trial": true,
+   "musica": "energy.mp3",
+   "brazos": [
+    [
+     "formato",
+     "cuento"
+    ],
+    [
+     "hora",
+     "08:30"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "estructura",
+     "testimonio_primer_plano_drama"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 82
   }
  },
  "brazos": {
@@ -6101,7 +6332,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 8
+    "usos": 9
    }
   },
   "tono": {
@@ -6333,7 +6564,7 @@
    "08:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "11:22": {
     "ok": 0.0,
@@ -6375,7 +6606,7 @@
    "gemini:Fenrir": {
     "ok": 0.2293,
     "mal": 0.1707,
-    "usos": 11
+    "usos": 12
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -6521,7 +6752,7 @@
    "cuento": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "historia": {
     "ok": 0.0,
@@ -6553,7 +6784,75 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 8
+    "usos": 9
+   }
+  },
+  "estructura": {
+   "indignacion_dato_shock": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "pregunta_canchera_tabu": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "falsa_tragedia_bajada": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "hallazgo_documental_misterio": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "conflicto_callejero_vivo": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "analisis_editado_humor": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "anecdota_viaje_bizarro": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "testimonio_primer_plano_drama": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 1,
+    "sembrado": true
+   },
+   "ataque_frontal_entrevista": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "orgullo_institucional_fuerzas": {
+    "ok": 2.8666666666666667,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "ironia_absurda_cotidiana": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
    }
   }
  },
@@ -6629,7 +6928,8 @@
   "0d2288daeb",
   "5db2353aa4",
   "fx-el-senado-de-la-provincia-gasta-una-fort",
-  "b3a9e73337"
+  "b3a9e73337",
+  "fx-la-casta-politica-mantiene-estructuras-s"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -9872,12 +10172,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 3,
-  "nuevos": 99,
-  "respondidos": 22,
-  "errores_lectura": 3,
-  "sin_cupo": 74,
-  "t": "2026-12-11T06:32:59-03:00"
+  "publicaciones": 0,
+  "nuevos": 0,
+  "respondidos": 0,
+  "errores_lectura": 0,
+  "sin_cupo": 0,
+  "t": "2026-12-11T07:27:07-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
