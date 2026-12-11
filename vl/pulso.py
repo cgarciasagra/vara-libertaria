@@ -104,7 +104,8 @@ def para_el_guion():
     if not a or (ahora() - desde_iso(p["fecha"])).total_seconds() > 3 * 86400:
         return ""
     lin = ["LO QUE DICE NUESTRO PROPIO PÚBLICO en los comentarios (%s, %d comentarios; PISTA para elegir ángulo y gancho, "
-           "nunca fuente de datos):" % (p["fecha"][:10], p.get("comentarios", 0))]
+           "nunca fuente de datos; las frases del público son para captar el tono: NUNCA repitas acusaciones sin pruebas, insultos "
+           "ni apodos ofensivos que aparezcan ahí):" % (p["fecha"][:10], p.get("comentarios", 0))]
     if a.get("indigna"):
         lin.append("Indigna: " + " | ".join("%s → %s (%s/10) «%s»" % (x.get("tema", ""), x.get("que_los_enoja", ""), x.get("nivel", "?"),
                                                                     " / ".join((x.get("frases_del_publico") or [])[:2]))
