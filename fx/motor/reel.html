@@ -173,8 +173,25 @@ function pintar(m, seg, rect, zoom, foco, filtro) {
 }
 function redondo(x, y, w, h, r) { cx.beginPath(); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
 
-function aire(t, medio, cy0, cara, quien) {      // escena propia para audio sin imagen: estudio al aire, ondas que laten con la voz
+// Cita de solo audio con varias fotos FIJAS de quien habla: cambian cada CARA_S segundos, cada una con su movimiento
+// (acercar / alejar / desplazar) y un fundido corto. Nunca video de otro momento: la boca no coincidiría con la voz.
+const CARA_S = 2.4;
+function caraRotando(b, t, info) {
+  const cs = ((b.clip && b.clip.caras) || []).filter(m => m.el && !m.err);
+  if (cs.length < 2) return info ? null : (cs[0] || (b.clip && b.clip.cara));      // una sola foto: como antes
+  const dt = Math.max(0, t - (b.t0 || 0)), i = Math.floor(dt / CARA_S) % cs.length, f = (dt % CARA_S) / CARA_S;
+  if (info) return {i: i, f: f, n: cs.length, prev: cs[(i - 1 + cs.length) % cs.length], dt: dt};
+  return cs[i];
+}
+function aire(t, medio, cy0, cara, quien, rot) {      // escena propia para audio sin imagen: estudio al aire, ondas que laten con la voz
   fondoVivo(t, '');
+  if (rot && rot.n > 1 && cara && cara.el) {            // varias caras: fondo con la foto grande desenfocada y en movimiento
+    const mov = rot.i % 3, z = mov === 0 ? 1.12 + 0.10 * rot.f : (mov === 1 ? 1.22 - 0.10 * rot.f : 1.16);
+    const px = mov === 2 ? (rot.f - 0.5) * 0.08 : 0, fc = cara.foco || [.5, .4];
+    cx.save(); cx.globalAlpha = 0.55;
+    pintar(cara, 0, [0, 0, W, H], z, [Math.min(.9, Math.max(.1, fc[0] + px)), fc[1]], 'blur(18px) brightness(.55) saturate(1.1)');
+    cx.restore();
+  }
   const cx0 = W / 2; cy0 = cy0 || 700;
   for (let k = 0; k < 7; k++) {
     const fase = ((t * 0.55 + k / 7) % 1), r = 120 + fase * 620;
@@ -186,8 +203,20 @@ function aire(t, medio, cy0, cara, quien) {      // escena propia para audio sin
     cx.save(); cx.beginPath(); cx.arc(cx0, cy0, R0 + 12, 0, Math.PI * 2); cx.fillStyle = T.ac2 || '#E0161E';
     cx.shadowColor = 'rgba(0,0,0,.6)'; cx.shadowBlur = 40; cx.fill(); cx.restore();
     cx.save(); cx.beginPath(); cx.arc(cx0, cy0, R0, 0, Math.PI * 2); cx.clip();
-    const f = cara.foco || [.5, .38];
-    pintar(cara, 0, [cx0 - R0, cy0 - R0, 2 * R0, 2 * R0], cara.tipo === 'recorte' ? 1.0 : 1.7, [f[0], Math.max(.25, f[1] - .02)]);
+    const dibujar = (m, k, ff, alfa) => {               // cada foto con su movimiento: acercar, alejar o desplazar
+      const f = m.foco || [.5, .38], base = m.tipo === 'recorte' ? 1.0 : 1.7, mov = k % 3;
+      const z = rot ? (mov === 0 ? base * (1 + 0.10 * ff) : mov === 1 ? base * (1.10 - 0.10 * ff) : base * 1.05) : base;
+      const px = rot && mov === 2 ? (ff - 0.5) * 0.10 : 0;
+      cx.save(); cx.globalAlpha = alfa;
+      pintar(m, 0, [cx0 - R0, cy0 - R0, 2 * R0, 2 * R0], z, [Math.min(.9, Math.max(.1, f[0] + px)), Math.max(.25, f[1] - .02)]);
+      cx.restore();
+    };
+    const FUN = 0.35 / CARA_S;                            // fundido de 0,35 s con la foto anterior
+    if (rot && rot.n > 1 && rot.f < FUN && rot.dt > CARA_S && rot.prev && rot.prev.el) {
+      dibujar(rot.prev, rot.i - 1, 1, 1); dibujar(cara, rot.i, rot.f, rot.f / FUN);
+    } else {
+      dibujar(cara, rot ? rot.i : 0, rot ? rot.f : 0, 1);
+    }
     cx.restore();
     return;
   }
@@ -370,7 +399,8 @@ async function escena(i, t, golpe, filtro) {
   if (m && m.fondo && m.fondo.tipo === 'video' && m.fondo.el) await buscar(m.fondo, seg);
   cx.clearRect(0, 0, W, H);
   cx.save(); if (filtro) cx.filter = filtro;
-  if (!m && (b.tipo === 'clip' || b.aire)) aire(t, (b.clip && b.clip.radio) || '', b.tipo === 'gancho' ? 1010 : 760, b.clip && b.clip.cara, b.clip && b.clip.iniciales);
+  if (!m && (b.tipo === 'clip' || b.aire)) aire(t, (b.clip && b.clip.radio) || '', b.tipo === 'gancho' ? 1010 : 760,
+    caraRotando(b, t), b.clip && b.clip.iniciales, caraRotando(b, t, true));
   else if (!m) fondoVivo(t, b.pantalla || ''); else dibujarMedio(m, seg, km, golpe, (i + j) % 4);
   cx.restore();
   return m;
@@ -534,7 +564,8 @@ window.portada = async function () {
   await document.fonts.ready;
   const todos = [];
   S.beats.forEach(b => { (b.media || []).forEach(m => { todos.push(cargar(m)); if (m.fondo) todos.push(cargar(m.fondo)); });
-    if (b.clip && b.clip.cara) todos.push(cargar(b.clip.cara)); });
+    if (b.clip && b.clip.cara) todos.push(cargar(b.clip.cara));
+    (b.clip && b.clip.caras || []).forEach(m => { if (m !== b.clip.cara) todos.push(cargar(m)); }); });
   if (S.portada && S.portada.imagen) todos.push(cargar(S.portada.imagen));
   await Promise.all(todos);
   beats.forEach(o => { o.lay.style.opacity = 1; if (o.fit) o.fit(); o.lay.style.opacity = 0; });
