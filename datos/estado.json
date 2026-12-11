@@ -6080,7 +6080,7 @@
   },
   "20261211-072929-la-casta-politica-mantiene-est": {
    "id": "20261211-072929-la-casta-politica-mantiene-est",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-11T07:41:14-03:00",
    "programado": "2026-12-11T08:30:00-03:00",
    "hora": "08:30",
@@ -6307,7 +6307,8 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 82
+   "issue": 82,
+   "motivo_descarte": "no tiene imagen la voz y no vi el promer frame con la portada\r\nsolicitada\r\n\r\nEl vie, 11 dic 2026, 7:41, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #82 <https://github.com/cgarciasagra/vara-libertaria/issues/82>\r\n> to @cgarciasagra <https://github.com/cgarciasagra>.\r\n>\r\n> —\r\n> Reply to"
   }
  },
  "brazos": {
@@ -6331,7 +6332,7 @@
    },
    "medio": {
     "ok": 0.2085,
-    "mal": 1.1915,
+    "mal": 1.6915,
     "usos": 9
    }
   },
@@ -6643,7 +6644,7 @@
    "frase": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "dato": {
     "ok": 0.0,
@@ -6751,7 +6752,7 @@
    },
    "cuento": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1
    },
    "historia": {
@@ -6783,7 +6784,7 @@
   "motor": {
    "v2": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 9
    }
   },
@@ -6832,7 +6833,7 @@
    },
    "testimonio_primer_plano_drama": {
     "ok": 4.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1,
     "sembrado": true
    },
@@ -6929,7 +6930,8 @@
   "5db2353aa4",
   "fx-el-senado-de-la-provincia-gasta-una-fort",
   "b3a9e73337",
-  "fx-la-casta-politica-mantiene-estructuras-s"
+  "fx-la-casta-politica-mantiene-estructuras-s",
+  "2a68659dea"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -9724,6 +9726,82 @@
    ],
    "fondo": "foto",
    "issue": 59
+  },
+  "placa-20261211-091738-milei-apunto-contra-kici": {
+   "id": "placa-20261211-091738-milei-apunto-contra-kici",
+   "estado": "pendiente",
+   "creado": "2026-12-11T09:17:41-03:00",
+   "programado": "2026-12-11T10:30:00-03:00",
+   "hora": "10:30",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 0,
+    "tipo": "frase",
+    "contexto": "Milei enfrentó a Kicillof por la inseguridad en la provincia bonaerense",
+    "titulo": "Milei le declaró la *guerra* a Kicillof",
+    "opcion_a": null,
+    "opcion_b": null,
+    "valor": null,
+    "etiqueta": null,
+    "izq": null,
+    "der": null,
+    "titular": null,
+    "frase": "Axel Kicillof gobierna para los *delincuentes* mientras los vecinos sufren",
+    "pregunta": "¿Axel Kicillof defiende a los vecinos o a los delincuentes?",
+    "buscar_imagen": "Axel Kicillof",
+    "caption": "Milei cruzó duro a Kicillof en Pilar por la grave situación de inseguridad en territorio bonaerense. 🔥\n\n¿Axel Kicillof defiende a los vecinos o a los delincuentes?"
+   },
+   "caption": "Milei cruzó duro a Kicillof en Pilar por la grave situación de inseguridad en territorio bonaerense. 🔥\n\n¿Axel Kicillof defiende a los vecinos o a los delincuentes?\n\n📰 Fuente: Clarin.com, Perfil, Zona Norte Hoy\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "2a68659dea",
+    "titulo": "Milei apuntó contra Kicillof desde Pilar: \"La provincia de Buenos Aires hoy es un baño de sangre\"",
+    "fuente": "Clarin.com",
+    "fuentes": [
+     "Clarin.com",
+     "Perfil",
+     "Zona Norte Hoy",
+     "Que Pasa Web",
+     "LA17",
+     "Impacto Castex",
+     "El Argentino Diario",
+     "Nexofin",
+     "Tendencia de Noticias",
+     "HOY ROJAS",
+     "Info Blanco Sobre Negro",
+     "Diario La Capital de Mar del Plata",
+     "Informate Salta",
+     "Zona Norte Diario Online",
+     "Filo News"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWpoVGtsdmR2N0JPcHdZMVo3RFBGYWx3WjdmelVWbnh5U2hxUG1PM21xSG5tMGpCY1ZJblNvYVdvRHd3Z0tRcVBoMEVqLURtYmdFNzdGWElVdW9sV21zVnZYbnNZWl8xaGxhNC1VSnAtT1JiVmIzQlF0ZndKejRlZlB4TWpHRDNJb3dEWjhyR3A?oc=5",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 87
   }
  },
  "fotos_pedidas": {
@@ -10238,12 +10316,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 3,
-  "nuevos": 126,
-  "respondidos": 3,
-  "errores_lectura": 3,
-  "sin_cupo": 123,
-  "t": "2026-12-11T08:08:52-03:00"
+  "publicaciones": 0,
+  "nuevos": 0,
+  "respondidos": 0,
+  "errores_lectura": 0,
+  "sin_cupo": 0,
+  "t": "2026-12-11T09:12:58-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
