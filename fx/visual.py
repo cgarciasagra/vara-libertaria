@@ -26,8 +26,8 @@ def _cada_3s(beats, maximo=3.0):
     Las citas (clip) no se tocan: tienen su propio video o sus caras rotando cada 2,4 s."""
     for i, x in enumerate(beats):
         ms = x.get("media") or []
-        if x.get("tipo") == "clip" or not ms or all(m.get("tipo") == "video" and not m.get("sin_bucle") for m in ms):
-            continue
+        if x.get("tipo") == "clip" or not ms:
+            continue        # las tomas de video también cuentan: una de 3 s en un bloque de 8 s se repetiría en bucle
         dur = max(0.5, x["t1"] - max(0, x["t0"]))
         falta = min(7, math.ceil(dur / maximo)) - len(ms)
         if falta <= 0:

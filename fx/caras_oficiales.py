@@ -10,7 +10,8 @@ Lo corre el AYUDANTE de la PC (YouTube no deja bajar videos desde GitHub):
   buscar  → de cada canal, los videos nuevos: baja hasta 10 minutos en 720p (sin audio), saca un cuadro cada 2 s,
             detecta caras grandes y nítidas, descarta las repetidas, y la IA dice de quién es cada cara (comparando con
             una foto de referencia) y qué gesto tiene. Las buenas quedan en la carpeta de revisión de la PC:
-            F:\\NexSal\\Reels\\CARAS_PARA_REVISAR\\<persona>\\<persona>-<gesto>-....jpg
+            F:\\NexSal\\Reels\\CARAS_PARA_REVISAR\\<persona>\\<persona>-<gesto>-....jpg  (+ .mp4: los 3 s de video
+            alrededor de esa cara, sin audio, uno por gesto)
   aplicar → cuando el dueño revisó (borró las malas) y existe LISTO.txt en esa carpeta, las que quedaron pasan a fotos/
             con su gesto en el nombre y el crédito del canal en fotos/creditos.json. Las borradas nunca vuelven.
 Uso:  python -m fx.caras_oficiales buscar  <carpeta> [segundos]
@@ -22,6 +23,8 @@ from io import BytesIO
 from vl.comun import RAIZ, cfg, log, slug
 
 FOTOS = os.path.join(RAIZ, "fotos")
+TOMAS_HD = os.path.join(RAIZ, "tomas_hd")      # tomas de video por persona: "persona__detalle.mp4" (fx/visual.py → video_hd)
+SEG_TOMA = 3.0                                 # regla del dueño: nada más de 3 s
 CRED_FOTOS = os.path.join(FOTOS, "creditos.json")
 GESTOS = ["sonriendo", "riendo", "festejando", "saludando", "hablando", "serio", "enojado", "gritando", "pensativo",
           "sorprendido", "preocupado", "senalando", "arenga", "triste"]
@@ -147,6 +150,17 @@ def _caras_del_video(ruta):
     return out
 
 
+def _toma(video, t, destino):
+    """3 s de video (desde 1 s antes del cuadro elegido), 720p, SIN audio. Si falla no pasa nada: queda la foto."""
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % max(0, t - 1.0), "-t", str(SEG_TOMA), "-i", video, "-an",
+                        "-vf", "scale=-2:720,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+                        "-movflags", "+faststart", destino], check=True, timeout=120,
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    except Exception as e:
+        log("Caras oficiales: sin toma de video (%s)" % str(e)[:100])
+
+
 def _clasificar(canal, caras, c):
     from fx import ia
     partes = []
@@ -222,6 +236,9 @@ def buscar(destino, segundos=1200, por_canal=2):
                     nombre = "%s-%s-%s-%s-%d.jpg" % (quien, gesto, slug(canal["nombre"], 12), vid, t)
                     os.makedirs(os.path.join(destino, quien), exist_ok=True)
                     open(os.path.join(destino, quien, nombre), "wb").write(_jpg(rec, 1400, 92))
+                    # 11/12 (dueño): además de la foto, los 3 s de VIDEO alrededor de ese momento, sin audio (una por gesto)
+                    if cuenta[(quien, gesto)] == 1:
+                        _toma(ruta, t, os.path.join(destino, quien, nombre[:-4] + ".mp4"))
                     meta[nombre] = {"quien": quien, "gesto": gesto, "credito": "Video: %s (YouTube)" % canal["nombre"],
                                     "url": "https://youtu.be/%s?t=%d" % (vid, t), "titulo": titulo[:120]}
                     nuevas += 1
@@ -254,6 +271,23 @@ def aplicar(origen):
     meta = _leer(os.path.join(origen, "_meta.json"), {})
     cred = _leer(CRED_FOTOS, {})
     subir = []
+    # las tomas de video que quedaron (el dueño borra las malas igual que las fotos) van a tomas_hd/
+    ind_hd = _leer(os.path.join(TOMAS_HD, "indice.json"), {})
+    for ruta in sorted(glob.glob(os.path.join(origen, "*", "*.mp4"))):
+        f = os.path.basename(ruta)
+        m = meta.get(f[:-4] + ".jpg") or {}
+        quien = m.get("quien") or os.path.basename(os.path.dirname(ruta))
+        gesto = m.get("gesto") or "hablando"
+        nom = "%s__%s-o%s" % (quien, gesto, hashlib.md5(f.encode()).hexdigest()[:6])
+        dest = os.path.join(TOMAS_HD, nom + ".mp4")
+        os.makedirs(TOMAS_HD, exist_ok=True)
+        if not os.path.exists(dest):
+            shutil.copy(ruta, dest)
+        ind_hd[nom] = {"credito": m.get("credito", ""), "fuente": m.get("url", ""), "gesto": gesto}
+        subir.append(dest)
+    if any(x.endswith(".mp4") for x in subir):
+        _guardar(os.path.join(TOMAS_HD, "indice.json"), ind_hd)
+        subir.append(os.path.join(TOMAS_HD, "indice.json"))
     for ruta in sorted(glob.glob(os.path.join(origen, "*", "*.jpg"))):
         f = os.path.basename(ruta)
         m = meta.get(f) or {}
@@ -274,7 +308,7 @@ def aplicar(origen):
 def limpiar(origen):
     """Ya subidas: se borran de la carpeta de revisión (quedan _vistos y _meta para no volver a bajarlas)."""
     meta = _leer(os.path.join(origen, "_meta.json"), {})
-    for ruta in glob.glob(os.path.join(origen, "*", "*.jpg")):
+    for ruta in glob.glob(os.path.join(origen, "*", "*.jpg")) + glob.glob(os.path.join(origen, "*", "*.mp4")):
         os.remove(ruta)
         meta.pop(os.path.basename(ruta), None)
     for d in glob.glob(os.path.join(origen, "*")):
