@@ -140,6 +140,18 @@ def material(c, est):
         mats["calendario"] = vg.calendario() if p["idioma"] == "es" else ""
     except Exception:
         mats["calendario"] = ""
+    # 11/12 (dueño): de la radio y la TV no solo citas: los ARGUMENTOS de cada bando por tema, con datos y cómo rebatirlos
+    mats["argumentario"], mats["datos_aire"] = "", []
+    if p["idioma"] == "es":
+        try:
+            from . import argumentario
+            temas = " ".join(m.get("tema", "") + " " + m.get("cita", "")[:120] for m in mats["momentos"][:10]) + " " + \
+                " ".join(n.get("titulo", "") for n in mats["noticias"][:6])
+            mats["argumentario"], mats["datos_aire"] = argumentario.para_el_guion(c, temas)
+            if mats["argumentario"]:
+                mats["argumentos"] = mats["argumentos"][:8]      # el argumentario ya los trae ordenados: no repetir
+        except Exception as ex:
+            log("Argumentario no disponible:", str(ex)[:100])
     mats["hechos"] = list((c.get("ia") or {}).get("hechos_historicos") or []) + list((c.get("fx") or {}).get("hechos_extra") or [])
     mats["trampas"] = list(p.get("trampas") or [])
     try:
@@ -179,6 +191,12 @@ def _bloque_material(m, idioma):
         for a in m["argumentos"][:20]:
             L.append("- %s (%s, %s, %s)%s" % (a["tesis"][:200], a["quien"], a["medio"], a["postura"],
                                               (" · datos: " + "; ".join(a["datos"])) if a["datos"] else ""))
+    if m.get("argumentario"):
+        L.append("")
+        L.append("ARGUMENTARIO: lo que se discutió en radio y TV por tema (argumentos de cada bando, datos dichos al aire "
+                 "—atribuilos: 'según dijo X'—, puntos flojos del rival y cómo rebatirlo). Usalo para darle CONTEXTO y "
+                 "ARGUMENTOS al guion, no solo el titular:")
+        L.append(m["argumentario"])
     if m["noticias"]:
         L.append("")
         L.append("TODAY'S NEWS:" if en else "NOTICIAS DE HOY:")
@@ -642,6 +660,7 @@ def corpus(mats, g):
     for a in mats["argumentos"]:
         partes.append(a["tesis"] + " " + " ".join(a["datos"]))
     partes += list(mats.get("chicanas") or [])
+    partes += list(mats.get("datos_aire") or [])      # datos dichos al aire (ya filtrados: sus cifras están en lo escuchado)
     cat = clips.catalogo()
     for b in g.get("beats", []):
         if b.get("visual") == "clip" and b.get("clip") in cat:
