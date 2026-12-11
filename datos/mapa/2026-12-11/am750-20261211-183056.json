@@ -1,0 +1,50 @@
+{
+"id": "am750-20261211-183056",
+"fecha": "2026-12-11T18:30:56-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 18:30",
+"resumen": "En la AM 750, el equipo debate sobre la estrategia electoral de Javier Milei, la crispación social, sus declaraciones sobre la inflación y el empleo, y la necesidad de una autocrítica o propuesta sólida del peronismo de cara al futuro.",
+"hablantes": [
+"el conductor (Diego)",
+"un columnista (Yamil)",
+"una voz adicional de la mesa (Chiqui)"
+],
+"argumentos": [
+{
+"tesis": "La apertura económica y la baja de precios destruyen puestos de trabajo en sectores protegidos y no los reasignan a mejores salarios.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+},
+{
+"tesis": "La baja de aranceles e importaciones baratas aumentan el poder de compra de la gente, reasignando recursos a sectores más productivos.",
+"quien": "el presidente Javier Milei",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"300 dólares",
+"100 dólares"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:49",
+"fin": "18:10",
+"quien": "el presidente Javier Milei",
+"cita": "había que chequear el tema de la eficiencia económica. Y cuando uno ve, cuando dice, no, estoy defendiendo puestos de trabajo, eso es falso. Porque en realidad, todos esos 300 dólares que se ahorraría la gente, digamos, comprando otro neumático, o el mismo, pero a 100 dólares, generaría gastos en otras partes de la economía y el empleo iría a lugares de mayor productividad, con mayores salarios, por lo tanto no es que se perderían puestos de trabajo, sino que se reasignarían y como los sectores a los que se reasignan los recursos serían más productivos y a donde la gente quiere, entonces usted tendría mayor productividad, tendría mayores salarios y mayores niveles de consumo y mayores niveles de bienestar.",
+"tipo": "dato",
+"tema": "Reasignación de empleo y apertura económica",
+"por_que_explota": "Indigna a los críticos porque defienden la idea de que la apertura y la baja de costos destruyen industria local sin generar el empleo alternativo prometido.",
+"respuesta_posible": "La reconversión laboral busca eficiencia y terminar con privilegios prebendarios para ir hacia sectores competitivos que realmente demanda el mundo.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1069.0,
+"fin_s": 1090.0,
+"clip": "clip-am750-20261211-1830-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
