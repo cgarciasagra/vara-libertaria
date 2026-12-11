@@ -76,7 +76,7 @@ def leer_respuestas(est):
                     decision = ("ahora" if re.match(r"^\s*ahora", txt, re.I) else "publicar", txt)
         if decision and decision[0] == "descartar":
             r["estado"] = "descartado"
-            r["motivo_descarte"] = re.sub(r"^\s*\w+\s*:?\s*", "", decision[1])[:300] or "sin motivo"
+            r["motivo_descarte"] = github.motivo(decision[1]) or "sin motivo"
             for g, k in r.get("brazos", []):
                 if g in ("hora", "voz", "tema_visual"):   # el descarte juzga el contenido, no el horario ni la voz
                     continue

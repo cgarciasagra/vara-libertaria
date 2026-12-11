@@ -82,9 +82,17 @@ def verificar(p, n, c):
     if p.get("tipo") in ("dato", "comparacion", "versus") and len(str(p.get("titulo", "")).replace("*", "").split()) > 8:
         prob.append("El título de la placa tiene que tener como mucho 8 palabras.")
     todo = " ".join(str(p.get(k, "")) for k in ("titulo", "titular", "frase", "pregunta", "caption", "etiqueta")).lower()
-    for tibio in ("de acuerdo con", "según reportes", "posturas diversas", "genera debate", "genera posturas", "qué impacto tendrá", "diversas opiniones"):
-        if tibio in todo:
-            prob.append("Texto neutro de agencia ('%s'): la placa tiene que tener postura e ironía." % tibio)
+    # 11/12 (dueño: "no tiene picante alguno"): el texto de agencia se detecta por la FORMA, no por una lista de frases exactas
+    TIBIO = (r"\bde acuerdo con\b", r"\bseg[uú]n (reportes|informes|fuentes|medios|la prensa|infobae|clar[ií]n|la naci[oó]n|el destape|p[aá]gina ?12|tn|perfil)",
+             r"\b(infobae|clar[ií]n|el destape|p[aá]gina ?12|perfil|tn|la naci[oó]n) (inform[oó]|report[oó]|inform(aron|an)|public[oó])",
+             r"\breportes? de prensa\b", r"\bposturas diversas\b", r"\bgenera (debate|posturas)\b", r"\bqu[eé] impacto (tendr[aá]|tienen|tiene|podr[ií]a)",
+             r"\bdiversas opiniones\b", r"\bse(ñ|n)alan que\b", r"\bse pronunci[oó] (sobre|tras)\b")
+    # ("presunta" NO va acá: es lo que protege de una denuncia cuando hay una causa abierta)
+    for pat in TIBIO:
+        m = re.search(pat, todo)
+        if m:
+            prob.append("Texto neutro de agencia ('%s'): la placa tiene que tener POSTURA, un choque (quién contra quién) y una "
+                        "pregunta que divida en dos (¿A o B?, ¿sí o no?), no una pregunta de seminario." % m.group(0)); break
     t = p.get("tipo")
     if t == "versus" and not (p.get("opcion_a") and p.get("opcion_b")):
         prob.append("Un 'versus' necesita opcion_a y opcion_b.")
@@ -126,6 +134,19 @@ def exitosas(est, c=None, n=3):
         out.append("- [%s · %s] título: «%s» · frase: «%s» · pregunta: «%s» · foto: %s" % (
             pl.get("tipo", ""), nota, str(pl.get("titulo") or pl.get("titular") or "").replace("*", ""),
             str(pl.get("frase") or "").replace("*", ""), pl.get("pregunta", ""), "sí" if x.get("fondo") == "foto" else "no"))
+    return out
+
+
+def rechazadas(est, n=6):
+    """11/12: las últimas placas que el dueño descartó, con su motivo (antes se guardaba y nadie lo leía)."""
+    from . import github
+    xs = [x for x in est.get("placas", {}).values() if x.get("estado") == "descartado" and x.get("motivo_descarte")
+          and x["motivo_descarte"] != "sin motivo"]
+    out = []
+    for x in sorted(xs, key=lambda x: x.get("creado", ""))[-n:]:
+        pl = x.get("placa") or {}
+        texto = str(pl.get("frase") or pl.get("titular") or pl.get("titulo") or "").replace("*", "")
+        out.append("- «%s» (pregunta: «%s») → %s" % (texto[:140], str(pl.get("pregunta", ""))[:100], github.motivo(x["motivo_descarte"])))
     return out
 
 
@@ -172,6 +193,9 @@ def escribir(est, cands, tipo, c):
         for i, n in enumerate(cands):
             partes.append("[%d] POTENCIAL %.2f · %s · %s · Bajada: %s · Otros títulos: %s" % (i, n.get("puntaje", 0), n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
         partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + guion.calendario()]
+        rech = rechazadas(est)
+        if rech:
+            partes += ["", "PLACAS QUE EL DUEÑO RECHAZÓ Y POR QUÉ (no repitas esos errores; es lo más importante de este pedido):"] + rech
         ex = exitosas(est, c)
         if ex:
             partes += ["", "NUESTRAS PLACAS QUE MEJOR FUNCIONARON (copiá la MECÁNICA: tipo de título, postura, ironía, a quién le pega, "
@@ -215,6 +239,13 @@ def escribir(est, cands, tipo, c):
         n = cands[i] if 0 <= i < len(cands) else cands[0]
         prob = verificar(p, n, c)
         if not prob:
+            try:   # 11/12 (dueño): un insulto no descarta la placa: va tachado (r**a)
+                from . import insultos
+                for k in ("titulo", "titular", "frase", "pregunta", "caption", "opcion_a", "opcion_b", "etiqueta", "izq", "der"):
+                    if p.get(k):
+                        p[k] = insultos._tachar_todo(p[k], c)
+            except Exception as e:
+                log("No pude tachar:", str(e)[:120])
             return p, n, modelo
         log("Placa rechazada (intento %d): %s" % (intento + 1, "; ".join(prob[:3])))
         previo = p
@@ -490,9 +521,17 @@ def publicar():
                     t = com.get("body", "")
                     dec = "descartar" if DESCARTAR.search(t) else ("ahora" if re.match(r"^\s*ahora", t, re.I) else "publicar") if APROBAR.search(t) else dec
                     if dec == "descartar":
-                        x["motivo_descarte"] = t[:200]
+                        x["motivo_descarte"] = github.motivo(t) or "sin motivo"
         if dec == "descartar":
-            x["estado"] = "descartado"; github.cerrar(x["issue"], ["descartado"])
+            x["estado"] = "descartado"
+            # 11/12: el descarte también cuenta para aprender qué tipo de placa no te gusta (como en los reels)
+            try:
+                est.setdefault("brazos", {}).setdefault("placa_tipo", {}).setdefault(
+                    x.get("tipo") or (x.get("placa") or {}).get("tipo", ""), {"ok": 0, "mal": 0, "usos": 0})["mal"] += 0.5
+            except Exception:
+                pass
+            github.comentar(x["issue"], "🗑️ Descartada. La IA lo va a tener en cuenta en las próximas placas.")
+            github.cerrar(x["issue"], ["descartado"])
         elif dec:
             x["estado"] = "aprobado"
             if dec == "ahora":

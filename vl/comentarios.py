@@ -133,9 +133,9 @@ def _verificar(resp, noticia, c, ultimas=(), clase="normal"):
         return "sin pregunta"
     if any(re.search(r"(^|[^a-z])%s([^a-z]|$)" % re.escape(p), t) for p in PUTEADAS):
         return "repite una puteada"
-    for p in c["ia"]["palabras_prohibidas"]:
-        if re.search(r"\b%s(s|es)?\b" % re.escape(norm(p)), t):
-            return "palabra prohibida"
+    from . import insultos     # 11/12: en una respuesta escrita no hay pip: odio e insultos, los dos frenan
+    if insultos.problemas(resp, c) or insultos.tramos_pip(resp, c):
+        return "palabra prohibida"
     if any(p in t for p in ("comenta", "dale like", "comparti", "seguinos")):
         return "pide interacción"
     fuente = noticia.get("titulo", "") + " " + " ".join(noticia.get("fuentes", [])) + " " + (noticia.get("_contexto") or "")

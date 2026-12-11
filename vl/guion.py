@@ -383,9 +383,8 @@ def verificar(g, noticia, dur_tipo, c):
     if _mal:
         prob.append("Todo tiene que estar en CASTELLANO (ni una palabra en inglés, tampoco en pantalla ni en el texto de la publicación): %s." % ", ".join(_mal[:6]))
     t = " " + norm(todo) + " "
-    for p in c["ia"]["palabras_prohibidas"]:
-        if re.search(r"\b%s(s|es)?\b" % re.escape(norm(p)), t):
-            prob.append("Palabra prohibida: '%s'." % p)
+    from . import insultos     # 11/12: mira el contexto; los insultos a personas llevan pip (no tumban el guion)
+    prob += insultos.problemas(todo, c)
     for p in (r"\bcomenta(me|lo)?\b", r"\bdale like\b", r"\bcompartilo\b", r"\bcomparti\b", r"\betiqueta a\b", r"\bsegui la pagina\b", r"\bseguinos\b",
               r"\bcomenten\b", r"\bcompartan\b", r"\betiqueten\b", r"\bmandaselo\b", r"\bpasaselo\b", r"\bguardalo\b", r"\bsuscribite\b"):
         if re.search(p, t):
@@ -495,7 +494,7 @@ def _aprendido_para_prompt(est):
     if desc:
         lin.append("EL DUEÑO DE LA PÁGINA RECHAZÓ ESTOS GUIONES (tenelo en cuenta):")
         for r in desc[-6:]:
-            lin.append('- "%s" → motivo: %s' % ((r.get("guion") or {}).get("beats", [{}])[0].get("voz", "?"), r["motivo_descarte"][:150]))
+            lin.append('- "%s" → motivo: %s' % ((r.get("guion") or {}).get("beats", [{}])[0].get("voz", "?"), _motivo(r["motivo_descarte"])[:150]))
     return "\n".join(lin)
 
 
@@ -862,7 +861,13 @@ def _ortografia(g):
         if isinstance(x, dict):
             return {k: (rec(v) if k not in ("imagen", "extras", "clip", "visual") else v) for k, v in x.items()}
         return x
-    return rec(g)
+    g = rec(g)
+    try:   # 11/12 (dueño): un insulto no tumba el reel: tachado en pantalla y "piiip" en la voz (motor de respaldo)
+        from . import insultos
+        insultos.censurar(g, cfg(), voz="texto")
+    except Exception as e:
+        log("No pude preparar el pip:", str(e)[:120])
+    return g
 
 
 VACIAS = set("""el la los las un una unos unas del al de en con por para sin sobre tras entre que como pero mas muy ya hoy este esta estos
@@ -1025,3 +1030,9 @@ def escribir(est, cands, elec, c=None, permitir_plantilla=True):
     if pr:
         log("Aviso plantilla:", pr)
     return g, n, {"motor": "plantilla", "intentos": 0}
+
+
+def _motivo(t):
+    """El motivo del descarte sin el mail citado (las respuestas por mail lo traen pegado)."""
+    from vl import github
+    return github.motivo(t)

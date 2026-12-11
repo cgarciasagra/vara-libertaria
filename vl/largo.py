@@ -231,11 +231,15 @@ def material(c, est, L):
 
 
 def _ia(prompt, sistema, c, timeout=420):
-    key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not key:
+    # 11/12: el episodio NO usa los modelos "lite" (escribían la mitad del largo pedido y tumbaban el episodio) y, si una
+    # clave se queda sin cupo, prueba con las otras (2ª y 3ª, solo en modo gratis) antes de rendirse
+    from fx import ia as _fia      # misma regla que el resto: en modo pago, una sola clave (no se rotan cuentas)
+    claves = _fia.claves()
+    if not claves:
         raise RuntimeError("sin GEMINI_API_KEY")
     errores = []
-    for modelo in c["ia"]["modelos_gemini"]:
+    modelos = [m for m in c["ia"]["modelos_gemini"] if "lite" not in m] or c["ia"]["modelos_gemini"]
+    for modelo, key in [(m, k) for m in modelos for k in claves]:
         for vuelta in range(3):
             body = {"systemInstruction": {"parts": [{"text": sistema}]}, "contents": [{"role": "user", "parts": [{"text": prompt}]}],
                     "generationConfig": {"temperature": c["ia"].get("temperatura", 0.9), "responseMimeType": "application/json",
@@ -945,6 +949,14 @@ def producir(prueba=False):
         log("Material: %d historias (%d con texto completo) y %d frases de radios/podcasts" % (
             len(items), sum(1 for x in items if x.get("texto")), len(dichos)))
         ep, g, marcas, pseudo, modelo = escribir(c, est, items, dichos, L, idi)
+        try:   # 11/12 (dueño): insultos con "piiip" en la voz y tachados en pantalla y en el título
+            from . import insultos
+            insultos.censurar(g, c, voz="texto")
+            for k in ("titulo", "descripcion", "miniatura", "titulo_miniatura"):
+                if isinstance(ep.get(k), str):
+                    ep[k] = insultos.tachar(ep[k], c)
+        except Exception as e:
+            log("No pude preparar el pip:", str(e)[:120])
     # imágenes de apoyo (mismo circuito que los reels)
     try:
         imagenes.preparar()

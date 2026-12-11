@@ -115,6 +115,16 @@ def comentar(num, texto):
     return _req("POST", "/repos/%s/issues/%s/comments" % (repo(), num), json={"body": texto})
 
 
+def motivo(texto):
+    """11/12: el motivo de un descarte respondido POR MAIL trae pegado el mail citado ("El vie, 11 dic… escribió: > …").
+    Deja solo lo que escribió el dueño, en una línea, sin la palabra "descartar"."""
+    import re
+    t = re.split(r"\n\s*(?:El (?:lun|mar|mi[eé]|jue|vie|s[aá]b|dom)\b.*|On .{0,120}wrote:|>|-{2,}|_{2,})", texto or "", maxsplit=1)[0]
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"^(?:(?:descartar|descartalo|rechazar|borrar)\b\s*[:,.-]?|no\s*[:,.-])\s*", "", t, flags=re.I)
+    return t[:300]
+
+
 def comentarios(num):
     return _req("GET", "/repos/%s/issues/%s/comments?per_page=100" % (repo(), num))
 
