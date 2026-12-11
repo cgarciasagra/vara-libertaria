@@ -239,7 +239,8 @@ MIRAR = {
 
 def mirar_video(v, c):
     """La IA de Google mira el video público de YouTube (sin bajarlo: Google lo lee de YouTube). Gratis hasta 8 h de video por día."""
-    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    # 11/12: con la clave del ESTUDIO (proyecto aparte) el estudio no le saca cupo a los guiones
+    key = (os.environ.get("GEMINI_API_KEY_ESTUDIO") or os.environ.get("GEMINI_API_KEY") or "").strip()
     if not key or not v.get("id"):
         return None
     url = "https://www.youtube.com/watch?v=" + v["id"]
@@ -468,7 +469,12 @@ def estudiar(c=None, forzar=False):
         from . import guion
         t = TXT[_idioma(c)]
         try:
-            r, modelo = guion._gemini(t["pedido"] % _para_ia(items[:26]), c, sistema=t["sistema"])
+            from fx import ia as fia
+            if fia.claves_estudio():
+                r, modelo = fia.llamar(c, [{"text": t["pedido"] % _para_ia(items[:26])}], sistema=t["sistema"], tipo="texto",
+                                       temperatura=0.4, solo=fia.claves_estudio())
+            else:
+                r, modelo = guion._gemini(t["pedido"] % _para_ia(items[:26]), c, sistema=t["sistema"])
             res["analisis"] = r
             res["modelo"] = modelo
         except Exception as e:
