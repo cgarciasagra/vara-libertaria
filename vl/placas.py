@@ -35,6 +35,11 @@ SIEMPRE con contexto: quien ve la placa 3 segundos tiene que entender qué pasó
 PLACAS QUE FUNCIONAN (las de los referentes, 09/12): FOTO GRANDE de la persona + UNA SOLA FRASE corta abajo + el logo. Nada más.
 Nadie lee una placa con varios bloques de texto: la imagen lleva como mucho 12 palabras en total. La pregunta va en el TEXTO
 de la publicación (caption), no en la imagen. El 'titulo' es esa única frase: con postura, ironía o el dato que pega, y se entiende sola.
+TÉCNICA DE LA INDIGNACIÓN (11/12, dueño: así salió la placa de más de 100 mil vistas): placa = EL HECHO de la noticia +
+LO QUE MÁS INDIGNA a la gente sobre ese tema, según los comentarios reales (abajo, "MAPA DE INDIGNACIÓN"). Elegí el
+disparador que mejor encaje con la noticia y poné ESO en primer plano en la frase: lo que hace que el votante propio la
+comparta con bronca y que el rival salte a discutir. Siempre con hechos verdaderos de la noticia: indignación sí, mentira no,
+sin insultos ni acusaciones sin prueba.
 DUELO (11/12, dueño): si la noticia es UNA PERSONA CONTRA OTRA (Milei apuntó contra Kicillof), completá 'dijo' y 'contra': la placa
 sale partida con las dos caras y una grieta en el medio, y un cartel chico 'LO DIJO <APELLIDO>'. Por ese cartel, el 'titulo' y la
 'frase' tienen que decir LO MISMO que esa persona dijo según la noticia (mejor con sus propias palabras, sin comillas): nunca algo
@@ -54,6 +59,7 @@ FORMATO_P = """Devolvé SOLO un JSON:
  "pregunta": "<4 a 12 palabras, la pregunta que divide>",
  "dijo": "<APELLIDO de la persona que DIJO o HIZO lo que cuenta la placa (ej. 'Milei' en 'Milei apuntó contra Kicillof'), o '' si la noticia no es de alguien hablando de otro>",
  "contra": "<APELLIDO de a quién apunta esa persona (ej. 'Kicillof'), o ''>",
+ "disparador": "<qué indignación del MAPA usaste y de dónde salió (ej. 'comentarios: que la provincia gaste en pauta y no en seguridad'), 1 línea>",
  "buscar_imagen": "<2 a 6 palabras para buscar una foto libre de fondo que muestre el tema (persona, lugar o escena), ej. 'Lula da Silva', 'Congreso de la Nación Argentina'>",
  "caption": "<2 a 3 líneas con emojis; termina repitiendo la pregunta. Sin hashtags>"
 }
@@ -123,6 +129,41 @@ def exitosas(est, c=None, n=3):
     return out
 
 
+def mapa_indignacion(cands, c):
+    """11/12: TODO lo que indigna, junto y en un solo lugar, para la técnica de la indignación:
+    lo que discute la radio y la TV por tema (argumentario), lo que indigna en los comentarios reales de los videos de los
+    referentes (biblioteca) y lo que hizo saltar al rival en NUESTRAS publicaciones (pulso). Lo del estudio diario ya llega
+    en el bloque de referentes."""
+    L = []
+    texto = " ".join(n.get("titulo", "") for n in cands[:8])
+    try:
+        from fx import argumentario
+        temas = argumentario.leer().get("temas") or []
+        for x in argumentario._relevantes(temas, texto, 4):
+            ind = [y for y in (x.get("indigna_a_los_nuestros"), x.get("indigna_a_los_rivales")) if y]
+            if ind:
+                L.append("- %s (radio/TV): a los nuestros los indigna %s · a los rivales, %s" % (
+                    x.get("tema", ""), x.get("indigna_a_los_nuestros") or "-", x.get("indigna_a_los_rivales") or "-"))
+    except Exception:
+        pass
+    try:
+        from fx import biblioteca
+        for x in (biblioteca.manual().get("indignacion") or [])[:5]:
+            if isinstance(x, dict) and x.get("que_los_enoja"):
+                L.append("- comentarios de los referentes (%s): %s → %s" % (x.get("bando", ""), x["que_los_enoja"], x.get("como_usarlo", "")))
+    except Exception:
+        pass
+    try:
+        from . import pulso
+        for x in pulso._saltos_del_rival(3):
+            L.append("- nuestras publicaciones: " + x)
+    except Exception:
+        pass
+    if not L:
+        return ""
+    return "MAPA DE INDIGNACIÓN (de comentarios reales y de lo que se discutió al aire; usalo para elegir el disparador):\n" + "\n".join(L)
+
+
 def escribir(est, cands, tipo, c):
     prob, previo = None, None
     for intento in range(3):
@@ -155,6 +196,9 @@ def escribir(est, cands, tipo, c):
                 partes += ["", es]
         except Exception:
             pass
+        mapa = mapa_indignacion(cands, c)
+        if mapa:
+            partes += ["", mapa]
         partes += ["", FORMATO_P % tipo]
         if prob:
             partes += ["", "TU PLACA ANTERIOR FUE RECHAZADA. Corregí esto:"] + ["- " + x for x in prob] + [json.dumps(previo, ensure_ascii=False)[:2000]]
