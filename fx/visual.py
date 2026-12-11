@@ -272,9 +272,37 @@ class Elector:
                     m["lado"] = random.choice([-1, 0, 1]) if tipo_bloque != "gancho" else 0
             if not m and escena:
                 m = self.video_hd(escena=escena) or self.vieja(escena=escena) or self.banco(escena)
+                if not m:
+                    # el guionista pide escenas muy puntuales ("pizarrón con notas en rojo", "sindicalista nervioso")
+                    # que los bancos libres no tienen: segundo intento con lo esencial ("school blackboard", "union leader").
+                    # Sin esto el bloque quedaba sin foto (muestra #72: 9 segundos de letras sobre fondo oscuro).
+                    for q in _simplificar(escena):
+                        m = self.banco(q)
+                        if m:
+                            log("Foto de apoyo (búsqueda simple «%s» en vez de «%s»)" % (q, escena[:60]))
+                            break
             if m:
                 out.append(m)
         return out
+
+
+_RELLENO = set("""a an the of with in on at by for to from and or while looking walking standing sitting holding
+argentine argentinian argentina american usa us old new empty wooden red blue green yellow black white dark bright
+nervous angry happy sad worried smiling crying close-up closeup up shot photo image picture scene view background
+modern vintage dramatic busy crowded small large big huge little ink grades failing""".split())
+
+
+def _simplificar(escena):
+    """De "argentine school blackboard with failing grades in red ink" → ["school blackboard", "blackboard"]."""
+    base = re.split(r"\b(?:with|while|looking|walking|standing|sitting|holding|during|at|in|on)\b", escena or "", 1)[0]
+    pal = [w for w in re.findall(r"[a-zA-Záéíóúñ'-]+", base.lower()) if w not in _RELLENO and len(w) > 2]
+    if not pal:
+        pal = [w for w in re.findall(r"[a-zA-Záéíóúñ'-]+", (escena or "").lower()) if w not in _RELLENO and len(w) > 2]
+    out = []
+    for q in (" ".join(pal[-3:]), " ".join(pal[-2:]), pal[0] if len(pal) == 1 else ""):
+        if q and q not in out and q != (escena or "").lower():
+            out.append(q)
+    return out[:2]
 
 
 def _vieja_o_gris(ruta, credito=""):
