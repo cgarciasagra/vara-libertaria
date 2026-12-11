@@ -2,7 +2,7 @@
 CLIPS DE AUDIO REALES · "¿Escuchaste lo que dijo…?"
 ===================================================
 Busca, en los canales de YouTube configurados (config.json → clips.fuentes), el fragmento más jugoso de los
-videos recientes: lee los subtítulos automáticos, la IA elige 7 a 25 segundos que se entiendan solos y
+videos recientes: lee los subtítulos automáticos, la IA elige la idea completa (6 a 60 s) que se entienda sola y
 el sistema baja SOLO ese pedazo de audio. En el reel suena la voz real, con fotos de quien habla, subtítulos
 y una barra de audio animada; después la respuesta irónica de la página.
 
@@ -329,7 +329,8 @@ Abajo está la transcripción con el segundo de inicio de cada línea. Elegí EL
 una IDEA POLÍTICA COMPLETA, fuerte, polémica o reveladora (un dato, una contradicción, una chicana, un anuncio).
 REGLA DE ORO: la idea no se corta. Empieza donde empieza la oración que la plantea y termina cuando el que habla
 TERMINÓ de decirla (su argumento y su remate), nunca a mitad de frase. Tiene que entenderse sola, sin lo de antes.
-Duración: de 6 a 25 segundos. Si la idea necesita más de 25 s, buscá otra más concreta del mismo video.
+Duración: LO QUE DURE LA IDEA COMPLETA (de 6 a 60 segundos). No la recortes para que sea más corta: el guion se arma
+alrededor de lo que dure. Si pasa de 60 s es más de una idea: elegí la más fuerte, entera.
 Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
 Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
@@ -572,7 +573,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 if elec.get("nada") or float(elec.get("nota") or 0) < float(C.get("nota_minima_radio", 7)):
                     continue      # mismo nivel de exigencia que la radio: solo material de 7 o más
                 a, b = float(elec["inicio"]), float(elec["fin"])
-                if not (5 <= b - a <= 30):
+                if not (5 <= b - a <= 65):     # 11/12 (dueño): la idea se deja terminar; el guion se arma según lo que dure
                     continue
                 cid = "clip-" + slug(f["nombre"], 14) + "-" + vid[:8]
                 if cid in ind:

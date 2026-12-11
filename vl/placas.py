@@ -34,7 +34,11 @@ Un 'dato' solo si el número pega solo y se entiende sin leer la noticia; si no,
 SIEMPRE con contexto: quien ve la placa 3 segundos tiene que entender qué pasó y por qué es noticia (ej. 'otra vez', 'en la era Milei', 'a los X días').
 PLACAS QUE FUNCIONAN (las de los referentes, 09/12): FOTO GRANDE de la persona + UNA SOLA FRASE corta abajo + el logo. Nada más.
 Nadie lee una placa con varios bloques de texto: la imagen lleva como mucho 12 palabras en total. La pregunta va en el TEXTO
-de la publicación (caption), no en la imagen. El 'titulo' es esa única frase: con postura, ironía o el dato que pega, y se entiende sola."""
+de la publicación (caption), no en la imagen. El 'titulo' es esa única frase: con postura, ironía o el dato que pega, y se entiende sola.
+DUELO (11/12, dueño): si la noticia es UNA PERSONA CONTRA OTRA (Milei apuntó contra Kicillof), completá 'dijo' y 'contra': la placa
+sale partida con las dos caras y una grieta en el medio, y un cartel chico 'LO DIJO <APELLIDO>'. Por ese cartel, el 'titulo' y la
+'frase' tienen que decir LO MISMO que esa persona dijo según la noticia (mejor con sus propias palabras, sin comillas): nunca algo
+que no dijo ni una exageración de lo que dijo."""
 
 FORMATO_P = """Devolvé SOLO un JSON:
 {
@@ -48,6 +52,8 @@ FORMATO_P = """Devolvé SOLO un JSON:
  "titular": "<solo titular: la noticia en 8 a 14 palabras>",
  "frase": "<solo frase: una frase PROPIA de la página, 5 a 12 palabras, filosa; marcá 1 o 2 palabras con *asteriscos*. Nunca entre comillas ni atribuida a nadie>",
  "pregunta": "<4 a 12 palabras, la pregunta que divide>",
+ "dijo": "<APELLIDO de la persona que DIJO o HIZO lo que cuenta la placa (ej. 'Milei' en 'Milei apuntó contra Kicillof'), o '' si la noticia no es de alguien hablando de otro>",
+ "contra": "<APELLIDO de a quién apunta esa persona (ej. 'Kicillof'), o ''>",
  "buscar_imagen": "<2 a 6 palabras para buscar una foto libre de fondo que muestre el tema (persona, lugar o escena), ej. 'Lula da Silva', 'Congreso de la Nación Argentina'>",
  "caption": "<2 a 3 líneas con emojis; termina repitiendo la pregunta. Sin hashtags>"
 }
@@ -212,8 +218,68 @@ def elegir_foto(est, n, p=None):
     os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
     dest = os.path.join(MOTOR, "spec", "fondo" + os.path.splitext(orig[0])[1].lower())
     shutil.copy(orig[0], dest)
+    if not os.environ.get("VL_PRUEBA"):
+        # antes las placas nunca anotaban la foto usada: "la menos usada" era siempre la misma y se repetía
+        imagenes.marcar_usadas({"beats": [{"imagen": elegida}]})
     log("Placa con foto de", elegida)
     return "spec/" + os.path.basename(dest), cat.get(elegida, {}).get("credito")
+
+
+ATAQUE = (r"senal|apunt", r"enoj|bravo|frunc", r"serio|seria", r"arenga|disert")   # el que habla: apuntando, si no enojado...
+
+
+def _foto_duelo(clave, cat, patrones, texto):
+    """Una foto COMPLETA (no recorte) de la persona, con el gesto pedido (en orden de preferencia), verificada y la menos usada."""
+    from . import imagenes
+    ops = [k for k in imagenes._fotos_de(clave, cat) if (cat[k].get("tipo") != "recorte")]
+    grupos = [[k for k in ops if re.search(pt, k)] for pt in ((patrones,) if isinstance(patrones, str) else patrones)]
+    orden = []
+    for grupo in grupos + [ops]:
+        resto = [k for k in grupo if k not in orden]
+        while resto:
+            k = imagenes.menos_usada(resto)
+            orden.append(k); resto.remove(k)
+    for k in orden[:4]:
+        ruta = os.path.join(os.path.dirname(MOTOR), cat[k].get("archivo", "-"))
+        if os.path.exists(ruta) and (os.environ.get("VL_PRUEBA") or imagenes.verificada(k, cat, clave, texto[:300])):
+            return k, ruta
+    return None, None
+
+
+def elegir_duelo(n, p):
+    """11/12 (dueño): 'Milei apuntó contra Kicillof' → placa partida: el que habla (apuntando, enojado) de un lado, a quien
+    apunta del otro, una grieta en el medio y 'LO DIJO MILEI' en chico. Solo si hay foto libre de los dos."""
+    from . import imagenes
+    from .imagenes import OFICIALISMO, GESTO_GANA, GESTO_PIERDE
+    a = (imagenes.personas_en(p.get("dijo") or "") or [None])[0]
+    b = (imagenes.personas_en(p.get("contra") or "") or [None])[0]
+    if not (a and b):          # la IA no lo marcó: alcanza con el título si trae a los dos y un verbo de ataque
+        t = n.get("titulo", "")
+        ps = imagenes.personas_en(t)
+        if len(ps) >= 2 and re.search(r"apunt|cruz|critic|acus|contra|atac|respond|disparo|liquid|apret|chican|fulmin|denunci", t, re.I):
+            a, b = ps[0], ps[1]
+    if not (a and b) or a == b:
+        return None
+    cat = imagenes.catalogo()
+    texto = " ".join([n.get("titulo", ""), str(p.get("titulo", "")), str(p.get("frase", ""))])
+    ka, ra = _foto_duelo(a, cat, ATAQUE if a in OFICIALISMO else GESTO_PIERDE, texto)
+    kb, rb = _foto_duelo(b, cat, GESTO_GANA if b in OFICIALISMO else GESTO_PIERDE, texto)
+    if not (ka and kb):
+        log("Duelo %s vs %s sin foto de los dos: placa con una sola foto" % (a, b))
+        return None
+    import shutil
+    os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+    lados = []
+    for lado, k, ruta in (("a", ka, ra), ("b", kb, rb)):
+        dest = os.path.join(MOTOR, "spec", "duelo-%s%s" % (lado, os.path.splitext(ruta)[1].lower()))
+        shutil.copy(ruta, dest)
+        lados.append({"foto": "spec/" + os.path.basename(dest), "cara": imagenes.cara(ruta)})
+    apellido = (p.get("dijo") or "").strip().split(" ")[-1] or a.split("-")[-1]
+    creditos = list(dict.fromkeys(x for x in (cat[ka].get("credito"), cat[kb].get("credito")) if x))
+    if not os.environ.get("VL_PRUEBA"):
+        imagenes.marcar_usadas({"beats": [{"imagen": ka}, {"imagen": kb}]})
+    log("Placa en duelo: %s (%s) contra %s (%s)" % (a, ka, b, kb))
+    return {"a": lados[0], "b": lados[1], "etiqueta": "LO DIJO " + apellido.upper(), "credito": " · ".join(creditos)}
 
 
 def render(pid, spec, destino):
@@ -297,12 +363,20 @@ def producir(prueba=False, muestra=False):
         p, motor = json.load(open(os.environ["VL_PLACA_JSON"], encoding="utf-8")), "ejemplo"
         log("Verificador:", verificar(p, n, c) or "OK")
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
-    foto, credito = (None, "") if tl else elegir_foto(est, n, p)
+    duelo = None
+    if not tl and p.get("tipo") in ("frase", "titular", "dato"):
+        try:
+            duelo = elegir_duelo(n, p)
+        except Exception as e:
+            log("Duelo no disponible:", str(e)[:200])
+    foto, credito = (None, "") if (tl or duelo) else elegir_foto(est, n, p)
     fondo = "diseno"
     if foto:
         fondo = "foto"
+    if duelo:
+        fondo, credito = "duelo", duelo["credito"]
     otros = len(n.get("fuentes", [])) - 1
-    spec = dict(p, tema=tema, foto=foto, credito=credito, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
+    spec = dict(p, tema=tema, foto=foto, duelo=duelo, credito=credito, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
                 fuente=n["fuente"] + (" y %d más" % otros if otros > 0 else ""))
     if tl:
         spec["fuente"] = n["fuente"]

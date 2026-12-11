@@ -228,7 +228,7 @@ def reacreditar_pendientes(estado):
 # grupos cuyo historial se rehace al cambiar la forma de puntuar. "estructura" no: arranca con la experiencia de los
 # referentes (fx.biblioteca.sembrar) y esa ventaja no sale de este puntaje.
 _REHACER = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "imagenes", "angulo", "tema_visual",
-            "formato", "motor", "placa_tipo", "placa_fondo")
+            "formato", "motor")   # placa_tipo y placa_fondo NO: las placas se puntúan en vl.placas y no se podrían rehacer
 
 
 def recalcular(estado, forzar=False):
