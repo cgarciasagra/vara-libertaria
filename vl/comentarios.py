@@ -45,7 +45,34 @@ REGLAS:
    qué harías?", "Respeto tu bronca. ¿Qué parte no compartís?", "Para eso está el espacio: contá tu mirada, ¿qué cambiarías?").
    No copies estos ejemplos tal cual.
 11. responder=false SOLO para amenazas, spam, discurso de odio o algo incomprensible.
-Devolvé SOLO un JSON: [{"i": <número del comentario>, "tipo": "opositor|aliado|neutro|agresivo|spam", "responder": true|false, "respuesta": "..."}]"""
+12. Solo si el comentario es de alguien que APOYA (tipo "aliado"): agregá aparte, en "seguir", una invitación muy corta y
+   natural a seguir la página (máximo 60 caracteres), cada vez con palabras distintas, como lo diría una persona
+   (ideas de tono, no las copies: "Si no nos seguís, sumate que se viene más 😉", "Seguinos que mañana hay otro").
+   Nunca pidas likes, comentarios, compartir ni etiquetar. A los demás tipos, "seguir" va vacío.
+Devolvé SOLO un JSON: [{"i": <número del comentario>, "tipo": "opositor|aliado|neutro|agresivo|spam", "responder": true|false, "respuesta": "...", "seguir": ""}]"""
+
+SEGUIR_CADA = 4   # 11/12 (OK del dueño): 1 de cada 4 respuestas a aliados invita a seguir. Meta baja el alcance del "cebo de
+                  # interacción" repetido (likes, comentarios, compartir, etiquetas); YouTube permite pedir suscripción. Por eso:
+                  # poco frecuente, solo a quien apoya, cada vez distinta y nunca pidiendo likes ni compartir.
+
+
+def _invitacion(x, est, lugar=70):
+    """Frase para invitar a seguir, o "" si no toca: solo aliados, 1 de cada SEGUIR_CADA y distinta de las anteriores."""
+    if x.get("tipo") != "aliado":
+        return ""
+    est["seguir_cuenta"] = est.get("seguir_cuenta", 0) + 1
+    if est["seguir_cuenta"] < SEGUIR_CADA:
+        return ""
+    f = re.sub(r"\s+", " ", str(x.get("seguir") or "")).strip()
+    t = " " + norm(f) + " "
+    previas = est.setdefault("invitaciones_seguir", [])
+    if (not f or len(f) > min(70, lugar) or not re.search(r"segui|sumate|sumat|suscrib", t)
+            or any(p in t for p in ("comenta", "like", "megusta", "me gusta", "comparti", "etiqueta", "arroba"))
+            or any(_parecida(f, u) for u in previas[-15:])):
+        return ""       # no sirve: se prueba con el próximo aliado (la cuenta no se reinicia)
+    est["seguir_cuenta"] = 0
+    previas.append(f); del previas[:-30]
+    return f
 
 AMENAZAS = ["te voy a", "ojala te mueras", "ojala se mueran", "matar", "te cago a", "los voy a", "hay que matar", "fusil"]
 PUTEADAS = ["hdp", "h de p", "hijo de puta", "hijos de puta", "la concha", "forro", "forros", "pelotudo", "pelotudos", "boludo de mierda",
@@ -400,6 +427,9 @@ def main():
                 _motivo(est, "verificador: " + err)
                 log("Respuesta descartada (%s): %s" % (err, resp[:80])); continue
             ultimas.append(resp); del ultimas[:-60]
+            extra = _invitacion(x, est, 240 - len(resp) - 1)
+            if extra:
+                resp = resp + " " + extra
             if ensayo:
                 informe.append("- **[%s · %s]** %s\n  → _%s_" % (cm["red"].upper(), x.get("tipo", "?"), cm["texto"][:200], resp))
                 _cerrar(cm); resueltos.add(i); continue
