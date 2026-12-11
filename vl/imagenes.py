@@ -886,7 +886,12 @@ def _mirar(im, cat, texto, clave, c, memo, cuenta):
                   % (nombre, ("La SEGUNDA foto es una foto segura de %s: compará las caras. " % nombre) if ref else "", nombre))
     else:
         pedido = ("Esta foto se va a mostrar en un video de humor político mientras la voz dice: «%s».\n"
-                  "¿La foto tiene que ver con lo que se dice (la persona, el lugar, el objeto o la situación)? Si muestra a una persona "
+                  "¿La foto ILUSTRA de forma directa y reconocible lo que se dice (la persona, el lugar, el objeto o la situación)? "
+                  "Sé exigente: el espectador la ve 2 segundos en el celular y tiene que entender al instante qué es y por qué está. "
+                  "Es NO si: es un paisaje, un camino, árboles o algo de campo que no tiene que ver; es un primer plano de un objeto "
+                  "que no se reconoce (un borrador, una textura, un detalle); está abandonada, rota o con grafitis sin que el texto "
+                  "lo diga; es de otro país sin motivo; o solo se relaciona de forma vaga o forzada. Ante la duda, es NO "
+                  "(en ese caso el sistema pone un dibujo hecho a medida, que es mejor que una foto que no se entiende). Si muestra a una persona "
                   "reconocible que no se nombra ni tiene que ver, es NO. Si el texto nombra a alguien y la foto muestra a una persona, "
                   "tiene que ser EXACTAMENTE esa persona: cuidado con los homónimos (el José López exfuncionario argentino NO es "
                   "José López Portillo). Si no estás seguro de quién es, es NO. ¿Hay algo ofensivo o de mal gusto (víctimas, desaparecidos, "

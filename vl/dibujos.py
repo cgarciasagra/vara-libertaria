@@ -20,7 +20,7 @@ ESTILO = ("professional editorial illustration for a news video, clean modern di
           "rich saturated colors, strong depth, high detail, vertical composition, single clear subject. "
           "Absolutely no text, no letters, no words, no numbers, no signs with writing, no logos, no watermark. "
           "No recognizable real people and no faces: people only as anonymous silhouettes seen from behind or far away.")
-POR_VIDEO = 3
+POR_VIDEO = 5      # 10/12: con el control de fotos más exigente, más bloques quedan para dibujo
 NOTA_SUCIA = 45      # fotos de banco por debajo de esta nota (borrosas, oscuras, chicas) se cambian por un dibujo
 
 
