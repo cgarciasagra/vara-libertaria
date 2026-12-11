@@ -97,12 +97,34 @@ def medir(c=None):
         % (total, len(bloques), len(a.get("indigna") or []), len(a.get("para_la_proxima") or [])))
 
 
+def _saltos_del_rival(n=4):
+    """Las publicaciones nuestras que más hicieron saltar a los opositores (por cada mil alcanzados) y qué les molestó."""
+    try:
+        from .comun import leer_estado
+        est = leer_estado()
+    except Exception:
+        return []
+    filas = []
+    for r in list((est.get("reels") or {}).values()) + list((est.get("placas") or {}).values()):
+        pc = r.get("publico_comentarios") or {}
+        opo = pc.get("opositor", 0) + pc.get("agresivo", 0)
+        if opo < 3:
+            continue
+        m = r.get("metricas_72h") or r.get("metricas_24h") or {}
+        alcance = float(m.get("reach") or 0) or 1000.0
+        tema = (r.get("guion") or {}).get("gancho_pantalla") or ((r.get("placa") or {}).get("titulo")) or (r.get("noticia") or {}).get("titulo", "")
+        filas.append((1000.0 * opo / alcance, opo, str(tema).replace("*", "")[:110], r.get("molestias") or []))
+    filas.sort(key=lambda x: -x[0])
+    return ["«%s» → %d opositores comentaron%s" % (t, o, (". Les molestó: " + " | ".join(m[:3])) if m else "") for _, o, t, m in filas[:n]]
+
+
 def para_el_guion():
     """Bloque para la IA del guion y de las placas (solo si tiene menos de 3 días)."""
     p = leer_json(ARCHIVO, {})
     a = p.get("analisis") or {}
+    saltos = _saltos_del_rival()
     if not a or (ahora() - desde_iso(p["fecha"])).total_seconds() > 3 * 86400:
-        return ""
+        return ("LO QUE MÁS HIZO SALTAR AL RIVAL en nuestras publicaciones (pista de ángulo, nunca de datos):\n- " + "\n- ".join(saltos)) if saltos else ""
     lin = ["LO QUE DICE NUESTRO PROPIO PÚBLICO en los comentarios (%s, %d comentarios; PISTA para elegir ángulo y gancho, "
            "nunca fuente de datos; las frases del público son para captar el tono: NUNCA repitas acusaciones sin pruebas, insultos "
            "ni apodos ofensivos que aparezcan ahí):" % (p["fecha"][:10], p.get("comentarios", 0))]
@@ -114,6 +136,8 @@ def para_el_guion():
                  ("para_la_proxima", "Para la próxima")):
         if a.get(k):
             lin.append(t + ": " + " | ".join(str(x) for x in a[k][:5]))
+    if saltos:
+        lin.append("Lo que más hizo saltar al rival (opositores que comentaron): " + " || ".join(saltos))
     return "\n".join(lin)
 
 

@@ -49,7 +49,9 @@ REGLAS:
    natural a seguir la página (máximo 60 caracteres), cada vez con palabras distintas, como lo diría una persona
    (ideas de tono, no las copies: "Si no nos seguís, sumate que se viene más 😉", "Seguinos que mañana hay otro").
    Nunca pidas likes, comentarios, compartir ni etiquetar. A los demás tipos, "seguir" va vacío.
-Devolvé SOLO un JSON: [{"i": <número del comentario>, "tipo": "opositor|aliado|neutro|agresivo|spam", "responder": true|false, "respuesta": "...", "seguir": ""}]"""
+13. Solo si es "opositor" o "agresivo": en "molesta" anotá qué del reel le molestó, en 3 a 10 palabras, sin nombres ni insultos
+   (ej. "que critiquemos a Kicillof por la inseguridad"). A los demás, "molesta" va vacío.
+Devolvé SOLO un JSON: [{"i": <número del comentario>, "tipo": "opositor|aliado|neutro|agresivo|spam", "responder": true|false, "respuesta": "...", "seguir": "", "molesta": ""}]"""
 
 SEGUIR_CADA = 4   # 11/12 (OK del dueño): 1 de cada 4 respuestas a aliados invita a seguir. Meta baja el alcance del "cebo de
                   # interacción" repetido (likes, comentarios, compartir, etiquetas); YouTube permite pedir suscripción. Por eso:
@@ -188,6 +190,24 @@ def _propuestas(out, n):
         x = dict(x, i=i, responder=resp if isinstance(resp, bool) else str(resp).strip().lower() in ("true", "si", "sí", "1"))
         ok.append(x)
     return ok
+
+
+TIPOS_PUBLICO = ("opositor", "aliado", "neutro", "agresivo", "spam")
+
+
+def _contar_publico(r, propuestas):
+    """11/12 (etapa 3): por cada publicación se guardan SOLO números (cuántos comentarios de cada tipo) y una lista corta
+    de qué les molestó a los opositores, sin nombres ni textos completos. Sirve para aprender qué hace saltar al rival."""
+    pc = r.setdefault("publico_comentarios", {})
+    mol = r.setdefault("molestias", [])
+    for x in propuestas:
+        t = str(x.get("tipo") or "").strip().lower()
+        if t in TIPOS_PUBLICO:
+            pc[t] = pc.get(t, 0) + 1
+        m = re.sub(r"\s+", " ", str(x.get("molesta") or "")).strip()[:90]
+        if t in ("opositor", "agresivo") and m and m not in mol:
+            mol.append(m)
+    del mol[:-8]
 
 
 def _ia(r, lote, c, ultimas=()):
@@ -411,6 +431,7 @@ def main():
         if propuestas is None:     # la IA no contestó (cupo, saturada): se reintenta en la próxima pasada sin gastar intentos
             log("La IA no respondió: los %d comentarios quedan para la próxima pasada" % len(cands))
             continue
+        _contar_publico(r, propuestas)
         resueltos = set()
         for x in propuestas:
             i = x["i"]

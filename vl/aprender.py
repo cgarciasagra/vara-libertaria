@@ -16,6 +16,7 @@ PUNTAJE DE CADA REEL (comparado con los últimos 60 reels de la página, percent
   comentarios por alcance (sin contar las respuestas de la página) ........ 15 %
   segundos vistos por persona ..............................................  5 %
   me gusta y guardados por alcance .........................................  7 %
+  comentarios de OPOSITORES por alcance (etapa 3; solo reels con el dato) ... +15 % (se reparte con el resto)
   Facebook cuenta recién cuando un reel pasa las 300 vistas ahí (con 10 o 30 vistas es ruido y tapaba a Instagram).
   Por qué se cambió: con la versión 1, el reel de 4.313 vistas (12 veces el promedio) puntuaba 0,47 y uno de 356 vistas
   0,52, porque "segundos vistos" premiaba a los reels largos y Facebook con 14 vistas pesaba 1,5 veces.
@@ -29,7 +30,10 @@ FOCO = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "ima
 # Facebook no paga vistas de menos de 5 segundos (por eso pesa que no lo pasen de largo)
 # "segundos" = segundos vistos por persona: Facebook paga por vistas y tiempo de reproducción, así el aprendizaje
 # no castiga a un reel más largo si la gente lo mira (igual que en Roasted by Liberty)
-PESOS = {"reach": 0.25, "shares": 0.18, "no_salteo": 0.15, "visto": 0.15, "comments": 0.15, "segundos": 0.05, "likes": 0.04, "saved": 0.03}
+PESOS = {"reach": 0.25, "shares": 0.18, "no_salteo": 0.15, "visto": 0.15, "comments": 0.15, "segundos": 0.05, "likes": 0.04, "saved": 0.03,
+         "opositores": 0.15}
+# "opositores" (11/12, etapa 3): comentarios de opositores y agresivos por cada mil alcanzados. Cuando el rival salta a
+# discutir, el algoritmo muestra el reel a más gente. Los reels viejos no tienen el dato: para ellos no cuenta.
 VERSION = 2          # al cambiar la forma de puntuar se recalcula todo el historial (ver recalcular)
 
 
@@ -182,12 +186,20 @@ def puntaje(estado, reel, etapa):
     return round((1 - w) * p_meta + w * p_yt, 4)
 
 
+def _senales_reel(r, etapa):
+    s = senales(r.get("metricas_" + etapa) or {}, r.get("duracion", 30))
+    pc = r.get("publico_comentarios") or {}
+    alcance = float((r.get("metricas_" + etapa) or {}).get("reach") or 0)
+    if pc and alcance > 0:
+        s["opositores"] = 1000.0 * (pc.get("opositor", 0) + pc.get("agresivo", 0)) / alcance
+    return s
+
+
 def _puntaje_meta(estado, reel, etapa):
-    m = reel.get("metricas_" + etapa) or {}
-    s = senales(m, reel.get("duracion", 30))
+    s = _senales_reel(reel, etapa)
     otros = sorted([r for r in estado["reels"].values() if r is not reel and r.get("metricas_" + etapa)],
                    key=lambda r: r.get("publicado", ""))[-60:]
-    hist = [senales(r["metricas_" + etapa], r.get("duracion", 30)) for r in otros]
+    hist = [_senales_reel(r, etapa) for r in otros]
     tot = peso = 0.0
     for k, w in PESOS.items():
         if k not in s:
