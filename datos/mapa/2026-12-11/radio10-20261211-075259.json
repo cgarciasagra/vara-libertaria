@@ -1,0 +1,82 @@
+{
+"id": "radio10-20261211-075259",
+"fecha": "2026-12-11T07:52:59-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 07:52",
+"resumen": "En este tramo de Radio 10, la conducción entrevista telefónicamente al diputado español Enrique Santiago, de Izquierda Unida, a quien le impidieron el ingreso a la Argentina para participar del Grupo de Puebla. El medio utiliza la situación para criticar duramente al gobierno nacional, tildándolo de autoritario y comparándolo con la derecha española.",
+"hablantes": [
+"el conductor",
+"el entrevistado: Enrique Santiago (diputado español de Izquierda Unida)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Milei es autoritario, persigue opositores y destruye las relaciones internacionales.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"impedir el ingreso al país del diputado español Enrique Santiago",
+"pelea con socios históricos como Brasil y España"
+]
+},
+{
+"tesis": "En Argentina no hay libertad y se vulneran los derechos democráticos básicos.",
+"quien": "Enrique Santiago",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"negación de entrada a la Argentina bajo el argumento de falso turista",
+"asistencia a la undécima cumbre del grupo de Puebla en La Rioja"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:20",
+"fin": "13:29",
+"quien": "Enrique Santiago",
+"cita": "veo que en Argentina de libertad queda poco, solo queda el carajo y la motosierra de mi ley. Parece que lo de libertad se les olvida totalmente.",
+"tipo": "chicana",
+"tema": "Crítica a la libertad en Argentina",
+"por_que_explota": "Un dirigente extranjero de izquierda usa los latiguillos del presidente para mofarse y atacar la gestión nacional.",
+"respuesta_posible": "Vení a explicarle a los españoles cómo defienden las libertades mientras suben impuestos y censuran.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 800.0,
+"fin_s": 809.0,
+"clip": "clip-radio10-20261211-0753-0"
+},
+{
+"inicio": "17:54",
+"fin": "18:11",
+"quien": "Enrique Santiago",
+"cita": "el señor Milley, pues ya digo que lo de la libertad lo dejó en un eslogan exclusivamente y con un ataque tremendo a la pluralidad política, porque a mí me han impedido la entrada, pues únicamente por tener una ideología política diferente a la del señor Milley y por ser defensor de los derechos humanos.",
+"tipo": "indignacion",
+"tema": "Acusación de persecución ideológica",
+"por_que_explota": "Instala la narrativa de que el Gobierno persigue opositores e impide la entrada por motivos ideológicos.",
+"respuesta_posible": "Las fronteras se regulan por ley migratoria, no por carnet político ni por paseos de dirigentes zurdos.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1074.0,
+"fin_s": 1091.0,
+"clip": "clip-radio10-20261211-0753-1"
+},
+{
+"inicio": "12:32",
+"fin": "13:13",
+"quien": "el conductor",
+"cita": "Bueno, diputado, un gusto y buen día y lamento muchísimo en nombre del pueblo argentino este mal momento que le ha hecho pasar este gobierno nefasto que tenemos en la Argentina. Buen día, diputado.",
+"tipo": "indignacion",
+"tema": "Repudio al gobierno por expulsión de diputado",
+"por_que_explota": "El conductor toma partido abiertamente insultando a la gestión actual en nombre de todo el pueblo argentino.",
+"respuesta_posible": "El pueblo votó orden y cumplimiento de las leyes migratorias, no financiamiento de cumbres ideológicas con plata ajena.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 752.0,
+"fin_s": 793.0,
+"clip": "clip-radio10-20261211-0753-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
