@@ -1,0 +1,74 @@
+{
+ "tema": "Broma o estereotipo cultural sobre un arquetipo de persona en un contexto de streaming",
+ "es_politico": false,
+ "gancho": {
+  "texto": "la que vivía adentro de la bond street pero que ahora es mamá de mujer",
+  "visual": "Mujer con anteojos negros y remera negra hablando frente a un micrófono frente a un estudio, con texto arriba",
+  "tipo": "humor",
+  "por_que_engancha": "Genera curiosidad instantánea al describir de forma muy específica y estereotipada a un personaje urbano reconocible"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra el texto superior y a la conductora hablando del color rosa."
+  },
+  {
+   "seg": 3,
+   "funcion": "remate",
+   "que_pasa": "La conductora toma un tubo de cartón y bromea con que 'se viene'."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 6,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Habla rápido, con tono irónico y expresivo"
+ },
+ "recursos": [
+  "texto superior tipo meme",
+  "logo de Futurock",
+  "micrófono de estudio",
+  "uso de objeto props (tubo de cartón)"
+ ],
+ "tono": "humorístico, irónico",
+ "remate": "Es lo que se viene",
+ "que_comentan": "No hay comentarios registrados en el video",
+ "formula": "meme visual con descripción urbana específica + remate performático",
+ "por_que_funciono": "Combina un texto humorístico relatable con una reacción gestual y un elemento inesperado en poco tiempo.",
+ "chicanas": [],
+ "transcripcion": "[0:00] la más estoy muy fanática del color rosa [0:04] y que se viene [0:05] es lo que se viene",
+ "afirmaciones": [],
+ "argumentos": [],
+ "miniatura": {
+  "texto": "la que vivía adentro de la bond street pero que ahora es mamá de mujer",
+  "palabras": 15,
+  "cara": "Mujer con anteojos negros hablando con expresión enfática",
+  "encuadre": "primer plano",
+  "colores": "blanco y negro predominante, letras negras sobre fondo blanco",
+  "recursos": [
+   "texto superior",
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Apela a la identificación con un estereotipo urbano reconocible y genera curiosidad por quién es la aludida."
+ },
+ "id": "TnXijImRE9E",
+ "canal": "Futurock",
+ "canal_id": "UCgn6r0aGRBnEQm02tE_jzbw",
+ "bando": "opositor",
+ "titulo": "LA QUE VIVÍA ADENTRO DE LA BOND STREET PERO QUE AHORA ES MAMÁ DE MUJER",
+ "fecha": "2026-11-28T00:00:20Z",
+ "vistas": 34311,
+ "likes": 244,
+ "comentarios": 0,
+ "dur": 7,
+ "formato": "corto",
+ "x": 5.04,
+ "x_debate": 0.0,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 0,
+ "url": "https://www.youtube.com/watch?v=TnXijImRE9E",
+ "analizado": "2026-12-11T17:48:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

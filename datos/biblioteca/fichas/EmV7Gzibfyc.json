@@ -1,0 +1,102 @@
+{
+ "tema": "Heroico rescate de un motociclista a punto de ser atropellado por un tren",
+ "es_politico": false,
+ "gancho": {
+  "texto": "CASI LO ATROPELLA EL TREN: HEROICO RESCATE EN LAS VÍAS A UN MOTOCICLISTA",
+  "visual": "Un motociclista tendido inconsciente sobre las vías del tren mientras la formación se acerca a gran velocidad y un rescatista lo saca en el último segundo.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera una tensión extrema inmediata al ver a una persona inmóvil en las vías con un tren a pocos metros de impactarla."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se muestra al motociclista tirado en las vías y la placa con el título dramático."
+  },
+  {
+   "seg": 2,
+   "funcion": "prueba",
+   "que_pasa": "Un hombre arriesga su vida para arrastrar al motociclista justo antes de que pase el tren."
+  },
+  {
+   "seg": 24,
+   "funcion": "cierre",
+   "que_pasa": "Pasa la formación ferroviaria rozando el lugar del accidente."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 25,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "silencioso, solo música y zócalo de noticias"
+ },
+ "recursos": [
+  "cámara de seguridad fija",
+  "zócalo de noticias televisivo",
+  "efecto de alto impacto visual"
+ ],
+ "tono": "impactante y dramático",
+ "remate": "CASI LO ATROPELLA EL TREN: HEROICO RESCATE EN LAS VÍAS A UN MOTOCICLISTA",
+ "que_comentan": "Debaten fuertemente sobre si la imprudencia del conductor al cruzar con la barrera baja justifica el accidente, si perdió el pie o si fue un milagro divino.",
+ "formula": "imágenes de alto impacto + situación límite inminente + resolución milagrosa",
+ "por_que_funciono": [
+  "Muestra una situación límite de vida o muerte real captada por cámaras de seguridad.",
+  "El nivel de riesgo y la velocidad del rescate generan una tensión insostenible.",
+  "Provoca fuerte debate moral sobre la imprudencia vial y la intervención milagrosa."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] [Música de tensión] [0:24] [Paso del tren]",
+ "publico": {
+  "que_dispara": "El peligro extremo de la situación y la imprudencia del motociclista al cruzar con la barrera baja.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores prudentes",
+    "que_los_enoja": "La imprudencia y falta de respeto a las normas viales al cruzar con la barrera baja.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Atribuyen el rescate a un milagro, a un ángel o a la intervención divina, defendiendo al rescatista.",
+  "pelea": "Discuten si el motociclista perdió el pie por el paso del tren, si se desmayó antes o si fue pura irresponsabilidad.",
+  "palabras_del_publico": [
+   "milagro",
+   "imprudencia",
+   "ángel",
+   "gracias a dios",
+   "le cortó el pie",
+   "barrera baja"
+  ],
+  "que_se_compartte": "El momento exacto del rescate heroico y el paso del tren.",
+  "humor": "Comentarios irónicos sobre la conducción imprudente y la necesidad de cambiar de moto."
+ },
+ "miniatura": {
+  "texto": "CASI LO ATROPELLA EL TREN",
+  "palabras": 4,
+  "cara": "ninguna",
+  "encuadre": "plano general de seguridad",
+  "colores": "rojo, blanco, gris de las vías",
+  "recursos": [
+   "logo de A24",
+   "zócalo de texto"
+  ],
+  "por_que_hace_tocar": "Muestra la tensión visual de una persona tirada en las vías de un tren a punto de ser atropellada."
+ },
+ "id": "EmV7Gzibfyc",
+ "canal": "A24",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "🌎😱CASI LO ATROPELLA EL TREN: HEROICO RESCATE EN LAS VÍAS A UN MOTOCICLISTA EN VIETNAM",
+ "fecha": "2026-12-04T17:30:53Z",
+ "vistas": 65106,
+ "likes": 631,
+ "comentarios": 69,
+ "dur": 25,
+ "formato": "corto",
+ "x": 9.35,
+ "x_debate": 0.77,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 39,
+ "url": "https://www.youtube.com/watch?v=EmV7Gzibfyc",
+ "analizado": "2026-12-11T17:50:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

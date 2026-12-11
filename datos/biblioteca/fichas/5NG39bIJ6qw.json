@@ -112,5 +112,35 @@
  "x_debate": 1.47,
  "url": "https://www.youtube.com/watch?v=5NG39bIJ6qw",
  "analizado": "2026-12-10T15:08:26-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "La crítica social y política del ciudadano cordobés hacia la gestión de Javier Milei, mencionando el cierre de empresas, el ajuste a jubilados, el oro y la criptoestafa.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "El sector opositor/kirchenrista/peronista en los comentarios",
+    "que_los_enoja": "La situación actual del país, el empobrecimiento de los jubilados, que el gobierno actual no vaya preso por supuestos robos y que la gente no tenga memoria de las políticas anteriores.",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Algunos usuarios respecto a la provincia de Córdoba",
+    "que_los_enoja": "Que los cordobeses hayan votado masivamente a Milei a pesar de la crisis.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "No se aprecian respuestas directas de trolls o defensores liberales/oficialistas en los comentarios más votados; el espacio está totalmente cooptado por seguidores opositores que validan y aplauden el discurso.",
+  "pelea": "Discuten sobre la falta de memoria del pueblo argentino y el voto de los cordobeses en las elecciones.",
+  "palabras_del_publico": [
+   "Pueblo sin memoria, repite la historia",
+   "Un poco de memoria",
+   "Lo aplaudo de PIE",
+   "Este gobierno de Miley y sus laderos",
+   "ESTOS SI QUE SE ROBARON TODO",
+   "El país está agonizando",
+   "Leannnn librosss carajo",
+   "Memoria activa"
+  ],
+  "que_se_comparte": "La frase popularizada en el video sobre la falta de memoria colectiva ('Pueblo sin memoria, repite la historia') y el acento y claridad del ciudadano cordobés.",
+  "humor": "No hay chistes recurrentes, el tono de los comentarios es de absoluto apoyo, indignación y solemnidad ante la crisis."
+ }
 }
