@@ -68,7 +68,7 @@ def fuente_vigente(v, nombres=None):
         return True                     # radio grabada por el sistema o clip propio
     if nombres is None:
         nombres = {norm(f.get("nombre", "")) for f in ((cfg().get("clips") or {}).get("fuentes") or [])}
-    return norm(v.get("canal", "")) in nombres
+    return norm(v.get("fuente") or v.get("canal", "")) in nombres or norm((v.get("canal") or "").split(",")[-1].strip()) in nombres
 
 
 def esperando_video(k, v, c=None):
@@ -265,6 +265,7 @@ Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si el título o la propia frase lo dejan clarísimo; si no, vacío>",
 "entrevistador": "<quien hace las preguntas, SOLO si queda clarísimo; si no, vacío>",
+"programa": "<nombre del programa SOLO si el título lo dice (ej. 'Odisea Argentina'); si no, vacío>",
 "tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>"}
 
 TRANSCRIPCIÓN:
@@ -311,6 +312,50 @@ def bajar_video(url, rango, cid, f, C):
     for x in glob.glob(os.path.join(AUTO, cid + ".crudo.*")):
         os.remove(x)
     return final if final and os.path.exists(final) else None
+
+
+TV_HORAS = (19, 23)        # 11/12 (dueño): de la TV solo los programas políticos de 19 a 23
+TV_CAPTURAS = 6
+
+
+def es_tv(f):
+    return (f or {}).get("tipo") == "tv"
+
+
+def en_horario_tv(meta):
+    """El corte se subió durante o después del programa de 19 a 23 (los canales suben los segmentos en el momento
+    o al rato): hora de subida entre las 19:00 y las 02:59 de Argentina."""
+    ts = meta.get("release_timestamp") or meta.get("timestamp")
+    if not ts:
+        return False
+    h = datetime.datetime.fromtimestamp(ts, ahora().tzinfo).hour
+    return TV_HORAS[0] <= h <= 23 or h <= 2
+
+
+def capturas(url, rango, cid, n=TV_CAPTURAS):
+    """Cita de TV (solo audio): n capturas FIJAS de la pantalla del canal en ese mismo tramo, para que la imagen vaya
+    cambiando mientras suena. Se baja un video chico solo para sacar los cuadros y se borra. [] si falla."""
+    crudo = os.path.join(AUTO, cid + ".cap.%(ext)s")
+    out = []
+    try:
+        _ytdlp(["-f", "bv*[height<=480][ext=mp4]/b[height<=480][ext=mp4]/bv*[height<=480]/b",
+                "--download-sections", rango, "-o", crudo, url], 300)
+        hecho = next(iter(glob.glob(os.path.join(AUTO, cid + ".cap.*"))), None)
+        if hecho:
+            dur = max(1.0, duracion(hecho))
+            for i in range(n):
+                jpg = os.path.join(AUTO, "%s-cap%d.jpg" % (cid, i + 1))
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % (dur * (i + 0.5) / n), "-i", hecho,
+                                "-frames:v", "1", "-q:v", "3", jpg], check=True, stdin=subprocess.DEVNULL, timeout=60)
+                if os.path.exists(jpg) and os.path.getsize(jpg) > 5000:
+                    out.append(os.path.relpath(jpg, RAIZ))
+    except Bloqueado:
+        raise
+    except Exception as e:
+        log("Clips: sin capturas para %s (%s)" % (cid, str(e)[:120]))
+    for x in glob.glob(os.path.join(AUTO, cid + ".cap.*")):
+        os.remove(x)
+    return out
 
 
 def C_video(c):
@@ -420,10 +465,11 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
         if nuevos >= tope or time.time() - t0 > presupuesto_seg:
             break
         try:
-            lista = json.loads(_ytdlp(["--flat-playlist", "--playlist-end", "4", "-J", f["url"]], 90))
+            cuantos = 10 if es_tv(f) else 4       # los canales de TV suben muchos cortes por noche
+            lista = json.loads(_ytdlp(["--flat-playlist", "--playlist-end", str(cuantos), "-J", f["url"]], 90))
         except Exception as e:
             log("Clips: no pude leer %s (%s)" % (f["nombre"], str(e)[:120])); continue
-        for e in (lista.get("entries") or [])[:4]:
+        for e in (lista.get("entries") or [])[:cuantos]:
             vid = e.get("id")
             if not vid or vid in vistos:
                 continue
@@ -438,6 +484,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                     continue
                 if meta.get("live_status") in ("is_live", "is_upcoming", "post_live"):
                     continue      # todavía al aire o procesándose: se revisa cuando el programa ya está completo
+                if es_tv(f) and not en_horario_tv(meta):
+                    continue      # de la TV solo los programas políticos de 19 a 23
                 if (meta.get("duration") or 0) > 7 * 3600:
                     continue
                 segs = _subtitulos(meta)
@@ -470,13 +518,16 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                     _ytdlp(["-f", "bestaudio", "--download-sections", rango, "-x", "--audio-format", "mp3", "-o", destino, url], 240)
                 if not os.path.exists(mp3):
                     continue
+                caps = capturas(url, rango, cid) if (es_tv(f) and not video) else []
                 try:
                     texto = transcribir(mp3, c) or elec.get("texto", "")
                 except Exception:
                     texto = elec.get("texto", "")
                 ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": (elec.get("quien") or "").strip(),
                             "entrevistador": (elec.get("entrevistador") or "").strip(),
-                            "canal": f["nombre"], "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
+                            "canal": (("%s, %s" % (elec["programa"].strip(), f["nombre"])) if (elec.get("programa") or "").strip() else f["nombre"]),
+                            "fuente": f["nombre"], "tipo_fuente": f.get("tipo", ""), "capturas": caps,
+                            "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
                             "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
                             "video": os.path.relpath(video, RAIZ) if video else "",
