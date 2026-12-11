@@ -430,6 +430,16 @@ def pendientes(c=None):
         if not (v.get("falta_video") or _rid_de_id(k)):
             continue
         out.append((k, v, p))
+
+    def urgente(x):
+        """Los que todavía están dentro de las horas que el directo deja volver atrás van primero: si esperan su turno,
+        salen de la ventana y se pierden (11/12: 44 clips en cola y se miraban 2 o 3 por pasada)."""
+        try:
+            desde = hora_aire(x[0], x[1])[0]
+        except Exception:
+            desde = None
+        return 0 if desde and time.time() - desde < DVR_HORAS * 3600 else 1
+    out.sort(key=urgente)          # sort estable: dentro de cada grupo se mantiene el orden por calidad
     return out
 
 
