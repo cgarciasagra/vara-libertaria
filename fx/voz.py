@@ -61,6 +61,28 @@ def _tiempos_reales(mp3, texto, d):
     return vv.tiempos_palabras(texto, [], d)
 
 
+def _pitar(mp3, pal, indices, d):
+    """Tapa con un pip (1 kHz) las palabras indicadas y las tacha en los subtítulos. Devuelve pal con las palabras tachadas.
+    Con márgenes de 60 ms: si la alineación vino estimada, igual tapa la palabra entera."""
+    from vl.insultos import _tachada
+    ventanas = [(max(0.0, pal[i][1] - 0.06), min(d, pal[i][2] + 0.06)) for i in indices if 0 <= i < len(pal)]
+    if not ventanas:
+        return pal
+    cond = "+".join("between(t,%.3f,%.3f)" % v for v in ventanas)
+    tmp = mp3 + ".pip.mp3"
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-filter_complex",
+                        "[0:a]aresample=48000,volume=enable='%s':volume=0[v];"
+                        "sine=f=1000:sample_rate=48000:d=%.3f,volume=0.9,volume=enable='not(%s)':volume=0[s];"
+                        "[v][s]amix=inputs=2:duration=first:normalize=0" % (cond, d + 0.5, cond),
+                        "-ac", "1", "-b:a", "192k", tmp], check=True, timeout=120)
+        os.replace(tmp, mp3)
+    except Exception as e:
+        log("No pude poner el pip:", str(e)[:150])
+        return pal
+    return [(_tachada(w) if i in indices else w, x, y) for i, (w, x, y) in enumerate(pal)]
+
+
 def grabar(g, rid, c, sin_voz=False):
     """Graba el guion. Devuelve (partes [(mp3, inicio)], palabras [{w,a,b,ajena}], tiempos [(inicio, dur)] por bloque, fin)."""
     from vl import voz as vv, producir as vp
@@ -107,6 +129,8 @@ def grabar(g, rid, c, sin_voz=False):
             d = max(1.0, len(b["voz"].split()) / OBJETIVO_PPS.get(p["idioma"], 3.0))
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", "%.2f" % d, mp3], check=True)
             pal = vv.tiempos_palabras(b["voz"], [], d)
+        if b.get("_pip"):              # 11/12 (dueño): insulto → pip encima de la palabra y tachada en los subtítulos
+            pal = _pitar(mp3, pal, b["_pip"], d)
         partes.append((mp3, t))
         palabras += [{"w": w, "a": round(t + x, 3), "b": round(t + y, 3)} for w, x, y in pal]
         tiempos.append((t, d))

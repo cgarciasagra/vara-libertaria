@@ -869,11 +869,13 @@ def verificar(g, mats, c, p, dur):
                     pr.append(("the quote \"%s\" is not verbatim in the material" if en else
                                "la cita \"%s\" no está textual en el material") % q[:80])
     # insultos y cebo
-    proh = [w.lower() for w in (c.get("ia") or {}).get("palabras_prohibidas", [])] + (PROHIBIDAS_EN if en else [])
+    # 11/12: odio contra grupos y amenazas rechazan; los insultos a una persona llevan pip y van tachados (vl/insultos.py)
+    from vl import insultos
     todo = " ".join(textos(g) + [g.get("caption", "")])
-    for w in proh:
+    pr += insultos.problemas(todo, c, en)
+    for w in (PROHIBIDAS_EN if en else []):
         if re.search(r"(?<![a-záéíóúñ])%s(?![a-záéíóúñ])" % re.escape(norm(w)), norm(todo)):
-            pr.append(("forbidden word: '%s'" if en else "palabra prohibida: '%s'") % w)
+            pr.append("forbidden word: '%s'" % w)
     if re.search(CEBO["en" if en else "es"], norm(todo)):
         pr.append("it asks for comments/likes/shares/follows: forbidden (engagement bait)" if en else
                   "pide comentar/compartir/seguir/me gusta: prohibido (las redes lo castigan)")
@@ -1055,6 +1057,13 @@ def escribir(c, est, forzar_formato=None):
                 noti = None
                 if isinstance(g.get("noticia"), int) and 0 <= g["noticia"] < len(mats["noticias"]):
                     noti = mats["noticias"][g["noticia"]]
+                try:   # 11/12 (dueño): un insulto no descarta el video: pip en la voz y palabra tachada en pantalla
+                    from vl import insultos
+                    n_pip = insultos.censurar(g, c, voz="pip")
+                    if n_pip:
+                        log("🔇 %d insulto(s) con pip y tachados en pantalla" % n_pip)
+                except Exception as e:
+                    log("No pude preparar el pip:", str(e)[:120])
                 log("✅ Guion verificado (%s, idea %d, intento %d)" % (modelo, n_idea + 1, intento + 1))
                 return g, {"motor": modelo, "intentos": intento + 1, "idea": idea, "jefe": jefe, "material": mats, "noticia": noti,
                            "formato_sugerido": formato}
