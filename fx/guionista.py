@@ -625,10 +625,12 @@ def corpus(mats, g):
     return partes
 
 
-_FLOJOS_ES = (r"\bte (muestra|cuenta|explica)\b", r"\b(expone|explica|destap[oó]|revela|mand[oó] al frente)\b",
+_FLOJOS_ES = (r"\bte (muestra|mostr[oó]|cuenta|cont[oó]|explica|explic[oó])\b",
+              r"\b(expone|expuso|explica|explic[oó]|destap[oó]|revela|revel[oó]|mand[oó] al frente)\b",
+              r"\b(cont[oó]|mostr[oó]) c[oó]mo\b",
               r"^\s*mir[aá]\b", r"\bte dejo (los|el|la)\b", r"\b(los )?(datos|n[uú]meros) reales\b",
               r"\bla realidad (los|lo|la) aplast[oó]\b", r"\b(la|lo|los) destruyeron\b", r"^\s*te mintieron\b")
-_FLOJOS_EN = (r"\b(shows|tells) you\b", r"\b(exposes|explains|reveals)\b", r"^\s*look at\b", r"\bhere (are|is) the\b",
+_FLOJOS_EN = (r"\b(shows|showed|tells|told) you\b", r"\b(exposes|exposed|explains|explained|reveals|revealed)\b", r"^\s*look at\b", r"\bhere (are|is) the\b",
               r"\bthe real (numbers|data)\b", r"\bgot destroyed\b", r"^\s*they lied to you\b")
 
 

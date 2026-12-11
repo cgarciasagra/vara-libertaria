@@ -289,6 +289,7 @@ class Elector:
     #      bloque cambie de imagen sin cambiar de tema. Se verifica la primera: si no ilustra lo que se dice, no va ninguna;
     #   3. si no hay dibujos (sin claves o sin cupo del día): fotos libres de los bancos, con la descripción completa y,
     #      si no aparece nada, con lo esencial ("school blackboard" en vez de "...with failing grades in red ink").
+    IA_POR_ESCENA = 2
     ENCUADRES = ("", "wide establishing shot, seen from a distance", "close-up detail shot, shallow depth of field",
                  "low angle view, dramatic perspective")
 
@@ -300,8 +301,8 @@ class Elector:
         v = self.video_hd(escena=desc) or self.vieja(escena=desc)
         if v:
             out.append(v)
-        if len(out) < n:
-            out += self._dibujos(desc, n - len(out))
+        if len(out) < n:      # como mucho 2 imágenes IA por escena: cuidan el cupo diario de Cloudflare (muestra #343: 429)
+            out += self._dibujos(desc, min(self.IA_POR_ESCENA, n - len(out)))
         if len(out) < n:
             out += self._fotos_escena(desc, n - len(out))
         return out[:n]
@@ -320,6 +321,23 @@ class Elector:
             desc = escena or self.describir(texto)
             if desc:
                 media += self.escena(desc, n=n - len(media))
+        return self._recuadrar(media, n)
+
+    RECUADROS = ([.28, .36], [.72, .44], [.5, .62], [.5, .3])
+
+    def _recuadrar(self, media, n):
+        """Si faltan imágenes, las fotos que hay vuelven con OTRO recorte (otra parte de la foto, con transición) en vez
+        de quedar quietas. Muestra #343: sin cupo de imágenes IA, un embotellamiento quedó 19 s fijo."""
+        fotos = [m for m in media if m.get("tipo") == "foto"]
+        i = 0
+        while fotos and len(media) < n:
+            m = dict(fotos[i % len(fotos)])
+            k = m.get("_k")
+            es_persona = bool(k and self.im and self.im.persona_de(k, self.cat))
+            if not es_persona:     # una cara no se corre de cuadro: vuelve igual, con otro movimiento de cámara
+                m["foco"] = list(self.RECUADROS[i % len(self.RECUADROS)])
+            media.append(m)
+            i += 1
         return media
 
     def describir(self, texto):
@@ -550,6 +568,10 @@ def _portada(g, beats, el=None, c=None, noticia=None):
     if not segunda and (imagen or {}).get("_persona"):
         # escena abajo solo si arriba hay una cara: dos escenas parecidas (el recinto arriba y abajo) no es profesional
         segunda = next((m for m in todos if not m.get("_persona") and m.get("tipo") != "video"), None)
+    if segunda and not (imagen or {}).get("_persona") and not segunda.get("_persona"):
+        # dos escenas sin ninguna cara no es portada de dos imágenes (muestra #343: luces de patrullero arriba y colectivos
+        # abajo): va una sola imagen grande
+        segunda = None
     out = {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "imagen": dict(imagen) if imagen else None,
            "etiqueta": etiqueta.strip(" ·")}
     if segunda and imagen:
@@ -582,7 +604,7 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         dur = max(0.5, x["t1"] - max(0, x["t0"]))
         # una imagen cada 3 s como mucho, en TODOS los bloques (muestra #341: el dato "32" quedó 7 s con la misma
         # plataforma y el titular 4,5 s con la misma toma, porque dato/titular/comparación recibían siempre una sola)
-        n = max(1, min(4, math.ceil(dur / 3.0)))
+        n = max(1, min(7, math.ceil(dur / 3.0)))
         if x["tipo"] == "clip":
             cl = cat.get(b.get("clip"), {})
             quien = nombres.corregir(_clip_quien(cl), p["idioma"])
