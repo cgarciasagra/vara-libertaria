@@ -8,25 +8,45 @@ y a medida que hay datos elige más seguido lo que rinde, sin dejar de probar lo
 LO QUE IMPORTA (aprende fuerte): tema de la noticia · tono · tipo de gancho · cierre · duración · horario · voz
 VARIEDAD (aprende suave):        tema visual
 
-PUNTAJE DE CADA REEL (comparado con los últimos 60 reels de la página, percentil 0 a 1):
-  comentarios por alcance (el debate es lo que te da visibilidad) ......... 25 %
-  compartidos por alcance (la señal que más pesa en Instagram) ............ 20 %
-  tiempo visto respecto de la duración (retención) ........................ 15 %
+PUNTAJE DE CADA REEL (comparado con los últimos 60 reels de la página, percentil 0 a 1) · versión 2 (11/12):
+  alcance (a cuánta gente llegó: es el resultado que se busca) ............. 25 %
+  compartidos por alcance (la señal que más pesa en Instagram) ............ 18 %
   los que NO lo pasaron de largo al principio (1 - tasa de salteo) ........ 15 %
-  alcance ................................................................. 10 %
-  me gusta por alcance .................................................... 10 %
-  guardados por alcance ...................................................  5 %
+  % del video que se vio (retención real, no segundos sueltos) ............ 15 %
+  comentarios por alcance (sin contar las respuestas de la página) ........ 15 %
+  segundos vistos por persona ..............................................  5 %
+  me gusta y guardados por alcance .........................................  7 %
+  Facebook cuenta recién cuando un reel pasa las 300 vistas ahí (con 10 o 30 vistas es ruido y tapaba a Instagram).
+  Por qué se cambió: con la versión 1, el reel de 4.313 vistas (12 veces el promedio) puntuaba 0,47 y uno de 356 vistas
+  0,52, porque "segundos vistos" premiaba a los reels largos y Facebook con 14 vistas pesaba 1,5 veces.
 A las 24 h se acredita el 40 % con datos provisorios y a las 72 h el 60 % restante.
 Además, los mejores y peores ganchos (y los motivos de tus descartes) se le pasan a la IA en cada guion.
 """
-import random, math
+import random, math, re
 
 FOCO = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "imagenes", "angulo")
 # compartidos y retención arriba: Instagram casi no recomienda política a quien no te sigue (crece por compartidos) y
 # Facebook no paga vistas de menos de 5 segundos (por eso pesa que no lo pasen de largo)
 # "segundos" = segundos vistos por persona: Facebook paga por vistas y tiempo de reproducción, así el aprendizaje
 # no castiga a un reel más largo si la gente lo mira (igual que en Roasted by Liberty)
-PESOS = {"shares": 0.22, "no_salteo": 0.18, "comments": 0.18, "segundos": 0.15, "visto": 0.10, "reach": 0.09, "likes": 0.05, "saved": 0.03}
+PESOS = {"reach": 0.25, "shares": 0.18, "no_salteo": 0.15, "visto": 0.15, "comments": 0.15, "segundos": 0.05, "likes": 0.04, "saved": 0.03}
+VERSION = 2          # al cambiar la forma de puntuar se recalcula todo el historial (ver recalcular)
+
+
+def hora_normal(hora, c=None):
+    """Los reels "ya", de ola o de la red de seguridad salen a cualquier minuto (17:58, 22:42...). Para aprender, cada uno
+    cuenta para el horario de config.json más cercano: si no, cada minuto es un brazo con 1 uso y no se aprende nada."""
+    try:
+        if c is None:
+            from .comun import cfg
+            c = cfg()
+        hs = list(c.get("horarios") or [])
+        if not hs or not re.match(r"^\d{1,2}:\d{2}$", str(hora or "")):
+            return hora
+        m = lambda x: int(x.split(":")[0]) * 60 + int(x.split(":")[1])
+        return min(hs, key=lambda h: min(abs(m(h) - m(hora)), 1440 - abs(m(h) - m(hora))))
+    except Exception:
+        return hora
 
 
 def _brazo(estado, grupo, clave):
@@ -50,6 +70,8 @@ def elegir(estado, grupo, opciones, exploracion_minima=None):
 
 
 def marcar_uso(estado, grupo, clave):
+    if grupo == "hora":
+        clave = hora_normal(clave)
     _brazo(estado, grupo, clave)["usos"] += 1
 
 
@@ -116,7 +138,15 @@ PESOS_FB = {"fb_vistas": 0.35, "fb_segundos": 0.20, "fb_visto": 0.10, "fb_compar
 
 
 def _fb_valido(m):
-    return isinstance(m, dict) and bool(m.get("views") or m.get("reach"))
+    """Facebook entra al puntaje solo con vistas suficientes (config.json → aprender_plataformas.facebook_minimo)."""
+    if not isinstance(m, dict):
+        return False
+    try:
+        from .comun import cfg
+        minimo = int((cfg().get("aprender_plataformas") or {}).get("facebook_minimo", 300))
+    except Exception:
+        minimo = 300
+    return int(m.get("views") or 0) >= minimo
 
 
 def puntaje_fb(estado, reel, etapa):
@@ -177,6 +207,8 @@ def acreditar(estado, reel, etapa):
         reel.setdefault("pendiente_acreditar", []).append(etapa)
         return p
     for grupo, clave in reel.get("brazos", []):
+        if grupo == "hora":
+            clave = hora_normal(clave)
         w = w_total * (1.0 if grupo in FOCO else 0.5)
         b = _brazo(estado, grupo, clave)
         b["ok"] += round(w * p, 4)
@@ -191,3 +223,50 @@ def reacreditar_pendientes(estado):
             if sum(1 for x in estado["reels"].values() if x.get("metricas_" + etapa)) >= 4:
                 r["pendiente_acreditar"].remove(etapa)
                 acreditar(estado, r, etapa)
+
+
+# grupos cuyo historial se rehace al cambiar la forma de puntuar. "estructura" no: arranca con la experiencia de los
+# referentes (fx.biblioteca.sembrar) y esa ventaja no sale de este puntaje.
+_REHACER = ("tema", "tono", "gancho_tipo", "cierre", "duracion", "hora", "voz", "imagenes", "angulo", "tema_visual",
+            "formato", "motor", "placa_tipo", "placa_fondo")
+
+
+def recalcular(estado, forzar=False):
+    """Rehace el aprendizaje con la forma de puntuar actual (VERSION). Borra también las ventajas regaladas de arranque
+    (ej. +3 a los reels de 61-80 s): con datos reales ya no hacen falta y pesaban más que todos los datos juntos.
+    Los usos se conservan; los aciertos y errores se recalculan reel por reel."""
+    if not forzar and estado.get("aprendizaje_version") == VERSION:
+        return False
+    for grupo in _REHACER:
+        viejo = estado.get("brazos", {}).get(grupo) or {}
+        nuevo = {}
+        for clave, b in viejo.items():
+            k = hora_normal(clave) if grupo == "hora" else clave
+            nb = nuevo.setdefault(k, {"ok": 0.0, "mal": 0.0, "usos": 0})
+            nb["usos"] += b.get("usos", 0)
+            if b.get("sembrado"):
+                nb["sembrado"] = True         # que no se vuelva a regalar la ventaja de arranque
+        if viejo:
+            estado.setdefault("brazos", {})[grupo] = nuevo
+    try:
+        from .comun import cfg
+        c = cfg()
+    except Exception:
+        c = None
+    if c and estado.get("brazos", {}).get("duracion") is not None:
+        # la duración se vuelve a contar con los casilleros actuales (sin huecos), a partir de lo que duró cada reel
+        dur = {k: {"ok": 0.0, "mal": 0.0, "usos": 0, "sembrado": True} for k in c["video"]["duraciones"]}
+        for r in estado.get("reels", {}).values():
+            if r.get("duracion") and r.get("brazos"):
+                k = bucket_duracion(r["duracion"], c)
+                r["brazos"] = [[g, (k if g == "duracion" else v)] for g, v in r["brazos"]]
+                if any(g == "duracion" for g, _ in r["brazos"]):
+                    dur[k]["usos"] += 1
+        estado["brazos"]["duracion"] = dur
+    for r in sorted(estado.get("reels", {}).values(), key=lambda x: x.get("publicado", "")):
+        for etapa in ("24h", "72h"):
+            if etapa in (r.get("acreditado") or []):
+                r["acreditado"].remove(etapa)
+                acreditar(estado, r, etapa)
+    estado["aprendizaje_version"] = VERSION
+    return True
