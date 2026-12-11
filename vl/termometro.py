@@ -19,7 +19,10 @@ ARCHIVO = DATOS + "/termometro.json"
 YT_RSS = "https://www.youtube.com/feeds/videos.xml?channel_id=%s"
 TRENDS = "https://trends.google.com/trending/rss?geo=AR"
 VACIAS = noticias.VACIAS | set("milei video completo programa vivo stream streaming hoy ahora todo nada esto todos cuando porque donde quien "
-                               "tiene hace dijo dice mira mira esta este vos sos solo bien mal parte nuevo nueva manana pasa responde sobre contra despues antes".split())
+                               "tiene hace dijo dice mira mira esta este vos sos solo bien mal parte nuevo nueva manana pasa responde sobre contra despues antes"
+                               # 11/12: palabras comunes que se colaban como "calientes" y le daban calor 1,00 a TODAS las noticias
+                               " estado estan estas estos gran grande serias serio seria serie vez mas menos muy anos dia dias semana"
+                               " gente pais hacer tener puede pueden quiere quieren".split())
 
 
 def _id_canal(ref, cache):
