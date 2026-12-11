@@ -365,7 +365,7 @@ class Elector:
                     log("🎨 Dibujo descartado por la verificación (%s): pruebo con fotos" % desc[:60])
                     break
             ruta = os.path.join(RAIZ, cat[k]["archivo"])
-            out.append(self._tomar({"src": ruta, "tipo": "foto", "credito": "Ilustración", "_k": k, "dibujo": True}))
+            out.append(self._tomar({"src": ruta, "tipo": "foto", "credito": dibujos.CREDITO, "_k": k, "dibujo": True}))
         return out
 
     def _fotos_escena(self, desc, n):
@@ -475,8 +475,11 @@ def _video_clip(cl, b):
 RIVAL = """Noticia argentina: «{tema}». En el video aparece: {ya}.
 Para la portada (dos caras: una arriba y otra abajo) necesito la CARA DEL OTRO LADO: la figura pública argentina más
 conocida que hoy encarna a quienes critican, resisten o sufren esto (ej.: los gremios docentes → Roberto Baradel; la CGT →
-su secretario general actual). Tiene que ser una persona real, muy conocida y relacionada directamente con ESTE tema.
-Si no hay una clara, "NADIE". Respondé SOLO este JSON: {{"nombre": "Nombre Apellido" o "NADIE", "motivo": "..."}}"""
+su secretario general actual). Tiene que ser una persona real, muy conocida y relacionada directamente con ESTE tema. Si el otro lado se ve mejor como
+GRUPO (el bloque de diputados peronistas en el recinto, un gremio marchando), devolvé además "grupo": una búsqueda corta en
+inglés para Wikimedia Commons (ej. "Unión por la Patria deputies Argentina Congress").
+Si no hay nada claro, "NADIE". Respondé SOLO este JSON:
+{{"nombre": "Nombre Apellido" o "NADIE", "grupo": "búsqueda en inglés" o "", "motivo": "..."}}"""
 
 
 def _cara_rival(el, g, noticia, c, protagonista):
@@ -487,13 +490,20 @@ def _cara_rival(el, g, noticia, c, protagonista):
         j, _ = ia.llamar(c, [{"text": RIVAL.format(tema=tema[:400], ya=nombres.legible(protagonista) or "nadie")}],
                          tipo="rapido", temperatura=0.2)
         nombre = str((j or {}).get("nombre") or "").strip()
-        if not nombre or nombre.upper() == "NADIE" or len(nombre.split()) < 2 or \
-                (protagonista and norm(nombre.split()[-1]) in norm(protagonista)):
-            return None
-        m = el.foto(slug(nombre, 40)) or el.foto_web(nombre)
+        grupo = str((j or {}).get("grupo") or "").strip()
+        m = None
+        if nombre and nombre.upper() != "NADIE" and len(nombre.split()) >= 2 and \
+                not (protagonista and norm(nombre.split()[-1]) in norm(protagonista)):
+            m = el.foto(slug(nombre, 40)) or el.foto_web(nombre)
+            if m:
+                m["_persona"] = slug(nombre, 40)
+                log("Portada: abajo va %s (el otro lado de la noticia)" % nombre)
+        if not m and grupo:
+            m = el.banco(grupo)          # foto REAL de Commons, con el control de la IA (que ilustre el tema)
+            if m:
+                log("Portada: abajo va el grupo «%s»" % grupo)
         if m:
-            m["_persona"] = slug(nombre, 40)
-            log("Portada: abajo va %s (el otro lado de la noticia)" % nombre)
+            m["_rival"] = True
         return m
     except Exception as e:
         log("Portada: sin cara del otro lado (%s)" % str(e)[:100])
@@ -528,13 +538,16 @@ def _portada(g, beats, el=None, c=None, noticia=None):
     segunda = next((m for m in con_persona if m.get("_persona") and m["_persona"] != quien), None)
     if not segunda and el is not None and c is not None:
         segunda = _cara_rival(el, g, noticia, c, quien)
-    if not segunda:
+        if segunda and segunda.get("src") == src0:
+            segunda = None
+    if not segunda and (imagen or {}).get("_persona"):
+        # escena abajo solo si arriba hay una cara: dos escenas parecidas (el recinto arriba y abajo) no es profesional
         segunda = next((m for m in todos if not m.get("_persona") and m.get("tipo") != "video"), None)
     out = {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "imagen": dict(imagen) if imagen else None,
            "etiqueta": etiqueta.strip(" ·")}
     if segunda and imagen:
         out["imagen2"] = dict(segunda)
-        out["circulo"] = bool(segunda.get("_persona"))      # el círculo rojo marca la cara de abajo
+
     return out
 
 
