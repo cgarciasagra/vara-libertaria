@@ -233,9 +233,17 @@ RETENCION_ES = """CÓMO SE GANA LA RETENCIÓN (esto es lo que separa 300 vistas 
 - SEGUNDO 0: el primer cuadro ya plantea un CONFLICTO o una PROMESA concreta, con nombre propio o cifra. Nada de saludos, ni
   "hoy te cuento", ni contexto. El gancho hablado tiene como mucho 12 palabras; el texto en pantalla, como mucho 7.
 - CARA EN EL SEGUNDO 0: el gancho SIEMPRE se ve sobre la cara de un protagonista (imagen.persona), nunca solo letras ni
-  una escena genérica. Si el reel responde un audio, el protagonista es QUIEN HABLA en ese audio, y el gancho lo NOMBRA por su
-  apellido ("Duggan dice que...", "Lo que Kicillof no te cuenta..."). Si no hay audio, es el político central de la noticia.
+  una escena genérica. Si el audio es de un RIVAL, el protagonista es QUIEN HABLA y el gancho lo NOMBRA por su apellido
+  ("Duggan dice que...", "Lo que Kicillof no te cuenta..."). Si el audio es de un periodista AFÍN, él NO es la noticia: el
+  protagonista es el DENUNCIADO (el político o el grupo del que se habla) y el gancho arranca por el escándalo; el periodista
+  aparece después, como prueba. Si no hay audio, es el político central de la noticia.
+- EL GANCHO NUNCA ARRANCA CON: "X te muestra / te cuenta / explica / expone / destapó / mandó al frente", "mirá", "te dejo
+  los números", "los datos reales", "la realidad los aplastó", "lo destruyeron", "te mintieron" sin decir quién y en qué.
+  Esas frases no prometen nada concreto y el pulgar sigue de largo.
+- PRUEBA DEL GANCHO: alguien que no sabe nada del tema, ¿entiende en 3 segundos QUIÉN hizo QUÉ y por qué le tendría que
+  importar? Si falta el quién, el qué o el "y a vos te toca", reescribilo.
 - FÓRMULAS DE GANCHO QUE FUNCIONAN (elegí una, nunca la misma dos veces seguidas):
+  · Bolsillo: "27 asesores para un solo senador. Y los pagás vos."
   · Cita + desmentida: "Duggan dijo 'tres años de desgracia'. Los números dicen otra cosa."
   · Pregunta con nombre: "¿Por qué Kicillof no quiere que veas esto?"
   · Cifra imposible: "1.920 puntos de riesgo país: eso dejaron."
@@ -264,9 +272,16 @@ RETENCION_EN = """HOW RETENTION IS WON (this is what separates 300 views from 30
 - SECOND 0: the first frame already states a CONFLICT or a concrete PROMISE, with a name or a number. No greetings, no "today
   I'm going to", no context. Spoken hook max 12 words; on-screen text max 7.
 - A FACE AT SECOND 0: the hook ALWAYS plays over a protagonist's face (imagen.persona), never plain text or a generic scene.
-  If the reel answers an audio clip, the protagonist is WHO SPEAKS in it, and the hook NAMES them by last name
-  ("Favreau says...", "What Newsom won't tell you..."). With no clip, it's the central politician of the story.
+  If the clip is from a RIVAL, the protagonist is WHO SPEAKS and the hook NAMES them by last name ("Favreau says...",
+  "What Newsom won't tell you..."). If the clip is from a FRIENDLY host, the host is NOT the story: the protagonist is the
+  ACCUSED (the politician or group being exposed) and the hook opens with the scandal; the host comes later, as proof.
+  With no clip, it's the central politician of the story.
+- THE HOOK NEVER OPENS WITH: "X shows you / explains / exposes / reveals", "look at this", "here are the real numbers",
+  "they got destroyed", "they lied to you" without saying who and about what. Those promise nothing concrete.
+- HOOK TEST: would someone who knows nothing about it understand in 3 seconds WHO did WHAT and why they should care?
+  If the who, the what or the "and it costs you" is missing, rewrite it.
 - HOOK FORMULAS THAT WORK (pick one, never the same twice in a row):
+  · Your wallet: "27 staffers for one senator. And you're paying."
   · Quote + rebuttal: "Favreau called it 'a booming economy.' The numbers disagree."
   · Question with a name: "Why doesn't Newsom want you to see this?"
   · Impossible number: "9.1% inflation. That was their record."
@@ -347,7 +362,7 @@ def _jefe(c, p, ideas, mem):
               "stop_scroll (would the first frame stop a thumb?), clarity_3s (understood in 3 s without context), novelty (vs WHAT WE "
               "ALREADY SAID), rival_comments (will the other side feel compelled to reply?), shares (will our side send it?), "
               "backed (100%% supported by the listed facts). Total = stop_scroll*3 + clarity_3s*2 + novelty*2 + rival_comments*2 + shares + backed*2. "
-              "An idea with backed < 7 is discarded. Then pick the best and improve its hook (sharper, shorter, more specific).\n\n%s\n\nIDEAS:\n%s\n\n"
+              "An idea with backed < 7 is discarded. Then pick the best and improve its hook (sharper, shorter, more specific): it opens with WHO did WHAT (the accused, never a friendly host 'showing' it) and why it matters to the viewer, with no filler like 'here are the real numbers'.\n\n%s\n\nIDEAS:\n%s\n\n"
               'Return ONLY JSON: {"puntajes": [{"i": 0, "total": 0, "motivo": "..."}], "elegida": <index>, '
               '"gancho_voz_mejorado": "...", "gancho_pantalla_mejorado": "...", "notas_para_el_guionista": "..."}') % (mem or "", lista)
     else:
@@ -356,7 +371,7 @@ def _jefe(c, p, ideas, mem):
               "YA DIJIMOS), comentarios_rival (¿el que piensa distinto va a sentir que tiene que contestar?), compartidos (¿los nuestros "
               "lo van a mandar?), respaldo (100%% apoyado en los datos listados). Total = frena_el_dedo*3 + claridad_3s*2 + novedad*2 + "
               "comentarios_rival*2 + compartidos + respaldo*2. Una idea con respaldo menor a 7 se descarta. Elegí la mejor y mejorale el "
-              "gancho (más filoso, más corto, más concreto).\n\n%s\n\nIDEAS:\n%s\n\n"
+              "gancho (más filoso, más corto, más concreto): que arranque con QUIÉN hizo QUÉ (el denunciado, nunca un periodista afín 'que te muestra') y por qué le importa al que mira, sin muletillas como 'te dejo los números reales'.\n\n%s\n\nIDEAS:\n%s\n\n"
               'Devolvé SOLO JSON: {"puntajes": [{"i": 0, "total": 0, "motivo": "..."}], "elegida": <índice>, '
               '"gancho_voz_mejorado": "...", "gancho_pantalla_mejorado": "...", "notas_para_el_guionista": "..."}') % (mem or "", lista)
     r, modelo = ia.json_(c, pr, tipo="rapido", temperatura=0.3)
@@ -610,6 +625,25 @@ def corpus(mats, g):
     return partes
 
 
+_FLOJOS_ES = (r"\bte (muestra|cuenta|explica)\b", r"\b(expone|explica|destap[oó]|revela|mand[oó] al frente)\b",
+              r"^\s*mir[aá]\b", r"\bte dejo (los|el|la)\b", r"\b(los )?(datos|n[uú]meros) reales\b",
+              r"\bla realidad (los|lo|la) aplast[oó]\b", r"\b(la|lo|los) destruyeron\b", r"^\s*te mintieron\b")
+_FLOJOS_EN = (r"\b(shows|tells) you\b", r"\b(exposes|explains|reveals)\b", r"^\s*look at\b", r"\bhere (are|is) the\b",
+              r"\bthe real (numbers|data)\b", r"\bgot destroyed\b", r"^\s*they lied to you\b")
+
+
+def _gancho_flojo(texto, en=False):
+    """La muletilla que hace flojo al gancho (la primera que aparece), o "" si no tiene ninguna.
+    10/12: "Jonatan Viale te muestra cómo un solo senador mete 27 asesores" arrancaba por el periodista afín y no
+    por el escándalo; "te dejo los números reales" o "la realidad los aplastó" no prometen nada concreto."""
+    t = (texto or "").strip().lower()
+    for pat in (_FLOJOS_EN if en else _FLOJOS_ES):
+        m = re.search(pat, t)
+        if m:
+            return m.group(0).strip()
+    return ""
+
+
 def verificar(g, mats, c, p, dur):
     from vl import clips
     from vl.comun import idioma_mal
@@ -631,12 +665,17 @@ def verificar(g, mats, c, p, dur):
     # el gancho va sobre una cara, y esa persona tiene que estar nombrada en el gancho
     g0 = beats[0]
     p0 = ((g0.get("imagen") or {}).get("persona") or "").strip()
-    hablantes = []
+    hablantes = []      # solo los rivales: si habla un afín, la cara del gancho es el denunciado, no el periodista
     for b in beats:
         if b.get("visual") == "clip":
-            q = (clips.catalogo().get(str(b.get("clip") or "").replace("clip:", "")) or {}).get("quien") or ""
-            if q and len(q.split()) >= 2:
+            cl = clips.catalogo().get(str(b.get("clip") or "").replace("clip:", "")) or {}
+            q = cl.get("quien") or ""
+            if q and len(q.split()) >= 2 and cl.get("bando") != "afin":
                 hablantes.append(nombres.corregir(q, p["idioma"]))
+    flojo = _gancho_flojo(" ".join(str(g0.get(k) or "") for k in ("voz", "pantalla")), en)
+    if flojo:
+        pr.append(("weak hook (\"%s\"): open with WHO did WHAT and why it matters to the viewer, not with that phrase" if en else
+                   "gancho flojo (\"%s\"): arrancá con QUIÉN hizo QUÉ y por qué le importa al que mira, no con esa frase") % flojo)
     from .visual import _nombrada
     if not p0:
         pr.append(("the hook has no face: set imagen.persona to the protagonist%s and name them in the hook" if en else
@@ -898,6 +937,9 @@ def escribir(c, est, forzar_formato=None):
             problemas, previo = ["return a JSON object" if p["idioma"] == "en" else "devolvé un objeto JSON"], g
             continue
         problemas = verificar(g, mats, c, p, dur)
+        if intento == 3 and problemas and all(x.startswith(("gancho flojo", "weak hook")) for x in problemas):
+            log("⚠️ El gancho sigue flojo después de 4 intentos; va igual: %s" % problemas[0])
+            problemas = []      # un gancho mejorable no tumba un reel que pasó todos los demás controles
         if not problemas:
             problemas = revision_legal(c, p, g, mats)
         if not problemas:
