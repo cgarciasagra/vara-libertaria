@@ -6963,6 +6963,258 @@
    "prueba": false,
    "portada": true,
    "issue": 74
+  },
+  "20261210-230735-javier-milei-impulsa-denuncias": {
+   "id": "20261210-230735-javier-milei-impulsa-denuncias",
+   "estado": "muestra",
+   "creado": "2026-12-10T23:11:58-03:00",
+   "programado": "2026-12-10T23:12:01-03:00",
+   "hora": "23:07",
+   "noticia": {
+    "id": "fe3b6ae351",
+    "titulo": "Milei confirmó nuevas denuncias penales contra 32 directivos de petroleras por operar ilegalmente en Malvinas",
+    "fuente": "Ámbito",
+    "fuentes": [
+     "Ámbito",
+     "La Derecha Diario",
+     "qpasó",
+     "NoticiasNQN",
+     "El Litoral",
+     "Economis"
+    ],
+    "link": "https://www.ambito.com/politica/el-gobierno-confirmo-nuevas-denuncias-directivos-cinco-petroleras-operar-malvinas-n6354618",
+    "tema": "politica"
+   },
+   "guion": {
+    "formato": "contradiccion",
+    "estructura": "",
+    "fuente_id": "N3",
+    "noticia": 3,
+    "tesis": "Javier Milei impulsa denuncias penales concretas contra 32 directivos de petroleras que operaban ilegalmente en Malvinas, contrastando con el relato vacío kirchnerista.",
+    "argumentos": [
+     "El Gobierno de Javier Milei avanzó con demandas judiciales contra directivos de cinco petroleras.",
+     "La soberanía se defiende con acciones legales y hechos reales y no con discursos de atril."
+    ],
+    "datos_usados": [
+     "denuncias penales contra 32 directivos de petroleras",
+     "5 compañías petroleras"
+    ],
+    "personas": [
+     "javier-milei"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Milei fue a fondo y denunció penalmente a las petroleras.",
+      "pantalla": "Milei contra petroleras en Malvinas",
+      "acentos": [
+       "denunció penalmente"
+      ],
+      "etiqueta": "ÚLTIMO MOMENTO",
+      "actuacion": "canchero, sobrador, arranca con fuerza nombrando al presidente",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "titular",
+      "voz": "La Oficina del Presidente mandó a la Justicia a treinta y dos directivos de cinco petroleras.",
+      "titular": {
+       "medio": "Ámbito",
+       "texto": "Milei confirmó nuevas denuncias penales contra 32 directivos de petroleras por operar ilegalmente en Malvinas",
+       "marcar": [
+        "32 directivos de petroleras"
+       ]
+      },
+      "actuacion": "marcando los datos con precisión",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Durante años te vendieron soberanía con discursitos desde el atril y banderas de cotillón.",
+      "pantalla": "Años de puro relato",
+      "acentos": [
+       "puro relato"
+      ],
+      "actuacion": "irónico, enfatizando el chamuyo anterior",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine flag waving in wind street demonstration"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Mientras la militancia aplaudía el show, las petroleras extranjeras operaban en nuestras islas de lo más tranquilas.",
+      "dato": {
+       "valor": "32",
+       "label": "directivos denunciados penalmente",
+       "fuente": "Oficina del Presidente"
+      },
+      "actuacion": "indignado pero sobrio, marcando el contraste",
+      "imagen": {
+       "persona": "",
+       "escena": "offshore oil rig in ocean"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Ahora hay causas penales reales contra los ejecutivos que violaron la ley en territorio argentino.",
+      "pantalla": "Acción judicial real",
+      "acentos": [
+       "Acción judicial"
+      ],
+      "actuacion": "firme, acelerando el tono",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "La diplomacia en serio no es llorar en un micrófono, es hacer cumplir la ley con los papeles en la mano.",
+      "pantalla": "Hechos no palabras",
+      "acentos": [
+       "Hechos"
+      ],
+      "actuacion": "bajando el tono con autoridad",
+      "imagen": {
+       "persona": "",
+       "escena": "lawyer working with legal documents court"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Se les terminó el verso de la soberanía de cartón.",
+      "pantalla": "Soberanía de verdad",
+      "sello": "DATO MATA RELATO",
+      "actuacion": "remate seco y tajante",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Con Milei se defienden las Malvinas con hechos, no con chamuyo.",
+      "pantalla": "¿Discurso o denuncias penales?",
+      "actuacion": "provocador, guiño a la audiencia",
+      "imagen": {
+       "persona": "",
+       "escena": "malvinas islands map layout national flag"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "MILEI CONTRA PETROLERAS",
+     "acento": "MALVINAS"
+    },
+    "caption": "Milei denunció a 32 directivos de 5 petroleras que operaban ilegalmente en las Islas Malvinas. Pasaron del relato a la justicia real.",
+    "hashtags": [
+     "#Malvinas",
+     "#JavierMilei",
+     "#VaraLibertaria",
+     "#Argentina"
+    ],
+    "titulo_youtube": "Milei denunció penalmente a 32 petroleras por Malvinas",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "contradiccion",
+    "tono": "contradiccion",
+    "motor": "v2",
+    "idea": {
+     "formato": "contradiccion",
+     "estructura": "",
+     "fuente": "N3",
+     "clip": "",
+     "gancho_voz": "Nuevas denuncias penales a petroleras por operar ilegalmente en Malvinas.",
+     "gancho_pantalla": "Denuncia a petroleras por Malvinas",
+     "conflicto": "La Oficina del Presidente anunció acciones judiciales contra directivos de cinco compañías por operar de forma ilegal en las islas.",
+     "giro": "Mientras algunos declamaban soberanía desde un atril, la diplomacia se hace con hechos y denuncias reales.",
+     "remate": "Soberanía de verdad, no de relato.",
+     "por_que_comentan_los_rivales": "Van a intentar minimizar la medida o buscarle el pelo al huevo para no reconocer el avance.",
+     "por_que_comparten_los_propios": "Muestra una política internacional firme y concreta sin discursos vacíos.",
+     "datos": [
+      "denuncias penales contra 32 directivos de petroleras"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 13,
+       "motivo": "Demasiado parecido al tema de Jonatan Viale y los 27 asesores / bonos en el Senado ya publicado. Respaldo alto pero toca repetir terreno."
+      },
+      {
+       "i": 1,
+       "total": 21,
+       "motivo": "Excelente gancho y respaldo perfecto con datos frescos sobre la corrupción policial. Muy viralizable."
+      },
+      {
+       "i": 2,
+       "total": 20,
+       "motivo": "Datos duros de CABA sobre la baja de la canasta básica. Golpea directo al relato opositor."
+      },
+      {
+       "i": 3,
+       "total": 11,
+       "motivo": "Muy abstracto y autoreferencial sobre los medios. Bajo respaldo y poca novedad."
+      },
+      {
+       "i": 4,
+       "total": 22,
+       "motivo": "Tema geopolítico de alto impacto con denuncia penal concreta a petroleras. Ángulo totalmente nuevo."
+      },
+      {
+       "i": 5,
+       "total": 8,
+       "motivo": "Bajo respaldo formal de datos nuevos, se apoya en chicana pura. Descartado por respaldo menor a 7 en el criterio estricto."
+      }
+     ],
+     "elegida": 4,
+     "gancho_voz_mejorado": "Denuncia penal a fondo contra las petroleras que roban en Malvinas.",
+     "gancho_pantalla_mejorado": "Demanda penal por Malvinas",
+     "notas_para_el_guionista": "Cero discursos vacíos. Arrancar directo con la acción judicial a los 32 directivos y contrastar con la inacción de los gobiernos anteriores. Sostener el ritmo cortante."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash-lite",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 35.33,
+   "potencial": 0.785,
+   "caption": "Milei denunció a 32 directivos de 5 petroleras que operaban ilegalmente en las Islas Malvinas. Pasaron del relato a la justicia real.\n\n📰 Fuente: Ámbito, La Derecha Diario, qpasó\n\n#Malvinas #JavierMilei #Milei #Argentina #VaraLibertaria",
+   "titulo_youtube": "Milei denunció penalmente a 32 petroleras por Malvinas",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "contradiccion"
+    ],
+    [
+     "hora",
+     "23:07"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 77
   }
  },
  "brazos": {
@@ -6987,7 +7239,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 8
+    "usos": 9
    }
   },
   "tono": {
@@ -7270,6 +7522,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "23:07": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -7281,7 +7538,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 15
+    "usos": 16
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -7407,7 +7664,7 @@
    "contradiccion": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "dato_bomba": {
     "ok": 0.0,
@@ -7459,7 +7716,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 12
+    "usos": 13
    }
   }
  },
@@ -10595,6 +10852,70 @@
    ],
    "fondo": "foto",
    "issue": 75
+  },
+  "placa-20261210-230646-milei-lanzo-la-campana-b": {
+   "id": "placa-20261210-230646-milei-lanzo-la-campana-b",
+   "estado": "muestra",
+   "creado": "2026-12-10T23:06:59-03:00",
+   "programado": "2026-12-10T23:06:40-03:00",
+   "hora": "23:06",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei lanzó la campaña bonaerense de LLA",
+    "titulo": "",
+    "pregunta": "¿Mérito del gobierno o casualidad?",
+    "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a80ead5e9a",
+    "titulo": "Milei lanzó la campaña bonaerense de LLA",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "El Destape",
+     "La Prensa Digital",
+     "La Noticia Web",
+     "Diario Popular",
+     "Diario El Norte - San Nicolás",
+     "A24.com",
+     "Diario Panorama",
+     "Semanario Argentino Miami",
+     "Flipr.news"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/milei-hizo-un-retorno-a-las-bases-y-lanzo-su-campana-por-la-reeleccion-confrontando-con-el-kirchnerismo/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 76
   }
  },
  "fotos_pedidas": {
