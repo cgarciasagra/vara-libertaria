@@ -31,6 +31,7 @@ REGLAS:
 4. Solo datos que estén en la noticia que te paso. Si no tenés el dato, preguntá en vez de afirmar.
 5. Respondé a lo que ESA persona dijo, con sus palabras. Podés usar su nombre a veces.
    Nunca repitas arranques ni frases de las respuestas anteriores de la página (te paso las últimas): variá siempre.
+   En un mismo pedido, cada respuesta con OTRO arranque, OTRA estructura y OTRA pregunta (nada de "¡Gracias, X!" en serie).
 6. A los que apoyan: agradecé corto y con onda. A los neutros: invitalos a opinar. A los que piensan distinto: respeto y una
    pregunta sobre su opinión (no un sermón ni una lista de datos).
 7. Si alguien pregunta si las respuestas son automáticas, decí con naturalidad que la página se ayuda con una IA para responder.
@@ -91,8 +92,8 @@ def _verificar(resp, noticia, c, ultimas=(), clase="normal"):
         return "vacía"
     if clase != "breve" and any(_parecida(resp, u) for u in ultimas):
         return "se parece a una respuesta anterior"
-    if clase == "breve" and any(norm(resp) == norm(u) for u in ultimas[-20:]):
-        return "repetida"
+    if clase == "breve" and any(norm(resp) == norm(u) or norm(resp).split()[:3] == norm(u).split()[:3] for u in ultimas[-20:]):
+        return "repetida"   # 11/12: también el mismo arranque (con hasta 40 respuestas por publicación, no puede sonar en serie)
     from .comun import idioma_mal
     if idioma_mal(resp):
         return "otro idioma"
@@ -167,7 +168,7 @@ def _ia(r, lote, c, ultimas=()):
     beats = " / ".join(b["voz"] for b in r["guion"]["beats"])[:900]
     lineas = ["NOTICIA DEL REEL: " + r["noticia"]["titulo"], "LO QUE DIJO EL REEL: " + beats, ""]
     if ultimas:
-        lineas += ["ÚLTIMAS RESPUESTAS DE LA PÁGINA (no repitas ni su arranque ni sus frases):"] + ["- " + u for u in ultimas[-15:]] + [""]
+        lineas += ["ÚLTIMAS RESPUESTAS DE LA PÁGINA (no repitas ni su arranque ni sus frases):"] + ["- " + u for u in ultimas[-30:]] + [""]
     lineas.append("COMENTARIOS:")
     for i, x in enumerate(lote):
         marca = {"breve": "[BREVE] ", "fuerte": "[FUERTE] ", "insulto": "[INSULTO] "}.get(x.get("clase"), "")
@@ -357,7 +358,7 @@ def main():
         if reint[k] >= 3:
             _cerrar(cm)
     ensayo, informe = R["ensayo"], []
-    resumen = {"publicaciones": len(reels), "nuevos": 0, "respondidos": 0, "errores_lectura": 0}
+    resumen = {"publicaciones": len(reels), "nuevos": 0, "respondidos": 0, "errores_lectura": 0, "sin_cupo": 0}
     for r in sorted(reels, key=lambda x: x["publicado"], reverse=True):
         if cont["n"] >= R["max_por_dia"]:
             break
@@ -371,6 +372,7 @@ def main():
         resumen["nuevos"] += len(cands)
         hechos = r.setdefault("respuestas", 0)
         lugar = max(0, min(R["max_por_reel"] - hechos, R["max_por_dia"] - cont["n"]))
+        resumen["sin_cupo"] += max(0, len(cands) - lugar)   # 11/12: antes se contaban como "nuevos" y parecía que no respondía
         cands = sorted(cands, key=lambda x: -(x.get("likes") or 0))[:lugar]
         if not cands:
             continue
@@ -420,8 +422,9 @@ def main():
             if j not in resueltos:
                 _fallo(cm)
     # siempre deja constancia de qué hizo (antes, si no había nada nuevo, no escribía nada y parecía que no andaba)
-    log("Comentarios: %d publicaciones revisadas (últimas %.0f h) · %d comentarios nuevos · %d respondidos ahora · %d hoy%s"
+    log("Comentarios: %d publicaciones revisadas (últimas %.0f h) · %d comentarios nuevos · %d respondidos ahora · %d hoy%s%s"
         % (resumen["publicaciones"], R["horas"], resumen["nuevos"], resumen["respondidos"], cont["n"],
+           " · %d sin responder porque esa publicación ya llegó al tope (max_por_reel) o al del día" % resumen["sin_cupo"] if resumen["sin_cupo"] else "",
            " · %d redes no se pudieron leer" % resumen["errores_lectura"] if resumen["errores_lectura"] else ""))
     faltan = est.pop("_faltan_ig", [])
     if faltan:
