@@ -17,6 +17,42 @@ _VACIAS_AC = {"que", "con", "para", "por", "los", "las", "del", "una", "uno", "p
               "the", "and", "for", "with", "that", "this", "from"}
 
 
+def _cada_3s(beats, maximo=3.0):
+    """11/12 (regla del dueño): NINGUNA imagen más de 3 s en pantalla. Se pedía una imagen cada 3 s, pero si el buscador
+    conseguía menos (o el bloque heredaba la anterior) una foto podía quedar 6 u 8 s. Control final, sin gastar IA:
+      1) se suman imágenes de los bloques vecinos que sean del MISMO tipo (la misma persona, o escenas si el bloque no
+         muestra a nadie: nunca la cara de alguien en un bloque que no lo nombra);
+      2) si igual faltan, se repite una del bloque con otro encuadre (el motor la muestra con otro movimiento y transición).
+    Las citas (clip) no se tocan: tienen su propio video o sus caras rotando cada 2,4 s."""
+    for i, x in enumerate(beats):
+        ms = x.get("media") or []
+        if x.get("tipo") == "clip" or not ms or all(m.get("tipo") == "video" and not m.get("sin_bucle") for m in ms):
+            continue
+        dur = max(0.5, x["t1"] - max(0, x["t0"]))
+        falta = min(7, math.ceil(dur / maximo)) - len(ms)
+        if falta <= 0:
+            continue
+        persona = ms[0].get("_persona") or ""
+        ya = {m.get("_k") or m.get("src") for m in ms}
+        vecinos = sorted((j for j in range(len(beats)) if j != i and beats[j].get("tipo") != "clip"), key=lambda j: abs(j - i))
+        for j in vecinos:
+            for m in beats[j].get("media") or []:
+                k = m.get("_k") or m.get("src")
+                if falta <= 0 or k in ya or m.get("sin_bucle") or (m.get("_persona") or "") != persona:
+                    continue
+                n = dict(m); n.pop("_heredada", None)
+                ms.append(n); ya.add(k); falta -= 1
+        base = [m for m in ms if not m.get("sin_bucle")] or ms
+        v = 0
+        while falta > 0 and base:
+            n = dict(base[v % len(base)])
+            fc = list(n.get("foco") or [0.5, 0.4])
+            n["foco"] = [min(0.8, max(0.2, fc[0] + (0.14 if v % 2 == 0 else -0.14))), min(0.7, max(0.25, fc[1] + 0.06))]
+            n["inicio"] = (n.get("inicio") or 0) + 1.3
+            ms.append(n); falta -= 1; v += 1
+        x["media"] = ms
+
+
 def acentos_en_pantalla(pantalla, acentos, siempre=False):
     """11/12: las palabras a resaltar tienen que estar EN el texto de pantalla, tal cual (el motor compara palabra por palabra).
     Antes la IA marcaba 'careta' o 'baño de sangre' y no se resaltaba nada. Una frase se parte en palabras; las que no están
@@ -731,6 +767,7 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         sig = next((b["media"][0] for b in beats[1:] if b.get("media")), None)
         if sig:
             beats[0]["media"] = [dict(sig)]
+    _cada_3s(beats)
     spec_portada = _portada(g, beats, el, c, noticia)
     usados = [m.get("_k") for b in beats for m in b.get("media", []) if m.get("_k")]
     words = [{"w": w["w"], "a": w["a"], "b": w["b"], "ajena": bool(w.get("ajena"))} for w in palabras]
