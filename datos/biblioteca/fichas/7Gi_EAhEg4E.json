@@ -1,0 +1,168 @@
+{
+ "tema": "Crítica burlona al VIP de políticos y famosos en un evento con el Papa",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Un poco lo conocimos todo y vimos todo lo que había dentro del VIP gracias a Angie Landaburu",
+  "visual": "Hombre con gafas y auriculares hablando frente a un micrófono en estudio de radio",
+  "tipo": "conflicto",
+  "por_que_engancha": "Promete exponer privilegios ocultos de famosos y políticos con un tono de revelación escandalosa."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el tema del VIP y agradece a Angie Landaburu por las fotos."
+  },
+  {
+   "seg": 11,
+   "funcion": "prueba",
+   "que_pasa": "Muestran capturas e imágenes del evento con el Papa y el VIP."
+  },
+  {
+   "seg": 19,
+   "funcion": "escalada",
+   "que_pasa": "Analizan la publicación de la esposa de Jorge Macri y el canje en la foto."
+  },
+  {
+   "seg": 46,
+   "funcion": "giro",
+   "que_pasa": "Muestran el video del baño químico y las comodidades del sector VIP."
+  },
+  {
+   "seg": 145,
+   "funcion": "remate",
+   "que_pasa": "Burlas sobre la comida en el VIP y cierre humorístico con Valeria Mazza."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 162,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Veloz, irónica, informal y entre risas"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "capturas de Instagram",
+  "videos de backstage",
+  "risas de fondo"
+ ],
+ "tono": "Sarcástico, burlón e indignado con humor",
+ "remate": "Pareces Quintín que dice no, voy a tomar un mate.",
+ "que_comentan": "El público se divide entre la indignación por el clasismo de los políticos y famosos, y la burla sobre los budines, la comida y el lujo vulgar.",
+ "formula": "revelación de privilegios de famosos + exposición visual de lujos + remate con burla ácida",
+ "por_que_funciono": "Combina la indignación política con el chisme de farándula y el humor constante de los conductores, generando alta identificación y comentarios.",
+ "chicanas": [
+  {
+   "texto": "Metió chivo en la historia... ¡Qué ordinaria!",
+   "autor": "Conductor",
+   "blanco": "Esposa de Jorge Macri",
+   "minuto": "0:28",
+   "contexto": "Sube foto con el Papa y etiqueta una marca de ropa",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone la contradicción entre la solemnidad religiosa y el negocio publicitario."
+  },
+  {
+   "texto": "El pelotudo de Teo Huguet que pone en el grupo: 'qué ganas de un budincito'",
+   "autor": "Conductor",
+   "blanco": "Teo Huguet",
+   "minuto": "2:26",
+   "contexto": "Discuten si había comida para todos en el VIP",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa un insulto afectuoso para ridiculizar un comentario interno del equipo."
+  },
+  {
+   "texto": "Valeria Mazza no comió igual quedate tranquila",
+   "autor": "Conductor",
+   "blanco": "Valeria Mazza",
+   "minuto": "1:34",
+   "contexto": "Bromean sobre si los famosos pasaron hambre en el VIP",
+   "tipo": "ironia",
+   "por_que_funciona": "Juega con el estereotipo de las modelos y la exageración de la comida."
+  }
+ ],
+ "transcripcion": "[0:00] Un poco lo conocimos todo y vimos todo lo que había dentro del VIP gracias a Angie Landaburu. [0:06] ¡Angie! Buenísimo el VIP boludo, divina. [0:11] Bueno, muchas fotos sacó ella acá. El acceso era la Bresh. [0:16] Ella dijo gorda, mirá lo que puse. [0:19] Esto es la publicación de la esposa de Jorge Macri. ¿Metió canje en la historia? [0:24] Subió la foto con el chivo y metió el chivo. ¡Qué ordinaria! [0:33] La polémica tiene que ver con la contradicción con el mensaje del Papa... [0:46] Esto es un video que filmaron, no sé quién lo filmó, pero lo filmó desde el baño del VIP. [0:51] Está limpio, la verdad que es impresionante. [1:05] Hay que ser ordenado. Un baño químico, pero un baño está limpio. [1:13] ¿A los obispos les daban morfi también? Pollo o pasta. [1:16] Desconozco. Esperemos que sí, no lo quisieron filmar. [1:46] Y la decisión era tener carpas... [2:08] Qué lamentable la explicación... [2:34] Voy a gestionar los budines. Mati, soñá un poquito.",
+ "afirmaciones": [
+  {
+   "texto": "El acceso al VIP fue gestionado por Angie Landaburu",
+   "quien": "Conductor",
+   "minuto": "0:03",
+   "dato": "Fotos del VIP",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de invitados al evento"
+  },
+  {
+   "texto": "La esposa de Jorge Macri metió canje de marca en la foto con el Papa",
+   "quien": "Conductor",
+   "minuto": "0:25",
+   "dato": "Etiqueta a @gabriellagecollection",
+   "se_puede_contrastar": true,
+   "con_que": "Publicación original de Instagram"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Los políticos y famosos disfrutan de lujos y privilegios excluyentes en eventos solemnes mientras la gente común sufre las condiciones adversas.",
+   "quien": "Conductores del programa",
+   "datos_citados": [
+    "Publicaciones de Instagram de los famosos",
+    "Videos del interior del VIP y baños químicos",
+    "Distribución de carpas y comida"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El contraste entre la misa papal y los lujos del VIP para famosos y políticos",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores y oyentes",
+    "que_los_enoja": "El desprecio hacia los trabajadores y voluntarios, el uso político de la religión y el lujo vulgar",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan de la hipocresía y critican tanto a oficialistas como a la casta política en general",
+  "pelea": "Entre la indignación por el clasismo y la risa por lo bizarro de la situación",
+  "palabras_del_publico": [
+   "tilingos",
+   "grasa",
+   "casta",
+   "ordinarios",
+   "con la suya",
+   "carpa",
+   "budines"
+  ],
+  "que_se_compartte": "Los momentos donde exponen las marcas etiquetadas y los lujos del baño VIP",
+  "humor": "Chistes sobre los budines de más, Valeria Mazza pasando hambre y la comparación con eventos grasas"
+ },
+ "miniatura": {
+  "texto": "VALERIA MAZZA NO COMIÓ IGUAL QUEDATE TRANQUILA",
+  "palabras": 7,
+  "cara": "Hombre con auriculares sonriendo con picardía",
+  "encuadre": "Primer plano",
+  "colores": "Negro, blanco y azul de fondo",
+  "recursos": [
+   "logo del medio",
+   "subtítulos grandes en pantalla"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad por la mención a una famosa en un contexto insólito y humorístico"
+ },
+ "id": "7Gi_EAhEg4E",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "El VIP del Papa",
+ "fecha": "2026-11-10T21:00:33Z",
+ "vistas": 144081,
+ "likes": 4157,
+ "comentarios": 162,
+ "dur": 164,
+ "formato": "corto",
+ "x": 17.5,
+ "x_debate": 1.0,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=7Gi_EAhEg4E",
+ "analizado": "2026-12-11T20:39:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

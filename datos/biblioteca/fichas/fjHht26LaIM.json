@@ -1,0 +1,115 @@
+{
+ "tema": "Suspensión preventiva de pensiones por invalidez laboral y análisis del crecimiento del padrón entre 2001 y 2026",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Esto se suspende a partir de hoy por los próximos 30 días hábiles",
+  "visual": "Una mujer con auriculares y micrófono en la parte superior hablando a cámara y señalando con el dedo índice; abajo un gráfico con la placa azul 'SUSPENSIÓN PREVENTIVA 21.812 Pensiones por invalidez laboral'",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Inicia con una medida drástica y un número masivo de afectados ('21.812') que genera impacto y curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncia la suspensión preventiva de 21.812 pensiones por invalidez laboral por 30 días."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Explica que el gobierno no pudo revisar con información fidedigna las necesidades de estas pensiones."
+  },
+  {
+   "seg": 35,
+   "funcion": "prueba",
+   "que_pasa": "Muestra datos y anécdotas de auditorías donde se repetían números de orden y radiografías."
+  },
+  {
+   "seg": 60,
+   "funcion": "escalada",
+   "que_pasa": "Presenta una tabla con el crecimiento del padrón de pensiones desde 2001 hasta 2026 comparando gestiones presidenciales."
+  },
+  {
+   "seg": 100,
+   "funcion": "remate",
+   "que_pasa": "Concluye que el padrón creció 15,1 veces, califica el aumento como 'una locura' y justifica el recorte."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 114,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, firme, con énfasis en las cifras y tono crítico"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "placa con datos numéricos",
+  "gráfico de barras por períodos presidenciales",
+  "zoom en la cara",
+  "apunte con dedo índice"
+ ],
+ "tono": "Denunciante, analítico e indignado con el gasto estatal",
+ "remate": "y a medida que se vayan haciendo las auditorías, cada vez más a medida que no aparezcan los titulares de, en este caso, una pensión por invalidez... pero puede pasar.",
+ "que_comentan": "La gente celebra masivamente la medida, pide control riguroso, exige que los médicos que firmaron certificados falsos vayan presos o devuelvan el dinero, y apunta contra la corrupción en el norte del país y los beneficiarios truchos.",
+ "formula": "dato de suspensión masiva + placa con cifras oficiales por gobiernos + justificación con irregularidades + remate de recorte necesario",
+ "por_que_funciono": [
+  "Aborda un tema de alto impacto económico y sensibilidad social sobre el uso de recursos públicos.",
+  "Utiliza placas con datos y gráficos claros que respaldan la acusación de irregularidades.",
+  "Conecta directamente con el sentimiento de hartazgo del ciudadano común frente a los abusos estatales."
+ ],
+ "chicanas": [],
+ "transcripcion": "Esto [0:00] se suspende a partir de hoy por los próximos 30 días hábiles hasta que los titulares de estas pensiones por invalidez se presenten y pongan sobre la mesa toda la documentación porque hasta ahora el gobierno no pudo revisar con información fidedigna que estas personas necesiten la pensión por invalidez. ¿Por qué? [0:17] En la conferencia de prensa después si ustedes quieren más información la pueden ver, Ravettino explica que según la información de la secretaría de discapacidad y incluso en este caso ministerio de salud que depende de capital humano, mostraron toda la documentación que respaldaba estas pensiones por invalidez y en muchos casos el número de orden de las radiografías para mostrar invalidez física por ejemplo era la misma, o sea se repetía el número de orden, el número de serie digamos, se repetían las radiografías, había un montón de información que no respaldaba la pensión, por ende se suspende, es decir no se van a pagar por 30 días hasta que aparezcan los titulares de estas pensiones y puedan demostrar que necesitan esta pensión por invalidez a cambio de que no pueden trabajar. [1:00] El crecimiento del padrón creció 15 veces entre junio entre junio del 2001 y junio del 2026. Fíjense en 2001 la cantidad de pensiones era de 76 mil, Eduardo Duhalde 80 mil, con Cristina suben de 200 a casi 700, 660 mil y con Alberto suben 200 mil más, una locura. Esta tabla es lo que muestra cómo crecieron de 75 mil a 1.200.000 y ahora se está volviendo a bajar, estamos en 930.000, ese es el número actual y hay que recortar de ahí por ahora estos 21.000 y a medida que se vayan haciendo las auditorías cada vez más a medida que no aparezcan los titulares de, en este caso, una pensión por invalidez, en otros casos van a ser un titular de una beca, en otros casos será quien recibe un plan AUH, eso está más más fiscalizado, pero puede pasar.",
+ "publico": {
+  "que_dispara": "El anuncio de la suspensión de pensiones truchas y el gráfico de cómo crecieron exponencialmente durante los gobiernos kirchneristas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores y votantes del oficialismo",
+    "que_los_enoja": "La cantidad de pensiones otorgadas sin ningún tipo de invalidez real, la complicidad de los médicos que firmaron certificados truchos y el uso político de los planes.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Alguna mención aislada intentando desacreditar con ironías sobre radiografías inexistentes, pero la abrumadora mayoría de los comentarios destacados apoya la medida.",
+  "pelea": "Discusión sobre si los beneficiarios y los médicos que firmaron deben ir presos, devolver el dinero o si las auditorías deberían extenderse a provincias del norte como Formosa y Chaco.",
+  "palabras_del_publico": [
+   "votos comprados",
+   "pensiones truchas",
+   "cárcel a los médicos",
+   "devuelvan la plata",
+   "excelente",
+   "control estricto"
+  ],
+  "que_se_compartes": "El dato de los más de 21 mil suspendidos y la comparativa del crecimiento del padrón.",
+  "humor": "Chistes sobre que en Chaco y Formosa hay más inválidos que en Chernóbil o bromas sobre canonizar a Milei."
+ },
+ "miniatura": {
+  "texto": "ensiones no contributivas por invalidez laboral CRECIMIENTO DEL PADRÓN 15,1 veces Entre 2001 y junio de 2026",
+  "palabras": 18,
+  "cara": "Mujer seria señalando con el dedo índice a cámara",
+  "encuadre": "pantalla dividida (arriba la conductora con auriculares, abajo tabla estadística de pensiones)",
+  "colores": "azul dominante, blanco y amarillo en las letras",
+  "recursos": [
+   "logo del medio Neura arriba a la derecha",
+   "tabla estadística detallada",
+   "dedo señalando"
+  ],
+  "por_que_hace_tocar": "Combina una cifra de crecimiento escandalosa ('15,1 veces') con la promesa de revelar un escándalo de corrupción previsional y ajuste."
+ },
+ "id": "fjHht26LaIM",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "Auditoría a las pensiones por invalidez 🔍",
+ "fecha": "2026-10-28T18:51:52Z",
+ "vistas": 17667,
+ "likes": 975,
+ "comentarios": 88,
+ "dur": 114,
+ "formato": "corto",
+ "x": 9.09,
+ "x_debate": 3.24,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=fjHht26LaIM",
+ "analizado": "2026-12-11T20:39:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
