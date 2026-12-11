@@ -573,8 +573,10 @@ def desarmar_tanda(c=None, n=None):
             if v["intentos"] < 3:
                 pendientes.append(v)
             log("Biblioteca: no pude desarmar %s (%s)" % (v["id"], str(e)[:140]))
-            if "sin cupo" in str(e) and all(x in str(e) for x in ("sin cupo",)):
-                break
+            if "sin cupo" in str(e) or "503" in str(e):
+                # 11/12: el tope del proyecto es POR MINUTO: se espera y se libera la clave (antes quedaba "agotada" toda la corrida)
+                time.sleep(65)
+                ia._agotadas.clear()
     cola["videos"] = [v for v in pendientes if not os.path.exists(os.path.join(FICHAS, v["id"] + ".json"))]
     guardar_json(COLA, cola)
     log("Biblioteca: %d videos desarmados en esta corrida · quedan %d en la cola" % (hechas, len(cola["videos"])))

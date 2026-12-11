@@ -14,7 +14,7 @@ Regla 1 del dueño: las personas, siempre con foto real (Commons o cuadro de su 
 Uso:  python -m fx.stock bajar      (solo las personas que todavía no tienen tanda para revisar ni revisada)
       python -m fx.stock aplicar    (lee stock/aprobadas.json)
 """
-import os, re, sys, json, base64
+import os, re, sys, json, time, base64
 from io import BytesIO
 from vl.comun import RAIZ, norm, log, cfg
 
@@ -138,8 +138,10 @@ def bajar():
     log("Stock: %d fotos nuevas en stock/revisar/ (el dueño borra las que no sirven)" % total)
 
 
-def _gesto(ruta, c):
-    """Una palabra con el gesto de la cara (para que el sistema elija bien: 'sonriendo' para los nuestros, 'enojado' para el rival)."""
+def _gesto(ruta, c, reintento=True):
+    """Una palabra con el gesto de la cara (para que el sistema elija bien: 'sonriendo' para los nuestros, 'enojado' para el rival).
+    11/12: el proyecto del estudio tiene tope de pedidos POR MINUTO. Antes, al primer "sin cupo" la clave quedaba marcada como
+    agotada para toda la corrida y 42 fotos quedaron sin gesto. Ahora se espera un minuto y se reintenta una vez."""
     try:
         from fx import ia
         from PIL import Image
@@ -153,11 +155,46 @@ def _gesto(ruta, c):
         g = norm(txt or "").strip().split()[0] if (txt or "").strip() else ""
         return g if g in GESTOS else "hablando"
     except Exception as e:
+        if reintento:
+            from fx import ia
+            time.sleep(60)
+            ia._agotadas.clear()          # el tope es por minuto: pasado el minuto la clave vuelve a andar
+            return _gesto(ruta, c, reintento=False)
         log("Stock: sin gesto para %s (%s)" % (os.path.basename(ruta), str(e)[:60]))
         return "foto"
 
 
+def regestos(tope=60):
+    """11/12: la primera carga dejó 42 fotos con 'foto' en vez del gesto (la IA no contestó: demasiados pedidos seguidos).
+    Se vuelven a clasificar de a una, con pausa, y se renombran (el crédito se mueve con el nombre)."""
+    c = cfg()
+    cred = _leer(CRED_FOTOS, {})
+    hechas = 0
+    for f in sorted(os.listdir(FOTOS)) if os.path.isdir(FOTOS) else []:
+        m = re.match(r"^(.+)-foto-c(\d\d)\.jpg$", f)
+        if not m or hechas >= tope:
+            continue
+        g = _gesto(os.path.join(FOTOS, f), c)
+        time.sleep(3)
+        if g == "foto":
+            continue
+        clave, i = m.group(1), 1
+        while any(os.path.exists(os.path.join(FOTOS, "%s-%s-c%02d%s" % (clave, g, i, e))) for e in (".jpg", ".png", ".jpeg")):
+            i += 1
+        nuevo = "%s-%s-c%02d" % (clave, g, i)
+        os.replace(os.path.join(FOTOS, f), os.path.join(FOTOS, nuevo + ".jpg"))
+        viejo = f[:-4]
+        if viejo in cred:
+            cred[nuevo] = cred.pop(viejo)
+        hechas += 1
+    _guardar(CRED_FOTOS, cred)
+    if hechas:
+        log("Stock: %d fotos sin gesto ya tienen su gesto en el nombre" % hechas)
+    return hechas
+
+
 def aplicar():
+    regestos()
     ok = set(_leer(LISTA_OK, []))
     if not ok:
         log("Stock: no hay stock/aprobadas.json todavía"); return
@@ -173,6 +210,7 @@ def aplicar():
             info = cred.pop(f, None) or {}
             if f in ok:
                 g = _gesto(src, c)
+                time.sleep(4)                      # sin ráfagas: el estudio tiene tope de pedidos por minuto
                 i = 1
                 while True:
                     nombre = "%s-%s-c%02d" % (clave, g, i)
