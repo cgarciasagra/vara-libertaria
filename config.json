@@ -186,22 +186,7 @@
       "gemini-2.5-flash"
     ],
     "temperatura": 0.95,
-    "palabras_prohibidas": [
-      "choriplanero",
-      "planero",
-      "negro",
-      "villero",
-      "parásito",
-      "parasito",
-      "rata",
-      "basura",
-      "lacra",
-      "mugre",
-      "zurdo de mierda",
-      "matar",
-      "fusilar",
-      "colgar"
-    ],
+    "palabras_prohibidas": ["choriplanero", "planero", "negro", "villero", "matar", "matarlos", "maten", "fusilar", "colgar"], "insultos_pip": ["rata", "basura", "lacra", "mugre", "zurdo de mierda", "mierda"], "palabras_permitidas": ["parásito", "parasito", "parasitario", "parasitaria"], "_insultos": "11/12: palabras_prohibidas = odio contra grupos y amenazas (rechazan el guion; se mira el contexto: caja negra o trabajo en negro pasan). insultos_pip = insultos a una persona: el video NO se descarta, suena un pip y en pantalla sale tachado (r**a). palabras_permitidas = se usan libres (parásitos, como dice el Presidente).",
     "_explicacion": "Si no cargás GEMINI_API_KEY, el sistema usa plantillas fijas (funciona igual, pero los guiones son menos creativos).",
     "hechos_historicos": [
       "La inflación de 2023, el último año del gobierno de Alberto Fernández con Sergio Massa como ministro de Economía, fue de 211,4% anual según el INDEC.",
