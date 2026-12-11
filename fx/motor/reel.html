@@ -92,6 +92,9 @@ canvas#cv{position:absolute;inset:0;width:1080px;height:1920px}
 #portadaCapa .ptxt{width:100%;font-family:Anton;text-transform:uppercase;line-height:.92;text-align:center;color:#fff;letter-spacing:1px;
   -webkit-text-stroke:7px #000;paint-order:stroke fill;text-shadow:0 12px 46px rgba(0,0,0,.85)}
 #portadaCapa .ptxt .ac{color:var(--ac)}
+#portadaCapa.doble{top:860px;height:500px;justify-content:center;padding:0 50px}
+#portadaCapa.doble .ptxt{text-shadow:0 10px 0 rgba(0,0,0,.6)}
+#portadaCapa.doble .pchip{top:auto;bottom:-30px}
 #portadaCapa .pchip{position:absolute;top:40px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;white-space:nowrap;
   font-family:Anton;font-size:40px;letter-spacing:1.5px;background:#E0161E;color:#fff;padding:8px 24px 6px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
 #portadaCapa .pchip i{width:16px;height:16px;border-radius:50%;background:#fff}
@@ -401,9 +404,33 @@ async function escena(i, t, golpe, filtro) {
   cx.save(); if (filtro) cx.filter = filtro;
   if (!m && (b.tipo === 'clip' || b.aire)) aire(t, (b.clip && b.clip.radio) || '', b.tipo === 'gancho' ? 1010 : 760,
     caraRotando(b, t), b.clip && b.clip.iniciales, caraRotando(b, t, true));
-  else if (!m) fondoVivo(t, b.pantalla || ''); else dibujarMedio(m, seg, km, golpe, (i + j) % 4);
+  else if (!m) fondoVivo(t, b.pantalla || '');
+  else if (j > 0 && seg < CAMBIO_S) cambioDentro(ms[j - 1], m, seg, km, golpe, i, j, d / ms.length);
+  else dibujarMedio(m, seg, km, golpe, (i + j) % 4);
   cx.restore();
   return m;
+}
+/* Cambio de imagen DENTRO de un bloque (10/12): antes era un corte seco. Ahora, en 0,3 s y rotando entre tres estilos:
+   empuje (la nueva entra de costado con desenfoque de movimiento), acercamiento (la nueva entra desde cerca y se aclara)
+   y destello (un flash corto de luz en el cambio). La anterior queda en su último cuadro debajo. */
+const CAMBIO_S = 0.3;
+function cambioDentro(prev, m, seg, km, golpe, i, j, p) {
+  const f = ease(cl(seg / CAMBIO_S, 0, 1)), estilo = (i + j) % 3;
+  dibujarMedio(prev, p, 1, 0, (i + j - 1) % 4);
+  cx.save();
+  if (estilo === 0) {                                  // empuje
+    const dx = (1 - f) * W * ((i + j) % 2 ? -1 : 1);
+    cx.filter = 'blur(' + ((1 - f) * 14).toFixed(1) + 'px)'; cx.translate(dx, 0);
+    dibujarMedio(m, seg, km, golpe, (i + j) % 4);
+  } else if (estilo === 1) {                           // acercamiento
+    const z = 1 + (1 - f) * 0.18;
+    cx.globalAlpha = f; cx.translate(W / 2, H / 2); cx.scale(z, z); cx.translate(-W / 2, -H / 2);
+    dibujarMedio(m, seg, km, golpe, (i + j) % 4);
+  } else {                                             // destello
+    cx.globalAlpha = f; dibujarMedio(m, seg, km, golpe, (i + j) % 4);
+    cx.globalAlpha = Math.max(0, 0.7 * (1 - Math.abs(f - 0.35) / 0.35)); cx.fillStyle = '#fff'; cx.fillRect(0, 0, W, H);
+  }
+  cx.restore();
 }
 function buscarExacto(m, seg) {   // la cita: el cuadro exacto del segundo que suena (sin bucle; al final queda congelada)
   return new Promise(res => {
@@ -537,7 +564,8 @@ window.portada = async function () {
   beats.forEach(x => { x.lay.style.opacity = 0; });
   $('subs').style.opacity = 0; $('fin').style.opacity = 0; $('cred').textContent = ''; $('prog').style.width = '0'; $('flash').style.opacity = 0;
   cx = cxMain; cx.clearRect(0, 0, W, H);
-  const m = P.imagen;
+  const m = P.imagen, m2 = P.imagen2;
+  if (m && m.el && !m.err && m2 && m2.el && !m2.err) return portadaDoble(P, m, m2);
   if (m && m.el && !m.err) {
     if (m.tipo === 'video') await buscarExacto(m, 0);
     if (m.tipo === 'recorte') {
@@ -560,6 +588,39 @@ window.portada = async function () {
   await new Promise(r => requestAnimationFrame(() => r()));
   return true;
 };
+/* PORTADA DE DOS IMÁGENES (10/12): la que más vistas saca en el perfil. Arriba el protagonista, abajo el otro lado (con
+   círculo rojo si es una cara), la frase gigante en la franja del medio (la que también se ve en la grilla 4:5), el logo
+   y el marco del color del canal. */
+async function portadaDoble(P, m, m2) {
+  ['gr-top', 'gr-bot', 'vin', 'tinte'].forEach(k => { if ($(k)) $(k).style.opacity = 0; });   // la portada lleva su propia franja
+  if (m.tipo === 'video') await buscarExacto(m, 0);
+  if (m2.tipo === 'video') await buscarExacto(m2, 0);
+  cx.save(); cx.filter = 'blur(16px) brightness(.45) saturate(1.2)'; pintar(m2, 0, [0, 0, W, H], 1.1, m2.foco || [.5, .4]); cx.restore();
+  const panel = (mm, y, h, fy) => { cx.save(); cx.beginPath(); cx.rect(0, y, W, h); cx.clip();
+    pintar(mm, 0, [0, y, W, h], 1.08, [(mm.foco || [.5, .4])[0], fy], 'saturate(1.3) contrast(1.12)'); cx.restore(); };
+  panel(m, 0, 1040, (m.foco || [.5, .36])[1]);
+  panel(m2, 1180, 740, (m2.foco || [.5, .4])[1]);
+  let g = cx.createLinearGradient(0, 860, 0, 1360);                         // franja del texto
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.3, 'rgba(0,0,0,.86)'); g.addColorStop(.7, 'rgba(0,0,0,.86)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  cx.fillStyle = g; cx.fillRect(0, 860, W, 500);
+  if (P.circulo) {                                                            // círculo rojo en la cara de abajo
+    cx.save(); cx.lineWidth = 18; cx.strokeStyle = T.ac2 || '#E3141B'; cx.shadowColor = 'rgba(0,0,0,.8)'; cx.shadowBlur = 0;
+    cx.beginPath(); cx.arc(W / 2, 1560, 250, 0, Math.PI * 2); cx.stroke();
+    cx.lineWidth = 6; cx.strokeStyle = '#000'; cx.beginPath(); cx.arc(W / 2, 1560, 262, 0, Math.PI * 2); cx.stroke(); cx.restore();
+  }
+  cx.save(); cx.lineWidth = 32; cx.strokeStyle = T.ac || '#FFD400'; cx.strokeRect(0, 0, W, H); cx.restore();   // marco
+  let d = $('portadaCapa');
+  if (!d) { d = h('div', ''); d.id = 'portadaCapa'; $('R').insertBefore(d, $('marca')); }
+  d.classList.add('doble');
+  const ac = String(P.acento || '').replace(/[¿?¡!.,;:"]/g, '').toLowerCase();
+  const pal = String(P.texto).split(/\s+/).filter(Boolean);
+  const clave = ac || (pal.slice().sort((a, b) => b.length - a.length)[0] || '').replace(/[¿?¡!.,;:"]/g, '').toLowerCase();
+  d.innerHTML = '<div class="ptxt">' + pal.map(w => '<span class="' + (w.replace(/[¿?¡!.,;:"]/g, '').toLowerCase() === clave ? 'ac' : '') + '">' + esc(w) + '</span>').join(' ') + '</div>' +
+    (P.etiqueta ? '<div class="pchip"><i></i>' + esc(P.etiqueta) + '</div>' : '');
+  const t = d.querySelector('.ptxt'); ajustar(t, 980, 400, 200, 90);
+  await new Promise(r => requestAnimationFrame(() => r()));
+  return true;
+}
 (async () => {
   await document.fonts.ready;
   const todos = [];
@@ -567,6 +628,7 @@ window.portada = async function () {
     if (b.clip && b.clip.cara) todos.push(cargar(b.clip.cara));
     (b.clip && b.clip.caras || []).forEach(m => { if (m !== b.clip.cara) todos.push(cargar(m)); }); });
   if (S.portada && S.portada.imagen) todos.push(cargar(S.portada.imagen));
+  if (S.portada && S.portada.imagen2) todos.push(cargar(S.portada.imagen2));
   await Promise.all(todos);
   beats.forEach(o => { o.lay.style.opacity = 1; if (o.fit) o.fit(); o.lay.style.opacity = 0; });
   await render(0);
