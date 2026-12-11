@@ -1,0 +1,70 @@
+{
+"id": "am750-20261211-185027",
+"fecha": "2026-12-11T18:50:27-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 18:50",
+"resumen": "En el programa se debate sobre un fragmento de una docuserie española donde habla Lamine Yamal sobre la final y el fútbol. Los conductores discuten acaloradamente sobre la calidad técnica del audio, el formato moderno de \"imagen robada\" en vestuarios y la idolatría hacia jugadores extranjeros frente a las glorias locales.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "Los formatos audiovisuales modernos de vestuario son de pésima calidad técnica y berretas.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "17:30",
+"fin": "17:32",
+"quien": "el conductor",
+"cita": "Igual acá no lo va a ver nadie porque la final la perdimos nosotros",
+"tipo": "chicana",
+"tema": "Derrota argentina en la final",
+"por_que_explota": "Toca una fibra sensible de la audiencia futbolera recordando finales perdidas y el rechazo a consumir contenido del rival.",
+"respuesta_posible": "La única verdad es que nos ganaron y los zurdos festejan todo lo ajeno.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 1050.0,
+"fin_s": 1052.0,
+"clip": "clip-am750-20261211-1850-0"
+},
+{
+"inicio": "12:51",
+"fin": "12:54",
+"quien": "el conductor",
+"cita": "no se entiende un carajo, el audio es una mierda",
+"tipo": "pelea",
+"tema": "Crítica al mal audio en videos modernos",
+"por_que_explota": "Genera gracia y bronca por la franqueza brutal al criticar las producciones modernas audiovisuales quepriorizan estética sobre claridad.",
+"respuesta_posible": "El periodismo progre prefiere la estética descuidada antes que un buen laburo de producción.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 771.0,
+"fin_s": 774.0,
+"clip": "clip-am750-20261211-1850-1"
+},
+{
+"inicio": "14:25",
+"fin": "14:31",
+"quien": "el conductor",
+"cita": "chiqui no se ni el periodista hermano la tele se hace con sonidista con gente que pone un boom",
+"tipo": "indignacion",
+"tema": "Defensa del oficio técnico tradicional",
+"por_que_explota": "Indigna a los realizadores audiovisuales y viejos lobos de la tele por la pérdida de calidad y profesionalismo actual.",
+"respuesta_posible": "Juegan a ser modernos pero destruyeron la industria audiovisual por ahorrar en técnicos.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 865.0,
+"fin_s": 871.0,
+"clip": "clip-am750-20261211-1850-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
