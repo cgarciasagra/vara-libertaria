@@ -668,6 +668,22 @@ def _gancho_flojo(texto, en=False):
     return ""
 
 
+def _nombrar_en_gancho(g0, en=False):
+    """11/12: el gancho muestra una cara pero no dice su apellido → en vez de tirar el guion entero (la muestra del 11/12
+    perdió 4 guiones seguidos por esto y no salió reel), se agrega el apellido al texto en pantalla: «MILEI: ...»."""
+    from .visual import _nombrada
+    p0 = ((g0.get("imagen") or {}).get("persona") or "").strip()
+    if not p0 or _nombrada(p0, g0) or \
+            re.search(r"(^|-)(conductor|conductora|periodista|presentador|locutor|panelista|columnista|oyente|host|anchor|radio|programa)(-|$)", p0):
+        return
+    partes = [t for t in re.split(r"[-_ ]+", p0) if len(t) >= 4 and not t.isdigit() and t not in ("auto", "foto")]
+    if not partes:
+        return
+    pal = str(g0.get("pantalla") or "").split()[:6]
+    g0["pantalla"] = (partes[-1].upper() + (": " + " ".join(pal) if pal else "")).strip()
+    log("Gancho: muestra a %s y no lo nombraba → en pantalla «%s»" % (p0, g0["pantalla"]))
+
+
 def verificar(g, mats, c, p, dur):
     from vl import clips
     from vl.comun import idioma_mal
@@ -682,6 +698,7 @@ def verificar(g, mats, c, p, dur):
         return pr
     if beats[0].get("visual") != "gancho":
         beats[0]["visual"] = "gancho"
+    _nombrar_en_gancho(beats[0], en)
     if len((beats[0].get("voz") or "").split()) > 14:
         pr.append("the spoken hook is too long: max 12 words" if en else "el gancho hablado es largo: máximo 12 palabras")
     if len((beats[0].get("pantalla") or "").split()) > 8:
