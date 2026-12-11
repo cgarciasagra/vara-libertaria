@@ -93,6 +93,30 @@ def plantilla(n):
             "caption": "%s 👀\n\n¿Vos qué decís? 👇" % n["titulo"], "_plantilla": True}
 
 
+def exitosas(est, c=None, n=3):
+    """11/12 (dueño): las placas propias que más funcionaron, como modelo para la próxima. Mandan las que el dueño marcó en
+    config.json → placas.exitos (ej. la de la maquinita K del 10/12, con más de 100 mil vistas); después, las de más
+    comentarios + compartidos a las 24 h."""
+    c = c or cfg()
+    marcadas = (c.get("placas") or {}).get("exitos") or {}
+    pubs = [x for x in est.get("placas", {}).values() if x.get("estado") == "publicado" and x.get("placa")]
+
+    def peso(x):
+        m = x.get("metricas_24h") or (x.get("vivo") or {}).get("ig") or {}
+        return (m.get("comments") or 0) + (m.get("fb_comments") or 0) + 2 * (m.get("shares") or 0) + (m.get("views") or 0) / 1000
+    orden = [x for x in sorted(pubs, key=lambda x: (x["id"] not in marcadas, -peso(x))) if x["id"] in marcadas or peso(x) >= 20]
+    out = []
+    for x in orden[:n]:
+        pl = x["placa"]
+        m = x.get("metricas_24h") or (x.get("vivo") or {}).get("ig") or {}
+        nota = marcadas.get(x["id"]) or "%d vistas, %d comentarios, %d compartidos en Instagram" % (
+            m.get("views") or 0, (m.get("comments") or 0) + (m.get("fb_comments") or 0), m.get("shares") or 0)
+        out.append("- [%s · %s] título: «%s» · frase: «%s» · pregunta: «%s» · foto: %s" % (
+            pl.get("tipo", ""), nota, str(pl.get("titulo") or pl.get("titular") or "").replace("*", ""),
+            str(pl.get("frase") or "").replace("*", ""), pl.get("pregunta", ""), "sí" if x.get("fondo") == "foto" else "no"))
+    return out
+
+
 def escribir(est, cands, tipo, c):
     prob, previo = None, None
     for intento in range(3):
@@ -101,6 +125,10 @@ def escribir(est, cands, tipo, c):
         for i, n in enumerate(cands):
             partes.append("[%d] POTENCIAL %.2f · %s · %s · Bajada: %s · Otros títulos: %s" % (i, n.get("puntaje", 0), n["titulo"], ", ".join(n["fuentes"][:3]), n.get("resumen") or "-", " | ".join(n.get("otros_titulos", [])) or "-"))
         partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + guion.calendario()]
+        ex = exitosas(est, c)
+        if ex:
+            partes += ["", "NUESTRAS PLACAS QUE MEJOR FUNCIONARON (copiá la MECÁNICA: tipo de título, postura, ironía, a quién le pega, "
+                           "la pregunta del final; nunca las palabras ni el tema):"] + ex
         try:
             from . import datos_hoy
             _dh = datos_hoy.lineas()
@@ -151,7 +179,7 @@ def elegir_foto(est, n, p=None):
     p = p or {}
     textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("contexto", "titulo", "titular", "frase", "pregunta", "opcion_a", "opcion_b")])
     g = {"gancho_pantalla": "", "beats": [{"visual": "gancho", "voz": textos}]}
-    imagenes.foto_en_gancho(g, cat, solo_si_nombra=True)
+    imagenes.foto_en_gancho(g, cat, solo_si_nombra=True, preferir_rival=True)
     try:
         cat = imagenes.mejorar(g, cat)
     except Exception as e:

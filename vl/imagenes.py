@@ -218,7 +218,7 @@ def _de_banco(q, cat):
         return None
 
 
-def foto_en_gancho(g, cat, solo_si_nombra=False):
+def foto_en_gancho(g, cat, solo_si_nombra=False, preferir_rival=False):
     """Si el primer bloque no trae foto, le pone la del protagonista que nombra (con un gesto acorde)."""
     beats = g.get("beats") or []
     if not beats or not cat:
@@ -230,9 +230,16 @@ def foto_en_gancho(g, cat, solo_si_nombra=False):
     texto = norm(" ".join(str(x) for x in (b0.get("voz"), g.get("gancho_pantalla"),
                                            beats[1].get("voz") if len(beats) > 1 else "")))
     elegida = None
-    for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items()):
-        if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat):
-            elegida = clave; break
+    nombradas = [clave for nombre, (clave, pats) in list(PERSONAS.items()) + list(LUGARES.items())
+                 if any(re.search(norm(p), texto) for p in pats) and _fotos_de(clave, cat)]
+    if nombradas:
+        elegida = nombradas[0]
+        # 11/12 (dueño): en una placa "Milei apuntó contra Kicillof" va la cara de KICILLOF (a quien se critica), no la de
+        # Milei: antes ganaba siempre el primero de la lista (Milei) y todas las placas salían con la misma foto suya.
+        if preferir_rival:
+            rival = next((k for k in nombradas if k not in OFICIALISMO and k in {v[0] for v in PERSONAS.values()}), None)
+            if rival:
+                elegida = rival
     if not elegida:
         for nombre, (clave, pats) in PERSONAS.items():
             if any(re.search(norm(p), texto) for p in pats):
