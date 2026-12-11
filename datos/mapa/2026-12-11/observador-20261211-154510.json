@@ -1,0 +1,88 @@
+{
+"id": "observador-20261211-154510",
+"fecha": "2026-12-11T15:45:10-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 11/12 a las 15:44",
+"resumen": "En el programa de Luis Majul en El Observador 107.9, se debate sobre educación financiera con la especialista Caro Cabrera. Se discute la recomendación de no gastar de más en regalos navideños, cómo ahorrar para el aguinaldo si sos monotributista o autónomo, las mejores formas de pagar en el exterior (Brasil y Chile) aprovechando el dólar oficial, y una reflexión sobre la herencia y los seguros de vida.",
+"hablantes": [
+"el conductor (Franco Mercuriali)",
+"Caro Cabrera (columnista de finanzas)"
+],
+"argumentos": [
+{
+"tesis": "Cada persona debe construir su propio patrimonio en vida y no apostar a la herencia como única salvación.",
+"quien": "Caro Cabrera",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"suma asegurada de mi vida sea 50 mil dólares",
+"45% off y hasta 18 cuotas sin interés"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:13",
+"fin": "01:27",
+"quien": "Caro Cabrera",
+"cita": "Tenés que separar de lo que vos ganás el 8,33% todos los meses, que es 1 dividido 12 Eso claramente lo tenés que mandar a una cuenta de inversión que rinda y vos al mes 6 te vas a encontrar con ese medio sueldo",
+"tipo": "dato",
+"tema": "Crear aguinaldo para monotributistas",
+"por_que_explota": "Le da una solución financiera concreta a los monotributistas y autónomos que históricamente se sienten olvidados frente al empleo estatal.",
+"respuesta_posible": "Educación financiera real para el cuentapropista que se la banca solo sin el Estado.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 73.0,
+"fin_s": 87.0,
+"clip": "clip-observador-20261211-1545-0"
+},
+{
+"inicio": "16:39",
+"fin": "16:59",
+"quien": "Caro Cabrera",
+"cita": "yo soy de las que piensan que cada uno se tiene que construir su patrimonio... en tal caso si querés dejarles algo a tus hijos un seguro de vida es algo piola porque vos lo que le derivás el riesgo es a la aseguradora y el capital lo disfrutás vos",
+"tipo": "confesion",
+"tema": "La herencia y seguros de vida",
+"por_que_explota": "Rompe con el paradigma tradicional de acumular ladrillos para los hijos y propone gastar en vida o usar seguros, generando debate generacional.",
+"respuesta_posible": "Individualismo puro y mérito propio: cada uno se hace su camino.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 999.0,
+"fin_s": 1019.0,
+"clip": "clip-observador-20261211-1545-1"
+},
+{
+"inicio": "00:25",
+"fin": "00:37",
+"quien": "Caro Cabrera",
+"cita": "Es si vos ganás 10, vivir con menos. hay mucha gente que ganando bien se la gasta toda y en muchos casos por hacer regalos caros ese er un grave error",
+"tipo": "dato",
+"tema": "Gastar de más en Navidad",
+"por_que_explota": "Indigna a la gente trabajadora que no llega a fin de mes ver cómo otros patinan plata en cosas superfluas por aparentar",
+"respuesta_posible": "Totalmente de acuerdo, la cultura del ahorro y la austeridad por sobre la ostentación berreta.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 25.0,
+"fin_s": 37.0,
+"clip": "clip-observador-20261211-1545-2"
+},
+{
+"inicio": "05:07",
+"fin": "05:17",
+"quien": "el conductor",
+"cita": "Y perdón que te haga esta pregunta, pero los oyentes son muy confianzudos, dice Florencia, porque ya, ¿viste? Ah, yo te digo, todo lo mismo. ¿Cómo conviene pagar en Chile para ir a Banco de... Chicos, no podemos preguntarle todo acá.",
+"tipo": "chicana",
+"tema": "Preguntas insólitas de los oyentes",
+"por_que_explota": "Genera gracia y complicidad con la audiencia por las exigencias desmedidas de los oyentes que quieren asesoramiento contable gratis en vivo.",
+"respuesta_posible": "El argentino quiere que le resuelvan la vida fiscal en dos segundos por radio.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 307.0,
+"fin_s": 317.0,
+"clip": "clip-observador-20261211-1545-3"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
