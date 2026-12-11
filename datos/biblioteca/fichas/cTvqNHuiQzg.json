@@ -1,0 +1,102 @@
+{
+ "tema": "Reacción polémica de Gloria Carrá a declaraciones de Tato Young sobre Néstor y Cristina",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Y políticos entrevistaste a todos. ¿Presidentes?",
+  "visual": "Pantalla dividida mostrando a Tato Young y a Gloria Carrá con el zócalo de texto en la parte inferior",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera expectativa sobre la tensión entre los invitados en el estudio desde el segundo uno."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Diálogo inicial sobre entrevistas a políticos y presidentes."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Tato Young aclara a quiénes entrevistó y a quiénes no."
+  },
+  {
+   "seg": 10,
+   "funcion": "escalada",
+   "que_pasa": "Mención de entrevistas a Cristina y Néstor Kirchner."
+  },
+  {
+   "seg": 20,
+   "funcion": "giro",
+   "que_pasa": "Primer plano de la mirada fija y seria de Gloria Carrá."
+  },
+  {
+   "seg": 24,
+   "funcion": "cierre",
+   "que_pasa": "Tato Young continúa explicando su relación laboral con políticos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 26,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Conversacional, dinámicos intercambios en entrevista de TV"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zócalo llamativo",
+  "primer plano de reacción facial",
+  "corte rápido a gesto de incomodidad"
+ ],
+ "tono": "Tensionante / Irónico",
+ "remate": "Pero sí, políticos sí",
+ "que_comentan": "Los usuarios debaten sobre la postura política de los invitados y la reacción incómoda en el panel.",
+ "formula": "Pregunta picante sobre entrevistados + mención de líderes políticos + primer plano de reacción silenciosa del invitado",
+ "por_que_funciono": "Combina una figura mediática reconocida con una reacción gestual no verbal que amplifica la polarización política del debate.",
+ "chicanas": [
+  {
+   "texto": "A los Kirchner no, a los Kirchner no... siempre los tuve bastante en contra",
+   "autor": "Tato Young",
+   "blanco": "Néstor y Cristina Kirchner",
+   "minuto": "0:04",
+   "contexto": "Hablando de a qué presidentes entrevistó",
+   "tipo": "ironia",
+   "por_que_funciona": "Explicita abiertamente su postura opositora histórica."
+  }
+ ],
+ "transcripcion": "[0:00] Y políticos entrevistaste a todos. ¿Presidentes? [0:02] Sí, bueno, a los Kirchner no. A los Kirchner no. [0:06] Siempre los tuve bastante en contra. No, miento. [0:10] A Cristina la entrevisté antes de ser, antes de que Néstor llegara y a Néstor Kirchner también. [0:14] Yo trabajé mucho política en Clarín, ¿no? [0:16] Yo trabajé mucho política en Clarín y ahí los entrevisté tanto a Néstor como a Cristina. [0:20] Después se rompió todo, toda posibilidad, pero pero sí, político sí.",
+ "afirmaciones": [
+  {
+   "texto": "A los Kirchner no los entrevistó",
+   "quien": "Tato Young",
+   "minuto": "0:04",
+   "dato": "Exclusión de entrevistas a Néstor y Cristina en cierto período",
+   "se_puede_contrastar": true,
+   "con_que": "Archivos periodísticos de entrevistas de Clarín"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El periodista mantuvo una relación distante u opositora con el kirchnerismo, a pesar de haber entrevistado a Néstor y Cristina en su etapa en Clarín.",
+   "quien": "Tato Young",
+   "datos_citados": [
+    "Entrevistas realizadas en su paso por el diario Clarín"
+   ]
+  }
+ ],
+ "id": "cTvqNHuiQzg",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "GLORIA CARRA FULMINÓ con la MIRADA a TATO YOUNG cuando hablaba de Néstor y Cristina",
+ "fecha": "2026-12-06T04:33:46Z",
+ "vistas": 97355,
+ "likes": 840,
+ "comentarios": 195,
+ "dur": 26,
+ "formato": "corto",
+ "x": 11.33,
+ "x_debate": 0.74,
+ "url": "https://www.youtube.com/watch?v=cTvqNHuiQzg",
+ "analizado": "2026-12-11T03:14:27-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

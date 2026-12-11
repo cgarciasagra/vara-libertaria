@@ -1,0 +1,62 @@
+{
+ "tema": "Javier Milei saluda y abraza a simpatizantes y sacerdotes tras la Santa Misa",
+ "es_politico": true,
+ "gancho": {
+  "texto": "EL GESTO DE MILEI TRAS LA SANTA MISA",
+  "visual": "Título en gran tamaño sobre fondo azul con el logo de La Derecha Diario y personas saliendo de la misa",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera curiosidad sobre cuál fue el gesto de una figura central como Milei en un contexto religioso."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Título destacado y toma de multitudes saliendo del lugar"
+  },
+  {
+   "seg": 2,
+   "funcion": "prueba",
+   "que_pasa": "Milei saluda, abraza y se toma fotos con sacerdotes y seguidores"
+  },
+  {
+   "seg": 40,
+   "funcion": "cierre",
+   "que_pasa": "Pantalla final con el escudo de la República Argentina y datos del medio"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 41,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "ms"
+ },
+ "recursos": [
+  "música de fondo emotiva",
+  "título en pantalla continuo",
+  "tomas dinámicas de interacción cercana"
+ ],
+ "tono": "emotivo y favorable hacia el presidente",
+ "remate": "Escudo presidencial con música coral de fondo",
+ "que_comentan": "Comentarios divididos entre apoyo incondicional a Milei y críticas de detractores políticos.",
+ "formula": "título llamativo + secuencia rápida de interacciones positivas + cierre institucional",
+ "por_que_funciono": "Muestra una faceta cercana y cálida de una figura política polarizante, combinada con elementos religiosos y emotivos que generan alto engagement.",
+ "chicanas": [],
+ "transcripcion": "[0:00] (Música coral de fondo sin locución hablada en off, solo ambiente y música).",
+ "id": "polny2HGCEo",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🇦🇷✝️ Javier Milei saludó a sacerdotes tras la multitudinaria misa del Papa León XIV",
+ "fecha": "2026-11-09T18:41:42Z",
+ "vistas": 27114,
+ "likes": 1991,
+ "comentarios": 165,
+ "dur": 48,
+ "formato": "corto",
+ "x": 6.3,
+ "x_debate": 1.03,
+ "url": "https://www.youtube.com/watch?v=polny2HGCEo",
+ "analizado": "2026-12-11T03:14:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

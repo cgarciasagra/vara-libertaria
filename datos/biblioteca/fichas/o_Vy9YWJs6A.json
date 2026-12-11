@@ -1,0 +1,106 @@
+{
+ "tema": "Reclamo y denuncia de un amigo de un operario desaparecido de Metrogas tras un incidente",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Yo estoy acá por mi amigo que era operario de Metrogas.",
+  "visual": "Primer plano de un hombre hablando con indignación frente a un micrófono de C5N, con gente detrás.",
+  "tipo": "indignacion",
+  "por_que_engancha": "Introduce inmediatamente un caso humano, personal y trágico con un tono de denuncia directa contra una empresa y las instituciones."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Un amigo del operario desaparecido explica por qué está presente y denuncia la situación."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Explica que la empresa los ningunea y la familia no recibe respuestas claras."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Detalla datos del trabajador (Marcelo García, 47 años) y los objetos personales dejados en el lugar."
+  },
+  {
+   "seg": 50,
+   "funcion": "escalada",
+   "que_pasa": "Cuestiona el rol de la fiscalía y por qué la familia debe esperar hasta el martes."
+  },
+  {
+   "seg": 110,
+   "funcion": "cierre",
+   "que_pasa": "Expresa el dolor de los hijos y la esposa que siguen esperando respuestas concretas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 114,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Veloz, desesperada, con tono de bronca e impotencia."
+ },
+ "recursos": [
+  "primer plano sostenido",
+  "micrófono de medio de comunicación",
+  "subtítulos dinámicos palabra por palabra",
+  "testimonio directo en la calle"
+ ],
+ "tono": "Denuncia social, indignación y dolor",
+ "remate": "Y bueno, pero no no tienen una respuesta concreta.",
+ "que_comentan": "Genera apoyo masivo a la familia y críticas hacia la empresa y las autoridades por la falta de respuestas.",
+ "formula": "testimonio directo de un afectado + denuncia de abandono institucional + reclamo familiar",
+ "por_que_funciono": [
+  "La crudeza y el dolor genuino del testimonio en primera persona.",
+  "La sensación de impunidad y desatención por parte de la empresa y la justicia.",
+  "El formato de entrevista callejera frontal que genera empatía instantánea."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo estoy acá por mi amigo que era operario de Metrogas. [0:03] Él estaba trabajando. [0:06] Hay una sola persona desaparecida hasta ahora y él es el único que no apareció. [0:11] Marcelo, la familia está acá. [0:15] Desde la empresa los ningunean, nadie les dice nada. [0:20] Recorrieron todos los hospitales, le dicen que el cuerpo que encontraron lo llevaron a La Plata, que está en Lomas, nadie les asegura dónde está y le dijeron que tienen que esperar. [0:30] Contanos bien la edad, los datos. [0:33] ¿Qué tienen que esperar hasta el día martes? [0:35] Él trabajaba en Metrogas. [0:38] Cuando esta empresa tercerizada mandó la macana, desde Metrogas lo habrán mandado a él. [0:48] Marcelo García de 47 años. [0:59] La camioneta estaba acá, él dejó su celular, dejó la billetera, eso se lo dieron a la familia porque él estaba trabajando acá y es la única persona que hasta ahora no aparece. [1:10] Les dijeron a la familia que tienen que esperar hasta el martes porque el lunes creo que es feriado, no sé, judicial. [1:31] Todos creemos, todo indica que es él, pero hay dos nenes que están esperando y que preguntan por su papá. [1:38] Y la mujer está esperando una respuesta. [1:42] Estuve hablando con una de las cuñadas y eso se movieron por todos lados y no tienen una respuesta concreta.",
+ "afirmaciones": [
+  {
+   "texto": "Hay una sola persona desaparecida hasta ahora y él es el único que no apareció.",
+   "quien": "Amigo del operario",
+   "minuto": "0:06",
+   "dato": "Un operario desaparecido (Marcelo García, 47 años)",
+   "se_puede_contrastar": true,
+   "con_que": "Partes oficiales de policía, bomberos y empresa Metrogas"
+  },
+  {
+   "texto": "Le dicen que el cuerpo que encontraron lo llevaron a La Plata, que está en Lomas, nadie les asegura dónde está.",
+   "quien": "Amigo del operario",
+   "minuto": "0:23",
+   "dato": "Información cruzada sobre el paradero del cuerpo hallado",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de la morgue judicial y fiscalía interviniente"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La empresa y las autoridades abandonaron a la familia sin dar respuestas claras sobre el paradero del trabajador.",
+   "quien": "Amigo del operario",
+   "datos_citados": [
+    "Falta de certezas sobre el cuerpo encontrado",
+    "Demoras hasta el martes por feriado judicial",
+    "Pertenencias personales encontradas en el lugar de trabajo"
+   ]
+  }
+ ],
+ "id": "o_Vy9YWJs6A",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "EXPLOSIÓN en LANÚS: “Hay un OPERARIO DESAPARECIDO y NO hay RESPUESTAS”",
+ "fecha": "2026-11-15T04:46:11Z",
+ "vistas": 57363,
+ "likes": 1911,
+ "comentarios": 124,
+ "dur": 116,
+ "formato": "corto",
+ "x": 8.32,
+ "x_debate": 1.11,
+ "url": "https://www.youtube.com/watch?v=o_Vy9YWJs6A",
+ "analizado": "2026-12-11T03:13:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

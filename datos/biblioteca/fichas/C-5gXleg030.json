@@ -1,0 +1,106 @@
+{
+ "tema": "Debate sobre si robar un bolso es un trabajo y la reacción indignada de los panelistas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "En España están debatiendo si robar un bolso en la calle es un trabajo.",
+  "visual": "Hombre en estudio con auriculares y micrófono frente a una pantalla de teléfono, con subtítulos grandes en rojo.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Plantea una premisa absurda e indignante que genera curiosidad y rechazo inmediato en el espectador."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Plantea el debate absurdo de España sobre el robo como trabajo."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Muestra el video de la mujer defendiendo el trabajo del ladrón."
+  },
+  {
+   "seg": 25,
+   "funcion": "escalada",
+   "que_pasa": "El conductor explota contra los dichos de la mujer con insultos."
+  },
+  {
+   "seg": 50,
+   "funcion": "giro",
+   "que_pasa": "Los panelistas debaten sobre la necesidad de ridiculizar estas posturas."
+  },
+  {
+   "seg": 110,
+   "funcion": "remate",
+   "que_pasa": "Cierre con insulto fuerte y remate humorístico/ácido sobre la situación."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 133,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Rápida, enérgica, muy indignada e irónica"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom in en la cara",
+  "insultos directos",
+  "subtitulos destacados en rojo",
+  "reacciones en vivo de panelistas"
+ ],
+ "tono": "Indignado, agresivo, humorístico y polémico",
+ "remate": "Por eso se los garchan los negros, vienen en una balsa, van y se los garchan.",
+ "que_comentan": "Genera indignación compartida contra las declaraciones absurdas y apoyo a la reacción visceral de los conductores.",
+ "formula": "Premisa absurda de un tercero + indignación visceral y descalificación + debate coral con chicanas duras",
+ "por_que_funciono": [
+  "El tema inicial es altamente indignante y polarizante.",
+  "La reacción exagerada y genuinamente enojada del conductor engancha al espectador.",
+  "El uso constante de chicanas y descalificaciones mantiene la atención alta."
+ ],
+ "chicanas": [
+  {
+   "texto": "Pelotuda.",
+   "autor": "Conductor principal",
+   "blanco": "Mujer del video original de España",
+   "minuto": "0:34",
+   "contexto": "Ante la justificación del robo como trabajo",
+   "tipo": "otra",
+   "por_que_funciona": "Es una descarga directa y sin filtro que resume la opinión general del público."
+  },
+  {
+   "texto": "Vos sos enferma mental? Como vas a decir eso?",
+   "autor": "Panelista con lentes",
+   "blanco": "Mujer del video original",
+   "minuto": "0:37",
+   "contexto": "Analizando la declaración sobre el trabajo del ladrón",
+   "tipo": "exageracion",
+   "por_que_funciona": "Cuestiona la salud mental del autor de la declaración absurda."
+  },
+  {
+   "texto": "ME PARECE UNA BARBARIDAD LO QUE ESTÁS DICIENDO",
+   "autor": "Conductor principal",
+   "blanco": "Mujer del video original",
+   "minuto": "1:02",
+   "contexto": "Reafirmando el rechazo a la justificación del delito",
+   "tipo": "otra",
+   "por_que_funciona": "Enfatiza el absurdo de la postura defendida en el clip."
+  }
+ ],
+ "transcripcion": "[0:00] En España están debatiendo si robar un bolso en la calle es un trabajo. [0:05] Pues hay mucho trabajo detrás... [0:18] Ese es el trabajo del que estamos hablando. [0:25] Acá el problema de España no es lo que dice la zurda delirante esta, acá el problema es que el loco que le estaba entrevistando no le haya dicho, pero ¿vos escuchaste lo que estás diciendo? Pelotuda. [0:35] ¿Qué estás diciendo? Vos sos enferma mental? Como vas a decir eso? [0:39] Ese es el problema. Che mamita, me parece que estás diciendo una pelotudez. [0:42] Algo que está tipificado en el cod... ¿Qué importa está tipificado o no? Es inmoral flaco. [0:46] ¿Cómo vas a defender que un chabón salga encañonado a apuntar a las viejas? [0:50] O sea, estamos hablando de barbaridades. Alguien tiene venir y decir, che, me parece sos una retrasada y ridiculizarla al nivel que corresponde. [1:02] Me parece una barbaridad lo que estás diciendo. [1:04] Tía, pues es que yo no quiero ofender a nadie acá... [1:10] No, quiero respetar las otras opiniones pero me parece que es... [1:14] ¡Mogólico hijo de puta le tenés que decir! Que es tan complicado, ¿qué estás hablando de robar viejas? [1:25] No es tan complicado, España. Por eso se los garchan los negros, vienen en una balsa, van y se los garchan.",
+ "id": "C-5gXleg030",
+ "canal": "Carajo",
+ "canal_id": "UC4mdhKZXjrKoq5aVG6juHEg",
+ "bando": "afin",
+ "titulo": "“ROBAR ES TRABAJAR” DICEN LOS KUKAS DE ESPAÑA | GORDO DAN REACCIONA",
+ "fecha": "2026-10-16T21:12:59Z",
+ "vistas": 37557,
+ "likes": 2433,
+ "comentarios": 141,
+ "dur": 93,
+ "formato": "corto",
+ "x": 3.81,
+ "x_debate": 1.33,
+ "url": "https://www.youtube.com/watch?v=C-5gXleg030",
+ "analizado": "2026-12-11T03:14:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

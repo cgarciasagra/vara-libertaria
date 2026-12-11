@@ -1,0 +1,82 @@
+{
+ "tema": "Detención de delincuentes chilenos tras robar a figuras públicas (Fernán Mirás y Flavio Fama)",
+ "es_politico": true,
+ "gancho": {
+  "texto": "\"Venían de cometer el último robo\"",
+  "visual": "Primer plano del actor Fernán Mirás con el texto resaltado en la pantalla.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Introduce inmediatamente un caso policial que involucra a una figura pública conocida, generando intriga."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación de Fernán Mirás y el título del caso."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Explicación del procedimiento policial nocturno en Avenida Las Heras."
+  },
+  {
+   "seg": 56,
+   "funcion": "prueba",
+   "que_pasa": "Detalles del robo a Fernán Mirás y luego al senador Flavio Fama."
+  },
+  {
+   "seg": 125,
+   "funcion": "escalada",
+   "que_pasa": "El reloj inteligente con geoposicionamiento permitió rastrear a los delincuentes."
+  },
+  {
+   "seg": 142,
+   "funcion": "giro",
+   "que_pasa": "Captura de los ladrones en la calle Paraguay."
+  },
+  {
+   "seg": 151,
+   "funcion": "remate",
+   "que_pasa": "Identificación de los detenidos como ciudadanos chilenos especialistas en robos sin moradores."
+  },
+  {
+   "seg": 235,
+   "funcion": "cierre",
+   "que_pasa": "Pantalla final con llamado a interacción y datos de Radio Mitre."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 155,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, enérgica y periodística"
+ },
+ "recursos": [
+  "primer plano",
+  "texto en pantalla destacado",
+  "mención a figuras conocidas"
+ ],
+ "tono": "Periodístico, policial, informativo",
+ "remate": "Muy bien, muy bien",
+ "que_comentan": "Comentarios sobre la inseguridad y la nacionalidad de los delincuentes.",
+ "formula": "caso policial con figuras públicas + detalle tecnológico de rastreo + detención",
+ "por_que_funciono": "Combina la crónica policial con personajes famosos afectados y un dato tecnológico clave (el reloj rastreador).",
+ "chicanas": [],
+ "transcripcion": "[0:00] Bueno muy bien me ibas a contar algo de Fernán Mirás [0:03] Sí señor atención con este procedimiento policial que empezó hace días atrás pero tuvo su culminación anoche aproximadamente a las 23:30 cuando personal de la Policía de la Ciudad es requerido por un robo... [0:56] El 6 de noviembre de este año esta banda había cometido un robo en ausencia de moradores en la calle Miguletes donde el propietario del inmueble es el actor Fernán Mirás... [1:14] Días después cometieron otro robo en la casa del senador Flavio Fama... [1:27] Este reloj venía reportando el geoposicionamiento... [1:42] Los ubican en Paraguay al 700 al 800 cerca de la calle Paraguay donde venían de cometer el último robo...",
+ "id": "cstFQu3A3H4",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Gabriel Iezzi reveló cómo atraparon a los ladrones que robaron la casa de Fernán Mirás",
+ "fecha": "2026-12-04T11:55:56Z",
+ "vistas": 36580,
+ "likes": 1005,
+ "comentarios": 44,
+ "dur": 163,
+ "formato": "corto",
+ "x": 19.69,
+ "x_debate": 1.36,
+ "url": "https://www.youtube.com/watch?v=cstFQu3A3H4",
+ "analizado": "2026-12-11T03:14:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

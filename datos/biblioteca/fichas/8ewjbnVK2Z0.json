@@ -1,0 +1,92 @@
+{
+ "tema": "Discurso de Lula da Silva en la Cumbre del Mercosur sobre integración regional frente a Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Nunca ningún presidente ha ido tanto a Argentina como yo.",
+  "visual": "Lula da Silva hablando en un atril con micrófono y auriculares, al lado de un asesor de traje, con placa gráfica inferior de 'Cúbre en el Mercosur'.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga y confrontación directa al presumir su presencia institucional en un contexto de tensión política con el gobierno argentino."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Lula destaca su presencia histórica en Argentina y la región."
+  },
+  {
+   "seg": 11,
+   "funcion": "prueba",
+   "que_pasa": "Enumera sus múltiples visitas a los países vecinos."
+  },
+  {
+   "seg": 19,
+   "funcion": "escalada",
+   "que_pasa": "Argumenta contra la falsa idea de que cada país debe afrontar los problemas individualmente."
+  },
+  {
+   "seg": 43,
+   "funcion": "remate",
+   "que_pasa": "Afirma que ningún líder extranjero resolverá los problemas de la región y llama a la unidad."
+  },
+  {
+   "seg": 115,
+   "funcion": "cierre",
+   "que_pasa": "Reafirma su compromiso de continuar trabajando por la integración."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 117,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Firme, pausada, con tono de arenga y énfasis político"
+ },
+ "recursos": [
+  "subtitulos dinámicos",
+  "placa gráfica inferior con contexto",
+  "tomas de primer plano del orador"
+ ],
+ "tono": "institucional, confrontativo y de liderazgo regional",
+ "remate": "Por eso, seguiré trabajando.",
+ "que_comentan": "Debates encendidos entre seguidores y detractores de Lula y Milei sobre la soberanía y la integración regional.",
+ "formula": "afirmación personal de liderazgo + rechazo al individualismo nacional + llamado a la unidad regional frente a potencias",
+ "por_que_funciono": "Aprovecha la tensión política actual del Mercosur, muestra a un líder firme defendiendo la integración y apela al sentimiento de soberanía regional frente a liderazgos individuales.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Nunca ningún presidente ha ido tanto a Argentina como yo. [0:04] Ha venido tanto a Uruguay como yo, [0:07] ha venido tanto a Paraguay como yo, o a Bolivia como yo. [0:12] He visitado todos los países de América del Sur más de dos veces, [0:17] porque siempre he creído en la integración. [0:20] No hay nada más falso, no hay nada más mentiroso [0:25] que esa falsa idea de que, individualmente, [0:29] cada país va a afrontar este problema. Son 526 años de historia. [0:37] Son cinco siglos de historia. [0:41] Y sabemos que no hay nadie. [0:44] Ni Putin, ni Xi Jinping, ni Obama, ni Clinton, ni Trump ayudará [0:49] a los países de América del Sur. [0:53] Lo que necesitamos es tener el coraje de asumir la responsabilidad [0:58] de que la solución para nuestros países, [1:01] para nuestra América del Sur, depende de nuestra capacidad [1:04] de creer que juntos seremos fuertes, [1:07] y que, por el contrario, [1:09] separados seguiremos siendo débiles, como siempre lo hemos sido. [1:15] Por eso, seguiré trabajando.",
+ "afirmaciones": [
+  {
+   "texto": "He visitado todos los países de América del Sur más de dos veces",
+   "quien": "Lula da Silva",
+   "minuto": "0:12",
+   "dato": "Visitas a todos los países de la región más de dos veces",
+   "se_puede_contrastar": true,
+   "con_que": "Registros oficiales de la agenda presidencial de Brasil"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La integración regional es el único camino para la fortaleza de América del Sur frente a potencias externas",
+   "quien": "Lula da Silva",
+   "datos_citados": [
+    "526 años de historia",
+    "experiencia de visitas a países vecinos"
+   ]
+  }
+ ],
+ "id": "8ewjbnVK2Z0",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "EL ENOJO DE LULA CON MILEI: \"Es falso que individualmente cada país afronta sus problemas\"",
+ "fecha": "2026-12-04T23:30:33Z",
+ "vistas": 234016,
+ "likes": 10824,
+ "comentarios": 1132,
+ "dur": 79,
+ "formato": "corto",
+ "x": 14.24,
+ "x_debate": 1.59,
+ "url": "https://www.youtube.com/watch?v=8ewjbnVK2Z0",
+ "analizado": "2026-12-11T03:14:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

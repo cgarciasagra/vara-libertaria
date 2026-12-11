@@ -1,0 +1,91 @@
+{
+ "tema": "Reflexión generacional y cultural sobre la masividad y vigencia de artistas musicales como Charly García y Duki.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Yo hago esta prueba muchas veces cuando doy charlas...",
+  "visual": "Primer plano de Mario Pergolini hablando a cámara con fondo de estudio oscuro y micrófono de solapa.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera curiosidad inmediata sobre una anécdota o experimento social que va a contar."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pergolini introduce una prueba que hace en sus charlas sobre música actual y generaciones."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Cuenta cómo canta temas actuales (Duki) versus clásicos a gente grande y joven."
+  },
+  {
+   "seg": 16,
+   "funcion": "escalada",
+   "que_pasa": "Plantea el contraste de reproducciones entre Duki y Charly García."
+  },
+  {
+   "seg": 39,
+   "funcion": "giro",
+   "que_pasa": "Cuestiona el concepto de masividad y vigencia cultural a través de las generaciones."
+  },
+  {
+   "seg": 59,
+   "funcion": "remate",
+   "que_pasa": "Cierra con una reflexión contundente sobre lo que realmente significa que todo el mundo conozca algo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, reflexiva, con pausas dramáticas y tono de anécdota."
+ },
+ "recursos": [
+  "Cortes de plano entre cámara frontal y lateral",
+  "Subtitulado dinámico palabra por palabra en pantalla",
+  "Reacciones de invitados en el estudio (risas)"
+ ],
+ "tono": "Reflexivo, analítico y cercano",
+ "remate": "Y no es así.",
+ "que_comentan": "Debates sobre gustos musicales, diferencias generacionales y la vigencia de los artistas históricos frente a los modernos.",
+ "formula": "Anécdota cotidiana + contraste de datos culturales + pregunta existencial sobre la masividad",
+ "por_que_funciono": "Porque aborda un choque generacional real con un dato contundente de reproducciones que desafía el sentido común del público.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo hago esta prueba muchas veces cuando doy charlas, le digo a la gente grande: 'ok, vamos a hacer una cosa, vamos a cantar algo'. [0:06] Si yo digo 'No voy en tren', ¿cómo sigue? 'Voy en avión, ok'. [0:10] Si yo les digo 'Y rasguña...', y todos dicen 'las piedras', ok. [0:15] Y después le canto una parte de un tema de Duki: silencio total. [0:19] Le digo 'ok', le digo '¿Cómo? ¿No conocen esto?'. [0:24] Y todos los pibes se miran confundidos y le digo 'Me puse la Gucci con un short de...'. [0:27] Claro. [0:30] Y entonces yo le digo 'Este pibe, este tema que le acabo de contar tiene más reproducciones que toda la discografía de Charly García'. [0:39] Ahora, ¿ustedes dirían que Charly García es más o menos masivo que Duki? [0:46] Entonces hay que empezar a analizar ese tipo, ¿qué es masivo exactamente? [0:51] ¿Es lo temporal para toda una generación? ¿Es lo que todo el mundo debería conocer? ¿Todo el mundo conoce algo? [0:59] Y no es así.",
+ "afirmaciones": [
+  {
+   "texto": "Un tema de Duki tiene más reproducciones que toda la discografía de Charly García",
+   "quien": "Mario Pergolini",
+   "minuto": "0:30",
+   "dato": "Comparación de streams entre Duki y Charly García",
+   "se_puede_contrastar": true,
+   "con_que": "Estadísticas oficiales de plataformas de streaming como Spotify y YouTube."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La masividad actual no se mide por el reconocimiento intergeneracional clásico sino por el volumen de consumo en plataformas.",
+   "quien": "Mario Pergolini",
+   "datos_citados": [
+    "Reproducciones comparadas de temas urbanos versus discografías históricas del rock nacional"
+   ]
+  }
+ ],
+ "id": "zzLQplU1tjs",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "La masividad",
+ "fecha": "2026-11-23T22:00:03Z",
+ "vistas": 215735,
+ "likes": 4057,
+ "comentarios": 337,
+ "dur": 61,
+ "formato": "corto",
+ "x": 26.21,
+ "x_debate": 1.41,
+ "url": "https://www.youtube.com/watch?v=zzLQplU1tjs",
+ "analizado": "2026-12-11T03:15:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
