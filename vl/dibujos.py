@@ -47,6 +47,8 @@ def escena_en_ingles(texto):
     esc = escenas.escena(texto)
     pedido = ("Describe in 8 to 18 English words ONE concrete visual scene that illustrates this sentence from a political news "
               "video. Only objects, places or situations (e.g. 'a central bank building at dusk with an empty frame on the wall'). "
+              "If the sentence names a specific place, region or landmark (e.g. the Malvinas Islands, Patagonia, the Obelisco), "
+              "the scene MUST show that exact place. "
               "Never a real person's face or name, never text or signs with writing, nothing gory or tragic. "
               "Reply with the description only.\nSentence: " + texto[:500])
     try:

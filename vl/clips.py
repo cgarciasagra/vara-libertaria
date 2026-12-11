@@ -314,6 +314,16 @@ def limpiar_videos(horas=96):
 # ---------------------------------------------------------------------------
 # TRAMOS: la idea entera, partida SOLO donde el que habla hace una pausa o termina una oración
 # ---------------------------------------------------------------------------
+def rango_tramos(valor):
+    """"T2" → (2, 2); "T1-T3" / "1 a 3" → (1, 3); lo que no se entiende → None. Un rango suena de corrido (10/12, dueño:
+    la cita no se interrumpe cada dos frases)."""
+    n = [int(x) for x in re.findall(r"\d+", str(valor or ""))][:2]
+    if not n:
+        return None
+    a, z = n[0], n[-1]
+    return (a, z) if 0 < a <= z else None
+
+
 def tramos(cid, maximo=8.5, minimo=2.5):
     """[{n, a, z, dur, texto}] que cubren el clip completo. Cada tramo termina en un final de oración (o, si no hay,
     en la pausa más larga) y dura como mucho ~'maximo' s, así entre tramo y tramo entra la respuesta sin cortar ninguna

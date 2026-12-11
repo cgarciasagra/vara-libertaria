@@ -138,6 +138,30 @@ def _nombre(x):
     return ("@" + a) if x.get("red") == "ig" else (a.split()[0] if a else "")
 
 
+def _propuestas(out, n):
+    """Normaliza lo que devuelve la IA. 10/12: había 96 comentarios nuevos y 0 respondidos, sin un solo aviso en el log:
+    cuando la IA contestaba con otra forma ({"comentarios": [...]}, "i": "3", "responder": "true") todo se descartaba en
+    silencio y, a los 3 intentos, el comentario se daba por cerrado sin respuesta."""
+    if isinstance(out, dict):
+        out = next((v for v in out.values() if isinstance(v, list)), [])
+    if not isinstance(out, list):
+        return []
+    ok = []
+    for x in out:
+        if not isinstance(x, dict):
+            continue
+        try:
+            i = int(str(x.get("i", x.get("indice", ""))).strip("[] "))
+        except ValueError:
+            continue
+        if not 0 <= i < n:
+            continue
+        resp = x.get("responder", True)
+        x = dict(x, i=i, responder=resp if isinstance(resp, bool) else str(resp).strip().lower() in ("true", "si", "sí", "1"))
+        ok.append(x)
+    return ok
+
+
 def _ia(r, lote, c, ultimas=()):
     """Pide las respuestas de un lote de comentarios de un mismo reel."""
     beats = " / ".join(b["voz"] for b in r["guion"]["beats"])[:900]
@@ -164,8 +188,10 @@ def _ia(r, lote, c, ultimas=()):
                 continue
             rr.raise_for_status()
             txt = "".join(p.get("text", "") for p in rr.json()["candidates"][0]["content"]["parts"] if not p.get("thought"))
-            out = json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip())
-            return out if isinstance(out, list) else out.get("respuestas", [])
+            out = _propuestas(json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()), len(lote))
+            if out:
+                return out
+            log("IA respuestas (%s): devolvió algo que no se puede usar: %s" % (modelo, txt.strip()[:160]))
         except Exception as e:
             log("IA respuestas (%s): %s" % (modelo, str(e)[:150]))
     return None   # None = la IA no respondió (no es culpa del comentario: no se cuenta como intento)
@@ -309,6 +335,10 @@ def main():
     if not est.get("vistos_v3"):   # una sola vez: con el filtro nuevo se revisan los que antes se descartaban (emojis, cortos, bronca)
         est["comentarios_vistos"] = [k for k in est.get("comentarios_vistos", []) if k in est.get("hilos", {})]
         est["vistos_v3"] = True
+    if not est.get("vistos_v5"):   # una sola vez (10/12): los que se cerraron por la falla silenciosa de _propuestas se reintentan
+        est["comentarios_vistos"] = [k for k in est.get("comentarios_vistos", []) if k in est.get("hilos", {})]
+        est["comentarios_reintentos"] = {}
+        est["vistos_v5"] = True
     if not est.get("vistos_v4"):   # una sola vez (09/12): los que se descartaron por "respuesta larga" se reintentan, ahora se acortan
         est["comentarios_vistos"] = [k for k in est.get("comentarios_vistos", []) if k in est.get("hilos", {})]
         est["vistos_v4"] = True
@@ -354,9 +384,7 @@ def main():
             continue
         resueltos = set()
         for x in propuestas:
-            i = x.get("i")
-            if not isinstance(i, int) or not (0 <= i < len(cands)):
-                continue
+            i = x["i"]
             if not x.get("responder"):
                 _motivo(est, "la IA decidió no responder (%s)" % x.get("tipo", "?"))
                 _cerrar(cands[i]); resueltos.add(i); continue
