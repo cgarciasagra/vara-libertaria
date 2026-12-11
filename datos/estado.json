@@ -6835,7 +6835,7 @@
    "titular": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    }
   },
   "angulo": {
@@ -7108,7 +7108,8 @@
   "b3a9e73337",
   "fx-la-casta-politica-mantiene-estructuras-s",
   "2a68659dea",
-  "fx-en-radio-10-aseguran-que-el-gobierno-se-"
+  "fx-en-radio-10-aseguran-que-el-gobierno-se-",
+  "1402e405e8"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -10145,6 +10146,82 @@
    "fondo": "foto",
    "issue": 87,
    "motivo_descarte": "descartar: pone el equipo de milei en algo que habla de kicillof no tiene\r\nninguna logica\r\n\r\nEl vie, 11 dic 2026, 9:18, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #87 <https://github.co"
+  },
+  "placa-20261211-175726-kicillof-hablo-sobre-el-": {
+   "id": "placa-20261211-175726-kicillof-hablo-sobre-el-",
+   "estado": "pendiente",
+   "creado": "2026-12-11T17:57:41-03:00",
+   "programado": "2026-12-11T20:00:00-03:00",
+   "hora": "20:00",
+   "tipo": "titular",
+   "motor": "gemini-3.7-flash",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "contexto": "Infobae reportó que Kicillof se pronunció tras la detención de efectivos bonaerenses.",
+    "titulo": "Kicillof sobre la *Policía Bonaerense* y la *investigación judicial*",
+    "opcion_a": "",
+    "opcion_b": "",
+    "valor": "",
+    "etiqueta": "",
+    "izq": {
+     "titulo": "",
+     "valor": ""
+    },
+    "der": {
+     "titulo": "",
+     "valor": ""
+    },
+    "titular": "Según Infobae y El Destape, Kicillof repudió los hechos y afirmó que no tolerará corrupción.",
+    "frase": "Reportes de prensa señalan que la Justicia investiga una presunta asociación ilícita policial.",
+    "pregunta": "¿Qué impacto tienen las auditorías judiciales e internas en las fuerzas policiales?",
+    "dijo": "Kicillof",
+    "contra": "",
+    "disparador": "Cobertura periodística sobre la investigación por presunta asociación ilícita en la fuerza bonaerense.",
+    "buscar_imagen": "Axel Kicillof acto Berazategui",
+    "caption": "Infobae y El Destape informaron que el gobernador Axel Kicillof repudió los hechos investigados en la Policía Bonaerense y sostuvo que no tolerará corrupción. ¿Qué impacto tienen las auditorías judiciales e internas en las fuerzas policiales?"
+   },
+   "caption": "Infobae y El Destape informaron que el gobernador Axel Kicillof repudió los hechos investigados en la Policía Bonaerense y sostuvo que no tolerará corrupción. ¿Qué impacto tienen las auditorías judiciales e internas en las fuerzas policiales?\n\n📰 Fuente: Infobae, El Destape, InfoRegión\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "1402e405e8",
+    "titulo": "Kicillof habló sobre el escándalo en la Policía Bonaerense: “No vamos a tolerar ningún hecho de corrupción”",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "El Destape",
+     "InfoRegión",
+     "HOY ROJAS",
+     "BAE Negocios",
+     "Diario Conurbano"
+    ],
+    "link": "https://www.infobae.com/sociedad/policiales/2026/12/11/kicillof-hablo-sobre-el-escandalo-que-involucro-a-policias-de-la-bonaerense-no-vamos-a-tolerar-corrupcion/",
+    "tema": "kirchnerismo"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "kirchnerismo"
+    ],
+    [
+     "tema_visual",
+     "leon"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 90
   }
  },
  "fotos_pedidas": {
@@ -10834,12 +10911,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 9,
-  "nuevos": 4,
-  "respondidos": 1,
+  "publicaciones": 0,
+  "nuevos": 0,
+  "respondidos": 0,
   "errores_lectura": 0,
-  "sin_cupo": 3,
-  "t": "2026-12-11T17:48:23-03:00"
+  "sin_cupo": 0,
+  "t": "2026-12-11T17:54:20-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
