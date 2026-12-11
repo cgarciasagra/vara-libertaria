@@ -652,12 +652,17 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
                 x["clip"]["video"] = True
                 x["credito"] = vid["credito"]
             else:
-                if quien:
+                caps = [os.path.join(RAIZ, r) for r in (cl.get("capturas") or []) if os.path.exists(os.path.join(RAIZ, r))]
+                if caps:     # 11/12 (dueño): cita de TV → capturas FIJAS del canal en ese tramo, que van rotando
+                    x["clip"]["cara"] = {"src": caps[0], "tipo": "foto", "foco": [.5, .45], "credito": "", "_k": "cap:" + os.path.basename(caps[0])}
+                    x["clip"]["caras"] = [{"src": r, "tipo": "foto", "foco": [.5, .45], "credito": "", "_k": "cap:" + os.path.basename(r)} for r in caps]
+                    log("📺 %d capturas del canal para rotar en la cita de TV" % len(caps))
+                elif quien:
                     caras = _caras_de(el, quien, cat, c)
                     if caras:
                         x["clip"]["cara"] = caras[0]
                         x["clip"]["caras"] = caras      # el motor las rota (fotos FIJAS: nunca video de otro momento)
-                x["credito"] = clips.credito(cl, "Audio: " if p["idioma"] == "es" else "Audio: ")
+                x["credito"] = clips.credito(cl, "Audio y capturas: " if caps else "Audio: ")
         else:
             im = dict(b.get("imagen") or {})
             if im.get("persona") and not _nombrada(im["persona"], b):
