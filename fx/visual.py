@@ -358,12 +358,13 @@ class Elector:
         desc = (desc or "").strip()
         if not desc or n <= 0:
             return []
-        # 11/12 (dueño): PRIMERO las fotos de la biblioteca de escenas que él aprobó a mano (fx/escenas.py): no gastan cupo.
-        # 10/12 (dueño): después la imagen IA hiperrealista (como mucho 2 por escena, por el cupo diario de Cloudflare);
-        # solo si no sale o no hay crédito, una toma de video o una foto real, siempre verificadas
-        out = self._biblioteca(desc, n)
+        # 11/12 (dueño, 13:13): PRIMERO la imagen IA de Cloudflare, hiperrealista y cinematográfica, hecha a medida de lo que
+        # se dice (como mucho 2 por escena: ~15 por reel, el cupo gratis da ~170 por día). Si no sale o se acabó el cupo, las
+        # fotos de la biblioteca de escenas que el dueño aprobó a mano (fx/escenas.py); después toma de video o foto real,
+        # siempre verificadas.
+        out = self._dibujos(desc, min(self.IA_POR_ESCENA, n))
         if len(out) < n:
-            out += self._dibujos(desc, min(self.IA_POR_ESCENA, n - len(out)))
+            out += self._biblioteca(desc, n - len(out))
         if len(out) < n:
             v = self.video_hd(escena=desc) or self.vieja(escena=desc)
             if v:
