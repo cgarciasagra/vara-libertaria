@@ -808,34 +808,27 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
     # día flojo de noticias: en vez de un reel tibio, (11/12, dueño) lo mejor que se dijo al aire en las radios y la TV
     # desde anoche (los programas políticos nocturnos); si tampoco hay un fragmento bueno, humor (cuentito o chiste sobre un condenado K)
     flojas = not (forzar_cands or guion_dado) and (not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35))
-    # 11/12 (dueño), NORMA: cada reel puede salir de lo MEJOR que se dijo al aire en la franja anterior (anoche → mañana,
-    # mañana → siesta, tarde → noche), contado con nuestro estilo. Entra solo si de verdad pegó: un corte subido a YouTube
-    # que rindió x2 o más que lo normal de su canal, o un fragmento grabado en vivo (sin estadísticas) de nota 9 o más
-    # sobre algo que hoy indigna o funciona (pulso de nuestro público + estudio de los referentes).
+    # 11/12 (dueño), REGLA: lo PRIORITARIO sale de la radio y la TV (el guion sobre audio real sale mejor y se aprende);
+    # los diarios quedan de respaldo. Va primero lo mejor de la franja anterior (anoche → mañana, mañana → siesta,
+    # tarde → noche); si no hay nada de esa franja, lo mejor de las últimas 24 h. Solo material de nota 7 o más (las radios
+    # con cámara, solo con su video: lo filtra clips.ranking). Entre los fragmentos, sube lo que más le funcionó a su canal.
     if not (forzar_cands or guion_dado or prueba) and elec.get("angulo") != "clip":
         try:
             from . import clips as _cl, temario
             ventana = float((c.get("clips") or {}).get("ventana_franja_horas", 10))
-            top = [x for x in _cl.ranking() if _cl.edad_horas(x[1]) <= ventana][:1]
+            rk = [x for x in _cl.ranking() if float(x[1].get("nota") or 0) >= 7]
+            top = [x for x in rk if _cl.edad_horas(x[1]) <= ventana][:1] or [x for x in rk if _cl.edad_horas(x[1]) <= 24][:1]
             if top:
-                k, v, _p = top[0]
-                txt = "%s %s" % (v.get("tema", ""), (v.get("texto") or "")[:400])
-                calor = 0.0
-                try:
-                    from . import pulso, estudio
-                    calor = max(pulso.calor(txt), estudio.calor(txt))
-                except Exception:
-                    pass
-                rinde, nota = float(v.get("rinde") or 0), float(v.get("nota") or 0)
-                pego = (rinde >= 2 and nota >= 7) or (not rinde and nota >= 9 and calor >= 0.5)
-                if pego:
-                    cc = temario.con_clip(cands, c)
-                    if cc:
-                        cands, elec["angulo"], flojas = cc, "clip", False
-                        log("Franja anterior: el reel sale de lo que más pegó al aire (%s · %s)" % (
-                            v.get("canal", "")[:40], ("x%.1f en su canal" % rinde) if rinde else ("nota %.0f, calor %.2f" % (nota, calor))))
+                cc = temario.con_clip(cands, c)
+                if cc:
+                    v = top[0][1]
+                    cands, elec["angulo"], flojas = cc, "clip", False
+                    log("Radio/TV primero: el reel sale de lo dicho al aire (%s · nota %s%s)" % (
+                        v.get("canal", "")[:40], v.get("nota"), (" · x%.1f en su canal" % float(v["rinde"])) if v.get("rinde") else ""))
+            else:
+                log("Radio/TV primero: no hay fragmento de nota 7+ disponible → noticia de los diarios")
         except Exception as e:
-            log("Corte de la franja anterior no aplicado:", str(e)[:120])
+            log("Radio/TV primero no aplicado:", str(e)[:120])
     if flojas and not prueba:
         try:
             from . import temario
