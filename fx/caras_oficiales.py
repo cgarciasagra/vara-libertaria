@@ -42,8 +42,9 @@ CANDIDATAS = 24        # caras por video que mira la IA (en una sola consulta)
 PEDIDO = """Sos el control de identidad de un canal de noticias. Primero van las FOTOS DE REFERENCIA (con su nombre).
 Después, %d CARAS numeradas sacadas de un video del canal "%s".
 Para CADA cara decí quién es comparándola con las referencias (o "otro" si no es ninguna o dudás), el gesto principal
-(una palabra de: %s) y si SIRVE como foto para un video: nítida, de frente o tres cuartos, ojos visibles, boca en un
-gesto natural (no a mitad de una sílaba rara), SIN textos, zócalos, logos ni carteles en ninguna parte de la imagen.
+(una palabra de: %s) y si SIRVE como foto para un video: nítida, de frente o tres cuartos, con los ojos visibles y sin
+nada que TAPE la cara (un zócalo, un cartel o una mano encima). Hablando, gesticulando o con la boca abierta SIRVE:
+justamente buscamos gestos. Logos chicos o textos lejos de la cara no importan (después se recorta).
 Ante la mínima duda sobre la identidad, "otro". Devolvé SOLO JSON:
 {"caras": [{"i": <número>, "quien": "<clave de la referencia u otro>", "gesto": "<palabra>", "sirve": true|false}]}"""
 
@@ -175,13 +176,16 @@ def _clasificar(canal, caras, c):
     r, _ = ia.llamar(c, partes, tipo="rapido", temperatura=0.1, timeout=240, solo=ia.claves_estudio() or None)
     try:
         from collections import Counter
-        cs = (r or {}).get("caras") or []
+        cs = [x for x in (r if isinstance(r, list) else (r or {}).get("caras") or []) if isinstance(x, dict)]
         log("  IA: " + ", ".join("%s %d" % kv for kv in Counter(str(x.get("quien")) + ("" if x.get("sirve") else " (no sirve)")
                                                                 for x in cs).most_common(6)) + " · referencias: " + ", ".join(claves))
     except Exception:
         pass
     out = {}
-    for x in (r or {}).get("caras") or []:
+    lista = r if isinstance(r, list) else (r or {}).get("caras") or []     # a veces la IA devuelve la lista sola
+    for x in lista:
+        if not isinstance(x, dict):
+            continue
         try:
             i = int(x.get("i"))
         except Exception:
