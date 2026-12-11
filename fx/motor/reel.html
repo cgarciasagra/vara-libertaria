@@ -92,8 +92,8 @@ canvas#cv{position:absolute;inset:0;width:1080px;height:1920px}
 #portadaCapa .ptxt{width:100%;font-family:Anton;text-transform:uppercase;line-height:.92;text-align:center;color:#fff;letter-spacing:1px;
   -webkit-text-stroke:7px #000;paint-order:stroke fill;text-shadow:0 12px 46px rgba(0,0,0,.85)}
 #portadaCapa .ptxt .ac{color:var(--ac)}
-#portadaCapa.doble{top:860px;height:500px;justify-content:center;padding:0 50px}
-#portadaCapa.doble .ptxt{text-shadow:0 10px 0 rgba(0,0,0,.6)}
+#portadaCapa.doble{top:800px;height:580px;justify-content:center;padding:0 40px}
+#portadaCapa.doble .ptxt{text-shadow:0 10px 0 rgba(0,0,0,.6);-webkit-text-stroke:6px #000;paint-order:stroke fill}
 #portadaCapa.doble .pchip{top:auto;bottom:-30px}
 #portadaCapa .pchip{position:absolute;top:40px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;white-space:nowrap;
   font-family:Anton;font-size:40px;letter-spacing:1.5px;background:#E0161E;color:#fff;padding:8px 24px 6px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
@@ -597,15 +597,15 @@ async function portadaDoble(P, m, m2) {
   if (m2.tipo === 'video') await buscarExacto(m2, 0);
   cx.save(); cx.filter = 'blur(16px) brightness(.45) saturate(1.2)'; pintar(m2, 0, [0, 0, W, H], 1.1, m2.foco || [.5, .4]); cx.restore();
   const panel = (mm, y, h, fy) => { cx.save(); cx.beginPath(); cx.rect(0, y, W, h); cx.clip();
-    pintar(mm, 0, [0, y, W, h], 1.08, [(mm.foco || [.5, .4])[0], fy], 'saturate(1.3) contrast(1.12)'); cx.restore(); };
+    pintar(mm, 0, [0, y, W, h], 1.08, [(mm.foco || [.5, .4])[0], fy], 'saturate(1.3) contrast(1.12) brightness(1.18)'); cx.restore(); };
   panel(m, 0, 1040, (m.foco || [.5, .36])[1]);
   panel(m2, 1180, 740, (m2.foco || [.5, .4])[1]);
-  let g = cx.createLinearGradient(0, 860, 0, 1360);                         // franja del texto
-  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.3, 'rgba(0,0,0,.86)'); g.addColorStop(.7, 'rgba(0,0,0,.86)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-  cx.fillStyle = g; cx.fillRect(0, 860, W, 500);
+  let g = cx.createLinearGradient(0, 760, 0, 1420);                         // franja del texto (11/12: más alta, letra más grande)
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.25, 'rgba(0,0,0,.9)'); g.addColorStop(.75, 'rgba(0,0,0,.9)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  cx.fillStyle = g; cx.fillRect(0, 760, W, 660);
   const tx = P.tachado;                                                      // lo que se combate, tachado con una X roja
   if (tx && tx.el && !tx.err) {
-    const L = 360, x0 = W - L - 50, y0 = 600;
+    const L = 330, x0 = W - L - 46, y0 = 70;   // 11/12 (dueño): arriba a la derecha, sin tapar el centro de la escena
     cx.save(); cx.shadowColor = 'rgba(0,0,0,.7)'; cx.shadowBlur = 40; redondo(x0, y0, L, L, 28); cx.fillStyle = '#000'; cx.fill(); cx.restore();
     cx.save(); redondo(x0, y0, L, L, 28); cx.clip(); pintar(tx, 0, [x0, y0, L, L], 1.05, tx.foco || [.5, .5], 'saturate(1.2) contrast(1.1)'); cx.restore();
     cx.save(); redondo(x0, y0, L, L, 28); cx.lineWidth = 10; cx.strokeStyle = '#fff'; cx.stroke(); cx.restore();
@@ -625,7 +625,7 @@ async function portadaDoble(P, m, m2) {
   if (!claves.size) claves = new Set([lim(pal.slice().sort((a, b) => b.length - a.length)[0] || '')]);
   d.innerHTML = '<div class="ptxt">' + pal.map(w => '<span class="' + (claves.has(lim(w)) ? 'ac' : '') + '">' + esc(w) + '</span>').join(' ') + '</div>' +
     (P.etiqueta ? '<div class="pchip"><i></i>' + esc(P.etiqueta) + '</div>' : '');
-  const t = d.querySelector('.ptxt'); ajustar(t, 980, 400, 200, 90);
+  const t = d.querySelector('.ptxt'); ajustar(t, 1000, 560, 300, 140);   // 11/12 (dueño): la frase era chica
   await new Promise(r => requestAnimationFrame(() => r()));
   return true;
 }
