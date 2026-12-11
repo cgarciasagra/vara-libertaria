@@ -297,12 +297,13 @@ class Elector:
         desc = (desc or "").strip()
         if not desc or n <= 0:
             return []
-        out = []
-        v = self.video_hd(escena=desc) or self.vieja(escena=desc)
-        if v:
-            out.append(v)
-        if len(out) < n:      # como mucho 2 imágenes IA por escena: cuidan el cupo diario de Cloudflare (muestra #343: 429)
-            out += self._dibujos(desc, min(self.IA_POR_ESCENA, n - len(out)))
+        # 10/12 (dueño): para cosas y escenas, PRIMERO la imagen IA hiperrealista (como mucho 2 por escena, por el cupo
+        # diario de Cloudflare); solo si no sale o no hay crédito, una toma de video o una foto real, siempre verificadas
+        out = self._dibujos(desc, min(self.IA_POR_ESCENA, n))
+        if len(out) < n:
+            v = self.video_hd(escena=desc) or self.vieja(escena=desc)
+            if v:
+                out.append(v)
         if len(out) < n:
             out += self._fotos_escena(desc, n - len(out))
         return out[:n]
@@ -355,11 +356,12 @@ class Elector:
     # dónde transcurre la escena: sin esto, "privilegios de la casta" salió con el Capitolio de EE. UU. (muestra #74)
     # Solo en POSITIVO: el modelo de imagen no entiende "never"/"no"; en la muestra #341 "never the United States
     # Capitol or US flags" dibujó justamente el Capitolio y la bandera de EE. UU. (nombrarlo lo invoca).
-    PAIS = {"es": "in Buenos Aires, Argentina, Argentine neoclassical architecture, light blue and white Argentine flag "
-                  "with a golden sun",
+    PAIS = {"es": "in Argentina, Argentine architecture and streets; any flag is the Argentine flag: three horizontal "
+                  "stripes sky blue, white, sky blue, with a golden Sun of May in the center of the white stripe",
             "en": "in Washington D.C., United States, American flag"}
     VERIFICAR = {"es": " Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
-                       "o una cara reconocible, NO sirve.",
+                       "una bandera argentina SIN el sol dorado en el centro de la franja blanca o con azul oscuro en vez de "
+                       "celeste, o una cara reconocible, NO sirve.",
                  "en": " It must look like the United States; if it shows another country's landmarks or flags, or a "
                        "recognizable face, it does NOT work."}
 
@@ -536,47 +538,51 @@ def _cara_rival(el, g, noticia, c, protagonista):
 
 
 def _portada(g, beats, el=None, c=None, noticia=None):
-    """La miniatura. 10/12 (dueño, con los números del perfil): la que más vistas saca es la de DOS IMÁGENES, una arriba y
-    otra abajo, con la frase gigante en el medio ("Cristina y su ancla" 1.874 vistas, "¿Atletismo olímpico…?" 1.403, contra
-    98 de una sola cara). Arriba, el protagonista (si hay cita con video, un cuadro de la persona diciéndolo); abajo, otra
-    persona del video, si no la cara del otro lado de la noticia (Commons), y si no la escena del tema."""
+    """La miniatura, SIEMPRE de pantalla dividida (10/12, dueño: es lo que atrae; "Cristina y su ancla" 1.874 vistas contra
+    98 de una sola cara). Arriba, el TEMA: el lugar u objeto de la noticia, en imagen IA hiperrealista (las Malvinas), con lo
+    que el protagonista combate TACHADO con una X roja (la petrolera). Abajo, el PROTAGONISTA: un cuadro de su video si hay
+    cita con video, si no su foto de Commons. En el medio, la frase gigante con la palabra clave en amarillo. Nunca dos
+    imágenes iguales ni dos escenas parecidas."""
     pt = g.get("portada") if isinstance(g.get("portada"), dict) else {}
     texto = (pt.get("texto") or g["beats"][0].get("pantalla") or "").strip()
     if not texto:
         return None
-    imagen, etiqueta = None, ""
+    if el is not None:
+        el.contexto = "%s. %s" % (texto, g.get("tesis", ""))
+    # abajo: el protagonista
+    cara, etiqueta = None, ""
     for x in beats:
         if x["tipo"] == "clip" and (x.get("clip") or {}).get("video") and x.get("media"):
-            m = dict(x["media"][0])
-            m["inicio"] = float(m.get("inicio") or 0) + max(0.5, 0.4 * max(0.5, x["t1"] - max(0, x["t0"])))
-            imagen = m
+            cara = dict(x["media"][0])
+            cara["inicio"] = float(cara.get("inicio") or 0) + max(0.5, 0.4 * max(0.5, x["t1"] - max(0, x["t0"])))
             etiqueta = "%s · %s" % (x["clip"].get("medio", ""), x["clip"].get("quien", ""))
             break
-    todos = [m for x in beats for m in (x.get("media") or []) if m.get("tipo") != "video" or m is imagen]
-    con_persona = [m for m in todos if m.get("_persona")]
-    if not imagen:
-        imagen = (con_persona or todos or [None])[0]
-    quien = (imagen or {}).get("_persona") or ""
-    src0 = (imagen or {}).get("src")
-    con_persona = [m for m in con_persona if m.get("src") != src0]
-    todos = [m for m in todos if m.get("src") != src0]        # nunca la misma foto arriba y abajo (muestra #74)
-    segunda = next((m for m in con_persona if m.get("_persona") and m["_persona"] != quien), None)
-    if not segunda and el is not None and c is not None:
-        segunda = _cara_rival(el, g, noticia, c, quien)
-        if segunda and segunda.get("src") == src0:
-            segunda = None
-    if not segunda and (imagen or {}).get("_persona"):
-        # escena abajo solo si arriba hay una cara: dos escenas parecidas (el recinto arriba y abajo) no es profesional
-        segunda = next((m for m in todos if not m.get("_persona") and m.get("tipo") != "video"), None)
-    if segunda and not (imagen or {}).get("_persona") and not segunda.get("_persona"):
-        # dos escenas sin ninguna cara no es portada de dos imágenes (muestra #343: luces de patrullero arriba y colectivos
-        # abajo): va una sola imagen grande
-        segunda = None
-    out = {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "imagen": dict(imagen) if imagen else None,
-           "etiqueta": etiqueta.strip(" ·")}
-    if segunda and imagen:
-        out["imagen2"] = dict(segunda)
-
+    todos = [m for x in beats for m in (x.get("media") or []) if m.get("tipo") != "video"]
+    if not cara:
+        cara = next((m for m in todos if m.get("_persona")), None)
+    usadas = {(cara or {}).get("src")}
+    # arriba: el tema (imagen IA pedida por el guion → otra persona del video o el otro lado → una escena del video)
+    arriba = None
+    if el is not None and (pt.get("arriba") or "").strip():
+        arriba = next(iter(el.escena(pt["arriba"].strip(), n=1)), None)
+    if not arriba:
+        arriba = next((m for m in todos if m.get("_persona") and m["_persona"] != (cara or {}).get("_persona")), None)
+    if not arriba and el is not None and c is not None:
+        arriba = _cara_rival(el, g, noticia, c, (cara or {}).get("_persona") or "")
+    if not arriba or arriba.get("src") in usadas:
+        arriba = next((m for m in todos if not m.get("_persona") and m.get("src") not in usadas), None)
+    if not cara:      # sin cara del protagonista: abajo, otra escena distinta de la de arriba
+        cara = next((m for m in todos if m.get("src") not in usadas | {(arriba or {}).get("src")}), None)
+    tachado = None
+    if el is not None and arriba and (pt.get("tachado") or "").strip():
+        tachado = next(iter(el.escena(pt["tachado"].strip(), n=1)), None)
+    out = {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "etiqueta": etiqueta.strip(" ·")}
+    if arriba and cara:
+        out["imagen"], out["imagen2"] = dict(arriba), dict(cara)
+        if tachado and tachado.get("src") not in (arriba.get("src"), cara.get("src")):
+            out["tachado"] = dict(tachado)
+    else:
+        out["imagen"] = dict(arriba or cara) if (arriba or cara) else None
     return out
 
 

@@ -386,7 +386,7 @@ FORMATO_GUION_ES = """Escribí el guion COMPLETO de la idea elegida. Devolvé SO
   {"visual": "gancho", "voz": "<máx 12 palabras>", "pantalla": "<máx 7 palabras, MAYÚSCULAS no hace falta>", "acentos": ["<1 o 2 palabras de pantalla a resaltar>"],
    "etiqueta": "<cartelito de 1-3 palabras: ESCUCHÁ ESTO / LO DIJERON AL AIRE / OJO>", "actuacion": "<cómo se dice: ej. 'incrédulo, sobrador, arranca fuerte'>",
    "imagen": {"persona": "<slug de la persona que se tiene que ver, o vacío>", "escena": "<si no hay persona: qué se ve, en inglés para buscar en bancos de imágenes, ej. 'argentine pesos bills close up'>"}},
-  {"visual": "clip", "clip": "<el id que figura después de CLIP id= (solo momentos con audio)>", "tramo": <número de tramo T1, T2…>, "pantalla": "<opcional: 3-6 palabras que resumen lo que dice>"},
+  {"visual": "clip", "clip": "<el id que figura después de CLIP id= (solo momentos con audio)>", "tramo": "<un tramo (T2) o un rango seguido que suena de corrido (T1-T3)>", "pantalla": "<opcional: 3-6 palabras que resumen lo que dice>"},
   {"visual": "frase", "voz": "...", "pantalla": "<opcional, máx 6 palabras>", "acentos": [], "actuacion": "...", "imagen": {...}},
   {"visual": "dato", "voz": "...", "dato": {"valor": "<la cifra EXACTA, ej. 25,5%>", "label": "<qué es, máx 6 palabras>", "fuente": "<INDEC, BCRA...>"}, "actuacion": "...", "imagen": {...}},
   {"visual": "comparacion", "voz": "...", "comparacion": {"izq": {"titulo": "...", "valor": "..."}, "der": {"titulo": "...", "valor": "..."}, "ganador": "izq|der"}, "actuacion": "...", "imagen": {...}},
@@ -394,16 +394,18 @@ FORMATO_GUION_ES = """Escribí el guion COMPLETO de la idea elegida. Devolvé SO
   {"visual": "golpe", "voz": "<el remate>", "pantalla": "<máx 5 palabras>", "sello": "<opcional: 1-2 palabras que caen como sello>", "actuacion": "...", "imagen": {...}},
   {"visual": "cierre", "voz": "<la frase final que conecta con el principio y provoca respuesta>", "pantalla": "<máx 8 palabras>", "actuacion": "...", "imagen": {...}}
  ],
- "portada": {"texto": "<MINIATURA: 2 a 5 palabras que obligan a tocar, distintas del gancho hablado; con el apellido del protagonista si suma>", "acento": "<la palabra del texto que va resaltada>"},
+ "portada": {"texto": "<MINIATURA: 2 a 5 palabras que obligan a tocar, distintas del gancho hablado; con el apellido del protagonista si suma>", "acento": "<la palabra del texto que va resaltada>",
+              "arriba": "<EN INGLÉS, 6 a 14 palabras: el LUGAR u OBJETO concreto del que trata la noticia, para la mitad de arriba (ej. 'the Malvinas Islands seen from the sea at dawn'); nunca una persona>",
+              "tachado": "<EN INGLÉS, 2 a 6 palabras: lo que el protagonista combate o rechaza, que va tachado con una X roja (ej. 'offshore oil rig'); vacío si no hay>"},
  "caption": "<texto de la publicación: 1-2 líneas con gancho + contexto, sin pedir comentarios>", "hashtags": ["<3 a 5>"],
  "titulo_youtube": "<título de Short, máx 70 caracteres, con nombre propio>"}
 LA CITA (bloques clip): la idea del otro va ENTERA y en su orden, nunca recortada a mitad de frase.
-- Usá TODOS los tramos de la idea, consecutivos y en orden (T1, T2, T3…), un bloque "clip" por tramo. Si el clip trae más de una
-  idea, podés usar un rango consecutivo (ej. T2 a T4) siempre que sea una idea completa, con principio y fin, de 25 s como máximo.
-- Entre tramo y tramo va SIEMPRE un bloque tuyo (nunca dos clips seguidos) que AGREGA algo que el clip no tiene: el dato que lo
-  contradice, lo que esa persona dijo antes, el contexto que se calla. PROHIBIDO narrar o repetir lo que se acaba de escuchar.
-- La cita es minoría: tus palabras habladas tienen que ser al menos {PPC} por cada segundo de cita (la cita queda en el 25% del reel o menos).
-  El largo del reel sale de la cita: idea corta, reel corto; idea larga, reel más largo.
+- ANTES de que suene, el bloque anterior PRESENTA a quien habla: su nombre (o el programa, si no se sabe), en qué radio o
+  programa, y de qué va a hablar. Nadie tiene que preguntarse "¿y este quién es?".
+- DEJALO HABLAR: la idea suena entera, en uno o dos pedazos como mucho, cada pedazo de 6 s o más. Para que suene de corrido
+  usá un rango ("tramo": "T1-T3"). Como mucho UNA interrupción tuya en el medio, y solo si agrega algo que el audio no tiene
+  (el dato que lo contradice, lo que esa persona dijo antes). PROHIBIDO cortarlo cada dos frases o repetir lo que se escuchó.
+- Tus palabras habladas: al menos {PPC} por cada segundo de cita. El largo del reel sale de la cita.
 IMAGEN: "persona" es SOLO quien protagoniza lo que se dice en ESE bloque. Nunca muestres a alguien al lado de una frase
 que no dijo ni de un hecho que no le corresponde (en un clip con voz anónima no va ninguna persona).
 Bloques: entre 6 y 13 (con cita en varios tramos: 11 + 2 por tramo como máximo). Usá los tipos que sirvan (no hace falta usar todos). Escribí las cifras con números (25,5%), no en letras.
@@ -417,75 +419,98 @@ FORMATO_GUION_EN = """Write the FULL script for the chosen idea. Return ONLY JSO
   {"visual": "gancho", "voz": "<max 12 words>", "pantalla": "<max 7 words>", "acentos": ["<1-2 on-screen words to highlight>"],
    "etiqueta": "<1-3 word tag: LISTEN TO THIS / THEY SAID IT LIVE / RECEIPTS>", "actuacion": "<delivery: e.g. 'deadpan, disbelief, strong start'>",
    "imagen": {"persona": "<slug of the person to show, or empty>", "escena": "<if no person: what we see, stock search query, e.g. 'capitol building at night'>"}},
-  {"visual": "clip", "clip": "<the id after CLIP id= (only moments with audio)>", "tramo": <tramo number T1, T2…>, "pantalla": "<optional 3-6 word summary>"},
+  {"visual": "clip", "clip": "<the id after CLIP id= (only moments with audio)>", "tramo": "<one tramo (T2) or a consecutive range that plays straight through (T1-T3)>", "pantalla": "<optional 3-6 word summary>"},
   {"visual": "frase", "voz": "...", "pantalla": "<optional, max 6 words>", "acentos": [], "actuacion": "...", "imagen": {...}},
   {"visual": "dato", "voz": "...", "dato": {"valor": "<EXACT number>", "label": "<max 6 words>", "fuente": "<source>"}, "actuacion": "...", "imagen": {...}},
   {"visual": "comparacion", "voz": "...", "comparacion": {"izq": {"titulo": "...", "valor": "..."}, "der": {"titulo": "...", "valor": "..."}, "ganador": "izq|der"}, "actuacion": "...", "imagen": {...}},
   {"visual": "golpe", "voz": "<the punchline>", "pantalla": "<max 5 words>", "sello": "<optional 1-2 word stamp: ROASTED, YIKES>", "actuacion": "...", "imagen": {...}},
   {"visual": "cierre", "voz": "<final line that loops back to the start and provokes a reply>", "pantalla": "<max 8 words>", "actuacion": "...", "imagen": {...}}
  ],
- "portada": {"texto": "<THUMBNAIL: 2 to 5 words that force a tap, different from the spoken hook; include the protagonist's last name if it helps>", "acento": "<the word to highlight>"},
+ "portada": {"texto": "<THUMBNAIL: 2 to 5 words that force a tap, different from the spoken hook; include the protagonist's last name if it helps>", "acento": "<the word to highlight>",
+              "arriba": "<6 to 14 words: the concrete PLACE or OBJECT the story is about, for the top half (e.g. 'the US-Mexico border wall at dusk'); never a person>",
+              "tachado": "<2 to 6 words: what the protagonist fights or rejects, crossed out with a red X (e.g. 'stack of IRS tax forms'); empty if none>"},
  "caption": "<post text: 1-2 lines, hook + context, never ask for comments>", "hashtags": ["<3 to 5>"],
  "titulo_youtube": "<Shorts title, max 70 chars, with a proper name>"}
 THE QUOTE (clip blocks): the other side's idea plays WHOLE and in order, never cut mid-sentence.
-- Use ALL tramos of the idea, consecutive and in order (T1, T2, T3…), one "clip" block per tramo. If the clip holds more than one
-  idea, you may use a consecutive range (e.g. T2 to T4) as long as it is one complete idea, max 25 s.
-- Between tramos there is ALWAYS one of your blocks (never two clips in a row) that ADDS something the clip lacks: the number that
-  contradicts it, what that person said before, the context they skip. NEVER narrate or repeat what was just heard.
-- The quote is the minority: you need at least {PPC} spoken words per second of quote (quote = 25% of the reel or less).
-  The reel's length follows the quote: short idea, short reel; longer idea, longer reel.
+- BEFORE it plays, the previous block INTRODUCES the speaker: their name (or the show, if unknown), which show or station,
+  and what they are about to talk about. Nobody should wonder "who is this guy?".
+- LET THEM TALK: the idea plays whole, in one or two pieces at most, each 6 s or longer. To play it straight through use a
+  range ("tramo": "T1-T3"). At most ONE interruption of yours in the middle, and only if it adds something the audio lacks.
+  NEVER cut it every two sentences or repeat what was just heard.
+- Your spoken words: at least {PPC} per second of quote. The reel's length follows the quote.
 IMAGE: "persona" is ONLY whoever is the subject of what is said in THAT block. Never show someone next to a line they did
 not say or a fact that is not theirs (an anonymous voice clip shows no person).
 Between 6 and 13 blocks (with a multi-tramo quote: at most 11 + 2 per tramo). Use the types that help (no need to use all). Write numbers as digits. No stage directions in "voz": those go in "actuacion"."""
 
 
 # La cita es como mucho el 25 % del reel: por cada segundo de cita, 3 s de análisis propio ≈ 9 palabras (a ~3 palabras/s).
-PALABRAS_POR_SEG_CITA = 9
+PALABRAS_POR_SEG_CITA = 4      # 10/12 (dueño): con 9 la cita quedaba cortita y en minoría; hay que dejarla hablar
 CITA_MAX_S = 25.0
 
 
 def _cita_s(beats, mats):
-    """Segundos de cita que suenan en el guion (suma de los tramos usados)."""
+    """Segundos de cita que suenan en el guion (suma de los tramos usados; un rango suma todos sus tramos)."""
+    from vl.clips import rango_tramos
     por_id = {m.get("clip"): m for m in (mats.get("momentos") or []) if m.get("clip")}
     total = 0.0
     for b in beats:
         if b.get("visual") == "clip":
-            trs = (por_id.get(b.get("clip")) or {}).get("tramos") or []
-            n = str(b.get("tramo") or "").strip().lstrip("Tt")
-            x = next((x for x in trs if str(x["n"]) == n), None)
-            total += float(x["dur"]) if x else float((por_id.get(b.get("clip")) or {}).get("dur") or 10)
+            m = por_id.get(b.get("clip")) or {}
+            r = rango_tramos(b.get("tramo"))
+            dentro = [x for x in (m.get("tramos") or []) if r and r[0] <= int(x["n"]) <= r[1]]
+            total += sum(float(x["dur"]) for x in dentro) if dentro else float(m.get("dur") or 10)
     return total
 
 
+PEDAZO_MIN_S = 6.0      # cada vez que suena la cita, al menos esto (10/12: "Suponete, la maniobra era así" duró 2,8 s)
+
+
 def verificar_cita(beats, mats, en=False):
-    """La idea entera, en orden, intercalada con análisis, y la cita como minoría del reel."""
+    """10/12 (dueño): antes de que suene se presenta a quien habla; la idea suena entera, en uno o dos pedazos de 6 s o
+    más (un rango "T1-T3" suena de corrido), con como mucho una interrupción en el medio."""
+    from vl.clips import rango_tramos
+    from .visual import _nombrada
     pr = []
     por_id = {m.get("clip"): m for m in (mats.get("momentos") or []) if m.get("clip")}
-    usados = {}
+    usados, presentado = {}, set()
     for j, b in enumerate(beats):
         if b.get("visual") != "clip":
             continue
-        trs = (por_id.get(b.get("clip")) or {}).get("tramos") or []
+        m = por_id.get(b.get("clip")) or {}
+        trs = m.get("tramos") or []
         if not trs:
             continue                                  # clip sin tramos (sin tiempos de palabras): corte clásico
-        try:
-            b["tramo"] = int(str(b.get("tramo") or "").strip().lstrip("Tt"))
-        except Exception:
-            pr.append(("the clip block %d needs \"tramo\": the tramo number (T1, T2…)" if en else
-                       "el bloque clip %d necesita \"tramo\": el número de tramo (T1, T2…)") % (j + 1))
+        r = rango_tramos(b.get("tramo"))
+        if not r or not all(any(int(x["n"]) == n for x in trs) for n in range(r[0], r[1] + 1)):
+            pr.append(("clip block %d: \"tramo\" must be an existing tramo (T2) or range (T1-T3)" if en else
+                       "bloque clip %d: \"tramo\" tiene que ser un tramo que exista (T2) o un rango (T1-T3)") % (j + 1))
             continue
-        if not any(int(x["n"]) == b["tramo"] for x in trs):
-            pr.append(("clip %s has no tramo T%d" if en else "el clip %s no tiene tramo T%d") % (b.get("clip"), b["tramo"]))
-            continue
-        usados.setdefault(b["clip"], []).append(b["tramo"])
+        b["tramo"] = "%d-%d" % r if r[1] > r[0] else r[0]
+        usados.setdefault(b["clip"], []).append(r)
         if j > 0 and beats[j - 1].get("visual") == "clip":
-            pr.append("two clip blocks in a row: put one of your blocks between them that adds something new" if en else
-                      "dos bloques clip seguidos: entre tramo y tramo va un bloque tuyo que agregue algo nuevo")
-    for k, ns in usados.items():
-        if ns != list(range(ns[0], ns[0] + len(ns))):
-            pr.append(("the tramos of %s must be consecutive and in order (you used %s)" if en else
-                       "los tramos de %s tienen que ser consecutivos y en orden (usaste %s)") % (k, ", ".join("T%d" % n for n in ns)))
-        # un tramo solo está bien: los tramos ya están cortados en oraciones completas (la idea la elige el guionista)
+            pr.append("two clip blocks in a row: join them in one range (T1-T3)" if en else
+                      "dos bloques clip seguidos: juntalos en un solo rango (T1-T3), que suena de corrido")
+        dur = sum(float(x["dur"]) for x in trs if r[0] <= int(x["n"]) <= r[1])
+        total = sum(float(x["dur"]) for x in trs)
+        if dur < min(PEDAZO_MIN_S, total) - 0.3:
+            pr.append(("clip block %d plays only %.1f s: let it talk, use a range of at least %.0f s" if en else
+                       "el bloque clip %d suena solo %.1f s: dejalo hablar, usá un rango de %.0f s o más") % (j + 1, dur, PEDAZO_MIN_S))
+        if b["clip"] not in presentado:
+            presentado.add(b["clip"])
+            previo = beats[j - 1] if j > 0 else {}
+            quien = (m.get("quien") or "").strip()
+            medio = (m.get("medio") or "").split(",")[-1].strip()
+            ref = quien if len(quien.split()) >= 2 else medio
+            if ref and not (_nombrada(ref, previo) or (medio and _nombrada(medio, previo))):
+                pr.append(("before the quote, introduce who speaks: say %s (and the show) in the block right before it" if en else
+                           "antes de la cita presentá a quien habla: nombrá a %s (y el programa) en el bloque justo anterior") % ref)
+    for k, rs in usados.items():
+        if len(rs) > 2:
+            pr.append(("clip %s is cut into %d pieces: at most 2 (one interruption)" if en else
+                       "el clip %s está cortado en %d pedazos: como mucho 2 (una sola interrupción)") % (k, len(rs)))
+        if any(b[0] != a[1] + 1 for a, b in zip(rs, rs[1:])):
+            pr.append(("the tramos of %s must be consecutive and in order" if en else
+                       "los tramos de %s tienen que ser consecutivos y en orden") % k)
     S = _cita_s(beats, mats)
     if S > CITA_MAX_S + 1:
         pr.append(("the quote plays %.0f s: max %.0f s; use a shorter complete idea (consecutive tramos)" if en else
@@ -493,14 +518,10 @@ def verificar_cita(beats, mats, en=False):
     habladas = sum(len((b.get("voz") or "").split()) for b in beats if b.get("visual") != "clip")
     if S and habladas < PALABRAS_POR_SEG_CITA * S * 0.9:
         falta = int(PALABRAS_POR_SEG_CITA * S) - habladas
-        propios = max(1, sum(1 for b in beats if b.get("visual") not in ("clip", "gancho")))
-        pr.append(("the quote plays %.0f s and you only have %d spoken words: you need at least %d (ADD %d words: lengthen each of "
-                   "your %d non-hook blocks by about %d words with new facts, context and punchlines — or use fewer tramos if a "
-                   "shorter range is still one complete idea)" if en else
-                   "la cita suena %.0f s y tenés solo %d palabras habladas: hacen falta al menos %d (AGREGÁ %d palabras: alargá cada "
-                   "uno de tus %d bloques que no son el gancho unas %d palabras con datos, contexto y remates nuevos — o usá menos "
-                   "tramos si un rango más corto sigue siendo una idea completa)")
-                  % (S, habladas, int(PALABRAS_POR_SEG_CITA * S), falta, propios, -(-falta // propios)))
+        pr.append(("the quote plays %.0f s and you only have %d spoken words: you need at least %d (add %d words of context, "
+                   "facts and punchlines in your blocks)" if en else
+                   "la cita suena %.0f s y tenés solo %d palabras habladas: hacen falta al menos %d (agregá %d palabras de "
+                   "contexto, datos y remates en tus bloques)") % (S, habladas, int(PALABRAS_POR_SEG_CITA * S), falta))
     return pr
 
 
@@ -516,20 +537,21 @@ def _plan_cita(mats, idea, en=False):
         acu += float(x["dur"])
         if acu > CITA_MAX_S + 1:
             break
-        filas.append(("- T1%s (%.0f s of quote): at least %d words of yours, %d blocks of yours between/around tramos" if en else
-                      "- T1%s (%.0f s de cita): al menos %d palabras tuyas, en %d bloques tuyos alrededor de los tramos")
-                     % ("" if i == 0 else "–T%d" % (i + 1), acu, int(PALABRAS_POR_SEG_CITA * acu), i + 3))
+        filas.append(("- T1%s (%.0f s of quote): at least %d words of yours" if en else
+                      "- T1%s (%.0f s de cita): al menos %d palabras tuyas")
+                     % ("" if i == 0 else "-T%d" % (i + 1), acu, int(PALABRAS_POR_SEG_CITA * acu)))
+    quien = (m.get("quien") or "").strip() or (m.get("medio") or "")
     if en:
-        return ("QUOTE PLAN for clip %s (count your words before answering; the verifier rejects short scripts):\n%s\n"
-                "Shape: hook (max 12 words, name the person) → context block 25-40 words → T1 → your block 30-45 words → T2 → "
-                "your block 30-45 words → … → last tramo → punch block 25-35 words → close 15-25 words. Every block of yours "
-                "brings something NEW (fact, earlier quote, consequence). The hook is short; ALL your other blocks are long."
-                % (m["clip"], "\n".join(filas)))
-    return ("PLAN DE LA CITA del clip %s (contá tus palabras antes de responder; el verificador rechaza los guiones cortos):\n%s\n"
-            "Forma: gancho (máx 12 palabras, nombrando a la persona) → bloque de contexto de 25 a 40 palabras → T1 → bloque tuyo "
-            "de 30 a 45 palabras → T2 → bloque tuyo de 30 a 45 palabras → … → último tramo → golpe de 25 a 35 palabras → cierre "
-            "de 15 a 25 palabras. Cada bloque tuyo trae algo NUEVO (dato, lo que dijo antes, la consecuencia). El gancho es "
-            "corto; TODOS tus otros bloques son largos." % (m["clip"], "\n".join(filas)))
+        return ("QUOTE PLAN for clip %s (speaker: %s):\n%s\n"
+                "Shape: hook (max 12 words) → context block 25-40 words that INTRODUCES the speaker (name, show) and what they "
+                "will say → the quote as ONE range that plays straight through (e.g. \"tramo\": \"T1-T3\"), or two ranges with "
+                "ONE block of yours in between → punch block 25-35 words → close 15-25 words."
+                % (m["clip"], quien, "\n".join(filas)))
+    return ("PLAN DE LA CITA del clip %s (habla: %s):\n%s\n"
+            "Forma: gancho (máx 12 palabras) → bloque de contexto de 25 a 40 palabras que PRESENTA a quien habla (nombre, "
+            "programa) y de qué va a hablar → la cita en UN rango que suena de corrido (ej. \"tramo\": \"T1-T3\"), o en dos "
+            "rangos con UN bloque tuyo en el medio → golpe de 25 a 35 palabras → cierre de 15 a 25 palabras."
+            % (m["clip"], quien, "\n".join(filas)))
 
 
 def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None):
@@ -548,9 +570,9 @@ def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None
         txt += [("HEAD OF CONTENT NOTES: " if en else "NOTAS DEL JEFE DE CONTENIDO: ") + json.dumps(
             {k: jefe.get(k) for k in ("gancho_voz_mejorado", "gancho_pantalla_mejorado", "notas_para_el_guionista")}, ensure_ascii=False)]
     txt += ["", ("LENGTH: between %d and %d spoken words in total (without counting the clips). IF YOU USE A CLIP, the length follows "
-                 "the quote instead: at least %d of your words per second of the tramos you use (e.g. tramos totaling 12 s → 108+ words)." if en else
+                 "the quote instead: at least %d of your words per second of the tramos you use (e.g. tramos totaling 12 s → 48+ words)." if en else
                  "LARGO: entre %d y %d palabras habladas en total (sin contar los clips). SI USÁS UN CLIP, el largo lo manda la cita: "
-                 "al menos %d palabras tuyas por cada segundo de los tramos que uses (ej. tramos que suman 12 s → 108 palabras o más).")
+                 "al menos %d palabras tuyas por cada segundo de los tramos que uses (ej. tramos que suman 12 s → 48 palabras o más).")
             % (lo, hi, PALABRAS_POR_SEG_CITA)]
     plan = _plan_cita(mats, idea, en)
     if plan:

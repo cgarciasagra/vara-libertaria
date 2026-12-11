@@ -28,7 +28,7 @@ def preparar_medios(rid, spec):
         shutil.copyfile(src, dst)
         m["src"] = "_media/%s/%s" % (rid, os.path.basename(dst))
 
-    for clave in ("imagen", "imagen2"):           # portada de dos imágenes: arriba y abajo
+    for clave in ("imagen", "imagen2", "tachado"):     # portada: arriba, abajo y lo que va tachado
         if (spec.get("portada") or {}).get(clave):
             copia(spec["portada"][clave])
     for b in spec["beats"]:

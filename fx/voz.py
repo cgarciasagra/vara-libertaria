@@ -199,14 +199,17 @@ def _clip_corto(b, rid, i, t, c):
 
 
 def _tramo(b, rid, i, t, c, cl, orig, dt):
-    """Un tramo exacto de la cita (ver vl.clips.tramos). Deja en b['_corte'] = [a, z] para que el video muestre ESE momento."""
+    """Un tramo exacto de la cita, o un rango de tramos seguidos que suena de corrido ("1-3"; ver vl.clips.tramos).
+    Deja en b['_corte'] = [a, z] para que el video muestre ESE momento."""
     from vl import clips
     tr = clips.tramos(b["clip"], float((c.get("fx") or {}).get("tramo_max_s", 8.5)))
-    x = next((x for x in tr if int(x["n"]) == int(b["tramo"])), None)
-    if not x:
+    r = clips.rango_tramos(b["tramo"])
+    sel_tr = [x for x in tr if r and r[0] <= int(x["n"]) <= r[1]]
+    if not sel_tr:
         log("⚠️ El clip %s no tiene tramo %s: uso el corte clásico" % (b["clip"], b["tramo"]))
         return None
-    a, z = float(x["a"]), min(dt, float(x["z"]))
+    x = {"texto": " ".join(t["texto"] for t in sel_tr)}
+    a, z = float(sel_tr[0]["a"]), min(dt, float(sel_tr[-1]["z"]))
     mp3 = os.path.join(SALIDA, "%s-b%02d.mp3" % (rid, i))
     fundido = "afade=t=in:st=0:d=0.05,afade=t=out:st=%.3f:d=0.12" % max(0, z - a - 0.12)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.3f" % a, "-t", "%.3f" % (z - a), "-i", orig,
