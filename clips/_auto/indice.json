@@ -26036,9 +26036,10 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "mitre-20261211-075214",
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T15:24:40-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-11T16:24:35-03:00",
+  "falta_video": false
  },
  "clip-mitre-20261211-0752-1": {
   "archivo": "clips/_auto/clip-mitre-20261211-0752-1.mp3",
@@ -27065,9 +27066,10 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "mitre-20261211-081142",
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T15:24:36-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-11T16:24:35-03:00",
+  "falta_video": false
  },
  "clip-mitre-20261211-0811-1": {
   "archivo": "clips/_auto/clip-mitre-20261211-0811-1.mp3",
@@ -29180,9 +29182,10 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "mitre-20261211-091026",
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T15:24:33-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-11T16:24:35-03:00",
+  "falta_video": false
  },
  "clip-mitre-20261211-0910-1": {
   "archivo": "clips/_auto/clip-mitre-20261211-0910-1.mp3",
@@ -32469,9 +32472,10 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "radio10-20261211-111110",
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T15:23:40-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-11T16:23:54-03:00",
+  "falta_video": false
  },
  "clip-radio10-20261211-1111-1": {
   "archivo": "clips/_auto/clip-radio10-20261211-1111-1.mp3",
@@ -33660,10 +33664,10 @@
   "radio_id": "rivadavia-mediodia",
   "falta_video": true,
   "aire": "2026-12-11T13:31:07-03:00",
-  "video_intentos": 2,
+  "video_intentos": 3,
   "video_estado": "buscando",
   "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T15:23:27-03:00"
+  "video_revisado": "2026-12-11T16:23:44-03:00"
  },
  "clip-rivadavia-mediodia-20261211-1357-0": {
   "archivo": "clips/_auto/clip-rivadavia-mediodia-20261211-1357-0.mp3",
@@ -35874,8 +35878,17 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261211-154510",
   "radio_id": "observador",
-  "falta_video": true,
-  "aire": "2026-12-11T15:25:55-03:00"
+  "falta_video": false,
+  "aire": "2026-12-11T15:25:55-03:00",
+  "video": "clips/_auto/clip-observador-20261211-1545-0.mp4",
+  "audio_de": "youtube",
+  "video_url": "https://www.youtube.com/watch?v=NP7CTBSTvV0&t=9374",
+  "video_seg": 9374.34,
+  "video_r": 0.985,
+  "video_titulo": "🔴EN VIVO #MERCURIALI1079 por EL OBSERVADOR 107.9 con Franco Mercuriali",
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-11T16:29:50-03:00"
  },
  "clip-observador-20261211-1545-1": {
   "archivo": "clips/_auto/clip-observador-20261211-1545-1.mp3",
@@ -36149,8 +36162,17 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261211-154510",
   "radio_id": "observador",
-  "falta_video": true,
-  "aire": "2026-12-11T15:41:25-03:00"
+  "falta_video": false,
+  "aire": "2026-12-11T15:41:25-03:00",
+  "video": "clips/_auto/clip-observador-20261211-1545-1.mp4",
+  "audio_de": "youtube",
+  "video_url": "https://www.youtube.com/watch?v=NP7CTBSTvV0&t=10305",
+  "video_seg": 10305.23,
+  "video_r": 0.982,
+  "video_titulo": "🔴EN VIVO #MERCURIALI1079 por EL OBSERVADOR 107.9 con Franco Mercuriali",
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-11T16:26:36-03:00"
  },
  "clip-observador-20261211-1545-2": {
   "archivo": "clips/_auto/clip-observador-20261211-1545-2.mp3",
@@ -36954,8 +36976,17 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261211-160001",
   "radio_id": "observador",
-  "falta_video": true,
-  "aire": "2026-12-11T15:54:44-03:00"
+  "falta_video": false,
+  "aire": "2026-12-11T15:54:44-03:00",
+  "video": "clips/_auto/clip-observador-20261211-1600-0.mp4",
+  "audio_de": "youtube",
+  "video_url": "https://www.youtube.com/watch?v=NP7CTBSTvV0&t=11101",
+  "video_seg": 11100.97,
+  "video_r": 0.951,
+  "video_titulo": "🔴EN VIVO #MERCURIALI1079 por EL OBSERVADOR 107.9 con Franco Mercuriali",
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-11T16:26:02-03:00"
  },
  "clip-observador-20261211-1600-1": {
   "archivo": "clips/_auto/clip-observador-20261211-1600-1.mp3",
