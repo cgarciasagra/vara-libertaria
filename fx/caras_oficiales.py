@@ -174,8 +174,20 @@ def _clasificar(canal, caras, c):
     return out
 
 
+def _opencv_sano():
+    """En la PC del dueño quedó un OpenCV a medias (sin el detector de caras). Mejor avisar y no gastar descargas."""
+    try:
+        import cv2
+        return hasattr(cv2, "CascadeClassifier") and os.path.exists(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    except Exception:
+        return False
+
+
 def buscar(destino, segundos=1200, por_canal=2):
     from vl.clips import _ytdlp, Bloqueado
+    if not _opencv_sano():
+        log("Caras oficiales: falta el detector de caras de OpenCV en esta PC (el ayudante lo reinstala); no bajo videos")
+        return 0
     c = cfg()
     fin = time.time() + segundos
     vistos = set(_leer(os.path.join(destino, "_vistos.json"), []))
@@ -194,6 +206,7 @@ def buscar(destino, segundos=1200, por_canal=2):
             if time.time() > fin:
                 break
             tmp = tempfile.mkdtemp()
+            hecho = False
             try:
                 ruta = os.path.join(tmp, "v.mp4")
                 _ytdlp(["-f", "bv*[height<=720][ext=mp4]/b[height<=720][ext=mp4]/b[height<=720]", "--download-sections", "*0-600",
@@ -213,13 +226,15 @@ def buscar(destino, segundos=1200, por_canal=2):
                                     "url": "https://youtu.be/%s?t=%d" % (vid, t), "titulo": titulo[:120]}
                     nuevas += 1
                 log("Caras oficiales: %s · %s → %d caras detectadas, %d confirmadas" % (canal["nombre"], titulo[:60], len(caras), len(elegidas)))
+                hecho = True
             except Bloqueado:
                 log("🛑 YouTube pidió verificación: no se esquiva; sigo en la próxima pasada"); raise
             except Exception as e:
                 log("Caras oficiales: no pude procesar %s (%s)" % (vid, str(e)[:150]))
             finally:
                 shutil.rmtree(tmp, ignore_errors=True)
-                vistos.add(vid)
+                if hecho:                      # 11/12: un video que falló se vuelve a intentar en la próxima pasada
+                    vistos.add(vid)
                 _guardar(os.path.join(destino, "_vistos.json"), sorted(vistos))
                 _guardar(os.path.join(destino, "_meta.json"), meta)
     log("Caras oficiales: %d caras nuevas para revisar" % nuevas)
