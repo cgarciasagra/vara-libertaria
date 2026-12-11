@@ -28,6 +28,9 @@ UA = {"User-Agent": "VaraLibertaria/1.0 (tomas de video; https://github.com/cgar
 from .escenas import ESCENAS as TEMAS   # las mismas escenas que usan las fotos: cárcel, tribunal, góndola...
 YOUTUBE = [   # canales oficiales con licencia que permite reutilizar
     {"nombre": "Casa Rosada", "url": "https://www.youtube.com/@casarosada/videos", "credito": "Video: Casa Rosada (CC BY 2.5 AR)"},
+    # 11/12 (dueño): canal oficial de la Presidencia (actos, discursos, cadenas). Son videos propios de quienes aparecen
+    # (Milei, Pettovello, Caputo...): entran por la regla "cuadros de sus propios videos"
+    {"nombre": "Oficina del Presidente", "url": "https://www.youtube.com/@OPRArg/videos", "credito": "Video: Oficina del Presidente"},
 ]
 EXTRA_COMMONS = ""   # palabra que ayuda a la búsqueda en Commons
 
