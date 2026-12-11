@@ -1,0 +1,50 @@
+{
+"id": "mitre-20261211-094931",
+"fecha": "2026-12-11T09:49:31-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 09:49",
+"resumen": "En este tramo del programa se repasan temas de actualidad económica, agropecuaria e internacional. Hacia el final, María Isabel Sánchez presenta el 'resumen blue' con noticias de espectáculos, destacando comentarios humorísticos e irónicos de Eduardo Feinmann sobre los famosos.",
+"hablantes": [
+"el conductor (Eduardo Feinmann)",
+"un columnista (Leandro)",
+"una columnista (María Isabel Sánchez)",
+"un columnista de campo (Martín Esteban)"
+],
+"argumentos": [],
+"momentos": [
+{
+"inicio": "18:04",
+"fin": "18:11",
+"quien": "el conductor",
+"cita": "¿Qué tiene que ver la rodilla con la facultad? ¿Qué es eso? ¿Que andaba como un hombre? No sé. La rodilla con estudiar",
+"tipo": "chicana",
+"tema": "Excusas para dejar de estudiar",
+"por_que_explota": "Genera gracia e indignación por la ocurrencia y la chicana filosa sobre las excusas modernas para abandonar los estudios.",
+"respuesta_posible": "Una genialidad de Feinmann marcando el absurdo de las nuevas generaciones.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1084.0,
+"fin_s": 1091.0,
+"clip": "clip-mitre-20261211-0949-0"
+},
+{
+"inicio": "18:28",
+"fin": "18:32",
+"quien": "el conductor",
+"cita": "Como todos. Todas las chicas y chicos. Así que ya está haciendo algunas cosas. Creo que nunca",
+"tipo": "humor",
+"tema": "Crítica a los jóvenes que quieren estar en la tele",
+"por_que_explota": "Ironiza sobre el deseo universal de la juventud actual de ser famosos y trabajar en los medios sin esfuerzo.",
+"respuesta_posible": "Puro retrato de la época actual por parte del conductor.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 1108.0,
+"fin_s": 1112.0,
+"clip": "clip-mitre-20261211-0949-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
