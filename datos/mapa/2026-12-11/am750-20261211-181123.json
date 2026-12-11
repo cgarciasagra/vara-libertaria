@@ -1,0 +1,44 @@
+{
+"id": "am750-20261211-181123",
+"fecha": "2026-12-11T18:11:23-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 18:11",
+"resumen": "En este tramo de la tarde de AM 750, se emite una entrevista al economista Fernando Morra sobre la relación con el FMI, el ajuste y los problemas económicos. Luego se pasa al panorama informativo con noticias sobre el caso cripto, privatizaciones y la expulsión de un diputado español, cerrando con la transición hacia otro programa musical.",
+"hablantes": [
+"el conductor",
+"Fernando Morra (entrevistado, economista y ex viceministro de economía)",
+"Sergio Ibasarra (locutor del panorama informativo)"
+],
+"argumentos": [
+{
+"tesis": "El modelo económico del gobierno actual destruye la industria y no genera el crecimiento prometido.",
+"quien": "Fernando Morra",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Dólar a 1650 pesos",
+"Inflación de la ciudad de 1.6"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:50",
+"fin": "07:09",
+"quien": "Fernando Morra",
+"cita": "no pasó, no pasó y no va a pasar porque no funciona así, no funciona en ningún lado así, cuando vos destruís la obra pública, cuando vos destruís las capacidades de un país, ciencia y tecnología, y además haces un proceso de apertura y no proteges a tus sectores productivos",
+"tipo": "indignacion",
+"tema": "Crítica al modelo económico actual",
+"por_que_explota": "Indigna a los seguidores del gobierno porque afirma categóricamente que el modelo liberal fracasó y destruye la economía real.",
+"respuesta_posible": "Fracasaron ustedes durante décadas dejando el país Argenzuela; el déficit cero y la desregulación son el único camino.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 410.0,
+"fin_s": 429.0,
+"clip": "clip-am750-20261211-1811-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
