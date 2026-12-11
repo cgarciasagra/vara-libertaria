@@ -1,0 +1,135 @@
+{
+ "tema": "Crítica irónica a la oposición y su interna sobre las PASO y las encuestas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Dicen que Patricia mide el doble que el Presidente",
+  "visual": "Primer plano de José Mayans hablando serio en el Congreso, con placa de texto en pantalla",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Expone una frase exagerada y absurda de la oposición sobre encuestas, generando intriga y preparándose para la ironía."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Cita la frase sobre Patricia midiendo el doble que el Presidente."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica el trasfondo de la crisis y cómo armaron la alianza."
+  },
+  {
+   "seg": 20,
+   "funcion": "desarrollo",
+   "que_pasa": "Analiza cómo la hermana de Milei y otros dirigentes manejan el país."
+  },
+  {
+   "seg": 70,
+   "funcion": "giro",
+   "que_pasa": "Introduce la risa de la dirigente opositora al enterarse de las encuestas."
+  },
+  {
+   "seg": 110,
+   "funcion": "remate",
+   "que_pasa": "Ironiza con la idea de sacar a Patricia de la candidatura para solucionar los problemas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 153,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Voz pausada, con fuerte carga de ironía, sarcasmo y tono coloquial"
+ },
+ "recursos": [
+  "primer plano del orador",
+  "placa de texto fija en la parte inferior",
+  "corte a reacción de la oposición riendo"
+ ],
+ "tono": "Sarcástico, burlón y crítico",
+ "remate": "Esa es el espíritu de las PASO",
+ "que_comentan": "Genera debate partidario entre kirchneristas y opositores, festejando la ironía o criticando al oficialismo.",
+ "formula": "Cita exagerada del rival + burla sarcástica sobre sus internas + remate irónico",
+ "por_que_funciono": [
+  "Utiliza el humor y la ironía para exponer contradicciones ajenas.",
+  "Muestra reacciones en video de la oposición que desacreditan su discurso.",
+  "Mantiene una narrativa conversacional y directa."
+ ],
+ "chicanas": [
+  {
+   "texto": "Dicen que Patricia mide el doble que el Presidente",
+   "autor": "José Mayans",
+   "blanco": "Patricia Bullrich y la oposición",
+   "minuto": "0:01",
+   "contexto": "Hablando sobre las encuestas y la suspensión de las PASO",
+   "tipo": "exageracion",
+   "por_que_funciona": "Ridiculiza las mediciones de la oposición exagerando los números."
+  },
+  {
+   "texto": "Nosotros inventamos esto, y dice Milei, nosotros inventamos la libertad avanza",
+   "autor": "José Mayans",
+   "blanco": "Javier Milei",
+   "minuto": "1:02",
+   "contexto": "Criticando la creación de fuerzas políticas opositoras",
+   "tipo": "ironia",
+   "por_que_funciona": "Apunta a la artificialidad del armado político de los libertarios."
+  }
+ ],
+ "transcripcion": "[0:00] ...y por qué eso de las PASO. Las PASO es por la crisis que tenemos en este momento. [0:08] Y por qué Milei que armó una banda que está en el Poder Ejecutivo... [0:15] se da cuenta que no tiene el liderazgo que él pensaba que iba a tener. [0:21] Y entonces dice la hermana de Milei, que es la que está siendo altamente beneficiada... [0:30] y este poniéndole a todos cabeza para abajo... [0:38] El primer lugar es eliminar cualquier candidatura interna. [0:46] Patricia mide bien afuera. [0:54] Nada que venga acá Patricia a hacerse ahora de la extrema derecha porque esto... [1:10] Dice que mide el doble del Presidente, dice un periodista. [1:14] [Risas en sala]. [1:24] Karina habrá visto la encuesta de Patricia. [1:27] Ya mismo saquen las PASO, no va a venir esta mujer ahora a sentarse. [1:42] Fuera Patricia de la candidatura. [1:47] Ese es el espíritu de las PASO.",
+ "afirmaciones": [
+  {
+   "texto": "Dicen que Patricia mide el doble que el Presidente",
+   "quien": "José Mayans",
+   "minuto": "0:01",
+   "dato": "Mide el doble que el Presidente",
+   "se_puede_contrastar": true,
+   "con_que": "Encuestas de opinión pública publicadas en ese período"
+  },
+  {
+   "texto": "Este muchacho tenía 56 puntos, ahora está por debajo de 30 puntos",
+   "quien": "José Mayans",
+   "minuto": "2:09",
+   "dato": "Cayó de 56 a menos de 30 puntos",
+   "se_puede_contrastar": true,
+   "con_que": "Mediciones de intención de voto"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La suspensión de las PASO responde al miedo de la oposición y sus propias internas",
+   "quien": "José Mayans",
+   "datos_citados": [
+    "Resultados de encuestas sobre candidatos opositores",
+    "Declaraciones de dirigentes de la oposición"
+   ]
+  }
+ ],
+ "miniatura": {
+  "texto": "IMPERDIBLE monólogo de Mayans por la suspensión de las PASO. “Dicen que Patricia mide el doble que el Presidente”",
+  "palabras": 18,
+  "cara": "José Mayans con expresión seria y pensativa",
+  "encuadre": "Primer plano",
+  "colores": "Azul marino, blanco y negro",
+  "recursos": [
+   "logo de canal am 1070 El Destape",
+   "placa rectangular inferior con texto destacado"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad al citar una frase picante sobre una figura central de la oposición en medio de un debate caliente."
+ },
+ "id": "jjkjGGulLh4",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "¡HASTA BULLRICH SE RIO! Imperdible monólogo de Mayans sobre la suspensión de las PASO",
+ "fecha": "2026-11-27T05:30:38Z",
+ "vistas": 168686,
+ "likes": 4867,
+ "comentarios": 365,
+ "dur": 154,
+ "formato": "corto",
+ "x": 10.26,
+ "x_debate": 0.71,
+ "url": "https://www.youtube.com/watch?v=jjkjGGulLh4",
+ "analizado": "2026-12-11T12:19:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

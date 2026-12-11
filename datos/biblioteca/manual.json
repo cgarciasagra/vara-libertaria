@@ -1,343 +1,378 @@
 {
  "estructuras": [
   {
-   "id": "indignacion_dato_shock",
-   "nombre": "El Gatillo de Bronca",
-   "cuando_usar": "Para arrancar el reel destruyendo el relato del kirchnerismo o de la opo con un dato que te vuela la cabeza.",
+   "id": "recorrido-morboso-in-situ",
+   "nombre": "Recorrido Morboso In Situ (Cámara en Mano al Curro)",
+   "cuando_usar": "Para denunciar privilegios de la casta, propiedades abandonadas, galpones con cajas o contratos turbios.",
    "pasos": [
-    "0-3s: Gancho con cifra insólita o acusación directa con cara de orto.",
-    "3-15s: Contexto rápido con placa o gráfico oficial en pantalla.",
-    "15-30s: Escalada verbal tirándole toda la artillería al inútil de turno.",
-    "30-45s: Remate irónico o chicana para que el pibe tenga con qué replicar en el grupo de WhatsApp."
+    "0-4s: Gancho visual mostrando el abandono o lujo con frase de sospecha directa.",
+    "5-15s: Movimiento acelerado de cámara revelando detalles que dan bronca (marcas, polvo, expedientes).",
+    "16-30s: Contraste numérico o dato duro de cuánto costó y quién lo pagó.",
+    "31-40s: Remate irónico a cámara dejando en evidencia el saqueo."
    ],
-   "gancho_modelo": "Tirarte 33 mil empresas cerradas de una y preguntarle a tu cuñado peronista si esto es la 'solidaridad'.",
-   "duracion_ideal": "35",
+   "gancho_modelo": "Primer plano a una cerradura o portón: 'Esto estuvo cerrado 15 años y mirá con la que se quedaron'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
-    "Placa con número gigante en rojo",
-    "Zoom in a la cara",
-    "Subtítulos dinámicos palabra por palabra"
+    "Cámara en mano inestable",
+    "Zoom rápido a expedientes o marcas caras",
+    "Texto estático en rojo y blanco con datos duros"
    ],
    "ejemplos": [
-    "5NG39bIJ6qw",
-    "Y7MMkLeunj4",
-    "Feavu-fGS9U"
+    "77ILuXWc8yY",
+    "fhxBSYPVkWU"
    ],
-   "canales": 4,
-   "fuerza": 38.5,
-   "provoca": "Comentarios del rival caliente puteando y compartidos de los nuestros diciendo 'basado'."
+   "canales": 1,
+   "fuerza": 30.02,
+   "provoca": "Indignación visceral, viralización masiva por WhatsApp y debate con el peronismo sobre corrupción."
   },
   {
-   "id": "pregunta_canchera_tabu",
-   "nombre": "La Chicana Técnica",
-   "cuando_usar": "Cuando querés explicar un quilombo de la casta o un curro del Estado usando términos de guita que nadie registra pero con una pregunta que los deja en offside.",
+   "id": "dato-shock-destroza-relato",
+   "nombre": "Dato Shock Destroza Relato",
+   "cuando_usar": "Para liquidar una narrativa económica opositora usando números oficiales o quiebres de tendencia irrefutables.",
    "pasos": [
-    "0-3s: Pregunta picante con insulto menor ('¿Qué carajo le presentás...?') o misterio.",
-    "3-15s: Desarrollo con jerga empresarial o de poder sin filtros.",
-    "15-30s: Giro inesperado o burla directa a la oposición.",
-    "30-50s: Cierre celebrando el triunfo nacional o la viveza criolla bien aplicada."
+    "0-3s: Afirmación tajante que desafía el sentido común del rival.",
+    "4-15s: Pantalla dividida con gráfico oficial o recorte de documento mientras el orador explica con convicción.",
+    "16-30s: Explicación de la conducta del mercado o del consumidor en criollo.",
+    "31-40s: Frase final de knockout para cerrar la discusión sin derecho a réplica."
    ],
-   "gancho_modelo": "¿Qué es lo que la casta no quiere que sepas de las licitaciones?",
-   "duracion_ideal": "45",
+   "gancho_modelo": "Orador mirando a cámara: 'Te dijeron que se fundía todo, pero mirá este gráfico que el peronismo te esconde'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
-    "Pantalla dividida",
-    "Micrófono de estudio a la vista",
-    "Cortes secos entre planos"
+    "Pantalla dividida con gráficos oficiales en HD",
+    "Zoom in a la cara en momentos clave",
+    "Subtítulos dinámicos resaltados en amarillo o verde"
+   ],
+   "ejemplos": [
+    "yh7SB6AwPq8",
+    "HafOqQOlMfc",
+    "XVzkfFs8KHY"
+   ],
+   "canales": 2,
+   "fuerza": 19.33,
+   "provoca": "Munición pura para el votante libertario; los peronistas quedan pedaleando en el aire buscando excusas metodológicas."
+  },
+  {
+   "id": "pregunta-tabu-y-anecdota-sin-filtro",
+   "nombre": "Pregunta Tabú y Anécdota Sin Filtro",
+   "cuando_usar": "En streams políticos con invitados que conocen las cloacas del poder, diplomacia o grandes negociados.",
+   "pasos": [
+    "0-4s: Interrogante agresivo o uso de insulto coloquial sobre un tema intocable.",
+    "5-20s: Relato en primera persona con jerga cruda y detalles de reuniones a puertas cerradas.",
+    "21-35s: Giro inesperado o ridículo que deja mal parada a la vieja política.",
+    "36-45s: Risas o remate lapidario del conductor."
+   ],
+   "gancho_modelo": "Streamer con auriculares: '¿Qué carajo le vas a vender a una potencia si gobernaste 20 años con cepo?'.",
+   "duracion_ideal": "40-50s",
+   "recursos": [
+    "Primer plano cerrado del invitado",
+    "Cortes dinámicos al conductor reaccionando",
+    "Micrófonos Shure a la vista que dan estatus de stream profesional"
    ],
    "ejemplos": [
     "3mhIyyc_01c",
     "qDROr9qx6o0",
-    "k5e__4OwPzI"
+    "9YEPCm-_uMs"
    ],
-   "canales": 3,
-   "fuerza": 27.8,
-   "provoca": "Sensación de que la tenés clara y debates larguísimos defendiendo la gestión."
+   "canales": 1,
+   "fuerza": 19.14,
+   "provoca": "Fascinación por el detrás de escena; se comparte como revelación de cómo funciona el poder real."
   },
   {
-   "id": "falsa_tragedia_bajada",
-   "nombre": "El Pifie K",
-   "cuando_usar": "Para reírte abiertamente de las contradicciones de los kukas, usando material ajeno y la reacción en vivo de los streamers.",
+   "id": "ridiculizacion-de-archivo-coral",
+   "nombre": "Ridiculización de Archivo con Reacción Coral",
+   "cuando_usar": "Para exponer una burrada, contradicción o momento patético de un dirigente o periodista opositor.",
    "pasos": [
-    "0-3s: 'Mala noticia para la mesa...' con tono de velorio.",
-    "3-15s: Reproducción del video bizarro del oponente que se pisa solo.",
-    "15-35s: Reacción coral del equipo cargando y analizando la opereta.",
-    "35-50s: Remate lapidario para liquidar el tema."
+    "0-4s: Streamer presenta una 'tragedia' con sarcasmo total.",
+    "5-15s: Clip del rival cometiendo el furcio o llorando por perder privilegios.",
+    "16-30s: Reacción en vivo en pantalla dividida con caras de asombro y risas de fondo.",
+    "31-40s: Apodo demoledor o chicana en patota que sella la humillación."
    ],
-   "gancho_modelo": "Mala noticia para la mesa... Cerró el antro comunista que bancabas con la nuestra.",
-   "duracion_ideal": "40",
+   "gancho_modelo": "'Mala noticia para los kukas: acaban de quebrar su propio relato en vivo'.",
+   "duracion_ideal": "30-40s",
    "recursos": [
-    "Split screen (pantalla dividida)",
-    "Risas en off",
-    "Texto resaltado en rojo furioso"
-   ],
-   "ejemplos": [
-    "9srpIX5z6N0",
-    "k4JjdyfyKt4",
-    "C-5gXleg030"
-   ],
-   "canales": 2,
-   "fuerza": 15.2,
-   "provoca": "Muchísimos compartidos en historias y puteadas de los opositores que saltan a defender lo indefendible."
-  },
-  {
-   "id": "hallazgo_documental_misterio",
-   "nombre": "La Cacería de Ñoquis",
-   "cuando_usar": "Para mostrar investigaciones, contratos ocultos, propiedades abandonadas o curros de la política con clima de película de terror para el choreo.",
-   "pasos": [
-    "0-3s: Frase al hueso sobre propiedades, lujos sin usar o documentos secretos.",
-    "3-20s: Recorrido de cámara in situ o pase de páginas con datos duros.",
-    "20-40s: Revelación de la falta de uso o del negociado detrás.",
-    "40-60s: Cierre con indignación generalizada."
-   ],
-   "gancho_modelo": "En este galpón me encontré con carpetas enteras de terrenos que nunca escrituraron.",
-   "duracion_ideal": "50",
-   "recursos": [
-    "Cámara en mano",
-    "Toma cenital de papeles",
-    "Zoom sobre detalles escandalosos"
-   ],
-   "ejemplos": [
-    "77ILuXWc8yY",
-    "fhxBSYPVkWU",
-    "cstFQu3A3H4"
-   ],
-   "canales": 2,
-   "fuerza": 26.5,
-   "provoca": "Bronca viral y menciones exigiendo explicaciones a los funcionarios."
-  },
-  {
-   "id": "conflicto_callejero_vivo",
-   "nombre": "El Móvil picante",
-   "cuando_usar": "Para exponer la realidad de la calle, discusiones con militantes o situaciones babilónicas donde la gente común se pudre de todo.",
-   "pasos": [
-    "0-3s: Título gigante en placa con chicana ('El chiste se cuenta solo') o cruce en vivo.",
-    "3-20s: Testimonio crudo o pelea verbal con autoridad/transeúnte.",
-    "20-40s: Escalada del bardo sin cortes limpios para dar sensación de caos real.",
-    "40-55s: Cierre bajando línea política partidaria."
-   ],
-   "gancho_modelo": "Te metés en el medio de un operativo y la gente te dice en la cara que no da más.",
-   "duracion_ideal": "45",
-   "recursos": [
-    "Banner inferior permanente con comillas",
-    "Cámara inestable",
-    "Audio crudo"
-   ],
-   "ejemplos": [
-    "V5hTCmy1gIs",
-    "o_Vy9YWJs6A",
-    "HSv-CCv6ZTc"
-   ],
-   "canales": 3,
-   "fuerza": 13.4,
-   "provoca": "Debates partidarios violentos en los comentarios y alta retención por el morbo."
-  },
-  {
-   "id": "analisis_editado_humor",
-   "nombre": "El Edits de Destrucción",
-   "cuando_usar": "Para demoler discursos largos de funcionarios recortando sus peores partes y sumando reacciones picantes de estudio.",
-   "pasos": [
-    "0-3s: Anticipar que lo que vas a mostrar es una obra maestra de la edición.",
-    "3-20s: Fragmento del político derrapando o diciendo una incoherencia.",
-    "20-40s: Reacción inmediata del panel con caras de incredulidad y chicanas.",
-    "40-50s: Remate corto."
-   ],
-   "gancho_modelo": "Hicieron un edit perfecto de lo que tardó en responder la guita que se robaron.",
-   "duracion_ideal": "40",
-   "recursos": [
-    "Cortes hiper rápidos",
-    "Zoom en la cara del panelista",
-    "Zócalos ácidos"
+    "Pantalla partida (video arriba, mesa abajo)",
+    "Efectos de sonido de risas y freeze frames",
+    "Zooms abruptos a la boca o los ojos del humillado"
    ],
    "ejemplos": [
     "6eLfA6KcHZ8",
-    "y0tmRqBlY30",
-    "par2yCpec4A"
+    "9srpIX5z6N0",
+    "k4JjdyfyKt4",
+    "ScKhVTxSEpY"
    ],
-   "canales": 3,
-   "fuerza": 15.3,
-   "provoca": "Risas de nuestro lado y enojo absoluto de los trolls del gobierno anterior."
+   "canales": 2,
+   "fuerza": 10.42,
+   "provoca": "Sensación de fiesta y victoria cultural; el libertario se caga de risa y el peronista entra a putear por falta de respeto."
   },
   {
-   "id": "anecdota_viaje_bizarro",
-   "nombre": "La Anécdota Inimaginable",
-   "quando_usar": "Para narrar situaciones insólitas del poder o de la farándula que terminan dejando mal parado a algún intocable o mostrando una genialidad secreta.",
+   "id": "indignacion-frontal-contra-establishment",
+   "nombre": "Indignación Frontal contra el Relato Hegemónico",
+   "cuando_usar": "Ante fraudes regionales, bajadas de línea progresistas o doble moral de los medios tradicionales.",
    "pasos": [
-    "0-3s: Frase bomba sobre un encuentro inesperado ('Yo me enteré que vos lo hiciste reír a...').",
-    "3-20s: Contexto del viaje o la situación internacional/local.",
-    "20-40s: Revelación de la frase bizarra o el momento incómodo.",
-    "40-60s: Repercusión y cierre con moraleja cómica."
+    "0-3s: Desmentida visceral gritada a cámara desarmando la tesis oficial.",
+    "4-15s: Acusación directa con nombres y apellidos contra jueces, dictadores o referentes progres.",
+    "16-30s: Encadenamiento de preguntas retóricas con tono de enojo genuino.",
+    "31-45s: Frase final de batalla llamando a no agachar la cabeza."
    ],
-   "gancho_modelo": "Cuando te enterás que en plena reunión cumbre le tiraron un chiste que no podés creer.",
-   "duracion_ideal": "50",
+   "gancho_modelo": "'¿Por qué te dicen que ganaron limpiamente? ¡Porque son una manga de chantas!'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
-    "Subtítulos dinámicos palabra por palabra",
-    "Material de archivo de color",
-    "Gestos exagerados"
+    "Primer plano hiper cerrado con gesticulación marcada",
+    "Subtítulos gigantes palabra por palabra resaltados en rojo vivo",
+    "Cortes veloces eliminando cualquier silencio"
    ],
    "ejemplos": [
-    "YEYsI714XgA",
-    "k5e__4OwPzI",
-    "hoOMfe3ONZc"
+    "Y7MMkLeunj4",
+    "kXIcpVhZp1M",
+    "C-5gXleg030"
    ],
-   "canales": 3,
-   "fuerza": 42.4,
-   "provoca": "Comentarios de asombro y compartidos masivos por lo bizarro de la situación."
+   "canales": 2,
+   "fuerza": 13.23,
+   "provoca": "Sentido de pertenencia combativo; alta tasa de comentarios fanáticos y puteadas de militantes k."
   },
   {
-   "id": "testimonio_primer_plano_drama",
-   "nombre": "El Testimonio Devastador",
-   "quando_usar": "Para apelar a la fibra íntima o al colapso de un laburante frente a situaciones extremas, vinculándolo de forma directa con la gestión.",
+   "id": "cruce-de-panel-parada-de-carro",
+   "nombre": "Cruce de Panel (Pintada de Cara en Vivo)",
+   "cuando_usar": "Cuando un libertario o periodista aliado frena en seco a un operador o le desarma la chicana en su propia cara.",
    "pasos": [
-    "0-3s: Declaración al límite ('Yo estoy acá por mi amigo...' o 'Estuve a cinco horas de que me amputen...').",
-    "3-20s: Relato de los hechos en primera persona sin filtro.",
-    "20-40s: Acusación directa al responsable (empresa, político, sistema).",
-    "40-60s: Cierre pidiendo justicia o cambio total."
+    "0-3s: Zócalo agresivo que anticipa la domada.",
+    "4-15s: Argumento tibio o provocador del panelista rival creyendo que acorrala.",
+    "16-30s: Interrupción tajante del aliado con datos duros o lógica aplastante que lo deja mudo.",
+    "31-40s: Primer plano a la cara de desconcierto del oponente sin saber qué responder."
    ],
-   "gancho_modelo": "Perdí todo por culpa de la burocracia estatal y hoy te lo cuento sin anestesia.",
-   "duracion_ideal": "55",
+   "gancho_modelo": "Zócalo gigante en mayúsculas: 'LE FUE A MOJAR LA OREJA Y TERMINÓ PIDIENDO LA HORA'.",
+   "duracion_ideal": "30-40s",
    "recursos": [
-    "Primer plano sostenido",
-    "Transición de B&W a color",
-    "Audio ultra claro"
+    "Zócalo televisivo en amarillo o rojo con tipografía pesada",
+    "Plano y contraplano veloz",
+    "Zoom lento a la cara de derrota del rival"
    ],
    "ejemplos": [
-    "Feavu-fGS9U",
-    "o_Vy9YWJs6A",
-    "hTIulBul4MQ"
+    "cTvqNHuiQzg",
+    "6mNmK_2RxkE",
+    "QY5GwQ_N8mA"
    ],
-   "canales": 3,
-   "fuerza": 47.4,
-   "provoca": "Empatía gigante, comentarios de apoyo emocional y bronca contra el sistema."
+   "canales": 1,
+   "fuerza": 9.1,
+   "provoca": "Sensación de revancha; es el clip que el pibe le manda al grupo de WhatsApp familiar para callar a los demás."
   },
   {
-   "id": "ataque_frontal_entrevista",
-   "nombre": "El K,O, en la Propia Cara",
-   "quando_usar": "Para arrancar con un invitado o entrevistado que te tira una granada en el estudio o te putea al aire en el propio medio.",
+   "id": "vox-populi-trolleo-inesperado",
+   "nombre": "Vox Populi con Salida Disruptiva (Trolleo Callejero)",
+   "cuando_usar": "Para mostrar el verdadero termómetro de la calle que los medios tradicionales intentan ocultar.",
    "pasos": [
-    "0-3s: Insulto o rechazo explícito al cronista o al medio ('Aborrezco C5N').",
-    "3-15s: Tensión en el aire con primer plano de reacciones.",
-    "15-30s: Giro hacia una declaración picante o defensa de postura.",
-    "30-40s: Cierre cortante."
+    "0-3s: El movilero opositor encara a un ciudadano común buscando que se queje.",
+    "4-12s: Quiebre inmediato: el entrevistado ataca al canal o banca las reformas con una frase picante.",
+    "13-25s: El cronista intenta remarla visiblemente incómodo mientras el tipo no retrocede ni un milímetro.",
+    "26-35s: Remate descolocado y corte seco."
    ],
-   "gancho_modelo": "Te vienen a hacer una nota para chicurearte y los frentas diciéndoles que odiás su canal.",
-   "duracion_ideal": "35",
+   "gancho_modelo": "El tipo agarra el micrófono de C5N o Crónica: 'Hola, mirá, la verdad aborrezco este canal'.",
+   "duracion_ideal": "25-35s",
    "recursos": [
-    "Zoom rápido a la cara",
-    "Cortes entre entrevistador y entrevistado",
-    "Subtítulos en rojo"
+    "Cámara al hombro en plena calle",
+    "Subtítulos inmediatos palabra por palabra",
+    "Corte rápido en el segundo exacto de la máxima tensión"
    ],
    "ejemplos": [
     "ZKJj98i4eTo",
-    "cTvqNHuiQzg",
-    "HSv-CCv6ZTc"
+    "5NG39bIJ6qw",
+    "V5hTCmy1gIs"
    ],
    "canales": 2,
-   "fuerza": 11.4,
-   "provoca": "Comentarios divididos a morir y carcajadas de los seguidores por la audacia."
+   "fuerza": 16.56,
+   "provoca": "Risas explosivas de la comunidad afín; expone la manipulación de los canales tradicionales."
   },
   {
-   "id": "orgullo_institucional_fuerzas",
-   "nombre": "La Apología Patriótica",
-   "quando_usar": "Para generar clima de épica nacional, orden y respeto a las fuerzas de seguridad o hitos institucionales.",
+   "id": "anuncio-de-gestion-contra-el-caos",
+   "nombre": "Anuncio de Gestión contra el Caos Previo",
+   "cuando_usar": "Para comunicar desregulaciones, baja de gastos o soluciones pragmáticas a problemas de las pymes.",
    "pasos": [
-    "0-3s: Llamado Solemne ('A todos los hombres y mujeres de las fuerzas...').",
-    "3-20s: Despliegue visual masivo de operativos, desfiles o barcos.",
-    "20-40s: Frase fuerte sobre soberanía o autoridad recuperada.",
-    "40-50s: Cierre eufórico con música épica."
+    "0-4s: Pregunta directa sobre qué medida real se acaba de tomar.",
+    "5-18s: Exposición del curro o la traba burocrática nefasta que existía antes.",
+    "19-35s: Explicación de la solución concreta con plazos, tasas o desregulación total.",
+    "36-45s: Remate de optimismo productivo: 'Así se saca el país adelante'."
    ],
-   "gancho_modelo": "El día que las fuerzas volvieron a tener el respeto que se merecen.",
-   "duracion_ideal": "45",
+   "gancho_modelo": "'¿Querías saber cómo se termina con la extorsión a las pymes? Escuchá esto'.",
+   "duracion_ideal": "40-50s",
    "recursos": [
-    "Tomas aéreas y de desfiles",
-    "Música épica de fondo",
-    "Subtítulos dinámicos de colores"
+    "Pantalla dividida con gráficos o mapas de Argentina",
+    "Gestos firmes y tono de ejecutividad empresarial",
+    "Zócalo explicativo con resumen de 3 ítems"
    ],
    "ejemplos": [
-    "5VTdwlIVESU",
+    "La632h74Hk8",
+    "HafOqQOlMfc"
+   ],
+   "canales": 1,
+   "fuerza": 18.8,
+   "provoca": "Credibilidad técnica; desmonta el argumento de que 'no hay plan de gobierno'."
+  },
+  {
+   "id": "burla-visual-a-la-falta-de-gente",
+   "nombre": "Burla Visual a la Falta de Convocatoria (Pinchada de Globo)",
+   "cuando_usar": "Cuando la oposición o el sindicalismo organiza una marcha o acto y fracasa rotundamente.",
+   "pasos": [
+    "0-3s: Frase hiperbólica en tono de cargada futbolera.",
+    "4-15s: Toma aérea cenital o plano abierto mostrando calles vacías y tres gatos locos.",
+    "16-25s: Contraste con lo que decían sus propios medios militantes.",
+    "26-30s: Sonido cómico o remate: 'No fue ni la madre'."
+   ],
+   "gancho_modelo": "'¡PARÁ! Mirá el 'acto multitudinario' que armaron hoy... no fue ni el loro'.",
+   "duracion_ideal": "25-30s",
+   "recursos": [
+    "Toma cenital tipo drone o foto satelital en alta",
+    "Placa brillante inferior con tipografía cómica",
+    "Efecto de sonido de viento desértico o grillos"
+   ],
+   "ejemplos": [
+    "y0tmRqBlY30"
+   ],
+   "canales": 1,
+   "fuerza": 15.14,
+   "provoca": "Desmoralización total de la militancia rival y festejo desaforado en redes libertarias."
+  },
+  {
+   "id": "desglose-de-encuesta-humillacion",
+   "nombre": "Desglose de Encuesta con Sentencia Final",
+   "cuando_usar": "Publicación de números donde el kirchnerismo colapsa o Milei arrasa en territorio hostil.",
+   "pasos": [
+    "0-4s: Titular catástrofe para la oposición leyendo tapa de diario o consultora.",
+    "5-18s: Desglose rápido de números de los principales caciques opositores mostrando su techo bajo.",
+    "19-30s: Comparación directa que demuestra que el modelo anterior no vuelve más.",
+    "31-40s: Cierre tajante del conductor mirando a los ojos a la audiencia."
+   ],
+   "gancho_modelo": "'Hasta sus propios diarios lo tienen que admitir: mirá los números que acaban de salir'.",
+   "duracion_ideal": "35-40s",
+   "recursos": [
+    "Placa estática con porcentajes en tamaño extragrande",
+    "Conductor gesticulando con papeles o tablet en mano",
+    "Zoom in al titular del diario"
+   ],
+   "ejemplos": [
+    "eTFWYok2gT0",
+    "jjkjGGulLh4"
+   ],
+   "canales": 2,
+   "fuerza": 14.16,
+   "provoca": "Validación colectiva y optimismo electoral; refuta el microclima de Twitter."
+  },
+  {
+   "id": "epica-soberana-y-fuerzas-del-cielo",
+   "nombre": "Épica Institucional (Orgullo Patriótico y Militar)",
+   "cuando_usar": "Equipamiento militar, compras de cazas, actos con veteranos de Malvinas o respaldo a las fuerzas de seguridad.",
+   "pasos": [
+    "0-4s: Frase solemne que apela a un cambio de era histórica.",
+    "5-18s: Tomas cinematográficas de desfiles, aviones o uniformados marchando con paso firme.",
+    "19-35s: Discurso encendido que reivindica el orden, la soberanía y la autoridad.",
+    "36-45s: Cierre eufórico con la consigna presidencial o marcha patriótica de fondo."
+   ],
+   "gancho_modelo": "'Después de 40 años de ninguneo, Argentina vuelve a ponerse de pie ante el mundo'.",
+   "duracion_ideal": "40-50s",
+   "recursos": [
+    "Planos detalle de insignias, banderas y armas",
+    "Música marcial o ambiental cinematográfica in crescendo",
+    "Subtítulos dorados o blancos con reborde oscuro"
+   ],
+   "ejemplos": [
     "IaFleXXG0Ek",
-    "polny2HGCEo"
+    "5VTdwlIVESU",
+    "aU9hB7do_I0"
    ],
-   "canales": 2,
-   "fuerza": 7.1,
-   "provoca": "Mensajes de apoyo incondicional, banderas argentinas en los comentarios y orgullo."
+   "canales": 1,
+   "fuerza": 6.94,
+   "provoca": "Piel de gallina en el público nacionalista/libertario; compartidos en estados de WhatsApp de adultos y jóvenes."
   },
   {
-   "id": "ironia_absurda_cotidiana",
-   "nombre": "El Blooper Absurdo",
-   "quando_usar": "Para arrancar con una huevada total, una queja exagerada sobre tareas de la vida diaria o un sketch con tintes de comedia pura.",
+   "id": "triunfo-judicial-festejo-doma",
+   "nombre": "Festejo del Triunfo Judicial frente a la Censura",
+   "cuando_usar": "Cuando la justicia desestima una denuncia persecutoria del peronismo contra libertarios o periodistas independientes.",
    "pasos": [
-    "0-3s: Queja terminante sobre algo inservible ('Me cansa mucho y solo no puedo').",
-    "3-20s: Tutorial o relato caótico con cero lógica.",
-    "20-40s: Giro bizarro con efectos de sonido.",
-    "40-60s: Bucle o remate circular."
+    "0-3s: Anuncio de victoria total contra el apriete del Estado o la casta.",
+    "4-15s: Lectura o muestra del fallo judicial en pantalla con zoom al párrafo clave.",
+    "16-28s: Exhibición del video o tuit por el que querían censurar, demostrando lo ridículo de la demanda.",
+    "29-40s: Festejo colectivo burlándose de la guita que gastó el político demandante."
    ],
-   "gancho_modelo": "Hacerse el superado cocinando algo básico y terminar pidiendo a gritos ayuda psicológica.",
-   "duracion_ideal": "50",
+   "gancho_modelo": "'Nos quisieron meter presos por decir la verdad, pero la justicia les dio un cachetazo histórico'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
-    "Cámara rápida",
-    "Efectos de sonido de cartoon",
-    "Plano medio en cocina o estudio"
+    "Captura del documento judicial con resaltador digital",
+    "Pantalla dividida con 3 o 4 integrantes festejando",
+    "Música festiva o de victoria"
    ],
    "ejemplos": [
-    "j_x2ErEBVdY",
-    "2hVPiqLZvJI",
-    "zzLQplU1tjs"
+    "eTsIaSR0bxA"
    ],
-   "canales": 2,
-   "fuerza": 74.5,
-   "provoca": "Risas sanas, identificación total del público joven y etiquetas masivas a amigos."
+   "canales": 1,
+   "fuerza": 3.22,
+   "provoca": "Solidaridad del núcleo duro, orgullo identitario y humillación para el dirigente demandante."
   }
  ],
  "reglas_de_oro": [
-  "Arrancá siempre con la frase más picante, el insulto menor o el dato de shock en los primeros 2 segundos; nunca saludes ni digas 'Hola, ¿qué tal?'.",
-  "Usá subtítulos dinámicos palabra por palabra, resaltando en rojo o amarillo brillante los conceptos clave, nombres de políticos o cifras.",
-  "El formato vertical (9:16) manda siempre: meté split screen o poné al streamer reaccionando arriba y el video bizarro abajo para no perder retención.",
-  "Si hablás de economía o política, tirá un número duro o una chicana letal antes del minuto para que el pibe tenga con qué atender al cuñado peronista en la cena.",
-  "El ritmo visual tiene que cambiar cada 3 segundos: meté zoom in a la cara, cambio de plano o placa de texto para evitar que el usuario haga scroll.",
-  "No tengas miedo de usar jerga de streaming, chicanas pesadas o apodos despectivos a la casta; el público de 18 a 45 odia lo acartonado.",
-  "Cuando reacciones a un opositor, poné su peor cara en primer plano y burlate de sus contradicciones de forma coral (con risas en off o comentarios cruzados).",
-  "Los videos que superan x30 el promedio combinan drama humano extremo o anécdotas bizarras de personajes conocidos con un montaje cinematográfico.",
-  "Si usás material de archivo de canales tradicionales (C5N, Mitre, etc.), recortá solo la parte donde derrapan o se pisa el operador político.",
-  "El cierre nunca tiene que ser tibio: terminá con una frase lapidaria, un remate irónico o una chicana directa que deje al rival sin respuestas.",
-  "La iluminación y el audio tienen que ser impecables en el estudio, pero si usás videos de la calle, el formato crudo y desprolijo aporta verosimilitud.",
-  "Apelá a la indignación colectiva o a la complicidad del grupo; el espectador quiere sentir que forma parte de una banda que está ganando la discusión cultural."
+  "Los primeros 2 segundos definen el reel: arrancá a mitad de una frase detonante o con un insulto coloquial bien metido, nunca saludando.",
+  "Todo número abstracto hay que bajarlo al bolsillo: no digas 'déficit fiscal', decí 'la maquinita que te comía el sueldo del supermercado'.",
+  "El rival tiene que verse derrotado por sus propias palabras: mostrá el clip de archivo de ellos antes de tu remate.",
+  "El subtitulado no es adorno, es ritmo: palabra por palabra, dinámico, con palabras de impacto (plata, robo, preso, libertad) resaltadas en amarillo o rojo.",
+  "Cero silencios muertos: recortá las respiraciones, cada pausa de más de 0.3 segundos se limpia en la edición vertical.",
+  "Zoom in constante: cada vez que el orador enfatiza un punto o tira un remate sarcástico, meté un reencuadre del 115% al 125% a su cara.",
+  "La pantalla partida multiplica la retención: si mostrás un archivo del kirchnerismo, poné abajo o arriba la jeta del streamer reaccionando en vivo.",
+  "Lenguaje rioplatense visceral: usá las palabras que la gente dice en el asado ('curro', 'zafar', 'domada', 'papelón', 'afano'), nada de lenguaje corporativo.",
+  "El zócalo permanente funciona como ancla: los primeros 3 segundos la gente lee antes de subir el volumen.",
+  "Doble cámara o cambio de plano cada 4 a 6 segundos para reiniciar la atención del cerebro en scrolleo.",
+  "Cerrá con una conclusión que arme bardo: el remate tiene que forzar al espectador a escribir en los comentarios o mandárselo al cuñado."
  ],
  "ganchos": [
   {
-   "patron": "Pregunta agresiva con insulto menor o incredulidad ('¿Qué carajo le presentás...?', '¿Vos crees que soy una boluda?')",
-   "fuerza": 36.8
+   "patron": "Revelación in situ / Curro a la vista ('Mirá lo que me encontré acá adentro')",
+   "fuerza": 30.02
   },
   {
-   "patron": "Dato estadístico alarmante o shock económico en el segundo 0 ('33.000 empresas cerradas', 'Ya cambió la economía')",
-   "fuerza": 25.4
+   "patron": "Dato shock demoledor ('Te mintieron: ya cambió la economía y mirá este número')",
+   "fuerza": 19.33
   },
   {
-   "patron": "Afirmación catástrofe o falsa tragedia absurda ('Mala noticia para la mesa...', 'Estuve a cinco horas de que me amputen la pierna')",
-   "fuerza": 38.2
+   "patron": "Pregunta agresiva con jerga ('¿Qué carajo le vas a presentar a...?')",
+   "fuerza": 19.14
   },
   {
-   "patron": "Ataque frontal a la narrativa o al entrevistador ('¿Por qué no le reconocen a Lula...?', 'Aborrezco C5N')",
-   "fuerza": 14.1
+   "patron": "Trolleo callejero en la cara al cronista ('Aborrezco este canal')",
+   "fuerza": 16.56
   },
   {
-   "patron": "Revelación de secreto, documento o lujo oculto ('SE NOTA QUE NO SE USARON NUNCA', 'En este galpón me encontré...')",
-   "fuerza": 30.0
+   "patron": "Burla despiadada a la convocatoria ('No fue ni el loro')",
+   "fuerza": 15.14
   },
   {
-   "patron": "Anécdota bizarra de viaje o de personaje famoso ('Yo me enteré que vos lo hiciste reír a Xi Jinping')",
-   "fuerza": 20.4
+   "patron": "Indignación visceral sin filtro ('¡Porque son unos chantas y no ganaron nada!')",
+   "fuerza": 13.23
+  },
+  {
+   "patron": "Cruce caliente con zócalo de doma ('Le fue a mojar la oreja y le pintaron la cara')",
+   "fuerza": 9.1
+  },
+  {
+   "patron": "Épica soberana con fuerzas armadas ('Después de 40 años se dio el paso')",
+   "fuerza": 6.94
   }
  ],
  "errores": [
-  "Arrancar saludando cordialmente, diciendo 'Hola a todos, bienvenidos a mi canal de YouTube'.",
-  "Usar un tono monótono, aburrido, académico o de conferenciante universitario sin cambios de ritmo.",
-  "Dejar baches de silencio de más de un segundo sin cortes, zoom o texto en pantalla.",
-  "Hacer defensas tibias de la gestión sin chicanas, datos duros ni confrontación directa.",
-  "Poner subtítulos blancos fijos aburridos que se pierden con el fondo del video.",
-  "Ignorar el humor absurdo, los memes y las cargadas que consume la comunidad libertaria y streamer.",
-  "Usar material institucional largo sin recortar las partes vacías o los discursos formales aburridos.",
-  "Hablarle al espectador de usted en lugar de tutearlo con la confianza de un amigo en el boliche o en el stream."
+  "Empezar con intros institucionales, intros animadas con el logo del canal o diciendo 'hola amigos cómo están'.",
+  "Hablar en neutro o con lenguaje protocolar universitario que duerme al laburante.",
+  "Mostrar un fragmento largo de un político hablando más de 8 segundos sin cortes, subtítulos ni zooms de apoyo.",
+  "Reaccionar con tibieza: el streamer que no toma postura o no gesticula con bronca/risa no rinde en este algoritmo.",
+  "Meter explicaciones macroeconómicas sin gráficos visuales o sin bajarlas a un ejemplo de la vida diaria.",
+  "Fondos planos y estáticos sin micrófonos profesionales, luces de estudio o movimiento de cámara.",
+  "Subtítulos planos y lentos de color blanco que no cambian de color ni se mueven al compás de la voz."
  ],
- "fecha": "2026-12-11T03:15:24-03:00",
- "fichas": 40,
- "modelo": "gemini-3.5-flash-lite"
+ "reglas_miniatura": [
+  "Máximo de 3 a 5 palabras de impacto en la portada, nunca oraciones largas.",
+  "Expresión facial extrema: cara de furia, mandíbula desencajada, risa burlona o gesto de incomodidad absoluta.",
+  "Encuadre en primer plano cerrado (close-up) cortando por arriba del pecho para que la cara ocupe al menos el 45% del espacio.",
+  "Contraste de alto voltaje cromático: fondo oscuro (azul noche o negro) con tipografías en amarillo patito o rojo flúo con reborde negro grueso.",
+  "Uso obligatorio de elementos de credibilidad: zócalo estilo noticiero en la franja inferior o logo del stream reconocido en la esquina superior.",
+  "El texto de la miniatura debe complementar el gancho sin repetir las mismas palabras exactas (abrir intriga, no spoilear).",
+  "Si hay dos personajes enfrentados, usar línea divisoria o recorte de silueta bien iluminada con aura blanca o amarilla."
+ ],
+ "fecha": "2026-12-11T12:24:19-03:00",
+ "fichas": 62,
+ "modelo": "gemini-3.7-flash"
 }

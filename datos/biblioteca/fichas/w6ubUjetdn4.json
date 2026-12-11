@@ -1,0 +1,87 @@
+{
+ "tema": "Pilar Gamboa reacciona y cuenta el detrás de escena de su icónica escena de puteadas en 'División Palermo'",
+ "es_politico": false,
+ "gancho": {
+  "texto": "TENGO UN HIT, EL HIT. ¿EL QUE SE VOLVIÓ KARAOKE?",
+  "visual": "Pedro Rosemblat hablando en la mesa del estudio con Pilar Gamboa",
+  "tipo": "humor",
+  "por_que_engancha": "Genera curiosidad inmediata sobre cuál es el 'hit' viral del que hablan, conectando enseguida con una escena de comedia sumamente popular y catártica."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pedro introduce la escena hit y Pilar pregunta si se refiere a la que se volvió karaoke."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Pantalla partida mostrando la escena original de insultos de 'División Palermo' arriba y la reacción tentada de Pilar abajo."
+  },
+  {
+   "seg": 38,
+   "funcion": "escalada",
+   "que_pasa": "Pedro y Pilar se ríen de lo buena que es la escena y las actuaciones."
+  },
+  {
+   "seg": 44,
+   "funcion": "contexto",
+   "que_pasa": "Pilar revela que se hizo prácticamente en toma única porque viene del teatro y rinde en las primeras tomas."
+  },
+  {
+   "seg": 65,
+   "funcion": "remate",
+   "que_pasa": "Pilar cuenta cómo la gente hace lip-sync y karaoke con los insultos de su personaje en TikTok."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 86,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Distendida, cómplice, llena de risas y anécdotas de backstage"
+ },
+ "recursos": [
+  "Pantalla dividida con clip de ficción arriba y reacción en vivo abajo",
+  "Subtítulos dinámicos en el centro de la pantalla",
+  "Censura humorística con asteriscos en los insultos",
+  "Inserto de contenido viral de streaming para apalancar engagement"
+ ],
+ "tono": "Humorístico, relajado y cómplice",
+ "remate": "Karaoke de escenas que te gustaron.",
+ "que_comentan": "Celebran la genialidad de la serie División Palermo, elogian la actuación de Pilar Gamboa y citan los insultos memorables de la escena.",
+ "formula": "Clip viral ultra popular de ficción + reacción del actor protagonista en vivo + anécdota inédita del detrás de escena",
+ "por_que_funciono": "Aprovecha el furor de una de las escenas más compartidas y citadas del streaming argentino reciente, combinando la catarsis del insulto con la empatía y simpatía de la actriz viéndose a sí misma.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Tengo un hit, el hit. ¿El que se volvió karaoke? ¿Se volvió karaoke? A ver. [0:04] ¡Nunca quise ser directora de esta poronga! ¡Váyanse a la puta madre que las remil parió, conchudas! [0:15] ¡Qué ordinaria! Qué ordinaria que sos, realmente. Mostrando la hilacha a mansalva todos estos años haciéndote la... [0:26] ¡La pelotuda! Porque la única manera de estar en esta secta de pelotudas es hacerse la pelotuda como vos, ¡Mecha! [0:36] Pero Magui, decile algo. [0:38] ¡Ay Dios, qué buenas que son las cuatro! Son increíbles. [0:43] ¡Ay Dios, esa escena! ¡Qué buena! ¿Y sabés qué? Fue casi toma única. ¿Ah sí? Porque claro, ¿entendés? No, y yo vengo también del teatro, entonces soy muy de las primeras tomas. Ya si son... cuando ya se vuelven toma 14, yo ya me cansé. Sí, sí, sí, recuerdo. [0:59] Soy muy de tirar la carne al asador a la primera, pero debe ser por lo del teatro para mí. Lo pienso mucho. Y esta ahora se volvió como una especie de jam de karaoke. Me lo mandaron hace poco, que se ponen... ¿Cómo que hacen lipsync? Sí, le ponen la letra de la escena y hacen 'mandar a la puta, como vos, ¡Mecha!', dice una piba. Lloré de risa cuando la vi. Dije: 'qué divertido hacer un jam de escenas, karaoke de escenas que te gustaron'.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "miniatura": {
+  "texto": "YO VENGO TAMBIÉN",
+  "palabras": 3,
+  "cara": "Pedro Rosemblat sonriendo con complicidad",
+  "encuadre": "Primer plano",
+  "colores": "Fondo rojo y vestimenta oscura",
+  "recursos": [
+   "Logo de Gelatina en la parte superior izquierda",
+   "Subtítulo blanco centrado"
+  ],
+  "por_que_hace_tocar": "Muestra una expresión risueña y relajada típica de un momento divertido de entrevista, invitando a ver de qué se ríen."
+ },
+ "id": "w6ubUjetdn4",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Pilar Gamboa en Comedia",
+ "fecha": "2026-12-06T23:00:18Z",
+ "vistas": 192093,
+ "likes": 6167,
+ "comentarios": 181,
+ "dur": 85,
+ "formato": "corto",
+ "x": 23.33,
+ "x_debate": 0.85,
+ "url": "https://www.youtube.com/watch?v=w6ubUjetdn4",
+ "analizado": "2026-12-11T12:19:20-03:00",
+ "modelo": "gemini-3.7-flash"
+}

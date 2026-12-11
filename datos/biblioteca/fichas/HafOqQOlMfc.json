@@ -1,0 +1,75 @@
+{
+ "tema": "Deuda de enero, vencimientos y financiamiento con el swap chino",
+ "es_politico": true,
+ "gancho": {
+  "texto": "En enero hay un vencimiento de 4.378 millones de dólares.",
+  "visual": "Mujer hablando con micrófono de estudio de radio.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Arranca directo con una cifra millonaria y una pregunta desafiante sobre cómo se va a pagar."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el vencimiento de enero y el interrogante del mercado sobre el pago."
+  },
+  {
+   "seg": 19,
+   "funcion": "prueba",
+   "que_pasa": "El invitado responde desdramatizando los pagos y explicando la estructura financiera."
+  },
+  {
+   "seg": 204,
+   "funcion": "remate",
+   "que_pasa": "Cierra explicando la estrategia de pedir al swap chino para dar certidumbre."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 146,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": true,
+  "voz": "Habla a velocidad normal, tono analítico y didáctico de economista."
+ },
+ "recursos": [
+  "cambio de plano entre entrevistadores e invitado",
+  "micrófono con logo Neura"
+ ],
+ "tono": "serio, explicativo, económico-político",
+ "remate": "Bueno, nuestra tarea es darle certidumbre.",
+ "que_comentan": "Debate sobre la viabilidad del plan financiero y las reservas del Banco Central.",
+ "formula": "pregunta con cifra astronómica + respuesta técnica detallada con desglose de fondos + remate de certidumbre",
+ "por_que_funciono": [
+  "Trata un tema económico complejo con números concretos y desglosados.",
+  "Genera contraste entre la duda de la periodista y la seguridad del ministro."
+ ],
+ "chicanas": [],
+ "transcripcion": "En enero hay un vencimiento de 4.378 millones de dólares [0:02]. La cuenta que tienen algunos colegas es que son recursos previstos por 1.700 [0:07]. Y la gran duda de gente del mercado es cómo se piensa cubrir lo restante, los casi 2.700 millones de dólares a través del swap, vía qué [0:12]? Cuando mirás los números, no, no creo que el mercado dude de ningún pago como el de enero o el de julio [0:23]. El gran salto que hace la a la suba del riesgo país pasa a partir del 2027, es decir, los bonos del 2028 en adelante [0:31]. El tema es que no esté Javier Milei [0:38]. Nosotros tenemos que pagar efectivamente 4.370 millones [0:42]. El programa financiero está perfectamente todo detallado [0:46]. Van a estar entrando entre el fondo y los multilaterales aproximadamente 1.200 millones [0:54]. Después van a estar entrando los otros 1.000 millones que faltaban de los financiamientos que habíamos hecho garantizados con CAF y Fonplata [1:02]. Ahí estamos en los 2.200 millones [1:05]. Entran más o menos los 300 millones de la venta de Aysa, estás en 2.500 millones [1:11]. Y después, de ese número que vos decís de 4.370 millones, 1.800 son intereses [1:19]. Los intereses, nosotros siempre dijimos, los pagamos con el superávit primario [1:23]. No cambió nada en el programa financiero [1:25]. Algunos cuestionan, no, pero ustedes ponen refinanciamiento de los bonos que vencen en el 27, en octubre del 27 [1:37]. Para esa altura ya va a estar claro que el presidente Milei va a reelegir y seguramente ese refinanciamiento sea mucho más fácil [1:45]. Ahora, como nosotros siempre trabajamos con la posibilidad de estar, con la premisa de estar equivocados, siempre, entonces, ¿qué hacemos? Y bueno, le pedimos, ya le pedimos a China 5.000 millones del swap que están ya digamos disponibles [1:58]. O sea, desde 20 y le piden 5 [2:05]. Claro, sí, los 5 con los cinco que ya están aprobados, digamos. Entonces lo que le estamos pidiendo directamente es, bueno, fundémoslo [2:14]. ¿Para qué? Por esto que hablábamos antes, para dar la mayor cantidad de certidumbres posibles. Entonces yo creo que va a haber refinanciamiento. Ahora, el mercado piensa que por ahí no. Bueno, nuestra tarea es darle certidumbre [2:24].",
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Luis Caputo con expresión seria gesticulando con la mano",
+  "encuadre": "plano medio",
+  "colores": "azul y blanco",
+  "recursos": [
+   "logo Neura"
+  ],
+  "por_que_hace_tocar": "Muestra al ministro explicando con autoridad sobre un tema económico sensible."
+ },
+ "id": "HafOqQOlMfc",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "El Gobierno busca asegurar los dólares para los vencimientos de enero 💵",
+ "fecha": "2026-11-26T14:12:37Z",
+ "vistas": 31969,
+ "likes": 826,
+ "comentarios": 63,
+ "dur": 147,
+ "formato": "corto",
+ "x": 16.35,
+ "x_debate": 1.3,
+ "url": "https://www.youtube.com/watch?v=HafOqQOlMfc",
+ "analizado": "2026-12-11T12:13:01-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

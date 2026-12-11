@@ -1,0 +1,93 @@
+{
+ "tema": "Veterano británico devuelve casco argentino de Malvinas en homenaje a la soberanía",
+ "es_politico": true,
+ "gancho": {
+  "texto": "ESTUVO EN MONTE HARRIET.",
+  "visual": "Militar argentino con uniforme de gala hablando frente a bandera y cuadro, subtítulos grandes en pantalla",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Inicia directamente nombrando un punto clave de la guerra de Malvinas (Monte Harriet), captando el interés del público afín."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Militar habla de Monte Harriet en 1982"
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Muestran el casco y entrega a veteranos"
+  },
+  {
+   "seg": 13,
+   "funcion": "prueba",
+   "que_pasa": "Recuento de caídos y homenaje a combatientes"
+  },
+  {
+   "seg": 32,
+   "funcion": "giro",
+   "que_pasa": "Presentación del veterano británico Brian Middleton que devuelve el casco"
+  },
+  {
+   "seg": 54,
+   "funcion": "remate",
+   "que_pasa": "Defensa de la soberanía y cierre institucional con Javier Milei"
+  },
+  {
+   "seg": 114,
+   "funcion": "cierre",
+   "que_pasa": "Mensaje final sobre Malvinas y aplausos"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 115,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Solemne, firme, pausada y emotiva"
+ },
+ "recursos": [
+  "Zócalos de texto dinámicos",
+  "Primer plano de cascos",
+  "Tomas de archivo del acto oficial",
+  "Aplausos del público en la sala"
+ ],
+ "tono": "Patriótico, solemne e institucional",
+ "remate": "POR LA HISTORIA Y POR DERECHO LAS MALVINAS FUERON, SON Y SERÁN ARGENTINAS. VIVA LA PATRIA.",
+ "que_comentan": "Comentarios de apoyo patrio, emoción de veteranos y mensajes nacionalistas de la audiencia libertaria.",
+ "formula": "homenaje bélico + gesto de reconciliación británica + reafirmación de soberanía",
+ "por_que_funciono": [
+  "Toca una fibra nacional muy sensible (Malvinas)",
+  "Combina la emotividad de un gesto británico con la dureza de la reivindicación soberana",
+  "Buena calidad de producción visual y edición ágil en formato vertical."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Este casco estuvo en Monte Harriet. [0:02] En la noche del 11 al 12 de junio de 1982, [0:07] el Regimiento de Infantería 4 y las tropas agregadas combatieron más de 7 horas, [0:13] donde 12 argentinos cayeron y descansan hoy en Darwin. [0:17] Su ejemplo pertenece a la tradición del Ejército Argentino, representada hoy también por la Guardia del Regimiento de Infantería 1. [0:25] Quien reconoce el valor de nuestros soldados es precisamente un hombre que los enfrentó. [0:32] Brian Middleton, veterano británico, decidió devolver este casco como gesto de respeto a sus antiguos adversarios. [0:41] Este casco llega sin nombre y por eso pertenece a todos. Pertenece al soldado que combatió en Harriet, al que cayó y descansa en Darwin, y al que regresó y sigue entre nosotros. [0:54] Pertenece a cada soldado argentino, pertenece a cada argentino. Es herencia de la nación toda, y toda herencia tiene una obligación. [1:04] Para un soldado, ponerse el casco significa asumir una misión; para una nación, recibirlo significa honrar a quienes arriesgaron su vida por la patria. [1:14] La Argentina mantiene por vía diplomática y conforme al derecho internacional el legítimo e irrenunciable reclamo de soberanía sobre las Islas Malvinas, Georgias, Sándwich del Sur y los espacios correspondientes. [1:28] Y bajo la conducción de nuestro presidente, el comandante en jefe de las Fuerzas Armadas, el doctor Javier Milei, lo estamos demostrando con hechos. [1:37] Este casco representó el riesgo de defender la patria; hoy representa el deber de alcanzar por la paz aquello que no pudo solucionarse. [1:48] Por la historia y por derecho las Malvinas fueron, son y serán argentinas. Viva la patria.",
+ "miniatura": {
+  "texto": "LA HISTORIA VUELVE A CASA",
+  "palabras": 5,
+  "cara": "Tres hombres serios de traje y uniforme junto a un casco histórico",
+  "encuadre": "Plano medio formal",
+  "colores": "Azul marino, rojo y dorado",
+  "recursos": [
+   "Logo de La Derecha Diario"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad sobre un objeto histórico de Malvinas que regresa a territorio argentino."
+ },
+ "id": "aU9hB7do_I0",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🇦🇷🥹 Un casco de la Guerra de Malvinas regresó a la Argentina después de 44 años",
+ "fecha": "2026-11-12T22:37:18Z",
+ "vistas": 24877,
+ "likes": 1986,
+ "comentarios": 76,
+ "dur": 124,
+ "formato": "corto",
+ "x": 5.78,
+ "x_debate": 0.52,
+ "url": "https://www.youtube.com/watch?v=aU9hB7do_I0",
+ "analizado": "2026-12-11T12:13:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

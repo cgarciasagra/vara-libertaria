@@ -1,0 +1,100 @@
+{
+ "tema": "Suspensión de vuelos en EE.UU. por falla en el control aéreo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Y hay más de 3000 aviones parados en los Estados Unidos, se suspenden los despegues. ¿Qué pasó, Fer?",
+  "visual": "Mapa con miles de aviones amarillos en vuelo sobre Estados Unidos y zócalo rojo de ALERTA con letras blancas",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Usa una cifra masiva (3000 aviones parados) combinada con una pregunta directa sobre un evento internacional de gran impacto."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación de la cifra de aviones parados y la alerta roja de C5N."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "La periodista explica que EE.UU. suspendió los despegues por una falla en el control aéreo."
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Descarte de ciberataque y mención de circunstancias excepcionales para la seguridad nacional."
+  },
+  {
+   "seg": 55,
+   "funcion": "escalada",
+   "que_pasa": "Repaso de hipótesis circulando (IA, conflictos geopolíticos con Irán/Israel)."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 105,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, periodística, enérgica y seria"
+ },
+ "recursos": [
+  "zócalo rojo de alerta intermitente",
+  "mapa de tráfico aéreo en pantalla",
+  "plano medio de la conductora en estudio"
+ ],
+ "tono": "Urgente, alarmista y periodístico",
+ "remate": "Solo la prohibición de todos los despegues en todos los aeropuertos nacionales en los Estados Unidos.",
+ "que_comentan": "Preocupación general, especulaciones sobre fallas tecnológicas y geopolítica internacional.",
+ "formula": "cifra impactante de un evento global + zócalo de alerta permanente + desarrollo de hipótesis en vivo",
+ "por_que_funciono": "Combina una noticia internacional de alto impacto con un recurso visual llamativo (mapa de aviones) y ritmo dinámico en la conducción.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Y hay más de 3000 aviones parados en los Estados Unidos, se suspenden los despegues. ¿Qué pasó, Fer? [0:07] Así es, Dani, Estados Unidos suspendió todos los despegues del país por una falla en las comunicaciones del control aéreo. Esta es una medida, Dani, que solo se había tomado dos veces anteriormente... [0:21] En esta oportunidad ya se descartó que fuera una alerta de ciberataque... [0:56] Se desconocen los motivos, hay mucha información circulando...",
+ "afirmaciones": [
+  {
+   "texto": "EEUU suspendió los vuelos de salida en todo el país",
+   "quien": "C5N",
+   "minuto": "0:00",
+   "dato": "Más de 3000 aviones parados",
+   "se_puede_contrastar": true,
+   "con_que": "Comunicados oficiales de la FAA (Federal Aviation Administration)"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La suspensión de vuelos responde a una falla crítica en las comunicaciones del control aéreo de EE.UU.",
+   "quien": "C5N",
+   "datos_citados": [
+    "Más de 3000 aviones parados",
+    "Medida tomada solo dos veces antes"
+   ]
+  }
+ ],
+ "miniatura": {
+  "texto": "EEUU suspendió los vuelos de salida en todo el país",
+  "palabras": 11,
+  "cara": "Conductora con expresión seria y preocupada",
+  "encuadre": "Plano medio con gráficos de alerta y mapa de fondo",
+  "colores": "Rojo dominante, negro y blanco",
+  "recursos": [
+   "logo C5N",
+   "franja roja de alerta",
+   "texto grande destacado"
+  ],
+  "por_que_hace_tocar": "Genera alarma inmediata sobre un colapso en la aviación de una potencia mundial."
+ },
+ "id": "6CfrDXgST1c",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "🚨 EEUU suspendió los vuelos de salida en todo el país",
+ "fecha": "2026-11-13T22:48:21Z",
+ "vistas": 46847,
+ "likes": 611,
+ "comentarios": 41,
+ "dur": 107,
+ "formato": "corto",
+ "x": 6.79,
+ "x_debate": 0.45,
+ "url": "https://www.youtube.com/watch?v=6CfrDXgST1c",
+ "analizado": "2026-12-11T12:19:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

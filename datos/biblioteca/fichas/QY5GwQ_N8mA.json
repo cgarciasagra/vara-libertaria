@@ -1,0 +1,131 @@
+{
+ "tema": "Cruce en la mesa televisiva entre María O'Donnell y Gabriel Anello por las agresiones verbales de Javier Milei y los límites al discurso presidencial.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "MARÍA O'DONNELL LE PUSO LOS PUNTOS A ANELLO: 'ES UN MONTÓN'",
+  "visual": "Juana Viale gesticulando en la cabecera de la mesa con un zócalo que anticipa la pelea entre los periodistas invitados.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Promete un choque directo entre una periodista crítica del gobierno (O'Donnell) y un periodista afín o justificador (Anello) en el prime time televisivo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Juana Viale pregunta cómo se puede regular el comportamiento discursivo del presidente cuando 'se pasa de la raya'."
+  },
+  {
+   "seg": 17,
+   "funcion": "contexto",
+   "que_pasa": "Gabriel Anello minimiza el tema diciendo que el límite es el voto o la justicia si alguien se siente agraviado."
+  },
+  {
+   "seg": 28,
+   "funcion": "escalada",
+   "que_pasa": "María O'Donnell interviene tajante marcando que desear que te 'quemen en la hoguera' no es simplemente sentirse agraviado."
+  },
+  {
+   "seg": 36,
+   "funcion": "remate",
+   "que_pasa": "O'Donnell desmantela el argumento de 'las formas' y sostiene que se trata de incitación a la violencia peligrosa para la república."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 52,
+  "cortes_por_10s": 0.8,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tensa, confrontativa en tono de debate de sobremesa televisiva."
+ },
+ "recursos": [
+  "Zócalo fijo con título sensacionalista ('le puso los puntos')",
+  "Plano y contraplano de televisión tradicional",
+  "Gesticulación enfática de los invitados",
+  "Interrupción en vivo para desmentir el argumento del rival"
+ ],
+ "tono": "Indignado y de debate acalorado sobre la violencia discursiva en política.",
+ "remate": "tenemos un problema que es una incitación a la violencia que es algo que yo creo que es conflictivo para la democracia, para la República",
+ "que_comentan": "La audiencia opositora festeja la postura de María O'Donnell por frenar la justificación de Anello, mientras oficialistas acusan a los periodistas de exagerar o victimizarse.",
+ "formula": "Pregunta de la conductora sobre excesos presidenciales + justificación complaciente de un panelista + cruce contundente del rival desarmando el eufemismo de 'las formas'.",
+ "por_que_funciono": "Expone la tensión entre periodistas sobre cómo calificar los ataques de Milei, desmitificando la frase condescendiente de 'son solo sus formas' y traduciéndola en 'incitación a la violencia'.",
+ "chicanas": [
+  {
+   "texto": "Pero si piden que te quemen en la hoguera... no es sentirse agraviado, es un montón.",
+   "autor": "María O'Donnell",
+   "blanco": "Gabriel Anello / discurso libertario",
+   "minuto": "0:28",
+   "contexto": "Anello decía que quien se sienta ofendido vaya a la justicia.",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa la literalidad de los ataques digitales para ridiculizar la postura fría y legalista de Anello."
+  },
+  {
+   "texto": "No, tiene un tema con las formas, ¡no! Tenemos un problema que es una incitación a la violencia.",
+   "autor": "María O'Donnell",
+   "blanco": "Los defensores de Milei que suavizan sus insultos",
+   "minuto": "0:40",
+   "contexto": "Cuando Anello intenta decir 'no está bien' pero como algo menor de estilo.",
+   "tipo": "ironia",
+   "por_que_funciona": "Desarma el clásico cliché discursivo que reduce ataques graves a simples 'problemas de modales'."
+  }
+ ],
+ "transcripcion": "[0:00] Juana Viale: No quiero decir esto, pero, o sea, sí lo quiero decir, ¿pero cómo se regula que el presidente se maneje en un marco donde [0:09] no tengamos que decir 'no, no me parece correcto eso que dijo', o 'me parece que se pasó de la raya', o 'me parece que...'? ¿Quién le puede decir al presidente? [0:17] Gabriel Anello: La gente votando en octubre del año que viene. No tenés un marco regulatorio para esto. Después, si alguna persona se siente agraviada o no, lo llevará y le iniciará acciones legales al presidente. [0:28] María O'Donnell: Pero si piden que te quemen en la hoguera es una situación de... no es sentirse agraviado, ¡es un montón! [0:34] Gabriel Anello: Pero María, no está bien, o sea, no está bien. [0:36] María O'Donnell: No, es que es más que no está bien. Yo lo que quiero decir, no lo digo por vos, pero la idea de 'no, tiene un tema con las formas', ¡no! Tenemos un problema que es una incitación a la violencia que es algo que yo creo que es conflictivo para la democracia, para la república, y...",
+ "afirmaciones": [
+  {
+   "texto": "No tenés un marco regulatorio para esto, el único límite es la gente votando o la justicia civil.",
+   "quien": "Gabriel Anello",
+   "minuto": "0:19",
+   "dato": "Inexistencia de marco regulatorio sobre la retórica presidencial salvo elecciones o demandas legales",
+   "se_puede_contrastar": true,
+   "con_que": "Constitución Nacional (juicio político, deberes de funcionario público) y tratados internacionales de DDHH sobre incitación a la violencia."
+  },
+  {
+   "texto": "No es un problema de formas, es una incitación a la violencia conflictiva para la democracia.",
+   "quien": "María O'Donnell",
+   "minuto": "0:42",
+   "dato": "Ataques e insultos presidenciales cruzan la línea de la libertad de expresión hacia la incitación",
+   "se_puede_contrastar": false,
+   "con_que": "Es una interpretación política y jurídica de doctrina sobre libertad de expresión y rol de funcionarios públicos."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El comportamiento discursivo de un presidente no tiene regulación previa más que el voto popular y eventuales demandas judiciales.",
+   "quien": "Gabriel Anello",
+   "datos_citados": []
+  },
+  {
+   "tesis": "La agresión discursiva extrema (pedir quemar gente) no es una mera cuestión de 'malos modales' sino incitación directa a la violencia institucionalmente peligrosa.",
+   "quien": "María O'Donnell",
+   "datos_citados": [
+    "Metáforas e insultos explícitos de quemar en la hoguera vertidos en el ecosistema oficialista"
+   ]
+  }
+ ],
+ "miniatura": {
+  "texto": "MARÍA O'DONNELL LE PUSO LOS PUNTOS A ANELLO: 'ES UN MONTÓN'",
+  "palabras": 10,
+  "cara": "María O'Donnell con gesto serio, enfático y las manos juntas debatiendo en la mesa.",
+  "encuadre": "Primer plano medio",
+  "colores": "Azul y blanco en la placa gráfica inferior, tonos cálidos de fondo de estudio televisivo.",
+  "recursos": [
+   "Zócalo de estilo noticiero televisivo",
+   "Logo del canal RP en la esquina superior derecha"
+  ],
+  "por_que_hace_tocar": "Plantea un cruce caliente de panel donde una periodista de renombre 'ubica' a otro periodista en un tema de alta sensibilidad social como la violencia libertaria."
+ },
+ "id": "QY5GwQ_N8mA",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "MARIA O’DONNELL LE PUSO LOS PUNTOS A ANELLO",
+ "fecha": "2026-12-06T03:11:25Z",
+ "vistas": 59362,
+ "likes": 939,
+ "comentarios": 117,
+ "dur": 52,
+ "formato": "corto",
+ "x": 6.91,
+ "x_debate": 0.73,
+ "url": "https://www.youtube.com/watch?v=QY5GwQ_N8mA",
+ "analizado": "2026-12-11T12:23:05-03:00",
+ "modelo": "gemini-3.7-flash"
+}
