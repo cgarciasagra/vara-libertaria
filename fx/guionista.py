@@ -904,6 +904,17 @@ def revision_legal(c, p, g, mats):
     return []
 
 
+def _blando(problema, g, mats, dur):
+    """Problemas que no justifican perder un turno: gancho mejorable, o el largo corrido hasta un 35 % (no más)."""
+    if problema.startswith(("gancho flojo", "weak hook")):
+        return True
+    m = re.match(r"^(?:tiene|it has) (\d+) (?:palabras habladas|spoken words): .*? (\d+) (?:y|and) (\d+)", problema)
+    if m:
+        n, lo, hi = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        return lo * 0.65 <= n <= hi * 1.35
+    return False
+
+
 # ---------------------------------------------------------------------------
 # PRINCIPAL
 # ---------------------------------------------------------------------------
@@ -977,29 +988,41 @@ def escribir(c, est, forzar_formato=None):
         S = min(CITA_MAX_S, sum(float(x["dur"]) for x in m_idea["tramos"]))
         log("⏱️ Clip de %.1f s en %d tramos: el largo del reel sale de los tramos que use el guion (%d palabras propias por segundo de cita)"
             % (S, len(m_idea["tramos"]), PALABRAS_POR_SEG_CITA))
+    # 11/12: un turno ya no se pierde por un detalle. Si la idea elegida no pasa en 4 intentos, se prueba la segunda mejor
+    # idea (2 intentos más). En el último intento de cada idea, si lo único que falla es "blando" (gancho mejorable o el
+    # largo apenas fuera de rango) el guion sale igual: los controles de datos, citas y revisión legal NUNCA se aflojan.
+    pts = {int(x.get("i", -1)): float(x.get("total") or 0) for x in (jefe.get("puntajes") or []) if isinstance(x, dict)}
+    otras = sorted([i for i in range(len(ideas)) if ideas[i] is not idea], key=lambda i: -pts.get(i, 0))
+    if hay_video:
+        otras = [i for i in otras if _ok(ideas[i])] or otras
+    candidatas = [(idea, 4)] + ([(ideas[otras[0]], 2)] if otras else [])
     problemas, previo, modelo = None, None, m1
-    for intento in range(4):
-        g, modelo = _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas, previo)
-        if not isinstance(g, dict):
-            problemas, previo = ["return a JSON object" if p["idioma"] == "en" else "devolvé un objeto JSON"], g
-            continue
-        problemas = verificar(g, mats, c, p, dur)
-        if intento == 3 and problemas and all(x.startswith(("gancho flojo", "weak hook")) for x in problemas):
-            log("⚠️ El gancho sigue flojo después de 4 intentos; va igual: %s" % problemas[0])
-            problemas = []      # un gancho mejorable no tumba un reel que pasó todos los demás controles
-        if not problemas:
-            problemas = revision_legal(c, p, g, mats)
-        if not problemas:
-            g["formato"] = g.get("formato") or idea.get("formato") or formato
-            g["estructura"] = g.get("estructura") or idea.get("estructura") or ""
-            if g["estructura"] not in (mats.get("estructuras") or []):
-                g["estructura"] = ""
-            noti = None
-            if isinstance(g.get("noticia"), int) and 0 <= g["noticia"] < len(mats["noticias"]):
-                noti = mats["noticias"][g["noticia"]]
-            log("✅ Guion verificado (%s, intento %d)" % (modelo, intento + 1))
-            return g, {"motor": modelo, "intentos": intento + 1, "idea": idea, "jefe": jefe, "material": mats, "noticia": noti,
-                       "formato_sugerido": formato}
-        log("Verificador (intento %d): %s" % (intento + 1, " | ".join(problemas[:5])))
-        previo = g
-    raise RuntimeError("el verificador rechazó 4 guiones: " + " | ".join((problemas or [])[:4]))
+    for n_idea, (idea, intentos) in enumerate(candidatas):
+        if n_idea:
+            log("🔁 La idea elegida no pasó el verificador: pruebo la segunda mejor (%s)" % idea.get("gancho_voz", "")[:100])
+            problemas, previo = None, None
+        for intento in range(intentos):
+            g, modelo = _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas, previo)
+            if not isinstance(g, dict):
+                problemas, previo = ["return a JSON object" if p["idioma"] == "en" else "devolvé un objeto JSON"], g
+                continue
+            problemas = verificar(g, mats, c, p, dur)
+            if intento == intentos - 1 and problemas and all(_blando(x, g, mats, dur) for x in problemas):
+                log("⚠️ Último intento con detalles menores; va igual: %s" % " | ".join(problemas[:2]))
+                problemas = []      # un gancho mejorable o el largo apenas corrido no tumban un reel que pasó los demás controles
+            if not problemas:
+                problemas = revision_legal(c, p, g, mats)
+            if not problemas:
+                g["formato"] = g.get("formato") or idea.get("formato") or formato
+                g["estructura"] = g.get("estructura") or idea.get("estructura") or ""
+                if g["estructura"] not in (mats.get("estructuras") or []):
+                    g["estructura"] = ""
+                noti = None
+                if isinstance(g.get("noticia"), int) and 0 <= g["noticia"] < len(mats["noticias"]):
+                    noti = mats["noticias"][g["noticia"]]
+                log("✅ Guion verificado (%s, idea %d, intento %d)" % (modelo, n_idea + 1, intento + 1))
+                return g, {"motor": modelo, "intentos": intento + 1, "idea": idea, "jefe": jefe, "material": mats, "noticia": noti,
+                           "formato_sugerido": formato}
+            log("Verificador (idea %d, intento %d): %s" % (n_idea + 1, intento + 1, " | ".join(problemas[:5])))
+            previo = g
+    raise RuntimeError("el verificador rechazó todos los guiones: " + " | ".join((problemas or [])[:4]))
