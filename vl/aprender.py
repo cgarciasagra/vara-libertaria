@@ -34,7 +34,7 @@ PESOS = {"reach": 0.25, "shares": 0.18, "no_salteo": 0.15, "visto": 0.15, "comme
          "opositores": 0.15}
 # "opositores" (11/12, etapa 3): comentarios de opositores y agresivos por cada mil alcanzados. Cuando el rival salta a
 # discutir, el algoritmo muestra el reel a más gente. Los reels viejos no tienen el dato: para ellos no cuenta.
-VERSION = 2          # al cambiar la forma de puntuar se recalcula todo el historial (ver recalcular)
+VERSION = 3          # 3 (11/12): el recálculo vuelve a contar los descartes del dueño · al cambiar la forma de puntuar se recalcula todo el historial (ver recalcular)
 
 
 def hora_normal(hora, c=None):
@@ -229,6 +229,15 @@ def acreditar(estado, reel, etapa):
     return p
 
 
+def castigar_descarte(estado, reel, solo=None):
+    """Un reel que el dueño descartó resta en lo que juzga el contenido (no en el horario, la voz ni el estilo visual).
+    solo: limitar a esos grupos (el recálculo solo rehace algunos; los demás ya tienen el descarte contado)."""
+    for g, k in reel.get("brazos", []):
+        if g in ("hora", "voz", "tema_visual") or (solo is not None and g not in solo):
+            continue
+        _brazo(estado, g, k)["mal"] += 0.5
+
+
 def reacreditar_pendientes(estado):
     for r in estado["reels"].values():
         for etapa in list(r.get("pendiente_acreditar", [])):
@@ -280,5 +289,7 @@ def recalcular(estado, forzar=False):
             if etapa in (r.get("acreditado") or []):
                 r["acreditado"].remove(etapa)
                 acreditar(estado, r, etapa)
+        if r.get("estado") == "descartado":     # 11/12: antes el recálculo borraba lo que restaban tus descartes
+            castigar_descarte(estado, r, solo=_REHACER)
     estado["aprendizaje_version"] = VERSION
     return True

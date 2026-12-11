@@ -8,7 +8,7 @@ Respuestas en el Issue:  publicar · ahora · descartar: motivo  (el motivo se l
 """
 import os, sys, re, datetime, traceback
 from .comun import SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, log
-from . import github, meta, youtube
+from . import github, aprender, meta, youtube
 
 APROBAR = re.compile(r"^\s*(publicar|publicalo|ok|okey|si|sí|dale|aprobado|aprobar|ahora)\b", re.I)
 DESCARTAR = re.compile(r"^\s*(descartar|descartalo|no|rechazar|borrar)\b", re.I)
@@ -77,10 +77,7 @@ def leer_respuestas(est):
         if decision and decision[0] == "descartar":
             r["estado"] = "descartado"
             r["motivo_descarte"] = github.motivo(decision[1]) or "sin motivo"
-            for g, k in r.get("brazos", []):
-                if g in ("hora", "voz", "tema_visual"):   # el descarte juzga el contenido, no el horario ni la voz
-                    continue
-                est["brazos"].setdefault(g, {}).setdefault(k, {"ok": 0, "mal": 0, "usos": 0})["mal"] += 0.5
+            aprender.castigar_descarte(est, r)    # el descarte juzga el contenido, no el horario ni la voz
             github.comentar(r["issue"], "🗑️ Descartado. La IA lo va a tener en cuenta en los próximos guiones.")
             github.cerrar(r["issue"], ["descartado"])
             _borrar_video(r)
