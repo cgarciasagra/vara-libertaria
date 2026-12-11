@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T19:12:40-03:00",
+ "actualizado": "2026-12-11T19:43:48-03:00",
  "ids": {
   "@NeuraMedia": "UC-40U87JsevMIMn7PMw4jPw",
   "@LaDerechaDiario": "UCONsn2mRB7JypSlCZ451gaA",
@@ -7,6 +7,10 @@
   "@c5n": "UCFgk2Q2mVO1BklRQhSv6p0w"
  },
  "afines": [
+  {
+   "canal": "Agarrá la Pala",
+   "titulo": "FEINMANN QUEDÓ EN SHOCK CON BOMBA EN CAUSA LIBRA DE MILEI QUE CAMBIA TODO: \"CERRADA DEFINITIVAMENTE\""
+  },
   {
    "canal": "Agarrá la Pala",
    "titulo": "EXPRESIDENTE DEL BANCO CENTRAL PRENDIÓ FUEGO A CRISTINA KIRCHNER: \"MANOTEÓ 6500 MILLONES DE DÓLARES\""
@@ -36,10 +40,6 @@
    "titulo": "POLICÍAS DE KICILLOF TERMINARON PRESOS EN ESCÁNDALO NUNCA ANTES VISTO: \"SUBALTERNOS ESCLAVIZADOS\""
   },
   {
-   "canal": "Agarrá la Pala",
-   "titulo": "MILEI IRRUMPIÓ EN EL BASTIÓN DE LA PROVINCIA CONTRA KICILLOF Y TIRÓ TERRIBLE BOMBA: \"HÁGANSE CARGO\""
-  },
-  {
    "canal": "Carajo",
    "titulo": "LA FUERZA con el Negro Almeida, Lucas, Olivia,  Marty y el Herrero | EN VIVO"
   },
@@ -65,7 +65,7 @@
   },
   {
    "canal": "Neura",
-   "titulo": "ArgenData: Julieta Tarrés y Malena de los Ríos"
+   "titulo": "Sebastián Sosa y Germán Tinari en ArgenData: Julieta Tarrés y Malena de los Ríos - 11/12"
   },
   {
    "canal": "Neura",
@@ -191,6 +191,10 @@
   },
   {
    "canal": "C5N",
+   "titulo": "JAVIER MILEI se despidió de Mar del Plata entre gritos e insultos"
+  },
+  {
+   "canal": "C5N",
    "titulo": "🚨🇪🇸 Ley de Nietos en peligro"
   },
   {
@@ -216,10 +220,6 @@
   {
    "canal": "C5N",
    "titulo": "FENA DELLA MAGGIORA apuntó contra el GOBIERNO por los PROBLEMAS para sacar pasajes con CUD"
-  },
-  {
-   "canal": "C5N",
-   "titulo": "Caos por pasajes con CUD"
   },
   {
    "canal": "El Destape",
@@ -255,6 +255,14 @@
   },
   {
    "canal": "Revolución Popular",
+   "titulo": "¡CONTUNDENTE!"
+  },
+  {
+   "canal": "Revolución Popular",
+   "titulo": "ARDE LA CALLE \"Venís a saludar a Milei? Sí, para decirle que se vaya a la PUT... \""
+  },
+  {
+   "canal": "Revolución Popular",
    "titulo": "NOVARESIO SE LA PUDRIÓ TODA A STURZENEGGER"
   },
   {
@@ -276,27 +284,19 @@
   {
    "canal": "Revolución Popular",
    "titulo": "¡¡Brancatelli le dijo en la CARA a la Brey que TODO el mundo sabe!!"
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "ALICIA CASTRO “EL JUICIO POLÍTICO PARA LA DESTITUCIÓN DEL PRESIDENTE …”"
-  },
-  {
-   "canal": "Revolución Popular",
-   "titulo": "RECHAZO A MILEI EN MAR DEL PLATA"
   }
  ],
  "tendencias": [
-  "clima corrientes",
+  "cronograma",
+  "posiciones de elche c. f. contra sevilla fc",
+  "cnrt retiro",
+  "fecha de cobro",
+  "tom hanks",
+  "deuda",
+  "leonardo madelón",
   "tyson fury",
-  "ciclogénesis",
-  "cirugía estética nancy pazos",
-  "empleado",
-  "ulises bueno me lo dijo ella",
-  "bolton wanderers - wrexham",
-  "página 12",
-  "importación",
-  "thiago almada"
+  "clima corrientes",
+  "ciclogénesis"
  ],
  "estado": {
   "Agarrá la Pala": 15,
@@ -315,10 +315,10 @@
   "plata": 4.8,
   "mar": 3.8,
   "pedro": 3.0,
-  "mauroszeta": 3.0,
   "confesionesdebar": 3.0,
-  "clan": 3.0,
+  "mauroszeta": 3.0,
   "puccio": 3.0,
+  "clan": 3.0,
   "libertario": 3.0,
   "motosierra": 3.0,
   "argentina": 2.6,
@@ -332,34 +332,30 @@
   "nadie": 2.0,
   "confesiones": 2.0,
   "bar": 2.0,
-  "pasando": 2.0,
+  "javier": 2.0,
   "horror": 2.0,
-  "total": 2.0,
-  "evacuacion": 2.0,
+  "pasando": 2.0,
   "preparamos": 2.0,
+  "evacuacion": 2.0,
+  "total": 2.0,
   "testimonio": 2.0,
-  "pasajes": 2.0,
-  "cud": 2.0,
-  "juicio": 2.0,
-  "politico": 2.0,
-  "castro": 2.0,
-  "alicia": 2.0,
   "gobierno": 1.8,
-  "terrible": 1.8,
   "mundo": 1.8,
   "genocidio": 1.8,
+  "cambia": 1.6,
+  "bomba": 1.6,
+  "shock": 1.6,
+  "quedo": 1.6,
+  "central": 1.6,
   "millones": 1.6,
   "cristina": 1.6,
-  "central": 1.6,
   "banco": 1.6,
   "centro": 1.6,
   "formacion": 1.6,
-  "bomba": 1.6,
-  "kicillof": 1.6,
   "fuerza": 1.6,
   "trinchera": 1.6,
-  "fuerzas": 1.6,
   "cielo": 1.6,
+  "fuerzas": 1.6,
   "neura": 1.6,
   "violencia": 1.6,
   "explico": 1.6,

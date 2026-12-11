@@ -1,35 +1,35 @@
 {
- "actualizado": "2026-12-11T19:12:56-03:00",
+ "actualizado": "2026-12-11T19:44:04-03:00",
  "fuentes": {
   "Google: Milei": 100,
   "Google: gobierno nacional Milei": 98,
-  "Google: Caputo economía": 73,
-  "Google: Adorni": 7,
+  "Google: Caputo economía": 71,
+  "Google: Adorni": 8,
   "Google: Bullrich": 100,
   "Google: La Libertad Avanza": 100,
   "Google: inflación INDEC": 38,
-  "Google: riesgo país": 83,
+  "Google: riesgo país": 85,
   "Google: Kicillof": 100,
-  "Google: Cristina Kirchner": 60,
-  "Google: kirchnerismo": 56,
-  "Google: CGT paro": 15,
-  "Google: superávit fiscal": 28,
+  "Google: Cristina Kirchner": 64,
+  "Google: kirchnerismo": 54,
+  "Google: CGT paro": 16,
+  "Google: superávit fiscal": 27,
   "Google: Sturzenegger desregulación": 9,
   "Google: site:eldestapeweb.com Milei": 100,
-  "Google: site:c5n.com Milei": 94,
+  "Google: site:c5n.com Milei": 95,
   "Google: site:pagina12.com.ar Milei": 99,
-  "Google: site:tiempoar.com.ar Milei": 24,
+  "Google: site:tiempoar.com.ar Milei": 25,
   "Google: Feinmann": 13,
   "Google: Jonatan Viale": 0,
   "Google: Pablo Rossi periodista": 0,
-  "Google: Fantino": 4,
+  "Google: Fantino": 5,
   "Infobae": 100,
-  "La Nación": 70,
+  "La Nación": 68,
   "Clarín": 10,
   "Perfil": 50,
   "Ámbito": 20,
-  "El Cronista": 60,
-  "La Gaceta": 98,
+  "El Cronista": 59,
+  "La Gaceta": 102,
   "Página 12": 25,
   "La Derecha Diario": 50
  },
@@ -53,6 +53,7 @@
     "Radio Nacional Rock",
     "puntal.com.ar",
     "La Noticia 1",
+    "El País Diario",
     "El Intransigente",
     "Diario Río Negro",
     "El retrato de Hoy",
@@ -67,7 +68,95 @@
    "id": "c3c9f70d86",
    "tema": "politica",
    "calor": 1.0,
-   "puntaje": 0.9321
+   "puntaje": 0.9248
+  },
+  {
+   "titulo": "Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Mar del Plata",
+   "resumen": "El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nos-estamos-preparando-para-sacar-a-la-provincia-de-cuatro-nid11122026/",
+   "fecha": "2026-12-11T19:15:00-03:00",
+   "fuentes": [
+    "La Nación",
+    "Perfil",
+    "La Derecha Diario",
+    "C5N",
+    "Diario El Día de La Plata",
+    "Qué digital"
+   ],
+   "otros_titulos": [
+    "Tensión: Javier Milei se despidió de Mar del Plata entre gritos e insultos",
+    "Milei cargó contra el peronismo y dijo: “Ganamos la batalla cultural”",
+    "Milei inauguró en el Unzué de Mar del Plata: \"Ganamos la batalla cultural\"",
+    "EN VIVO | Javier Milei inaugura el Centro de Formación Capital Humano en Mar del Plata"
+   ],
+   "id": "454306951b",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.8799
+  },
+  {
+   "titulo": "Libertario literal: militante de Milei atacó con una motosierra a manifestantes contra el Gobierno",
+   "resumen": "Cuando los manifestantes quisieron detenerlo, el hombre le sacó la protección a la herramienta y le provocó un corte a una mujer. Fue detenido.",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/politica/un-militante-libertario-amenazo-con-una-motosierra-a-manifestantes-en-la-previa-del-acto-de-javier-milei-aQQbS2x0n4Wo",
+   "fecha": "2026-12-11T19:23:00-03:00",
+   "fuentes": [
+    "Perfil",
+    "TN",
+    "Página 12",
+    "Página|12",
+    "El Destape",
+    "Rosario3",
+    "Tiempo Argentino"
+   ],
+   "otros_titulos": [
+    "Un militante libertario amenazó a manifestantes con una motosierra afuera del acto de Milei en Mar del Plata",
+    "Un militante libertario fue detenido por amenazar a manifestantes con una motosierra",
+    "Mar del Plata: un libertario amenazó con una motosierra a manifestantes que protestaban contra Milei",
+    "Mar del Plata: un libertario amenazó con una motosierra a manifestantes que protestaban contra Milei"
+   ],
+   "id": "69209bbb7e",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.8284
+  },
+  {
+   "titulo": "La Libertad Avanza se baja de la pelea por la gobernación en Neuquén",
+   "resumen": "El oficialismo libertario irá con lista corta a la elección del 14 de febrero y le despeja la reelección al gobernador, aliado de la Casa Rosada.",
+   "fuente": "El Cronista",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRjFjOUFGd1ptLVBIRjdNUE5LMXVrZ05xRUNyc2ZJb05EU0VuaUQ2RW5VZlltekpHZkdsOGZVck9uNmZYVkdJQlozYm9ZZ0Zva3pYZXplaVNfZUR6V2xfemRpZmVhUWtNVGlfSnY2UTJ3QkNkSENreHdUdVkyMERtaDhuR2lzUFlaWjJBWG1jS3BJdVl4aEtKb3NnZkhVYkR4ZU9aWHFSUkNhY0IxbEUxTnd4eE9HV1MzY25uN1ZBQVZ5SS1KX1pXSnpMRjl1d0g4YUxobVBVMVJjUdIB9AFBVV95cUxNYnJxUEpQXzdNT2t4elV2bGtoTWhMa056SHZpd0FVX0RmRHNwTlBCTl94TFNzQ3g1MFZNYTNwRkhpQUVjUl8yZFFtWXV3MTJMWENtalYxaFNmR0NPejF3ZlhLaklnX19tX0ZKZ0t0TEpyRU93SUJEaUVsZTFCOUNXN2ZjVW1iYVJiXzhxR1phZkFUd1F5X29CR1NZLTIxMlJidmJRU3BVN3lkcF9UbkdyU3VPT2Yzb2VhSVhSTWJQMUNadWt2QlJCUUNYYWRPRUc1UzR1WFNMeldWaTNQaG44WGMzdmtGbEgtSVRQWl8xb2xhMmlo?oc=5",
+   "fecha": "2026-12-11T19:19:25-03:00",
+   "fuentes": [
+    "El Cronista",
+    "TN",
+    "Del Sur Diario",
+    "El Zonda",
+    "A24.com",
+    "ADNSUR",
+    "Canal26",
+    "Diario Digital Conclusión",
+    "Cutral Co al Instante",
+    "ANDigital",
+    "Cadena 3 Argentina",
+    "Diario Panorama",
+    "Diario Río Negro",
+    "» Cholila Online",
+    "Lmneuquen.com",
+    "Agenda Salta",
+    "Diario Neuquino",
+    "LA17"
+   ],
+   "otros_titulos": [
+    "La Libertad Avanza no competirá por la gobernación neuquina",
+    "La Libertad Avanza no competirá por la gobernación de Neuquén: Karina Milei explicó las razones",
+    "Karina Milei explicó los motivos por los que La Libertad Avanza no presenta candidato a gobernador en Neuquén",
+    "La Libertad Avanza no tendrá candidato a gobernador en Neuquén: los motivos que presentó el Gobierno"
+   ],
+   "id": "ef7c4a856f",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.8276
   },
   {
    "titulo": "Kicillof sobre las irregularidades en la Policía: “No vamos a tolerar ningún hecho de corrupción”",
@@ -85,7 +174,8 @@
     "HOY ROJAS",
     "BAE Negocios",
     "Diario Conurbano",
-    "La Mañana"
+    "La Mañana",
+    "Diagonales"
    ],
    "otros_titulos": [
     "\"No vamos a tolerar corrupción\": Kicillof encabezó el acto de egreso de 2.600 policías - Diario El Norte",
@@ -95,116 +185,57 @@
    ],
    "id": "d30793c1d7",
    "tema": "kirchnerismo",
-   "calor": 0.669,
-   "puntaje": 0.8683
+   "calor": 0.462,
+   "puntaje": 0.8196
   },
   {
-   "titulo": "Quién es Pablo Scocolla, el militante de LLA que irrumpió con una motosierra en la protesta contra Milei en Mar del Plata",
-   "resumen": "Es un médico que trabajó en el Hospital Interzonal General de Agudos Dr. Oscar E. Alende; fue demorado tras los incidentes con una manifestante",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2g3MVlNdHdiam9fWFY4eHExQVg4S1R6eG8zdXNKbXBNc1owVHVZaEtWampYZlJaUjBDN1Zxckh1SnFLVTVTMjVlbU9ITk5yTnBVWW1qVWFoUERFUWFLUWIwd2VkM1MxM0VoTzNqaFFIYUk3d2Ywek1FYW9iV3ZuSnoxeFRuT09QNFNkR3Rrc0xoa0ZtSm8yQ2lIaWE4ZEszV25lMkhBd0NKYkNpVHlKUnJqTlo0bzhuNV9COEc5T2E1cktreWExTmhid2JTMWh50gHrAUFVX3lxTE5tNjVEX2lmWjBYRkJJWFI4RzJVd1VfU0tqMWZGRkdYX3ZUTGpwMUpsYnFkWnJZVjNfU2I5VFVmSDM4OFRkRGVNb1FZcXJZdXNDRVZLRnpfSzZoakozQzYza3plOVh3Nk5id2p6eDJlakZFaDd6ZVFpQUJjbDZKaGhIQU1VNERtMjRNQ2lyeXlHVjNwUDJaQ1JxSlhUaG5DZGdDNGxHYjRXRGdzN2hQeXFucEVfSDdXUlpaZFY0SHE0TVFLVkxkOWFzME8xemlfYU42bndCTWduZy0yRFRzUjduc1JPcTBtV3hrVVk?oc=5",
-   "fecha": "2026-12-11T16:56:54-03:00",
-   "fuentes": [
-    "Infobae",
-    "La Nación",
-    "La Gaceta",
-    "Página|12",
-    "Tiempo Argentino"
-   ],
-   "otros_titulos": [
-    "Un militante libertario amenazó a manifestantes con una motosierra afuera del acto de Milei en Mar del Plata",
-    "Un hombre irrumpió con una motosierra en una marcha contra Milei y fue detenido",
-    "Irrumpió con una motosierra en una marcha contra Milei en Mar del Plata y terminó detenido",
-    "Mar del Plata: un libertario amenazó con una motosierra a manifestantes que protestaban contra Milei"
-   ],
-   "id": "e270c2d4e5",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.8549
-  },
-  {
-   "titulo": "Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Mar del Plata",
-   "resumen": "El minuto a minuto de las decisiones del jefe de Estado, de las reacciones de la oposición y de las declaraciones de los funcionarios",
+   "titulo": "Denunciaron penalmente a Javier Milei por impedir el ingreso al país al diputado español Enrique Santiago",
+   "resumen": "Piden que el Gobierno revise la expulsión de Enrique Santiago, exfuncionario de Pedro Sánchez, quien iba a participar de la reunión del espacio progresista; “Grave antecedente para la convivencia democrática”, dijeron",
    "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nos-estamos-preparando-para-sacar-a-la-provincia-de-cuatro-nid11122026/",
-   "fecha": "2026-12-11T18:45:00-03:00",
+   "link": "https://www.lanacion.com.ar/politica/antes-de-la-cumbre-en-la-rioja-el-grupo-de-puebla-repudio-la-decision-de-milei-de-impedir-el-ingreso-nid11122026/",
+   "fecha": "2026-12-11T18:39:00-03:00",
    "fuentes": [
     "La Nación",
-    "Perfil",
-    "La Derecha Diario",
-    "Diario El Día de La Plata",
-    "Diputados Bonaerenses",
-    "Corta",
-    "Qué digital"
+    "Ambito",
+    "Somos Jujuy",
+    "Diario 13 San Juan",
+    "Tiempo Argentino",
+    "Grupo de Puebla"
    ],
    "otros_titulos": [
-    "Milei cargó contra el peronismo y dijo: “Ganamos la batalla cultural”",
-    "Milei inauguró un centro de formación en Mar del Plata",
-    "Milei en Mar del Plata: el discurso y lo que pasó afuera",
-    "Milei inauguró en el Unzué de Mar del Plata: \"Ganamos la batalla cultural\""
+    "El gobierno de Milei le negó el ingreso a Enrique Santiago, líder del Partido Comunista español",
+    "Antes de la cumbre en La Rioja, el Grupo de Puebla repudió la decisión de Milei de impedir el ingreso al país de un diputado español",
+    "Migraciones le prohibió el ingreso al país a un diputado español que venía a un congreso",
+    "Quién es Enrique Santiago, el diputado español deportado por el Gobierno de Javier Milei"
    ],
-   "id": "454306951b",
+   "id": "5bf7573ef9",
    "tema": "politica",
    "calor": 1.0,
-   "puntaje": 0.8268
+   "puntaje": 0.8181
   },
   {
-   "titulo": "Kicillof apuntó contra el modelo económico de Milei durante una clase magistral de Economía Política",
-   "resumen": "",
-   "fuente": "Aquí La Noticia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEdsLTRPQWo5YTVnY2pxaC05SW9sWVVJUXpxQXJYblhmVnozZmFCVjM3Uzk3aktKR3FGRms5Y2txWXJta0N2MmZGRFpzNUZ3OWhXS0ZuZ2t2T296NDlfQml3X0N6aGtvUmlZR3BzVTJaNXREaTRBblo1RG1pR0FReUI3cGtBV3A2aUFpWW5vQlJIOUJ5VGkwMURVRWx1Ty1aYW42TGZoUm5qZnY1NExTcnhBNDlyVEtmWWIyS0FwdWlXWmo2N3c?oc=5",
-   "fecha": "2026-12-11T18:06:25-03:00",
+   "titulo": "Denuncian a Milei por no dejar entrar a un diputado",
+   "resumen": "La denuncia penal también apunta contra el titular de Migraciones, Sebastián Seoane, por el rechazo de Enrique Santiago, quien había viajado invitado al Encuentro del Grupo de Puebla en La Rioja. Lo devolvieron a España bajo el argumento de que era un “falso turista”. Piden investigar si hubo una orden del Gobierno y preservar las cámaras de seguridad de Ezeiza.",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZDh2eXFaVmNEN1MxQ2c3amR4SnNYQjdCSXN4ZkJRbXRPMzQ4YzhpaDdlbVpocTNIVnVxYUJlaFVNWDZYeW9rZXZ1NTcySTdyZFVqeFZMWWs1X2xyWFJyU29NYWJmV1o4MS1uU0dfZHk4MUh1eXhuTEFDYXlGMC1ORy10dmE5UzllSUdWSTJabDN0OVFzdTNNbUdaMmNUd0JvQVdEUW1SSE9UZUZ0MEpkVXc3SEFzczhfNUNwOXlxSXJhTmNjSGFWM3Q2OG5YWTY5WVR1U3BNeXhZX1VoQ1JlRHVqb2pFOUnSAewBQVVfeXFMUDBzbDN6YlNrREhlU0dycHk4ZENka0NnMzY5ZGJLcTNzSWp2VTBBek04ZE1mNHQ2WTdTTVZMeUdWdmtUcFltU1NxVFZYX05xUjJtOEx3MmlUSjUtLUw5Z2FqaU00RjVhSVotaGJGZ2tiaVZ1cFkxMzNxRFQ5cnh0c0tZYmI3c0lGNzFZNEd1WmExczFyeXppUzNhTURZYnZ1MUswX3VrVTE1c3kzbUZnNUtyaVJZV2RLNHdxcXZZMThnV0lQbGhISGNfVXJKQ1RDZ20tSlNZTGpkS1o5UmVQaldHNjlJZldlUTJJSVQ?oc=5",
+   "fecha": "2026-12-11T19:30:58-03:00",
    "fuentes": [
-    "Aquí La Noticia",
-    "Noticias \"d\"",
-    "AHORA Mar del Plata",
-    "El nuevo rojense",
-    "Provincia de Buenos Aires |",
-    "Actualidad Bonaerense",
-    "Data eNe",
-    "NoticiaBAIRES",
-    "Alternativa en Papel"
-   ],
-   "otros_titulos": [
-    "Kicillof cuestionó el rumbo económico del Gobierno nacional en una clase magistral",
-    "Milei apuntó contra el \"modelo empobrecedor kirchnerista\"",
-    "Milei apuntó contra Kicillof al lanzar la campaña en la Provincia",
-    "Kicillof encabezó una clase magistral de Economía Política"
-   ],
-   "id": "95512578a9",
-   "tema": "kirchnerismo",
-   "calor": 0.742,
-   "puntaje": 0.817
-  },
-  {
-   "titulo": "Cristina Kirchner volvió a reclamar a la Justicia que flexibilice las condiciones de su prisión domiciliaria",
-   "resumen": "La defensa presentó un recurso para llegar a la Cámara de Casación Penal. El objetivo es que la expresidenta pueda recibir visitas sin requerir una autorización judicial previa y que se le retire la tobillera.",
-   "fuente": "Ámbito",
-   "link": "https://www.ambito.com/politica/cristina-kirchner-volvio-reclamar-la-justicia-que-flexibilice-las-condiciones-su-prision-domiciliaria-n6355067",
-   "fecha": "2026-12-11T18:53:00-03:00",
-   "fuentes": [
+    "Ambito",
     "Ámbito",
-    "El Destape",
-    "Revista Códigos",
-    "Sin Mordaza",
-    "Radiofonica 100.7",
-    "El Intransigente",
-    "Canal26",
-    "Revista Quórum",
-    "Filo News",
-    "Tiempo Judicial",
-    "El Liberal"
+    "Diario El Día de La Plata",
+    "Neuquén News",
+    "EL PAÍS"
    ],
    "otros_titulos": [
-    "Cristina Kirchner pidió revisar las restricciones de su prisión domiciliaria",
-    "Cristina Kirchner pidió flexibilizar las condiciones de su prisión domiciliaria",
-    "Cristina Kirchner recurrió a Casación para intentar flexibilizar las condiciones de su prisión domiciliaria",
-    "Cristina Kirchner recurrió a Casación para pedir una flexibilización en su prisión domiciliaria"
+    "Denuncian a Milei por impedir el ingreso de un diputado español y acusan a Migraciones de actuar como filtro ideológico",
+    "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
+    "Denuncian a Javier Milei por impedir el ingreso de un diputado español: lo acusan de usar Migraciones como \"filtro ideológico\"",
+    "Denuncian a Javier Milei por impedir el ingreso de un diputado español: lo acusan de usar Migraciones como \"filtro ideológico\""
    ],
-   "id": "99d3ac2b5f",
-   "tema": "kirchnerismo",
-   "calor": 0.582,
-   "puntaje": 0.7959
+   "id": "d36d2b2987",
+   "tema": "politica",
+   "calor": 0.889,
+   "puntaje": 0.8081
   },
   {
    "titulo": "Empleo y capacitación laboral: Milei anunció vouchers para aprender oficios",
@@ -217,7 +248,6 @@
     "el1.com.ar",
     "Diario Neuquino",
     "Primera Fuente",
-    "AgenciaFe",
     "A24.com",
     "C5N"
    ],
@@ -225,12 +255,323 @@
     "Desde el histórico Instituto Unzué de Mar del Plata, Milei anunció vouchers para la formación en oficios y cuestionó al peronismo",
     "Milei anunció un acuerdo con el Banco Mundial para lanzar vouchers de formación en oficios",
     "Milei anunció vouchers para aprender oficios: qué se sabe del nuevo programa de capacitación laboral",
-    "Milei anunció vouchers para aprender oficios: qué se sabe del nuevo programa de capacitación laboral"
+    "Milei inauguró un nuevo Centro de Formación y anunció vouchers de oficios en todo el país"
    ],
    "id": "c8e6448920",
    "tema": "kirchnerismo",
    "calor": 1.0,
-   "puntaje": 0.7913
+   "puntaje": 0.7841
+  },
+  {
+   "titulo": "La estrategia electoral del gobierno nacional: LLA no presentará candidato a gobernador en Neuquén y allana el camino de su aliado Rolando Figueroa",
+   "resumen": "Tras un acuerdo con el oficialismo provincial, la Libertad Avanza no presentará un rival para la gobernación y concentrará su campaña en las bancas de la Legislatura y los municipios. Karina Milei dijo que la prioridad del partido es garantizar la reelección de Javier Milei en 2027.",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVEZYeVF3QUlMdnR3aVdjQ2xCbl9wRy1ZNVVvMUtIb0FMbzhHWkNaSG9wNzEwWlZkcUVKbTk1dzdfWU9PNmtkc3hnR3cwblM4cTl4cVFUOUptX0xFMWxfWjI4bG5mR1VRZ0R1bW5PX3dKNkpCMDdrVHVfWXhjQTFyUHc3OEl6c2x5ZFZZQmJzVkRmZnZPUmZFb2RUVkU4OTNFaDB0Ml9ubVNOa29IN3N3RW96c0JzT0FMNjVUWW5qVktIZmxFSmRCUDJfSm9hN21jbFVYYnBDcU9FT25kcncyS25mb9IB6AFBVV95cUxQdmM5R3JLblBmTHpva1ZhUnI3bUR1S3pmVWc5TlkyUkpPN3NhWUpfOFRFZTR1OG1BV2xDWWpHc2Znb2F0cU5zeWdnS0YtOExDc0x1TTlLWjNnYmZQUUVLVmNXTnNLb25JNHFaSHhfX0FCeDVZbjh3NTZfSl9PRWZvRkY5d1RwTXo3cUhuclk2TWZWVXdOYU13WFBIN2JXSGF6SmI4d2JaQ0l1ZDQxSUplbmgtcHQ2MGNNaS1RMmsyd1VwbW5zb3djRWRrbzZmT3haTmRsblBYQzZiRHh1MlYyS0RqSElpT3R4?oc=5",
+   "fecha": "2026-12-11T19:34:01-03:00",
+   "fuentes": [
+    "Ambito",
+    "TN",
+    "Página 12",
+    "Página|12",
+    "El Destape",
+    "ENREDACCIÓN",
+    "Diario El Sol Mendoza",
+    "Primera Edición",
+    "Hoy Día Córdoba",
+    "La Tecla",
+    "ADNSUR",
+    "Fenix951",
+    "econojournal.com.ar"
+   ],
+   "otros_titulos": [
+    "La Libertad Avanza no presentará candidato a gobernador en Neuquén",
+    "La Libertad Avanza no presentará candidato a gobernador en Neuquén",
+    "El gobierno bajó al candidato a gobernador en Neuquén y le despejó el camino a Figueroa",
+    "El gobierno bajó al candidato a gobernador en Neuquén y le despejó el camino a Figueroa"
+   ],
+   "id": "3552acf9a6",
+   "tema": "politica",
+   "calor": 0.99,
+   "puntaje": 0.7757
+  },
+  {
+   "titulo": "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
+   "resumen": "Los bonos argentinos en dólares retrocedieron en línea con los mercados emergentes y presionaron al indicador elaborado por JP Morgan.",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDU3ZmIyZ1N2UUxPRjdyMl9pb0tCdy1iQ21oV1BRZWdrb0ZBSVJzU2s1LU1UTGV2akZDUVRNUUJQSExua2I0SzBkcndwQ2h3UU1EQk56Ymtvclh0UThwanhsckxtNXRPVmdqM1lOek5JaHdKR2Y4TElmdWpFbXVrejNKWUVpNDN3Sy1ZRUp0Y2tCRTFmTjd1Qk5mWUNha2NYN0d4amVvaDVJa3JNZkd6N0ZNOFRqMkpCaGFwdXhtNFZOVTlxanJvWNIBzgFBVV95cUxPRndta3RLZTFUQUpQNXVsTEFIUTVtdTE1WHE2WFV2b29kZ0tKUmFxbFJyWmE3X1hqM2hfUHpHLWo2SEdicGNuZllOTFYwWF80UXZUeDZuRzdVSllBUWt5Z25QQ0hTYTZUbGNhYXVqbk1oRU55WTROX19IbW1PeWdrZ3pQcUJkMlpVekdoMTBsNF94RkNhbU5hY1FYaEI3QjRZb2ZKSEJHR3lkckZSLTduVW9BR2dVa2xqa2pndWJvODA0M1NiUU5oamhjZ3N1UQ?oc=5",
+   "fecha": "2026-12-11T19:00:42-03:00",
+   "fuentes": [
+    "Ambito",
+    "La Gaceta",
+    "Agencia Noticias Argentinas",
+    "Rosario Finanzas",
+    "Radio LV11",
+    "Flipr.news",
+    "iProfesional",
+    "El Chorrillero",
+    "Radio Continental",
+    "Radio Mitre",
+    "Los Primeros TV",
+    "Dolarhoy.com",
+    "Mnews",
+    "Diario Mendoza"
+   ],
+   "otros_titulos": [
+    "Riesgo país en 940 puntos, Merval repunta 0,9% y dólar extiende alza: Tesoro coloca deuda en pesos",
+    "Cierre semanal con señales mixtas: el Riesgo País subió a 940 puntos, repuntaron las acciones líderes y el dólar extendió su avance",
+    "El riesgo país se acerca a los 940 puntos y una acción del Merval se dispara 15%",
+    "El riesgo país salta casi 1% y se acerca a 940 puntos, mientras una acción del MSCI Merval se dispara más de 10%"
+   ],
+   "id": "fffee44414",
+   "tema": "economia",
+   "calor": 0.466,
+   "puntaje": 0.771
+  },
+  {
+   "titulo": "La llamativa explicación de Karina sobre por qué Milei no pone candidato a gobernador en Neuquén",
+   "resumen": "Los comicios serán el 14 de febrero y los libertarios sólo buscarán cargos municipales y legislativos; se allana el camino de Figueroa para la reelección",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-anuncio-que-lla-no-presentara-un-candidato-a-gobernador-en-neuquen-y-nid11122026/",
+   "fecha": "2026-12-11T18:55:58-03:00",
+   "fuentes": [
+    "La Nación",
+    "Clarin.com",
+    "Clarín",
+    "MDZ Online",
+    "LA17",
+    "Radio Mitre"
+   ],
+   "otros_titulos": [
+    "Karina Milei explicó por qué no habrá candidato a gobernador de LLA en Neuquén: \"No podemos poner en riesgo lo que conseguimos\"",
+    "Elecciones 2027: Karina Milei anunció que LLA no presentará un candidato a gobernador en Neuquén y competirá con lista corta",
+    "Karina Milei confirmó que no habrá candidato libertario a gobernador en Neuquén",
+    "Karina Milei explicó por qué LLA no tendrá candidato en Neuquén y pidió por la reelección de Javier Milei: \"No se juega una elección más\""
+   ],
+   "id": "3621cf8f2a",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.7688
+  },
+  {
+   "titulo": "Kicillof apuntó contra el modelo económico de Milei durante una clase magistral de Economía Política",
+   "resumen": "",
+   "fuente": "Aquí La Noticia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEdsLTRPQWo5YTVnY2pxaC05SW9sWVVJUXpxQXJYblhmVnozZmFCVjM3Uzk3aktKR3FGRms5Y2txWXJta0N2MmZGRFpzNUZ3OWhXS0ZuZ2t2T296NDlfQml3X0N6aGtvUmlZR3BzVTJaNXREaTRBblo1RG1pR0FReUI3cGtBV3A2aUFpWW5vQlJIOUJ5VGkwMURVRWx1Ty1aYW42TGZoUm5qZnY1NExTcnhBNDlyVEtmWWIyS0FwdWlXWmo2N3c?oc=5",
+   "fecha": "2026-12-11T18:06:25-03:00",
+   "fuentes": [
+    "Aquí La Noticia",
+    "Noticias \"d\"",
+    "AHORA Mar del Plata",
+    "Provincia de Buenos Aires |",
+    "Actualidad Bonaerense",
+    "Data eNe",
+    "NoticiaBAIRES",
+    "Alternativa en Papel"
+   ],
+   "otros_titulos": [
+    "Kicillof cuestionó el rumbo económico del Gobierno nacional en una clase magistral",
+    "Milei apuntó contra el \"modelo empobrecedor kirchnerista\"",
+    "Kicillof encabezó una clase magistral de Economía Política",
+    "Kicillof analiza la economía actual en clase magistral"
+   ],
+   "id": "95512578a9",
+   "tema": "kirchnerismo",
+   "calor": 0.52,
+   "puntaje": 0.7654
+  },
+  {
+   "titulo": "Redrado reveló que un jefe de la SIDE de Cristina amenazó a su familia para que renuncie al BCRA",
+   "resumen": "El ex titular de la entidad monetaria relató que recibió presiones para renunciar en 2009, después de enfrentarse al Gobierno por el uso de U$S6.569 millones de las reservas. Apuntó contra Fernando Pocino, quien anunció que lo llevará a la Justicia por sus declaraciones.",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/martin-redrado-revelo-que-uno-de-los-jefes-de-los-espias-de-cristina-kirchner-amenazo-a-su-familia-nid11122026/",
+   "fecha": "2026-12-11T19:19:19-03:00",
+   "fuentes": [
+    "La Nación",
+    "La Gaceta",
+    "MDZ Online"
+   ],
+   "otros_titulos": [
+    "Redrado confesó que un excapo de la SIDE de Cristina Kirchner amenazó a su familia para que renuncie al BCRA",
+    "Martín Redrado reveló que uno de los jefes de los espías de Cristina Kirchner amenazó a su familia para obligarlo a renunciar al Banco Central"
+   ],
+   "id": "f628308bd1",
+   "tema": "economia",
+   "calor": 1.0,
+   "puntaje": 0.7621
+  },
+  {
+   "titulo": "Líder comunista de España denuncia que el Gobierno de Milei le impidió ingresar a Argentina",
+   "resumen": "Enrique Santiago, diputado y ex secretario de Estado durante el gobierno de Pedro Sánchez, llegó a Ezeiza para participar de un encuentro en La Rioja.",
+   "fuente": "La Gaceta",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVA1Q0xBQ3RLaFphaUVKMHMxU3BFTXBnTnF0bXpXY1VLa3ktNms0d0VEbFBoRGVjT0RoYV9VMWRxeXhIbjVIaF9sYnNycmlwSV9OODZieDhka0p3YlpsOUtiLTgzZzdOUEZoZ21Cejcwa0pXMEZnWW1uOTdqZTZVRDF5LXlCdXE2elAtQTd1NzBvcFlUUWxLRENuNDh4QzlDU2lfbE5ObkVlWTBJaC1JakU3V3JUdHdQa0xZRGZ2cm5VNjdwNHAzUE1JXzR1cG400gHWAUFVX3lxTFBOWmg4UUNRY01YMm9kZkY3M0NuNWxVUFR5Y1pQTU1keXhvZGt4anVIVDNfS3pJdkZOVnQyc2lpTExKTnhzaGd6a3hsNXhWZTVFZVozZHM4R01walUycEVqa1hNaGdWZ1N1ck4wUWtNVGVhREYtT25ZamlNTVNJRVgwTmRVTjROdlZhQXZMLTVPZlRGb3NTbWUtRngxdTNwVGRfQTRzWnhqNF9IZVdPY3Ftc1h3RWJqQ3dfaE93dkM4UTZuS29OU3VQUWg4aF9JWTVDZy10MGc?oc=5",
+   "fecha": "2026-12-11T14:38:00-03:00",
+   "fuentes": [
+    "La Gaceta",
+    "CNN en Español",
+    "El Espectador",
+    "iProfesional",
+    "LaSexta"
+   ],
+   "otros_titulos": [
+    "¿La recuperación económica de Argentina con el gobierno de Milei es real?",
+    "El Gobierno impidió entrar al país al líder del Partido Comunista español",
+    "El Gobierno nacional le impidió ingresar al país al líder del Partido Comunista español",
+    "Enrique Santiago (IU) denuncia que el Gobierno de Milei le ha deportado de Argentina"
+   ],
+   "id": "162655c52e",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.7619
+  },
+  {
+   "titulo": "Casación revisará el uso de la tobillera y las visitas a Cristina Kirchner",
+   "resumen": "La defensa de la expresidenta presentó un recurso para que se revise el régimen de visitas y la obligación de utilizar el dispositivo de monitoreo electrónico. El juez Rodrigo Giménez Uriburu concedió el planteo y ahora deberá resolver la Cámara Federal de Casación Penal. Leer más",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNkljX29RWjkycEdqTzd5Z001S2lmcmdwTmYzTlY1Mm1BUm0wTnp4WTUwUjc2Wll5dmxpXzJ1N1ZaSzhDb1lJb0c5QVZELXVHZDYwbkJIVHhYaHg4SDhnNjVpSzJxX0VkS3hwUXJMdkNzRnNjVUx0ejFnelh2c2Nzbm5DdG10NFpCNGZQQ2RkYVFyblh6Ui1tT0VDNnpnek5QcjRwSnpYT20xYU5HOGF2WS1nM293c0taVEo1QWVuc21LVUlyQUVOLWVPemc4VlJoTVhZTlBSMk5TUmdDbHo4bGxUUDZ1MkJGOGxN0gGGAkFVX3lxTE1EbjZoZ2JvZzJiLThjWlBWUWgyR01QSkZQWkRRZEFCenFrOUtPd3gwUm5PMlVCTC1CZ2xQTmxFZzZaQzVBb2J4U2Z0OVpSVlpIS05DczNLYUdUUWd5ZWdjVXMwM21ySW5WX3BjSXF3QXBZUkJJd3M3QWRRaVYzcl9fMG9JOG1tdV83N0JVS1QzWUFyb0lYUTdPdndORWxPQXJ2dU9OSm8tZS1GT2ZUaUNkR1hwTUYxSmhveS1fd05ZbjA5ZEJySktyRWRmQWRBTjJFN0JzNUVHNC1aZXJpY04zUzFDMHFhUndOcF93cWc3V2RST2l0cWxhR3poMU9IMG1yQWd1UEE?oc=5",
+   "fecha": "2026-12-11T19:31:20-03:00",
+   "fuentes": [
+    "Infobae",
+    "Perfil",
+    "Los Andes",
+    "Data Diario",
+    "Agenda Salta",
+    "dataene.com.ar",
+    "A24.com",
+    "El Argentino Diario",
+    "LA17"
+   ],
+   "otros_titulos": [
+    "Cristina Kirchner recurrió a Casación para que le saquen la tobillera electrónica y flexibilicen las restricciones de su prisión domiciliaria",
+    "Cristina Kirchner insiste para que le saquen la tobillera electrónica.",
+    "Cristina Kirchner recurrió a Casación para sacarse la tobillera",
+    "Cristina Kirchner pidió a Casación que le retiren la tobillera y le permitan recibir visitas sin autorización judicial"
+   ],
+   "id": "2da8571734",
+   "tema": "kirchnerismo",
+   "calor": 0.357,
+   "puntaje": 0.7526
+  },
+  {
+   "titulo": "Cristina Fernández pidió flexibilizar las condiciones de su prisión domiciliaria",
+   "resumen": "La defensa presentó un recurso para llegar a la Cámara de Casación Penal. El objetivo es que la expresidenta pueda recibir visitas sin requerir una autorización judicial previa y que se le retire la tobillera.",
+   "fuente": "Ambito",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWHRNT1p6YnRkcGdwb2dQbzVwbXluQXFNVm56N3VpSHJxc0VkeWFKYlQtSENZVTBfbm1vVF91d0k3dzhoRGtQZ3NOeFFpMVQ4aWhoZ3ZyMlhUbDFfTTJqVXpTWk5XSjlHMENOc2x0TVRiMzdHc05NS0FxWXJPTlZ4NjNrYmpXcUV1d2F3UFp2OGxMYVRlbXVuWWkwNmR1Y2FwY2hyby1rcVdrbGVWN2w0a2x5UXFIc3FpbFo1aGY4VmhrQXY3SktIOW1xOUpGQ1VLUWpSWDA4MHRHQdIB3wFBVV95cUxPM254YjNDR2ViNGI0anVZWjI2MHJJRDhyZFJYLWY2a19rZWJYWFh0Sk42N3YyQjF0RWRoY05UalJJRGtYZFY1eDFCVW5ueHFGMXNWbjZGUU9BU0E1bVJuQi1Rcnl6aDNOa0xFdTNacGVXTS1RX3RLa3NKR2ZnYWdxTFF5Q3ZwZnh4TGNxQmVlbmZaUjBKN21oMkxtT2xKbjlPQTNFVEJpcXpkdmtzM0QtMXpwQUNBcnpXdUEtM2I3N0FNaEY2WmFWT2RmREwzekRPaER0Rm1CYTRNWVh4SjFj?oc=5",
+   "fecha": "2026-12-11T19:15:32-03:00",
+   "fuentes": [
+    "Ambito",
+    "Ámbito",
+    "La Posta del Noroeste",
+    "Revista Códigos",
+    "Sin Mordaza",
+    "Radiofonica 100.7",
+    "Canal26",
+    "Revista Quórum",
+    "Filo News",
+    "Tiempo Judicial",
+    "El Liberal"
+   ],
+   "otros_titulos": [
+    "Cristina Kirchner volvió a reclamar a la Justicia que flexibilice las condiciones de su prisión domiciliaria",
+    "Cristina Kirchner volvió a reclamar a la Justicia que flexibilice las condiciones de su prisión domiciliaria",
+    "Cristina Kirchner pidió revisar las restricciones de su prisión domiciliaria",
+    "Cristina Kirchner pidió flexibilizar las condiciones de su prisión domiciliaria"
+   ],
+   "id": "62f812309b",
+   "tema": "kirchnerismo",
+   "calor": 0.357,
+   "puntaje": 0.7489
+  },
+  {
+   "titulo": "Casación dejó firme el archivo de la denuncia contra Milei por las políticas de discapacidad",
+   "resumen": "La Sala IV de la Cámara Federal de Casación Penal desestimó un recurso presentado por quienes buscaban intervenir como querellantes en una causa contra el Presidente y otros funcionarios. La denuncia cuestionaba políticas públicas vinculadas con la discapacidad. Los jueces consideraron que los recurrentes no lograron precisar el perjuicio concreto que alegaban ni desarrollar suficientemente la hip",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOckdTbk9HcHNrc2NIUlhTbDNiSWxrbUJCNGVaNzR5WEJudjNiVUNNMzBxY3BOWFFkaGJVUDVpajMySE5YY1RrMU9TSlpmUGZTcGszYXFmWHVTZFpZamllYzVQRExMRnhhTXhHUi1tNkhnWmxVand0aWUtV1lDbjBjUzFfZW5wY0dWcVFtOXp3d2M0ZEMwTFpzNnVyZkpPNTJWaV9xWUdJN3cwbEt1UUZqYmo4N2Y3RDl6d0diOHBoTVZoai1Mck5hanZVeGRKdkMzSzNJbFVSSXB2R296Q1NyU1lJRVNKX3BSd1hjQ3Utdnd4ZkHSAY4CQVVfeXFMTWhwVEZlemw3UkdJejhTQkxFLXVGaFdVNTQtbXN2bUdrSk5QNU83eGtrcXQyNVNuM1c1a2o5cDJpRmU2MzJ2TXlEYnVUNWlyTFFSbkpqUFI1VDh5T3hBMWJzNEg0LVdVVmNNWEoyN2dvRU5wWGJCSkJHWWpZdkVGdzNhSnNRUDVud0toQ0NheEtWOTMtTjF6ZElNdU56RW1SMWNoSlRCYVpmMC1KX01NWkVqRFZ6LWJTczYtbFdXOE9NTzg3eDNkOFl0YmZoRm1DN0czcXNuTDFCbHl5MmdyXzcyRTlMcDJSUXZBcUpMRldNal9xYVR5bG9FLXppdzFjVEFyV3BCaFhtTTB1dDV3?oc=5",
+   "fecha": "2026-12-11T18:43:41-03:00",
+   "fuentes": [
+    "Infobae",
+    "La Nación",
+    "Ambito",
+    "Ámbito",
+    "Agencia Noticias Argentinas"
+   ],
+   "otros_titulos": [
+    "Discapacidad: Casación dejó firme el archivo de una denuncia contra Javier Milei y funcionarios por las políticas de ajuste del Gobierno",
+    "Discapacidad: Casación dejó firme el archivo de una denuncia contra Javier Milei y funcionarios por las políticas de ajuste del Gobierno",
+    "Casación se negó a aceptar querellantes en una denuncia archivada contra Milei por sus políticas en Discapacidad",
+    "Casación dejó firme el archivo de una denuncia contra Milei y otros funcionarios por las políticas de discapacidad"
+   ],
+   "id": "db870a5c89",
+   "tema": "politica",
+   "calor": 0.648,
+   "puntaje": 0.7488
+  },
+  {
+   "titulo": "Quién es Pablo Scocolla, el militante de LLA que irrumpió con una motosierra en la protesta contra Milei en Mar del Plata",
+   "resumen": "Es un médico que trabajó en el Hospital Interzonal General de Agudos Dr. Oscar E. Alende; fue demorado tras los incidentes con una manifestante",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2g3MVlNdHdiam9fWFY4eHExQVg4S1R6eG8zdXNKbXBNc1owVHVZaEtWampYZlJaUjBDN1Zxckh1SnFLVTVTMjVlbU9ITk5yTnBVWW1qVWFoUERFUWFLUWIwd2VkM1MxM0VoTzNqaFFIYUk3d2Ywek1FYW9iV3ZuSnoxeFRuT09QNFNkR3Rrc0xoa0ZtSm8yQ2lIaWE4ZEszV25lMkhBd0NKYkNpVHlKUnJqTlo0bzhuNV9COEc5T2E1cktreWExTmhid2JTMWh50gHrAUFVX3lxTE5tNjVEX2lmWjBYRkJJWFI4RzJVd1VfU0tqMWZGRkdYX3ZUTGpwMUpsYnFkWnJZVjNfU2I5VFVmSDM4OFRkRGVNb1FZcXJZdXNDRVZLRnpfSzZoakozQzYza3plOVh3Nk5id2p6eDJlakZFaDd6ZVFpQUJjbDZKaGhIQU1VNERtMjRNQ2lyeXlHVjNwUDJaQ1JxSlhUaG5DZGdDNGxHYjRXRGdzN2hQeXFucEVfSDdXUlpaZFY0SHE0TVFLVkxkOWFzME8xemlfYU42bndCTWduZy0yRFRzUjduc1JPcTBtV3hrVVk?oc=5",
+   "fecha": "2026-12-11T16:56:54-03:00",
+   "fuentes": [
+    "Infobae",
+    "La Nación",
+    "La Gaceta"
+   ],
+   "otros_titulos": [
+    "Un hombre irrumpió con una motosierra en una marcha contra Milei y fue detenido",
+    "Irrumpió con una motosierra en una marcha contra Milei en Mar del Plata y terminó detenido"
+   ],
+   "id": "e270c2d4e5",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.7277
+  },
+  {
+   "titulo": "Londres prepara represalias económicas contra la Argentina por las sanciones de Milei a las petroleras",
+   "resumen": "La respuesta de Londres llega tras el rechazo del Tribunal del Mar al reclamo argentino y la decisión de Milei de avanzar contra directivos de cinco compañías vinculadas al proyecto Sea Lion.",
+   "fuente": "Perfil",
+   "link": "https://www.perfil.com/politica/reino-unido-prepara-medidas-contra-la-argentina-por-las-sanciones-a-petroleras-en-malvinas-aLDJn8g8QrLV",
+   "fecha": "2026-12-11T17:04:01-03:00",
+   "fuentes": [
+    "Perfil",
+    "Ámbito",
+    "La Gaceta",
+    "La Voz del Interior",
+    "Bloomberg Línea"
+   ],
+   "otros_titulos": [
+    "Malvinas: aseguran que el Reino Unido prepara represalias contra la Argentina por las sanciones a petroleras",
+    "Reino Unido prepara represalias contra Argentina por las sanciones de Milei vinculadas a Malvinas",
+    "Revelan que el Reino Unido prepara medidas contra la Argentina por las sanciones a petroleras en Malvinas",
+    "El Reino Unido prepara represalias económicas contra Argentina por la explotación petrolera en Malvinas"
+   ],
+   "id": "5bebba4278",
+   "tema": "politica",
+   "calor": 0.889,
+   "puntaje": 0.7205
+  },
+  {
+   "titulo": "La Cámara de Casación allana el camino para cerrar la causa de la criptoestafa Libra",
+   "resumen": "Un tribunal conformado tras apartar a una jueza desestimó el reclamo de los damnificados. El expediente que involucra al mandatario libertario y a su entorno queda al borde del sobreseimiento general definitivo.",
+   "fuente": "La Gaceta",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaGVyYXowYkZqcGZGS0Yyd016c2RnSFFVVVN5Y2JJU2Vyam53aHRBXzJ6dmR4c3l1cC1mWUpCOFBFVEg1ekx2TWJXVkV1ak5HUFpxZnpXMHhSenFYcUVrd1RnWnFJblVQU2FOSS1HcUR5T0prNDR4VkEtal95WWJScDRRVThGbnhWdWVYektDUzZKdF85eG55MWIxODNPeDk1eGFVMWg3clNzUzREOVhNYmhRb0FRTGZlSmpiaEtpYTc5eGNuS3VaUmxxcURJZ1FYQnl1cXVRRzRfdGhO0gHiAUFVX3lxTFBvU29xQW81cURMYk1Bc09FMU03UzZ0YjBXdVJ1ei0tQTNXSzdEdy1ESFMyYmoyZFZBNF9IYzZCc3J4SUJ2YUJNTDV5SzEzZi0xZkRHdTFJRzMxUXIzT2FmTk1wbk84dXlGeDYwd0Vzd0ZzRTZGQUJxV2lpVE43YTIwLUI4RnkyNE1EYVFudjRWZWQxemtuQW9vbkNrYXYxb1ZkaHJxQlhudUpfU0Uxa3liU1pfLUdQS0ZzRGhXb2xxdzBnRG45cEpUYzhyOEVlZ3RIcV9CRWhrWFV0RFA3RUZwUUE?oc=5",
+   "fecha": "2026-12-11T19:25:23-03:00",
+   "fuentes": [
+    "La Gaceta",
+    "Página 12",
+    "Página|12",
+    "Somos Jujuy",
+    "Diario Río Negro"
+   ],
+   "otros_titulos": [
+    "La Cámara de Casación allana el camino para cerrar la causa de la criptoestafa Libra",
+    "La Justicia le dio otro alivio a Milei en la causa $Libra: la Cámara de Casación rechazó el pedido de los damnificados",
+    "La Cámara de Casación confirmó el sobreseimiento de Javier Milei en la causa $LIBRA",
+    "La Cámara de Casación confirmó el sobreseimiento de Milei en la causa $LIBRA"
+   ],
+   "id": "5bae4b1579",
+   "tema": "politica",
+   "calor": 0.694,
+   "puntaje": 0.7144
   },
   {
    "titulo": "El Gobierno exigió la liberación de Germán Giuliani tras la condena a 30 años de prisión en Venezuela",
@@ -262,355 +603,8 @@
    ],
    "id": "cd56a9b844",
    "tema": "seguridad",
-   "calor": 0.888,
-   "puntaje": 0.7808
-  },
-  {
-   "titulo": "La Libertad Avanza no presentará candidato a gobernador en Neuquén",
-   "resumen": "Tras un acuerdo con el oficialismo provincial, la Libertad Avanza no presentará un rival para la gobernación y concentrará su campaña en las bancas de la Legislatura y los municipios. Karina Milei dijo que la prioridad del partido es garantizar la reelección de Javier Milei en 2027.",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/11/neuquen-por-pedido-de-casa-rosada-lla-no-presentara-candidato-a-gobernador-y-acompanara-la-reeleccion-de-figueroa/",
-   "fecha": "2026-12-11T19:03:50-03:00",
-   "fuentes": [
-    "Infobae",
-    "La Nación",
-    "Clarin.com",
-    "Clarín",
-    "Ambito",
-    "El Cronista",
-    "TN",
-    "Página 12",
-    "Página|12",
-    "El Destape",
-    "MDZ Online",
-    "Primera Edición",
-    "El Chorrillero",
-    "ADNSUR",
-    "Canal26",
-    "Diario Digital Conclusión",
-    "Hoy Día Córdoba",
-    "Cutral Co al Instante",
-    "ANDigital",
-    "LA17",
-    "Cadena 3 Argentina",
-    "La Tecla",
-    "Diario Panorama",
-    "Diario Río Negro",
-    "» Cholila Online",
-    "Lmneuquen.com",
-    "Fenix951",
-    "Agenda Salta",
-    "econojournal.com.ar",
-    "Diario Neuquino"
-   ],
-   "otros_titulos": [
-    "El gobierno bajó al candidato a gobernador en Neuquén y le despejó el camino a Figueroa",
-    "El gobierno bajó al candidato a gobernador en Neuquén y le despejó el camino a Figueroa",
-    "La llamativa explicación de Karina sobre por qué Milei no pone candidato a gobernador en Neuquén",
-    "LLA no presentará candidato en Neuquén e irá con lista corta en la primera elección a gobernador de 2027"
-   ],
-   "id": "a315e0c43b",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.7779
-  },
-  {
-   "titulo": "Cristina Kirchner insiste para que le saquen la tobillera electrónica.",
-   "resumen": "",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNkljX29RWjkycEdqTzd5Z001S2lmcmdwTmYzTlY1Mm1BUm0wTnp4WTUwUjc2Wll5dmxpXzJ1N1ZaSzhDb1lJb0c5QVZELXVHZDYwbkJIVHhYaHg4SDhnNjVpSzJxX0VkS3hwUXJMdkNzRnNjVUx0ejFnelh2c2Nzbm5DdG10NFpCNGZQQ2RkYVFyblh6Ui1tT0VDNnpnek5QcjRwSnpYT20xYU5HOGF2WS1nM293c0taVEo1QWVuc21LVUlyQUVOLWVPemc4VlJoTVhZTlBSMk5TUmdDbHo4bGxUUDZ1MkJGOGxN0gGGAkFVX3lxTE1EbjZoZ2JvZzJiLThjWlBWUWgyR01QSkZQWkRRZEFCenFrOUtPd3gwUm5PMlVCTC1CZ2xQTmxFZzZaQzVBb2J4U2Z0OVpSVlpIS05DczNLYUdUUWd5ZWdjVXMwM21ySW5WX3BjSXF3QXBZUkJJd3M3QWRRaVYzcl9fMG9JOG1tdV83N0JVS1QzWUFyb0lYUTdPdndORWxPQXJ2dU9OSm8tZS1GT2ZUaUNkR1hwTUYxSmhveS1fd05ZbjA5ZEJySktyRWRmQWRBTjJFN0JzNUVHNC1aZXJpY04zUzFDMHFhUndOcF93cWc3V2RST2l0cWxhR3poMU9IMG1yQWd1UEE?oc=5",
-   "fecha": "2026-12-11T18:53:08-03:00",
-   "fuentes": [
-    "Infobae",
-    "Los Andes",
-    "Agenda Salta",
-    "dataene.com.ar",
-    "A24.com",
-    "El Argentino Diario",
-    "LA17"
-   ],
-   "otros_titulos": [
-    "Cristina Kirchner recurrió a Casación para sacarse la tobillera",
-    "Cristina Kirchner pidió a Casación que le retiren la tobillera y le permitan recibir visitas sin autorización judicial",
-    "Cristina Kirchner insiste ante Casación para que le saquen la tobillera y pueda recibir visitas sin autorización",
-    "Cristina Kirchner llevó a Casación su reclamo por la tobillera y las visitas"
-   ],
-   "id": "d2ecedefa3",
-   "tema": "kirchnerismo",
-   "calor": 0.462,
-   "puntaje": 0.7719
-  },
-  {
-   "titulo": "Denunciaron penalmente a Javier Milei por impedir el ingreso al país al diputado español Enrique Santiago",
-   "resumen": "La denuncia penal también apunta contra el titular de Migraciones, Sebastián Seoane, por el rechazo de Enrique Santiago, quien había viajado invitado al Encuentro del Grupo de Puebla en La Rioja. Lo devolvieron a España bajo el argumento de que era un “falso turista”. Piden investigar si hubo una orden del Gobierno y preservar las cámaras de seguridad de Ezeiza.",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/antes-de-la-cumbre-en-la-rioja-el-grupo-de-puebla-repudio-la-decision-de-milei-de-impedir-el-ingreso-nid11122026/",
-   "fecha": "2026-12-11T18:39:00-03:00",
-   "fuentes": [
-    "La Nación",
-    "Ambito",
-    "Ámbito",
-    "Somos Jujuy",
-    "Diario 13 San Juan",
-    "Tiempo Argentino",
-    "Grupo de Puebla"
-   ],
-   "otros_titulos": [
-    "Denuncian a Javier Milei por impedir el ingreso de un diputado español: lo acusan de usar Migraciones como \"filtro ideológico\"",
-    "Denuncian a Javier Milei por impedir el ingreso de un diputado español: lo acusan de usar Migraciones como \"filtro ideológico\"",
-    "El gobierno de Milei le negó el ingreso a Enrique Santiago, líder del Partido Comunista español",
-    "Antes de la cumbre en La Rioja, el Grupo de Puebla repudió la decisión de Milei de impedir el ingreso al país de un diputado español"
-   ],
-   "id": "5bf7573ef9",
-   "tema": "politica",
-   "calor": 0.611,
-   "puntaje": 0.7476
-  },
-  {
-   "titulo": "Londres prepara represalias económicas contra la Argentina por las sanciones de Milei a las petroleras",
-   "resumen": "La respuesta de Londres llega tras el rechazo del Tribunal del Mar al reclamo argentino y la decisión de Milei de avanzar contra directivos de cinco compañías vinculadas al proyecto Sea Lion.",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/politica/reino-unido-prepara-medidas-contra-la-argentina-por-las-sanciones-a-petroleras-en-malvinas-aLDJn8g8QrLV",
-   "fecha": "2026-12-11T17:04:01-03:00",
-   "fuentes": [
-    "Perfil",
-    "Ámbito",
-    "La Gaceta",
-    "La Voz del Interior",
-    "Bloomberg Línea"
-   ],
-   "otros_titulos": [
-    "Malvinas: aseguran que el Reino Unido prepara represalias contra la Argentina por las sanciones a petroleras",
-    "Reino Unido prepara represalias contra Argentina por las sanciones de Milei vinculadas a Malvinas",
-    "Revelan que el Reino Unido prepara medidas contra la Argentina por las sanciones a petroleras en Malvinas",
-    "El Reino Unido prepara represalias económicas contra Argentina por la explotación petrolera en Malvinas"
-   ],
-   "id": "5bebba4278",
-   "tema": "politica",
-   "calor": 0.964,
-   "puntaje": 0.7427
-  },
-  {
-   "titulo": "El Gobierno impidió el ingreso al país del líder del partido Comunista español",
-   "resumen": "Migraciones aplicó el rechazo por \"falso turismo\" en Ezeiza al diputado del Partido Comunista de España, quien viajaba a La Rioja para participar de un encuentro del Grupo de Puebla.",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdTFRNG90NHFocU8zdm56S0IyOUNmVzFoRXo3UDRGdXdrNUtXNE01em1ZMy0wZ0VTQ1V4UWhVeVBTQnhHQVZRa0Z0cnFFd0RHQzV3djVQRWtVUFAxaHU1VUVsalVBMWxUNXJpM3lxUUg0UGgxS3VfcVVwV21XWmNQc1dQSzhtbG52TVlzNGxQMjJpVkcyY3FFM0dFUUdPMU1KUUVKbHpFaHluRkR0SjhDdVh4OXRRWDZGN3RkMDc5TWVjSHgxanlaVG5VeVJfdHhYdlJ0TXA0OFE2UTVXUUZkRlZkNA?oc=5",
-   "fecha": "2026-12-11T17:24:01-03:00",
-   "fuentes": [
-    "Clarin.com",
-    "La Gaceta",
-    "La Derecha Diario",
-    "Noticias Urbanas",
-    "CNN en Español",
-    "iProfesional",
-    "Tiempo de San Juan",
-    "qpasó"
-   ],
-   "otros_titulos": [
-    "Líder comunista de España denuncia que el Gobierno de Milei le impidió ingresar a Argentina",
-    "El Gobierno Nacional rechazó en Ezeiza el ingreso del líder comunista español Enrique Santiago",
-    "El Gobierno impidió entrar al país al líder del Partido Comunista español",
-    "El Gobierno nacional le impidió ingresar al país al líder del Partido Comunista español"
-   ],
-   "id": "14da81b6cb",
-   "tema": "politica",
-   "calor": 0.611,
-   "puntaje": 0.7301
-  },
-  {
-   "titulo": "Casación dejó firme el archivo de la denuncia contra Milei por las políticas de discapacidad",
-   "resumen": "La Sala IV de la Cámara Federal de Casación Penal desestimó un recurso presentado por quienes buscaban intervenir como querellantes en una causa contra el Presidente y otros funcionarios. La denuncia cuestionaba políticas públicas vinculadas con la discapacidad. Los jueces consideraron que los recurrentes no lograron precisar el perjuicio concreto que alegaban ni desarrollar suficientemente la hip",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOckdTbk9HcHNrc2NIUlhTbDNiSWxrbUJCNGVaNzR5WEJudjNiVUNNMzBxY3BOWFFkaGJVUDVpajMySE5YY1RrMU9TSlpmUGZTcGszYXFmWHVTZFpZamllYzVQRExMRnhhTXhHUi1tNkhnWmxVand0aWUtV1lDbjBjUzFfZW5wY0dWcVFtOXp3d2M0ZEMwTFpzNnVyZkpPNTJWaV9xWUdJN3cwbEt1UUZqYmo4N2Y3RDl6d0diOHBoTVZoai1Mck5hanZVeGRKdkMzSzNJbFVSSXB2R296Q1NyU1lJRVNKX3BSd1hjQ3Utdnd4ZkHSAY4CQVVfeXFMTWhwVEZlemw3UkdJejhTQkxFLXVGaFdVNTQtbXN2bUdrSk5QNU83eGtrcXQyNVNuM1c1a2o5cDJpRmU2MzJ2TXlEYnVUNWlyTFFSbkpqUFI1VDh5T3hBMWJzNEg0LVdVVmNNWEoyN2dvRU5wWGJCSkJHWWpZdkVGdzNhSnNRUDVud0toQ0NheEtWOTMtTjF6ZElNdU56RW1SMWNoSlRCYVpmMC1KX01NWkVqRFZ6LWJTczYtbFdXOE9NTzg3eDNkOFl0YmZoRm1DN0czcXNuTDFCbHl5MmdyXzcyRTlMcDJSUXZBcUpMRldNal9xYVR5bG9FLXppdzFjVEFyV3BCaFhtTTB1dDV3?oc=5",
-   "fecha": "2026-12-11T18:43:41-03:00",
-   "fuentes": [
-    "Infobae",
-    "La Nación",
-    "Ambito",
-    "Ámbito",
-    "Agencia Noticias Argentinas"
-   ],
-   "otros_titulos": [
-    "Discapacidad: Casación dejó firme el archivo de una denuncia contra Javier Milei y funcionarios por las políticas de ajuste del Gobierno",
-    "Discapacidad: Casación dejó firme el archivo de una denuncia contra Javier Milei y funcionarios por las políticas de ajuste del Gobierno",
-    "Casación se negó a aceptar querellantes en una denuncia archivada contra Milei por sus políticas en Discapacidad",
-    "Casación dejó firme el archivo de una denuncia contra Milei y otros funcionarios por las políticas de discapacidad"
-   ],
-   "id": "db870a5c89",
-   "tema": "politica",
    "calor": 0.49,
-   "puntaje": 0.7245
-  },
-  {
-   "titulo": "Kicillof encabezó la graduación de 2.600 policías bonaerenses",
-   "resumen": "",
-   "fuente": "Infocielo",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMk0xcEY0S1lveGpmSGJxYkowTzNRTFVkbWxkNGVpXzY4M3dBc1Y5NUZGb3dmNVlWU0pOYlVWMkVfdmFYTnJCTldESHdXUUxTWkxKRzdvT3BaX3JPN2dUVHp4dU04YjFpOThCS0dqWDQ4Q051aTBfaWRFNlhzb3VLLW96NHRCWDJWcGwyb0RIOUMya1RLaVVTYU13bkF2UzVYSWFJRGtsc1hlVUdWdmhmNVRQWTRITlJmY0pQbm9ReDg3NmNCelVn?oc=5",
-   "fecha": "2026-12-11T16:33:54-03:00",
-   "fuentes": [
-    "Infocielo",
-    "elconurbano.com.ar",
-    "Telégrafo",
-    "El Eco",
-    "El Argentino Diario",
-    "Provincia de Buenos Aires |"
-   ],
-   "otros_titulos": [
-    "2.600 policías bonaerenses egresaron y reforzarán la seguridad del verano 2027",
-    "Kicillof encabezó el egreso de 2.600 policías que reforzarán la seguridad durante el verano",
-    "Kicillof egresó a 2.600 policías y destacó: “Es un orgullo fortalecer nuestra fuerza”",
-    "Kicillof sumó 2.600 policías un día después de las detenciones de comisarios"
-   ],
-   "id": "da857995a8",
-   "tema": "kirchnerismo",
-   "calor": 0.549,
-   "puntaje": 0.7035
-  },
-  {
-   "titulo": "Redrado confesó que un excapo de la SIDE de Cristina Kirchner amenazó a su familia para que renuncie al BCRA",
-   "resumen": "Fue porque en 2010 se negaba a entregar reservas al Gobierno; el exespía respondió hoy que lo demandará",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/martin-redrado-revelo-que-uno-de-los-jefes-de-los-espias-de-cristina-kirchner-amenazo-a-su-familia-nid11122026/",
-   "fecha": "2026-12-11T17:18:59-03:00",
-   "fuentes": [
-    "La Nación",
-    "MDZ Online"
-   ],
-   "otros_titulos": [
-    "Martín Redrado reveló que uno de los jefes de los espías de Cristina Kirchner amenazó a su familia para obligarlo a renunciar al Banco Central"
-   ],
-   "id": "32e773724f",
-   "tema": "economia",
-   "calor": 1.0,
-   "puntaje": 0.6813
-  },
-  {
-   "titulo": "El Gobierno de Milei respondió ante el Reino Unido por Malvinas",
-   "resumen": "El diario británico consignó que el gobierno de Andy Burnham declarará ilegal el cumplimiento de las penalizaciones impuestas por Milei",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/11/el-reino-unido-evalua-embargar-activos-argentinos-como-represalia-por-las-sanciones-de-milei-a-las-petroleras-en-malvinas-segun-la-prensa-britanica/",
-   "fecha": "2026-12-11T16:36:56-03:00",
-   "fuentes": [
-    "Infobae",
-    "La Nación",
-    "El Cronista",
-    "TN",
-    "Página|12",
-    "La Derecha Diario",
-    "Border Periodismo",
-    "0221",
-    "C5N",
-    "Diputados Bonaerenses",
-    "Corrientes Hoy"
-   ],
-   "otros_titulos": [
-    "El Reino Unido evalúa embargar activos argentinos por las sanciones de Milei a petroleras en Malvinas",
-    "El Gobierno respondió a las amenazas del Reino Unido de sancionar a la Argentina por Malvinas: “Si les molesta a los ingleses, es por ahí”",
-    "Reino Unido evalúa represalias por las sanciones de Milei a empresas que operan en Malvinas",
-    "Malvinas: Reino Unido evalúa embargar activos argentinos por las sanciones de Milei"
-   ],
-   "id": "116d9d66cd",
-   "tema": "politica",
-   "calor": 0.686,
-   "puntaje": 0.6808
-  },
-  {
-   "titulo": "Riesgo país argentino: sube a 932 puntos y supera los 900",
-   "resumen": "",
-   "fuente": "Perfil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaXg3OTkzd2F4eURPM3JReTNTem5hdHZLTTZ0c2h2Rk5DWHd6UWdSd0NCdmRtTlJRTG1FY3k1V3BQUG9maDZMT2tfejk4VzZCYWlDY0VTUF94UmVERUs5Vm9CWmV5eXVVdXdad0liVFlVMWpDY1lSbS1PMzJSblRscXE0YU5uU1Z4QXBnTDBsUzgxY255SHBwaHJKNXlmX2FJVmhSN0txRnJUWEd1dEp5MHYyS0FHSnE2c2xsZjhPcWI2UXM?oc=5",
-   "fecha": "2026-12-11T18:00:01-03:00",
-   "fuentes": [
-    "Perfil",
-    "El Destape",
-    "MDZ Online",
-    "Impacto Castex",
-    "Nuevo Diario Web",
-    "Dolarhoy.com",
-    "El Chorrillero",
-    "Diario Panorama",
-    "Rosario Finanzas",
-    "Los Primeros TV",
-    "Diario Mendoza"
-   ],
-   "otros_titulos": [
-    "El riesgo país cerró al alza en 932 puntos básicos, y el dólar se mantuvo estable",
-    "El riesgo país trepó a 932 puntos mientras el dólar se mantuvo estable",
-    "El dólar mayorista toca otro máximo, el riesgo país sube a 932 puntos y el Merval opera en baja",
-    "El riesgo país sube y se acerca a 940 puntos, mientras una acción del MSCI Merval se dispara más de 10%"
-   ],
-   "id": "01c30f0784",
-   "tema": "economia",
-   "calor": 0.0,
-   "puntaje": 0.6709
-  },
-  {
-   "titulo": "La CGT Regional Centro Sur se suma al paro nacional del 21 de diciembre",
-   "resumen": "",
-   "fuente": "El Diario de la Pampa",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZU1DUExiZ2dFdEFUaHA3TlJZY0Y0cTdQUGFPTVoyZ1N1ZUQzcWxaN21vb1dQcnVfTERsZFdUdFpzaEZQMzN1T1lXTnI4WnI2SlhOVEF5dThfZTVxaElYTnBWb2phekczVTFldGtHU0dUY05NcHF3SjFkMGd2ZVFMbFZMaHdaYjZ6SUd1VnNTN0ZodGJ3VDhWNXgyamRGaUdWZGVEN242RXdsYnVyeEhtWnJYYVdlM3h4Mko0S3B3VkE?oc=5",
-   "fecha": "2026-12-11T16:25:00-03:00",
-   "fuentes": [
-    "El Diario de la Pampa",
-    "Flipr.news"
-   ],
-   "otros_titulos": [
-    "La CGT Regional La Plata cerró el año con un fuerte respaldo al paro del 21 de diciembre"
-   ],
-   "id": "8415f7a251",
-   "tema": "gremios",
-   "calor": 0.994,
-   "puntaje": 0.6663
-  },
-  {
-   "titulo": "Protestas de sindicatos y organizaciones reciben a Milei en Mar del Plata",
-   "resumen": "El Presidente encabezó el acto en el histórico Palacio Unzué junto a Karina Milei y la ministra de Capital Humano. Las empresas privadas financiarán las capacitaciones y definirán los cursos según sus necesidades laborales.",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS1pNNFo1X1RoVF8wMGZSUHg3a3VEa0xPZ0o4cVg5cUotdFZ3clR6M1ptMjYwNTRoSjNBbzlFNXlUR2k2eXpZSFZtamljTFZpNGJZbUNEQ25MMm1ySld4ZW4ybmM0UXNJZmJycjRmeWhIR1pHUU50X3Q1R3NUVXZ1XzI4T0tFUngtY0N5SUtHWUdmaDc1TFA3dDlVRVI0X1hyQzhkdVk2c1FlQzdqNGdOVVV3Ql91M2hfMDFVTnRGYm1fQl9HdktaMndVUjF3a3duU1dEREMydU1DOGVqS25jTGkwNG5Wa2JZa2M4SXJqQ05MWmxPMGdlaUlmdmZ4eXRMVks2VngwLWVyd01HSmc?oc=5",
-   "fecha": "2026-12-11T14:47:57-03:00",
-   "fuentes": [
-    "Clarin.com",
-    "Clarín",
-    "Qué digital",
-    "C5N"
-   ],
-   "otros_titulos": [
-    "Jubilados, organizaciones sociales y gremios se manifestaron por la presencia de Javier Milei en Mar del Plata",
-    "Entre protestas, Milei fue a Mar del Plata y, en medio de la tensión por el índice de pobreza, destacó la gestión de Pettovello: \"Puso fin a quienes veían la pobreza como una herramienta para hacer negocios\"",
-    "Entre protestas, Milei fue a Mar del Plata y, en medio de la tensión por el índice de pobreza, destacó la gestión de Pettovello: \"Puso fin a quienes veían la pobreza como una herramienta para hacer negocios\""
-   ],
-   "id": "ad0d5bc80a",
-   "tema": "gremios",
-   "calor": 1.0,
-   "puntaje": 0.6582
-  },
-  {
-   "titulo": "Cierre semanal con señales mixtas: el Riesgo País subió a 940 puntos, repuntaron las acciones líderes y el dólar extendió su avance",
-   "resumen": "",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV256bzZQckw1d283VndzSVRQaG5WWC0ybjNEVThJYWJVU1FYYU12eFlSUjRubFlXMzJOSWFCa1JXenVSUmxsQllnR1JOTy1SbTFlakVqcDRObzNEVmlpdTRvbkxEWHlvN0E3RFpJUU5mc3FkcG1XazFUZVVSTTZtNV9qUWIyazZyTEZnUlY5R01CYjhlNWxqSWcxOGFTODJNeG5YYXJDMjQxNWd2OWl3cUMxckZfejJRSGVUbUgyRURyY0pGM1lZOERLcjZUMUVwN2MxQlJqSmxYY3lLbmFZVDN4bUx6dWtMY2JsOWlnRQ?oc=5",
-   "fecha": "2026-12-11T18:37:00-03:00",
-   "fuentes": [
-    "Infobae",
-    "Radio LV11",
-    "iProfesional",
-    "Mendoza Post",
-    "Radio Continental",
-    "Radio Mitre",
-    "Urgente24",
-    "Mnews",
-    "Radio Hache 97.7"
-   ],
-   "otros_titulos": [
-    "Jornada financiera: el riesgo país volvió a subir, las acciones argentinas repuntaron y el dólar extendió su avance",
-    "El riesgo país se acerca a los 940 puntos y una acción del Merval se dispara 15%",
-    "Los 5 datos clave de la economía: el riesgo país subió a 932 puntos",
-    "El Riesgo País subió a 932 puntos en el final de la semana"
-   ],
-   "id": "f32f53fc1e",
-   "tema": "economia",
-   "calor": 0.135,
-   "puntaje": 0.6532
+   "puntaje": 0.6939
   },
   {
    "titulo": "\"Maten al mensajero\": la campaña persecutoria de Milei contra Agustín Salvia y la medición de pobreza de la UCA",
@@ -635,26 +629,291 @@
    ],
    "id": "c02fdcd805",
    "tema": "politica",
-   "calor": 0.49,
-   "puntaje": 0.6435
+   "calor": 0.768,
+   "puntaje": 0.6919
   },
   {
-   "titulo": "\"Desorbitado\": habló un paciente oncológico del médico libertario detenido con una motosierra en Mar del Plata",
+   "titulo": "La justicia aceptó el pedido de Cristina Kirchner para que Casación revise las condiciones de la prisión",
    "resumen": "",
    "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1k2bG5rU05maXNmaE0zTFVJM2NmRmM5Mk12a3RfLVRUaFdyc1lFS1lfTl9qQ3g1TzBUR1VEZ3VZZXlCVFVLMlJSaGdDV3dkb01KMm42eFF2eDZJOGpDeERRQm56MmZOekY4T1RWVS1wck9WSjBxbUJzeVZkcDNzUzNEZnA4NVllOURIdXA3YURUTkhqeHdDOVR2T2V0blhOMjFoRF83OVFsc3lxSmNERGlZWUhUNjdoYU90c9IB0AFBVV95cUxNVkRQQ1RhMU45MlZSWUk4MkNneHBQdmk5UkRvSDZ1c1oxY3U2LXM5MHVhZ3FJbTh5VExVbXlWd2NGZk02MTA1WllwVXF5azAxbGRPdVQ1bTY3VzBGZExLS3czdU4zT1YyY0Z1LXB5cG1Bblpqa1BLRHN1cFpKbGJkTmlfZURqVkZGbFFUVUpuejNSU2lOcENSQjhQdC1FSnh5cmcwRzdld1ZnX1AwTndQT20tcWMzbU1mUjNIekZ4bGRseVZTWTd1UE9MUUVjVU1i?oc=5",
-   "fecha": "2026-12-11T17:48:00-03:00",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeS16bENGNFBtVm9TTHREYk9vSUg4UkJIc0ZVYUN4UXNhb0s0NzEyV1BTb29YUGlUZzUyOFplSmhrbGdia0ZQR0llMzRSdGFJaDJCT1RTbGdxUDRsU2NTVEU2QjEtdk9rWXRfTEFiZVhvX0ZjNDJYTENYMGlfcjhoanFBcHZjLXE2UXE1R1Y1QWlsSDQxOWNEczFrVHhaTFhKZERXRGdDZUF0dUhBSVJ2bXBwOVlfMmEtTlU3M0FMdW5rcFduVmxlRGxMVdIB3wFBVV95cUxOa0lRdFE3RkN4bU56a0U3Vmh5RkVRc2twcFZzQjR2MnpRbWNBTktFMFg3QmlPXzdURTBuRDlJWlZiYnBNVHZQcG11c0tvR2VBQ3ZYbmduOEZ6QWtzM2JSam5hVnpJdGdVRThHbHEwd1JHWTFUM2hvME5FbmV6NWZuVE9JUWZOTlBCX1dYcjlCWDJHbzJyTXNVajcyQW50bkpmMndFLWdhaXItcWpsZm9lXzhCRDBpQlBmN1lkdmRUZXA4RHhVY3N1MUlfM2Nzci1FVlMyUW00LW9jUUpsVjlJ?oc=5",
+   "fecha": "2026-12-11T18:54:32-03:00",
    "fuentes": [
     "El Destape",
+    "Tiempo Argentino",
+    "El Intransigente",
+    "Perspectiva Sur"
+   ],
+   "otros_titulos": [
+    "Cristina Kirchner recurrió a Casación para pedir una flexibilización en su prisión domiciliaria",
+    "Giro en la condena de Cristina Kirchner: la justicia aceptó revisar las condiciones de la prisión de CFK",
+    "Cristina Kirchner recurrió a Casación para modificar las condiciones de su arresto domiciliario"
+   ],
+   "id": "4447162379",
+   "tema": "kirchnerismo",
+   "calor": 0.357,
+   "puntaje": 0.684
+  },
+  {
+   "titulo": "La CGT Regional Centro Sur se suma al paro nacional del 21 de diciembre",
+   "resumen": "",
+   "fuente": "El Diario de la Pampa",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZU1DUExiZ2dFdEFUaHA3TlJZY0Y0cTdQUGFPTVoyZ1N1ZUQzcWxaN21vb1dQcnVfTERsZFdUdFpzaEZQMzN1T1lXTnI4WnI2SlhOVEF5dThfZTVxaElYTnBWb2phekczVTFldGtHU0dUY05NcHF3SjFkMGd2ZVFMbFZMaHdaYjZ6SUd1VnNTN0ZodGJ3VDhWNXgyamRGaUdWZGVEN242RXdsYnVyeEhtWnJYYVdlM3h4Mko0S3B3VkE?oc=5",
+   "fecha": "2026-12-11T16:25:00-03:00",
+   "fuentes": [
+    "El Diario de la Pampa",
+    "Flipr.news"
+   ],
+   "otros_titulos": [
+    "La CGT Regional La Plata cerró el año con un fuerte respaldo al paro del 21 de diciembre"
+   ],
+   "id": "8415f7a251",
+   "tema": "gremios",
+   "calor": 1.0,
+   "puntaje": 0.6602
+  },
+  {
+   "titulo": "El Gobierno de Milei respondió ante el Reino Unido por Malvinas",
+   "resumen": "El diario británico consignó que el gobierno de Andy Burnham declarará ilegal el cumplimiento de las penalizaciones impuestas por Milei",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/11/el-reino-unido-evalua-embargar-activos-argentinos-como-represalia-por-las-sanciones-de-milei-a-las-petroleras-en-malvinas-segun-la-prensa-britanica/",
+   "fecha": "2026-12-11T16:36:56-03:00",
+   "fuentes": [
+    "Infobae",
+    "La Nación",
+    "El Cronista",
+    "TN",
+    "Página|12",
+    "La Derecha Diario",
+    "La voz 90.1",
+    "Border Periodismo",
+    "0221",
+    "C5N",
+    "Diputados Bonaerenses",
+    "Corrientes Hoy"
+   ],
+   "otros_titulos": [
+    "El Reino Unido evalúa embargar activos argentinos por las sanciones de Milei a petroleras en Malvinas",
+    "¿Corre riesgo el oro del BCRA?: el Reino Unido amenaza con represalias por las sanciones a las petroleras en Malvinas",
+    "El Gobierno respondió a las amenazas del Reino Unido de sancionar a la Argentina por Malvinas: “Si les molesta a los ingleses, es por ahí”",
+    "Reino Unido evalúa represalias por las sanciones de Milei a empresas que operan en Malvinas"
+   ],
+   "id": "116d9d66cd",
+   "tema": "politica",
+   "calor": 0.611,
+   "puntaje": 0.6585
+  },
+  {
+   "titulo": "Milei cerró su paso por Mar del Plata con un breve encuentro con militantes",
+   "resumen": "",
+   "fuente": "Diario La Capital de Mar del Plata",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmxIQzlaMkdaeGk5eDZDV25VZGRMZFdjcVlvcFh0OTNVQThlS0JlTHQ1VVJNVmYxa0haNTNzQUZuUm5pdGkzZ3JWQkdVRmUxLWtoODN4QV83dFhvYWNNV0lxNFkxQmpKdThvWkxxM2tlM1h3cUk5LUZKNHY5UGVrQWtYbmsxQmtFc0FWN2M0dDhtLTFQMmdBRzdWMDhDektOclJ6RC1xNFo?oc=5",
+   "fecha": "2026-12-11T19:28:51-03:00",
+   "fuentes": [
+    "Diario La Capital de Mar del Plata",
+    "Diputados Bonaerenses",
+    "Corta"
+   ],
+   "otros_titulos": [
+    "Milei inauguró un centro de formación en Mar del Plata",
+    "Milei en Mar del Plata: el discurso y lo que pasó afuera"
+   ],
+   "id": "2aa342e88c",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.6564
+  },
+  {
+   "titulo": "Kicillof encabezó la graduación de 2.600 policías bonaerenses",
+   "resumen": "",
+   "fuente": "Infocielo",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMk0xcEY0S1lveGpmSGJxYkowTzNRTFVkbWxkNGVpXzY4M3dBc1Y5NUZGb3dmNVlWU0pOYlVWMkVfdmFYTnJCTldESHdXUUxTWkxKRzdvT3BaX3JPN2dUVHp4dU04YjFpOThCS0dqWDQ4Q051aTBfaWRFNlhzb3VLLW96NHRCWDJWcGwyb0RIOUMya1RLaVVTYU13bkF2UzVYSWFJRGtsc1hlVUdWdmhmNVRQWTRITlJmY0pQbm9ReDg3NmNCelVn?oc=5",
+   "fecha": "2026-12-11T16:33:54-03:00",
+   "fuentes": [
+    "Infocielo",
+    "elconurbano.com.ar",
+    "Telégrafo",
+    "El Eco",
+    "El Argentino Diario",
+    "Provincia de Buenos Aires |"
+   ],
+   "otros_titulos": [
+    "2.600 policías bonaerenses egresaron y reforzarán la seguridad del verano 2027",
+    "Kicillof encabezó el egreso de 2.600 policías que reforzarán la seguridad durante el verano",
+    "Kicillof egresó a 2.600 policías y destacó: “Es un orgullo fortalecer nuestra fuerza”",
+    "Kicillof sumó 2.600 policías un día después de las detenciones de comisarios"
+   ],
+   "id": "da857995a8",
+   "tema": "kirchnerismo",
+   "calor": 0.327,
+   "puntaje": 0.6518
+  },
+  {
+   "titulo": "Protestas de sindicatos y organizaciones reciben a Milei en Mar del Plata",
+   "resumen": "El Presidente encabezó el acto en el histórico Palacio Unzué junto a Karina Milei y la ministra de Capital Humano. Las empresas privadas financiarán las capacitaciones y definirán los cursos según sus necesidades laborales.",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS1pNNFo1X1RoVF8wMGZSUHg3a3VEa0xPZ0o4cVg5cUotdFZ3clR6M1ptMjYwNTRoSjNBbzlFNXlUR2k2eXpZSFZtamljTFZpNGJZbUNEQ25MMm1ySld4ZW4ybmM0UXNJZmJycjRmeWhIR1pHUU50X3Q1R3NUVXZ1XzI4T0tFUngtY0N5SUtHWUdmaDc1TFA3dDlVRVI0X1hyQzhkdVk2c1FlQzdqNGdOVVV3Ql91M2hfMDFVTnRGYm1fQl9HdktaMndVUjF3a3duU1dEREMydU1DOGVqS25jTGkwNG5Wa2JZa2M4SXJqQ05MWmxPMGdlaUlmdmZ4eXRMVks2VngwLWVyd01HSmc?oc=5",
+   "fecha": "2026-12-11T14:37:30-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "Clarín",
+    "Qué digital",
     "C5N"
    ],
    "otros_titulos": [
-    "Un militante libertario fue detenido por amenazar a manifestantes con una motosierra"
+    "Jubilados, organizaciones sociales y gremios se manifestaron por la presencia de Javier Milei en Mar del Plata",
+    "Entre protestas, Milei fue a Mar del Plata y, en medio de la tensión por el índice de pobreza, destacó la gestión de Pettovello: \"Puso fin a quienes veían la pobreza como una herramienta para hacer negocios\"",
+    "Entre protestas, Milei fue a Mar del Plata y, en medio de la tensión por el índice de pobreza, destacó la gestión de Pettovello: \"Puso fin a quienes veían la pobreza como una herramienta para hacer negocios\""
    ],
-   "id": "05b6f21fd0",
+   "id": "ad0d5bc80a",
+   "tema": "gremios",
+   "calor": 1.0,
+   "puntaje": 0.6485
+  },
+  {
+   "titulo": "Tras el escándalo del hombre con la motosierra en Mar del Plata, Milei volvió a saludar a la militancia libertaria",
+   "resumen": "",
+   "fuente": "TN",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXczYkV6ajlHNzJEb2o5c0QtcFBRMktuZGF4Nk9EdFpnOVlSQUNZblVCeEFKOVBqOUlZRW9WemRXUUFaY2lkVlI3NkdOWEI3amh0QTJWNkdiWTM5SVA2WkZOTUswdng4OGtteHFJYUtyUjZpWjdmdTVXS3JfUEFVQ00wRkZGVWNXU3JibTR1cGpBZXZuYUREcUNfdmpsdFpPZG1fU1l5a1RNQnNWT0l4M2pKOVcyTDJPSi1DbG10NEZzeFlLMnZrUkViR1lQRVFqSEphQlIxQjJPQURmT1ZmNDI2N2lUcXPSAfsBQVVfeXFMT1hNcXNxc1pBMG0yQUJYQkcxRlVUdlNDQ1ZvSXctZnkxQlpmMnM4SEw5QkJfTF9hN2I1b09UcGJWVmsyQ2lqZjQ3RGZ5UXMwQW82Mlc0ZDg5SzNLbjNzZ09NMDlPT1QwakxQOUpPazdYb2ZqZ2VGVkVNejctZmxEUG5KMkRVXzBGZFRodVNCVTJycjNLRWJ4S3phTDZTdFRhYnRZQ1FGeHZjYnlfWlJMcGpid0pheE8xbFZXSWNOc1poNWVKSEtDbzZuWUE4X3FFeXJEc2dPcm5DNXczblhqX0s3Z0dZOEdYWEZrVFBnVWg1aGdOaDZTeGlrdHM?oc=5",
+   "fecha": "2026-12-11T19:12:36-03:00",
+   "fuentes": [
+    "TN"
+   ],
+   "otros_titulos": [],
+   "id": "24adffdbae",
    "tema": "estado",
    "calor": 1.0,
-   "puntaje": 0.6335
+   "puntaje": 0.6393
+  },
+  {
+   "titulo": "El Riesgo País volvió a superar los 900 puntos mientras el dólar se mantuvo estable",
+   "resumen": "La cotización informal registró un nuevo avance, mientras que los dólares financieros también operaron en alza.",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLV9LeHYyUlBwY0IzbDdIR0R2VERLNmM1TXMtYkZsSEpTaVZqVDV2NFdGdzlJdDI4V1F4bXBnb2ZuNTJvbndacVR2WTU5b1NRUEoyQ2NSbTZVWGk4czl6bkJNMV83MjVxS2xwOUZObTd6OWZLU1JLT1ZNbi1oX2lQdnVJQXhQaTEwRmZ6RG81WDlPWlFTOVZtallBZEVaSmtfMllIbmlNa2pGRDhk?oc=5",
+   "fecha": "2026-12-11T19:35:21-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "Perfil",
+    "La Gaceta",
+    "El Destape",
+    "El Intransigente",
+    "Impacto Castex",
+    "Nuevo Diario Web",
+    "Diario Panorama",
+    "Rosario Finanzas",
+    "Urgente24",
+    "Radio Hache 97.7"
+   ],
+   "otros_titulos": [
+    "Riesgo país argentino: sube a 932 puntos y supera los 900",
+    "El riesgo país cerró al alza en 932 puntos básicos, y el dólar se mantuvo estable",
+    "El riesgo país trepó a 932 puntos mientras el dólar se mantuvo estable",
+    "El riesgo país volvió a subir y alcanzó los 932 puntos, mientras el dólar se mantiene estable"
+   ],
+   "id": "6c9b8943b3",
+   "tema": "economia",
+   "calor": 0.0,
+   "puntaje": 0.6325
+  },
+  {
+   "titulo": "Durante su visita a Mar del Plata, Milei fustigó al peronismo y enfrentó una protesta social",
+   "resumen": "El Presidente encabezó la inauguración del Centro de Formación Capital Humano-Unzué y criticó al kirchnerismo por el manejo de la política social; hubo incidentes en la previa del acto",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/en-su-visita-a-mar-del-plata-milei-fustigo-al-peronismo-y-enfrento-una-protesta-social-nid11122026/",
+   "fecha": "2026-12-11T13:35:21-03:00",
+   "fuentes": [
+    "La Nación",
+    "La Gaceta"
+   ],
+   "otros_titulos": [
+    "Milei cargó contra el peronismo en Mar del Plata, mientras una protesta y varios incidentes rodearon su visita"
+   ],
+   "id": "bc3045a857",
+   "tema": "kirchnerismo",
+   "calor": 1.0,
+   "puntaje": 0.6181
+  },
+  {
+   "titulo": "LLA bonaerense propone reducir a cinco los ministerios y eliminar el Senado provincial",
+   "resumen": "",
+   "fuente": "Agencia Noticias Argentinas",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTklUZjRKc2ZiS2Z3bEtYdk1xandpUk5IMEhtc3FlQ0tPa2RTM0Z4QlVsWEdpWDRNTGV0TGRLWExfZmFsQkx5Ql9pQ1laX0cyVVFCOWRqZExPSUZtX0VOYk9aLVRJMEo4NUpFTUZlSEsyX2l1WXl4YWhwWVo5dE5IVEFBeHU0VWJESDFtUEVpX0szTjhlQ2lpVVhaVGZDZ0lEYXp3dE83bEhHMHB1MEQ0ODR6bDh0NU1pTUY5Z0MwT3hzMXFpaVRVQm1UcUYtaUxKQVgwWUxXLUlJaFhMaUlGdGttS1pxVWNYT0hDWU03bzVyMHRmZFHSAYQCQVVfeXFMUFJlb0l1ZU5DWVJpMVNtNUZzc1ZOdHMtbjVlV3BmNGdNN3dBMW1xYzRVQkFJbDZJMTBlWTdQbzRLcUVKN05DQWJsT2pyejFEenl3UTZKNGJDclc2QnR0OC1KcWhiTWNSOEgzR3o3LU1fNmFPVmZMV1pPY2RraHBYVWJoTl9pZ0NLRmY5RnNvQmVNUlA4ald6YTE5cVRYOUVnSTRtOWxHbWFyb1hKUV84ckp5dlRyYWpJVy1XTHhqZXVBbzgwOW1rcDVZSWRWT19Eem5IalpOc3pfWkc2MVNfeGpGY0xKdVU1a0hFQkMwTmJkOVIxbm9SblpiTzlrQ2tGT0ozZ3A?oc=5",
+   "fecha": "2026-12-11T18:49:17-03:00",
+   "fuentes": [
+    "Agencia Noticias Argentinas",
+    "El Eco",
+    "InfoPlatense",
+    "Filo News",
+    "BAE Negocios"
+   ],
+   "otros_titulos": [
+    "La Libertad Avanza propone eliminar el Senado bonaerense y pasar de 15 a 5 ministerios si gana la Provincia",
+    "La Libertad Avanza presentó un plan para reformar el Estado bonaerense: reducir los ministerios y eliminar el Senado",
+    "LLA propone eliminar el Senado bonaerense y reducir de 15 a 5 los ministerios de la Provincia",
+    "La Libertad Avanza bonaerense propone pasar de 15 a 5 ministerios y eliminar el Senado provincial"
+   ],
+   "id": "30604e04ec",
+   "tema": "politica",
+   "calor": 0.24,
+   "puntaje": 0.6152
+  },
+  {
+   "titulo": "Un alivio para Milei tras una decisión sobre el caso $LIBRA",
+   "resumen": "Con los votos de Yacobucci y Hornos, la Sala II declaró inadmisible el planteo, aunque en noviembre ese mismo tribunal, con otra integración, había habilitado su revisión. Slokar votó en disidencia. Leer más",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcmw4TGxPUkwzaUtIYXM1WEZUcWl1RjJfVlpMbFJ4bGZRU1gzRWpPTXFwY0R0aG9RTUpkRjEzTTBleXRXV0sya3hMQ0Z1UFZ3ODd2Q1JQUXV1TGJXNWJWQ2U1T1p4eHQ5Y1ZHV0ppeWJhbUpTNjFKNFRyYU1uNkhMRE9SQl9PZVQ1Um9iTTRPTlZPN25yM2xESTVUZkU1ZnBuVUY3SG5zSmI5S3Y4S19tN3dEWklTSS14bWJQZG95SGU0NDJINkZaTG82bFIxVGE0QnNUbHhuZlRRUQ?oc=5",
+   "fecha": "2026-12-11T18:11:21-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "Clarín",
+    "Perfil",
+    "Infocielo",
+    "Diario El Día de La Plata",
+    "Canal 12 Web"
+   ],
+   "otros_titulos": [
+    "Caso $LIBRA: Casación favoreció a los hermanos Milei y la causa se encamina a su cierre definitivo",
+    "Milei, a un paso de evitar ser investigado por el caso $LIBRA: Casación apartó definitivamente a los querellantes",
+    "Caso $LIBRA: Casación rechazó a damnificados que pedían ser querellantes y se cierra la puerta para investigar a los Milei",
+    "Caso $LIBRA: Casación terminó de sacar a los querellantes y la causa contra Javier Milei se encamina a su cierre definitivo"
+   ],
+   "id": "b41c4f1451",
+   "tema": "politica",
+   "calor": 0.278,
+   "puntaje": 0.614
+  },
+  {
+   "titulo": "¡A LO MILEI! LIBERTARIO SALIÓ a AMENAZAR PERONISTAS con una MOTOSIERRA | ¿Qué está pasando?",
+   "resumen": "",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcDU1MGx1cUF4M2VjYkU3eldkQmg1aldvSXhfMW5IZng4MXdadW1DRlRuSGtpdmJqRWxld3pCVDZUV2o2MUUzaWNwQU5kaXBhTml5emQ3b2VXa0pwTmFYdWpLT28yNTFDcWhxZ184aW1BQ203M2RKUUdWel9HUzdHb3RnN2I4U2VfaDZncTNHTXVrS3BGbDRONDEwZXpSN2ZJN1ctN2pETUxaYXZaZElUdkpjV1hNRjk4ZG1NYmN0V0tPSEdOYnVQX2hGREN5MlBUOUlRTw?oc=5",
+   "fecha": "2026-12-11T17:30:03-03:00",
+   "fuentes": [
+    "El Destape"
+   ],
+   "otros_titulos": [],
+   "id": "54b82a63c9",
+   "tema": "kirchnerismo",
+   "calor": 1.0,
+   "puntaje": 0.6129
+  },
+  {
+   "titulo": "Nueva interna en el Gobierno: Karina Milei y Santiago Caputo, furiosos con el canciller Pablo Quirno",
+   "resumen": "Javier y Karina Milei y Santiago Caputo consensuaron un acercamiento entre los sectores enfrentados de La Libertad Avanza, que buscaron escenificar frente al Banco Central. Los antecedentes fallidos y el escepticismo de los dirigentes de ambos espacios. Los gestos cruzados, las suspicacias que dejó el congreso de Pilar y el impacto del escándalo del PAMI en Santa Cruz",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/11/karina-milei-y-santiago-caputo-se-acercan-para-calmar-la-interna-militante-e-involucran-al-presidente/",
+   "fecha": "2026-12-11T16:46:52-03:00",
+   "fuentes": [
+    "Infobae",
+    "Impacto Castex"
+   ],
+   "otros_titulos": [
+    "Karina Milei y Santiago Caputo se acercan para calmar la interna militante e involucran al Presidente"
+   ],
+   "id": "2a8d6a7b4e",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.612
   },
   {
    "titulo": "Prórroga por decreto a la concesión de Metrogas",
@@ -677,164 +936,8 @@
    ],
    "id": "f72a19c11f",
    "tema": "politica",
-   "calor": 0.475,
-   "puntaje": 0.6327
-  },
-  {
-   "titulo": "Durante su visita a Mar del Plata, Milei fustigó al peronismo y enfrentó una protesta social",
-   "resumen": "El Presidente encabezó la inauguración del Centro de Formación Capital Humano-Unzué y criticó al kirchnerismo por el manejo de la política social; hubo incidentes en la previa del acto",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/en-su-visita-a-mar-del-plata-milei-fustigo-al-peronismo-y-enfrento-una-protesta-social-nid11122026/",
-   "fecha": "2026-12-11T13:35:21-03:00",
-   "fuentes": [
-    "La Nación",
-    "La Gaceta"
-   ],
-   "otros_titulos": [
-    "Milei cargó contra el peronismo en Mar del Plata, mientras una protesta y varios incidentes rodearon su visita"
-   ],
-   "id": "bc3045a857",
-   "tema": "kirchnerismo",
-   "calor": 1.0,
-   "puntaje": 0.6254
-  },
-  {
-   "titulo": "¡A LO MILEI! LIBERTARIO SALIÓ a AMENAZAR PERONISTAS con una MOTOSIERRA | ¿Qué está pasando?",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcDU1MGx1cUF4M2VjYkU3eldkQmg1aldvSXhfMW5IZng4MXdadW1DRlRuSGtpdmJqRWxld3pCVDZUV2o2MUUzaWNwQU5kaXBhTml5emQ3b2VXa0pwTmFYdWpLT28yNTFDcWhxZ184aW1BQ203M2RKUUdWel9HUzdHb3RnN2I4U2VfaDZncTNHTXVrS3BGbDRONDEwZXpSN2ZJN1ctN2pETUxaYXZaZElUdkpjV1hNRjk4ZG1NYmN0V0tPSEdOYnVQX2hGREN5MlBUOUlRTw?oc=5",
-   "fecha": "2026-12-11T17:30:03-03:00",
-   "fuentes": [
-    "El Destape"
-   ],
-   "otros_titulos": [],
-   "id": "54b82a63c9",
-   "tema": "kirchnerismo",
-   "calor": 1.0,
-   "puntaje": 0.6201
-  },
-  {
-   "titulo": "Nueva interna en el Gobierno: Karina Milei y Santiago Caputo, furiosos con el canciller Pablo Quirno",
-   "resumen": "Javier y Karina Milei y Santiago Caputo consensuaron un acercamiento entre los sectores enfrentados de La Libertad Avanza, que buscaron escenificar frente al Banco Central. Los antecedentes fallidos y el escepticismo de los dirigentes de ambos espacios. Los gestos cruzados, las suspicacias que dejó el congreso de Pilar y el impacto del escándalo del PAMI en Santa Cruz",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/11/karina-milei-y-santiago-caputo-se-acercan-para-calmar-la-interna-militante-e-involucran-al-presidente/",
-   "fecha": "2026-12-11T16:46:52-03:00",
-   "fuentes": [
-    "Infobae",
-    "Impacto Castex"
-   ],
-   "otros_titulos": [
-    "Karina Milei y Santiago Caputo se acercan para calmar la interna militante e involucran al Presidente"
-   ],
-   "id": "2a8d6a7b4e",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.6192
-  },
-  {
-   "titulo": "Argentina. ATE definió paros en aeropuertos para las fiestas y cuestionó el paro de 4 horas de la CGT: “Es insuficiente, no se corresponde con la gravedad del ajuste del Gobierno”",
-   "resumen": "",
-   "fuente": "Resumen Latinoamericano -",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbWU4NnB6WHpacklyd1JFUE8tNnk4WDI0SWNpSURHYmxuZ0ZSYzh0SlZPTzBhTXZJaHJVS04yODliQ1o2aDhhVzUyU2tQV2VGTlpzWEZ0Zmg4WGpSWkZRTlZ4SFBxRjF2RUNSYjVBY0xQcUZ1MXBQMFV0TlBfTlh1bDB4UG5EUXNPM0RrclpUU2ZSdjhZWmNlSTV2alM0My1zZlpfcjBIRkRPUHR4SEJpOHNNQnhIa3RtdnktUWJwNGtMWVowcGVxeDlvVlpiRzVSZ21xX0NvYzN5eWhrSC1QbkYzbzlKVGpLRGlZd3BGS0JCVDZNODhnckRVNzRjeVRVN0x2cFYtcU11aXkzNmtYNHFRRDJFUzl3OWI4YWw2MXFZNG05dHRKdjI2MVNlaEFaY2FGRTlZZFd4U0MtSWJXYW1GZHlRNUV6?oc=5",
-   "fecha": "2026-12-11T17:18:39-03:00",
-   "fuentes": [
-    "Resumen Latinoamericano -",
-    "El Diario del centro del país"
-   ],
-   "otros_titulos": [
-    "La CGT local confirmó el paro de 4 horas para el próximo 21"
-   ],
-   "id": "18e6e98972",
-   "tema": "gremios",
-   "calor": 0.686,
-   "puntaje": 0.6172
-  },
-  {
-   "titulo": "Un alivio para Milei tras una decisión sobre el caso $LIBRA",
-   "resumen": "Con los votos de Yacobucci y Hornos, la Sala II declaró inadmisible el planteo, aunque en noviembre ese mismo tribunal, con otra integración, había habilitado su revisión. Slokar votó en disidencia. Leer más",
-   "fuente": "Clarín",
-   "link": "https://www.clarin.com/politica/caso-libra-casacion-termino-sacar-querellantes-causa-javier-milei-encamina-cierre-definitivo_0_9N7Lcn2yQG.html",
-   "fecha": "2026-12-11T18:11:21-03:00",
-   "fuentes": [
-    "Clarín",
-    "Perfil",
-    "La Gaceta",
-    "Infocielo",
-    "Diario El Día de La Plata",
-    "Canal 12 Web"
-   ],
-   "otros_titulos": [
-    "Caso $LIBRA: Casación favoreció a los hermanos Milei y la causa se encamina a su cierre definitivo",
-    "Milei, a un paso de evitar ser investigado por el caso $LIBRA: Casación apartó definitivamente a los querellantes",
-    "La Justicia le dio otro alivio a Milei en la causa $Libra: la Cámara de Casación rechazó el pedido de los damnificados",
-    "Caso $LIBRA: Casación rechazó a damnificados que pedían ser querellantes y se cierra la puerta para investigar a los Milei"
-   ],
-   "id": "b41c4f1451",
-   "tema": "politica",
-   "calor": 0.24,
-   "puntaje": 0.6136
-  },
-  {
-   "titulo": "Kicillof sobre los policías detenidos: “No toleraremos corrupción”",
-   "resumen": "El ministro de Seguridad de la provincia de Buenos Aires acusó al exintendente de Tres de Febrero de “atacar a la institución”; sostuvo que “no hay impunidad”",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/alonso-cruzo-a-valenzuela-por-el-caso-de-los-policias-de-la-bonaerense-detenidos-por-corrupcion-deje-nid11122026/",
-   "fecha": "2026-12-11T18:00:07-03:00",
-   "fuentes": [
-    "La Nación",
-    "Impacto Castex"
-   ],
-   "otros_titulos": [
-    "Alonso cruzó a Valenzuela por el caso de los policías de la bonaerense detenidos por corrupción: “Deje de confundir a la gente”"
-   ],
-   "id": "abdb9ea162",
-   "tema": "kirchnerismo",
-   "calor": 0.62,
-   "puntaje": 0.6112
-  },
-  {
-   "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 11 de diciembre",
-   "resumen": "La cotización informal registró un nuevo avance, mientras que los dólares financieros también operaron en alza.",
-   "fuente": "La Gaceta",
-   "link": "https://www.lagaceta.com.ar/nota/1166632/economia/dolar-hoy-blue-avanzo-10-mientras-oficial-se-mantuvo-estable.html",
-   "fecha": "2026-12-11T17:19:00-03:00",
-   "fuentes": [
-    "La Gaceta",
-    "C5N",
-    "www.elobservador.com",
-    "Diario Mendoza",
-    "FM Del Condado"
-   ],
-   "otros_titulos": [
-    "Dólar hoy: el \"blue\" avanzó $10, mientras que el oficial se mantuvo estable",
-    "Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy viernes 11 de diciembre",
-    "Dólar hoy: a cuánto cotizan el blue, el oficial y los financieros este viernes",
-    "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este 11 de diciembre"
-   ],
-   "id": "d496554aed",
-   "tema": "economia",
-   "calor": 0.0,
-   "puntaje": 0.608
-  },
-  {
-   "titulo": "Mariana Brey condujo un acto de La Libertad Avanza en Pilar, y se armó revuelo: ¿Salta a la política?",
-   "resumen": "",
-   "fuente": "Exitoina",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNclhzcDF3VjhqM29lNkRqYktXdFREMVZxY0E4TzZoSnUwUlBZYXlLM0czbUxUOC05UVktQ1R3alAwbEFMUmJBMzZDMkpYOEpERklVVDVSZXhUanB5ZWZPak5vQk12bWFUVy0tQnFQdnNnSU1NTmZianJrRG9nVXc5Q2RFTE1TM0JndmpzZTNNZmFwdFIyQmcxeU4wWWM2NFhHVVFSVGtxMEdGS2xQMDRwbnJQdkdtUUxCWFZHbVE4Y2IwcU9LVlloVENxNUVEUzdPX0N0UVVMODV2NVdIQW9xYlpJbzVtdUxXY2fSAe8BQVVfeXFMT010X3EzbklKeGVMdFM3QmdtZXRsV3M0d0FoWFdaLVA4RjRDRi1uY0VidGFkeHZOenJMVWNXSVhfc3FOTlhsbG1tNXBKMklMa3dCaE9kYzV2d3ZqUWJBS2tXU0ttYWZ5R0NmeloxRzVCSWYtU0ZSZ0xFOUl2bzE2UHgzeXQtQ0E5Z0dsRWg5eTJKU2d0czVUUUVCdFBMR3d3U3BESWhRS3pQZWFUTkNSTVM3d3R6eTR1NWpHSVdaTnhPaDBpT0xnbHNnX1VtMWxyNXJNRklWWWJJM2pPMUotTzZVV2YxOWtYVHA1Tm1Mems?oc=5",
-   "fecha": "2026-12-11T15:28:00-03:00",
-   "fuentes": [
-    "Exitoina",
-    "La Letra Chica",
-    "La Noticia 1"
-   ],
-   "otros_titulos": [
-    "¿Cuánto le salió a La Libertad Avanza el acto de lanzamiento de Pareja en Pilar?",
-    "Mariana Brey condujo el acto de La Libertad Avanza en Pilar, cuestionó a Kicillof y recibió críticas en redes sociales"
-   ],
-   "id": "232d3c7bff",
-   "tema": "kirchnerismo",
-   "calor": 0.74,
-   "puntaje": 0.6063
+   "calor": 0.355,
+   "puntaje": 0.6015
   },
   {
    "titulo": "Axel Kicillof cuestionó el rumbo económico de Javier Milei y pidió cambiar el plan",
@@ -855,44 +958,105 @@
    ],
    "id": "99aeda24ce",
    "tema": "kirchnerismo",
-   "calor": 0.357,
-   "puntaje": 0.595
+   "calor": 0.413,
+   "puntaje": 0.5989
   },
   {
-   "titulo": "Escándalo de la Policía bonaerense: el ministro de Seguridad de Kicillof estalló luego de que lo responsabilizaron",
+   "titulo": "Cómo es el plan de ajuste bonaerense que La Libertad Avanza presentó en Pilar",
    "resumen": "",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONl9zd3Q2TFd4Um8zYWFUNjg5a055Z1NzUXpWTW5DQlZnOEcwTVFwbHJ2Mmp2cER1NUVWa3BZeWFMcS1vblVUSElfTzc1aHQzenc1dVRtTEFibDBQS1ZMRDk0LVcxTExUR0Z5dkEzNWo2Ti14ZDU5SUR4NTl5ZG5mY19sOFNfX0liazJRNS12NXBNdG1ZQ3B3SGhfMDlpTndJdWYzNkRqOXlOSW81THBsbnozOXlITVNIVExzbzBieFhsa2tGQW13eUZCLXdnZzg0X1hIa3d3WTkxUXh3blpHUENMb2RJdHhEYmJxOE9oZHlPVFhDWDBZcVdSak55UGJFN0FRdkhlOA?oc=5",
-   "fecha": "2026-12-11T18:40:34-03:00",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHBxcnlaR1VmZ3NFZ1ctLUVlcjZnRkxpVWdkVWo1N2RCTDNyZUdBVjgyZ202cXF6OXdVWEFtUlZNV1QxYllhUUhCSXRwLTZKMFJ1WkVDdmMtZUY3NGFaRXpaVG1wLTFOQ3I5NmJwR2lhODRpeTBQdExCT3ZBeEJfSlF2Rkc1NXRLVjdYQ2NGa0VFNmlmSW05aTNpNXZOSUpPOGs0UWxSQ2JVYnZKOFJ4QmlwSVpSVC1EOXRTQjFqZ1BoV3ZJSmxMY0dXOWpEYUNS0gHkAUFVX3lxTFBZRnJPd0ZqVUpaU1FCaUNaZG1GY1RVNnJBZnVRZ09oc2p0YXpldXdwYlUzNE4yaVFoYlNqUGlzNWNvQTIxVEhuYzh6ZmJLcl95eEdVVEZBVFpnaW0xWEVMU01LUUR5NGd4TVVyNkNIY2o0THBDRlltSlpqcFNpbU9vcXFseTVld1NFNGJZbENpbGU2NFVLX2tKQ1NMV3U2SVpPMEhadUlkZHNNYndYaXZXWU90QTdvZjhhZlNHRnJSNV9CLWgxVVYzZERfWVJUMF9xazRTYzIzcUUtS3Y3RmxTcURhSw?oc=5",
+   "fecha": "2026-12-11T17:38:00-03:00",
    "fuentes": [
-    "Clarin.com",
-    "Cronos noticias"
+    "El Destape",
+    "Pilar a Diario",
+    "HoyMercedes",
+    "Data Conurbano / NET",
+    "FM Universo 97.3"
    ],
    "otros_titulos": [
-    "Valenzuela pidió que Kicillof y el ministro de Seguridad den explicaciones por el escándalo de la Bonaerense y le contestaron que la denuncia la hizo la propia Provincia"
+    "La Libertad Avanza Mercedes participó del Congreso bonaerense en Pilar",
+    "Con eje en el recorte del Estado y la reforma constitucional, La Libertad Avanza presentó su plan para gobernar la Provincia en 2027",
+    "2° Congreso Provincial de la Libertad Avanza en Pilar 10-12-2026",
+    "Macri puso en stand by el acuerdo con La Libertad Avanza y el PRO presentó su plan de infraestructura hasta 2050"
    ],
-   "id": "bcd228e154",
-   "tema": "kirchnerismo",
-   "calor": 0.222,
-   "puntaje": 0.5943
+   "id": "99f33f3f0f",
+   "tema": "politica",
+   "calor": 0.24,
+   "puntaje": 0.5986
   },
   {
-   "titulo": "Detuvieron a un libertario que intentó encender una motosierra en plena protesta contra Javier Milei",
-   "resumen": "La movilización de jubilados, gremios y organizaciones sociales coincidió con la inauguración de un centro de formación de Capital Humano en el Palacio Unzué.",
-   "fuente": "Ámbito",
-   "link": "https://www.ambito.com/politica/detuvieron-un-libertario-que-intento-encender-una-motosierra-plena-protesta-contra-javier-milei-n6354961",
-   "fecha": "2026-12-11T14:55:00-03:00",
+   "titulo": "Argentina. ATE definió paros en aeropuertos para las fiestas y cuestionó el paro de 4 horas de la CGT: “Es insuficiente, no se corresponde con la gravedad del ajuste del Gobierno”",
+   "resumen": "",
+   "fuente": "Resumen Latinoamericano -",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbWU4NnB6WHpacklyd1JFUE8tNnk4WDI0SWNpSURHYmxuZ0ZSYzh0SlZPTzBhTXZJaHJVS04yODliQ1o2aDhhVzUyU2tQV2VGTlpzWEZ0Zmg4WGpSWkZRTlZ4SFBxRjF2RUNSYjVBY0xQcUZ1MXBQMFV0TlBfTlh1bDB4UG5EUXNPM0RrclpUU2ZSdjhZWmNlSTV2alM0My1zZlpfcjBIRkRPUHR4SEJpOHNNQnhIa3RtdnktUWJwNGtMWVowcGVxeDlvVlpiRzVSZ21xX0NvYzN5eWhrSC1QbkYzbzlKVGpLRGlZd3BGS0JCVDZNODhnckRVNzRjeVRVN0x2cFYtcU11aXkzNmtYNHFRRDJFUzl3OWI4YWw2MXFZNG05dHRKdjI2MVNlaEFaY2FGRTlZZFd4U0MtSWJXYW1GZHlRNUV6?oc=5",
+   "fecha": "2026-12-11T17:18:39-03:00",
    "fuentes": [
-    "Ámbito",
-    "TN"
+    "Resumen Latinoamericano -",
+    "El Diario del centro del país"
    ],
    "otros_titulos": [
-    "Tensión en el acto de Milei en Mar del Plata: detuvieron a un militante libertario que intentó prender una motosierra durante una pelea con manifestantes"
+    "La CGT local confirmó el paro de 4 horas para el próximo 21"
    ],
-   "id": "01d07a8b1c",
+   "id": "18e6e98972",
    "tema": "gremios",
+   "calor": 0.611,
+   "puntaje": 0.5949
+  },
+  {
+   "titulo": "El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcionario del PAMI",
+   "resumen": "Desde el partido violeta, donde militaba, pidieron “reflexionar sobre las presiones y el hostigamiento”; el jefe de Administración del organismo, investigado por corrupción, falleció tras caer de un sexto piso",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/el-comunicado-de-la-libertad-avanza-santa-cruz-tras-la-muerte-de-maximiliano-kruger-funcionario-del-nid11122026/",
+   "fecha": "2026-12-11T11:46:35-03:00",
+   "fuentes": [
+    "La Nación",
+    "Perfil",
+    "La Gaceta",
+    "MDZ Online"
+   ],
+   "otros_titulos": [
+    "\"Todas las personas merecen respeto”: la reflexión de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcionario del PAMI",
+    "La Libertad Avanza habló de “presiones y hostigamiento” tras la muerte del funcionario del PAMI",
+    "La Libertad Avanza de Santa Cruz publicó un comunicado tras la muerte del funcionario del PAMI investigado por corrupción"
+   ],
+   "id": "8d57dcbfbf",
+   "tema": "estado",
+   "calor": 0.375,
+   "puntaje": 0.5903
+  },
+  {
+   "titulo": "Kicillof sobre los policías detenidos: “No toleraremos corrupción”",
+   "resumen": "El ministro de Seguridad de la provincia de Buenos Aires acusó al exintendente de Tres de Febrero de “atacar a la institución”; sostuvo que “no hay impunidad”",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/alonso-cruzo-a-valenzuela-por-el-caso-de-los-policias-de-la-bonaerense-detenidos-por-corrupcion-deje-nid11122026/",
+   "fecha": "2026-12-11T18:00:07-03:00",
+   "fuentes": [
+    "La Nación",
+    "Impacto Castex"
+   ],
+   "otros_titulos": [
+    "Alonso cruzó a Valenzuela por el caso de los policías de la bonaerense detenidos por corrupción: “Deje de confundir a la gente”"
+   ],
+   "id": "abdb9ea162",
+   "tema": "kirchnerismo",
+   "calor": 0.548,
+   "puntaje": 0.5895
+  },
+  {
+   "titulo": "Milei se despidió de Mar del Plata en modo rockstar, rodeado y vivado por sus seguidores",
+   "resumen": "",
+   "fuente": "AHORA Mar del Plata",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2lLY1g4ZVNqUXhURWY5T0JsR2dtQjkyb25adDlmZXRZRVJ6Y3RpdmJ2cmFielNRT0Y2ajZIWWZKWldZUkk2UXI3ZkpQNzVXS3NpdnlrdURTa3hWOEpvNE5XWmRnaEcyZ2R5WlRCUFN3RTFwYVhUQ2tXenZCVFFka3FvUkw1ckZFNHRvbkNudHdNbnF5eGdoR1BTdTVlTVB4S205d2M2YWxsUFBOdDVPd2NLZlJSdC1MTGxabVVaNmZFcUU?oc=5",
+   "fecha": "2026-12-11T19:10:44-03:00",
+   "fuentes": [
+    "AHORA Mar del Plata"
+   ],
+   "otros_titulos": [],
+   "id": "33ca142ce0",
+   "tema": "politica",
    "calor": 1.0,
-   "puntaje": 0.5931
+   "puntaje": 0.5856
   },
   {
    "titulo": "Manuela Castañeira: «Tres años de Milei, de un gobierno que es un fracaso»",
@@ -912,7 +1076,287 @@
    "id": "8c9d95e7fe",
    "tema": "politica",
    "calor": 0.528,
-   "puntaje": 0.5904
+   "puntaje": 0.5831
+  },
+  {
+   "titulo": "La UCA frenó la embestida de Javier Milei contra las estadísticas de pobreza del observatorio",
+   "resumen": "En su columna, el periodista analiza el categórico respaldo eclesiástico que recibió el titular del centro social tras las presiones del Gobierno libertario para forzar su renuncia y desacreditar las mediciones sociales.",
+   "fuente": "Página 12",
+   "link": "https://www.pagina12.com.ar/2026/12/11/la-uca-freno-la-embestida-de-javier-milei-contra-las-estadisticas-de-pobreza-del-observatorio/",
+   "fecha": "2026-12-11T17:55:42-03:00",
+   "fuentes": [
+    "Página 12",
+    "Página|12"
+   ],
+   "otros_titulos": [
+    "La UCA frenó la embestida de Javier Milei contra las estadísticas de pobreza del observatorio"
+   ],
+   "id": "5e4c181cf3",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.5747
+  },
+  {
+   "titulo": "Radiografía de la corrupción: Julio De Vido, Cristina Kirchner y Mauricio Macri encabezan el ranking de los más investigados",
+   "resumen": "",
+   "fuente": "19640 Noticias",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMlhjRlhVcG0xMFB4dGdUVjQycXI2OVp4ekFWaXM3ZTd3bDVyejF5VXF0WENsNTFpdW40dlNTMW1ORzFkSFkySFhVTV8zZFhYWTRJVmpENmNZdGM0X1hnMkFJLVhtSUJoOVFxazk0c05ObEhkZ0dLcUd1WnprWVBGamlBanpRS0VpbGdUSlpudjNia2gzNkVTLUxsMkNMSXR6X3J5NGMzSmNkZ3BVTUtBZndvckpPV3BZOXQ4?oc=5",
+   "fecha": "2026-12-11T12:11:00-03:00",
+   "fuentes": [
+    "19640 Noticias",
+    "LA17"
+   ],
+   "otros_titulos": [
+    "Julio de Vido y Cristina Kirchner encabezan la lista de políticos con más causas por corrupción"
+   ],
+   "id": "4744e2395d",
+   "tema": "kirchnerismo",
+   "calor": 0.612,
+   "puntaje": 0.5742
+  },
+  {
+   "titulo": "El Gobierno aprobó un crédito del BID por US$400 millones para reforzar matemática en la escuela primaria",
+   "resumen": "El Gobierno oficializó el financiamiento mediante el Decreto 1487/2026 para extender la jornada escolar en el segundo ciclo de 6.700 primarias públicas.",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/11/el-gobierno-aprobo-un-credito-del-bid-para-fortalecer-la-ensenanza-de-matematica-en-las-escuelas-primarias/",
+   "fecha": "2026-12-11T09:29:46-03:00",
+   "fuentes": [
+    "Infobae",
+    "Perfil",
+    "El Cronista",
+    "TN",
+    "La Derecha Diario",
+    "Diario Río Negro",
+    "C5N",
+    "Hoy Día Córdoba",
+    "Corrientes Hoy"
+   ],
+   "otros_titulos": [
+    "El Gobierno oficializó un préstamo del BID de US$400 millones para sumar horas de matemática en escuelas primarias",
+    "El Gobierno aprobó un préstamo del BID por u$s 400 millones para extender la jornada escolar",
+    "El Gobierno aprobó un préstamo del BID de u$s400 millones para reforzar la educación en escuelas primarias",
+    "El Gobierno autorizó un crédito de hasta US$ 400 millones del BID para ampliar las horas de matemática en primaria"
+   ],
+   "id": "b243bfb01c",
+   "tema": "estado",
+   "calor": 0.652,
+   "puntaje": 0.5671
+  },
+  {
+   "titulo": "\"Desorbitado\": habló un paciente oncológico del médico libertario detenido con una motosierra en Mar del Plata",
+   "resumen": "",
+   "fuente": "C5N",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcEYtcG8teVkzZldCenFfUHFKcUFfUHhaVHJlNW9tbDZ2Q1kwN1dDUVdRbkFoZkMxNHE2cWNta3pWckhsZVR3VTRmcVd5RHVZbm4xSU0zbTU0N3JPbTdsQmFZRzRmVmdyUHBVLUZlSlQtdEluNk00QjBDTGFsV01TY0FFaHNkM3FTblgzdnR1cEZJUHJwVnJYeU1RZDlOY0xQajZXLS1HTFpzRTRrbURUbllfSWU3bnhrcFByekJHWW5CSDFNOVZzaFlpMEZPMVFET0Jv0gHYAUFVX3lxTFBYQTFwSWhqLWZrYU0yZW5ZSFMwYkx3eDc5LVVRNlBoRzk5bllNMnJZeFVRZWFSazJkOU9vVnI4SUZTbVk4YU5Pak1UYUtHTG5hVUtVcUhRVWdjbjJJVDVTRlR0bnlJWWFhVWhBVTQzRmUxV2c2aGROeGxvNlJFRTllZFdGZlY4d0VaWGF3Y3AtaEhTNFBfN0ZfNzlpdFZGbmNyeVpScnZaMVlXaTZZemYzUE9Dc0ZqVWI4SzNXaHhKaEpnb2MyVmhyQVpaRjE3c3g3M2theGtSTw?oc=5",
+   "fecha": "2026-12-11T17:48:00-03:00",
+   "fuentes": [
+    "C5N"
+   ],
+   "otros_titulos": [],
+   "id": "05b6f21fd0",
+   "tema": "estado",
+   "calor": 1.0,
+   "puntaje": 0.5662
+  },
+  {
+   "titulo": "Lavagna pidió una ley que dé autonomía al INDEC en plena pelea por la pobreza",
+   "resumen": "El ex director del organismo recordó que la Argentina todavía se rige por una legislación de 1968 y planteó la necesidad de modernizar el sistema estadístico nacional.",
+   "fuente": "La Gaceta",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOHlXWnlFaGRXMGxiQ3lTTXltY01UZmVEUzZHcmpVcHp4OWVOVVEyWmFxdVQtdHpmNUE3YnFUSWo4U3NyRDJWRnFPZ3RDWE0yVFpwQVJCYUtSckswXzZFRU9ueGRSbEZ5d01oTVdwMXVfMTk0VFMzcnRVWGJuakxxNG9aM250OVp4aUZXU1UwLW1DRFVERExBQmJnMjNjRE12TEpyOFJQX3RkSmxjVG9YbzNhS01fSDF4TmlYNlp0bElnQ3RaMld1OW1EUTFlbXJFelQxNFhQeDHSAd4BQVVfeXFMTW1tRGtyNEF1ODdkd1dVSFk2b29BUlYzV2ZlR3dFTXM4SHV6cFI1Umw1UzhMUnRLXzl1OGRqTFdORGF0Ny1acnhVT0d6M2R1X0JmWi02VE9jNE0ySGlqN3lQT0R2dVFXTURsc1ZUSDBXV0FTTDBVSWd6b1FrNDVFbEExbVpYTkNDaHplZ3pDc193eGN5WHh0ODV2THhhMWNNV3FHZVBfNTV2SFBkZUNEYVZJTkxVZG9MU2ZPRUV1STBzeGFQOFZrLVV4ZTNWX3JHc1NDNDlzUVN0TmZidjZR?oc=5",
+   "fecha": "2026-12-11T18:04:39-03:00",
+   "fuentes": [
+    "La Gaceta",
+    "El Argentino Diario",
+    "Flipr.news"
+   ],
+   "otros_titulos": [
+    "En medio de la polémica por la pobreza, Marco Lavagna reclamó una nueva ley para garantizar la autonomía del Indec",
+    "Marco Lavagna, ex titular del Indec, pidió una nueva ley de estadísticas: “Evitaría comentarios y polémicas”"
+   ],
+   "id": "766e825d70",
+   "tema": "economia",
+   "calor": 0.361,
+   "puntaje": 0.5636
+  },
+  {
+   "titulo": "Mariana Brey condujo un acto de La Libertad Avanza en Pilar, y se armó revuelo: ¿Salta a la política?",
+   "resumen": "",
+   "fuente": "Exitoina",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNclhzcDF3VjhqM29lNkRqYktXdFREMVZxY0E4TzZoSnUwUlBZYXlLM0czbUxUOC05UVktQ1R3alAwbEFMUmJBMzZDMkpYOEpERklVVDVSZXhUanB5ZWZPak5vQk12bWFUVy0tQnFQdnNnSU1NTmZianJrRG9nVXc5Q2RFTE1TM0JndmpzZTNNZmFwdFIyQmcxeU4wWWM2NFhHVVFSVGtxMEdGS2xQMDRwbnJQdkdtUUxCWFZHbVE4Y2IwcU9LVlloVENxNUVEUzdPX0N0UVVMODV2NVdIQW9xYlpJbzVtdUxXY2fSAe8BQVVfeXFMT010X3EzbklKeGVMdFM3QmdtZXRsV3M0d0FoWFdaLVA4RjRDRi1uY0VidGFkeHZOenJMVWNXSVhfc3FOTlhsbG1tNXBKMklMa3dCaE9kYzV2d3ZqUWJBS2tXU0ttYWZ5R0NmeloxRzVCSWYtU0ZSZ0xFOUl2bzE2UHgzeXQtQ0E5Z0dsRWg5eTJKU2d0czVUUUVCdFBMR3d3U3BESWhRS3pQZWFUTkNSTVM3d3R6eTR1NWpHSVdaTnhPaDBpT0xnbHNnX1VtMWxyNXJNRklWWWJJM2pPMUotTzZVV2YxOWtYVHA1Tm1Mems?oc=5",
+   "fecha": "2026-12-11T15:28:00-03:00",
+   "fuentes": [
+    "Exitoina",
+    "La Letra Chica",
+    "La Noticia 1"
+   ],
+   "otros_titulos": [
+    "¿Cuánto le salió a La Libertad Avanza el acto de lanzamiento de Pareja en Pilar?",
+    "Mariana Brey condujo el acto de La Libertad Avanza en Pilar, cuestionó a Kicillof y recibió críticas en redes sociales"
+   ],
+   "id": "232d3c7bff",
+   "tema": "kirchnerismo",
+   "calor": 0.518,
+   "puntaje": 0.5547
+  },
+  {
+   "titulo": "Karina Milei sigue levantando el perfil: aprovechó el viaje del Presidente a Mar del Plata y armó un acto en el Banco Nación",
+   "resumen": "La secretaria general de la Presidencia encabezó la presentación de un programa de beneficios para la temporada de verano. Estuvo acompañada por Sebastián Pareja, su principal armador político bonaerense, en medio de las versiones sobre una eventual fórmula con Diego Santilli para 2027.",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVXJ6SFdieHBBUk8wZ0VmNE5RV191VGxpV1U4cFk1c3d1bzZIVFh6NXBxZFZTUXh2UjVtbkx1UTROYmwwMUxfdy1MUXJ4YWhieUEzalpmLXNVY3F5YVVESUpJZFFQU3JieDJSQjRSVDdJUkdPQVVtZGJLN2VrWTFsT0JONHJQUV96b2otbEhoekVHSW9zUUFFYVo5bDkwU1pyRFFpSjhsbWdWb1EwOGtJeU1RWFdSSzlobU1LN04yUWRydHFHY29IM3VjUW1fU0VXa19rTkJMbXFuaEtxZGd3?oc=5",
+   "fecha": "2026-12-11T15:56:25-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "Clarín"
+   ],
+   "otros_titulos": [
+    "Karina Milei sigue levantando el perfil: aprovechó el viaje del Presidente a Mar del Plata y armó un acto en el Banco Nación"
+   ],
+   "id": "73c63d9bfe",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.5469
+  },
+  {
+   "titulo": "Escándalo de la Policía bonaerense: el ministro de Seguridad de Kicillof estalló luego de que lo responsabilizaron",
+   "resumen": "",
+   "fuente": "Clarin.com",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONl9zd3Q2TFd4Um8zYWFUNjg5a055Z1NzUXpWTW5DQlZnOEcwTVFwbHJ2Mmp2cER1NUVWa3BZeWFMcS1vblVUSElfTzc1aHQzenc1dVRtTEFibDBQS1ZMRDk0LVcxTExUR0Z5dkEzNWo2Ti14ZDU5SUR4NTl5ZG5mY19sOFNfX0liazJRNS12NXBNdG1ZQ3B3SGhfMDlpTndJdWYzNkRqOXlOSW81THBsbnozOXlITVNIVExzbzBieFhsa2tGQW13eUZCLXdnZzg0X1hIa3d3WTkxUXh3blpHUENMb2RJdHhEYmJxOE9oZHlPVFhDWDBZcVdSak55UGJFN0FRdkhlOA?oc=5",
+   "fecha": "2026-12-11T18:40:34-03:00",
+   "fuentes": [
+    "Clarin.com",
+    "Cronos noticias"
+   ],
+   "otros_titulos": [
+    "Valenzuela pidió que Kicillof y el ministro de Seguridad den explicaciones por el escándalo de la Bonaerense y le contestaron que la denuncia la hizo la propia Provincia"
+   ],
+   "id": "bcd228e154",
+   "tema": "kirchnerismo",
+   "calor": 0.0,
+   "puntaje": 0.5427
+  },
+  {
+   "titulo": "El Senado dictaminó el Presupuesto 2027 con recortes en universidades",
+   "resumen": "Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre",
+   "fuente": "La Nación",
+   "link": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
+   "fecha": "2026-12-11T13:29:29-03:00",
+   "fuentes": [
+    "La Nación",
+    "Página|12",
+    "El Zonda",
+    "Nueva Ciudad",
+    "El Día de Gualeguaychú",
+    "Border Periodismo",
+    "Noticias de Bariloche",
+    "Noticias Urbanas",
+    "InfoVeloz.com",
+    "El Ágora Digital",
+    "Jujuy Al Momento",
+    "Tucumán Noticias",
+    "República de Corrientes"
+   ],
+   "otros_titulos": [
+    "Presupuesto 2027: Bullrich selló un acuerdo con las universidades y el Senado dictaminó con respaldo de aliados",
+    "Con la modificación de las partidas universitarias, el Senado nacional firmó el dictamen del Presupuesto 2027",
+    "Presupuesto 2027: el Gobierno elevó los fondos universitarios a $9,3 billones y destrabó el dictamen en el Senado",
+    "El Gobierno y las universidades alcanzaron un acuerdo clave para destrabar el Presupuesto 2027"
+   ],
+   "id": "bd9750fca8",
+   "tema": "politica",
+   "calor": 0.25,
+   "puntaje": 0.5426
+  },
+  {
+   "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 11 de diciembre",
+   "resumen": "",
+   "fuente": "C5N",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMl81OXlqOXB3ay1LazFRZW93ZE0wTXRzZ090eFNTYWJqQUVEa2Q0TVduUTY0ZGtRSTlVSW9KYm5NaXFpWWFzSVVXb2FkckJkbUJzYS1xT1NHVzlVT09xTE9YOF9Ub3RQVWRTZ1l0bEhfbVczbUtvUFBrSkZldmNWMndnREI4UTl4eW9MZlRhRmRLWGRJN3fSAZsBQVVfeXFMUGZVcVdLc0ZZdUwzX25kZ3Q2R1NMRVZVbGJKTVB1NXZod28zUW51R19NTkxlU0hfbUtXT19DN1VnYkZOR1d1Tno2WWF4RU05YlV3MkJ0MGhZSkR1Z0dqa0lfejJrNFM3dFBoMFFVcEdkVjFLTU53eDg4eTFVeDhWTjc4cFlUMkttcGN0SzI5amc4QW8xbVl4WDVaTzQ?oc=5",
+   "fecha": "2026-12-11T17:19:00-03:00",
+   "fuentes": [
+    "C5N",
+    "www.elobservador.com",
+    "Diario Mendoza",
+    "FM Del Condado"
+   ],
+   "otros_titulos": [
+    "Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy viernes 11 de diciembre",
+    "Dólar hoy: a cuánto cotizan el blue, el oficial y los financieros este viernes",
+    "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este 11 de diciembre"
+   ],
+   "id": "d496554aed",
+   "tema": "economia",
+   "calor": 0.0,
+   "puntaje": 0.5407
+  },
+  {
+   "titulo": "La motosierra no llegó a Legal y Técnica: Milei amplió un 150% su estructura",
+   "resumen": "El decreto del Presidente crea nuevas áreas, amplía cargos jerárquicos y no establece recortes compensatorios en otras dependencias del Estado.",
+   "fuente": "Página 12",
+   "link": "https://www.pagina12.com.ar/2026/12/11/la-motosierra-no-llego-a-legal-y-tecnica-milei-amplio-un-150-su-estructura/",
+   "fecha": "2026-12-11T18:00:50-03:00",
+   "fuentes": [
+    "Página 12",
+    "Página|12"
+   ],
+   "otros_titulos": [
+    "La motosierra no llegó a Legal y Técnica: Milei amplió un 150% su estructura"
+   ],
+   "id": "147deb7972",
+   "tema": "estado",
+   "calor": 0.537,
+   "puntaje": 0.5366
+  },
+  {
+   "titulo": "Emiliano Yacobitti será el nuevo rector de la UBA: “El financiamiento es una condición necesaria para que siga siendo la mejor”",
+   "resumen": "En diálogo con Infobae a la Tarde, el actual vicerrector anticipó los principales desafíos de su gestión, se refirió al impacto de la inteligencia artificial en las carreras y cuestionó el deterioro de los salarios docentes",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/11/emiliano-yacobitti-sera-el-nuevo-rector-de-la-uba-el-financiamiento-es-una-condicion-necesaria-para-que-siga-siendo-la-mejor/",
+   "fecha": "2026-12-11T17:25:09-03:00",
+   "fuentes": [
+    "Infobae",
+    "Perfil",
+    "Ámbito"
+   ],
+   "otros_titulos": [
+    "La UBA eligió a Emiliano Yacobitti como nuevo rector, en medio de la disputa por fondos con el Gobierno",
+    "Emiliano Yacobitti fue electo como nuevo rector de la UBA"
+   ],
+   "id": "4657f66dfe",
+   "tema": "economia",
+   "calor": 0.52,
+   "puntaje": 0.5328
+  },
+  {
+   "titulo": "Tres años de Milei: las 36 medidas que modificaron las condiciones laborales y los ingresos de los trabajadores",
+   "resumen": "La imagen del Presidente y la lógica de la política y de los votantes, unidas. Leer más",
+   "fuente": "Perfil",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MekRoRHE2dEQ4ZU01dnNweHdlSEl0YjBaVkE5ZzV4ckNxQXRWWW5HSjUzZEExNWtIQ2hibl96SjQ4NVlPQ1ctMUlTdXUybzA1YkliYjZvS3FPUUJpYS1VXzNTVEZiX2hVYlR4ZDI1U0cxbGc?oc=5",
+   "fecha": "2026-12-11T19:35:41-03:00",
+   "fuentes": [
+    "Perfil",
+    "Revista Códigos"
+   ],
+   "otros_titulos": [
+    "¿Cómo “tradear” a Milei?"
+   ],
+   "id": "b701e32738",
+   "tema": "politica",
+   "calor": 0.398,
+   "puntaje": 0.531
+  },
+  {
+   "titulo": "Kreplak reunió en La Plata a referentes de salud de ocho países y cuestionó las políticas del Gobierno de Milei",
+   "resumen": "",
+   "fuente": "La Plata 1",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc1VRbFZzSE5JaGg4NVl0WVlGcjhQT1pENzA4bElHV1VZaVdBbkVaRUJ4RFBlelNCdTVmNGVYUktRQmI5UDNleEVCMmhXbGxfTGN1aVp2eTk4d0s0OE0tcm9qQ1pCX3BrOEw5UGhVZW5pYTJUMDgyT3ZFQjJ0OXA5eGhqQVBQRzZhb2hBdkI0NTAwZ1FLMl9SSEhJX05zejVCYUVBLVFKbHdRa1lmbExkLVhDX1FuR19QaDJJeGFQT0VXRXdwZzk4MW1RajZxNmcwbS0wRHM4cUVpUVo4dG1XS3RIcjJsdURxRVI4?oc=5",
+   "fecha": "2026-12-11T18:58:00-03:00",
+   "fuentes": [
+    "La Plata 1"
+   ],
+   "otros_titulos": [],
+   "id": "0d1d661926",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.5292
   },
   {
    "titulo": "Bullrich cuestionó el fallo contra Giuliani y habló de un “rehén político”",
@@ -941,251 +1385,41 @@
    ],
    "id": "65427f1248",
    "tema": "seguridad",
-   "calor": 0.278,
-   "puntaje": 0.5903
+   "calor": 0.0,
+   "puntaje": 0.5275
   },
   {
-   "titulo": "Lali Espósito comparó su nuevo look con el de Javier Milei",
+   "titulo": "Discurso del Presidente Javier Milei en la inauguración del Centro de Formación de Capital Humano en Mar de...",
    "resumen": "",
-   "fuente": "Perfil",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU2NyQUN3bWxTOThNckpZRjJFM2pLdTZqS21vTnZaQmIySDNnRHllaHlHNHV1dENSYTFhZE5mSmlJMk14RENlV2Nndml0X3FIUUdUamRWdU05NnB3RlpleU1LWDVpSVUtY3pfa2lMTExIVE42SWpXWkZOb2t1VWZTTWRiZzBuOTBZeWdZOWs2T0JLam01ZUVlY3NNZmI0QzdnQ3poTU0zOVpVMU9JcUxWVFhJZDlCZVp2dU1EbWVxVEJtN0wwcm9MT20tbi1TY0RDdXdVaFkxWEcyWHdUcTFjRkZhNjhSazU5M202THZn?oc=5",
-   "fecha": "2026-12-11T17:37:30-03:00",
+   "fuente": "Casa Rosada",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb05WNjhxUm5oNGNhQVVhb0NvU0w2bnJwcFBnY3QyWThkdVlEY00wa0VSUjkzMGVleTZDaXozZ29UeHBrcFkxUll1d1oxbVB6QWdwSjNPbWZONWxHYndqRHRMbzhGRHNReHZyYW4yR3NBOElyYk5FdmNmZnE5WWpkT3hoVkpFUFhPWjMxSHk5LV9IeUZjR3VBcHFyMFkwVXRpRFU4RWFCRVFCWm43ZzNhRklEemQ4NkNpM00xNXdEaEZJS1ZQb1NYdm14YzJHZUpzRXozMVQzNk9WbG0wZ3Z4WFVla0w1ajZYSjhQQXVYTDEwWlJpbkowanZMONIBgAJBVV95cUxQVFFkeW96UkF4Zjg0QzExZWQ2elpPZHZGQ1N4Y2R3RlVqdkdqemdMN05GNGRmblBDUlJ6RmFOVUR2Y3k0d0dreEJjUFJhX20tVXd3VTNRVHBmVlY2VkUwc0xHaHhMRzlPUlh4WUJlUFdWNHMyQ1h1Y3VlV0NjTFBKSThjWXJRLUk1a1F1ZFBLeWRKQVZGTmFDTThJLVhBSXRSeG5nRlk4bEZ6UnJnR0dLclNUV1h1U1p6VVdTakJXd0xodHVjUWJKdFNhOEF0LWJreG1RRWNkLU4yTUVRb3VRNXZyaXhOMl9ocmZ3d1FTenMwS25NQTZrY09XdkF6Zldl?oc=5",
+   "fecha": "2026-12-11T14:29:21-03:00",
    "fuentes": [
-    "Perfil",
-    "El Destape",
-    "La Nueva Provincia",
-    "El Litoral"
+    "Casa Rosada",
+    "Argentina.gob.ar"
    ],
    "otros_titulos": [
-    "\"Me levanto un poco Javier Milei\": la ocurrencia de Lali Espósito en vivo sobre su nuevo corte de pelo",
-    "Lali sobre su nuevo look: “Me levanto como Javier Milei, un poco loco, y digo ¡Viva la libertad, carajo!\"",
-    "Lali Espósito confesó cuál es su parecido con Javier Milei y sorprendió a todos: \"Un poco loco\""
+    "El presidente Javier Milei y la ministra Sandra Pettovello inauguraron un nuevo Centro de Formación en Mar del Plata"
    ],
-   "id": "6f6634c6c0",
-   "tema": "gremios",
-   "calor": 0.12,
-   "puntaje": 0.5751
-  },
-  {
-   "titulo": "Lavagna pidió una ley que dé autonomía al INDEC en plena pelea por la pobreza",
-   "resumen": "El ex director del organismo recordó que la Argentina todavía se rige por una legislación de 1968 y planteó la necesidad de modernizar el sistema estadístico nacional.",
-   "fuente": "La Gaceta",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOHlXWnlFaGRXMGxiQ3lTTXltY01UZmVEUzZHcmpVcHp4OWVOVVEyWmFxdVQtdHpmNUE3YnFUSWo4U3NyRDJWRnFPZ3RDWE0yVFpwQVJCYUtSckswXzZFRU9ueGRSbEZ5d01oTVdwMXVfMTk0VFMzcnRVWGJuakxxNG9aM250OVp4aUZXU1UwLW1DRFVERExBQmJnMjNjRE12TEpyOFJQX3RkSmxjVG9YbzNhS01fSDF4TmlYNlp0bElnQ3RaMld1OW1EUTFlbXJFelQxNFhQeDHSAd4BQVVfeXFMTW1tRGtyNEF1ODdkd1dVSFk2b29BUlYzV2ZlR3dFTXM4SHV6cFI1Umw1UzhMUnRLXzl1OGRqTFdORGF0Ny1acnhVT0d6M2R1X0JmWi02VE9jNE0ySGlqN3lQT0R2dVFXTURsc1ZUSDBXV0FTTDBVSWd6b1FrNDVFbEExbVpYTkNDaHplZ3pDc193eGN5WHh0ODV2THhhMWNNV3FHZVBfNTV2SFBkZUNEYVZJTkxVZG9MU2ZPRUV1STBzeGFQOFZrLVV4ZTNWX3JHc1NDNDlzUVN0TmZidjZR?oc=5",
-   "fecha": "2026-12-11T18:04:39-03:00",
-   "fuentes": [
-    "La Gaceta",
-    "El Argentino Diario",
-    "Flipr.news"
-   ],
-   "otros_titulos": [
-    "En medio de la polémica por la pobreza, Marco Lavagna reclamó una nueva ley para garantizar la autonomía del Indec",
-    "Marco Lavagna, ex titular del Indec, pidió una nueva ley de estadísticas: “Evitaría comentarios y polémicas”"
-   ],
-   "id": "766e825d70",
-   "tema": "economia",
-   "calor": 0.361,
-   "puntaje": 0.5708
-  },
-  {
-   "titulo": "El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcionario del PAMI",
-   "resumen": "Desde el partido violeta, donde militaba, pidieron “reflexionar sobre las presiones y el hostigamiento”; el jefe de Administración del organismo, investigado por corrupción, falleció tras caer de un sexto piso",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/el-comunicado-de-la-libertad-avanza-santa-cruz-tras-la-muerte-de-maximiliano-kruger-funcionario-del-nid11122026/",
-   "fecha": "2026-12-11T11:46:35-03:00",
-   "fuentes": [
-    "La Nación",
-    "Perfil",
-    "La Gaceta",
-    "MDZ Online"
-   ],
-   "otros_titulos": [
-    "\"Todas las personas merecen respeto”: la reflexión de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcionario del PAMI",
-    "La Libertad Avanza habló de “presiones y hostigamiento” tras la muerte del funcionario del PAMI",
-    "La Libertad Avanza de Santa Cruz publicó un comunicado tras la muerte del funcionario del PAMI investigado por corrupción"
-   ],
-   "id": "8d57dcbfbf",
-   "tema": "estado",
-   "calor": 0.24,
-   "puntaje": 0.5705
-  },
-  {
-   "titulo": "La UCA frenó la embestida de Javier Milei contra las estadísticas de pobreza del observatorio",
-   "resumen": "En su columna, el periodista analiza el categórico respaldo eclesiástico que recibió el titular del centro social tras las presiones del Gobierno libertario para forzar su renuncia y desacreditar las mediciones sociales.",
-   "fuente": "Página 12",
-   "link": "https://www.pagina12.com.ar/2026/12/11/la-uca-freno-la-embestida-de-javier-milei-contra-las-estadisticas-de-pobreza-del-observatorio/",
-   "fecha": "2026-12-11T17:55:42-03:00",
-   "fuentes": [
-    "Página 12",
-    "Página|12"
-   ],
-   "otros_titulos": [
-    "La UCA frenó la embestida de Javier Milei contra las estadísticas de pobreza del observatorio"
-   ],
-   "id": "5e4c181cf3",
-   "tema": "politica",
-   "calor": 0.889,
-   "puntaje": 0.5598
-  },
-  {
-   "titulo": "El Gobierno aprobó un crédito del BID por US$400 millones para reforzar matemática en la escuela primaria",
-   "resumen": "El Gobierno oficializó el financiamiento mediante el Decreto 1487/2026 para extender la jornada escolar en el segundo ciclo de 6.700 primarias públicas.",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/11/el-gobierno-aprobo-un-credito-del-bid-para-fortalecer-la-ensenanza-de-matematica-en-las-escuelas-primarias/",
-   "fecha": "2026-12-11T09:29:46-03:00",
-   "fuentes": [
-    "Infobae",
-    "Perfil",
-    "El Cronista",
-    "TN",
-    "La Derecha Diario",
-    "Agencia Noticias Argentinas",
-    "Diario Río Negro",
-    "C5N",
-    "Hoy Día Córdoba"
-   ],
-   "otros_titulos": [
-    "El Gobierno oficializó un préstamo del BID de US$400 millones para sumar horas de matemática en escuelas primarias",
-    "El Gobierno aprobó un préstamo del BID por u$s 400 millones para extender la jornada escolar",
-    "El Gobierno aprobó un préstamo del BID de u$s400 millones para reforzar la educación en escuelas primarias",
-    "El Gobierno autorizó un crédito de hasta US$ 400 millones del BID para ampliar las horas de matemática en primaria"
-   ],
-   "id": "b243bfb01c",
-   "tema": "estado",
-   "calor": 0.577,
-   "puntaje": 0.5593
-  },
-  {
-   "titulo": "Karina Milei anunció que LLA competirá en diputados en Neuquén",
-   "resumen": "",
-   "fuente": "Agencia Noticias Argentinas",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGQ2T1hEX0lSc3A2cncwQ1ZWN3lYaEVjenBjSUNha0c2aVI4Tl9qc3ZqeGhPOGVJYUNja1l0NnR5MmJiaEtkRVd1ZUJndTdtSnBILUJhOHowVEFETXNGbzZoSmJCczFUMXR3RlBQMHlYNXlKV3F0U3B1Y1lOQVFRd3dWRGwxT01BT2F6ZWhuc0JMTFp6UnFJZlFUV0ZzZ25jd2xCZXRlZnVKNzc3THdudW5NRm12MFFVclJBZG8yWnRVamRFcW1J0gHWAUFVX3lxTE5lQktqM2xQc25YUEdXckc5YlZrRjRHd0tkT3dqMmtra2RvNXRka2VwMTRZb2RtYTctM3pMNlhobm8xbS1aZUdsV09xZnJTMkhacEhWc3NqSDdQT1JYcnRzSnBpa08tcnNOVVFuUGhhd3pKR3BFREhyZ0JQN1kyOUEyVTF1SUtUc1lTMHB2dmFoNHdOa2pJeGcyOUNxYUtFc040ZnpMYkdNbWhRbkFFY2ZBN2xSZ2RrRWNmaDRkb084VUNrcl9VYm9XRkxMTEc1UWNuRVpHc1E?oc=5",
-   "fecha": "2026-12-11T18:38:52-03:00",
-   "fuentes": [
-    "Agencia Noticias Argentinas",
-    "Radio Mitre",
-    "Border Periodismo",
-    "www.noticiero9.com.ar"
-   ],
-   "otros_titulos": [
-    "Karina Milei explicó por qué LLA no tendrá candidato en Neuquén y pidió por la reelección de Javier Milei: \"No se juega una elección más\"",
-    "Karina Milei defendió la decisión de LLA de no disputar la gobernación de Neuquén",
-    "Karina Milei confirmó que LLA no competirá por la gobernación de Neuquén"
-   ],
-   "id": "a33f69a68c",
-   "tema": "politica",
-   "calor": 0.222,
-   "puntaje": 0.5564
-  },
-  {
-   "titulo": "Karina Milei sigue levantando el perfil: aprovechó el viaje del Presidente a Mar del Plata y armó un acto en el Banco Nación",
-   "resumen": "La secretaria general de la Presidencia encabezó la presentación de un programa de beneficios para la temporada de verano. Estuvo acompañada por Sebastián Pareja, su principal armador político bonaerense, en medio de las versiones sobre una eventual fórmula con Diego Santilli para 2027.",
-   "fuente": "Clarin.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVXJ6SFdieHBBUk8wZ0VmNE5RV191VGxpV1U4cFk1c3d1bzZIVFh6NXBxZFZTUXh2UjVtbkx1UTROYmwwMUxfdy1MUXJ4YWhieUEzalpmLXNVY3F5YVVESUpJZFFQU3JieDJSQjRSVDdJUkdPQVVtZGJLN2VrWTFsT0JONHJQUV96b2otbEhoekVHSW9zUUFFYVo5bDkwU1pyRFFpSjhsbWdWb1EwOGtJeU1RWFdSSzlobU1LN04yUWRydHFHY29IM3VjUW1fU0VXa19rTkJMbXFuaEtxZGd3?oc=5",
-   "fecha": "2026-12-11T15:56:25-03:00",
-   "fuentes": [
-    "Clarin.com",
-    "Clarín"
-   ],
-   "otros_titulos": [
-    "Karina Milei sigue levantando el perfil: aprovechó el viaje del Presidente a Mar del Plata y armó un acto en el Banco Nación"
-   ],
-   "id": "73c63d9bfe",
+   "id": "de322d4570",
    "tema": "politica",
    "calor": 1.0,
-   "puntaje": 0.5541
+   "puntaje": 0.5266
   },
   {
-   "titulo": "Economía abrió la licitación para privatizar las termoeléctricas Belgrano y San Martín",
-   "resumen": "La operación abarca el 65,01% de Manuel Belgrano y el 68,83% de José de San Martín, que juntas representan el 8% de la generación eléctrica del país.",
-   "fuente": "La Derecha Diario",
-   "link": "https://derechadiario.com.ar/politica/javier-milei-lanzo-licitacion-privatizar-termoelectricas-manuel-belgrano-jose-san-martin",
-   "fecha": "2026-12-11T12:20:00-03:00",
+   "titulo": "Detuvieron a un libertario que intentó encender una motosierra en plena protesta contra Javier Milei",
+   "resumen": "La movilización de jubilados, gremios y organizaciones sociales coincidió con la inauguración de un centro de formación de Capital Humano en el Palacio Unzué.",
+   "fuente": "Ámbito",
+   "link": "https://www.ambito.com/politica/detuvieron-un-libertario-que-intento-encender-una-motosierra-plena-protesta-contra-javier-milei-n6354961",
+   "fecha": "2026-12-11T14:55:00-03:00",
    "fuentes": [
-    "La Derecha Diario",
-    "Agencia Noticias Argentinas",
-    "LA17",
-    "Diario El Independiente"
-   ],
-   "otros_titulos": [
-    "El Gobierno inició la privatización de las termoeléctricas Manuel Belgrano y San Martín",
-    "Javier Milei lanzó la licitación para privatizar las termoeléctricas Manuel Belgrano y José de San Martín",
-    "El Gobierno inició el proceso de privatización de las termoeléctricas Manuel Belgrano y San Martín"
-   ],
-   "id": "741c03869f",
-   "tema": "politica",
-   "calor": 0.385,
-   "puntaje": 0.554
-  },
-  {
-   "titulo": "Radiografía de la corrupción: Julio De Vido, Cristina Kirchner y Mauricio Macri encabezan el ranking de los más investigados",
-   "resumen": "",
-   "fuente": "19640 Noticias",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMlhjRlhVcG0xMFB4dGdUVjQycXI2OVp4ekFWaXM3ZTd3bDVyejF5VXF0WENsNTFpdW40dlNTMW1ORzFkSFkySFhVTV8zZFhYWTRJVmpENmNZdGM0X1hnMkFJLVhtSUJoOVFxazk0c05ObEhkZ0dLcUd1WnprWVBGamlBanpRS0VpbGdUSlpudjNia2gzNkVTLUxsMkNMSXR6X3J5NGMzSmNkZ3BVTUtBZndvckpPV3BZOXQ4?oc=5",
-   "fecha": "2026-12-11T12:11:00-03:00",
-   "fuentes": [
-    "19640 Noticias",
-    "LA17"
-   ],
-   "otros_titulos": [
-    "Julio de Vido y Cristina Kirchner encabezan la lista de políticos con más causas por corrupción"
-   ],
-   "id": "4744e2395d",
-   "tema": "kirchnerismo",
-   "calor": 0.462,
-   "puntaje": 0.5514
-  },
-  {
-   "titulo": "La motosierra no llegó a Legal y Técnica: Milei amplió un 150% su estructura",
-   "resumen": "El decreto del Presidente crea nuevas áreas, amplía cargos jerárquicos y no establece recortes compensatorios en otras dependencias del Estado.",
-   "fuente": "Página 12",
-   "link": "https://www.pagina12.com.ar/2026/12/11/la-motosierra-no-llego-a-legal-y-tecnica-milei-amplio-un-150-su-estructura/",
-   "fecha": "2026-12-11T18:00:50-03:00",
-   "fuentes": [
-    "Página 12",
-    "Página|12"
-   ],
-   "otros_titulos": [
-    "La motosierra no llegó a Legal y Técnica: Milei amplió un 150% su estructura"
-   ],
-   "id": "147deb7972",
-   "tema": "estado",
-   "calor": 0.537,
-   "puntaje": 0.5439
-  },
-  {
-   "titulo": "Tres años de Milei y una cifra incómoda: la economía solo creció en cuatro de los últimos veinte meses - El Economista",
-   "resumen": "",
-   "fuente": "El Economista - Últimas noticias económicas y financieras",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2syNTR1N0JMbDJmNHVHRlBRWkFfNUJrZHY4dWxkRHFPektrODZPMEdMa0pyY3J1RFBMTDdLZElURktXZDRjMFZ2WXk0d2tXMnAxZnI0VDFQWnIybE1lSEpGX2wwbXZubTNSeXRabEJwbHAwd00yQUV2NVVnVWZNRkk5dGlkVV9tZnNhQ3dvU1V1TzlvQVNmMzN5eTY1V2NMenpoNDA4OE1XM2pjZG1NdHYwRzRxUVVmRFdwcGowTGzSAcYBQVVfeXFMTmlkd1Y1RmJRcUtmb01MQk9SOUVLUGc2NU9xRlR5cHpUaEM0YnhXYkhNZ3l2YVhZVVRKYzVQNXRVanlMRGpIQmt6NnYwcnFuN2NsdVpjdEFTYk5NX0xsZnpBcGU0SWNia3VPY0tqWk4yS0t0dnFRbC01eWhXNkk2SGpqMmRtT2dSU2VDV2Z2VGI5QWtxSDg1Y2lyMnFVMGRoLUVHVkY4UURwRGNyZG9Ib2F1WS1LTUFJek41ZW5JRXBqZXgxRjdR?oc=5",
-   "fecha": "2026-12-11T17:09:00-03:00",
-   "fuentes": [
-    "El Economista - Últimas noticias económicas y financieras",
-    "Nexofin",
-    "El Liberal"
-   ],
-   "otros_titulos": [
-    "Tres años de Milei: lo que la economía no da, lo prestan la política y la gente",
-    "Tres años con Milei, ¿qué aprendimos?: que su fuerte nunca fue la economía"
-   ],
-   "id": "8d9fc54f72",
-   "tema": "politica",
-   "calor": 0.548,
-   "puntaje": 0.5407
-  },
-  {
-   "titulo": "Un militante libertario amenazó con una motosierra a manifestantes en la previa del acto de Javier Milei",
-   "resumen": "El episodio quedó registrado en video cuando el hombre increpó a manifestantes e intentó poner en marcha la máquina. Tras varios minutos de forcejeos, efectivos policiales lograron llevárselo detenido. Leer más",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/politica/un-militante-libertario-amenazo-con-una-motosierra-a-manifestantes-en-la-previa-del-acto-de-javier-milei-aQQbS2x0n4Wo",
-   "fecha": "2026-12-11T12:11:19-03:00",
-   "fuentes": [
-    "Perfil"
+    "Ámbito"
    ],
    "otros_titulos": [],
-   "id": "212a1d51e0",
+   "id": "01d07a8b1c",
    "tema": "gremios",
-   "calor": 0.938,
-   "puntaje": 0.5359
+   "calor": 1.0,
+   "puntaje": 0.5259
   },
   {
    "titulo": "La reforma del BCRA: independencia para endeudar",
@@ -1204,59 +1438,8 @@
    ],
    "id": "b8add45bde",
    "tema": "economia",
-   "calor": 0.579,
-   "puntaje": 0.5356
-  },
-  {
-   "titulo": "Desregulación en Argentina: cómo Milei lidera la apertura económica mundial",
-   "resumen": "",
-   "fuente": "Diario La Hora",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX3U1Ujg5ZldtTGdYSnVJVDY2bVhpc3ZPQTdRVElTNWlGTnlEQjRVbDhhVnlNeFpyZjhLSm9YYy1hRGtuc0E4WW8tZHh5NHhZbmpEVzdjV2xUQWZJZGpxZ3ZJRnZ6ZW9PUlY0R0NSUVpvbkZYU0lnUnhLWmctU0gzVm9FM2o1SVFqa0Y4S3JwODBZMzlmVm1iN2tqUE1sWlZld0drdjhWMllydmJxbVN1TEc4Tm9uUGwzcUs2RjFHM0dMSW5PS2pR?oc=5",
-   "fecha": "2026-12-11T14:30:00-03:00",
-   "fuentes": [
-    "Diario La Hora",
-    "El Espectador"
-   ],
-   "otros_titulos": [
-    "¿La recuperación económica de Argentina con el gobierno de Milei es real?"
-   ],
-   "id": "e2758de77d",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.534
-  },
-  {
-   "titulo": "Discurso del Presidente Javier Milei en la inauguración del Centro de Formación de Capital Humano en Mar de...",
-   "resumen": "",
-   "fuente": "Casa Rosada",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb05WNjhxUm5oNGNhQVVhb0NvU0w2bnJwcFBnY3QyWThkdVlEY00wa0VSUjkzMGVleTZDaXozZ29UeHBrcFkxUll1d1oxbVB6QWdwSjNPbWZONWxHYndqRHRMbzhGRHNReHZyYW4yR3NBOElyYk5FdmNmZnE5WWpkT3hoVkpFUFhPWjMxSHk5LV9IeUZjR3VBcHFyMFkwVXRpRFU4RWFCRVFCWm43ZzNhRklEemQ4NkNpM00xNXdEaEZJS1ZQb1NYdm14YzJHZUpzRXozMVQzNk9WbG0wZ3Z4WFVla0w1ajZYSjhQQXVYTDEwWlJpbkowanZMONIBgAJBVV95cUxQVFFkeW96UkF4Zjg0QzExZWQ2elpPZHZGQ1N4Y2R3RlVqdkdqemdMN05GNGRmblBDUlJ6RmFOVUR2Y3k0d0dreEJjUFJhX20tVXd3VTNRVHBmVlY2VkUwc0xHaHhMRzlPUlh4WUJlUFdWNHMyQ1h1Y3VlV0NjTFBKSThjWXJRLUk1a1F1ZFBLeWRKQVZGTmFDTThJLVhBSXRSeG5nRlk4bEZ6UnJnR0dLclNUV1h1U1p6VVdTakJXd0xodHVjUWJKdFNhOEF0LWJreG1RRWNkLU4yTUVRb3VRNXZyaXhOMl9ocmZ3d1FTenMwS25NQTZrY09XdkF6Zldl?oc=5",
-   "fecha": "2026-12-11T14:29:21-03:00",
-   "fuentes": [
-    "Casa Rosada",
-    "Argentina.gob.ar"
-   ],
-   "otros_titulos": [
-    "El presidente Javier Milei y la ministra Sandra Pettovello inauguraron un nuevo Centro de Formación en Mar del Plata"
-   ],
-   "id": "de322d4570",
-   "tema": "politica",
-   "calor": 1.0,
-   "puntaje": 0.5338
-  },
-  {
-   "titulo": "“Está pasando un tren para la Argentina pero Milei ni se enteró\": Kicillof cruzó al Presidente por el modelo productivo",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV3lhbG1ZYUZyUXkwakhkLXdVRk9VVlUyUmFWUHZYUHFTUEZzczNrNVNHSTVWUjdwVjR1TDZiLWN4N05obG44Vk9QS2FYSVN3WjJvemthRUNIQUt5SG9VdmxQQUhnNHJTTGdBLU01c21VWU44RFlDT3BIbDJpbVlTMURWZU9WS1BFRWY0cnRrRFlpSTJXVDFMMTNHZWhjcUNEb2Fsa1lMT2hoVkNVUW1xZzRfS1dUNFRkNUZ3ZVJ5NDBkMTVHUWhWZEx3bDRndW1tVU82YVdqd0N4NmZZampPVEVn0gH2AUFVX3lxTFA4aUh4Q0FpU1ZpcUt6azZFYUFFci1QUThqUmViSkZmQnRFS1c3WGdLdVg0VzlSdFExUDdOT2hwdzhJVld6dllHQ1dfWGJyM01kR0YtUElKakNhUW5VblFHS3RrMVdtTVF5MHpaT0FFLUg5dzRjdnplOTBEZDB5MW45NFJQZ1BNX0UwaXZ4U2tiRERuZFZQWnctQXUwTC00SWJYOHJGLU14RTJyOS1RNVR3ZG5OYmU4WGxuOV9ZdjZxVENYMGxobURqbUg1Zlo1RmRZOVBhQjlDeGpLN0ZjNVF0Zm5aMDdmNVNNdkttaXpVMDZvbHUzQQ?oc=5",
-   "fecha": "2026-12-11T15:04:15-03:00",
-   "fuentes": [
-    "El Destape"
-   ],
-   "otros_titulos": [],
-   "id": "5f7bd3e162",
-   "tema": "kirchnerismo",
-   "calor": 0.981,
-   "puntaje": 0.529
+   "calor": 0.564,
+   "puntaje": 0.5253
   },
   {
    "titulo": "Milei cumple tres años con el desempleo en su pico de gestión",
@@ -1276,165 +1459,27 @@
    "id": "b36cfbf1de",
    "tema": "economia",
    "calor": 0.413,
-   "puntaje": 0.5279
+   "puntaje": 0.5207
   },
   {
-   "titulo": "Criticó los miradores de Kicillof porque \"solo muestran pasto\", pero era la Albufera de Mar Chiquita",
-   "resumen": "",
-   "fuente": "Codigo Baires",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFQ4UWRqLUJtVFJwMEtsMmg4aV84QzBCUFN5R29CS3czNkUwTktTNGVqLTUtQW5PYmF0X01jUE9hUkM5S2ZNSGhjc2xBemdaMVV3dmZuWVU5RkZmTEZIUzRoekhoZDBVSEFzd2hBckh4VmFzY0Q4RE1aTzM2NGRXcmFxeWJOSWphSEVwNDFSRHVITDRoZGhNclZsdzRtMlkzTlUxZFdyazZmYWRuQl9KUVZSamd1RGxZd2NuaWxKYXM5MVnSAccBQVVfeXFMTl9YSTBVZmJrNVZ3Y0tXbTRXMmpjZ1lLZWhNX3lIYmhndWw4bXFSZWVYOGE3NmdWcGVrVG5FUEc5dEhmc1BxX0RMVHA0Zy14ekNxcXJaVGc1bnN5SXdsalg5bVFuRDM3MzhyWGhqOU52eWZPR1lYblNQWG9FWEI4b0pSYUEwSTgzemplbGdNeTFZTE9YR0tlMlo5MFUyMW5VdzBYVEFORmU3dnpGdmZnbEJvSWVmRXNNSHdhakdmZkZpdDVZNS1GTQ?oc=5",
-   "fecha": "2026-12-11T18:16:00-03:00",
+   "titulo": "Economía abrió la licitación para privatizar las termoeléctricas Belgrano y San Martín",
+   "resumen": "La operación abarca el 65,01% de Manuel Belgrano y el 68,83% de José de San Martín, que juntas representan el 8% de la generación eléctrica del país.",
+   "fuente": "La Derecha Diario",
+   "link": "https://derechadiario.com.ar/politica/javier-milei-lanzo-licitacion-privatizar-termoelectricas-manuel-belgrano-jose-san-martin",
+   "fecha": "2026-12-11T12:20:00-03:00",
    "fuentes": [
-    "Codigo Baires"
-   ],
-   "otros_titulos": [],
-   "id": "617ecb43a8",
-   "tema": "kirchnerismo",
-   "calor": 0.75,
-   "puntaje": 0.5275
-  },
-  {
-   "titulo": "Casación confirmó el apartamiento de los querellantes y dejó la causa $Libra al borde del cierre",
-   "resumen": "La Sala II declaró inadmisibles los recursos de inversores que buscaban incorporarse a la investigación y de otros que habían sido apartados del expediente tras un planteo de la defensa de Mauricio Novelli. Alejandro Slokar votó en disidencia y cuestionó que se cerrara la instancia sin escuchar a las víctimas.",
-   "fuente": "Ámbito",
-   "link": "https://www.ambito.com/politica/caso-libra-casacion-dejo-afuera-los-damnificados-que-buscaban-ser-querellantes-n6355025",
-   "fecha": "2026-12-11T17:59:26-03:00",
-   "fuentes": [
-    "Ámbito",
-    "Tiempo Argentino",
-    "Somos Jujuy",
-    "Diario Río Negro"
+    "La Derecha Diario",
+    "Agencia Noticias Argentinas",
+    "LA17"
    ],
    "otros_titulos": [
-    "Caso $LIBRA: Casación dejó afuera a los damnificados que buscaban ser querellantes",
-    "La Cámara de Casación confirmó el sobreseimiento de Javier Milei en la causa $LIBRA",
-    "La Cámara de Casación confirmó el sobreseimiento de Milei en la causa $LIBRA"
+    "Javier Milei lanzó la licitación para privatizar las termoeléctricas Manuel Belgrano y José de San Martín",
+    "El Gobierno inició el proceso de privatización de las termoeléctricas Manuel Belgrano y San Martín"
    ],
-   "id": "0a37154e0f",
+   "id": "741c03869f",
    "tema": "politica",
-   "calor": 0.12,
-   "puntaje": 0.5268
-  },
-  {
-   "titulo": "Milei recargado: con críticas a Kicillof lanzó la campaña de LLA en provincia de Buenos Aires",
-   "resumen": "",
-   "fuente": "Primer Plano Online",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVZpTjQzUVJVZ2VhYmpKT05MVGZiamhZUTJIT3dEa3Q4bUhldDZYeWY0UWZDN1ZXRy1jY3BJYktuMmQ4UzBIZk9sNC1lZDEtXzNGY3hfZTdreG1hQ0o1UDZzQlczX0Q4NTdLdG8teU13cFQ1aUMyNXl5ZzU4c1M4RUMySm9GRmdRcGpKM3BxcnNCYUtoTXFncXhBU3RqMXg5SUJSREVXbXBmNFJnT21LZnAzY1VoTXZ5SWZoZmNZOXgxZ1dx?oc=5",
-   "fecha": "2026-12-11T08:09:39-03:00",
-   "fuentes": [
-    "Primer Plano Online",
-    "Zona Norte Hoy",
-    "LA17",
-    "Tendencia de Noticias",
-    "Flipr.news"
-   ],
-   "otros_titulos": [
-    "Milei apuntó contra Kicillof desde Pilar: \"La provincia de Buenos Aires hoy es un baño de sangre\"",
-    "Milei acusó a Kicillof de convertir la provincia de Buenos Aires en \"un baño de sangre\"",
-    "Javier Milei criticó a Axel Kicillof: “La provincia de Buenos Aires hoy es un baño de sangre”",
-    "Milei cruzó a Kicillof y lanzó la campaña en la Provincia: «La vamos a pintar de violeta»"
-   ],
-   "id": "a98fd3f215",
-   "tema": "politica",
-   "calor": 0.222,
-   "puntaje": 0.523
-  },
-  {
-   "titulo": "Kreplak reunió en La Plata a referentes de salud de ocho países y cuestionó las políticas del Gobierno de Milei",
-   "resumen": "",
-   "fuente": "La Plata 1",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc1VRbFZzSE5JaGg4NVl0WVlGcjhQT1pENzA4bElHV1VZaVdBbkVaRUJ4RFBlelNCdTVmNGVYUktRQmI5UDNleEVCMmhXbGxfTGN1aVp2eTk4d0s0OE0tcm9qQ1pCX3BrOEw5UGhVZW5pYTJUMDgyT3ZFQjJ0OXA5eGhqQVBQRzZhb2hBdkI0NTAwZ1FLMl9SSEhJX05zejVCYUVBLVFKbHdRa1lmbExkLVhDX1FuR19QaDJJeGFQT0VXRXdwZzk4MW1RajZxNmcwbS0wRHM4cUVpUVo4dG1XS3RIcjJsdURxRVI4?oc=5",
-   "fecha": "2026-12-11T18:58:00-03:00",
-   "fuentes": [
-    "La Plata 1"
-   ],
-   "otros_titulos": [],
-   "id": "0d1d661926",
-   "tema": "politica",
-   "calor": 0.917,
-   "puntaje": 0.5199
-  },
-  {
-   "titulo": "El Gobierno y las universidades alcanzaron un acuerdo clave para destrabar el Presupuesto 2027",
-   "resumen": "Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
-   "fecha": "2026-12-11T11:20:23-03:00",
-   "fuentes": [
-    "La Nación",
-    "Página|12",
-    "Noticias de Bariloche",
-    "Noticias Urbanas",
-    "InfoVeloz.com",
-    "La 100",
-    "Ushuaia Noticias",
-    "República de Corrientes"
-   ],
-   "otros_titulos": [
-    "Presupuesto 2027: el Gobierno consiguió dictamen en el Senado tras lograr un acuerdo con las universidades",
-    "El Senado dio impulso al Presupuesto 2027 con un acuerdo por las universidades",
-    "El Gobierno llegó a un principio de acuerdo con las universidades y avanzó con el Presupuesto 2027 en el Senado",
-    "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerdo con las universidades"
-   ],
-   "id": "88f8f67ed6",
-   "tema": "politica",
-   "calor": 0.25,
-   "puntaje": 0.5197
-  },
-  {
-   "titulo": "ECONOMÍA: Intervención cambiaria de Caputo",
-   "resumen": "",
-   "fuente": "Ahorainfo",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM2dtbkhLcS1GUks5NTA0M1R4dXZNaEdlVUpLZUhDQjNKMHRVcVhkOENFcDJRbTRCaFVWSUZOQU5IUHdPNzhkdTA2X0NBbnlXMWhwSWFLZGZONGxtX04zWDlDaEt0TkVBbDUyU3lEbl8tS0JLZVZGM1gwdGh5aTNMQWpDbVY?oc=5",
-   "fecha": "2026-12-11T17:50:56-03:00",
-   "fuentes": [
-    "Ahorainfo",
-    "Mnews",
-    "iProfesional"
-   ],
-   "otros_titulos": [
-    "Caputo entrega cobertura cambiaria por US$16.500 millones",
-    "La intervención de Caputo en el dólar ya supera a la de la elección 2025"
-   ],
-   "id": "69647181f0",
-   "tema": "economia",
-   "calor": 0.357,
-   "puntaje": 0.5135
-  },
-  {
-   "titulo": "Revés judicial para Cristina Kirchner y sus hijos en el intento por frenar el decomiso de sus bienes en la causa Vialidad",
-   "resumen": "",
-   "fuente": "diariolavanguardia.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc0FaODNxbFhDc2JJVGpvaXZITS05Y0FqSFRSVWZZa2k2NFJ0bTN1NW40ajRoeHo3YndMdEQ2cEdPaVY4eXdSTHRuZS02b0pSd3ExLXZCa2xYeXA0aVhIcFl4RVlDa2NSTHFyeHpjaEFyQ0ZIbXJBakpKdDEtRW5kM2llNUZTSWNQVHJtZDRDNmVtcW5CRDN5VTZvall2RnNwR1Vmd0R4OGZmc2Y1N1o3aVFBZzVQT2xnVVkxa2cxcWxMMkxvM0o1TGtDdlZaVzNlb3d4RGhZc3BkZk1vOEpzT2pJSGMwSHl0cWNWZnRhTmpjUTM0dENfSmw3REQwajZjaUxnMQ?oc=5",
-   "fecha": "2026-12-11T15:50:25-03:00",
-   "fuentes": [
-    "diariolavanguardia.com"
-   ],
-   "otros_titulos": [],
-   "id": "94370bdcb4",
-   "tema": "kirchnerismo",
-   "calor": 0.582,
-   "puntaje": 0.5133
-  },
-  {
-   "titulo": "Emiliano Yacobitti será el nuevo rector de la UBA: “El financiamiento es una condición necesaria para que siga siendo la mejor”",
-   "resumen": "En diálogo con Infobae a la Tarde, el actual vicerrector anticipó los principales desafíos de su gestión, se refirió al impacto de la inteligencia artificial en las carreras y cuestionó el deterioro de los salarios docentes",
-   "fuente": "Infobae",
-   "link": "https://www.infobae.com/politica/2026/12/11/emiliano-yacobitti-sera-el-nuevo-rector-de-la-uba-el-financiamiento-es-una-condicion-necesaria-para-que-siga-siendo-la-mejor/",
-   "fecha": "2026-12-11T17:25:09-03:00",
-   "fuentes": [
-    "Infobae",
-    "Perfil",
-    "Ámbito"
-   ],
-   "otros_titulos": [
-    "La UBA eligió a Emiliano Yacobitti como nuevo rector, en medio de la disputa por fondos con el Gobierno",
-    "Emiliano Yacobitti fue electo como nuevo rector de la UBA"
-   ],
-   "id": "4657f66dfe",
-   "tema": "economia",
-   "calor": 0.385,
-   "puntaje": 0.5131
+   "calor": 0.528,
+   "puntaje": 0.5153
   },
   {
    "titulo": "Crucial en Casación: Cristina Kirchner apeló restricciones domiciliarias",
@@ -1451,60 +1496,8 @@
    ],
    "id": "8c783445fa",
    "tema": "kirchnerismo",
-   "calor": 0.342,
-   "puntaje": 0.5116
-  },
-  {
-   "titulo": "La causa $LIBRA se encamina al cierre tras un nuevo fallo favorable a Milei",
-   "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWJ4RG91TW1iUVdtZk5WLUZkMVRYUFdOdkhXWm9QTVFRU1JZaC1sZF9KS2xKLVZwdFdONHJQbHJmLVlIb3Z6b25mMnBnVW5IODNKOVAzRmJGT3FRaFYyckZ5RG5UbURRaEdkaVRqeS1uR2JueWhkN1Z4SzRyUUNMX0xteXVlQ1NzTExoOGhWN3QtSFhxMFNHS1JRYlVsa1lLcU84RU1oNFZ6d9IBvgFBVV95cUxQYlNVVVp5aFBWZ21qQ0QwMm5yZ25KSXU5ZURGajQ5dTRVSEpHVmRxODY2ZWR2WlplTlBDWExoVmlVYjlLZXpEUS1jeU85OWNBYlJDRG9VWm50TmFmQWZyWHZWckxHeTMyUGtUQnFuYUtkamxBc3RTbVhFakotSEQ1VE92UGZYaUJVN3NmWkNSc0xUa2Vxc19TZjFDOGRVYzNFSENnSUpoU0FTLVZBWmx0Rl9LdkkwZTdyNmZOTFhn?oc=5",
-   "fecha": "2026-12-11T16:36:43-03:00",
-   "fuentes": [
-    "El Destape",
-    "ANDigital",
-    "Diario El Sol Mendoza",
-    "Urgente24"
-   ],
-   "otros_titulos": [
-    "$LIBRA: por qué la causa contra Javier Milei se encamina a su cierre definitivo",
-    "$LIBRA: ¿Final? cantado para la causa que más preocupaba a los Milei",
-    "$LIBRA: al borde del cierre definitivo por un nuevo fallo a favor de Milei"
-   ],
-   "id": "95edcef2dd",
-   "tema": "politica",
-   "calor": 0.12,
-   "puntaje": 0.5075
-  },
-  {
-   "titulo": "Kicillof encabezó en Berazategui una nueva promoción policial, en medio de las denuncias por corrupción",
-   "resumen": "",
-   "fuente": "Perspectiva Sur",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVFJIeFFwbmNxTnE3eEIwbE1ybmhBRDl4TGdzUTJzb0NUcE1iRldxMDJtSlRwR3hZNEpnWVJLbkk5RmZkU20xNFRKbnZYcDh6a1RiQ0pseWJ2Z29vZmtCRWd3Y0RRSkQzNURyOWlLZVpCZ0JpSU1DclIxSERPaElNenhaQmd1ZXIzNzVxVkpzVEt4d1hQTWFQS2lMQkpiaFZ0QTBXeVRMMjBmb3YtcldaNVQtNzFFZ2FUY1dMWC1pem45dEstRG1RMS1EdThuZFE3eUlRb0trOHR3TTJf?oc=5",
-   "fecha": "2026-12-11T16:44:19-03:00",
-   "fuentes": [
-    "Perspectiva Sur"
-   ],
-   "otros_titulos": [],
-   "id": "bc2cd500d7",
-   "tema": "kirchnerismo",
-   "calor": 0.222,
-   "puntaje": 0.5072
-  },
-  {
-   "titulo": "Entrevista GLP. Wischnivetzky, intendente de Mar Chiquita, sobre Kicillof: \"Va a ser el próximo presidente de la Argentina\"",
-   "resumen": "",
-   "fuente": "Grupo La Provincia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVBKRGJGWTM1SndSWlZBVU5fRU9tT0tscDhsdWg0U2VLYmtTWTdDbWhCWXJ4UXpSMVRsSTlsOXpwRWxTd3Z6MW9GYlVkZEpQRXAyOEhDdTFPdm1PX05lUzNJM1c5TEt4WWhFTmdHNUtKeVc4Z252X0FONGRnaEl1dE11WnR5UVBQRXFtUEFWWXFCcjhzYXFnM0xVVUhJY1RSNk1VLTBIalRrMmgzeHgzVmJwajE3X2U1bEpYZUcyRjlEN0x30gG8AUFVX3lxTE5UMHhGRnMtN0pheWRTVEk1QU5uMUFjNDBMZFVFZzUxdkFNeC15dDNMbC1pVEl1TzUtbHBfak9rSlZoZUdLa092czhVTDNnOG04TVZMRU1tOG1RWEJEMExKZk9DcEFfMk41WnhBRE9tQ0F3MTZXb2JVbGxfRFJHaVpKLTlCem9xOHhIQWhxY0FReUlsYmV2aXNGMXoxaGNxOEoydnE3UWpIbGxZRVhCVzc2d19rVjV6azIyLVh2?oc=5",
-   "fecha": "2026-12-11T13:00:02-03:00",
-   "fuentes": [
-    "Grupo La Provincia"
-   ],
-   "otros_titulos": [],
-   "id": "b05859cc17",
-   "tema": "kirchnerismo",
-   "calor": 1.0,
-   "puntaje": 0.5038
+   "calor": 0.357,
+   "puntaje": 0.5073
   },
   {
    "titulo": "Larreta evalúa hablar con Cristina por teléfono y evita ir a San José 1111",
@@ -1523,8 +1516,23 @@
    ],
    "id": "6b13df1d91",
    "tema": "kirchnerismo",
-   "calor": 0.342,
-   "puntaje": 0.5034
+   "calor": 0.357,
+   "puntaje": 0.4991
+  },
+  {
+   "titulo": "Entrevista GLP. Wischnivetzky, intendente de Mar Chiquita, sobre Kicillof: \"Va a ser el próximo presidente de la Argentina\"",
+   "resumen": "",
+   "fuente": "Grupo La Provincia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVBKRGJGWTM1SndSWlZBVU5fRU9tT0tscDhsdWg0U2VLYmtTWTdDbWhCWXJ4UXpSMVRsSTlsOXpwRWxTd3Z6MW9GYlVkZEpQRXAyOEhDdTFPdm1PX05lUzNJM1c5TEt4WWhFTmdHNUtKeVc4Z252X0FONGRnaEl1dE11WnR5UVBQRXFtUEFWWXFCcjhzYXFnM0xVVUhJY1RSNk1VLTBIalRrMmgzeHgzVmJwajE3X2U1bEpYZUcyRjlEN0x30gG8AUFVX3lxTE5UMHhGRnMtN0pheWRTVEk1QU5uMUFjNDBMZFVFZzUxdkFNeC15dDNMbC1pVEl1TzUtbHBfak9rSlZoZUdLa092czhVTDNnOG04TVZMRU1tOG1RWEJEMExKZk9DcEFfMk41WnhBRE9tQ0F3MTZXb2JVbGxfRFJHaVpKLTlCem9xOHhIQWhxY0FReUlsYmV2aXNGMXoxaGNxOEoydnE3UWpIbGxZRVhCVzc2d19rVjV6azIyLVh2?oc=5",
+   "fecha": "2026-12-11T13:00:02-03:00",
+   "fuentes": [
+    "Grupo La Provincia"
+   ],
+   "otros_titulos": [],
+   "id": "b05859cc17",
+   "tema": "kirchnerismo",
+   "calor": 1.0,
+   "puntaje": 0.4965
   },
   {
    "titulo": "Javier Milei: \"La militancia y el clientelismo quedaron del otro lado de la historia\"",
@@ -1542,44 +1550,22 @@
    "id": "b3800a328a",
    "tema": "politica",
    "calor": 1.0,
-   "puntaje": 0.5018
+   "puntaje": 0.4945
   },
   {
-   "titulo": "Acuerdo en el Senado: el oficialismo destrabó el Presupuesto universitario",
-   "resumen": "La Libertad Avanza busca debatir el proyecto el jueves 17 de diciembre, mientras persisten objeciones del PRO por el tabaco Burley y cuestionamientos del peronismo sobre la asimetría de compromisos y los controles sanitarios. Leer más",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/politica/el-oficialismo-obtuvo-dictamen-en-el-senado-para-el-acuerdo-comercial-con-ee.uu.-aPjGI4F4PGRU",
-   "fecha": "2026-12-11T10:36:38-03:00",
+   "titulo": "Los libertarios bonaerenses le presentaron a Javier Milei su propuesta para gobernar la provincia",
+   "resumen": "El presidente de La Libertad Avanza en Buenos Aires, Sebastián Pareja, le entregó al jefe de Estado el programa elaborado por los representantes del partido para conquistar un territorio históricamente peronista. Fue en el marco del congreso partidario en Pilar que cerró el mandatario",
+   "fuente": "Infobae",
+   "link": "https://www.infobae.com/politica/2026/12/11/los-libertarios-bonaerenses-le-presentaron-a-javier-milei-su-propuesta-para-gobernar-la-provincia/",
+   "fecha": "2026-12-11T17:40:31-03:00",
    "fuentes": [
-    "Perfil",
-    "Identidad Correntina",
-    "El Ancasti",
-    "La Nueva Provincia"
-   ],
-   "otros_titulos": [
-    "El oficialismo obtuvo dictamen en el Senado para el acuerdo comercial con EE.UU.",
-    "El Senado busca aumentar el presupuesto universitario",
-    "Presupuesto universitario: Bullrich recibe al CIN en el Senado"
-   ],
-   "id": "b58b172f51",
-   "tema": "politica",
-   "calor": 0.24,
-   "puntaje": 0.5009
-  },
-  {
-   "titulo": "Reelecciones indefinidas: la condición de Kicillof para intentar acercar posiciones con Cristina y La Cámpora",
-   "resumen": "",
-   "fuente": "Cronos noticias",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHpwck9WZGRYbWQzNXNMTVFybVhrZVpxZUNtMzZ2cDVZSktfWkpiQ3l0emZwb1Q2RVBZSFFYUm5HcC16VGtJU05KMXJPeXNqa1MtbVZrMFZOWW9SVk5ObVJTcWE5bVMzWjd2blU1aFJzTlhjSEhEQXZOcENHMWhEYUQ3SlFhUnUxbk1hU2VRVnpsc0RxMnZGamxmdXlGNTZlOVJOZHBlb0ZubDlQajlJYm02US0yeUJ1c29mSTN6aDl2SFI4ajR6T3UwdmI3bXJRMWM1ZG9mdG9ENGpma3VJ?oc=5",
-   "fecha": "2026-12-11T11:10:24-03:00",
-   "fuentes": [
-    "Cronos noticias"
+    "Infobae"
    ],
    "otros_titulos": [],
-   "id": "69c00b130a",
-   "tema": "kirchnerismo",
-   "calor": 0.564,
-   "puntaje": 0.4977
+   "id": "84eb18736e",
+   "tema": "politica",
+   "calor": 0.638,
+   "puntaje": 0.4921
   },
   {
    "titulo": "El Gobierno convocó a una megasesión para avanzar con la reforma electoral y la ley Malvinas",
@@ -1599,7 +1585,7 @@
    "id": "7e1e053a32",
    "tema": "politica",
    "calor": 0.325,
-   "puntaje": 0.4975
+   "puntaje": 0.4902
   },
   {
    "titulo": "Milei desembarcó en Mar del Plata entre reclamos y con una nueva embestida contra el peronismo",
@@ -1614,7 +1600,42 @@
    "id": "6936f39857",
    "tema": "kirchnerismo",
    "calor": 1.0,
-   "puntaje": 0.4968
+   "puntaje": 0.4896
+  },
+  {
+   "titulo": "RDI: Javier Milei logró que el 55% de las leyes aprobadas en su tercer año de gobierno fueran impulsadas por el Ejecutivo",
+   "resumen": "El oficialismo consiguió aumentar su representación parlamentaria después de las elecciones de 2025 y se convirtió en la primera minoría de la Cámara de Diputados. En Ronda de Investigación (RDI), Leandro Bravo analizó cómo cambió la relación de fuerzas en el Congreso y qué impacto tuvo en la agenda legislativa del Gobierno. Leer más",
+   "fuente": "Perfil",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcGRrcGRLUFhpLXpSRWMzcjdqeHRPZHloRjVXUmVLZzltZEd6OENTWU1hblBnNzhKeDRkT05OcWJ2VTEzMnd6d3FaZER5Y0hjOS1wdDViakRhX0NkMEVjaWFqa1NCdmJYRmxXVFZ4Qkg2dHNySWFKRHhSc0Jrcm5nbGVHQVBJcGtqNm5wMVJnQ0dwNVFCN3J6anFpZHRaVUxYRXdPNW12Q1M1b3EwS0R2bkVlWUFpWjBGRWJrQWF4Q29LeUhIVzhoRzNXLTJYYU9HbXB1eURFeDhTelBWMm1WUG1hQ19uTXUwVnFGdFR5dUlTVmhsMU9zOHh3?oc=5",
+   "fecha": "2026-12-11T16:07:30-03:00",
+   "fuentes": [
+    "Perfil"
+   ],
+   "otros_titulos": [],
+   "id": "b6de551e2f",
+   "tema": "politica",
+   "calor": 1.0,
+   "puntaje": 0.4895
+  },
+  {
+   "titulo": "$LIBRA: al borde del cierre definitivo por un nuevo fallo a favor de Milei",
+   "resumen": "",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWJ4RG91TW1iUVdtZk5WLUZkMVRYUFdOdkhXWm9QTVFRU1JZaC1sZF9KS2xKLVZwdFdONHJQbHJmLVlIb3Z6b25mMnBnVW5IODNKOVAzRmJGT3FRaFYyckZ5RG5UbURRaEdkaVRqeS1uR2JueWhkN1Z4SzRyUUNMX0xteXVlQ1NzTExoOGhWN3QtSFhxMFNHS1JRYlVsa1lLcU84RU1oNFZ6d9IBvgFBVV95cUxQYlNVVVp5aFBWZ21qQ0QwMm5yZ25KSXU5ZURGajQ5dTRVSEpHVmRxODY2ZWR2WlplTlBDWExoVmlVYjlLZXpEUS1jeU85OWNBYlJDRG9VWm50TmFmQWZyWHZWckxHeTMyUGtUQnFuYUtkamxBc3RTbVhFakotSEQ1VE92UGZYaUJVN3NmWkNSc0xUa2Vxc19TZjFDOGRVYzNFSENnSUpoU0FTLVZBWmx0Rl9LdkkwZTdyNmZOTFhn?oc=5",
+   "fecha": "2026-12-11T17:37:03-03:00",
+   "fuentes": [
+    "El Destape",
+    "ANDigital",
+    "Diario El Sol Mendoza"
+   ],
+   "otros_titulos": [
+    "La causa $LIBRA se encamina al cierre tras un nuevo fallo favorable a Milei",
+    "$LIBRA: por qué la causa contra Javier Milei se encamina a su cierre definitivo"
+   ],
+   "id": "f4a5662ff9",
+   "tema": "politica",
+   "calor": 0.278,
+   "puntaje": 0.486
   },
   {
    "titulo": "Arrancan los cuartos de final del Clausura en la Liga Tucumana: días, sedes y cruces confirmados",
@@ -1629,69 +1650,37 @@
    "id": "67ad5b821b",
    "tema": "gremios",
    "calor": 0.778,
-   "puntaje": 0.4927
+   "puntaje": 0.4854
   },
   {
-   "titulo": "La Libertad Avanza propone eliminar el Senado bonaerense y pasar de 15 a 5 ministerios si gana la Provincia",
+   "titulo": "Kicillof encabezó en Berazategui una nueva promoción policial, en medio de las denuncias por corrupción",
    "resumen": "",
-   "fuente": "Agencia Noticias Argentinas",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTklUZjRKc2ZiS2Z3bEtYdk1xandpUk5IMEhtc3FlQ0tPa2RTM0Z4QlVsWEdpWDRNTGV0TGRLWExfZmFsQkx5Ql9pQ1laX0cyVVFCOWRqZExPSUZtX0VOYk9aLVRJMEo4NUpFTUZlSEsyX2l1WXl4YWhwWVo5dE5IVEFBeHU0VWJESDFtUEVpX0szTjhlQ2lpVVhaVGZDZ0lEYXp3dE83bEhHMHB1MEQ0ODR6bDh0NU1pTUY5Z0MwT3hzMXFpaVRVQm1UcUYtaUxKQVgwWUxXLUlJaFhMaUlGdGttS1pxVWNYT0hDWU03bzVyMHRmZFHSAYQCQVVfeXFMUFJlb0l1ZU5DWVJpMVNtNUZzc1ZOdHMtbjVlV3BmNGdNN3dBMW1xYzRVQkFJbDZJMTBlWTdQbzRLcUVKN05DQWJsT2pyejFEenl3UTZKNGJDclc2QnR0OC1KcWhiTWNSOEgzR3o3LU1fNmFPVmZMV1pPY2RraHBYVWJoTl9pZ0NLRmY5RnNvQmVNUlA4ald6YTE5cVRYOUVnSTRtOWxHbWFyb1hKUV84ckp5dlRyYWpJVy1XTHhqZXVBbzgwOW1rcDVZSWRWT19Eem5IalpOc3pfWkc2MVNfeGpGY0xKdVU1a0hFQkMwTmJkOVIxbm9SblpiTzlrQ2tGT0ozZ3A?oc=5",
-   "fecha": "2026-12-11T18:03:55-03:00",
+   "fuente": "Perspectiva Sur",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVFJIeFFwbmNxTnE3eEIwbE1ybmhBRDl4TGdzUTJzb0NUcE1iRldxMDJtSlRwR3hZNEpnWVJLbkk5RmZkU20xNFRKbnZYcDh6a1RiQ0pseWJ2Z29vZmtCRWd3Y0RRSkQzNURyOWlLZVpCZ0JpSU1DclIxSERPaElNenhaQmd1ZXIzNzVxVkpzVEt4d1hQTWFQS2lMQkpiaFZ0QTBXeVRMMjBmb3YtcldaNVQtNzFFZ2FUY1dMWC1pem45dEstRG1RMS1EdThuZFE3eUlRb0trOHR3TTJf?oc=5",
+   "fecha": "2026-12-11T16:44:19-03:00",
    "fuentes": [
-    "Agencia Noticias Argentinas",
-    "InfoPlatense",
-    "BAE Negocios"
+    "Perspectiva Sur"
    ],
-   "otros_titulos": [
-    "LLA propone eliminar el Senado bonaerense y reducir de 15 a 5 los ministerios de la Provincia",
-    "La Libertad Avanza bonaerense propone pasar de 15 a 5 ministerios y eliminar el Senado provincial"
-   ],
-   "id": "4843340047",
-   "tema": "politica",
-   "calor": 0.24,
-   "puntaje": 0.4919
+   "otros_titulos": [],
+   "id": "bc2cd500d7",
+   "tema": "kirchnerismo",
+   "calor": 0.135,
+   "puntaje": 0.4825
   },
   {
-   "titulo": "Esto más fuerte que Lula y Milei: Los precios del trigo se independizaron de Chicago para cotizar en función de la realidad del Mercosur",
-   "resumen": "Del superhéroe que golpea periodistas a la interpretación de los números de la economía. El libro hecho con Claude y el sueño de una Argentina como el paraíso de la desregulación tecnológica. Leer más",
-   "fuente": "Perfil",
-   "link": "https://www.perfil.com/politica/la-realidad-virtual-de-milei-generada-con-ia-a6UhA1s7VDR9",
-   "fecha": "2026-12-11T18:31:41-03:00",
-   "fuentes": [
-    "Perfil",
-    "Bichos de Campo"
-   ],
-   "otros_titulos": [
-    "La realidad virtual de Milei (generada con IA)"
-   ],
-   "id": "611e6bc560",
-   "tema": "estado",
-   "calor": 0.496,
-   "puntaje": 0.4896
-  },
-  {
-   "titulo": "Mauricio Macri admitió que el acuerdo electoral con La Libertad Avanza está en stand by",
+   "titulo": "Mayra Mendoza defendió una candidatura de Cristina Kirchner en 2027: “Es la única que nos puede sacar de este quilombo”",
    "resumen": "",
-   "fuente": "El Destape",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHBxcnlaR1VmZ3NFZ1ctLUVlcjZnRkxpVWdkVWo1N2RCTDNyZUdBVjgyZ202cXF6OXdVWEFtUlZNV1QxYllhUUhCSXRwLTZKMFJ1WkVDdmMtZUY3NGFaRXpaVG1wLTFOQ3I5NmJwR2lhODRpeTBQdExCT3ZBeEJfSlF2Rkc1NXRLVjdYQ2NGa0VFNmlmSW05aTNpNXZOSUpPOGs0UWxSQ2JVYnZKOFJ4QmlwSVpSVC1EOXRTQjFqZ1BoV3ZJSmxMY0dXOWpEYUNS0gHkAUFVX3lxTFBZRnJPd0ZqVUpaU1FCaUNaZG1GY1RVNnJBZnVRZ09oc2p0YXpldXdwYlUzNE4yaVFoYlNqUGlzNWNvQTIxVEhuYzh6ZmJLcl95eEdVVEZBVFpnaW0xWEVMU01LUUR5NGd4TVVyNkNIY2o0THBDRlltSlpqcFNpbU9vcXFseTVld1NFNGJZbENpbGU2NFVLX2tKQ1NMV3U2SVpPMEhadUlkZHNNYndYaXZXWU90QTdvZjhhZlNHRnJSNV9CLWgxVVYzZERfWVJUMF9xazRTYzIzcUUtS3Y3RmxTcURhSw?oc=5",
-   "fecha": "2026-12-11T09:19:32-03:00",
+   "fuente": "La Noticia Web",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWVdXNlFqaTVEQ2tBNGVsVEx6akdjWWxTZkdwRkRZUzdxX05hWFJnVGxFUDZySWh1QU5tdTRwQ0lWUERrZ1A2dWZ6SG5Wc180ZF9lTWhYNm5TbWloMkgzNGVhZ2Z0VXVsbTB0WURCQmE0OVplclZfb1NocDZEVGdlMUpPT0FHQktGWGVMVEdBSEVkY1EwSlJTbzdVaGYtZVhuZEVPRng2WUs3NlFmRGRCT0d0QXBscnJxN1VQaWZUbmNkVF9YS080Uzh2MERVdzZtWWxzSjR3RUxKU0ZtOUlsTFF1SQ?oc=5",
+   "fecha": "2026-12-11T17:21:49-03:00",
    "fuentes": [
-    "El Destape",
-    "Ecos Diarios Necochea",
-    "El Eco",
-    "el diario de Leuco",
-    "Diario El Día de La Plata"
+    "La Noticia Web"
    ],
-   "otros_titulos": [
-    "Macri afirmó que el acuerdo con La Libertad Avanza está en \"stand by\" y analizó escenarios para 2027",
-    "Hacia 2027: Mauricio Macri dijo que la negociación con La Libertad Avanza “está en stand by”",
-    "Mauricio Macri: “El acuerdo con La Libertad Avanza está en stand by”",
-    "Macri puso en stand by el acuerdo con La Libertad Avanza y el PRO presentó su plan de infraestructura hasta 2050"
-   ],
-   "id": "550c3a03a0",
-   "tema": "politica",
-   "calor": 0.24,
-   "puntaje": 0.4895
+   "otros_titulos": [],
+   "id": "c7b621336f",
+   "tema": "kirchnerismo",
+   "calor": 0.357,
+   "puntaje": 0.4824
   },
   {
    "titulo": "La baja inflación en Buenos Aires alimenta expectativas de un IPC nacional menor al 1,8%",
@@ -1711,59 +1700,85 @@
    "id": "ccd5fb71d3",
    "tema": "economia",
    "calor": 0.0,
-   "puntaje": 0.4885
+   "puntaje": 0.4812
   },
   {
-   "titulo": "Bullrich y aliados cerraron un acuerdo por universidades y hablan de cuentas ordenadas",
-   "resumen": "El minuto a minuto de las decisiones del mandatario, las reacciones de la oposición y las declaraciones de los funcionarios",
-   "fuente": "La Nación",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/",
-   "fecha": "2026-12-11T13:23:23-03:00",
+   "titulo": "Javier Milei lanzó su campaña bonaerense con un show bizarro cargado de quejas e ironías",
+   "resumen": "",
+   "fuente": "Página|12",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWgwSzZGY2txcDA3SkdqSmE4cndvaFV2NDl6NjlNaTNjRm9DaWlPZVlqc3M5d0QtRWh0VmhtVHYtc0NMam1RelBtTEd2TUpJRjFleDRHaXdfd1hnMmZDM1g2WTE5Uk02ekNzajFyLW5vWUoza0xpU1pwXzIwSmdDaGxidUVaN2NiS3NmdWVxeVV3WlVIQnN6TFpGbzFfeXhrVFBVMXA5QUFLeWFPVk94aW8wYVQ5M3RtODA4SVNfVjFQY2c5dmxr?oc=5",
+   "fecha": "2026-12-11T13:20:47-03:00",
    "fuentes": [
-    "La Nación",
-    "Del Sur Diario",
-    "Nueva Ciudad",
-    "Parlamentario"
+    "Página|12",
+    "Data eNe",
+    "MisionesOnline"
    ],
    "otros_titulos": [
-    "Presupuesto 2027: Bullrich selló un acuerdo con las universidades y el Senado dictaminó con respaldo de aliados",
-    "Bullrich y aliados tras el acuerdo por universidades: \"Es posible dar respuesta sin poner en riesgo las cuentas\"",
-    "Bullrich se refirió al acuerdo entre el Gobierno y las universidades por el presupuesto"
+    "Milei lanzó la campaña bonaerense de LLA con críticas a Kicillof",
+    "MILEI LANZÓ LA CAMPAÑA BONAERENSE DE LLA CON CRÍTICAS A KICILLOF"
    ],
-   "id": "1eb8c5fda0",
+   "id": "6cf0db4866",
    "tema": "politica",
-   "calor": 0.25,
-   "puntaje": 0.4884
+   "calor": 0.278,
+   "puntaje": 0.4795
   },
   {
-   "titulo": "[Video] ¿El peronismo unido? “Sí, en la doctrina”, porque “los progres son gorilas”: la directa de Moreno a Kicillof y los palos a Agustín Salvia",
+   "titulo": "Lali Espósito comparó su nuevo look con el de Javier Milei",
    "resumen": "",
-   "fuente": "Sonido Gremial",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdnlPUlFKaWlDZjZXc3ctX3ZvWkh2a0hCeU1HRG9iVG9qVndKU05SNkJlc0drUHc2d0hZdkk2V1F4RTZWRnNqOTBoa0JvbEZfa25pX1E5WUhQWVJKR2l1bGotU2s0Yl9SVW1oUi1rQ3dLeUVETm5VSzRSTm11d3owMkdsTFhLdnlvQnFBeFZFMU5TQlVBdFBTSGlrdTcyVWpNNDdFem1BR2gwd3BYTkhOUlROQXRkcDI4ZmZjNWdDQUtRb3RKUzY1eEFCMTJUYkpGQ09XSEtReW5jOG1ES0pINktyYlBlSldnYkF0Ui1sWnRFcnpJcndZ?oc=5",
-   "fecha": "2026-12-11T19:04:56-03:00",
+   "fuente": "El Destape",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW9FeDlxN2VUZzFZeHNFSWJCbHVsM1loX0RtbzEzTHl6YVNfSEhUZWNyYUpNUUtvWEJTMXBkdjVCNWd2amw1aEk3ZmlhMWlMR2ZtVFIyNEJPXzh6SksyN0Nzc2x6UG5LbVpUVUNqbmtlQ2dxVE1kR0JFZ0tUOTRIU202bWoybEw1RGdQSk5YRVZyTDN4QW5qcnM0ZFNuNU95YXNXZEVGOHJjVzN4cVV5QlFCSjN6bnVLRzRFMlB6dmpYRFpRWHfSAdoBQVVfeXFMUC1CNnQyQ2pld2YtbzJKTXZ5dzVQMDQ5bjNROV9UUGR0bHZwd3ZxYXJSZGoxLVlLcTFocE1TYTZJd1lCdm5fb21oTWM5MHpFb1JHMWpWUTdKRkxsQWFReTNkOE1ZMnJZbVhCa3FIZUNlZWRUbGRZOXRxNnlldVpvMEw3M2ZVUDdJYWVGQTcyS0xLdDJXNjZlZjNWbXk3QU5ZU09WYmRaazFkU3Z5OUlDbldJRno4YTNfa0Q1RFR1aTBLTUFHaTZsN0N1R3UwZk1HV2VyRlExbl84c1E?oc=5",
+   "fecha": "2026-12-11T17:37:30-03:00",
    "fuentes": [
-    "Sonido Gremial"
+    "El Destape",
+    "La Nueva Provincia"
    ],
-   "otros_titulos": [],
-   "id": "90071f5ad0",
-   "tema": "kirchnerismo",
+   "otros_titulos": [
+    "Lali Espósito confesó cuál es su parecido con Javier Milei y sorprendió a todos: \"Un poco loco\""
+   ],
+   "id": "6f6634c6c0",
+   "tema": "gremios",
+   "calor": 0.278,
+   "puntaje": 0.4794
+  },
+  {
+   "titulo": "Tres años de Milei y una cifra incómoda: la economía solo creció en cuatro de los últimos veinte meses - El Economista",
+   "resumen": "",
+   "fuente": "El Economista - Últimas noticias económicas y financieras",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2syNTR1N0JMbDJmNHVHRlBRWkFfNUJrZHY4dWxkRHFPektrODZPMEdMa0pyY3J1RFBMTDdLZElURktXZDRjMFZ2WXk0d2tXMnAxZnI0VDFQWnIybE1lSEpGX2wwbXZubTNSeXRabEJwbHAwd00yQUV2NVVnVWZNRkk5dGlkVV9tZnNhQ3dvU1V1TzlvQVNmMzN5eTY1V2NMenpoNDA4OE1XM2pjZG1NdHYwRzRxUVVmRFdwcGowTGzSAcYBQVVfeXFMTmlkd1Y1RmJRcUtmb01MQk9SOUVLUGc2NU9xRlR5cHpUaEM0YnhXYkhNZ3l2YVhZVVRKYzVQNXRVanlMRGpIQmt6NnYwcnFuN2NsdVpjdEFTYk5NX0xsZnpBcGU0SWNia3VPY0tqWk4yS0t0dnFRbC01eWhXNkk2SGpqMmRtT2dSU2VDV2Z2VGI5QWtxSDg1Y2lyMnFVMGRoLUVHVkY4UURwRGNyZG9Ib2F1WS1LTUFJek41ZW5JRXBqZXgxRjdR?oc=5",
+   "fecha": "2026-12-11T17:09:00-03:00",
+   "fuentes": [
+    "El Economista - Últimas noticias económicas y financieras",
+    "Nexofin",
+    "El Liberal"
+   ],
+   "otros_titulos": [
+    "Tres años de Milei: lo que la economía no da, lo prestan la política y la gente",
+    "Tres años con Milei, ¿qué aprendimos?: que su fuerte nunca fue la economía"
+   ],
+   "id": "8d9fc54f72",
+   "tema": "politica",
+   "calor": 0.278,
+   "puntaje": 0.4794
+  },
+  {
+   "titulo": "ECONOMÍA: Intervención cambiaria de Caputo",
+   "resumen": "",
+   "fuente": "Ahorainfo",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM2dtbkhLcS1GUks5NTA0M1R4dXZNaEdlVUpLZUhDQjNKMHRVcVhkOENFcDJRbTRCaFVWSUZOQU5IUHdPNzhkdTA2X0NBbnlXMWhwSWFLZGZONGxtX04zWDlDaEt0TkVBbDUyU3lEbl8tS0JLZVZGM1gwdGh5aTNMQWpDbVY?oc=5",
+   "fecha": "2026-12-11T17:50:56-03:00",
+   "fuentes": [
+    "Ahorainfo",
+    "Mnews",
+    "iProfesional"
+   ],
+   "otros_titulos": [
+    "Caputo entrega cobertura cambiaria por US$16.500 millones",
+    "La intervención de Caputo en el dólar ya supera a la de la elección 2025"
+   ],
+   "id": "69647181f0",
+   "tema": "economia",
    "calor": 0.222,
-   "puntaje": 0.4867
-  },
-  {
-   "titulo": "Mayra Mendoza defendió una candidatura de Cristina Kirchner en 2027: “Es la única que nos puede sacar de este quilombo”",
-   "resumen": "",
-   "fuente": "La Noticia Web",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWVdXNlFqaTVEQ2tBNGVsVEx6akdjWWxTZkdwRkRZUzdxX05hWFJnVGxFUDZySWh1QU5tdTRwQ0lWUERrZ1A2dWZ6SG5Wc180ZF9lTWhYNm5TbWloMkgzNGVhZ2Z0VXVsbTB0WURCQmE0OVplclZfb1NocDZEVGdlMUpPT0FHQktGWGVMVEdBSEVkY1EwSlJTbzdVaGYtZVhuZEVPRng2WUs3NlFmRGRCT0d0QXBscnJxN1VQaWZUbmNkVF9YS080Uzh2MERVdzZtWWxzSjR3RUxKU0ZtOUlsTFF1SQ?oc=5",
-   "fecha": "2026-12-11T17:21:49-03:00",
-   "fuentes": [
-    "La Noticia Web"
-   ],
-   "otros_titulos": [],
-   "id": "c7b621336f",
-   "tema": "kirchnerismo",
-   "calor": 0.342,
-   "puntaje": 0.4866
+   "puntaje": 0.4792
   }
  ]
 }
