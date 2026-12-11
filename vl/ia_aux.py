@@ -12,7 +12,7 @@ from .comun import log
 
 GROQ = "https://api.groq.com/openai/v1"
 WHISPER = "whisper-large-v3"
-GROQ_TXT = "llama-3.3-70b-versatile"
+GROQ_TXT = "openai/gpt-oss-120b"   # 11/12: llama-3.3-70b-versatile se retiró el 16/08/2026 (daba 404); reemplazo que indica Groq
 CF_TXT = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 TRAMO_MAX = 20 * 60          # los audios largos se mandan en partes de 20 minutos (límite de tamaño del plan gratis)
 _sin_cupo = {"groq_audio": False}
@@ -75,7 +75,8 @@ def texto(pedido, sistema="", max_tokens=1200):
     if key:
         try:
             r = requests.post(GROQ + "/chat/completions", headers={"Authorization": "Bearer " + key},
-                              json={"model": GROQ_TXT, "messages": msgs, "max_tokens": max_tokens, "temperature": 0.3}, timeout=90)
+                              json={"model": GROQ_TXT, "messages": msgs, "temperature": 0.3, "reasoning_effort": "low",
+                                    "max_completion_tokens": max_tokens + 600}, timeout=90)   # gpt-oss piensa antes de contestar: margen para eso
             r.raise_for_status()
             t = r.json()["choices"][0]["message"]["content"]
             if t and t.strip():
