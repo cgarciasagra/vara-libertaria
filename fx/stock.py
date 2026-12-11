@@ -141,13 +141,15 @@ def bajar():
 def _gesto(ruta, c):
     """Una palabra con el gesto de la cara (para que el sistema elija bien: 'sonriendo' para los nuestros, 'enojado' para el rival)."""
     try:
-        from vl.portadas import _gemini_vision
+        from fx import ia
         from PIL import Image
         im = Image.open(ruta).convert("RGB"); im.thumbnail((640, 640))
         buf = BytesIO(); im.save(buf, "JPEG", quality=80)
-        txt = _gemini_vision([{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
-                              {"text": "Elegí UNA palabra para el gesto principal de la persona de esta foto, de esta lista: %s. "
-                                       "Respondé solo la palabra." % ", ".join(GESTOS)}], c)
+        # con la clave del estudio (proyecto aparte): clasificar fotos no le saca cupo a los guiones
+        txt, _ = ia.llamar(c, [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
+                               {"text": "Elegí UNA palabra para el gesto principal de la persona de esta foto, de esta lista: %s. "
+                                        "Respondé solo la palabra." % ", ".join(GESTOS)}],
+                           tipo="rapido", temperatura=0.1, json_out=False, solo=ia.claves_estudio() or None)
         g = norm(txt or "").strip().split()[0] if (txt or "").strip() else ""
         return g if g in GESTOS else "hablando"
     except Exception as e:
