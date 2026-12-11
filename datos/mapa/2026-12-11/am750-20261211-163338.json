@@ -1,0 +1,61 @@
+{
+"id": "am750-20261211-163338",
+"fecha": "2026-12-11T16:33:38-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 16:33",
+"resumen": "En este tramo de la tarde de AM 750, el programa aborda duras críticas a la política exterior del gobierno de Javier Milei en relación con Malvinas, con declaraciones del exfuncionario Guillermo Carmona, audios de oyentes indignados y una entrevista al intendente Leo Nardini sobre la crisis industrial.",
+"hablantes": [
+"la conductora Nora Veiras",
+"el entrevistado Guillermo Carmona",
+"el oyente Alejandro de Guernica",
+"el entrevistado Leo Nardini"
+],
+"argumentos": [
+{
+"tesis": "La política exterior del gobierno sobre Malvinas es temeraria, autolesiva y funcional a los intereses británicos.",
+"quien": "Guillermo Carmona",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"mandar el oro a Gran Bretaña",
+"el pacto Forador y Duncan",
+"el pacto Mondino-Lamy"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:00",
+"fin": "14:26",
+"quien": "un oyente",
+"cita": "Hola 750, hola Nora Equipo. Los felicito por la información que siempre dan, nos tienen al día. Pero estos vienen a hacer esto. El plan de ellos es que no se equivocan, ni en un milímetro se equivocan. Esto es lo que vinieron a hacer, que la gente no crea que se equivocan. Esto no se equivocan en nada, vinieron a hacer este laburo y lo están logrando.",
+"tipo": "indignacion",
+"tema": "critica al plan de gobierno",
+"por_que_explota": "Muestra la postura radicalizada de los oyentes del medio que ven una maldad premeditada en cada medida del oficialismo.",
+"respuesta_posible": "Es el relato K repetido: cuando las reformas funcionan, prefieren inventar que es un plan perverso antes de admitir el éxito económico.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 840.0,
+"fin_s": 866.0,
+"clip": "clip-am750-20261211-1633-0"
+},
+{
+"inicio": "14:37",
+"fin": "15:40",
+"quien": "la conductora",
+"cita": "ellos no es que no saben donde está el oro ni cosas que se les parezcan nos ven como que somos pero completamente ignorantes se creen vivos",
+"tipo": "indignacion",
+"tema": "critica a la gestion economica",
+"por_que_explota": "Genera bronca en la audiencia opositora al sugerir que el gobierno desprecia y subestima a la sociedad.",
+"respuesta_posible": "Subestimar a la gente es lo que hacían ustedes mientras vaciaban el Banco Central. Hoy los argentinos eligen libertad.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 877.0,
+"fin_s": 940.0,
+"clip": "clip-am750-20261211-1633-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
