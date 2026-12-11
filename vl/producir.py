@@ -805,8 +805,19 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
         except Exception as e:
             log("Temario con clip no aplicado:", str(e)[:150])
     elec["imagenes"] = "con"   # decisión del dueño: siempre con imágenes de apoyo (propias o de bancos libres)
-    # día flojo de noticias: en vez de un reel tibio, humor (cuentito o chiste sobre un condenado K)
-    if not (forzar_cands or guion_dado) and (not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35)):
+    # día flojo de noticias: en vez de un reel tibio, (11/12, dueño) lo mejor que se dijo al aire en las radios y la TV
+    # desde anoche (los programas políticos nocturnos); si tampoco hay un fragmento bueno, humor (cuentito o chiste sobre un condenado K)
+    flojas = not (forzar_cands or guion_dado) and (not cands or max(n.get("puntaje", 0) for n in cands) < c["noticias"].get("puntaje_minimo_noticia", 0.35))
+    if flojas and not prueba:
+        try:
+            from . import temario
+            cc = temario.con_clip(cands, c)
+            if cc:
+                cands, elec["angulo"], flojas = cc, "clip", False
+                log("Noticias flojas: este reel sale de lo que se dijo al aire (radio/TV desde anoche)")
+        except Exception as e:
+            log("Sin fragmento de radio/TV para el día flojo:", str(e)[:120])
+    if flojas:
         elec["angulo"] = "cuento"
         log("Noticias flojas: este reel va de humor (cuento/chiste)")
         if not cands:
