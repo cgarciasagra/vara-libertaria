@@ -4539,7 +4539,11 @@
     "texto": "Entre delincuentes se entienden. No es no es IA, es real. Un preso sacó Cristina libre. No pide por la suya, por su libertad, pide por la de Cristina. Hasta los presos, hasta los presos."
    }
   ],
-  "_tramos_max": 8.5
+  "_tramos_max": 8.5,
+  "video_estado": "sin_video",
+  "video_motivo": "la radio no subió video de ese horario",
+  "video_revisado": "2026-12-11T05:50:59-03:00",
+  "falta_video": false
  },
  "clip-am750-20261209-1818": {
   "archivo": "clips/_auto/clip-am750-20261209-1818.mp3",
@@ -15115,9 +15119,10 @@
   ],
   "_tramos_max": 8.5,
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "se acabó el tiempo para este clip; sigo en la próxima pasada",
-  "video_revisado": "2026-12-11T00:40:03-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-11T05:50:56-03:00",
+  "falta_video": false
  },
  "clip-observador-20261210-1454-1": {
   "archivo": "clips/_auto/clip-observador-20261210-1454-1.mp3",
