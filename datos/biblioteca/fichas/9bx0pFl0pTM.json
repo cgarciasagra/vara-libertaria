@@ -1,0 +1,143 @@
+{
+ "tema": "Editorial crítica sobre la pobreza y la desesperación social en Argentina durante el gobierno de Milei, ilustrada con el caso de un hombre que pide ir preso para poder comer.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Un hombre agarró una piedra y rompió un vidrio de un negocio.",
+  "visual": "Roberto Navarro en plano medio con auriculares y micrófono frente a una placa con el logo de AM 1070 El Destape.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una escena de tensión urbana y un acto de vandalismo inesperado que despierta la curiosidad del espectador sobre el motivo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Navarro relata la anécdota de un hombre que rompe un vidrio para ir preso."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Contrasta la situación del país, describiéndolo como superrico en recursos pero con pobreza extrema."
+  },
+  {
+   "seg": 31,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el video real del hombre pidiendo a la policía que lo arresten porque no tiene dónde vivir ni comer."
+  },
+  {
+   "seg": 114,
+   "funcion": "cierre",
+   "que_pasa": "Navarro reflexiona sobre el caso como símbolo de miseria y la llamada 'depresión de Milei'."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 74,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Lenta, pausada, con tono de lamento, gravedad e indignación contenida."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "video insertado de testimonio en la calle",
+  "placa institucional del medio"
+ ],
+ "tono": "Melancólico, indignado, crítico y social.",
+ "remate": "Un país súper rico y la gente pide ir presa.",
+ "que_comentan": "Genera profunda tristeza, indignación con la situación económica actual, culpa a la derecha o a quienes votaron mal, y expresiones de dolor incluso de usuarios internacionales.",
+ "formula": "anécdota de impacto + contraste macroeconómico (riqueza vs pobreza) + video de prueba + reflexión moral y política",
+ "por_que_funciono": "1. Usa un caso humano extremo y verídico que genera empatía y shock inmediato.\n2. Conecta la historia individual directamente con la crisis macroeconómica y el descontento contra el gobierno actual.\n3. La combinación de la narrativa pausada de Navarro con el video real crudo refuerza el dramatismo.",
+ "chicanas": [
+  {
+   "texto": "La Argentina... que va a ser uno de los pocos países, se está convirtiendo en uno de los pocos países del mundo que tiene alimentos para cientos de millones de personas... y viviendo estas cosas.",
+   "autor": "Roberto Navarro",
+   "blanco": "Gobierno nacional",
+   "minuto": "0:15",
+   "contexto": "Crítica a la gestión económica contrastando la abundancia de recursos con la pobreza.",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa el contraste extremo entre la riqueza potencial del país y la miseria diaria."
+  },
+  {
+   "texto": "Esto es una depresión aunque se hagan los boludos.",
+   "autor": "Roberto Navarro",
+   "blanco": "Gobierno y funcionarios",
+   "minuto": "1:29",
+   "contexto": "Reflexión sobre el estado de la economía y la negación oficial de la crisis.",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Emplea un tono coloquial y directo para descalificar la postura oficial frente a la recesión."
+  }
+ ],
+ "transcripcion": "[0:00] Un hombre agarró una piedra y rompió un vidrio de un negocio. Vino el dueño del negocio a encresparlo y le dijo 'llámame a la policía, que me metan preso'. [0:08] Y repetía eso, que me metan preso, que me metan preso. [0:11] ¿Por qué quiere que lo metan preso? [0:13] Y porque así puedo, tengo un lugar donde dormir y comer. [0:15] En la Argentina, que va a ser uno de los pocos países, se está convirtiendo en uno de los pocos países del mundo que tiene alimentos para cientos de millones de personas, gas para 200 años, petróleo para 100 años, minerales, es decir un país superrico viviendo estas cosas. [0:31] Mirenlo este hombre. [0:31] [VIDEO DE LA CALLE] [1:14] Bueno, esto de un hombre pidiendo ir preso es otro símbolo de la miseria y del otro que estaba preocupado por su vidrio, ¿no? [1:22] Miseria en un país recontra rico. [1:24] Los argentinos viven en esa escasez, en la depresión de Milei. [1:29] Esto es una depresión, aunque se hagan los boludos. Un país super rico y la gente pide ir presa.",
+ "afirmaciones": [
+  {
+   "texto": "Argentina tiene alimentos para cientos de millones de personas, gas para 200 años, petróleo para 100 años.",
+   "quien": "Roberto Navarro",
+   "minuto": "0:16",
+   "dato": "Alimentos para cientos de millones, gas (200 años), petróleo (100 años)",
+   "se_puede_contrastar": true,
+   "con_que": "Informes de producción agropecuaria y reservas energéticas de INDEC / Secretaría de Energía"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La pobreza extrema en Argentina lleva a situaciones absurdas y desesperadas como delinquir para tener techo y comida.",
+   "quien": "Roberto Navarro",
+   "datos_citados": [
+    "Caso del hombre que pide ser arrestado tras romper un vidrio",
+    "Riqueza potencial del país en alimentos y energía frente a la escasez social"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El video del hombre pidiendo a la policía que lo arresten para tener dónde comer y dormir.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores opositores al gobierno",
+    "que_los_enoja": "La pérdida de empatía, la indiferencia ante la pobreza, la situación de los jubilados y la gestión económica.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se observan críticas a la falta de cobertura de seguros del comerciante y discusiones sobre la responsabilidad de la crisis actual.",
+  "pelea": "Discusión sobre si la culpa es de las políticas económicas actuales ('la economía de mercado') o de votantes anteriores.",
+  "palabras_del_publico": [
+   "tristeza",
+   "dolor",
+   "pobreza",
+   "empatía",
+   "país rico",
+   "genocidio a los viejos"
+  ],
+  "que_se_compartte": "La profunda sensación de tristeza y la reflexión sobre la pérdida de dignidad y empatía social.",
+  "humor": "No hay humor relevante, predomina el lamento y la desolación."
+ },
+ "miniatura": {
+  "texto": "LA ARGENTINA DE MILEI: PIDIÓ IR PRESO PARA COMER",
+  "palabras": 9,
+  "cara": "Javier Milei sonriente con el brazo en alto",
+  "encuadre": "Plano medio",
+  "colores": "Negro, blanco y tonos grises",
+  "recursos": [
+   "logo del medio",
+   "texto en placa inferior",
+   "fotografía de archivo de una figura política"
+  ],
+  "por_que_hace_tocar": "Contrasta la imagen sonriente y triunfal de Javier Milei con un título dramático y desesperante sobre la pobreza."
+ },
+ "id": "9bx0pFl0pTM",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "ESTO ES MILEI: \"Pidió ir preso para poder comer\"",
+ "fecha": "2026-12-02T17:30:35Z",
+ "vistas": 177147,
+ "likes": 8060,
+ "comentarios": 847,
+ "dur": 95,
+ "formato": "corto",
+ "x": 11.09,
+ "x_debate": 1.62,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=9bx0pFl0pTM",
+ "analizado": "2026-12-11T12:39:01-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

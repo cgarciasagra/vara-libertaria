@@ -1,0 +1,162 @@
+{
+ "tema": "Entrevista callejera a una mujer sobre las expectativas y preparativos navideños en un contexto de crisis económica.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "navideño ya pensaste a buscar el arbolito las pelotitas",
+  "visual": "Mujer entrevistada en la calle con un micrófono de TN y un cartel inferior de zócalo azul con texto.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera contraste inmediato entre la pregunta trivial/positiva del periodista y la postura de resistencia o realidad dura de la entrevistada."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El notero pregunta si ya armó el arbolito de Navidad."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "La entrevistada responde categóricamente que hay pobreza y que hay que laburar para comer."
+  },
+  {
+   "seg": 15,
+   "funcion": "escalada",
+   "que_pasa": "El notero insiste cuestionando sus respuestas anteriores sobre los años pasados."
+  },
+  {
+   "seg": 26,
+   "funcion": "giro",
+   "que_pasa": "La mujer sentencia: 'Se come lo que hay' y explica que cada familia aporta lo que tiene."
+  },
+  {
+   "seg": 38,
+   "funcion": "remate",
+   "que_pasa": "La mujer reafirma su postura sobre la solidaridad familiar y comunitaria frente a la crisis."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 43,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Entrevistada firme, directa y con tono de hartazgo; notero insistente."
+ },
+ "recursos": [
+  "zocalo con titulo bajada",
+  "microfono con logo de canal",
+  "zoom en la cara"
+ ],
+ "tono": "Tinedo de denuncia social e indignación ante la desconexión del notero.",
+ "remate": "Y la familia aporta lo que tiene. Ahí está, entre todos. A la romana.",
+ "que_comentan": "Los usuarios critican duramente al notero por vivir en una nube de pedos, ser desubicado y defender al gobierno o canal (TN), mientras comparten vivencias de pobreza extrema y tristeza para estas fiestas.",
+ "formula": "pregunta trivial del periodista + respuesta cruda sobre la pobreza + insistencia desubicada del medio + remate categórico de la ciudadana",
+ "por_que_funciono": [
+  "Pone en evidencia la brecha entre la realidad de la calle y la agenda de los medios masivos.",
+  "La entrevistada tiene una réplica filosa y sin filtro que desarma al movilero.",
+  "Toca una fibra muy sensible (la pobreza en las fiestas navideñas) generando empatía masiva."
+ ],
+ "chicanas": [
+  {
+   "texto": "Mucha pobreza. Hay que laburar para comer.",
+   "autor": "Mujer entrevistada",
+   "blanco": "Periodista / Contexto económico",
+   "minuto": "0:06",
+   "contexto": "Ante la pregunta de si armó el arbolito de navidad",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Contrasta una pregunta banal con una cruda realidad social."
+  },
+  {
+   "texto": "No te sobro comida del año pasado?",
+   "autor": "Mujer entrevistada (imitando o criticando)",
+   "blanco": "Periodista / TN",
+   "minuto": "0:12",
+   "contexto": "Cuestionando la insistencia del notero con los adornos navideños",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone el absurdo de pretender festejo sin recursos."
+  },
+  {
+   "texto": "El notero de TN vive en una nube de pedos como todo libertario",
+   "autor": "Comentario destacado",
+   "blanco": "Periodista",
+   "minuto": "0:00",
+   "contexto": "Lectura general del público en los comentarios",
+   "tipo": "apodo",
+   "por_que_funciona": "Etiqueta y desacredita ideológicamente al medio y al movilero."
+  }
+ ],
+ "transcripcion": "[0:00] navideño. Ya pensaste a buscar el arbolito, las pelotitas? [0:05] Mucha pobreza. Hay que laburar para comer. [0:08] Está todo bien, pero pará, ¿no tenías el arbolito el año pasado, las pelotitas? [0:13] No tengo del año pasado. [0:15] Damos león, a lo mejor necesitamos comprar arbolito todos los años. [0:17] No, ya tiene diez el mío, así que imagínate. [0:20] Está muy bien. [0:21] Imagínate. [0:22] Pero. ¿Y con el pelo? ¿Organizaste ya con el tema de la cena navideña? [0:26] Se come lo que hay. [0:27] Está bien, pero te pregunté otra cosa, si ya te organizaste ya. [0:30] Organizada no sé si a vos te toca hacer algo, si te juntás con la familia, al otro le toca el otro. [0:34] Ya sé que me decís todo mal, está todo bien, lo acepto. [0:37] Se come lo que hay y la familia aporta lo que tiene. Ahí está, entre todos, a la romana. [0:42] Totalmente, a la romana.",
+ "afirmaciones": [
+  {
+   "texto": "Mucha pobreza. Hay que laburar para comer.",
+   "quien": "Mujer entrevistada",
+   "minuto": "0:06",
+   "dato": "Imposibilidad de acceder a consumos navideños por necesidad básica de subsistencia",
+   "se_puede_contrastar": true,
+   "con_que": "Índices oficiales de pobreza e indigencia del INDEC"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La navidad no es igual para todos y la crisis impide festejar o comprar adornos.",
+   "quien": "Mujer entrevistada",
+   "datos_citados": [
+    "falta de recursos",
+    "necesidad de laburar para comer",
+    "ausencia de capacidad de compra de nuevos elementos navideños"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La desconexión del periodista de TN con la crisis económica y su insistencia en temas superfluos como el arbolito.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores de izquierda/kirchneristas y público general afectado por la crisis",
+    "que_los_enoja": "La frivolidad del notero y la situación de pobreza generalizada",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Acusan al canal y al movilero de pertenecer a los medios hegemónicos y de vivir en una nube de pedos.",
+  "pelea": "Entre la realidad de los sectores populares y la agenda de los medios tradicionales percibidos como defensores del gobierno actual.",
+  "palabras_del_publico": [
+   "nube de pedos",
+   "sorete",
+   "pobreza",
+   "tristeza argentina",
+   "militar la crisis",
+   "mercenario",
+   "facho"
+  ],
+  "que_se_compartte": "La frase 'Se come lo que hay' y la respuesta firme de la señora frenando al periodista.",
+  "humor": "Ironizar sobre que el próximo paso del periodista sería preguntar si sobró comida del año pasado o burlarse de los cronistas de TN."
+ },
+ "miniatura": {
+  "texto": "UN NOTERO QUE NO QUIERE ENTENDER QUE LA NAVIDAD NO ES PARA TODOS IGUAL",
+  "palabras": 13,
+  "cara": "Mujer con anteojos y flequillo mirando sonriente hacia un costado",
+  "encuadre": "Plano medio en la calle",
+  "colores": "Azul, blanco y amarillo",
+  "recursos": [
+   "logo superior derecho RP",
+   "zócalo inferior azul con texto blanco"
+  ],
+  "por_que_hace_tocar": "Plantea un conflicto social latente y la confrontación entre un periodista y una persona de la calle."
+ },
+ "id": "pbJ4hjl3mXc",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "UN NOTERO QUE NO QUIERE ENTENDER QUE LA NAVIDAD NO ES PARA TODOS IGUAL",
+ "fecha": "2026-12-08T14:30:04Z",
+ "vistas": 61036,
+ "likes": 1341,
+ "comentarios": 237,
+ "dur": 44,
+ "formato": "corto",
+ "x": 7.97,
+ "x_debate": 1.39,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=pbJ4hjl3mXc",
+ "analizado": "2026-12-11T12:39:37-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

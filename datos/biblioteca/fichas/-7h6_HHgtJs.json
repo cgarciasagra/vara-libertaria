@@ -1,0 +1,111 @@
+{
+ "tema": "Reacción de streamers a una entrevista callejera a un jubilado opositor al kirchnerismo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Che, no paran de domar los chads",
+  "visual": "Streamer con auriculares frente a micrófono, gesticulando y hablando serio, con pantalla dividida mostrando a un viejo en la calle",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga inmediata al mostrar la combinación de una entrevista callejera picante y la reacción en vivo de los streamers"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación del tema y reacción inicial del streamer"
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Se muestra la entrevista en la calle a un jubilado"
+  },
+  {
+   "seg": 44,
+   "funcion": "remate",
+   "que_pasa": "El jubilado responde con insultos y los streamers festejan enérgicamente"
+  },
+  {
+   "seg": 143,
+   "funcion": "cierre",
+   "que_pasa": "Aplausos finales de los streamers celebrando al entrevistado"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 167,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Entusiasta, rápida, con exclamaciones constantes y risas"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "aplausos en vivo",
+  "subtitulado dinámico de palabras clave",
+  "risas de fondo"
+ ],
+ "tono": "Burlón, partidario, eufórico",
+ "remate": "Este fue el mejor intelectual que vimos creo en años",
+ "que_comentan": "Celebran al jubilado con elogios, apodos y referencias humorísticas a su actitud combativa frente al entrevistador",
+ "formula": "Entrevista callejera picante + Reacción eufórica de streamers + Remate celebrando al personaje común",
+ "por_que_funciono": [
+  "El entrevistado muestra una actitud desafiante y frontal que genera empatía en el chat y los streamers",
+  "La edición en pantalla dividida permite ver en simultáneo la provocación y la reacción de disfrute",
+  "El contraste entre el tono informal de los streamers y la pelea verbal en la calle atrae al público afín"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Che, no paran de domar los chads.\n[0:02] ¿Qué significa que está bien?\n[0:44] ¡Ahí está! ¡Tomá! ¡Tomá!\n[1:46] ¡La es el intelectual supremo este!",
+ "publico": {
+  "que_dispara": "La actitud combativa del jubilado frente al periodista callejero",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes opositores",
+    "que_los_enoja": "Las preguntas de los noticieros o la situación de los jubilados",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que el jubilado es un actor o cuestionan sus dichos sobre sus fuentes de ingresos",
+  "pelea": "Discusión sobre la veracidad de la situación del jubilado y el rol de los medios",
+  "palabras_del_publico": [
+   "El intelectual de Miller definitivo",
+   "Espectacular, Aguante Miller",
+   "Impresionante el señor Jubilado",
+   "Anda saca del medio",
+   "El JOVIE ES CRACK",
+   "Idolo",
+   "Patriota"
+  ],
+  "que_se_compartte": "Los momentos donde el jubilado frena en seco al entrevistador",
+  "humor": "Apodos al jubilado y bromas sobre su superioridad intelectual en debates callejeros"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Jubilado en la calle y streamer riendo en el estudio",
+  "encuadre": "Pantalla dividida con tres niveles de imagen",
+  "colores": "Rojo, negro, marrón madera",
+  "recursos": [
+   "logo del medio",
+   "micrófono con logo",
+   "recorte de video callejero"
+  ],
+  "por_que_hace_tocar": "Invita a ver el choque entre un entrevistador y un jubilado con reacciones exageradas de los streamers"
+ },
+ "id": "-7h6_HHgtJs",
+ "canal": "Carajo",
+ "canal_id": "UC4mdhKZXjrKoq5aVG6juHEg",
+ "bando": "afin",
+ "titulo": "JUBILADO LIBERTARIO DOMA A NOTERO KUKA | Reacción del Gordo Dan",
+ "fecha": "2026-09-02T20:07:47Z",
+ "vistas": 22969,
+ "likes": 1817,
+ "comentarios": 65,
+ "dur": 124,
+ "formato": "corto",
+ "x": 2.58,
+ "x_debate": 1.03,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=-7h6_HHgtJs",
+ "analizado": "2026-12-11T12:34:54-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

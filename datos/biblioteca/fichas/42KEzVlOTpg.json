@@ -1,0 +1,107 @@
+{
+ "tema": "Abel Pintos y Ángela Leiva cantan juntos 'Oncemil' en el Teatro Gran Rex",
+ "es_politico": false,
+ "gancho": {
+  "texto": "No me gusta andar a solas, sonreír si no se debe...",
+  "visual": "Ángela Leiva con vestido negro y Abel Pintos cantando frente a frente en el escenario del Gran Rex con pantalla gigante de fondo.",
+  "tipo": "otro",
+  "por_que_engancha": "La combinación de dos figuras populares de la música argentina cantando en vivo un tema ultra conocido genera impacto emocional instantáneo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Ángela Leiva canta la estrofa inicial de Oncemil en el escenario."
+  },
+  {
+   "seg": 23,
+   "funcion": "escalada",
+   "que_pasa": "Abel Pintos entra a cantar su parte respondiéndole a Ángela."
+  },
+  {
+   "seg": 36,
+   "funcion": "climax",
+   "que_pasa": "Ambos armonizan juntos el estribillo con gran potencia vocal."
+  },
+  {
+   "seg": 50,
+   "funcion": "cierre",
+   "que_pasa": "Placa de cierre con logo de C5N.com."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 53,
+  "cortes_por_10s": 0.2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Canto melódico y emotivo en vivo, con potencia vocal y entrega sentimental."
+ },
+ "recursos": [
+  "toma fija de concierto en vivo",
+  "pantalla gigante de fondo proyectando primeros planos",
+  "audio directo de consola / recital",
+  "placa institucional de cierre"
+ ],
+ "tono": "emotivo, musical, artístico",
+ "remate": "Subiendo mi caso de ti... [música]",
+ "que_comentan": "Elogios unánimes a la capacidad vocal de ambos ('las dos mejores voces de Argentina'), debates menores sobre el tajo del vestido de Ángela Leiva y algún comentario aislado disidente sobre el estilo musical.",
+ "formula": "Registro en vivo de dueto musical imprevisto entre dos íconos populares + tema hit reconocido",
+ "por_que_funciono": "El dueto reúne a dos artistas de enorme convocatoria popular (folclore/pop y cumbia romántica) versionando uno de los mayores hits románticos del país, lo cual genera engagement orgánico y viralización fuera de la agenda política habitual.",
+ "chicanas": [],
+ "transcripcion": "[0:00] No me gusta andar a solas, sonreír si no se debe, compartirme tan solo en un fantasma amante de todos, vendiéndole el alma al diablo. [0:17] No me gusta vivir así, así, así... [0:24] Así como si no doliera, así como si no estuviera arreglándome con las pocas posturas de la quimera. [0:37] Consiguiendo hacerme pedazos, arañando la costra de los dos, subiendo mi caso de ti...",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El cruce de voces en el estribillo y el vestuario de Ángela Leiva.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores más conservadores",
+    "que_los_enoja": "El corte/tajo pronunciado en el vestido de Ángela Leiva que deja ver pierna/ropa interior.",
+    "nivel": 3
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden que canta espectacular y que está en su mejor momento.",
+  "pelea": "Si el vestido era demasiado atrevido vs. la admiración total por la calidad vocal de ambos.",
+  "palabras_del_publico": [
+   "mejores voces de Argentina",
+   "cantorasos",
+   "celestial",
+   "sublimes",
+   "corte del vestido",
+   "orgullo argentino"
+  ],
+  "que_se_comparte": "El momento en que Abel Pintos se suma y cantan a dúo.",
+  "humor": "Ninguno predominante."
+ },
+ "miniatura": {
+  "texto": "MÚSICA Teatro Gran Rex Abel Pintos cantó Oncemil con Ángela Leiva C5N",
+  "palabras": 11,
+  "cara": "Ángela Leiva cantando con micrófono y Abel Pintos de pie mirándola",
+  "encuadre": "plano medio entero en el escenario con zócalo informativo amarillo y negro",
+  "colores": "negro, amarillo, blanco, rojo",
+  "recursos": [
+   "zócalo gráfico de noticias",
+   "logo C5N",
+   "categoría de sección (Música)"
+  ],
+  "por_que_hace_tocar": "El anuncio explícito del junte entre Abel Pintos y Ángela Leiva interpretando 'Oncemil' atrae de inmediato a los fans de ambos."
+ },
+ "id": "42KEzVlOTpg",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "ABEL PINTOS CANTÓ ONCEMIL con ÁNGELA LEIVA",
+ "fecha": "2026-11-20T02:54:40Z",
+ "vistas": 43911,
+ "likes": 521,
+ "comentarios": 24,
+ "dur": 54,
+ "formato": "corto",
+ "x": 6.74,
+ "x_debate": 0.28,
+ "tipo_medio": "",
+ "comentarios_leidos": 21,
+ "url": "https://www.youtube.com/watch?v=42KEzVlOTpg",
+ "analizado": "2026-12-11T12:38:23-03:00",
+ "modelo": "gemini-flash-latest"
+}

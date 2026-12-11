@@ -1,0 +1,98 @@
+{
+ "tema": "Javier Milei probando una Cybertruck con su logo de león en un evento",
+ "es_politico": true,
+ "gancho": {
+  "texto": "UNA CYBERTRUCK CON EL LEÓN DE MILEI",
+  "visual": "Javier Milei subiéndose a una Cybertruck negra con un león amarillo grabado en el lateral",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera curiosidad inmediata ver a un presidente interactuar con un vehículo futurista de alta gama personalizado con su símbolo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Milei se sube a la Cybertruck con el león grabado."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Se sienta al volante y prueba los controles del vehículo."
+  },
+  {
+   "seg": 25,
+   "funcion": "remate",
+   "que_pasa": "Milei posa agachado señalando el león impreso en el auto con una gran sonrisa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 39,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Música de fondo sin voz en off"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "música rock de fondo",
+  "logo institucional de La Derecha Diario",
+  "símbolo del león"
+ ],
+ "tono": "Celebratorio, entusiasta y fanático",
+ "remate": "Milei posando feliz junto al vehículo con la gráfica del león.",
+ "que_comentan": "Los seguidores celebran efusivamente con elogios al presidente y vivas al león, mientras se burlan de la oposición ('kukas').",
+ "formula": "Figura política relevante + objeto de lujo o tecnológico personalizado + reacción de asombro y alegría",
+ "por_que_funciono": "Combina la fascinación por la tecnología de vanguardia (Cybertruck) con la figura carismática del líder político asociada a su marca personal (el león).",
+ "chicanas": [],
+ "transcripcion": "[0:00] Música de fondo (Bad to the Bone) [0:39] Fin del video",
+ "publico": {
+  "que_dispara": "La reacción de Milei al subirse a la Cybertruck y su felicidad al ver el león.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Opositores",
+    "que_los_enoja": "Que el presidente participe en eventos de este tipo o muestre este tipo de vehículos.",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan si esto es gobernar o lo califican como circo.",
+  "pelea": "Entre quienes festejan cada gesto del presidente como un triunfo y quienes lo critican por frivolidad.",
+  "palabras_del_publico": [
+   "BRAVOOO LEÓN",
+   "El Javito",
+   "Le quedó flama",
+   "mileimovil",
+   "VLLC"
+  ],
+  "que_se_compartte": "La imagen de Milei con el auto y su sonrisa.",
+  "humor": "Burlas sobre cómo reaccionan los opositores ante la alegría del presidente."
+ },
+ "miniatura": {
+  "texto": "UNA CYBERTRUCK CON EL LEÓN DE MILEI",
+  "palabras": 6,
+  "cara": "Javier Milei sonriendo ampliamente",
+  "encuadre": "Plano medio combinando la cara sonriente de Milei a la izquierda y el vehículo con el león a la derecha",
+  "colores": "Azul marino, negro y amarillo dorado",
+  "recursos": [
+   "logo del medio",
+   "bandera de Argentina y de Estados Unidos de fondo"
+  ],
+  "por_que_hace_tocar": "Genera intriga y simpatía ver al presidente sonriendo junto a un vehículo tan llamativo y personalizado."
+ },
+ "id": "lasj0aHN0I8",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🚨🇦🇷 ¡MILEI SE SUBIÓ A UNA CYBERTRUCK CON SU LEÓN! Su video durante el lanzamiento de Tesla",
+ "fecha": "2026-11-21T02:37:52Z",
+ "vistas": 15486,
+ "likes": 1433,
+ "comentarios": 166,
+ "dur": 47,
+ "formato": "corto",
+ "x": 3.58,
+ "x_debate": 1.82,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=lasj0aHN0I8",
+ "analizado": "2026-12-11T12:35:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
