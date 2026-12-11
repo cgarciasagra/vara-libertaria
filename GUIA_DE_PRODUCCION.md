@@ -89,7 +89,7 @@ Cada una está en el código; si una muestra no la cumple, es un error a corregi
 | Regla | Dónde vive en el código |
 |---|---|
 | **Personas** (políticos, periodistas, cualquiera): siempre su foto de Commons/Casa Rosada o un cuadro de su propio video. Nunca imagen generada. | `fx/visual.py` → `Elector.para` / `foto` |
-| **Cosas y escenas** (pizarrón, escuela, plataforma petrolera): PRIMERO imagen IA hiperrealista de Cloudflare con el contexto; si no sale o no hay crédito, toma de video o foto real **verificada**, como última opción. | `fx/visual.py` → `Elector.escena`; estilo en `vl/dibujos.py` |
+| **Cosas y escenas** (pizarrón, escuela, plataforma petrolera): PRIMERO las fotos de la **biblioteca de escenas aprobadas a mano por el dueño** (11/12, no gastan cupo); si el tema no está, imagen IA hiperrealista de Cloudflare con el contexto; si no sale o no hay crédito, toma de video o foto real **verificada**, como última opción. | `fx/visual.py` → `Elector.escena` / `_biblioteca`; lista de temas en `fx/escenas.py`; estilo en `vl/dibujos.py` |
 | **El pedido a la IA de imágenes va solo en positivo**: el modelo no entiende "no"/"never" y dibuja lo que se nombra (el "never the US Capitol" dibujó el Capitolio). | `vl/dibujos.py` → `ESTILO`; `fx/visual.py` → `PAIS` |
 | **Ambientado en Argentina**. Bandera argentina = celeste, blanca y celeste, **con el sol dorado en el centro de la franja blanca**. Sin sol, con azul oscuro, o con símbolos de EE. UU. → se descarta. Cada imagen IA se verifica (no solo la primera). | `fx/visual.py` → `PAIS`, `VERIFICAR`, `_dibujos` |
 | Si la frase nombra un lugar concreto (Malvinas, Patagonia, el Obelisco), la imagen muestra ESE lugar. | `vl/dibujos.py` → `escena_en_ingles` |
