@@ -1,0 +1,68 @@
+{
+"id": "radio10-20261211-111110",
+"fecha": "2026-12-11T11:11:10-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 11:10",
+"resumen": "El conductor Pablo Dugan y su equipo en Radio 10 critican duramente al gobierno de Javier Milei, enfocándose en la caída de la web de la CNRT para pasajes de discapacidad, las protestas en Mar del Plata con incidentes y la denuncia de corrupción en el PAMI de Santa Cruz tras la muerte de un funcionario.",
+"hablantes": [
+"el conductor Pablo Dugan",
+"una oyente",
+"un movilero Paula Larruz",
+"un movilero Samuel Zamorano"
+],
+"argumentos": [
+{
+"tesis": "El gobierno maltrata a los discapacitados y complicó los trámites de pasajes por maldad y desidia.",
+"quien": "el conductor Pablo Dugan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la página web de la Comisión Nacional de Regulación del Transporte lleva más de 10 días fuera de servicio",
+"hay más de 100 personas haciendo fila en Retiro"
+]
+},
+{
+"tesis": "La Libertad Avanza montó un esquema de corrupción en el PAMI a través del nombramiento de militantes para financiar la política.",
+"quien": "el conductor Pablo Dugan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"hay cinco personas desplazadas del cargo en PAMI Santa Cruz"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:08",
+"fin": "19:58",
+"quien": "el conductor",
+"cita": "La corrupción de este gobierno tiene su primer muerto. La corrupción de la libertad avanza tiene su primer muerto. El primer esquema de corrupción que arma la libertad avanza es a través del PAMI",
+"tipo": "exageracion",
+"tema": "Acusación de corrupción y muerte",
+"por_que_explota": "Atribuye una muerte directamente a un esquema de corrupción del gobierno, lo cual es una acusación gravísima y altamente manipuladora para los clips.",
+"respuesta_posible": "Exigir prudencia judicial, repudiar el uso político de una tragedia y recordar que la justicia está investigando sin que haya condenas ni nexos probados.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 1148.0,
+"fin_s": 1198.0,
+"clip": "clip-radio10-20261211-1111-0"
+},
+{
+"inicio": "08:43",
+"fin": "09:08",
+"quien": "el conductor",
+"cita": "la verdad me dejás sin palabras esto es una enormidad es una maldad, es una hijaputa de lo que están haciendo... maltrato a los discapacitados es lo que ha hecho este gobierno del día uno que asumió",
+"tipo": "indignacion",
+"tema": "Caída web CNRT y pasajes",
+"por_que_explota": "Genera alta polarización e indignación por el tono extremadamente agresivo y descalificador del conductor hacia el gobierno usando un caso sensible.",
+"respuesta_posible": "Desmentir el relato victimizante, señalar que se están digitalizando y ordenando cajas que antes eran de la política y transparentando los sistemas.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 523.0,
+"fin_s": 548.0,
+"clip": "clip-radio10-20261211-1111-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
