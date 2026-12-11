@@ -71,14 +71,32 @@ def fuente_vigente(v, nombres=None):
     return norm(v.get("canal", "")) in nombres
 
 
-def ranking(horas=None):
-    """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor."""
-    horas = horas or float((cfg().get("clips") or {}).get("vigencia_horas", 48))
+def esperando_video(k, v, c=None):
+    """11/12 (dueño): una radio que transmite CON CÁMARA (Pan y circo en Rivadavia, etc.) va con el video real del
+    conductor hablando, no con una foto fija. Mientras el ayudante todavía busca ese video, el fragmento no se ofrece
+    a los reels; si el video no aparece nunca, ese fragmento no se usa. La foto fija queda para la TV (solo audio por
+    ahora) y para las radios sin cámara."""
+    if v.get("video"):
+        return False
+    try:
+        from . import radio_video
+        if not radio_video._rid_de_id(k):
+            return False
+        return bool(radio_video.canal_youtube(dict(v, _id=k), c or cfg()))
+    except Exception:
+        return False
+
+
+def ranking(horas=None, reel=True):
+    """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor.
+    reel=True (lo que se ofrece a los reels): sin los de radio con cámara que todavía esperan su video."""
+    c = cfg()
+    horas = horas or float((c.get("clips") or {}).get("vigencia_horas", 48))
     ref = ahora()
-    nombres = {norm(f.get("nombre", "")) for f in ((cfg().get("clips") or {}).get("fuentes") or [])}
+    nombres = {norm(f.get("nombre", "")) for f in ((c.get("clips") or {}).get("fuentes") or [])}
     out = [(k, v, puntaje(v, ref)) for k, v in catalogo().items()
            if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))
-           and fuente_vigente(v, nombres)]
+           and fuente_vigente(v, nombres) and not (reel and esperando_video(k, v, c))]
     return sorted(out, key=lambda x: (-x[2], -float(x[1].get("nota") or 7), edad_horas(x[1], ref)))   # empate: el más nuevo
 
 

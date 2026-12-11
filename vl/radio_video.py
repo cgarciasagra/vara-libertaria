@@ -453,7 +453,7 @@ def pendientes(c=None):
     c = c or cfg()
     horas = float((c.get("clips") or {}).get("vigencia_horas", 48))
     out = []
-    for k, v, p in clips.ranking(horas):
+    for k, v, p in clips.ranking(horas, reel=False):
         if v.get("video") or v.get("url") or v.get("video_estado") in ("listo", "sin_video"):
             continue
         if not (v.get("falta_video") or _rid_de_id(k)):
