@@ -30,6 +30,8 @@ R_MIN = 0.55           # coincidencia mínima (correlación) para aceptar que es
 VENTANA_S = 600        # ±10 minutos alrededor de la hora estimada cuando no hay subtítulos
 INTENTOS_MAX = 4
 HORAS_SIN_VOD = 20     # si pasadas estas horas sigue sin haber video del programa, se da por perdido
+DVR_HORAS = 11         # 11/12 (dueño): en un directo que sigue al aire YouTube deja volver atrás hasta ~12 h: se corta
+                       # de ahí, sin esperar a que la radio suba el programa (Rivadavia transmite 24 h y nunca lo sube)
 
 
 # ---------------------------------------------------------------------------
@@ -256,13 +258,17 @@ def _borrar(base):
             pass
 
 
-def _bajar(url, a, b, base, solo_audio=False, timeout=300):
+def _bajar(url, a, b, base, solo_audio=False, timeout=300, en_vivo=False):
+    """Baja el tramo a-b (segundos desde el inicio de la transmisión). En un directo que sigue al aire usa
+    --live-from-start: así yt-dlp toma el tramo de horas atrás de la misma transmisión (necesita yt-dlp al día)."""
     _borrar(base)
     fmt = "worstaudio[acodec!=none]/ba" if solo_audio else \
         "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b"
     args = ["-f", fmt, "--download-sections", "*%.1f-%.1f" % (max(0.0, a), b), "-o", base + ".%(ext)s", url]
     if not solo_audio:
         args[4:4] = ["--merge-output-format", "mp4"]
+    if en_vivo:
+        args = ["--live-from-start"] + args
     try:
         clips._ytdlp(args, timeout)
     except subprocess.TimeoutExpired:
@@ -316,7 +322,9 @@ def buscar_video(cid, cl, c):
             continue
         if fin is None:
             if ini <= desde:
-                en_vivo = True                     # todavía al aire: YouTube lo deja completo cuando termina
+                en_vivo = True
+                if time.time() - desde < DVR_HORAS * 3600:
+                    cands.append((vid, ini, None, m))      # sigue al aire: se vuelve atrás en la misma transmisión
             continue
         if fin + 180 < desde:
             continue
@@ -326,7 +334,8 @@ def buscar_video(cid, cl, c):
     if not cands:
         horas = (time.time() - desde) / 3600
         if en_vivo:
-            return "buscando", "el directo de la radio sigue al aire; se prueba en la próxima pasada", {}
+            return "buscando", ("el directo sigue al aire pero ese momento ya salió de las %d h que YouTube deja volver "
+                                "atrás; se espera el video grabado" % DVR_HORAS), {}
         if horas > HORAS_SIN_VOD:
             return "sin_video", "la radio no subió video de ese horario", {}
         return "buscando", "todavía no aparece el video de ese horario (%.0f h)" % horas, {}
@@ -337,6 +346,8 @@ def buscar_video(cid, cl, c):
     t_inicio = time.time()
     for vid, ini, fin, m in cands:
         url = "https://www.youtube.com/watch?v=" + vid
+        vivo = fin is None
+        largo = (time.time() - ini - 30) if vivo else float(m.get("duration") or 0)
         # dónde debería estar, en segundos del video (la radio y YouTube tienen unos segundos de diferencia)
         e0, e1 = desde - ini, hasta - ini
         ventanas = []
@@ -365,11 +376,11 @@ def buscar_video(cid, cl, c):
             if time.time() - t_inicio > 600:
                 return "buscando", "se acabó el tiempo para este clip; sigo en la próxima pasada", {"_intento": True}
             a = max(0.0, a)
-            b = min(float(m.get("duration") or b), b)
+            b = min(largo or b, b)
             if b - a < dur + 2:
                 continue
             try:
-                aud = _bajar(url, a, b, tmp + "_a", solo_audio=True)
+                aud = _bajar(url, a, b, tmp + "_a", solo_audio=True, en_vivo=vivo)
                 t, r, ok = ubicar(mp3, aud, a)
             except clips.Bloqueado:
                 raise
@@ -382,10 +393,10 @@ def buscar_video(cid, cl, c):
                 if como == "subtítulos":
                     log("  %s: los subtítulos marcaban el segundo %.0f de %s pero la voz no coincide (%.2f)" % (cid, t or 0, vid, r))
                 continue
-            log("  %s: encontrado por %s en %s → segundo %.1f del video, coincidencia %.2f" % (cid, como, vid, t, r))
+            log("  %s: encontrado por %s en %s%s → segundo %.1f, coincidencia %.2f" % (cid, como, vid, " (directo, volviendo atrás)" if vivo else "", t, r))
             # el video: un margen de 4 s y se vuelve a medir sobre su propio audio (el corte de YouTube no es exacto)
             try:
-                crudo = _bajar(url, t - 4, t + dur + 4, tmp + "_v")
+                crudo = _bajar(url, t - 4, t + dur + 4, tmp + "_v", en_vivo=vivo)
                 t2, r2, ok2 = ubicar(mp3, crudo, 0.0)
                 if not ok2:
                     log("  %s: el tramo de video bajado no coincide (%.2f): no se usa" % (cid, r2))
