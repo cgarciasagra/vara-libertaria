@@ -1,0 +1,94 @@
+{
+"id": "radio10-20261211-103128",
+"fecha": "2026-12-11T10:31:28-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 10:31",
+"resumen": "El conductor y su equipo analizan la presunta derrota política del gobierno frente a la UCA por el tema de la pobreza, ironizan sobre la falta de respuestas de Milei y cubren la movilización en Mar del Plata. Además, critican con acidez el pase de la periodista Mariana Brey a La Libertad Avanza.",
+"hablantes": [
+"Pablo (conductor)",
+"Rosario Allardy (columnista)",
+"Samuel Zamorano (corresponsal)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno hizo una operación política contra Agustín Salvia y la UCA, pero retrocedió por miedo a la Iglesia.",
+"quien": "Pablo",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"44% de pobres"
+]
+},
+{
+"tesis": "La visita de Milei a Mar del Plata genera un rechazo popular masivo y sorpresivo por la crisis económica.",
+"quien": "Rosario Allardy",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "04:35",
+"fin": "04:54",
+"quien": "el conductor",
+"cita": "Era todo mentira. Perdieron. La UCA tenía razón. Hay 44% de pobres. y el gobierno lo que hizo fue una operación política berreta, trucha y encima después se comieron los mocos si hoy no habla contra la UCA, mi ley se comió los mocos, Javier, mi ley",
+"tipo": "indignacion",
+"tema": "Desafío del conductor al gobierno por la UCA",
+"por_que_explota": "Insulta directamente la gestión del gobierno y desafía al presidente con un tono sumamente agresivo, lo que moviliza a la audiencia opositora y enfurece a los libertarios.",
+"respuesta_posible": "El gobierno no negocia con operadores que fabrican números para la gilada. La UCA opera políticamente y a ustedes les duele ver que la economía se recupera.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 275.0,
+"fin_s": 294.0,
+"clip": "clip-radio10-20261211-1031-0"
+},
+{
+"inicio": "07:25",
+"fin": "07:31",
+"quien": "un columnista",
+"cita": "si le pones un límite al presidente se caga",
+"tipo": "chicana",
+"tema": "Chicana sobre el supuesto miedo del presidente",
+"por_que_explota": "Utiliza un término vulgar y descalificador hacia el primer mandatario, buscando instalar la idea de debilidad institucional.",
+"respuesta_posible": "Cagan fuego los que vivían de la pauta y ahora tienen que laburar. Milei no se achica ante ningún curro.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 445.0,
+"fin_s": 451.0,
+"clip": "clip-radio10-20261211-1031-1"
+},
+{
+"inicio": "13:38",
+"fin": "13:45",
+"quien": "el conductor",
+"cita": "Pero no ves que sos una cararrota, tenés la cara de mar, Monchato. Sandra Petovelo, chanta, mentirosa.",
+"tipo": "pelea",
+"tema": "Insultos a Sandra Petovelo por índices",
+"por_que_explota": "Ataca en el plano personal a una ministra clave del gabinete con insultos muy fuertes, lo que genera rechazo visceral de los seguidores del oficialismo.",
+"respuesta_posible": "Los insultos de la casta mediática demuestran la desesperación porque les cortaron el chorro de los ministerios truchos.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 818.0,
+"fin_s": 825.0,
+"clip": "clip-radio10-20261211-1031-2"
+},
+{
+"inicio": "18:44",
+"fin": "18:50",
+"quien": "el conductor",
+"cita": "La verdad tiene más mérito todavía, por sumarse a la Libertad Avanza. Lo digo en serio. Hoy todos están yendo, no sumando, sinceramente.",
+"tipo": "ironia",
+"tema": "Ironía sobre la llegada de Mariana Brey a la política",
+"por_que_explota": "Usa una falsa felicitación cargada de desprecio para burlarse de las incorporaciones políticas del espacio liberal, calificándolas de subirse a un barco hundido.",
+"respuesta_posible": "Les molesta que cada vez más gente de bien se sume a cambiar el país para siempre.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1124.0,
+"fin_s": 1130.0,
+"clip": "clip-radio10-20261211-1031-3"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
