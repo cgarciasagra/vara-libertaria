@@ -95,6 +95,20 @@ def canales(c):
     for k, v in leer_json(os.path.join(DATOS, "estudio_canales.json"), {}).items():
         if isinstance(v, str) and v.startswith("UC") and v not in ya:
             out.append({"nombre": k.lstrip("@"), "id": v, "bando": ""})
+            ya.add(v)
+    # 11/12: también las radios, la TV y los streams de los que salen las citas (clips.fuentes). De las radios se estudian
+    # solo sus cortos (los vivos de 3 horas ya se escuchan para el mapa y gastarían todo el cupo en pocos programas).
+    for f in (c.get("clips") or {}).get("fuentes") or []:
+        if f.get("tipo") == "oficial":
+            continue
+        m = re.search(r"youtube\.com/(@[\w.\-]+|channel/(UC[\w\-]+))", f.get("url", ""))
+        if not m:
+            continue
+        uc = _id_de(m.group(2) or m.group(1))
+        if uc and uc not in ya:
+            out.append({"nombre": f["nombre"], "id": uc, "bando": f.get("bando", ""), "tipo": f.get("tipo", ""),
+                        "solo_cortos": f.get("tipo") == "radio"})
+            ya.add(uc)
     return out
 
 
@@ -167,7 +181,7 @@ def catalogar(c=None):
     por_canal = []
     for ca in canales(c):
         try:
-            vs = videos_de(ca["id"], b["meses"])
+            vs = videos_de(ca["id"], b["meses"], tope=150 if ca.get("solo_cortos") else 400)
         except Exception as e:
             log("Biblioteca: %s no disponible (%s)" % (ca["nombre"], str(e)[:120]))
             if "cupo" in str(e) or "falta" in str(e):
@@ -175,8 +189,9 @@ def catalogar(c=None):
             continue
         ex = exitos(vs, b["minimo_x"])
         elegidos = [v for v in ex if v["formato"] == "corto"][:b["por_canal_cortos"]] + \
-                   [v for v in ex if v["formato"] == "largo"][:b["por_canal_largos"]]
-        elegidos = [dict(v, canal=ca["nombre"], canal_id=ca["id"], bando=ca["bando"]) for v in elegidos if v["id"] not in hechas]
+                   ([] if ca.get("solo_cortos") else [v for v in ex if v["formato"] == "largo"][:b["por_canal_largos"]])
+        elegidos = [dict(v, canal=ca["nombre"], canal_id=ca["id"], bando=ca["bando"], tipo_medio=ca.get("tipo", ""))
+                    for v in elegidos if v["id"] not in hechas]
         log("Biblioteca: %s · %d videos en %d meses · %d éxitos nuevos para desarmar" % (ca["nombre"], len(vs), b["meses"], len(elegidos)))
         por_canal.append(elegidos)
     # se intercalan los canales (el mejor de cada uno primero), así la biblioteca es variada desde el día 1
@@ -192,7 +207,7 @@ def catalogar(c=None):
     for vid, v in cola_vieja.items():
         if vid not in hechas and vid not in {x["id"] for x in cola}:
             cola.append(v)
-    guardar_json(COLA, {"actualizado": iso(), "videos": cola})
+    guardar_json(COLA, {"actualizado": iso(), "videos": cola, "canales": [ca["id"] for ca in canales(c)]})
     log("Biblioteca: %d videos en la cola" % len(cola))
     return len(cola)
 
@@ -378,6 +393,42 @@ def _miniatura(vid):
     return None
 
 
+def comentarios_top(vid, n=40):
+    """Los comentarios más votados de un video, SIN nombres: [(texto, me_gusta, respuestas)], del más votado al menos.
+    Cuesta 1 unidad de la YouTube Data API (hay 10.000 por día). Comentarios cerrados o error → []."""
+    try:
+        j = _yt("commentThreads", part="snippet", videoId=vid, order="relevance", maxResults=min(100, max(n, 20)), textFormat="plainText")
+    except Exception:
+        return []
+    out = []
+    for t in j.get("items", []):
+        sn = (t.get("snippet") or {})
+        top = ((sn.get("topLevelComment") or {}).get("snippet") or {})
+        txt = re.sub(r"\s+", " ", top.get("textDisplay") or "").strip()
+        if txt:
+            out.append((txt[:300], int(top.get("likeCount") or 0), int(sn.get("totalReplyCount") or 0)))
+    out.sort(key=lambda x: -(x[1] + 2 * x[2]))
+    return out[:n]
+
+
+PUBLICO = {
+    "es": ('\n\nCOMENTARIOS REALES MÁS VOTADOS del video (me gusta · respuestas · texto):\n%s\n\nCon esos comentarios agregá al JSON '
+           '"publico": {"que_dispara": "<qué parte del video hace comentar>", "indignacion": [{"quien_se_enoja": "<qué bando o qué gente>", '
+           '"que_los_enoja": "...", "nivel": <1-10>}], "que_contestan_los_rivales": "<cómo responden los del bando contrario>", '
+           '"pelea": "<sobre qué discuten entre ellos>", "palabras_del_publico": ["<palabras y frases que usa la gente, textuales>"], '
+           '"que_se_comparte": "<qué parte se comparte o se cita>", "humor": "<chistes o ironías que se repiten>"}. '
+           'Solo lo que está en los comentarios; no copies nombres de usuarios.'),
+    "en": ('\n\nTOP REAL COMMENTS of the video (likes · replies · text):\n%s\n\nWith them, add to the JSON "publico": {"que_dispara": "...", '
+           '"indignacion": [{"quien_se_enoja": "...", "que_los_enoja": "...", "nivel": <1-10>}], "que_contestan_los_rivales": "...", '
+           '"pelea": "...", "palabras_del_publico": ["<verbatim words and phrases people use>"], "que_se_comparte": "...", "humor": "..."}. '
+           'Only what is in the comments; never copy usernames.'),
+}
+
+
+def _bloque_comentarios(cs):
+    return "\n".join("%d · %d · %s" % (l, r, t) for t, l, r in cs)
+
+
 def desarmar(v, c):
     p = canal.persona(c)
     b = conf(c)
@@ -386,12 +437,14 @@ def desarmar(v, c):
         "canal": v["canal"], "bando": {"afin": "afín a nuestra página" if p["idioma"] == "es" else "on our side",
                                        "opositor": "del bando contrario" if p["idioma"] == "es" else "the other side"}.get(v.get("bando"), "referente"),
         "x": v.get("x"), "vistas": v.get("vistas"), "com": v.get("comentarios")}
-    # transcripción completa: siempre en los Shorts (son cortos y baratos) y en todo lo de la oposición (sus argumentos
-    # y datos, frase por frase, son el material para contestarles)
-    if v.get("formato") == "corto" or v.get("bando") == "opositor":
-        pedido += EXTRA[idi]["transcribir"]
+    # transcripción completa SIEMPRE (11/12): sin el texto no se aprenden los argumentos ni se arma la hemeroteca
+    pedido += EXTRA[idi]["transcribir"]
     if v.get("bando") == "opositor":
         pedido += EXTRA[idi]["oposicion"]
+    # 11/12: los COMENTARIOS REALES (antes la IA adivinaba "qué comentan" mirando el video)
+    coms = comentarios_top(v["id"]) if int(v.get("comentarios") or 0) > 0 else []
+    if coms:
+        pedido += PUBLICO[idi] % _bloque_comentarios(coms)
     fin = None if v.get("formato") == "corto" else int(b["minutos_largos"]) * 60
     mini = _miniatura(v["id"])
     if mini:
@@ -407,7 +460,9 @@ def desarmar(v, c):
         f, modelo = ia.video_json(c, "https://www.youtube.com/watch?v=" + v["id"], pedido, hasta_seg=fin)
     if not isinstance(f, dict):
         raise RuntimeError("respuesta inesperada")
-    f.update({k: v.get(k) for k in ("id", "canal", "canal_id", "bando", "titulo", "fecha", "vistas", "likes", "comentarios", "dur", "formato", "x", "x_debate")})
+    f.update({k: v.get(k) for k in ("id", "canal", "canal_id", "bando", "titulo", "fecha", "vistas", "likes", "comentarios", "dur", "formato", "x",
+                                    "x_debate", "tipo_medio")})
+    f["comentarios_leidos"] = len(coms)
     f["url"] = "https://www.youtube.com/watch?v=" + v["id"]
     f["analizado"] = iso()
     f["modelo"] = modelo
@@ -435,6 +490,38 @@ def desarmar(v, c):
             guardar_chicana(dict(ch, fuente=v["canal"], url=f["url"], fecha=v.get("fecha", "")[:10], bando=v.get("bando", ""),
                                  fuerza=v.get("x"), origen="video"), "v-%s-%d" % (v["id"], i))
     return f
+
+
+def completar_publico(c=None, n=6):
+    """Fichas viejas sin análisis del público: se leen sus comentarios reales y se analizan SOLO como texto (con la
+    transcripción y el tema que ya tiene la ficha; no se vuelve a mirar el video: es barato)."""
+    c = c or cfg()
+    idi = "en" if canal.persona(c)["idioma"] == "en" else "es"
+    hechas = 0
+    for f in sorted(fichas(), key=lambda f: -float(f.get("x") or 0)):
+        if hechas >= n or cupo_restante(c) <= 0:
+            break
+        if f.get("publico") or f.get("comentarios_leidos") == 0 or not f.get("id") or not int(f.get("comentarios") or 0):
+            continue
+        coms = comentarios_top(f["id"])
+        f["comentarios_leidos"] = len(coms)
+        if coms:
+            pr = ("Video de %s (%s): %s\nTema: %s\nTranscripción (parcial): %s" % (
+                f.get("canal", ""), f.get("bando", ""), f.get("titulo", ""), f.get("tema", ""), str(f.get("transcripcion") or "")[:3000]))
+            pr += PUBLICO[idi] % _bloque_comentarios(coms) + '\nDevolvé SOLO {"publico": {...}}.'
+            try:
+                _gastar()
+                r, _ = ia.llamar(c, [{"text": pr}], tipo="estudio", temperatura=0.3, solo=ia.claves_estudio() or None)
+                if isinstance(r, dict) and isinstance(r.get("publico"), dict):
+                    f["publico"] = r["publico"]
+                    hechas += 1
+            except Exception as e:
+                log("Biblioteca: público de %s no analizado (%s)" % (f["id"], str(e)[:100]))
+                break
+        guardar_json(os.path.join(FICHAS, f["id"] + ".json"), f)
+    if hechas:
+        log("Biblioteca: %d fichas viejas completadas con lo que dice el público" % hechas)
+    return hechas
 
 
 CUPO = os.path.join(BASE, "cupo.json")
@@ -549,7 +636,10 @@ def sintetizar(c=None, forzar=False):
     b = conf(c)
     fs = fichas()
     man = leer_json(MANUAL, {})
-    if not fs or (not forzar and len(fs) - int(man.get("fichas", 0)) < int(b["manual_cada"])):
+    con_publico = sum(1 for f in fs if f.get("publico"))
+    nuevas = len(fs) - int(man.get("fichas", 0))
+    nuevas_publico = con_publico - int(man.get("con_publico", 0))
+    if not fs or (not forzar and nuevas < int(b["manual_cada"]) and nuevas_publico < int(b["manual_cada"])):
         return False
     p = canal.persona(c)
     compacto = []
@@ -560,7 +650,7 @@ def sintetizar(c=None, forzar=False):
                          "x_debate": f.get("x_debate"), "dur": f.get("dur"), "gancho": f.get("gancho"), "formula": f.get("formula"),
                          "estructura": [e.get("funcion") for e in (f.get("estructura") or []) if isinstance(e, dict)][:12],
                          "recursos": (f.get("recursos") or [])[:6], "por_que": f.get("por_que_funciono"), "comentan": f.get("que_comentan"),
-                         "miniatura": f.get("miniatura")})
+                         "miniatura": f.get("miniatura"), "medio": f.get("tipo_medio", ""), "publico": f.get("publico")})
     pr = ("Sos el director creativo de %s (%s). Estas son %d fichas de videos de referentes que superaron con creces el promedio "
           "de su propio canal ('x' = cuántas veces). Sintetizá un MANUAL DE ESTRUCTURAS COMPROBADAS para reels de 25 a 60 segundos.\n"
           "Agrupá las fórmulas que se repiten entre canales distintos (una técnica que funciona en varios canales vale más que un "
@@ -573,13 +663,17 @@ def sintetizar(c=None, forzar=False):
           ' "reglas_de_oro": ["<10 a 15 reglas concretas que se cumplen en casi todos los éxitos>"],\n'
           ' "ganchos": [{"patron": "...", "fuerza": <x promedio>}],\n'
           ' "errores": ["<lo que NO aparece nunca en los éxitos>"],\n'
-          ' "reglas_miniatura": ["<6 a 10 reglas de portada sacadas de las miniaturas de los éxitos: cuántas palabras, qué gesto, qué encuadre, qué colores, qué recursos>"]}\n'
+          ' "reglas_miniatura": ["<6 a 10 reglas de portada sacadas de las miniaturas de los éxitos: cuántas palabras, qué gesto, qué encuadre, qué colores, qué recursos>"],\n'
+          ' "disparadores": ["<qué hace COMENTAR, sacado de los comentarios reales (campo publico)>"],\n'
+          ' "indignacion": [{"bando": "<afines|opositores>", "que_los_enoja": "...", "como_usarlo": "<cómo usarlo en un reel con hechos, sin insultos>"}],\n'
+          ' "respuestas_del_rival": ["<lo que suele contestar el bando contrario en los comentarios>"],\n'
+          ' "palabras_del_publico": ["<palabras y frases que usa la gente, textuales>"]}\n'
           "Entre 12 y 20 estructuras, de la más fuerte a la más débil. Escribí en castellano rioplatense.\n\nFICHAS:\n%s") % (
         p["nombre"], p["publico"], len(compacto), json.dumps(compacto, ensure_ascii=False))
     r, modelo = ia.llamar(c, [{"text": pr}], temperatura=0.4, solo=ia.claves_estudio() or None)
     if not isinstance(r, dict) or not r.get("estructuras"):
         raise RuntimeError("el manual salió vacío")
-    r.update({"fecha": iso(), "fichas": len(fs), "modelo": modelo})
+    r.update({"fecha": iso(), "fichas": len(fs), "con_publico": con_publico, "modelo": modelo})
     guardar_json(MANUAL, r)
     log("📘 Manual actualizado: %d estructuras comprobadas a partir de %d videos" % (len(r["estructuras"]), len(fs)))
     return True
@@ -630,7 +724,17 @@ def para_el_guion(idioma="es", tema=""):
     if man.get("reglas_miniatura"):
         L.append(("THUMBNAIL RULES (learned from the hits' thumbnails; apply them to \"portada\"): " if en else
                   "REGLAS DE MINIATURA (aprendidas de las miniaturas de los éxitos; aplicalas en \"portada\"): ") + " | ".join(man["reglas_miniatura"][:10]))
-    ds = dichos()
+    if not en:
+        for k, titulo in (("disparadores", "LO QUE HACE COMENTAR (de comentarios reales)"),
+                          ("respuestas_del_rival", "LO QUE SUELE CONTESTAR EL RIVAL"),
+                          ("palabras_del_publico", "CÓMO HABLA EL PÚBLICO (usá su idioma, no el de un diario)")):
+            if man.get(k):
+                L.append(titulo + ": " + " | ".join(str(x)[:140] for x in man[k][:8]))
+        if man.get("indignacion"):
+            L.append("LO QUE INDIGNA A CADA BANDO: " + " | ".join(
+                "%s: %s → %s" % (x.get("bando", ""), x.get("que_los_enoja", ""), x.get("como_usarlo", ""))
+                for x in man["indignacion"][:6] if isinstance(x, dict)))
+    ds = dichos() if en else []      # en castellano los dichos llegan por la hemeroteca (con fecha y programa)
     if ds:
         tt = set(re.findall(r"[a-z]{5,}", norm(tema)))
         rel = sorted(ds, key=lambda x: (-(len(tt & set(re.findall(r"[a-z]{5,}", norm(x.get("texto", "") + " " + x.get("dato", "")))))),
@@ -658,7 +762,10 @@ def estado():
     m = manual()
     return {"fichas": len(fichas()), "en_cola": len(leer_json(COLA, {"videos": []}).get("videos", [])),
             "chicanas": len(glob.glob(os.path.join(CHICANAS, "*.json"))), "dichos_oposicion": len(glob.glob(os.path.join(DICHOS, "*.json"))),
-            "estructuras": len(m.get("estructuras", [])), "manual": m.get("fecha", ""), "cupo_estudio_hoy": cupo_restante(cfg())}
+            "estructuras": len(m.get("estructuras", [])), "manual": m.get("fecha", ""), "cupo_estudio_hoy": cupo_restante(cfg()),
+            "con_comentarios_analizados": sum(1 for f in fichas() if f.get("publico")),
+            "con_texto_completo": sum(1 for f in fichas() if f.get("transcripcion")),
+            "referentes": len(leer_json(COLA, {}).get("canales") or [])}
 
 
 def main():
@@ -671,12 +778,22 @@ def main():
     if a == "manual":
         sintetizar(c, forzar=True); return
     cola = leer_json(COLA, {})
-    if not cola.get("actualizado") or (ahora() - desde_iso(cola["actualizado"])).total_seconds() > 6 * 86400 or not cola.get("videos"):
+    try:
+        nuevos = {ca["id"] for ca in canales(c)} - set(cola.get("canales") or [])
+    except Exception:
+        nuevos = set()
+    if nuevos or not cola.get("actualizado") or (ahora() - desde_iso(cola["actualizado"])).total_seconds() > 6 * 86400 or not cola.get("videos"):
+        if nuevos:
+            log("Biblioteca: %d referentes nuevos: vuelvo a catalogar" % len(nuevos))
         try:
             catalogar(c)
         except Exception as e:
             log("Biblioteca: catálogo no disponible (%s)" % str(e)[:150])
     desarmar_tanda(c)
+    try:
+        completar_publico(c, int(conf(c).get("completar_por_corrida", 6)))
+    except Exception as e:
+        log("Biblioteca: público no completado (%s)" % str(e)[:150])
     try:
         chicanas_del_mapa()
         dichos_del_mapa()
