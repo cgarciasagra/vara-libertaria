@@ -306,6 +306,39 @@ class Elector:
             out += self._fotos_escena(desc, n - len(out))
         return out[:n]
 
+    def completar(self, media, n, texto, escena=""):
+        """Un bloque nunca se queda con menos imágenes que las que pide su duración (10/12: en la muestra #74 el recinto
+        quedó 19 segundos quieto: el bloque tenía una sola foto del lugar y el siguiente la heredaba). Completa con otra
+        foto del lugar que se nombra y, si falta, con la escena de lo que se dice (pedida o descripta por la IA)."""
+        media = list(media or [])
+        while len(media) < n:
+            lg = self.lugar(texto)
+            if not lg:
+                break
+            media.append(lg)
+        if len(media) < n:
+            desc = escena or self.describir(texto)
+            if desc:
+                media += self.escena(desc, n=n - len(media))
+        return media
+
+    def describir(self, texto):
+        """La escena (en inglés, para el dibujo o la búsqueda) que ilustra una frase del guion. Una vez por frase."""
+        if not hasattr(self, "_descr"):
+            self._descr = {}
+        if texto not in self._descr:
+            try:
+                from vl import dibujos
+                self._descr[texto] = dibujos.escena_en_ingles(texto) if len((texto or "").split()) >= 4 else None
+            except Exception:
+                self._descr[texto] = None
+        return self._descr[texto]
+
+    # dónde transcurre la escena: sin esto, "privilegios de la casta" salió con el Capitolio de EE. UU. (muestra #74)
+    PAIS = {"es": "set in Argentina (Buenos Aires); any flag is the Argentine flag; Argentine institutions and streets, "
+                  "never the United States Capitol or US flags",
+            "en": "set in the United States; any flag is the US flag"}
+
     def _dibujos(self, desc, n):
         if getattr(self, "_sin_dibujos", False):
             return []
@@ -319,7 +352,8 @@ class Elector:
             return []
         out = []
         for j in range(n):
-            k = dibujos.dibujar(", ".join(x for x in (desc, self.ENCUADRES[j % len(self.ENCUADRES)]) if x))
+            k = dibujos.dibujar(", ".join(x for x in (desc, self.ENCUADRES[j % len(self.ENCUADRES)],
+                                                     self.PAIS.get(self.idioma, "")) if x))
             if not k:
                 self._sin_dibujos = True       # sin cupo o sin servicio: el resto del reel va con fotos, sin insistir
                 log("🎨 Sin dibujos por hoy (cupo o servicio): sigo con fotos libres")
@@ -488,11 +522,14 @@ def _portada(g, beats, el=None, c=None, noticia=None):
     if not imagen:
         imagen = (con_persona or todos or [None])[0]
     quien = (imagen or {}).get("_persona") or ""
+    src0 = (imagen or {}).get("src")
+    con_persona = [m for m in con_persona if m.get("src") != src0]
+    todos = [m for m in todos if m.get("src") != src0]        # nunca la misma foto arriba y abajo (muestra #74)
     segunda = next((m for m in con_persona if m.get("_persona") and m["_persona"] != quien), None)
     if not segunda and el is not None and c is not None:
         segunda = _cara_rival(el, g, noticia, c, quien)
     if not segunda:
-        segunda = next((m for m in todos if not m.get("_persona") and m is not imagen and m.get("tipo") != "video"), None)
+        segunda = next((m for m in todos if not m.get("_persona") and m.get("tipo") != "video"), None)
     out = {"texto": texto[:60], "acento": (pt.get("acento") or "").strip(), "imagen": dict(imagen) if imagen else None,
            "etiqueta": etiqueta.strip(" ·")}
     if segunda and imagen:
@@ -564,11 +601,7 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
                         im["persona"] = nombrados[0]
                 except Exception:
                     pass
-            x["media"] = el.para(im, x["tipo"], n=n)
-            if not x["media"]:
-                lg = el.lugar(texto)
-                if lg:
-                    x["media"] = [lg]
+            x["media"] = el.completar(el.para(im, x["tipo"], n=n), n, texto, im.get("escena") or "")
             for m in x["media"]:
                 m["_persona"] = im.get("persona") or ""
         if not x["media"] and beats and x["tipo"] != "clip":   # sin imagen propia: sigue la anterior (NUNCA en un clip: parecería que lo dijo otro)
