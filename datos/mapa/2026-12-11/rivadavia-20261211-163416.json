@@ -1,0 +1,57 @@
+{
+"id": "rivadavia-20261211-163416",
+"fecha": "2026-12-11T16:34:16-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 11/12 a las 16:34",
+"resumen": "Entrevista a Emanuel Paglayan (dueño de Ninina) sobre su cafetería, el café de especialidad y la situación económica actual, comparando el modelo económico anterior de inflación con el ajuste actual.",
+"hablantes": [
+"Jonatan Viale (conductor)",
+"Emanuel Paglayan (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "El modelo económico anterior se basaba en una bicicleta de inflación y devaluación constante que actuaba como un colchón ficticio.",
+"quien": "Emanuel Paglayan",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"inflación devaluación, inflación devaluación"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:10",
+"fin": "10:55",
+"quien": "el entrevistado",
+"cita": "Es un país que durante décadas funcionó. El combustible era inflación devaluación, inflación devaluación, inflación devaluación. Y eso en un montón de industrias te generaba un colchón ficticio, artificial o como lo quieras llamar, que de golpe te sacaron la droga de un día para el otro y el síndrome de abstinencia... Hay que pasar esa transición.",
+"tipo": "confesion",
+"tema": "Fin del modelo inflacionario y transición económica",
+"por_que_explota": "Explica con crudeza y una gran metáfora ('la droga' de la inflación) el impacto del fin del déficit y emisión descontrolada sobre las empresas.",
+"respuesta_posible": "Exacto: se terminó la fiesta artificial a costa de destruir la moneda; ahora hay bases sanas.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 610.0,
+"fin_s": 655.0,
+"clip": "clip-rivadavia-20261211-1634-0"
+},
+{
+"inicio": "12:00",
+"fin": "12:31",
+"quien": "el entrevistado",
+"cita": "Yo me acuerdo en las elecciones, antes del balotage, ese fin de semana, fui al supermercado y la gente compraba como si se fuera a acabar el mundo. Hoy ni siquiera tenés la urgencia porque sabés que mañana el café va a valer lo mismo que hoy.",
+"tipo": "dato",
+"tema": "Estabilidad de precios y fin de la cobertura",
+"por_que_explota": "Contrasta el comportamiento en la previa electoral con la estabilidad actual, mostrando el fin de la psicosis inflacionaria.",
+"respuesta_posible": "Se terminó el stockeo compulsivo porque la moneda finalmente dejó de destruirse.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 720.0,
+"fin_s": 751.0,
+"clip": "clip-rivadavia-20261211-1634-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
