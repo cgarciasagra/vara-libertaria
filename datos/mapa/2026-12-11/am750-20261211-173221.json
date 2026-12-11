@@ -1,0 +1,75 @@
+{
+"id": "am750-20261211-173221",
+"fecha": "2026-12-11T17:32:21-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 17:32",
+"resumen": "Editorial y debate en AM 750 criticando duramente al gobierno de Javier Milei, analizando su visita a Pilar, el ajuste económico, la situación de la clase media, la pobreza y las declaraciones de diplomáticos extranjeros.",
+"hablantes": [
+"Diego García Sáez (conductor)",
+"Flor Alcorta (columnista)",
+"Balmiro Mainetti (columnista)",
+"Chiqui de Mateo (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El modelo económico actual destruye a la clase media y empobrece a la sociedad",
+"quien": "Diego García Sáez",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"2.750.000 pesos para no ser pobre",
+"salario promedio de 750 mil pesos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:28",
+"fin": "17:48",
+"quien": "el conductor",
+"cita": "pero el presidente se jacta de esto porque lo que dijo ayer en Pilar terminó diciendo, yo nunca les mentí, yo les dije que los iba a ajustar y ustedes lo entendieron, si ahora no quieren más ajuste es porque no me quieren por eso me van a seguir votando",
+"tipo": "indignacion",
+"tema": "justificación del ajuste por parte de Milei",
+"por_que_explota": "Indigna a la audiencia opositora porque expone la crudeza del plan económico sin anestesia.",
+"respuesta_posible": "Es la verdad: se avisó en campaña y se está cumpliendo con el déficit cero.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 1048.0,
+"fin_s": 1068.0,
+"clip": "clip-am750-20261211-1732-0"
+},
+{
+"inicio": "13:37",
+"fin": "13:52",
+"quien": "el conductor",
+"cita": "La culpa es de Milay, Milay, Milay, Milay... Se dieron cuenta de eso que todo el tiempo, digamos, es más, una impresentable chocó, se llevó puesto a un pibe y la culpa de quién era, de mi ley.",
+"tipo": "chicana",
+"tema": "crítica al discurso presidencial repetitivo",
+"por_que_explota": "Muestra al conductor imitando y burlándose de los latiguillos del presidente con tono irónico.",
+"respuesta_posible": "El presidente marca cómo los medios le adjudican cada problema cotidiano de forma absurda.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 817.0,
+"fin_s": 832.0,
+"clip": "clip-am750-20261211-1732-1"
+},
+{
+"inicio": "18:53",
+"fin": "19:12",
+"quien": "el conductor",
+"cita": "El embajador de los Estados Unidos, Peter Lamela, qué apellido, ¿eh? Ayer dijo otra vez lo mismo. A mi ley solo lo vamos a ayudar cuando gane las elecciones. Y si gana otro, no lo vamos a ayudar.",
+"tipo": "dato",
+"tema": "presión geopolítica y relación con EE.UU.",
+"por_que_explota": "Genera rechazo al sugerir intromisión extranjera y condicionamientos políticos externos.",
+"respuesta_posible": "Apoyo internacional hay porque hay credibilidad fiscal y orden macroeconómico.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1133.0,
+"fin_s": 1152.0,
+"clip": "clip-am750-20261211-1732-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
