@@ -1,0 +1,57 @@
+{
+"id": "rivadavia-mediodia-20261211-135746",
+"fecha": "2026-12-11T13:57:46-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 11/12 a las 13:56",
+"resumen": "En este segmento de Cristina Sin Vueltas, Cristina Pérez y sus columnistas conversan sobre cómo llegar a fin de año, debaten sobre la frustración de no poder usar el DNI digital en aeropuertos y enumeran consejos para relajarse durante las fiestas.",
+"hablantes": [
+"Cristina Pérez (conductora)",
+"un columnista (invitado)"
+],
+"argumentos": [
+{
+"tesis": "La digitalización de documentos personales debería ser aceptada plenamente en controles policiales y aeropuertos.",
+"quien": "el columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"hace tres semanas que no llevo billetera"
+]
+}
+],
+"momentos": [
+{
+"inicio": "07:38",
+"fin": "08:10",
+"quien": "el columnista",
+"cita": "Hace tres semanas que no llevo billetera. ¿Está bien? Solo llevo un par de billetes en el bolsillo para dar propina cuando no hay forma de darla a través de las billeteras o a través de los post-net. Y ando solo con el teléfono. Yo no sé si un día me para la policía, me pide el registro, se lo muestro por el teléfono y el DNI se lo muestro por el teléfono y me lo van a bancar. Espero que sí porque esto es legal. Hoy irás preso. En mi Argentina. Por primera vez.",
+"tipo": "anuncio",
+"tema": "Uso exclusivo del teléfono y DNI digital",
+"por_que_explota": "Muestra la desconexión entre la burocracia estatal y la digitalización diaria que los ciudadanos intentan adoptar.",
+"respuesta_posible": "Es la burocracia de siempre que le teme a la modernización y prefiere complicarle la vida al ciudadano.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 458.0,
+"fin_s": 490.0,
+"clip": "clip-rivadavia-mediodia-20261211-1357-0"
+},
+{
+"inicio": "09:03",
+"fin": "09:20",
+"quien": "el columnista",
+"cita": "no, no te permiten para el viaje te piden el físico ¿Y por qué? Porque se puede fraguar. Tenés que tener el boarding pass. El boarding pass seguro. Y el DNI.",
+"tipo": "dato",
+"tema": "Exigencia de DNI físico para viajar",
+"por_que_explota": "Indigna a cualquiera que intente viajar liviano y se encuentre con trabas arcaicas en los controles.",
+"respuesta_posible": "Todo avanza hacia lo digital menos los controles estatales ineficientes.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 543.0,
+"fin_s": 560.0,
+"clip": "clip-rivadavia-mediodia-20261211-1357-1"
+}
+],
+"modelo": "gemini-flash-lite-latest"
+}
