@@ -1,0 +1,94 @@
+{
+ "tema": "Análisis satírico de un conflicto viral en una feria gastronómica que involucra a un movilero y un local llamado 'Crostita'",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Qué pasó con Robertito?",
+  "visual": "Primer plano de un panelista preguntando con expresión de intriga en un estudio de radio.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Abre directamente con un interrogante sobre una figura conocida y un conflicto reciente, generando curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se introduce la pregunta sobre un incidente con Robertito en una feria gastronómica."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Se relata cómo Robertito hace un móvil en un puesto llamado Crostita y recibe una respuesta evasiva."
+  },
+  {
+   "seg": 27,
+   "funcion": "escalada",
+   "que_pasa": "La oradora critica duramente la reacción y el tono clasista del movilero."
+  },
+  {
+   "seg": 60,
+   "funcion": "giro",
+   "que_pasa": "Se revela la repercusión del caso y cómo el local y los empleados respondieron al día siguiente."
+  },
+  {
+   "seg": 115,
+   "funcion": "remate",
+   "que_pasa": "Cierre irónico comparando el conflicto con una lucha sindical y el crecimiento masivo de seguidores del negocio."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 126,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, expresiva, cargada de ironía y sarcasmo, con cambios marcados de volumen."
+ },
+ "recursos": [
+  "Pantalla dividida con videos de archivo",
+  "Zoom en la cara",
+  "Subtítulos dinámicos palabra por palabra",
+  "Apodo e ironía constante"
+ ],
+ "tono": "Burlón, indignado de forma paródica, humorístico",
+ "remate": "Crostita levantó 175.000 seguidores.",
+ "que_comentan": "Genera risas, comentarios sobre la viralidad absurda de temas menores y burlas hacia la situación en el bando contrario.",
+ "formula": "Pregunta gancho sobre un incidente menor + relato sarcástico con tomas cruzadas + remate con datos de crecimiento digital exagerados",
+ "por_que_funciono": "Porque convierte una anécdota banal en una narrativa épica de lucha social con humor y ritmo acelerado, usando imágenes de archivo contrastantes.",
+ "chicanas": [
+  {
+   "texto": "Y él empieza como es un clasista inmundo, empieza a arengar para que los dueños de Crostita contraten otro tipo de gente.",
+   "autor": "Charo Lores",
+   "blanco": "Robertito Funes",
+   "minuto": "0:29",
+   "contexto": "Narrando la cobertura periodística en la feria",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa una descalificación rotunda y la lleva al terreno de la lucha de clases de forma humorística."
+  },
+  {
+   "texto": "Porque el chabón se hace el elegante, el fino, no sé qué, con sus mocasines de felpa, y no podés pedir por el trabajo de una persona.",
+   "autor": "Charo Lores",
+   "blanco": "Robertito Funes",
+   "minuto": "0:47",
+   "contexto": "Criticando la actitud del movilero hacia los trabajadores",
+   "tipo": "comparacion",
+   "por_que_funciona": "Contrasta la supuesta elegancia superficial con la falta de empatía laboral."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Qué pasó con Robertito? [0:01] Estoy muy al día con esta situación, contame todo. [0:04] Robertito está haciendo un móvil en una feria gastronómica. [0:09] Entonces, pasa por un puesto de un negocio que se llama Crostita [0:13] y le pregunta a una persona como tratando de hacerle una nota. [0:18] Esta persona muy amablemente le dice una frase que es como 'dame un minuto', 'dame un segundo', 'esperá un poco', 'vení el año que viene'. [0:27] Y él empieza como es un clasista inmundo, [0:29] empieza a decir para que los dueños de Crostita contraten otro tipo de gente, [0:37] o sea, para que lo echen. [0:40] Hay que avisarle al dueño que no contrate gente como este. [0:42] Y el chabón se hace el elegante, el fino, no sé qué con sus mocasines de felpa [0:52] y no podés pedir por el trabajo de una persona. [0:59] Al otro día el joven va a Olga y cuenta que no solamente la dueña de Crostita no le mandó un mensajito tipo 'che, qué pena lo que tuviste que pasar con Robertito', sino que retaron a la encargada porque no habían dado la nota. [1:15] Y aparte Crostita se vuelve los derechos laborales, recuperamos los derechos laborales. [1:29] Olé, olé, olé, Crostita, Crostita, dame una C, dame una R, dame una O. [1:37] Y Crostita en ese momento en su cuenta de Instagram en vez de poner 'nos solidarizamos con el mal momento', somos un sándwich muy bueno, gracias por venir. [1:57] Crostita levantó 175.000 seguidores.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "M6prpo7Bfp8",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Charo Lores",
+ "fecha": "2026-11-24T21:41:33Z",
+ "vistas": 208288,
+ "likes": 6295,
+ "comentarios": 253,
+ "dur": 125,
+ "formato": "corto",
+ "x": 25.3,
+ "x_debate": 1.09,
+ "url": "https://www.youtube.com/watch?v=M6prpo7Bfp8",
+ "analizado": "2026-12-11T09:00:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

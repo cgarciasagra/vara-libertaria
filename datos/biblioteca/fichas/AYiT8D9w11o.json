@@ -1,0 +1,72 @@
+{
+ "tema": "Un empresario cordobés otorga un bono millonario y viajes a sus empleados.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Un empresario cordobés sorprendió a sus empleados con un bono de un millón y medio de pesos y vacaciones.",
+  "visual": "Primer plano del empresario conduciendo y texto superpuesto en rojo con titular.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera curiosidad inmediata y asombro al revelar una cifra altísima y un beneficio inusual."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la noticia principal del bono millonario."
+  },
+  {
+   "seg": 6,
+   "funcion": "contexto",
+   "que_pasa": "Detalla quién es el empresario, Fabián Macías, y los 10 años de vigencia."
+  },
+  {
+   "seg": 20,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el monto exacto: 1.500.000 pesos."
+  },
+  {
+   "seg": 30,
+   "funcion": "contexto",
+   "que_pasa": "Cita textual del empresario sobre el compromiso con el equipo."
+  },
+  {
+   "seg": 42,
+   "funcion": "cierre",
+   "que_pasa": "Detalles del beneficio familiar y llamado a leer la nota completa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 64,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución profesional, firme, clara y con buen ritmo."
+ },
+ "recursos": [
+  "Texto en pantalla grande destacando cifras",
+  "Gráficos estadísticos simples",
+  "Citas textuales destacados con comillas"
+ ],
+ "tono": "Informativo y positivo",
+ "remate": "El productor agropecuario ratifica así su modelo de gestión basado en la valoración del capital humano.",
+ "que_comentan": "No especificado en el video.",
+ "formula": "dato_shock inicial + desarrollo de la noticia + cita del protagonista + llamado a la acción",
+ "por_que_funciono": "El uso de una cifra millonaria como gancho visual y auditivo, combinado con una historia de reconocimiento positivo poco habitual en el ámbito laboral.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Un empresario cordobés sorprendió a sus empleados con un bono de un millón y medio de pesos y vacaciones. [0:06] El productor agropecuario Fabián Macías, intendente de Las Varas, decidió premiar a su equipo de trabajo. [0:13] Esta iniciativa, que ya lleva más de una década, incluye un refuerzo económico y un viaje al Caribe para las familias. [0:20] El monto otorgado a cada uno de los trabajadores de la firma asciende a 1.500.000 pesos, consolidando una política de incentivos que el empresario sostiene desde hace diez años. [0:31] Esta iniciativa forma parte de una política que mantengo desde hace más de una década, buscando reconocer el esfuerzo y el compromiso constante de todo mi equipo de trabajo, aseguró Fabián Macías. [0:43] La propuesta trasciende el ámbito laboral al integrar a los familiares en el beneficio. El empresario reafirma su compromiso con el bienestar de su personal mediante estas acciones concretas de gratificación. [0:54] La medida generó una amplia repercusión positiva en la comunidad local. El productor agropecuario ratifica así su modelo de gestión basado en la valoración del capital humano.",
+ "id": "AYiT8D9w11o",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Un empresario anunció un bono de $1,5 millones para sus empleados y organiza un viaje al Caribe",
+ "fecha": "2026-12-06T00:59:45Z",
+ "vistas": 28634,
+ "likes": 112,
+ "comentarios": 15,
+ "dur": 66,
+ "formato": "corto",
+ "x": 15.41,
+ "x_debate": 0.59,
+ "url": "https://www.youtube.com/watch?v=AYiT8D9w11o",
+ "analizado": "2026-12-11T09:00:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

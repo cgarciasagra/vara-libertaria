@@ -1,0 +1,112 @@
+{
+ "tema": "Crítica a un discurso del presidente Javier Milei sobre un mendigo cubano",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Una más de Milei y de este gobierno de locos vanagloriándose de no ser... de que un amigo de él no es solidario",
+  "visual": "Mujer hablando a cámara frente a un cartel de 'LOCOS'",
+  "tipo": "indignacion",
+  "por_que_engancha": "Usa un tono indignado y directo al espectador desde el primer segundo sobre un tema polémico de la agenda."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Conductora introduce la polémica frase de Milei con tono indignado."
+  },
+  {
+   "seg": 9,
+   "funcion": "prueba",
+   "que_pasa": "Corte al conductor varón que anticipa la anécdota de Milei."
+  },
+  {
+   "seg": 20,
+   "funcion": "prueba",
+   "que_pasa": "Fragmento de archivo de Milei contando la anécdota del cubano."
+  },
+  {
+   "seg": 60,
+   "funcion": "escalada",
+   "que_pasa": "Panelistas comentan y amplifican la crítica al fragmento."
+  },
+  {
+   "seg": 152,
+   "funcion": "remate",
+   "que_pasa": "Conclusión sarcástica sobre la moral como política de Estado."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 153,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida, con fuerte carga de ironía y burla"
+ },
+ "recursos": [
+  "split screen",
+  "material de archivo de Milei",
+  "subtitulos dinámicos palabra por palabra",
+  "zoom in",
+  "risas en off"
+ ],
+ "tono": "Burlón, crítico e indignado",
+ "remate": "Es inmoral.",
+ "que_comentan": "Genera rechazo y burla hacia Milei en la audiencia kirchnerista/opositora de El Destape.",
+ "formula": "reacción del conductor + fragmento del rival ridicularizado + análisis sarcástico coral",
+ "por_que_funciono": "Expone material del propio adversario sacado de contexto para ridiculizarlo, apoyado en un montaje dinámico y comentarios punzantes.",
+ "chicanas": [
+  {
+   "texto": "se ríen los dos tarados que están ahí sentados",
+   "autor": "Conductor",
+   "blanco": "Gabinete de Milei",
+   "minuto": "1:04",
+   "contexto": "Mientras muestran a funcionarios riéndose en el evento",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa insulto directo para deslegitimar al entorno presidencial"
+  },
+  {
+   "texto": "¿Por qué son tan buenos en la retórica los zurdos? Pues una manga de vagos, no laburan.",
+   "autor": "Javier Milei",
+   "blanco": "Opositores / 'Zurdos'",
+   "minuto": "0:44",
+   "contexto": "Anécdota contada por Milei en su presentación",
+   "tipo": "exageracion",
+   "por_que_funciona": "Generaliza y descalifica de forma tajante al adversario ideológico"
+  }
+ ],
+ "transcripcion": "[0:00] Una más de Milei y de este gobierno de locos vanagloriándose de no ser solidario... [0:09] de que vino un chiquito cubano y le molestó... [0:20] El punto es, lo voy a contar con una anécdota: un amigo mío se va a Cuba... [0:44] ¿Por qué son tan buenos en la retórica los zurdos? Pues una manga de vagos, no laburan... [1:00] Y lo aplaude todo el gabinete... [1:46] La moral como política de Estado es increíble, es inmoral.",
+ "afirmaciones": [
+  {
+   "texto": "Un nene cubano te esté pidiendo un dólar a un turista en Cuba, la pobreza es extrema en muchos casos",
+   "quien": "Conductor",
+   "minuto": "1:08",
+   "dato": "Pobreza extrema en Cuba",
+   "se_puede_contrastar": true,
+   "con_que": "Informes de organismos internacionales sobre la situación socioeconómica en Cuba"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El razonamiento de Milei sobre el mendigo cubano como 'psicopateo' justifica la insolidaridad y deshumaniza la pobreza.",
+   "quien": "Conductores de El Destape",
+   "datos_citados": [
+    "Anécdota del dólar en Cuba contada por Milei"
+   ]
+  }
+ ],
+ "id": "ScKhVTxSEpY",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "Milei se burló de la pobreza de un niño cubano: \"Vago que no quiere laburar\"",
+ "fecha": "2026-12-03T08:30:15Z",
+ "vistas": 169882,
+ "likes": 5982,
+ "comentarios": 930,
+ "dur": 114,
+ "formato": "corto",
+ "x": 10.34,
+ "x_debate": 1.8,
+ "url": "https://www.youtube.com/watch?v=ScKhVTxSEpY",
+ "analizado": "2026-12-11T09:00:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

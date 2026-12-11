@@ -1,0 +1,79 @@
+{
+ "tema": "Una diputada jura pidiendo por la libertad de Cristina Fernández ante Martín Menem.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "por la liberación de nuestra líder política Cristina Fernández de Kirchner que está injustamente presa",
+  "visual": "Una diputada jura ante Martín Menem mientras en pantalla hay un recuadro con un título polémico y sensacionalista.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Mezcla la tensión institucional de una jura en el Congreso con una consigna política altamente polarizante en la cara del presidente de la Cámara."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "La diputada jura introduciendo la consigna política sobre Cristina Fernández."
+  },
+  {
+   "seg": 7,
+   "funcion": "prueba",
+   "que_pasa": "Se muestra el momento completo de la jura y la reacción en el recinto."
+  },
+  {
+   "seg": 14,
+   "funcion": "remate",
+   "que_pasa": "Martín Menem continúa con el protocolo invitando a la secretaria a tomar posesión del cargo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 18,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Firme, declamativa y militante."
+ },
+ "recursos": [
+  "cartel inferior con titular sensacionalista",
+  "plano general del recinto",
+  "plano medio de la jura"
+ ],
+ "tono": "Militante y confrontativo.",
+ "remate": "Invito a la señora secretaria a tomar posesión de su cargo.",
+ "que_comentan": "Genera debate partidario entre simpatizantes y detractores del kirchnerismo.",
+ "formula": "Consigna política partidaria en jura institucional + placa zócalo polémica + contraste con la neutralidad de la autoridad.",
+ "por_que_funciono": "Expone un momento de tensión parlamentaria real, utiliza una figura de alto impacto (Cristina Fernández) y añade un zócalo provocador que polariza a la audiencia.",
+ "chicanas": [],
+ "transcripcion": "[0:00] por la liberación de nuestra líder política Cristina Fernández de Kirchner, que está injustamente presa, y es inocente por los 30.000 compañeros desaparecidos. Sí, juro. [0:14] Invito a la señora secretaria a tomar posesión de su cargo.",
+ "afirmaciones": [
+  {
+   "texto": "Cristina Fernández de Kirchner está injustamente presa",
+   "quien": "Diputada",
+   "minuto": "0:04",
+   "dato": "Situación procesal y de detención de Cristina Fernández",
+   "se_puede_contrastar": true,
+   "con_que": "Registros judiciales oficiales sobre condenas y prisiones domiciliarias o preventivas vigentes"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La jura en el Congreso debe utilizarse para posicionamiento político y reclamos partidarios.",
+   "quien": "Diputada",
+   "datos_citados": []
+  }
+ ],
+ "id": "Y4FaTqijjWI",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "GENIA PIDIÓ POR CRISTINA LIBRE EN CARA DE MARTIN MENEM",
+ "fecha": "2026-12-03T13:00:26Z",
+ "vistas": 75887,
+ "likes": 1695,
+ "comentarios": 165,
+ "dur": 19,
+ "formato": "corto",
+ "x": 8.83,
+ "x_debate": 0.8,
+ "url": "https://www.youtube.com/watch?v=Y4FaTqijjWI",
+ "analizado": "2026-12-11T09:00:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
