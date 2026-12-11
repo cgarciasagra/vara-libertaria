@@ -8266,6 +8266,11 @@
    "fecha": "2026-12-10T22:36:46-03:00",
    "tipo": "v2_sin_guion",
    "detalle": "el verificador rechazó 4 guiones: el gancho no tiene cara: poné en imagen.persona al protagonista (un columnista, que habla en el clip) y nombralo en el gancho"
+  },
+  {
+   "fecha": "2026-12-11T08:35:58-03:00",
+   "tipo": "v2_sin_guion",
+   "detalle": "el verificador rechazó 4 guiones: el gancho muestra a javier-milei pero no lo nombra: decí su apellido en el gancho hablado o en pantalla"
   }
  ],
  "usadas": [
@@ -11527,6 +11532,86 @@
    ],
    "fondo": "foto",
    "issue": 80
+  },
+  "placa-20261211-083224-milei-apunto-contra-kici": {
+   "id": "placa-20261211-083224-milei-apunto-contra-kici",
+   "estado": "muestra",
+   "creado": "2026-12-11T08:32:32-03:00",
+   "programado": "2026-12-11T08:30:00-03:00",
+   "hora": "08:30",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 1,
+    "tipo": "frase",
+    "contexto": "Milei acusó a Kicillof de convertir la provincia en un baño de sangre",
+    "titulo": "Kicillof prefiere *defender delincuentes* antes que vecinos",
+    "opcion_a": "",
+    "opcion_b": "",
+    "valor": "",
+    "etiqueta": "",
+    "izq": {
+     "titulo": "",
+     "valor": ""
+    },
+    "der": {
+     "titulo": "",
+     "valor": ""
+    },
+    "titular": "",
+    "frase": "Kicillof convirtió a la provincia en el *reino* de la inseguridad",
+    "pregunta": "¿Kicillof cuida a los vecinos o a los delincuentes?",
+    "buscar_imagen": "Axel Kicillof",
+    "caption": "El Presidente apuntó contra la doctrina de inseguridad del gobierno bonaerense en el acto de Pilar. 🚨 ¿Kicillof cuida a los vecinos o a los delincuentes?"
+   },
+   "caption": "El Presidente apuntó contra la doctrina de inseguridad del gobierno bonaerense en el acto de Pilar. 🚨 ¿Kicillof cuida a los vecinos o a los delincuentes?\n\n📰 Fuente: Clarin.com, Perfil, Zona Norte Hoy\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "2a68659dea",
+    "titulo": "Milei apuntó contra Kicillof desde Pilar: \"La provincia de Buenos Aires hoy es un baño de sangre\"",
+    "fuente": "Clarin.com",
+    "fuentes": [
+     "Clarin.com",
+     "Perfil",
+     "Zona Norte Hoy",
+     "Que Pasa Web",
+     "LA17",
+     "El Argentino Diario",
+     "Nexofin",
+     "Tendencia de Noticias",
+     "HOY ROJAS",
+     "Diario La Capital de Mar del Plata",
+     "Informate Salta",
+     "Zona Norte Diario Online",
+     "Filo News"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWpoVGtsdmR2N0JPcHdZMVo3RFBGYWx3WjdmelVWbnh5U2hxUG1PM21xSG5tMGpCY1ZJblNvYVdvRHd3Z0tRcVBoMEVqLURtYmdFNzdGWElVdW9sV21zVnZYbnNZWl8xaGxhNC1VSnAtT1JiVmIzQlF0ZndKejRlZlB4TWpHRDNJb3dEWjhyR3A?oc=5",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "violeta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 83
   }
  },
  "fotos_pedidas": {
