@@ -5,7 +5,7 @@ Prioridad de imagen para una persona: toma de video HD aprobada (tomas_hd/) → 
 Para una escena: toma HD por tema → toma vieja por tema → foto de banco libre (Pexels/Commons, buscada en el momento).
 Nunca la misma imagen dos veces en un reel; entre reels, la menos usada.
 """
-import os, re, json, glob, random
+import os, re, json, glob, math, random
 from vl.comun import RAIZ, norm, slug, log
 from . import canal, nombres
 
@@ -335,9 +335,15 @@ class Elector:
         return self._descr[texto]
 
     # dónde transcurre la escena: sin esto, "privilegios de la casta" salió con el Capitolio de EE. UU. (muestra #74)
-    PAIS = {"es": "set in Argentina (Buenos Aires); any flag is the Argentine flag; Argentine institutions and streets, "
-                  "never the United States Capitol or US flags",
-            "en": "set in the United States; any flag is the US flag"}
+    # Solo en POSITIVO: el modelo de imagen no entiende "never"/"no"; en la muestra #341 "never the United States
+    # Capitol or US flags" dibujó justamente el Capitolio y la bandera de EE. UU. (nombrarlo lo invoca).
+    PAIS = {"es": "in Buenos Aires, Argentina, Argentine neoclassical architecture, light blue and white Argentine flag "
+                  "with a golden sun",
+            "en": "in Washington D.C., United States, American flag"}
+    VERIFICAR = {"es": " Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
+                       "o una cara reconocible, NO sirve.",
+                 "en": " It must look like the United States; if it shows another country's landmarks or flags, or a "
+                       "recognizable face, it does NOT work."}
 
     def _dibujos(self, desc, n):
         if getattr(self, "_sin_dibujos", False):
@@ -356,14 +362,15 @@ class Elector:
                                                      self.PAIS.get(self.idioma, "")) if x))
             if not k:
                 self._sin_dibujos = True       # sin cupo o sin servicio: el resto del reel va con fotos, sin insistir
-                log("🎨 Sin dibujos por hoy (cupo o servicio): sigo con fotos libres")
+                log("📷 Sin imágenes IA por hoy (cupo o servicio): sigo con fotos libres")
                 break
             cat = bancos.catalogo()
-            if j == 0 and self.im and os.environ.get("GEMINI_API_KEY"):
-                # se verifica la primera variante: las demás salen del mismo pedido, con otro encuadre
-                if not self.im.verificada(k, cat, None, "%s (escena pedida: %s)" % (self.contexto, desc), self.c):
-                    log("🎨 Dibujo descartado por la verificación (%s): pruebo con fotos" % desc[:60])
-                    break
+            if self.im and os.environ.get("GEMINI_API_KEY"):
+                # se verifica CADA variante (muestra #341: la segunda, sin verificar, traía el Capitolio de EE. UU.)
+                ctx = "%s (escena pedida: %s).%s" % (self.contexto, desc, self.VERIFICAR.get(self.idioma, ""))
+                if not self.im.verificada(k, cat, None, ctx, self.c):
+                    log("📷 Imagen IA descartada por la verificación (%s)" % desc[:60])
+                    continue
             ruta = os.path.join(RAIZ, cat[k]["archivo"])
             out.append(self._tomar({"src": ruta, "tipo": "foto", "credito": dibujos.CREDITO, "_k": k, "dibujo": True}))
         return out
@@ -573,7 +580,9 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         if x["tipo"] == "frase" and not b.get("pantalla"):
             x["tipo"] = "frase"
         dur = max(0.5, x["t1"] - max(0, x["t0"]))
-        n = 1 if dur < 3.6 or x["tipo"] in ("dato", "comparacion", "titular") else (2 if dur < 7 else 3)
+        # una imagen cada 3 s como mucho, en TODOS los bloques (muestra #341: el dato "32" quedó 7 s con la misma
+        # plataforma y el titular 4,5 s con la misma toma, porque dato/titular/comparación recibían siempre una sola)
+        n = max(1, min(4, math.ceil(dur / 3.0)))
         if x["tipo"] == "clip":
             cl = cat.get(b.get("clip"), {})
             quien = nombres.corregir(_clip_quien(cl), p["idioma"])
