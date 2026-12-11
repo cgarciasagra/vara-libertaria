@@ -258,17 +258,39 @@ def _borrar(base):
             pass
 
 
+def _bajar_vivo(url, a, b, base, solo_audio, ini, timeout):
+    """Tramo a-b (segundos desde el inicio) de un directo que SIGUE al aire: se pide la lista de pedacitos (HLS) del
+    directo, que cubre las últimas horas, y ffmpeg arranca en el pedacito de ese momento (lo mismo que hace el
+    reproductor al retroceder la barra). 11/12: yt-dlp con --live-from-start rechaza bajar un tramo ("This format
+    cannot be partially downloaded"). El arranque cae en el borde de un pedacito (2-5 s): ubicar() lo corrige midiendo
+    la voz, nunca se adivina."""
+    import math, requests
+    fmt = "best[protocol*=m3u8][height<=360]/best[protocol*=m3u8]" if solo_audio else "best[protocol*=m3u8][height<=720]/best[protocol*=m3u8]"
+    m3u8 = clips._ytdlp(["-g", "-f", fmt, url], 120).strip().splitlines()[0]
+    lista = requests.get(m3u8, timeout=30).text
+    durs = [float(x) for x in re.findall(r"#EXTINF:([\d.]+)", lista)]
+    if not durs:
+        raise RuntimeError("el directo no dio la lista de pedacitos")
+    seg = sum(durs) / len(durs)
+    atras = time.time() - (ini + a)                  # cuántos segundos antes del borde en vivo empieza el tramo
+    k = int(math.ceil(atras / seg)) + 1
+    if k > len(durs):
+        raise RuntimeError("ese momento ya no está en lo que el directo deja volver atrás (%.1f h disponibles)" % (sum(durs) / 3600))
+    salida = base + (".m4a" if solo_audio else ".mp4")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-live_start_index", str(-k), "-i", m3u8, "-t", "%.1f" % (b - a + seg)]
+    cmd += (["-vn", "-c:a", "copy"] if solo_audio else ["-c", "copy"]) + [salida]
+    subprocess.run(cmd, check=True, stdin=subprocess.DEVNULL, timeout=timeout, capture_output=True)
+    return salida, a - (k * seg - atras)             # archivo y segundo real (aprox.) en que arranca
+
+
 def _bajar(url, a, b, base, solo_audio=False, timeout=300, en_vivo=False):
-    """Baja el tramo a-b (segundos desde el inicio de la transmisión). En un directo que sigue al aire usa
-    --live-from-start: así yt-dlp toma el tramo de horas atrás de la misma transmisión (necesita yt-dlp al día)."""
+    """Baja el tramo a-b (segundos desde el inicio de la transmisión)."""
     _borrar(base)
     fmt = "worstaudio[acodec!=none]/ba" if solo_audio else \
         "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b"
     args = ["-f", fmt, "--download-sections", "*%.1f-%.1f" % (max(0.0, a), b), "-o", base + ".%(ext)s", url]
     if not solo_audio:
         args[4:4] = ["--merge-output-format", "mp4"]
-    if en_vivo:
-        args = ["--live-from-start"] + args
     try:
         clips._ytdlp(args, timeout)
     except subprocess.TimeoutExpired:
@@ -380,12 +402,17 @@ def buscar_video(cid, cl, c):
             if b - a < dur + 2:
                 continue
             try:
-                aud = _bajar(url, a, b, tmp + "_a", solo_audio=True, en_vivo=vivo)
-                t, r, ok = ubicar(mp3, aud, a)
+                if vivo:
+                    aud, a_real = _bajar_vivo(url, a, b, tmp + "_a", True, ini, 300)
+                else:
+                    aud, a_real = _bajar(url, a, b, tmp + "_a", solo_audio=True), a
+                t, r, ok = ubicar(mp3, aud, a_real)
             except clips.Bloqueado:
                 raise
             except Exception as ex:
                 log("  %s: no pude bajar el audio de %s, minuto %d (%s)" % (cid, vid, a // 60, str(ex)[-160:]))
+                if vivo:
+                    break          # en un directo, si un tramo no baja, los demás tampoco: no se pierde la pasada
                 continue
             finally:
                 _borrar(tmp + "_a")
@@ -396,7 +423,9 @@ def buscar_video(cid, cl, c):
             log("  %s: encontrado por %s en %s%s → segundo %.1f, coincidencia %.2f" % (cid, como, vid, " (directo, volviendo atrás)" if vivo else "", t, r))
             # el video: un margen de 4 s y se vuelve a medir sobre su propio audio (el corte de YouTube no es exacto)
             try:
-                crudo = _bajar(url, t - 4, t + dur + 4, tmp + "_v", en_vivo=vivo)
+                margen_v = 15 if vivo else 4       # en vivo el arranque cae en el borde de un pedacito
+                crudo = (_bajar_vivo(url, t - margen_v, t + dur + margen_v, tmp + "_v", False, ini, 600)[0] if vivo
+                         else _bajar(url, t - 4, t + dur + 4, tmp + "_v"))
                 t2, r2, ok2 = ubicar(mp3, crudo, 0.0)
                 if not ok2:
                     log("  %s: el tramo de video bajado no coincide (%.2f): no se usa" % (cid, r2))
@@ -406,7 +435,7 @@ def buscar_video(cid, cl, c):
                 log("  %s: audio y video cortados juntos de YouTube; control de sincronía %+.3f s (r=%.2f)" % (cid, corrido, rc))
                 return "listo", "", {"video": os.path.relpath(final, RAIZ).replace("\\", "/"), "falta_video": False,
                                      "audio_de": "youtube",
-                                     "video_url": url + "&t=%d" % int(t), "video_seg": round(t - 4 + t2, 2),
+                                     "video_url": url + "&t=%d" % int(t), "video_seg": round(t - margen_v + t2, 2),
                                      "video_r": r2, "video_titulo": (m.get("title") or "")[:120]}
             except clips.Bloqueado:
                 raise
