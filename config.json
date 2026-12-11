@@ -262,27 +262,24 @@
     "duraciones": {
       "corto": [
         20,
-        30
+        32
       ],
       "medio": [
-        31,
-        48
+        33,
+        45
       ],
       "largo": [
-        61,
-        80
+        46,
+        60
       ],
       "extendido": [
-        90,
+        61,
         120
       ]
     },
-    "ventaja_inicial": {
-      "largo": 3,
-      "extendido": 2
-    },
-    "_ventaja": "arranca dándole ventaja a los videos de más de 1 minuto (Facebook les puede poner anuncios en el medio). Si después rinden peor, el aprendizaje igual los baja.",
-    "_duraciones": "segundos aproximados de cada tipo. 'largo' (más de 1 minuto) es el que suma para la monetización de TikTok y de YouTube.",
+    "ventaja_inicial": {},
+    "_ventaja": "Sin ventaja de arranque desde el 11/12: con datos reales, los reels de menos de 1 minuto rindieron 4 a 20 veces más vistas. Decide el aprendizaje.",
+    "_duraciones": "segundos de cada tipo, sin huecos entre uno y otro (11/12: antes 49-60 s no tenía casillero y el mejor reel, de 56 s, se contaba como 'largo' de 61-80). El aprendizaje elige según cómo rinde cada uno.",
     "radio_primero": false,
     "clip_nota_urgente": 9,
     "formato_por_horario": {
@@ -383,7 +380,10 @@
     "horas": 48,
     "youtube_auto": true,
     "video": true,
-    "video_bloqueadas": ["C5N", "Argenzuela (Jorge Rial, C5N)"],
+    "video_bloqueadas": [
+      "C5N",
+      "Argenzuela (Jorge Rial, C5N)"
+    ],
     "_video": "La cita se ve y se escucha (video del mismo tramo). Un medio que reclama derechos va a video_bloqueadas: de ese medio solo se usa el audio.",
     "_fuentes": "SOLO fuentes primarias: radios y programas de streaming completos (pestaña En vivo), y fuentes oficiales. Los creadores que editan contenido ajeno (Agarrá la Pala, Mate con Mote, Fran Fijap, Tipito Enojado, La Derecha Diario...) NO se citan: se estudian en fx.biblioteca para aprender el método.",
     "fuentes": [
@@ -613,5 +613,8 @@
         }
       }
     }
+  },
+  "aprender_plataformas": {
+    "facebook_minimo": 300
   }
 }
