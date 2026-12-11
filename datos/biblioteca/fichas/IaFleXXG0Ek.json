@@ -1,0 +1,81 @@
+{
+ "tema": "Anuncio de las Fuerzas Armadas sobre la campaña antártica y la potenciación estratégica de la Antártida bajo el gobierno de Javier Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "HEMOS DECIDIDO DAR UN PASO TRASCENDENTAL",
+  "visual": "Un oficial militar uniformado hablando en un atril con bandera roja de fondo y militares atrás",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera expectativa de un anuncio importante y de relevancia nacional desde el primer segundo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Oficial militar anuncia un paso trascendental."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Muestra desfile de personal militar con uniforme naranja."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "Detalles del plan estratégico, Ushuaia y la base Petrel."
+  },
+  {
+   "seg": 34,
+   "funcion": "escalada",
+   "que_pasa": "Menciona la decisión de Javier Milei y la renovación de la flota."
+  },
+  {
+   "seg": 136,
+   "funcion": "cierre",
+   "que_pasa": "Inicio de la campaña antártica y saludo a las fuerzas."
+  },
+  {
+   "seg": 150,
+   "funcion": "remate",
+   "que_pasa": "Mensaje final de éxito y unidad de las tres fuerzas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 151,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Firme, solemne, con tono institucional y militar."
+ },
+ "recursos": [
+  "Zócalos con textos destacados en pantalla palabra por palabra",
+  "Imágenes de archivo de desfiles y buques",
+  "Cortes dinámicos al rostro del orador y personal saludando"
+ ],
+ "tono": "Patriótico, solemne e institucional",
+ "remate": "Tengan buenos vientos y buena mar",
+ "que_comentan": "Apoyo total a las Fuerzas Armadas, felicitaciones al gobierno por la gestión y mensajes de orgullo nacional.",
+ "formula": "Anuncio de alto rango institucional + despliegue visual de fuerzas + llamado a la soberanía nacional",
+ "por_que_funciono": [
+  "Uso de imágenes impactantes de personal militar uniformado y buques de la Armada.",
+  "Tono institucional firme que apela al orgullo patriótico.",
+  "Edición dinámica con subtítulos grandes resaltando frases clave."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Hemos decidido dar un paso trascendental, pasar de sostener nuestra presencia en la Antártida a potenciar nuestra proyección estratégica hacia ella. Ese es el sentido del plan Pucato. La base naval integrada de Ushuaia como nuestra gran plataforma de proyección hacia la Antártida. La base antártica Petrel como nodo logístico de operaciones marítimas y aéreas. Y el rompehielos Almirante Irízar como el gran eslabón marítimo que permitirá integrar estas capacidades. El presidente Javier Milei ha definido con claridad la importancia estratégica del Atlántico Sur y de la Antártida. En esta dirección trabajamos mancomunadamente con la Cancillería, articulando nuestra política de defensa con la política exterior para concretar los objetivos estratégicos de la Argentina en el Atlántico Sur. Y una nación que comprende la dimensión del mar debe contar con una armada a la altura de sus aspiraciones. Hemos tomado la decisión de impulsar una profunda renovación en nuestra flota de mar. Estamos dando los primeros pasos para incorporar modernas unidades de superficie que permitirán ampliar nuestras capacidades y transformar la proyección antártica de la Argentina durante las próximas décadas. Empezamos a construir la Armada del futuro, una armada moderna, con capacidad de proyección y a la altura de la grandeza marítima de nuestra nación. Hoy damos inicio a la campaña antártica de verano 2026-2027. Despedimos al rompehielos ARA Almirante Irízar, símbolo de nuestra presencia en la Antártida y motivo de orgullo para todos los argentinos. La campaña antártica es un ejemplo de capacidad argentina para planificar y ejecutar una operación de enorme complejidad en uno de los ambientes más exigentes del planeta. Es una demostración de nuestra madurez profesional, de nuestra capacidad de integración y de lo que podemos alcanzar cuando trabajamos juntos. Tres fuerzas, una sola defensa. Esa capacidad que nos distingue tiene su principal fortaleza en el valor humano de nuestras fuerzas armadas. Les deseo el mayor de los éxitos en el cumplimiento de la misión. Tengan buenos vientos y buena mar.",
+ "id": "IaFleXXG0Ek",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🇦🇷 ¡SOBERANÍA ARGENTINA EN LA ANTÁRTIDA! Comenzó la Campaña Antártica de Verano 2026-2027",
+ "fecha": "2026-11-26T15:55:34Z",
+ "vistas": 30867,
+ "likes": 2312,
+ "comentarios": 262,
+ "dur": 160,
+ "formato": "corto",
+ "x": 7.17,
+ "x_debate": 1.44,
+ "url": "https://www.youtube.com/watch?v=IaFleXXG0Ek",
+ "analizado": "2026-12-11T00:17:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

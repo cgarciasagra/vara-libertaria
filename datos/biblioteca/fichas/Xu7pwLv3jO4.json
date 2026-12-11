@@ -1,0 +1,89 @@
+{
+ "tema": "Crítica a Javier Milei mostrando una presunta agresión policial en Estados Unidos",
+ "es_politico": true,
+ "gancho": {
+  "texto": "El país que admira Javier Milei: Un agente de ICE agredió a una madre frente a los gritos de su hija de 4 años",
+  "visual": "Un agente de policía inmovilizando a una mujer en el suelo con una niña llorando al lado",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera rechazo inmediato al mezclar una figura política de alto perfil con una escena de violencia explícita hacia una madre y su hija."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Placa de texto con la crítica a Javier Milei y la imagen de la detención."
+  },
+  {
+   "seg": 2,
+   "funcion": "prueba",
+   "que_pasa": "Se ve al agente inmovilizando a la mujer mientras la niña grita y un perro se acerca."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "La niña intenta acercarse y el agente camina con la detenida hacia un vehículo."
+  },
+  {
+   "seg": 46,
+   "funcion": "cierre",
+   "que_pasa": "Toma general del lugar de los hechos al aire libre."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 50,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "silencioso con sonidos ambiente y gritos de la niña"
+ },
+ "recursos": [
+  "texto contextual fijo en placa inferior",
+  "video crudo sin narración en off"
+ ],
+ "tono": "denuncia, indignación",
+ "remate": "Un agente de ICE agredió a una madre frente a los gritos de su hija de 4 años",
+ "que_comentan": "Debate polarizado entre simpatizantes y detractores del gobierno sobre la situación de seguridad y migración en EE.UU. y su paralelismo con Argentina.",
+ "formula": "asociación de una figura política con un hecho violento internacional + texto fijo de denuncia",
+ "por_que_funciono": [
+  "Uso de impacto visual fuerte con menores involucrados.",
+  "Asociación directa con un líder político polarizante (Javier Milei).",
+  "Formato de video crudo sin edición excesiva que aporta supuesto realismo."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] (Gritos de la niña y sonidos ambiente) [0:46] (Fin de video)",
+ "afirmaciones": [
+  {
+   "texto": "El país que admira Javier Milei: Un agente de ICE agredió a una madre frente a los gritos de su hija de 4 años",
+   "quien": "El Destape",
+   "minuto": "0:00",
+   "dato": "Agresión de agente de ICE a una madre",
+   "se_puede_contrastar": true,
+   "con_que": "Reportes oficiales del incidente policial y declaraciones de la agencia ICE"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El modelo de país que admira Javier Milei se caracteriza por la violencia institucional y abusos de autoridad.",
+   "quien": "El Destape",
+   "datos_citados": [
+    "Imágenes de un agente de ICE agrediendo a una madre"
+   ]
+  }
+ ],
+ "id": "Xu7pwLv3jO4",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "HORROR EN ESTADOS UNIDOS: Un agente de ICE atacó a una madre frente a su hija de 4 años",
+ "fecha": "2026-12-02T04:35:51Z",
+ "vistas": 270842,
+ "likes": 6685,
+ "comentarios": 2314,
+ "dur": 50,
+ "formato": "corto",
+ "x": 16.48,
+ "x_debate": 2.8,
+ "url": "https://www.youtube.com/watch?v=Xu7pwLv3jO4",
+ "analizado": "2026-12-11T00:16:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

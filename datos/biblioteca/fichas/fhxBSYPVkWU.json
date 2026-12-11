@@ -1,0 +1,67 @@
+{
+ "tema": "Documentos encontrados por Mercedes Ninci en una estancia en Santa Cruz",
+ "es_politico": true,
+ "gancho": {
+  "texto": "En este galpón me encontré con estancias por estancia",
+  "visual": "Una mano pasando páginas de documentos escritos a mano en carpetas",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera curiosidad inmediata al mostrar material documental inédito o secreto en un lugar abandonado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Mercedes Ninci muestra papeles encontrados en un galpón de una estancia."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Lee y recorre distintos registros y recuentos de animales de estancias como Laguna Esperanza y Verdadera Argentina."
+  },
+  {
+   "seg": 57,
+   "funcion": "contexto",
+   "que_pasa": "Explica que en Santa Cruz hay más de 30 establecimientos dedicados a la cría de ganado."
+  },
+  {
+   "seg": 114,
+   "funcion": "cierre",
+   "que_pasa": "Muestra las instalaciones vacías del galpón con papeles esparcidos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 121,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Voz en off de tono periodístico, exploratorio y directo"
+ },
+ "recursos": [
+  "toma cenital de documentos",
+  "recorrido por el espacio físico",
+  "texto estático en pantalla"
+ ],
+ "tono": "Investigativo y documental",
+ "remate": "Está lindo para ver todo.",
+ "que_comentan": "Genera debate sobre las propiedades, tierras y documentación en la Patagonia.",
+ "formula": "hallazgo de documentos in situ + recorrido por los registros + revelación del espacio físico",
+ "por_que_funciono": "Combina la investigación periodística en terreno con la revelación visual directa de archivos privados.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Acá en este galpón me encontré con... [0:04] eh... dice, ah, estancias por estancia. [0:06] Laguna Esperanza, recuento de animales, [0:10] oveja lote en general 4.300, [0:16] carneros macho y hembra 1.819... [0:21] Esto es estancia Verdadera Argentina, dice... [0:25] oveja Corriedale 4.638 ovejas. [0:31] Estancia La Argentina, Esquila dice, 992 Corriedale 2.271... [0:59] Bueno, acá en Santa Cruz tienen más de 30 establecimientos para la cría de ganado. [1:14] Esto es un galpón. [1:21] Está lindo para ver todo.",
+ "id": "fhxBSYPVkWU",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Recorriendo una de las dependencias de la estancia Alquinta, Mercedes Ninci encontró documentación",
+ "fecha": "2026-12-04T15:55:29Z",
+ "vistas": 46423,
+ "likes": 27,
+ "comentarios": 5,
+ "dur": 91,
+ "formato": "corto",
+ "x": 24.99,
+ "x_debate": 0.12,
+ "url": "https://www.youtube.com/watch?v=fhxBSYPVkWU",
+ "analizado": "2026-12-11T00:16:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

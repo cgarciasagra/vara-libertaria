@@ -1,0 +1,87 @@
+{
+ "tema": "Reacción en streaming a un comentario desubicado sobre Myriam Bregman en televisión",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Hoy Tenembaum se pasó un poco de jeropa con Bregman.",
+  "visual": "Streamer hablando a cámara con auriculares y micrófono frente a una notebook",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga inmediata al acusar a una figura pública de un comportamiento indebido y vulgar hacia una política conocida."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Acusación directa a Tenembaum de pasarse de jeropa con Bregman."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Fragmento de video donde Tenembaum describe la ropa de Bregman."
+  },
+  {
+   "seg": 18,
+   "funcion": "remate",
+   "que_pasa": "Los streamers reaccionan riéndose de la situación y haciendo chistes."
+  },
+  {
+   "seg": 43,
+   "funcion": "remate",
+   "que_pasa": "Comparación del comentario con Cacho Castaña y cierre humorístico."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 52,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, informal, cargada de ironía y risas."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "recorte de archivo de televisión",
+  "subtitulado dinámico palabra por palabra"
+ ],
+ "tono": "Humorístico, irreverente y crítico",
+ "remate": "Efectivamente los muchachos votan con la chota.",
+ "que_comentan": "Comentarios divididos entre la gracia por el absurdo del comentario original y críticas al machismo en los medios.",
+ "formula": "Acusación inicial sobre un tercero + fragmento de video bizarro + remate humorístico en grupo",
+ "por_que_funciono": "Combina política con humor absurdo y reacción grupal, mostrando un error o excentricidad de un periodista de forma muy entretenida.",
+ "chicanas": [
+  {
+   "texto": "Fue Cacho Castaña.",
+   "autor": "Panelista del stream",
+   "blanco": "Ernesto Tenembaum",
+   "minuto": "0:44",
+   "contexto": "Al analizar el comentario sobre la minifalda y el vestido rojo de Bregman",
+   "tipo": "comparacion",
+   "por_que_funciona": "Asocia instantáneamente el comentario anticuado con el estereotipo romántico-machista clásico."
+  },
+  {
+   "texto": "Efectivamente los muchachos votan con la chota.",
+   "autor": "Streamer principal",
+   "blanco": "Electores / Varones en general",
+   "minuto": "0:50",
+   "contexto": "Reflexionando sobre cómo se juzga a las candidatas mujeres",
+   "tipo": "exageracion",
+   "por_que_funciona": "Cierra con una frase vulgar pero graciosa que resume la bajada de línea crítica del debate."
+  }
+ ],
+ "transcripcion": "[0:00] Hoy Tenembaum se pasó un poco de jeropa con Bregman. [0:02] Mi análisis va directamente al no, no puede ser presidenta, pero inmediatamente pienso por qué no. Y vos la ves y donde ves tiene algo que es muy llamativo. [0:10] El otro día la veía en el TVR un ratito y vos ves una mina normal, linda mina, este vestido rojo, minifalda, y vos decís llama la atención. No es lo que... [0:18] No la sigue por sus ideas. [0:20] ¿Por qué aclaraba minifalda? [0:22] El comentario de minifalda sobraba por completo. [0:24] Le faltó hablar en diminutivo nomás. [0:26] En la calle va en cana si le dice eso. [0:28] Bueno, la ves bien plantada contra los políticos, entangada. [0:33] Buen escote ahí, minifaldas. [0:35] Buenas gomas. [0:36] Toda. [0:37] 8 puntos dijo Tenembaum. [0:38] No, sí, sí. [0:39] Habría que oler el perfume. [0:40] ¿Por qué no puede ser Presidenta? te preguntas entonces. [0:42] ¿Qué opinará Bregman del comentario? [0:44] Cacho Castaña es. [0:46] Sí boludo, fue terrible. [0:48] Fue Cacho Castaña. [0:50] Efectivamente los muchachos votan con la chota.",
+ "id": "k4JjdyfyKt4",
+ "canal": "Carajo",
+ "canal_id": "UC4mdhKZXjrKoq5aVG6juHEg",
+ "bando": "afin",
+ "titulo": "TENEMBAUN LE MIRÓ LA MINIFALDA A MYRIAM BREGMAN",
+ "fecha": "2026-09-20T21:00:12Z",
+ "vistas": 42403,
+ "likes": 1985,
+ "comentarios": 82,
+ "dur": 53,
+ "formato": "corto",
+ "x": 4.31,
+ "x_debate": 0.68,
+ "url": "https://www.youtube.com/watch?v=k4JjdyfyKt4",
+ "analizado": "2026-12-11T00:17:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

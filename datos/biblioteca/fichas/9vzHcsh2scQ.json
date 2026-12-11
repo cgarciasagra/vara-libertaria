@@ -1,0 +1,74 @@
+{
+ "tema": "Visita humorística y bizarra a una peluquería donde se bromea sobre cabello acumulado en el suelo.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Agarra la pala, amiga, vamos.",
+  "visual": "Una mujer con cabello oscuro grita de manera exagerada y acelerada en un salón concurrido.",
+  "tipo": "humor",
+  "por_que_engancha": "Genera impacto inmediato con energía alta, un llamado a la acción absurdo y un tono cómico provocativo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Exhortación humorística a 'agarrar la pala'."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Descubrimiento de una cantidad insólita de pelo en el suelo."
+  },
+  {
+   "seg": 13,
+   "funcion": "giro",
+   "que_pasa": "Bromas cruzadas sobre reutilizar el pelo para extensiones y pelucas."
+  },
+  {
+   "seg": 26,
+   "funcion": "remate",
+   "que_pasa": "Comentarios vulgares y humorísticos sobre el origen del cabello acumulado."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 33,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Rápida, enérgica, informal y humorística."
+ },
+ "recursos": [
+  "cortes rápidos",
+  "zoom in en rostros",
+  "cámara en mano",
+  "subtítulos dinámicos"
+ ],
+ "tono": "Humorístico, informal y bizarro",
+ "remate": "Es literalmente pelo de concha, como que alguien se afeitó la concha acá.",
+ "que_comentan": "Genera risas, sorpresa y comentarios sobre la complicidad y el humor de las protagonistas.",
+ "formula": "llamado a la acción absurdo + situación bizarra exagerada + remate vulgar o inesperado",
+ "por_que_funciono": [
+  "Ritmo dinámico con cortes constantes que mantienen la atención.",
+  "Dinámica cómica y natural entre las protagonistas con expresiones exageradas.",
+  "Uso de humor irreverente y cotidiano que conecta fuertemente con la audiencia."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Agarra la pala, amiga, vamos. [0:03] ¿Esto qué es? [0:04] Ay, Dios. [0:06] Esto para mí es de gente distinta. [0:09] No, pero así yo nunca vi algo así, esto es un montón. [0:14] Bueno, acá sabes qué, podríamos sacar pelo para tus extensiones, unas rastas. [0:18] Tengo el gato puesto ahí, que me lo pongo, me lo saco. [0:20] Mira, amiga, vos tenés que tener el gato así, y cuando te vas de joda te ponés el gato y después te lo sacas. [0:26] No tienen aspiradora ustedes. [0:27] Podemos hacer una peluca con tanto pelo. [0:29] Es literalmente pelo de concha, como que alguien se afeitó la concha acá.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "id": "9vzHcsh2scQ",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Ya llegó Charlotte Caniggia a Fort Night Show #MartaFort #Blender",
+ "fecha": "2026-11-22T13:00:08Z",
+ "vistas": 197042,
+ "likes": 0,
+ "comentarios": 121,
+ "dur": 34,
+ "formato": "corto",
+ "x": 52.3,
+ "x_debate": 1.01,
+ "url": "https://www.youtube.com/watch?v=9vzHcsh2scQ",
+ "analizado": "2026-12-11T00:17:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
