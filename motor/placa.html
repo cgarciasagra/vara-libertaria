@@ -42,7 +42,8 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 .lado .lv{font-family:Anton;font-size:110px;color:var(--ac)}
 .circ{position:absolute;left:50%;top:50%;width:140px;height:140px;margin:-70px 0 0 -70px;border-radius:50%;background:var(--ac2);font-family:Anton;font-size:58px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(0,0,0,.35)}
 .preg{width:100%;background:var(--ac);color:var(--ink);border-radius:26px;padding:34px 40px;font-family:Anton;font-size:76px;line-height:1.05;text-transform:uppercase;box-shadow:0 14px 0 rgba(0,0,0,.35)}
-#cred{position:absolute;right:64px;bottom:118px;font-size:18px;font-weight:600;color:rgba(255,255,255,.7);background:rgba(0,0,0,.4);padding:4px 10px;border-radius:6px}
+/* 11/12 (dueño): el crédito de la foto nunca tapa la imagen: va abajo de todo, debajo de la fuente */
+#cred{position:static;flex:none;margin-top:6px;font-size:16px;font-weight:600;color:rgba(255,255,255,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #cuerpo.tl{gap:20px;justify-content:flex-start;padding:14px 0}
 .tiers{width:100%;display:flex;flex-direction:column;gap:12px}
 .fila{display:flex;gap:12px;height:124px;background:rgba(0,0,0,.38);border-radius:16px;padding:9px}
@@ -58,7 +59,6 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 .min.confoto #foto:after{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 68%,rgba(0,0,0,.95))}
 .min .frase{font-size:110px;line-height:1.0}
 .min #pie{font-size:22px;opacity:.75}
-.min #cred{top:180px;bottom:auto;right:64px}
 #duelo{position:absolute;inset:0;z-index:-2;background:#050505}
 #duelo .pan{position:absolute;inset:0;overflow:hidden}
 #duelo .pan img{position:absolute;filter:saturate(1.1) contrast(1.06) brightness(1.04)}
