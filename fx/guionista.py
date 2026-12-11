@@ -443,9 +443,11 @@ not say or a fact that is not theirs (an anonymous voice clip shows no person).
 Between 6 and 13 blocks (with a multi-tramo quote: at most 11 + 2 per tramo). Use the types that help (no need to use all). Write numbers as digits. No stage directions in "voz": those go in "actuacion"."""
 
 
-# La cita es como mucho el 25 % del reel: por cada segundo de cita, 3 s de análisis propio ≈ 9 palabras (a ~3 palabras/s).
+# 11/12 (dueño): la idea del que habla NO se corta por tiempo. El guion se arma alrededor de lo que dure la cita: por cada
+# segundo de cita van al menos 4 palabras propias (~1,3 s de contexto, opinión y remate), así lo propio siempre es la
+# mayor parte del reel (~57 %) y la cita queda como material comentado, que es lo que las redes piden para monetizar.
 PALABRAS_POR_SEG_CITA = 4      # 10/12 (dueño): con 9 la cita quedaba cortita y en minoría; hay que dejarla hablar
-CITA_MAX_S = 25.0
+CITA_MAX_S = 60.0              # antes 25: más de 60 s ya no es una idea sino un monólogo
 
 
 def _cita_s(beats, mats):
@@ -995,6 +997,8 @@ def escribir(c, est, forzar_formato=None):
     otras = sorted([i for i in range(len(ideas)) if ideas[i] is not idea], key=lambda i: -pts.get(i, 0))
     if hay_video:
         otras = [i for i in otras if _ok(ideas[i])] or otras
+    if aire and not forzar_formato:                 # la segunda opción también respeta "radio y TV primero"
+        otras = [i for i in otras if str(ideas[i].get("clip") or "").strip()] or otras
     candidatas = [(idea, 4)] + ([(ideas[otras[0]], 2)] if otras else [])
     problemas, previo, modelo = None, None, m1
     for n_idea, (idea, intentos) in enumerate(candidatas):
