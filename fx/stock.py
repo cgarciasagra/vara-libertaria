@@ -43,6 +43,7 @@ LISTA = {
     "grabois": ("Juan Grabois", 8),
     "maximo-kirchner": ("Máximo Kirchner", 8),
     "sturzenegger": ("Federico Sturzenegger", 8),
+    "pettovello": ("Sandra Pettovello", 10),
 }
 GESTOS = ["sonriendo", "festejando", "saludando", "hablando", "serio", "enojado", "pensativo", "sorprendido", "senalando", "arenga"]
 
