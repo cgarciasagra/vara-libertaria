@@ -18,11 +18,13 @@ from .comun import RAIZ, log, slug
 # siempre ("Imagen generada con IA") y YouTube las recibe declaradas como contenido sintético (vl/youtube.py).
 CREDITO = "Imagen generada con IA"
 MODELO_IMG = "@cf/black-forest-labs/flux-1-schnell"
+# Todo en POSITIVO: el modelo (flux) no entiende negaciones y lo que se nombra aparece ("not a cartoon" invoca caricaturas,
+# "no faces" pone caras). Muestra #341: "never the US Capitol" dibujó el Capitolio.
 ESTILO = ("hyperrealistic photograph, photorealistic cinematic still, shot on a full-frame cinema camera, 35mm lens, natural motivated lighting, "
-          "shallow depth of field, subtle film grain, realistic textures and colors, documentary news style, vertical "
-          "composition, single clear subject. Not an illustration, not a drawing, not a cartoon, not a painting, not 3D render. "
-          "Absolutely no text, no letters, no words, no numbers, no signs with writing, no logos, no watermark. "
-          "No recognizable real people: people only as anonymous figures from behind, out of focus or far away.")
+          "shallow depth of field, subtle film grain, realistic skin, textures and colors, documentary news photography, vertical "
+          "composition, single clear subject. "
+          "Plain unmarked surfaces and blank walls. People appear only as anonymous figures seen from behind or "
+          "softly blurred in the background.")
 POR_VIDEO = 5      # 10/12: con el control de fotos más exigente, más bloques quedan para dibujo
 NOTA_SUCIA = 45      # fotos de banco por debajo de esta nota (borrosas, oscuras, chicas) se cambian por un dibujo
 
