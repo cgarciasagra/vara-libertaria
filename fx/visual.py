@@ -13,6 +13,31 @@ HD = os.path.join(RAIZ, "tomas_hd")
 MARCO_TV = [0.06, 0.10, 0.06, 0.21]      # se descartan bordes: logos de canal, zócalos y subtítulos quemados
 
 
+_VACIAS_AC = {"que", "con", "para", "por", "los", "las", "del", "una", "uno", "pero", "como", "mas", "más", "sus", "este", "esta",
+              "the", "and", "for", "with", "that", "this", "from"}
+
+
+def acentos_en_pantalla(pantalla, acentos, siempre=False):
+    """11/12: las palabras a resaltar tienen que estar EN el texto de pantalla, tal cual (el motor compara palabra por palabra).
+    Antes la IA marcaba 'careta' o 'baño de sangre' y no se resaltaba nada. Una frase se parte en palabras; las que no están
+    se descartan; en el gancho, si no queda ninguna, se resalta la palabra más fuerte (la más larga que no sea de relleno)."""
+    from vl.comun import norm
+    limpio = lambda w: re.sub(r"[¿?¡!.,;:\"“”*]", "", w).lower()
+    toks = [limpio(w) for w in str(pantalla or "").split() if limpio(w)]
+    por_norm = {norm(t): t for t in toks}
+    out = []
+    for a in acentos or []:
+        for w in str(a).split():
+            t = por_norm.get(norm(limpio(w)))
+            if t and t not in out:
+                out.append(t)
+    if not out and siempre:
+        cand = [t for t in toks if len(t) >= 4 and norm(t) not in _VACIAS_AC]
+        if cand:
+            out = [max(cand, key=len)]
+    return out[:3]
+
+
 def _toks(s):
     return {t for t in re.findall(r"[a-z0-9]+", norm(s or "").replace("-", " ")) if len(t) > 2}
 
@@ -626,6 +651,8 @@ def armar_spec(rid, g, tiempos, palabras, fin, c, noticia=None):
         if i == 0:
             x["etiqueta"] = b.get("etiqueta") or random.choice(p["etiquetas"])
             x["pantalla"] = b.get("pantalla") or b.get("voz")
+        if x.get("pantalla"):
+            x["acentos"] = acentos_en_pantalla(x["pantalla"], x.get("acentos"), siempre=(i == 0))
         if b.get("titular"):
             x["titular"] = dict(b["titular"])
             x["titular"].setdefault("medio", (noticia or {}).get("fuente", ""))
