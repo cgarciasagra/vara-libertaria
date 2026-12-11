@@ -7454,6 +7454,240 @@
    "prueba": false,
    "portada": true,
    "issue": 79
+  },
+  "20261210-233648-un-solo-senador-contrato-27-as": {
+   "id": "20261210-233648-un-solo-senador-contrato-27-as",
+   "estado": "muestra",
+   "creado": "2026-12-10T23:43:48-03:00",
+   "programado": "2026-12-10T23:39:02-03:00",
+   "hora": "23:34",
+   "noticia": {
+    "id": "fx-un-solo-senador-contrato-27-asesores-con",
+    "titulo": "Viale expuso 27 asesores para un solo senador en el Congreso",
+    "fuente": "Pan y circo (Jonatan Viale), Radio Rivadavia",
+    "fuentes": [
+     "Pan y circo (Jonatan Viale), Radio Rivadavia"
+    ],
+    "link": "",
+    "tema": "Sueldos y bonos millonarios de asesores"
+   },
+   "guion": {
+    "formato": "dato_bomba",
+    "estructura": "",
+    "fuente_id": "M0",
+    "noticia": null,
+    "tesis": "Un solo senador contrató 27 asesores con sueldos de 2.500.000 pesos financiados por los contribuyentes.",
+    "argumentos": [
+     "Un asesor categoría A1 cobra 2.500.000 pesos de sueldo básico más aguinaldo y bonos extraordinarios.",
+     "Un solo senador tiene una tropa de 27 asesores a costa del esfuerzo fiscal de la sociedad."
+    ],
+    "datos_usados": [
+     "Sueldo categoría A1 de 2.500.000 pesos",
+     "27 asesores contratados por un solo senador"
+    ],
+    "personas": [
+     "jonatan-viale"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Viale expuso 27 asesores para un solo senador. Y los bancás vos.",
+      "pantalla": "VIALE EXPUSO 27 ASESORES",
+      "acentos": [
+       "27 ASESORES"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "porteño sobrador, directo, indignado",
+      "imagen": {
+       "persona": "jonatan-viale",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Mientras vos hacés malabares para estirar cada peso, en el Congreso la fiesta nunca frena. Jonatan Viale detalló al aire los privilegios que se firman en los despachos.",
+      "pantalla": "Privilegios en el Senado",
+      "acentos": [
+       "Privilegios"
+      ],
+      "actuacion": "serio, irónico, marcando el contraste",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine congress chamber inside"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-rivadavia-20261210-1619-1",
+      "tramo": 1,
+      "pantalla": "2.500.000 más aguinaldo",
+      "texto_parte": "sueldo, categoría A1, un asesor, 2.500.000, a eso sumale 1.200.000 de aguinaldo,",
+      "_corte": [
+       0.0,
+       6.845
+      ],
+      "_nombrados": [],
+      "voz": "«2.500.000 más aguinaldo»"
+     },
+     {
+      "visual": "dato",
+      "voz": "A esos 2.500.000 pesos de básico le suman bonos navideños y premios de verano con la tuya. Un privilegio que ningún laburante privado va a cobrar jamás.",
+      "dato": {
+       "valor": "2.500.000",
+       "label": "Sueldo básico categoría A1",
+       "fuente": "Radio Rivadavia"
+      },
+      "actuacion": "marcando el dato con indignación y acidez",
+      "imagen": {
+       "persona": "",
+       "escena": "stack of argentine pesos money bills close up"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Un solo legislador armando una pyme con empleados públicos a costa del contribuyente. Mientras piden sacrificios, ellos siguen repartiendo cajas a espaldas de la gente.",
+      "pantalla": "Pyme política en el Senado",
+      "acentos": [
+       "Pyme política"
+      ],
+      "actuacion": "sobrador, canchero",
+      "imagen": {
+       "persona": "",
+       "escena": "empty office chairs in a row"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Ellos cobran sueldos de reyes. El banquete lo bancás vos.",
+      "pantalla": "El banquete lo bancás vos",
+      "sello": "CASTA",
+      "actuacion": "baja la voz para el remate, tajante",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine pesos money floating"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿De verdad un senador necesita 27 asesores o es curro?",
+      "pantalla": "¿27 asesores o curro?",
+      "actuacion": "desafiante, mirando a cámara",
+      "imagen": {
+       "persona": "jonatan-viale",
+       "escena": ""
+      }
+     }
+    ],
+    "portada": {
+     "texto": "27 ASESORES VIALE EXPUSO",
+     "acento": "27 ASESORES"
+    },
+    "caption": "Jonatan Viale expuso que un solo senador tiene 27 asesores con sueldos de 2.500.000 pesos y bonos millonarios. Los números que paga el contribuyente.",
+    "hashtags": [
+     "#Senado",
+     "#Casta",
+     "#JonatanViale",
+     "#Congreso"
+    ],
+    "titulo_youtube": "Viale expuso 27 asesores para un solo senador en el Congreso",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "dato_bomba",
+    "tono": "dato_bomba",
+    "motor": "v2",
+    "idea": {
+     "formato": "dato_bomba",
+     "estructura": "4313 vistas",
+     "fuente": "M0",
+     "clip": "clip-rivadavia-20261210-1619-1",
+     "gancho_voz": "2.500.000 pesos de sueldo para un solo asesor y lo pagás vos.",
+     "gancho_pantalla": "2.500.000 para un asesor",
+     "conflicto": "Jonatan Viale expone los números escandalosos de los asesores en el Senado.",
+     "giro": "A eso le suman bonos navideños y de enero mientras la calle pelea cada peso.",
+     "remate": "La casta cobra aguinaldo extra. Vos pagás la fiesta.",
+     "por_que_comentan_los_rivales": "Van a intentar justificar que el personal legislativo necesita aumentos por la inflación que ellos mismos generaron.",
+     "por_que_comparten_los_propios": "Es la prueba perfecta para mandarle al cuñado que defiende los privilegios del Estado.",
+     "datos": [
+      "Sueldo categoría A1 de 2.500.000 pesos",
+      "Bono de diciembre de 500.000 pesos",
+      "Bono de enero de 150.000 pesos",
+      "27 asesores contratados por un solo senador"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 24,
+       "motivo": "Excelente frena el dedo y respaldo de datos duros. Toca el bolsillo directo, genera bronca y debate. Supera la prueba con holgura."
+      },
+      {
+       "i": 1,
+       "total": 22,
+       "motivo": "Muy buen caso policial y de corrupción real con datos precisos (fiscal, detenidos). Alto nivel de compartidos y comentarios."
+      },
+      {
+       "i": 2,
+       "total": 19,
+       "motivo": "Dato económico sólido de la canasta básica en CABA. Buen contrapunto con la oposición, aunque menor gancho inicial."
+      },
+      {
+       "i": 3,
+       "total": 15,
+       "motivo": "Tema relevante pero carece de un número duro o dato fresco contundente que rompa el molde respecto a lo ya dicho sobre seguridad."
+      },
+      {
+       "i": 4,
+       "total": 18,
+       "motivo": "Presupuesto millonario confirmado, pero le falta la chispa de conflicto directo para explotar en comentarios del rival."
+      },
+      {
+       "i": 5,
+       "total": 20,
+       "motivo": "Muy viral por el hecho político internacional en Ezeiza. Excelente para generar debate ideológico y compartidos."
+      }
+     ],
+     "elegida": 0,
+     "gancho_voz_mejorado": "Un solo senador contrató 27 asesores que cobran 2.500.000 pesos por mes mientras vos hacés malabares para llegar a fin de mes.",
+     "gancho_pantalla_mejorado": "27 asesores y 2.500.000 de sueldo",
+     "notas_para_el_guionista": "Arrancá directo con el dato del sueldo y la cantidad de asesores sin preámbulos. Mostrá los números de los bonos navideños en placa de inmediato para golpear al espectador. Cerrá contrastando el privilegio con el esfuerzo diario del laburante."
+    }
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 44.41,
+   "potencial": null,
+   "caption": "Jonatan Viale expuso que un solo senador tiene 27 asesores con sueldos de 2.500.000 pesos y bonos millonarios. Los números que paga el contribuyente.\n\n📰 Fuente: Pan y circo (Jonatan Viale), Radio Rivadavia\n🎧 Audio: Pan y circo (Jonatan Viale), Radio Rivadavia · 10/12/2026\n\n#Senado #Casta #JonatanViale #Milei #VaraLibertaria",
+   "titulo_youtube": "Viale expuso 27 asesores para un solo senador en el Congreso",
+   "trial": false,
+   "musica": "sidewalk-sway.mp3",
+   "brazos": [
+    [
+     "formato",
+     "dato_bomba"
+    ],
+    [
+     "hora",
+     "23:34"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "duracion",
+     "medio"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 81
   }
  },
  "brazos": {
@@ -7478,7 +7712,7 @@
    "medio": {
     "ok": 0.2085,
     "mal": 1.1915,
-    "usos": 9
+    "usos": 10
    }
   },
   "tono": {
@@ -7771,6 +8005,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "23:34": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   },
   "voz": {
@@ -7782,7 +8021,7 @@
    "gemini:Fenrir": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 17
+    "usos": 18
    },
    "gemini:Puck": {
     "ok": 0.93,
@@ -7913,7 +8152,7 @@
    "dato_bomba": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 4
+    "usos": 5
    },
    "antes_ahora": {
     "ok": 0.0,
@@ -7960,7 +8199,7 @@
    "v2": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 14
+    "usos": 15
    }
   }
  },
@@ -11224,6 +11463,70 @@
    ],
    "fondo": "foto",
    "issue": 78
+  },
+  "placa-20261210-233338-milei-lanzo-la-campana-b": {
+   "id": "placa-20261210-233338-milei-lanzo-la-campana-b",
+   "estado": "muestra",
+   "creado": "2026-12-10T23:33:59-03:00",
+   "programado": "2026-12-10T23:32:36-03:00",
+   "hora": "23:32",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei lanzó la campaña bonaerense de LLA",
+    "titulo": "",
+    "pregunta": "¿Vamos bien o vamos mal?",
+    "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a80ead5e9a",
+    "titulo": "Milei lanzó la campaña bonaerense de LLA",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "El Destape",
+     "La Prensa Digital",
+     "La Noticia Web",
+     "Diario Popular",
+     "Diario El Norte - San Nicolás",
+     "A24.com",
+     "Diario Panorama",
+     "Semanario Argentino Miami",
+     "Flipr.news"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/milei-hizo-un-retorno-a-las-bases-y-lanzo-su-campana-por-la-reeleccion-confrontando-con-el-kirchnerismo/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "diario"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 80
   }
  },
  "fotos_pedidas": {
