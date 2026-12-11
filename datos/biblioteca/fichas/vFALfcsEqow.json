@@ -1,0 +1,87 @@
+{
+ "tema": "Reacción en vivo a operativos policiales duros en Bogotá contra delincuentes",
+ "es_politico": true,
+ "gancho": {
+  "texto": "172 capturados en Bogotá, golpe contundente contra la criminalidad",
+  "visual": "Conductor de noticiero hablando con placa de detenciones",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Un número grande de detenciones en los primeros segundos genera impacto y expectativa de acción"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación de cifras de capturados y tono firme contra delincuentes"
+  },
+  {
+   "seg": 7,
+   "funcion": "prueba",
+   "que_pasa": "Imágenes de operativos callejeros y careos con detenidos"
+  },
+  {
+   "seg": 34,
+   "funcion": "escalada",
+   "que_pasa": "Reacción burlona y comentarios punzantes de la mesa de streaming"
+  },
+  {
+   "seg": 123,
+   "funcion": "remate",
+   "que_pasa": "Debate humorístico y chicanas sobre mano dura tipo Bukele"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 145,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, irónica y burlona"
+ },
+ "recursos": [
+  "Pantalla dividida (streamers arriba y abajo)",
+  "Subtitulado dinámico palabra por palabra",
+  "Zoom y recortes en rostros de detenidos",
+  "Efectos de sonido de risas y burlas"
+ ],
+ "tono": "Burlón, punzante y festivo ante el castigo a delincuentes",
+ "remate": "Si ganás te bajo la condena",
+ "que_comentan": "Divididos entre quienes celebran la mano dura y quienes critican el show mediático",
+ "formula": "operativo policial duro con declaraciones fuertes + reacción burlona de streamers en vivo",
+ "por_que_funciono": "Combina la satisfacción de ver justicia en la calle con la comedia reaccionaria y enérgica de los streamers",
+ "chicanas": [
+  {
+   "texto": "Te van a garchar en la cárcel",
+   "autor": "Streamer 1",
+   "blanco": "Detenido",
+   "minuto": "0:34",
+   "contexto": "Al ver la llegada del delincuente al operativo",
+   "tipo": "exageracion",
+   "por_que_funciona": "Genera impacto por la crudeza y el contraste con el entorno formal"
+  },
+  {
+   "texto": "Boludo ni Bukele, o sea el tigre inventó esto",
+   "autor": "Streamer central",
+   "blanco": "Modelo de seguridad",
+   "minuto": "1:35",
+   "contexto": "Comparando los operativos con el estilo de El Salvador",
+   "tipo": "comparacion",
+   "por_que_funciona": "Usa una referencia regional fuerte para exagerar la situación"
+  }
+ ],
+ "transcripcion": "[0:00] 172 capturados en Bogotá, golpe contundente contra la criminalidad. [0:07] A los criminales no los vamos a dejar dormir tranquilos [0:34] Te van a garchar en la cárcel [1:35] Boludo ni Bukele, el tigre inventó esto [2:24] Si ganás te bajo la condena",
+ "id": "vFALfcsEqow",
+ "canal": "Carajo",
+ "canal_id": "UC4mdhKZXjrKoq5aVG6juHEg",
+ "bando": "afin",
+ "titulo": "EL TIGRE ABELARDO NO PARA DE METER PRESOS A LOS DELINCUENTES Y TOREARLOS",
+ "fecha": "2026-11-02T19:13:40Z",
+ "vistas": 34357,
+ "likes": 2222,
+ "comentarios": 80,
+ "dur": 146,
+ "formato": "corto",
+ "x": 3.49,
+ "x_debate": 0.82,
+ "url": "https://www.youtube.com/watch?v=vFALfcsEqow",
+ "analizado": "2026-12-11T06:29:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

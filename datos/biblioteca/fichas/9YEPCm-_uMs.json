@@ -1,0 +1,71 @@
+{
+ "tema": "Anécdota sobre el parentesco de un funcionario con Guido Brusco y anécdotas de infancia",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Te voy a contar cosas que no vas a poder creer, eh. Recibimos invitación de Eni, una reunión con Guido Brusco.",
+  "visual": "Primer plano de un hombre hablando ante el micrófono con camisa blanca y corbata oscura",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera curiosidad inmediata al prometer una revelación insólita y personal vinculada a figuras públicas."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Promete contar un dato increíble sobre Guido Brusco y una reunión."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Explica el vínculo familiar sorpresivo y la reunión con el presidente y ministros."
+  },
+  {
+   "seg": 37,
+   "funcion": "giro",
+   "que_pasa": "Brusco descubre que tienen parientes en común y conexiones lejanas."
+  },
+  {
+   "seg": 140,
+   "funcion": "remate",
+   "que_pasa": "Reflexión humorística sobre la coincidencia de ser primos lejanos y la reacción emotiva."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 171,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Conversacional, fluida, con tono de anécdota cercana y reflexiva"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "pantalla dividida",
+  "gesticulación expresiva"
+ ],
+ "tono": "Anécdota cercana, humorística y sorprendente",
+ "remate": "La verdad que tenemos dos primos increíbles, ¿no?",
+ "que_comentan": "Genera asombro por las coincidencias familiares y comentarios sobre las historias insólitas de políticos y empresarios.",
+ "formula": "promesa de misterio + anécdota personal insólita + giro familiar inesperado + remate reflexivo",
+ "por_que_funciono": [
+  "Usa una narrativa personal y cercana que genera intriga desde el inicio.",
+  "Conecta una situación cotidiana con figuras de peso público mediante una coincidencia sorprendente.",
+  "Mantiene un ritmo dinámico y expresivo que atrapa al espectador."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Te voy a contar cosas que no vas a poder creer, eh. Recibimos invitación de Eni, una reunión con Guido Brusco. [0:05] Sí, o u de Eni. Pero es un tipo como el número dos de Eni, ese es Guido Brusco. Este es Guido Brusco. Es un primo cuarto. [0:13] ¿Sabías? No, nada, nada. Viene Unetano, Taola, Marín, qué sé yo, nos interesaría trabajar en Argentina en el LNG. [0:20] Okay. ¿Cuándo vienen y firmamos en IPF? Tiene una reunión con el presidente Milei, jefe de gabinete era Guillermo Francos. [0:27] Le digo a Francos, ¿sabes cuál es la coincidencia que tengo con Descalci, el CEO? [0:32] Que la mamá de él era argentina y la mía es italiana. [0:36] Guido Brusco, que estaba ahí, dice, ah, yo tengo parientes en Argentina. [0:40] ¿En serio? En La Plata. Pero yo soy de La Plata. [0:43] ¿Cómo se llaman? Pascarela. Boludo, ¿me estás jodiendo? En inglés, ¿no? [0:47] Son mis primos. No, son los míos. [0:49] Tenemos la reunión con Milei y vamos después al restaurante. [0:52] Entonces la llamo por videoconferencia con el celular. [0:55] Le digo, ¿qué hacés, mamá? Escuchame. [0:57] Me parece que somos parientes de él. [0:59] Y me dice, Horacio, es igual a nosotros, a los primos y de él. [1:02] Entonces empieza a hablar con él y terminamos que la bisabuela de él era la hermana de mi bisabuela. [1:09] De un pueblito que se llama Casteluccio Inferiore, que hay 3000 habitantes. [1:15] En el momento del final de la guerra deciden emigrar a la Argentina y la bisabuela de él se queda en Casteluccio Inferiore. [1:23] De ahí nace Guido Brusco y del otro lado nace yo. [1:27] Y se tenía que dar la super casualidad que yo llegué al líder de IPF, que esté muy cerca de arriba del liderazgo de Eni y que firmemos un contrato, unamos a nuestras bisabuelas que se separaron a través del gas del LNG.",
+ "id": "9YEPCm-_uMs",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "De una historia familiar en Italia a un encuentro inesperado en YPF 🇮🇹",
+ "fecha": "2026-12-03T16:00:20Z",
+ "vistas": 33780,
+ "likes": 1541,
+ "comentarios": 65,
+ "dur": 173,
+ "formato": "corto",
+ "x": 17.27,
+ "x_debate": 1.27,
+ "url": "https://www.youtube.com/watch?v=9YEPCm-_uMs",
+ "analizado": "2026-12-11T06:29:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

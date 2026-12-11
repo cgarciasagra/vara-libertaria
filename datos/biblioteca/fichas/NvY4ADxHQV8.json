@@ -1,0 +1,112 @@
+{
+ "tema": "Robertoito Funes Ugarte increpa a un empleado gastronómico que le pide esperar",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Sabes lo que es Crostitas? Es un local de... sándwiches",
+  "visual": "Primer plano del conductor sonriendo con auriculares y placa zócalo de la noticia",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una situación de conflicto y contradicción de una figura pública."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el caso de Robertoito Funes Ugarte en Crostitas."
+  },
+  {
+   "seg": 23,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el video crudo del incidente donde el empleado pide esperar."
+  },
+  {
+   "seg": 30,
+   "funcion": "escalada",
+   "que_pasa": "Los panelistas insultan al periodista llamándolo 'bobo importante'."
+  },
+  {
+   "seg": 55,
+   "funcion": "remate",
+   "que_pasa": "Reflexionan sobre la empatía y la postura ideológica del personaje."
+  },
+  {
+   "seg": 116,
+   "funcion": "cierre",
+   "que_pasa": "Muestran el crecimiento masivo en redes del local tras el hecho."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 113,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "dinámica, irónica, conversacional"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "placa zócalo",
+  "zoom en la cara",
+  "apodo"
+ ],
+ "tono": "irónico y crítico",
+ "remate": "un abrazo al pibe, no sé ni cómo se llama, el pivito que estaba ahí laburando",
+ "que_comentan": "Los comentarios celebran la actitud del trabajador y atacan a Robertoito Funes Ugarte desde el bando opositor.",
+ "formula": "presentación de polémica + video evidencia + insulto/apodo + validación de la víctima laborante",
+ "por_que_funciono": "Combina una agresión de una figura pública con un trabajador común, genera empatía instantánea y muestra una victoria popular (crecimiento de seguidores del local).",
+ "chicanas": [
+  {
+   "texto": "Un bobo importante, un bobo importante",
+   "autor": "Panelista (Roberto)",
+   "blanco": "Robertoito Funes Ugarte",
+   "minuto": "0:32",
+   "contexto": "Tras ver al periodista pedir que no lo hagan esperar",
+   "tipo": "apodo",
+   "por_que_funciona": "Reduce con humor e insulto directo la autoridad moral del personaje."
+  },
+  {
+   "texto": "El que piensa distinto que yo, echalo, no tiene derecho, que se muera",
+   "autor": "Conductor",
+   "blanco": "Robertoito Funes Ugarte",
+   "minuto": "1:41",
+   "contexto": "Ironizando sobre la postura ideológica libertaria",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa la exageración para ridiculizar el discurso del rival político."
+  }
+ ],
+ "transcripcion": "[0:00] Sabes lo que es Crostitas? Es un local de comida, de sándwiches... [0:23] Dame un momento, por favor... [0:30] La simpatía no la tiene pobrecito, dejémoslo. Un bobo importante... [0:56] Que esorete... [1:16] Estaba atendiendo a los clientes y logró una campaña de marketing tremenda... [1:49] Un abrazo al pibe.",
+ "afirmaciones": [
+  {
+   "texto": "crostitas pasó de tener pocos seguidores a 171 mil seguidores",
+   "quien": "Panelista",
+   "minuto": "1:24",
+   "dato": "171000 seguidores",
+   "se_puede_contrastar": true,
+   "con_que": "Estadísticas de Instagram de la cuenta @crostitas.alpaso"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La casta y los comunicadores afines carecen de empatía con los trabajadores",
+   "quien": "Panelistas de El Destape",
+   "datos_citados": [
+    "Crecimiento de seguidores del local gastronómico",
+    "Reacción del empleado pidiendo paciencia"
+   ]
+  }
+ ],
+ "id": "NvY4ADxHQV8",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "Ari Lijalad sobre el \"Crostita gate\": \"La empatía le ganó al odio de Robertito Funes\"",
+ "fecha": "2026-11-23T18:46:21Z",
+ "vistas": 202611,
+ "likes": 8030,
+ "comentarios": 955,
+ "dur": 112,
+ "formato": "corto",
+ "x": 12.33,
+ "x_debate": 1.55,
+ "url": "https://www.youtube.com/watch?v=NvY4ADxHQV8",
+ "analizado": "2026-12-11T06:27:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

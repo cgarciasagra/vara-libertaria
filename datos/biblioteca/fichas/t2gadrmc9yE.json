@@ -1,0 +1,113 @@
+{
+ "tema": "Entrevista a vecinos y comerciantes afectados tras un corte de luz y desastres en Lanús por C5N",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Nunca viví algo así en mi vida, nunca.",
+  "visual": "Primer plano de mujer llorando hablando a la cámara de C5N con gente detrás",
+  "tipo": "indignacion",
+  "por_que_engancha": "Comienza directamente con una declaración emocional fuerte de vulnerabilidad y sorpresa que genera empatía inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Testimonio desgarrador de vecina afectada por falta de luz y pérdida total de mercadería."
+  },
+  {
+   "seg": 40,
+   "funcion": "escalada",
+   "que_pasa": "La vecina denuncia abandono estatal y menciona casos graves no atendidos (pozos abiertos)."
+  },
+  {
+   "seg": 101,
+   "funcion": "prueba",
+   "que_pasa": "Intervención de comerciante varón llamando a la solidaridad popular frente a la ausencia del Estado."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 133,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Emotiva, alterada, alta energía de reclamo e indignación"
+ },
+ "recursos": [
+  "Primer plano de la cara",
+  "Micrófono identificable del medio (C5N)",
+  "Testimonios cruzados en la calle",
+  "Zócalos en pantalla con ubicación (Lanús)"
+ ],
+ "tono": "Denuncia social / Indignación",
+ "remate": "La idea es que la gente nos dé una mano, porque el municipio, el Estado, no nos va a dar una mano.",
+ "que_comentan": "Debate político intenso sobre la gestión local y la responsabilidad estatal entre seguidores de distintos sectores.",
+ "formula": "testimonio desgarrador de vecino afectado + crítica abierta a la inacción del Estado local",
+ "por_que_funciono": [
+  "Uso de testimonios genuinos y enojados en primera persona",
+  "Conexión directa con un problema cotidiano y sensible (cortes de luz y pérdidas)",
+  "Ritmo dinámico y carga emocional alta de los entrevistados"
+ ],
+ "chicanas": [
+  {
+   "texto": "El pozo de mierda todavía está destapado. Nadie vino. Nadie, ni le tomaron la denuncia en la comisaría",
+   "autor": "Vecina entrevistada",
+   "blanco": "Autoridades policiales y municipales",
+   "minuto": "0:47",
+   "contexto": "Reclamos por la falta de respuesta ante accidentes en la zona",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa lenguaje coloquial fuerte y directo para evidenciar desidia oficial"
+  },
+  {
+   "texto": "Porque el Estado, el municipio, nadie nos va a dar una mano",
+   "autor": "Comerciante varón",
+   "blanco": "El Estado y el municipio de Lanús",
+   "minuto": "1:10",
+   "contexto": "Justificación de la necesidad de organizarse entre vecinos",
+   "tipo": "otra",
+   "por_que_funciona": "Sintetiza el descontento generalizado con la administración local"
+  }
+ ],
+ "transcripcion": "[0:00] Nunca viví algo así en mi vida, nunca. [0:03] Y además tengo fábrica de pastas desde ayer a las 10 de la mañana. [0:08] Obviamente que estoy sin luz. [0:09] Obviamente que lo mío es nada al lado de lo que pasó, pero estoy sin nada de mercadería. [0:15] Todo al tacho. Absolutamente todo. [0:18] No sé cuándo voy a abrir. [0:21] Tengo cuatro empleados, no sé qué les voy a decir cuando tenga que pagarles. [0:26] Me deben estar esperando los proveedores... [0:33] Respuestas y justicia, porque hay gente muerta, hay gente quemada. [0:41] Hace dos semanas se cayó una chica en un pozo en la puerta de Monte Chingolo, no vino nadie. [0:47] El pozo de mierda todavía está destapado, nadie vino. [0:52] Nadie, ni le tomaron la denuncia en la comisaría a la chica. [1:02] La idea de nosotros hoy es el siguiente, como comerciante es darle una mano a la gente que más lo necesita. [1:08] ¿Quién nos va a dar una mano? La misma gente, porque el Estado, el municipio, nadie nos va a dar una mano.",
+ "afirmaciones": [
+  {
+   "texto": "Tengo fábrica de pastas desde ayer a las 10 de la mañana que estoy sin luz",
+   "quien": "Vecina entrevistada",
+   "minuto": "0:04",
+   "dato": "Corte de luz prolongado en fábrica",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de cortes de suministro eléctrico de la empresa distribuidora en la zona"
+  },
+  {
+   "texto": "Hace dos semanas se cayó una chica en un pozo en la puerta de Monte Chingolo",
+   "quien": "Vecina entrevistada",
+   "minuto": "0:41",
+   "dato": "Accidente en pozo sin reparar",
+   "se_puede_contrastar": true,
+   "con_que": "Registros policiales o de emergencias médicas de la zona"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La ayuda y la solución a las catástrofes y pérdidas deben venir de la solidaridad vecinal y no del Estado.",
+   "quien": "Comerciante varón",
+   "datos_citados": [
+    "Pérdida de locales, viviendas, mercadería y luz en el vecindario"
+   ]
+  }
+ ],
+ "id": "t2gadrmc9yE",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "VECINOS en LANÚS: “Necesitamos RESPUESTAS y JUSTICIA”",
+ "fecha": "2026-11-15T04:46:14Z",
+ "vistas": 45601,
+ "likes": 1830,
+ "comentarios": 290,
+ "dur": 95,
+ "formato": "corto",
+ "x": 6.61,
+ "x_debate": 3.28,
+ "url": "https://www.youtube.com/watch?v=t2gadrmc9yE",
+ "analizado": "2026-12-11T06:27:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,78 @@
+{
+ "tema": "Encuesta de intención de voto para el 2027 que da ganador a Axel Kicillof",
+ "es_politico": true,
+ "gancho": {
+  "texto": "También salió publicado en Clarín el fin de semana que Kicillof arrasó con el 48,9 en un simulacro de interna en el peronismo.",
+  "visual": "Primer plano del conductor hablando a cámara con micrófono de radio, texto grande 'LE GANARÍA A TODOS'",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Un título contundente sobre una interna política fuerte genera sorpresa y curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El conductor lee la encuesta de Clarín sobre el simulacro peronista."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Menciona al centro de estudios CELAG y repasa los porcentajes."
+  },
+  {
+   "seg": 26,
+   "funcion": "prueba",
+   "que_pasa": "Desglosa las preferencias de candidatos opositores y la diferencia con Cristina Kirchner."
+  },
+  {
+   "seg": 50,
+   "funcion": "escalada",
+   "que_pasa": "Enumera el puntaje de los demás dirigentes políticos."
+  },
+  {
+   "seg": 110,
+   "funcion": "remate",
+   "que_pasa": "Cierra afirmando categóricamente que Kicillof le ganaría a todos."
+  },
+  {
+   "seg": 113,
+   "funcion": "cierre",
+   "que_pasa": "Placa final de redes sociales de Radio Mitre."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 83,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Velocidad media-alta, tono periodístico informativo, con énfasis en los números."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "placa con texto central",
+  "gráficos de fondo cambiantes",
+  "gesticulación con papeles"
+ ],
+ "tono": "periodístico",
+ "remate": "Le ganaría Kicillof a todos.",
+ "que_comentan": "Debate político polarizado entre partidarios y detractores del kirchnerismo.",
+ "formula": "dato de encuesta sorpresivo + desglose de números de contrincantes + conclusión tajante",
+ "por_que_funciono": "Combina información de encuestas electorales de alto impacto, un ritmo sostenido de lectura de datos precisos y un título potente en pantalla.",
+ "chicanas": [],
+ "transcripcion": "[0:00] También salió publicado en Clarín el fin de semana que Kicillof arrasó con el 48,9 en un simulacro de interna en el peronismo. [0:10] El centro de estudio CELAG dice acá Clarín cercano al kirchnerismo... [0:20] Es el kirchnerismo puro. [0:26] Preferencias de candidatos opositores para 2027: Axel Kicillof le estaría ganando la interna a todos los otros candidatos... [0:44] A Cristina Kirchner le saca 30 puntos de diferencia. [0:51] Sergio Massa 14, Miriam Bregman 5, Grabois 3, Natalia de la Sota 2... [1:10] Le ganaría Kicillof a todos.",
+ "id": "eTFWYok2gT0",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Eduardo Feinmann reveló quien \"arrasó\" en simulacro de interna peronista frente a las presidenciales",
+ "fecha": "2026-12-07T11:34:04Z",
+ "vistas": 33559,
+ "likes": 492,
+ "comentarios": 100,
+ "dur": 82,
+ "formato": "corto",
+ "x": 18.06,
+ "x_debate": 3.36,
+ "url": "https://www.youtube.com/watch?v=eTFWYok2gT0",
+ "analizado": "2026-12-11T06:28:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

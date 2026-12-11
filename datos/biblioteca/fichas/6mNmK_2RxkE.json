@@ -1,0 +1,104 @@
+{
+ "tema": "Debate sobre la moral y política de Estado con cruce picante en panel televisivo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "OTRO LIBERTARIO CON COLA DE PAJA: LA ESQUIVÓ LA PREGUNTA A THELMA FARDIN Y ELLA LE PINTÓ LA CARA",
+  "visual": "Zócalo llamativo con tipografía grande y un emoji de gota, rostro de panelista golpeado digitalmente y conductora gesticulando con énfasis",
+  "tipo": "conflicto",
+  "por_que_engancha": "Combina acusación directa en placa ('cola de paja'), un personaje golpeado de forma llamativa y un conflicto de género/política que genera fricción instantánea."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Zócalo provocador con la conductora interpelando de entrada."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Intercambio tenso sobre conceptos de moral y política."
+  },
+  {
+   "seg": 25,
+   "funcion": "escalada",
+   "que_pasa": "Discusión sobre la aplicación de conceptos abstractos frente a hechos de violencia."
+  },
+  {
+   "seg": 50,
+   "funcion": "giro",
+   "que_pasa": "El invitado intenta esquivar con ironía y la conductora contraataca."
+  },
+  {
+   "seg": 90,
+   "funcion": "remate",
+   "que_pasa": "Risas irónicas, cierre cortante y tensión en el panel."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 110,
+  "cortes_por_10s": 7,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Rápida, confrontativa, irónica y con tonos elevados de discusión."
+ },
+ "recursos": [
+  "Zócalo fijo con título impactante",
+  "Efecto de maquillaje/golpe en la cara del invitado",
+  "Pantalla dividida con reacciones cruzadas",
+  "Primeros planos gestuales de la conductora",
+  "Risas de fondo"
+ ],
+ "tono": "Confrontativo, irónico, periodístico de debate político",
+ "remate": "La discusión se diluye entre chicanas cruzadas sobre la 'moral' y la dificultad de responder.",
+ "que_comentan": "Genera polarización en los comentarios entre seguidores de la postura liberal y simpatizantes del espacio crítico, debatiendo sobre quién ganó el cruce verbal.",
+ "formula": "Zócalo con acusación fuerte + pregunta punzante no respondida + repetición de fragmentos del cruce con chicana final",
+ "por_que_funciono": "1. El gancho visual y textual del zócalo genera curiosidad inmediata. 2. El ritmo dinámico de cortes expone la incomodidad del invitado. 3. La confrontación directa sobre un tema sensible atrapa la atención del espectador.",
+ "chicanas": [
+  {
+   "texto": "¿Cuál es la moral en esta apologética de la violencia de ese video, por ejemplo?",
+   "autor": "Conductora",
+   "blanco": "Invitado libertario",
+   "minuto": "0:25",
+   "contexto": "Ante la falta de respuesta sobre el 3%",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone la contradicción del interlocutor con una pregunta punzante."
+  }
+ ],
+ "transcripcion": "[0:00] sacar un libro que se llama La moral como política de Estado... [0:25] ¿Cuál es la moral en esta apologética de la violencia de ese video... [0:50] Hablar una mañana tan esotérica que me cuesta responderte... [1:10] La pregunta es algo muy esotérico... [1:30] ¿Qué es el factor esotérico para vos? [1:50] Escuchá, Javier...",
+ "afirmaciones": [
+  {
+   "texto": "La moral como política de Estado viene de un concepto que trae Lacoff, que es como esta idea del padre estricto",
+   "quien": "Conductora",
+   "minuto": "1:38",
+   "dato": "Referencia teórica a George Lakoff",
+   "se_puede_contrastar": true,
+   "con_que": "Textos de Lakoff sobre teoría política y moral familiar"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La moralidad en la política de Estado debe analizarse desde marcos conceptuales claros y no desde la evasión.",
+   "quien": "Conductora",
+   "datos_citados": [
+    "Conceptos de Lakoff",
+    "Videos de violencia analizados en el programa"
+   ]
+  }
+ ],
+ "id": "6mNmK_2RxkE",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "OTRO LIBERTARIO CON COLA DE PAJA: LA ESQUIVÓ LA PREGUNTA A THELMA FARDIN Y ELLA LE PINTÓ LA CARA 🔥",
+ "fecha": "2026-12-07T12:30:14Z",
+ "vistas": 77857,
+ "likes": 2467,
+ "comentarios": 267,
+ "dur": 113,
+ "formato": "corto",
+ "x": 9.06,
+ "x_debate": 1.26,
+ "url": "https://www.youtube.com/watch?v=6mNmK_2RxkE",
+ "analizado": "2026-12-11T06:27:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
