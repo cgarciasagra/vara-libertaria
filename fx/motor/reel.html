@@ -588,9 +588,9 @@ window.portada = async function () {
   await new Promise(r => requestAnimationFrame(() => r()));
   return true;
 };
-/* PORTADA DE DOS IMÁGENES (10/12): la que más vistas saca en el perfil. Arriba el protagonista, abajo el otro lado (con
-   círculo rojo si es una cara), la frase gigante en la franja del medio (la que también se ve en la grilla 4:5), el logo
-   y el marco del color del canal. */
+/* PORTADA DE DOS IMÁGENES (10/12): la que más vistas saca en el perfil. Arriba el protagonista, abajo el otro lado,
+   la frase gigante en la franja del medio (la que también se ve en la grilla 4:5) con la palabra clave en amarillo,
+   el logo y el marco del color del canal. */
 async function portadaDoble(P, m, m2) {
   ['gr-top', 'gr-bot', 'vin', 'tinte'].forEach(k => { if ($(k)) $(k).style.opacity = 0; });   // la portada lleva su propia franja
   if (m.tipo === 'video') await buscarExacto(m, 0);
@@ -603,19 +603,17 @@ async function portadaDoble(P, m, m2) {
   let g = cx.createLinearGradient(0, 860, 0, 1360);                         // franja del texto
   g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.3, 'rgba(0,0,0,.86)'); g.addColorStop(.7, 'rgba(0,0,0,.86)'); g.addColorStop(1, 'rgba(0,0,0,0)');
   cx.fillStyle = g; cx.fillRect(0, 860, W, 500);
-  if (P.circulo) {                                                            // círculo rojo en la cara de abajo
-    cx.save(); cx.lineWidth = 18; cx.strokeStyle = T.ac2 || '#E3141B'; cx.shadowColor = 'rgba(0,0,0,.8)'; cx.shadowBlur = 0;
-    cx.beginPath(); cx.arc(W / 2, 1560, 250, 0, Math.PI * 2); cx.stroke();
-    cx.lineWidth = 6; cx.strokeStyle = '#000'; cx.beginPath(); cx.arc(W / 2, 1560, 262, 0, Math.PI * 2); cx.stroke(); cx.restore();
-  }
   cx.save(); cx.lineWidth = 32; cx.strokeStyle = T.ac || '#FFD400'; cx.strokeRect(0, 0, W, H); cx.restore();   // marco
   let d = $('portadaCapa');
   if (!d) { d = h('div', ''); d.id = 'portadaCapa'; $('R').insertBefore(d, $('marca')); }
   d.classList.add('doble');
-  const ac = String(P.acento || '').replace(/[¿?¡!.,;:"]/g, '').toLowerCase();
+  // 10/12 (muestra #341): si el acento de la IA no coincidía EXACTO con una palabra ("contra petroleras"), no se pintaba
+  // ninguna. Ahora vale cualquier palabra del acento, y si ninguna está en la frase, la más larga: siempre hay amarillo.
+  const lim = w => w.replace(/[¿?¡!.,;:"]/g, '').toLowerCase();
   const pal = String(P.texto).split(/\s+/).filter(Boolean);
-  const clave = ac || (pal.slice().sort((a, b) => b.length - a.length)[0] || '').replace(/[¿?¡!.,;:"]/g, '').toLowerCase();
-  d.innerHTML = '<div class="ptxt">' + pal.map(w => '<span class="' + (w.replace(/[¿?¡!.,;:"]/g, '').toLowerCase() === clave ? 'ac' : '') + '">' + esc(w) + '</span>').join(' ') + '</div>' +
+  let claves = new Set(String(P.acento || '').split(/\s+/).map(lim).filter(w => pal.some(x => lim(x) === w)));
+  if (!claves.size) claves = new Set([lim(pal.slice().sort((a, b) => b.length - a.length)[0] || '')]);
+  d.innerHTML = '<div class="ptxt">' + pal.map(w => '<span class="' + (claves.has(lim(w)) ? 'ac' : '') + '">' + esc(w) + '</span>').join(' ') + '</div>' +
     (P.etiqueta ? '<div class="pchip"><i></i>' + esc(P.etiqueta) + '</div>' : '');
   const t = d.querySelector('.ptxt'); ajustar(t, 980, 400, 200, 90);
   await new Promise(r => requestAnimationFrame(() => r()));
