@@ -7521,6 +7521,11 @@
    "fecha": "2026-12-10T17:51:03-03:00",
    "tipo": "v2_sin_guion",
    "detalle": "el verificador rechazó 3 guiones: el gancho muestra a victoria-villarruel pero no lo nombra: decí su apellido en el gancho hablado o en pantalla | dos bloques clip seguidos: entre tramo y tramo va un bloque tuyo que agregue algo nuevo | la cita suena 25 s y tenés solo 119 palabras habladas: hacen fa"
+  },
+  {
+   "fecha": "2026-12-10T22:36:46-03:00",
+   "tipo": "v2_sin_guion",
+   "detalle": "el verificador rechazó 4 guiones: el gancho no tiene cara: poné en imagen.persona al protagonista (un columnista, que habla en el clip) y nombralo en el gancho"
   }
  ],
  "usadas": [
@@ -10526,6 +10531,70 @@
    ],
    "fondo": "foto",
    "issue": 73
+  },
+  "placa-20261210-223542-milei-lanzo-la-campana-b": {
+   "id": "placa-20261210-223542-milei-lanzo-la-campana-b",
+   "estado": "muestra",
+   "creado": "2026-12-10T22:35:50-03:00",
+   "programado": "2026-12-10T22:35:36-03:00",
+   "hora": "22:35",
+   "tipo": "titular",
+   "motor": "plantilla",
+   "placa": {
+    "elegida": 0,
+    "tipo": "titular",
+    "titular": "Milei lanzó la campaña bonaerense de LLA",
+    "titulo": "",
+    "pregunta": "¿Esto te parece bien o mal?",
+    "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇",
+    "_plantilla": true
+   },
+   "caption": "Milei lanzó la campaña bonaerense de LLA 👀\n\n¿Vos qué decís? 👇\n\n📰 Fuente: Infobae, Clarin.com, El Destape\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "a80ead5e9a",
+    "titulo": "Milei lanzó la campaña bonaerense de LLA",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "Clarin.com",
+     "El Destape",
+     "La Prensa Digital",
+     "La Noticia Web",
+     "Diario Popular",
+     "Diario El Norte - San Nicolás",
+     "A24.com",
+     "Diario Panorama",
+     "Semanario Argentino Miami",
+     "Flipr.news"
+    ],
+    "link": "https://www.infobae.com/politica/2026/12/10/milei-hizo-un-retorno-a-las-bases-y-lanzo-su-campana-por-la-reeleccion-confrontando-con-el-kirchnerismo/",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "titular"
+    ],
+    [
+     "placa_fondo",
+     "foto"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ]
+   ],
+   "fondo": "foto",
+   "issue": 75
   }
  },
  "fotos_pedidas": {
