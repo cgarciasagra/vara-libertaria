@@ -465,6 +465,45 @@ def eventos_sonido(spec):
 
 
 
+def _cara_rival(rid, g, c):
+    """Ruta (relativa a motor/) de una foto libre y verificada de la figura pública que representa al OTRO LADO de la
+    noticia (quien la critica o la sufre), o None. La IA elige el nombre; la foto sale de fx.caras (Wikidata/Commons)."""
+    try:
+        from .portadas import _gemini_vision
+        n = g.get("noticia") or {}
+        tema = "%s. %s" % (n.get("titulo", "") if isinstance(n, dict) else str(n), g.get("tesis", ""))
+        ya = ", ".join(g.get("personas") or [])
+        pedido = ("Noticia argentina: «%s». Ya aparece: %s.\nPara la portada del video necesito la CARA DEL OTRO LADO: la figura "
+                  "pública argentina más conocida que encarna a quienes critican, resisten o sufren esta medida (por ejemplo, para "
+                  "los gremios docentes, Roberto Baradel; para la CGT, su secretario general). Tiene que ser una persona real, "
+                  "conocida y directamente relacionada con ESTE tema. Si no hay una clara, NADIE.\nRespondé SOLO un JSON "
+                  "{\"nombre\": \"Nombre Apellido\" o \"NADIE\", \"motivo\": \"...\"}" % (tema[:400], ya or "nadie"))
+        txt = _gemini_vision([{"text": pedido}], c)
+        m = re.search(r"\{.*\}", txt or "", re.S)
+        nombre = (json.loads(m.group(0)).get("nombre") or "").strip() if m else ""
+        if not nombre or nombre.upper() == "NADIE" or len(nombre.split()) < 2:
+            return None
+        if any(norm(nombre.split()[-1]) in norm(p) for p in (g.get("personas") or [])):
+            return None
+        from fx import caras
+        from . import bancos
+        k = caras.buscar(nombre)
+        v = bancos.catalogo().get(k) if k else None
+        ruta = os.path.join(RAIZ, v["archivo"]) if v else ""
+        if not ruta or not os.path.exists(ruta):
+            log("Portada: no encontré foto libre de %s" % nombre)
+            return None
+        import shutil
+        os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+        dest = os.path.join(MOTOR, "spec", "rival_%s%s" % (rid, os.path.splitext(ruta)[1].lower() or ".jpg"))
+        shutil.copyfile(ruta, dest)
+        log("Portada: abajo va %s (el otro lado de la noticia)" % nombre)
+        return "spec/" + os.path.basename(dest)
+    except Exception as e:
+        log("Portada: sin cara del otro lado (%s)" % str(e)[:100])
+        return None
+
+
 def portada_reel(rid, spec, g, c, destino, _intento=0, _evitar=()):
     """PORTADA VERTICAL DEL REEL (Instagram, Facebook y YouTube Shorts): la misma lógica que las miniaturas de YouTube de
     los canales que más crecen. Foto REAL grande de la persona con emoción, la otra persona o la escena del tema, flecha
@@ -490,8 +529,13 @@ def portada_reel(rid, spec, g, c, destino, _intento=0, _evitar=()):
     cara = caras[0]
     # no siempre dos caras: muchas veces va la cara + lo que se nombra en el video (la celda, los billetes, el Congreso)
     segunda = next((s for s in caras[1:] if s != cara), None)
+    if not segunda and not _intento:
+        # 10/12 (dueño): las portadas con DOS imágenes (arriba y abajo) son las que más vistas sacan ("Cristina y su ancla"
+        # 1.874, "¿Atletismo olímpico…?" 1.403 contra 98 de una sola cara). Si el guion no trae otra persona, va la cara
+        # del OTRO LADO de la noticia (los gremios docentes → Baradel), con foto libre verificada.
+        segunda = _cara_rival(rid, g, c)
     k0 = int(hashlib.md5((rid + "x").encode()).hexdigest(), 16)
-    if escenas and (not segunda or k0 % 3):
+    if escenas and not segunda:
         otro = escenas[0]
     else:
         otro = segunda or (escenas[0] if escenas else None)
@@ -502,60 +546,49 @@ def portada_reel(rid, spec, g, c, destino, _intento=0, _evitar=()):
     sub = str(gb.get("tag") or "").upper()[:34]
     if not texto:
         return False
-    # 10/12 (pedido del dueño): la portada copia el formato de la PLACA que mejor funcionó en Facebook ("Milei le quitó la
-    # maquinita…"): UNA foto real a pantalla completa, UNA frase gigante abajo con la palabra clave en amarillo, el logo
-    # con @varalibertaria arriba a la izquierda y el crédito chiquito. Todo dentro de la franja 4:5 que se ve en la grilla.
     L = c.get("largo") or {}
-    acento = L.get("mini_acento", "#FFD400")
-    import re as _re
-    frase = str(gb.get("pantalla") or g.get("gancho_pantalla") or "").strip()
-    if len(frase.split()) < 3:          # una pantalla de 1-2 palabras queda pobre: se usa la voz del gancho, si es corta
-        voz = str(gb.get("voz") or "").strip().rstrip(".")
-        if 4 <= len(voz.split()) <= 10:
-            frase = voz
-    palabras = frase.split()
-    acentos = [a for a in (gb.get("acentos") or []) if a]
-    clave = None
-    for a in acentos:                     # la palabra que el guionista marcó como acento, si está en la frase
-        for w in palabras:
-            if norm(w).strip(".,;:¡!¿?") == norm(a.split()[0]).strip(".,;:¡!¿?"):
-                clave = w; break
-        if clave:
-            break
-    if not clave:                         # si no: la palabra más fuerte (la más larga que no sea relleno)
-        cands_w = [w for w in palabras if len(norm(w)) >= 5 and norm(w) not in ("porque", "cuando", "contra", "entre", "sobre")]
-        clave = max(cands_w, key=lambda w: len(w)) if cands_w else (palabras[-1] if palabras else "")
-    html_frase = " ".join(('<b>%s</b>' % H.escape(w)) if w == clave else H.escape(w) for w in palabras)
-    usuario = c.get("usuario_instagram", "")
-    credito = ""
-    for b in spec.get("beats", []):
-        if b.get("img") == cara:
-            credito = str(b.get("credito") or "")[:80]; break
+    acento, marco = L.get("mini_acento", "#FFD400"), L.get("mini_marco", "#FFD400")
+    k = int(hashlib.md5(rid.encode()).hexdigest(), 16)
+    estilo = ["arriba", "abajo"][k % 2] if otro else "sola"
+    marca = ["flecha", "circulo"][(k // 2) % 2] if otro else ""
+    if marca == "circulo" and otro in escenas and estilo != "abajo":
+        marca = "flecha"
+    a, bb = (cara, otro) if estilo != "abajo" else (otro, cara)
     css = """@font-face{font-family:Anton;src:url(fuentes/anton.ttf)}
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0a0a}
-.ph{position:absolute;left:0;right:0;top:0;height:1920px;overflow:hidden}.ph i{position:absolute;inset:0;background-size:cover;background-position:50% 25%;
- filter:saturate(1.15) contrast(1.08);transform:scale(1.04);transform-origin:50% 30%}
-#sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 46%,rgba(0,0,0,.78) 66%,rgba(0,0,0,.92) 100%)}
-#marca{position:absolute;left:62px;top:300px;display:flex;align-items:center;gap:22px}
-#marca img{width:130px;height:130px;border-radius:50%;border:4px solid ACENTO;box-shadow:0 6px 18px rgba(0,0,0,.6)}
-#marca span{font-family:Anton;font-size:52px;color:#fff;text-shadow:0 4px 12px rgba(0,0,0,.8)}
-#t{position:absolute;left:58px;right:58px;bottom:330px;font-family:Anton;text-transform:uppercase;text-align:center;color:#fff;
- font-size:150px;line-height:1.02;text-shadow:0 8px 24px rgba(0,0,0,.75)}
-#t b{color:ACENTO;font-weight:normal}
-#cred{position:absolute;right:58px;top:470px;font:600 22px/1.2 sans-serif;color:#fff;background:rgba(0,0,0,.45);padding:6px 14px;border-radius:10px;max-width:900px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#pie{position:absolute;left:62px;bottom:286px;font:700 30px/1 sans-serif;color:rgba(255,255,255,.85)}""".replace("ACENTO", acento)
+.ph{position:absolute;left:0;right:0;overflow:hidden}.ph i{position:absolute;inset:0;background-size:cover;background-position:50% 22%;
+ filter:saturate(1.35) contrast(1.15) brightness(1.05);transform:scale(1.08);transform-origin:50% 25%}
+#a{top:0;height:1080px;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent)}
+#b{top:1200px;height:720px;-webkit-mask-image:linear-gradient(0deg,#000 82%,transparent)}
+#fondo{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(14px) brightness(.4) saturate(1.3);transform:scale(1.1)}
+#banda{position:absolute;left:0;right:0;top:760px;height:600px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82) 30%,rgba(0,0,0,.82) 70%,transparent)}
+#t{position:absolute;left:60px;right:60px;top:850px;text-align:center;font-family:Anton;text-transform:uppercase;line-height:1;
+ -webkit-text-stroke:16px #000;paint-order:stroke fill;text-shadow:0 12px 0 rgba(0,0,0,.7)}
+#t .x{display:block;color:ACENTO;font-size:170px}#t .y{display:block;color:#fff;font-size:86px;margin-top:14px}
+#marco{position:absolute;inset:0;border:16px solid MARCO}
+#logo{position:absolute;right:44px;top:44px;width:120px;height:120px;border-radius:50%;border:5px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.6)}
+#fl{position:absolute;width:300px;height:180px;filter:drop-shadow(0 10px 0 rgba(0,0,0,.55))}
+#circ{position:absolute;left:290px;width:500px;height:500px;border-radius:50%;border:18px solid #E3141B;box-shadow:0 0 0 7px #000,inset 0 0 0 7px #000}"""
+    css = css.replace("ACENTO", acento).replace("MARCO", marco)
+    if marca == "flecha":   # señala la foto de abajo desde la franja del texto
+        mk = ('<svg id="fl" style="right:90px;top:1230px;transform:rotate(55deg)" viewBox="0 0 250 150"><path d="M10 40 L170 70 L160 30 L240 95 '
+              'L145 140 L155 100 L5 75 Z" fill="%s" stroke="#000" stroke-width="9" stroke-linejoin="round"/></svg>' % acento)
+    elif marca == "circulo":
+        mk = '<div id="circ" style="top:1310px"></div>'
+    else:
+        mk = ""
     from . import imagenes
     from .largo import ENCUADRE_JS
-    f = imagenes.cara(os.path.join(MOTOR, cara)) if cara else None
-    df = (' data-f="%s" data-ty="0.36" data-z="0.30"' % ",".join(str(x) for x in f)) if f else ""
-    cuerpo = ('<div class="ph"><i style="background-image:url(%s)"%s></i></div><div id="sombra"></div>' % (cara, df)) + \
-        '<div id="marca"><img src="logo.png"><span>%s</span></div>' % H.escape(usuario) + \
-        (('<div id="cred">%s</div>' % H.escape(credito)) if credito else "") + \
-        '<div id="t">%s</div>' % html_frase
-    js = """<script>const t=document.getElementById('t');let f=150;while(f>84&&(t.offsetHeight>560||t.scrollWidth>t.clientWidth+2)){f-=6;t.style.fontSize=f+'px'}
+    def dc(src, ty, z=.40):   # dónde está la cara: el encuadre la pone arriba del texto (panel de arriba) o abajo de él (panel de abajo)
+        f = imagenes.cara(os.path.join(MOTOR, src)) if src else None
+        return (' data-f="%s" data-ty="%s" data-z="%s"' % (",".join(str(x) for x in f), ty, z)) if f else ""
+    cuerpo = ('<div id="fondo" style="background-image:url(%s)"></div>' % (bb or a)) + ('<div class="ph" id="a"><i style="background-image:url(%s)"%s></i></div>' % (a, dc(a, .40))) + \
+        (('<div class="ph" id="b"><i style="background-image:url(%s)"%s></i></div>' % (bb, dc(bb, .50))) if bb else "") + \
+        '<div id="banda"></div>' + mk + '<div id="t"><span class="x">%s</span>%s</div>' % (H.escape(texto), ('<span class="y">%s</span>' % H.escape(sub)) if sub else "") + \
+        '<img id="logo" src="logo.png"><div id="marco"></div>'
+    js = """<script>const t=document.getElementById('t'),x=t.querySelector('.x');let f=170;while(f>90&&x.offsetHeight>380){f-=6;x.style.fontSize=f+'px'}
+const y=t.querySelector('.y');if(y){let g=86;y.style.whiteSpace='nowrap';while(g>44&&y.scrollWidth>t.clientWidth){g-=4;y.style.fontSize=g+'px'}}
 """ + ENCUADRE_JS + "</script>"
-    texto = frase.upper()
-    estilo, marca, a, bb = "placa", "", cara, None
     pag = os.path.join(MOTOR, "_portada_%s.html" % rid)
     open(pag, "w", encoding="utf-8").write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>%s</style></head><body class="%s">%s%s</body></html>'
                                            % (css, estilo, cuerpo, js))
