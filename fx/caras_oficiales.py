@@ -105,26 +105,23 @@ def _videos(canal, n=8):
 
 
 def _caras_del_video(ruta):
-    """Cuadro cada 2 s; de cada uno la cara más grande si es grande y nítida. Devuelve [(t, recorte_4x5, miniatura)]."""
+    """Cuadro cada 2 s; de cada uno la cara más grande si es grande y nítida. Devuelve [(t, recorte_4x5, miniatura)].
+    11/12: los cuadros los saca ffmpeg de una (antes se decodificaba todo el video: 14 minutos por documental), y se aceptan
+    caras desde el 9 % del alto (en los actos la cámara está más lejos que en un estudio de radio)."""
     import cv2
     det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-    cap = cv2.VideoCapture(ruta)
-    fps = cap.get(cv2.CAP_PROP_FPS) or 25
-    paso = int(fps * 2)
-    out, hashes, n = [], [], 0
-    while True:
-        ok = cap.grab()
-        if not ok:
-            break
-        n += 1
-        if n % paso:
-            continue
-        ok, fr = cap.retrieve()
-        if not ok:
+    tmp = tempfile.mkdtemp()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ruta, "-vf", "fps=1/2", "-q:v", "3", os.path.join(tmp, "f_%05d.jpg")],
+                   timeout=900, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    out, hashes = [], []
+    for i, fn in enumerate(sorted(glob.glob(os.path.join(tmp, "f_*.jpg")))):
+        fr = cv2.imread(fn)
+        n = (i + 1) * 2
+        if fr is None:
             continue
         H, W = fr.shape[:2]
         g = cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY)
-        fs = det.detectMultiScale(g, 1.1, 6, minSize=(int(0.14 * H), int(0.14 * H)))
+        fs = det.detectMultiScale(g, 1.1, 6, minSize=(int(0.09 * H), int(0.09 * H)))
         if not len(fs):
             continue
         x, y, w, h = max(fs, key=lambda f: f[2] * f[3])
@@ -136,14 +133,14 @@ def _caras_del_video(ruta):
         cx, cy = x + w // 2, y + h // 2
         x0 = max(0, min(W - ancho, cx - ancho // 2)); y0 = max(0, min(H - alto, cy - int(alto * 0.38)))
         rec = fr[y0:y0 + alto, x0:x0 + ancho]
-        if rec.shape[1] < 300 or rec.shape[0] < 360:
+        if rec.shape[1] < 260 or rec.shape[0] < 320:
             continue
         hsh = _dhash(fr[y:y + h, x:x + w])
         if any(bin(hsh ^ o).count("1") <= 6 for o in hashes):
             continue                                   # casi igual a otra ya elegida
         hashes.append(hsh)
-        out.append((round(n / fps), rec, fr[y:y + h, x:x + w]))
-    cap.release()
+        out.append((n, rec, fr[y:y + h, x:x + w]))
+    shutil.rmtree(tmp, ignore_errors=True)
     if len(out) > CANDIDATAS:                          # repartidas a lo largo del video
         paso = len(out) / float(CANDIDATAS)
         out = [out[int(i * paso)] for i in range(CANDIDATAS)]
@@ -176,6 +173,13 @@ def _clasificar(canal, caras, c):
         partes += [{"text": "CARA %d:" % i}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(_jpg(mini, 256, 85)).decode()}}]
     partes.append({"text": PEDIDO % (len(caras), canal["nombre"], ", ".join(GESTOS))})
     r, _ = ia.llamar(c, partes, tipo="rapido", temperatura=0.1, timeout=240, solo=ia.claves_estudio() or None)
+    try:
+        from collections import Counter
+        cs = (r or {}).get("caras") or []
+        log("  IA: " + ", ".join("%s %d" % kv for kv in Counter(str(x.get("quien")) + ("" if x.get("sirve") else " (no sirve)")
+                                                                for x in cs).most_common(6)) + " · referencias: " + ", ".join(claves))
+    except Exception:
+        pass
     out = {}
     for x in (r or {}).get("caras") or []:
         try:
@@ -223,7 +227,7 @@ def buscar(destino, segundos=1200, por_canal=2):
             hecho = False
             try:
                 ruta = os.path.join(tmp, "v.mp4")
-                _ytdlp(["-f", "bv*[height<=720][ext=mp4]/b[height<=720][ext=mp4]/b[height<=720]", "--download-sections", "*0-600",
+                _ytdlp(["-f", "bv*[height<=1080][ext=mp4]/b[height<=1080][ext=mp4]/b[height<=1080]", "--download-sections", "*0-600",
                         "-o", ruta, "https://www.youtube.com/watch?v=" + vid], 600)
                 caras = _caras_del_video(ruta) if os.path.exists(ruta) else []
                 elegidas = _clasificar(canal, caras, c) if caras else {}
