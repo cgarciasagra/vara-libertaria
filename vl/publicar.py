@@ -98,10 +98,11 @@ def leer_respuestas(est):
                 log("Aprobado por silencio", r["id"])
 
 
-def _con_portada(video, jpg, seg=0.5):
+def _con_portada(video, jpg, seg=0.1):
     """YouTube no deja poner portada propia a los Shorts por la API (elige un cuadro del video) y Facebook a veces la ignora:
-    por eso el video que va a YouTube y a Facebook ARRANCA con la portada diseñada (medio segundo, que además funciona como
-    cartel de gancho). Instagram usa la portada aparte y recibe el video original. Si algo falla, va el video original."""
+    por eso el video que va a YouTube y a Facebook ARRANCA con la portada diseñada. 10/12 (pedido del dueño): dura solo
+    3 cuadros (0,1 s): quieto se ve como portada, y apenas arranca el reel desaparece en el acto (antes era medio segundo).
+    Instagram usa la portada aparte y recibe el video original. Si algo falla, va el video original."""
     if not (jpg and os.path.exists(jpg)):
         return video
     out = video.replace(".mp4", "-conportada.mp4")
