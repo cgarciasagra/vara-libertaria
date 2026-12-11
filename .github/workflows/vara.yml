@@ -24,7 +24,7 @@ on:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, escenas, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
+        options: [diagnostico, escenas, pulso, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Para 'borrar': número de issue o id · Para 'autorizar-youtube-codigo': la dirección que dejó Google (oauthplayground/?code=...)"
@@ -99,7 +99,8 @@ jobs:
           OBJ: ${{ github.event.inputs.objetivo }}
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            radar)          (python -m vl.estudio || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            pulso)          python -m vl.pulso ;;   # qué gusta y qué indigna en NUESTROS comentarios (también corre con el radar)
             estudio)        python -m vl.estudio forzar ;;
             escenas)        python -m fx.escenas aplicar; python -m fx.escenas bajar ;;   # biblioteca de escenas: fotos libres para que el dueño las revise
             fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
