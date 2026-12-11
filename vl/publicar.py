@@ -139,6 +139,20 @@ def _toca_youtube(est, c):
     return True
 
 
+def _borrar_vencidos(est):
+    """Borra de GitHub los videos ya publicados hace más de 3 días (antes se borraban en el acto y el link del aviso
+    daba 'Not Found' apenas salía el reel)."""
+    from .comun import desde_iso
+    cambios = False
+    for r in est["reels"].values():
+        if r.get("borrar_video") and desde_iso(r["borrar_video"]) <= ahora():
+            _borrar_video(r)
+            r.pop("borrar_video", None)
+            cambios = True
+    if cambios:
+        guardar_estado(est)
+
+
 def _borrar_video(r):
     if not github.activo():
         return
@@ -154,6 +168,7 @@ def publicar_listos():
     if c.get("pausado"):
         log("Sistema en pausa: no se publica."); return
     leer_respuestas(est); guardar_estado(est)
+    _borrar_vencidos(est)
     # un reel que perdió su horario por más de 3 horas ya no es noticia: se descarta solo
     for r in est["reels"].values():
         if r["estado"] in ("pendiente", "aprobado") and (ahora() - desde_iso(r["programado"])).total_seconds() > 3 * 3600:
@@ -256,7 +271,8 @@ def publicar_listos():
                 github.comentar(r["issue"], "🚀 Publicado: %s%s" % (" · ".join(enlaces), nota))
                 github.cerrar(r["issue"], ["publicado"])
             if not errores:
-                _borrar_video(r)
+                # el video queda 3 días en el aviso (para mirarlo o compartirlo); después se borra solo
+                r["borrar_video"] = (ahora() + datetime.timedelta(days=3)).isoformat(timespec="seconds")
         else:
             r["intentos"] = r.get("intentos", 0) + 1
             log("No se pudo publicar %s en ninguna red (%d/3): %s" % (r["id"], r["intentos"], errores))
