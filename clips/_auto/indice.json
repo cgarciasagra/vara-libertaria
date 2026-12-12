@@ -29702,7 +29702,10 @@
   "fecha": "2026-12-11T09:10:38-03:00",
   "emitido": "2026-12-11T09:10:38-03:00",
   "licencia": "fragmento breve con comentario",
-  "mapa": "mitre-20261211-091026"
+  "mapa": "mitre-20261211-091026",
+  "video_estado": "buscando",
+  "video_motivo": "el directo sigue al aire pero ese momento ya salió de las 11 h que YouTube deja volver atrás; se espera el video grabado",
+  "video_revisado": "2026-12-12T14:24:54-03:00"
  },
  "clip-mitre-20261211-0910-2": {
   "archivo": "clips/_auto/clip-mitre-20261211-0910-2.mp3",
@@ -31316,7 +31319,10 @@
   "fecha": "2026-12-11T10:11:39-03:00",
   "emitido": "2026-12-11T10:11:39-03:00",
   "licencia": "fragmento breve con comentario",
-  "mapa": "radio10-20261211-101137"
+  "mapa": "radio10-20261211-101137",
+  "video_estado": "buscando",
+  "video_motivo": "el directo sigue al aire pero ese momento ya salió de las 11 h que YouTube deja volver atrás; se espera el video grabado",
+  "video_revisado": "2026-12-12T14:24:11-03:00"
  },
  "clip-radio10-20261211-1011-1": {
   "archivo": "clips/_auto/clip-radio10-20261211-1011-1.mp3",
@@ -31598,7 +31604,10 @@
   "fecha": "2026-12-11T10:11:42-03:00",
   "emitido": "2026-12-11T10:11:42-03:00",
   "licencia": "fragmento breve con comentario",
-  "mapa": "radio10-20261211-101137"
+  "mapa": "radio10-20261211-101137",
+  "video_estado": "buscando",
+  "video_motivo": "el directo sigue al aire pero ese momento ya salió de las 11 h que YouTube deja volver atrás; se espera el video grabado",
+  "video_revisado": "2026-12-12T14:24:11-03:00"
  },
  "clip-radio10-20261211-1011-2": {
   "archivo": "clips/_auto/clip-radio10-20261211-1011-2.mp3",
@@ -41313,11 +41322,11 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261211-173221",
   "radio_id": "am750",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-11T17:29:34-03:00",
-  "video_estado": "buscando",
-  "video_motivo": "todavía no aparece el video de ese horario (1 h)",
-  "video_revisado": "2026-12-11T18:24:50-03:00",
+  "video_estado": "sin_video",
+  "video_motivo": "la radio no subió video de ese horario",
+  "video_revisado": "2026-12-12T14:23:59-03:00",
   "tramos": [
    {
     "n": 1,
