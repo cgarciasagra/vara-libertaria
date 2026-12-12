@@ -24,7 +24,7 @@ on:
       tarea:
         description: "¿Qué hacer?"
         type: choice
-        options: [diagnostico, rebatir, corregir, placa-muestra, escenas, stock, pulso, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
+        options: [diagnostico, revision, rebatir, corregir, placa-muestra, escenas, stock, pulso, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
         default: diagnostico
       objetivo:
         description: "Para 'borrar': número de issue o id · Para 'autorizar-youtube-codigo': la dirección que dejó Google (oauthplayground/?code=...)"
@@ -86,7 +86,7 @@ jobs:
       - name: Instalar herramientas
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            producir*|placa|placa-muestra|muestra|corregir|diagnostico|fotos|clips|semanal|tomas|stock)
+            producir*|placa|placa-muestra|muestra|corregir|diagnostico|fotos|clips|semanal|revision|tomas|stock)
               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
               pip install -q -r requirements.txt ;;
             publicar|comentarios-rapido)   # publican: la portada al principio del video necesita ffmpeg
@@ -136,7 +136,8 @@ jobs:
                               sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
                               pip install -q -r requirements.txt && (python -m vl.corregir portadas || true)
                             fi ;;
-            semanal)        python -m vl.semanal ;;
+            semanal)        python -m vl.semanal; python -m vl.revision ;;   # domingo: resumen en video + revisión con reglas propuestas (vl/revision.py)
+            revision)       python -m vl.revision forzar ;;
             medir)          python -m vl.medir; python -m vl.placas medir; python -m vl.salud || true ;;   # 12/12: salud de todas las cuentas, cada mañana
             comentarios)    python -m vl.comentarios; python -m vl.medir; python -m vl.placas medir ;;
             # GitHub cancela la tarea que estaba ESPERANDO turno cuando llega otra al mismo grupo: si esta pasada rápida
