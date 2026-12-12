@@ -101,7 +101,7 @@ def _cuerpo(r, url_video):
             dt.strftime("%d/%m"), dt.strftime("%H:%M"), r["duracion"], r.get("motor_guion"), (r.get("estilo") or {}).get("tono") or (r.get("estilo") or {}).get("formato") or "-",
             (r["voz"].split(":", 1)[1] + " (Google)") if r["voz"].startswith("gemini:") else r["voz"].split("-")[-1].replace("Neural", ""), " · **Trial reel**" if r.get("trial") else ""),
         "", "**📰 Noticia:** [%s](%s) — %s (%d diarios)" % (n["titulo"], n.get("link") or "#", n["fuente"], len(n.get("fuentes") or [1])),
-        ] + _por_que_fragmento(r) + [
+        ] + _por_que_fragmento(r) + _linea_guionista(r) + [
         "", "**Guion:**", "```", guion, "```",
         "**Texto de la publicación:**", "```", r["caption"], "```",
         ] + _seccion_portada(r) + ["---",
@@ -109,6 +109,26 @@ def _cuerpo(r, url_video):
         "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)",
         "**La portada se aprueba aparte:** `portada no: qué cambiar` → la rehago con eso y te la mando acá (hasta 3 veces); "
         "`portada ok` → la aprobás. El reel no se frena: si llega su hora sin portada aprobada, sale sin portada diseñada.", "", "_%s_" % nota])
+
+
+def _es_plan_b(r):
+    """12/12 (dueño): un reel que NO escribió la sala de guionistas nueva (fx) no usa la biblioteca de chicanas, ni las
+    lecciones del dueño, ni la regla de canal partidario: nunca sale solo, necesita el OK del dueño."""
+    return bool(r.get("plan_b")) or (r.get("estilo") or {}).get("motor") != "v2"
+
+
+def _linea_guionista(r):
+    """12/12 (dueño): cada aviso dice quién escribió el guion y qué tuvo en cuenta, para ver si el sistema hace caso."""
+    try:
+        from . import lecciones
+        n_lec = len(lecciones.todas())
+    except Exception:
+        n_lec = 0
+    if _es_plan_b(r):
+        return ["", "⚠️ **Lo escribió el guionista VIEJO (plan B: el nuevo falló).** No usa la biblioteca de chicanas, ni tus "
+                    "lecciones, ni la regla de canal partidario. **No sale solo:** si igual te sirve, respondé `publicar`."]
+    return ["", "✍️ **Guionista nuevo** · formato: %s · usa la biblioteca de chicanas (las de nuestro lado como modelo de tono) "
+                "y tus %d lecciones" % ((r.get("estilo") or {}).get("formato") or "-", n_lec)]
 
 
 def _seccion_portada(r):
@@ -206,12 +226,21 @@ def leer_respuestas(est):
             if decision[0] == "ahora":
                 r["programado"] = iso()
             log("Aprobado", r["id"])
-        elif c["aprobacion"]["modo"] == "automatico":
+        elif c["aprobacion"]["modo"] == "automatico" and not _es_plan_b(r):
             r["estado"] = "aprobado"
-        elif c["aprobacion"]["modo"] == "silencio":
+        elif c["aprobacion"]["modo"] == "silencio" and not _es_plan_b(r):
             if (ahora() - desde_iso(r["creado"])).total_seconds() / 60 >= c["aprobacion"]["minutos_silencio"]:
                 r["estado"] = "aprobado"; r["aprobado_por_silencio"] = True
                 log("Aprobado por silencio", r["id"])
+    try:   # 12/12 (dueño): cada motivo de descarte queda también como lección permanente (incluye los descartes anteriores)
+        from . import lecciones
+        for _r in est["reels"].values():
+            _m = (_r.get("motivo_descarte") or "").strip()
+            if _r.get("estado") == "descartado" and _m and _m != "sin motivo" and not _r.get("leccion_guardada"):
+                lecciones.agregar("El dueño descartó un reel por esto (no repetir este error): " + _m, "descarte de %s" % _r["id"])
+                _r["leccion_guardada"] = True
+    except Exception as e:
+        log("Descartes no guardados como lección:", str(e)[:150])
 
 
 def _con_portada(video, jpg, seg=0.1):
