@@ -34,7 +34,7 @@ def _ficha(r):
     return {"id": r["id"], "vistas": _vistas(r), "puntaje": r.get("puntaje"), "formato": est.get("formato"), "tono": est.get("tono"),
             "duracion_s": round(float(r.get("duracion") or 0)), "salteo_%": m.get("reels_skip_rate"),
             "seg_vistos": round(float(m.get("ig_reels_avg_watch_time") or 0) / 1000, 1),
-            "compartidos": m.get("shares"), "comentarios": m.get("comments"),
+            "compartidos": m.get("shares"), "comentarios": m.get("comments"), "prueba": bool(r.get("trial")),
             "noticia": ((r.get("noticia") or {}).get("titulo") or "")[:120], "gancho": (voz[0] if voz else "")[:160],
             "guion": " / ".join(voz)[:700]}
 
@@ -48,6 +48,8 @@ y las LECCIONES VIGENTES (reglas que el guionista ya cumple).
 
 1. Compará los mejores con los peores: ¿qué tienen los mejores que los peores no? (gancho, tema, quién aparece, formato,
    duración, tono, filo, dónde va la cita). Basate en los números, no en gustos.
+   OJO: los reels con "prueba": true se mostraron SOLO a gente que no sigue la página (reels de prueba de Instagram):
+   tienen menos vistas por eso, no por el contenido. Nunca saques una regla comparando un reel de prueba con uno normal.
 2. Proponé entre 2 y 5 REGLAS NUEVAS. Cada una: general (sirve para TODOS los reels que vienen, no para uno), accionable,
    empezando con "Siempre…" o "Nunca…", y con la evidencia corta (ids o números) que la respalda. No repitas una lección
    vigente. Si no hay evidencia suficiente para una regla, no la inventes: proponé menos.
