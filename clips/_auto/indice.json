@@ -35171,12 +35171,12 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261211-150551",
   "radio_id": "observador",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-11T14:56:49-03:00",
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-12T10:30:33-03:00",
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-12T12:24:13-03:00",
   "tramos": [
    {
     "n": 1,
