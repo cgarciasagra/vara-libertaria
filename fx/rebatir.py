@@ -26,6 +26,7 @@ from . import ia
 CARPETA = os.path.join(DATOS, "biblioteca", "respuestas")
 POR_CORRIDA = int(os.environ.get("VL_REBATIR", "4"))
 DIAS = 14
+SEG = int(os.environ.get("VL_REBATIR_SEG", "240"))   # tope de tiempo por corrida: nunca frena la publicación
 
 
 def _clave(x):
@@ -121,7 +122,7 @@ def _buscar(c, x):
     """1) la IA arma las búsquedas · 2) Google Noticias trae las notas · 3) la IA saca los hechos SOLO de esas notas.
     Devuelve (json, notas_citadas, modelo)."""
     d = _datos(x)
-    q, _ = ia.llamar(c, [{"text": BUSQUEDAS % d}], tipo="rapido", temperatura=0.2)
+    q, _ = ia.llamar(c, [{"text": BUSQUEDAS % d}], tipo="rapido", temperatura=0.2, timeout=60)
     notas, vistos = [], set()
     for b in (q.get("busquedas") or [])[:3]:
         try:
@@ -135,7 +136,7 @@ def _buscar(c, x):
         return {"veredicto": "sin_datos", "hechos": []}, [], ""
     notas = notas[:14]
     d["notas"] = "\n".join("[%d] %s · %s · %s\n    %s" % (i, n["titulo"], n["medio"], n["fecha"], n["resumen"]) for i, n in enumerate(notas))
-    j, modelo = ia.llamar(c, [{"text": PROMPT % d}], tipo="texto", temperatura=0.2)
+    j, modelo = ia.llamar(c, [{"text": PROMPT % d}], tipo="texto", temperatura=0.2, timeout=90)
     hechos = []
     for h in j.get("hechos") or []:
         try:
@@ -152,7 +153,11 @@ def buscar_tanda(c=None, n=None):
     c = c or cfg()
     os.makedirs(CARPETA, exist_ok=True)
     hechas = 0
+    import time
+    t0 = time.time()
     for x in pendientes(n or POR_CORRIDA):
+        if time.time() - t0 > SEG:
+            log("Rebatir: se terminó el tiempo de esta corrida (sigue en la próxima)"); break
         try:
             j, notas, modelo = _buscar(c, x)
         except RuntimeError as e:
