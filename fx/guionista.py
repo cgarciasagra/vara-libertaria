@@ -177,6 +177,13 @@ def material(c, est):
     except Exception as ex:
         log("Biblioteca no disponible:", str(ex)[:100])
         mats["biblioteca"], mats["chicanas"], mats["estructuras"] = "", [], []
+    try:   # 12/12 (dueño): lo que tira el rival se contesta con hechos buscados en la web, con fuente (fx/rebatir.py)
+        from . import rebatir
+        _tm = " ".join(m.get("tema", "") for m in mats["momentos"][:10]) + " " + " ".join(n.get("titulo", "") for n in mats["noticias"][:5])
+        mats["respuestas"], mats["datos_respuesta"] = rebatir.para_el_guion(_tm)
+    except Exception as ex:
+        mats["respuestas"], mats["datos_respuesta"] = "", []
+        log("Respuestas al rival no disponibles:", str(ex)[:100])
     return mats
 
 
@@ -219,6 +226,9 @@ def _bloque_material(m, idioma):
         L.append("HEMEROTECA: lo que la oposición dijo ANTES (textual, con fecha y programa). Sirve para 'lo que dijeron vs lo "
                  "que pasó' o para mostrar que se contradicen. Si lo usás, decí SIEMPRE cuándo y dónde lo dijo:")
         L.append(m["hemeroteca"])
+    if m.get("respuestas"):
+        L.append("")
+        L.append(m["respuestas"])
     if m["noticias"]:
         L.append("")
         L.append("TODAY'S NEWS:" if en else "NOTICIAS DE HOY:")
@@ -744,6 +754,7 @@ def corpus(mats, g):
     for a in mats["argumentos"]:
         partes.append(a["tesis"] + " " + " ".join(a["datos"]))
     partes += list(mats.get("chicanas") or [])
+    partes += list(mats.get("datos_respuesta") or [])      # hechos con fuente web que contestan al rival (fx/rebatir.py)
     partes += list(mats.get("datos_aire") or []) + list(mats.get("dichos_antes") or [])      # datos dichos al aire (ya filtrados: sus cifras están en lo escuchado)
     cat = clips.catalogo()
     for b in g.get("beats", []):
