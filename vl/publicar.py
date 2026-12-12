@@ -107,6 +107,10 @@ def _cuerpo(r, url_video):
         ] + _seccion_portada(r) + ["---",
         "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo` · "
         "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)",
+        "💡 **Cómo enseñarle bien:** `descartar:` y `aprender:` quedan los dos como reglas para siempre, pero rinden si sirven para "
+        "TODOS los reels, no solo para este. Escribí reglas, no comentarios: ❌ _\"no aparece Duggan\"_ (sirve solo acá) · ✅ _\"siempre que el gancho "
+        "nombra a alguien, esa persona se ve en el primer segundo\"_. Usá **siempre…** o **nunca…**. Si sirve igual, respondé `publicar` y en la "
+        "línea de abajo `aprender: …` (sale y aprende).",
         "**La portada se aprueba aparte:** `portada no: qué cambiar` → la rehago con eso y te la mando acá (hasta 3 veces); "
         "`portada ok` → la aprobás. El reel no se frena: si llega su hora sin portada aprobada, sale sin portada diseñada.", "", "_%s_" % nota])
 
