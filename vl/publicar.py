@@ -135,6 +135,15 @@ def _linea_guionista(r):
                 "y tus %d lecciones" % ((r.get("estilo") or {}).get("formato") or "-", n_lec)]
 
 
+def _limpiar_motivo(m):
+    """Los motivos guardados antes del 11/12 traen pegado el mail citado en una sola línea
+    ("…es un error El vie, 11 dic 2026, 7:41, github-actions[bot] escribió: > Assigned #82…"): se corta ahí."""
+    m = re.split(r"\s(?:El|On)\s+(?i:lun|mar|mi[eé]|jue|vie|s[aá]b|dom|mon|tue|wed|thu|fri|sat|sun)\w*\.?,?\s+\d{1,2}\s+\w{3,}\.?,?\s+20\d\d.*$", str(m or ""), maxsplit=1)[0]
+    m = re.split(r"\s>\s", m, maxsplit=1)[0]
+    m = re.sub(r"\s+", " ", m).strip()
+    return "" if m == "sin motivo" else m
+
+
 def _seccion_respuestas(r):
     """12/12 (dueño): si el reel contesta al rival con una respuesta verificada (fx/rebatir.py), el aviso muestra de dónde
     sale cada dato (medio, titular y enlace) para revisarlo en 5 segundos antes de que salga."""
@@ -256,7 +265,7 @@ def leer_respuestas(est):
     try:   # 12/12 (dueño): cada motivo de descarte queda también como lección permanente (incluye los descartes anteriores)
         from . import lecciones
         for _r in est["reels"].values():
-            _m = (_r.get("motivo_descarte") or "").strip()
+            _m = _limpiar_motivo(_r.get("motivo_descarte"))
             if _r.get("estado") == "descartado" and _m and _m != "sin motivo" and not _r.get("leccion_guardada"):
                 lecciones.agregar("El dueño descartó un reel por esto (no repetir este error): " + _m, "descarte de %s" % _r["id"])
                 _r["leccion_guardada"] = True
