@@ -7177,6 +7177,407 @@
    "prueba": false,
    "portada": true,
    "issue": 95
+  },
+  "20261212-070855-una-denuncia-destapo-una-banda": {
+   "id": "20261212-070855-una-denuncia-destapo-una-banda",
+   "estado": "pendiente",
+   "creado": "2026-12-12T07:41:31-03:00",
+   "programado": "2026-12-12T08:30:00-03:00",
+   "hora": "08:30",
+   "noticia": {
+    "id": "fx-una-denuncia-destapo-una-banda-que-hacke",
+    "titulo": "FEINMANN EXPUSO EL FRAUDE DE 13 MILLONES EN EL PAMI",
+    "fuente": "Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre",
+    "fuentes": [
+     "Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre"
+    ],
+    "link": "",
+    "tema": "Estafa millonaria al PAMI detectada"
+   },
+   "guion": {
+    "formato": "refuerzo",
+    "estructura": "auditoria-del-curro",
+    "fuente_id": "M12",
+    "noticia": null,
+    "tesis": "Una denuncia destapó una banda que hackeaba el sistema del PAMI e inventaba afiliados con diabetes para robar 13 millones en medicamentos.",
+    "argumentos": [
+     "Una organización criminal vulneró el sistema del PAMI para cargar recetas truchas a nombre de afiliados sanos.",
+     "El curro consistía en registrar pacientes falsos con diabetes para desviar más de 13 millones de pesos de la salud de los abuelos."
+    ],
+    "datos_usados": [
+     "Una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de 13 millones con recetas falsas.",
+     "La organización accedió sin autorización al sistema del PAMI y registró afiliados sanos como pacientes con diabetes."
+    ],
+    "personas": [
+     "eduardo-feinmann"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Una afiliada denunció que desvalijaron al PAMI con 13 millones en recetas truchas.",
+      "pantalla": "FEINMANN: AFANABAN EL PAMI",
+      "acentos": [
+       "AFANABAN"
+      ],
+      "etiqueta": "ESCÁNDALO TOTAL",
+      "actuacion": "indignado, directo al hueso, ritmo picante",
+      "imagen": {
+       "persona": "eduardo-feinmann",
+       "escena": "",
+       "lugar": "radio broadcast studio with microphones",
+       "objeto": "fraudulent medical prescription stamped"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Te militaban el Estado presente, pero usaban a los abuelos como caja negra para sus propios bolsillos.",
+      "pantalla": "USABAN A LOS ABUELOS",
+      "acentos": [
+       "ABUELOS"
+      ],
+      "actuacion": "sobrador, bajando la voz con ironía filosa",
+      "imagen": {
+       "persona": "",
+       "escena": "elderly patients waiting in hospital corridor",
+       "objeto": "stack of fake medical recipes"
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "Hackearon el sistema interno y le inventaron diabetes a gente sana para desviar medicamentos carísimos.",
+      "dato": {
+       "valor": "13 millones",
+       "label": "Defraudados al PAMI con recetas falsas",
+       "fuente": "Radio Mitre"
+      },
+      "actuacion": "marcando la bronca con datos precisos",
+      "imagen": {
+       "persona": "",
+       "escena": "computer screen showing medical database records",
+       "objeto": "digital medical records folder"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "En Radio Mitre, en el programa de Eduardo Feinmann, dieron todos los detalles de este robo descarado.",
+      "pantalla": "LA PRUEBA EN VIVO",
+      "acentos": [
+       "PRUEBA"
+      ],
+      "actuacion": "seguro, dando paso a la prueba definitiva",
+      "imagen": {
+       "persona": "eduardo-feinmann",
+       "escena": "",
+       "lugar": "radio broadcast studio"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-mitre-20261211-0929-1",
+      "tramo": "1-3",
+      "pantalla": "EL CURRO DE LAS RECETAS TRUCHAS",
+      "texto_parte": "una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de 13 millones con recetas falsas la organización accedió sin autorización al sistema del PAMI y registró afiliados sanos como pacientes con diabetes",
+      "_corte": [
+       0.0,
+       19.4
+      ],
+      "_nombrados": [],
+      "voz": "«EL CURRO DE LAS RECETAS TRUCHAS»"
+     },
+     {
+      "visual": "golpe",
+      "voz": "Les inventaban enfermedades a los jubilados para robarse la plata de los tratamientos.",
+      "pantalla": "SE LES CAYÓ EL NEGOCIO",
+      "sello": "CURRO AFUERA",
+      "actuacion": "lapidario, con desprecio total hacia los corruptos",
+      "imagen": {
+       "persona": "",
+       "escena": "pile of diabetic medication boxes",
+       "objeto": "fraudulent diabetic medication boxes"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Se les terminó la joda con la salud de los más vulnerables. ¿En serio vas a seguir defendiendo este modelo?",
+      "pantalla": "SE TERMINÓ LA JODA",
+      "actuacion": "mirando a cámara, remate sobrador y contundente",
+      "imagen": {
+       "persona": "",
+       "escena": "modern clean office desk",
+       "objeto": "audit stamp approved"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "CAYÓ EL CURRO PAMI",
+     "acento": "CURRO",
+     "arriba": "boxes of insulin and prescription medicine on a pharmacy counter under bright daylight",
+     "tachado": "fake medical prescription pad"
+    },
+    "caption": "Una afiliada se dio cuenta y saltó la ficha: inventaban diabéticos en el PAMI para sacarle 13 millones al Estado con recetas truchas.",
+    "hashtags": [
+     "#PAMI",
+     "#Corrupción",
+     "#Auditoría",
+     "#Milei",
+     "#VLLC"
+    ],
+    "titulo_youtube": "FEINMANN EXPUSO EL FRAUDE DE 13 MILLONES EN EL PAMI",
+    "pos_clip": "cierre",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "refuerzo",
+    "tono": "auditoria-del-curro",
+    "motor": "v2",
+    "idea": {
+     "formato": "refuerzo",
+     "estructura": "auditoria-del-curro",
+     "fuente": "M12",
+     "clip": "clip-mitre-20261211-0929-1",
+     "gancho_voz": "Defraudaron al PAMI por 13 millones con recetas truchas para afanar.",
+     "gancho_pantalla": "CURRO PAMI: AFANABAN CON LA SALUD",
+     "conflicto": "Inventaban pacientes con diabetes y usaban a los abuelos como caja negra de la política.",
+     "giro": "Escuchá cómo una simple afiliada les desbarató el chanchullo en la cara.",
+     "remate": "Se les acabó el curro con la salud de los jubilados.",
+     "por_que_comentan_los_rivales": "Se hacen los distraídos cuando salta la mugre de los negociados que armaban en las cajas del Estado.",
+     "por_que_comparten_los_propios": "Para exponer la verdadera cara de los que lloran por los abuelos mientras los robaban desde adentro.",
+     "datos": [
+      "Una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de 13 millones con recetas falsas.",
+      "La organización accedió sin autorización al sistema del PAMI y registró afiliados sanos como pacientes con diabetes."
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 60,
+       "motivo": "Buen potencial de indignación pero el gancho original tenía muletillas y no arrancaba con el denunciado."
+      },
+      {
+       "i": 1,
+       "total": 45,
+       "motivo": "Usa datos gastados y repite tesis de ideas anteriores."
+      },
+      {
+       "i": 2,
+       "total": 77,
+       "motivo": "Excelente respaldo, datos claros de defraudación al PAMI. Muy buen nivel de comentarios y compartidos."
+      },
+      {
+       "i": 3,
+       "total": 52,
+       "motivo": "Reblandecido por usar tema repetido de Radio 10 y lenguaje ya visto."
+      },
+      {
+       "i": 4,
+       "total": 45,
+       "motivo": "Usa el dato gastado de riesgo país prohibido en las instrucciones."
+      },
+      {
+       "i": 5,
+       "total": 45,
+       "motivo": "Usa datos de inflación que ya están marcados como gastados en el prompt."
+      }
+     ],
+     "elegida": 2,
+     "gancho_voz_mejorado": "Una afiliada denunció que desvalijaron al PAMI con 13 millones en recetas truchas.",
+     "gancho_pantalla_mejorado": "AFANABAN EL PAMI",
+     "notas_para_el_guionista": "Arrancar directo con la afiliada denunciando el curro. Mostrar el documento judicial del fraude en el segundo 1. Exigir ritmo cortante y cerrar con el remate lapidario sobre la salud de los abuelos."
+    }
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 51.16,
+   "potencial": null,
+   "caption": "Una afiliada se dio cuenta y saltó la ficha: inventaban diabéticos en el PAMI para sacarle 13 millones al Estado con recetas truchas.\n\n📰 Fuente: Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre\n🎧 Audio: Alguien tiene que decirlo (Eduardo Feinmann), Radio Mitre · 11/12/2026\n\n#PAMI #Corrupción #Auditoría #Milei #VaraLibertaria",
+   "titulo_youtube": "FEINMANN EXPUSO EL FRAUDE DE 13 MILLONES EN EL PAMI",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "refuerzo"
+    ],
+    [
+     "hora",
+     "08:30"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "estructura",
+     "auditoria-del-curro"
+    ],
+    [
+     "pos_clip",
+     "cierre"
+    ],
+    [
+     "hablante",
+     "figura"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "ranking_clips": [
+    {
+     "id": "clip-rivadavia-mediodia-20261211-1336-0",
+     "puntaje": 11.0,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Javier Milei",
+     "linea_ia": null,
+     "horas": 17.5
+    },
+    {
+     "id": "clip-rivadavia-20261211-1654-0",
+     "puntaje": 10.0,
+     "elegido": false,
+     "nota": 9.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Jonatan Viale",
+     "linea_ia": null,
+     "horas": 14.2
+    },
+    {
+     "id": "clip-radio10-20261211-1111-0",
+     "puntaje": 9.5,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "conductor",
+     "quien_nombre": "",
+     "linea_ia": null,
+     "horas": 20.0
+    },
+    {
+     "id": "clip-mitre-20261211-0910-0",
+     "puntaje": 9.5,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "nombre",
+     "quien_nombre": "Pablo Ostapovich",
+     "linea_ia": null,
+     "horas": 22.0
+    },
+    {
+     "id": "clip-am750-20261211-1830-0",
+     "puntaje": 9.0,
+     "elegido": false,
+     "nota": 8.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Javier Milei",
+     "linea_ia": null,
+     "horas": 12.6
+    },
+    {
+     "id": "clip-rivadavia-20261211-1654-2",
+     "puntaje": 9.0,
+     "elegido": false,
+     "nota": 8.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Jonatan Viale",
+     "linea_ia": null,
+     "horas": 14.2
+    },
+    {
+     "id": "clip-rivadavia-20261211-1614-0",
+     "puntaje": 9.0,
+     "elegido": false,
+     "nota": 8.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Jonatan Viale",
+     "linea_ia": null,
+     "horas": 14.9
+    },
+    {
+     "id": "clip-mitre-20261211-0949-0",
+     "puntaje": 9.0,
+     "elegido": false,
+     "nota": 8.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Eduardo Feinmann",
+     "linea_ia": null,
+     "horas": 21.3
+    },
+    {
+     "id": "clip-mitre-20261211-0929-1",
+     "puntaje": 9.0,
+     "elegido": true,
+     "nota": 8.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Eduardo Feinmann",
+     "linea_ia": null,
+     "horas": 21.6
+    }
+   ],
+   "issue": 96
   }
  },
  "brazos": {
@@ -7196,7 +7597,7 @@
    "largo": {
     "ok": 0.8065,
     "mal": 0.6935,
-    "usos": 5,
+    "usos": 6,
     "sembrado": true
    },
    "extendido": {
@@ -7360,7 +7761,7 @@
    "08:30": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    }
   },
   "voz": {
@@ -7372,7 +7773,7 @@
    "gemini:Fenrir": {
     "ok": 0.6092,
     "mal": 0.5908,
-    "usos": 15
+    "usos": 16
    },
    "gemini:Puck": {
     "ok": 2.4494000000000002,
@@ -7493,7 +7894,7 @@
    "refuerzo": {
     "ok": 0.1,
     "mal": 0.1,
-    "usos": 1
+    "usos": 2
    },
    "contradiccion": {
     "ok": 0.0,
@@ -7550,7 +7951,7 @@
    "v2": {
     "ok": 0.20140000000000002,
     "mal": 1.6986,
-    "usos": 12
+    "usos": 13
    }
   },
   "estructura": {
@@ -7691,6 +8092,90 @@
     "mal": 0.0,
     "usos": 0,
     "sembrado": true
+   },
+   "el-tour-del-afano": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "domada-con-grafico": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "pantalla-dividida-reaccion": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "el-chad-callejero": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "auditoria-del-curro": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 1,
+    "sembrado": true
+   },
+   "anecdota-del-gestor": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "justicia-in-fraganti": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "el-chiste-se-cuenta-solo": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "batalla-cultural-alerta": {
+    "ok": 1.9733333333333334,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "el-deschave-del-vip": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "macroinversion-vs-miseria": {
+    "ok": 2.7733333333333334,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "confesion-disruptiva-shock": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "domada-parlamentaria": {
+    "ok": 2.9,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "triunfo-judicial-soberano": {
+    "ok": 3.1566666666666667,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
    }
   },
   "pos_clip": {
@@ -7707,7 +8192,14 @@
    "cierre": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
+   }
+  },
+  "hablante": {
+   "figura": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
    }
   }
  },
@@ -7788,7 +8280,8 @@
   "2a68659dea",
   "fx-en-radio-10-aseguran-que-el-gobierno-se-",
   "1402e405e8",
-  "d30793c1d7"
+  "d30793c1d7",
+  "fx-una-denuncia-destapo-una-banda-que-hacke"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -12090,7 +12583,7 @@
   "respondidos": 0,
   "errores_lectura": 0,
   "sin_cupo": 0,
-  "t": "2026-12-12T06:00:10-03:00"
+  "t": "2026-12-12T07:02:32-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-12",

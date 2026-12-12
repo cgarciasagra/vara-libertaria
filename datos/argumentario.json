@@ -1,467 +1,441 @@
 {
- "fecha": "2026-12-11T20:51:20-03:00",
+ "fecha": "2026-12-12T07:06:10-03:00",
  "modelo": "gemini-3.7-flash",
- "fuentes": 15,
- "caracteres_leidos": 90467,
+ "fuentes": 11,
+ "caracteres_leidos": 59706,
  "temas": [
   {
-   "tema": "Debate económico por empleo, industria e inflación a tres años de gestión",
+   "tema": "Rumbo económico, apertura comercial y empleo",
    "claves": [
     "Javier Milei",
     "Fernando Morra",
-    "INDEC",
-    "PAMI",
-    "Pilar",
-    "Roberto Cristiá",
-    "Mar del Plata"
+    "Emanuel Paglayan",
+    "Pablo Ostapovich",
+    "FMI",
+    "Guillermo Oliveto"
    ],
-   "que_paso": "La oposición cuestionó el modelo económico al cumplirse tres años de gobierno señalando caída del empleo e industria, mientras que el oficialismo y empresarios defendieron el déficit cero, la reforma laboral y la baja de precios.",
-   "cuanto_se_hablo": 14,
+   "que_paso": "La oposición advierte sobre cierres de pymes y caída de empleo por la apertura económica, mientras el oficialismo defiende el aumento del poder adquisitivo y el fin del régimen inflacionario.",
+   "cuanto_se_hablo": 9,
    "oposicion": [
     {
-     "argumento": "La apertura económica y la baja de precios destruyen puestos de trabajo en sectores protegidos y no los reasignan a mejores salarios.",
-     "quien": "El conductor",
-     "medio": "la tarde de la AM 750"
-    },
-    {
-     "argumento": "El modelo económico del gobierno actual destruye la industria y no genera el crecimiento prometido.",
+     "argumento": "El modelo destruye la industria, la obra pública y la tecnología sin generar el crecimiento prometido ni acumular reservas.",
      "quien": "Fernando Morra",
-     "medio": "la tarde de la AM 750"
+     "medio": "AM 750"
     },
     {
-     "argumento": "El modelo económico actual destruye a la clase media y empobrece a la sociedad.",
+     "argumento": "La apertura indiscriminada y el ajuste provocaron el cierre masivo de pymes y cientos de miles de despidos.",
+     "quien": "el conductor",
+     "medio": "AM 750"
+    },
+    {
+     "argumento": "El modelo económico destruye a la clase media y la empobrece frente a canastas básicas inalcanzables.",
      "quien": "Diego García Sáez",
-     "medio": "la tarde de la AM 750"
+     "medio": "AM 750"
     },
     {
-     "argumento": "La apertura importadora y el modelo económico actual están destruyendo la industria nacional de electrodomésticos y generando desempleo.",
-     "quien": "Roberto Cristiá",
-     "medio": "la tarde de la AM 750"
-    },
-    {
-     "argumento": "La economía argentina se desacelera y los servicios públicos caen según datos del INDEC.",
-     "quien": "La columnista económica",
-     "medio": "la mañana de Radio 10"
+     "argumento": "Falta un plan productivista y acumulación de reservas para poder sortear la suba del riesgo país.",
+     "quien": "Martín Redrado",
+     "medio": "Radio Mitre"
     }
    ],
    "oficialismo": [
     {
-     "argumento": "La baja de aranceles e importaciones baratas aumentan el poder de compra de la gente, reasignando recursos a sectores más productivos.",
+     "argumento": "Las importaciones baratas devuelven poder adquisitivo a los consumidores y reasignan el empleo hacia sectores más productivos.",
      "quien": "Javier Milei",
-     "medio": "la tarde de la AM 750"
+     "medio": "AM 750"
     },
     {
-     "argumento": "El modelo económico anterior se basaba en una bicicleta de inflación y devaluación constante que actuaba como un colchón ficticio.",
+     "argumento": "El modelo anterior funcionaba con la droga de la inflación y la devaluación constante, mientras hoy se consolida la estabilidad.",
      "quien": "Emanuel Paglayan",
-     "medio": "Pan y circo (Radio Rivadavia)"
+     "medio": "Radio Rivadavia"
     },
     {
-     "argumento": "La reforma laboral y los cambios impositivos son necesarios y positivos para el país, frenando la industria del juicio.",
+     "argumento": "La reforma laboral frena la industria del juicio que arruina empresas y alienta la voluntad de inversión.",
      "quien": "Pablo Ostapovich",
-     "medio": "Alguien tiene que decirlo (Radio Mitre)"
+     "medio": "Radio Mitre"
     },
     {
-     "argumento": "El ajuste con shock y déficit cero era el único camino inevitable para frenar una década de decadencia e inflación reprimida.",
-     "quien": "Javier Milei",
-     "medio": "la tarde de la AM 750"
-    },
-    {
-     "argumento": "La caída de la canasta básica refleja una mejora en los precios estacionales y de alimentos.",
-     "quien": "Un columnista",
-     "medio": "el mediodía de Rivadavia (Radio Rivadavia)"
+     "argumento": "El 56% de la sociedad votó conscientemente la motosierra para sanar y salir de la crisis del régimen anterior.",
+     "quien": "Guillermo Oliveto",
+     "medio": "LN+"
     }
    ],
    "datos_al_aire": [
+    {
+     "dato": "todos esos 300 dólares que se ahorraría la gente, digamos, comprando otro neumático, o el mismo, pero a 100 dólares, generaría gastos en otras partes de la economía",
+     "quien": "el presidente Javier Milei",
+     "medio": "AM 750"
+    },
+    {
+     "dato": "Dólar a 1650 pesos; Inflación de la ciudad de 1.6",
+     "quien": "Fernando Morra",
+     "medio": "AM 750"
+    },
+    {
+     "dato": "500.000 laburantes sin laburo; 35% de apoyo según las encuestas",
+     "quien": "el conductor",
+     "medio": "AM 750"
+    },
+    {
+     "dato": "2.750.000 pesos para no ser pobre; salario promedio de 750 mil pesos",
+     "quien": "Diego García Sáez",
+     "medio": "AM 750"
+    },
     {
      "dato": "cerraron más de 34.000 empresas y pymes; se perdieron más de 500.000 empleos registrados",
-     "quien": "El conductor",
-     "medio": "la tarde de la AM 750"
-    },
-    {
-     "dato": "5,7% de desocupación inicial frente al 7,9% actual; 495 mil puestos de laburo registrados menos; 32 mil 429 empleadores menos",
-     "quien": "El conductor",
-     "medio": "la tarde de la AM 750"
-    },
-    {
-     "dato": "bajó de 949.701 pesos en octubre a 933.600 el mes pasado; caída del 1,7%",
-     "quien": "Un columnista",
-     "medio": "el mediodía de Rivadavia (Radio Rivadavia)"
-    },
-    {
-     "dato": "disminuyó en noviembre 3,3%",
-     "quien": "Un columnista",
-     "medio": "#Majul1079 (El Observador 107.9)"
-    },
-    {
-     "dato": "la actividad de los servicios públicos bajó 0,3% en septiembre; contracción interanual del 0,8%",
-     "quien": "La columnista económica",
-     "medio": "la mañana de Radio 10"
+     "quien": "el conductor",
+     "medio": "AM 750"
     }
    ],
    "contradicciones": [
-    "Sectores opositores afirman que el consumo cae uniformemente, mientras que en las mismas emisoras se reconoce que bajó la canasta básica un 1,7% y el precio de la carne disminuyó un 3,3% en noviembre."
+    "La oposición omite que el esquema anterior subsistía mediante una devaluación continua que obligaba a la gente a gastar desesperadamente antes de que el dinero perdiera su valor, como señaló el empresario gastronómico entrevistado."
    ],
    "como_rebatir": [
-    "Remarcar que la inflación en la Ciudad de Buenos Aires bajó al 1,6%, la canasta básica se redujo a 933.600 pesos contrayendo el umbral de indigencia, y las exportaciones de carne crecieron 7% tras cortar con el modelo de devaluación constante."
+    "Demostrar que la baja en precios de importación (como cubiertas de 300 a 100 dólares) devuelve plata al bolsillo de la gente para dinamizar otros rubros, y apoyarse en industriales que valoran la baja de la litigiosidad laboral."
    ],
-   "indigna_a_los_nuestros": "Que se justifique el modelo anterior de emisión descontrolada que generó 5000% de inflación acumulada en doce años según se recordó en los debates.",
-   "indigna_a_los_rivales": "La pérdida registrada de puestos de trabajo fabriles y las dificultades expresadas por pequeñas y medianas empresas ante la apertura económica."
+   "indigna_a_los_nuestros": "Que se defienda el proteccionismo prebendario y el régimen de inflación constante que pulverizó los salarios reales durante años.",
+   "indigna_a_los_rivales": "La pérdida de puestos de trabajo en sectores industriales protegidos y la firmeza del gobierno en sostener el ajuste fiscal sin marcha atrás."
   },
   {
-   "tema": "Red de corrupción y detenciones en la Policía Bonaerense",
+   "tema": "Política exterior, Malvinas y rechazo migratorio",
    "claves": [
-    "Axel Kicillof",
-    "Policía Bonaerense",
-    "Puente 12",
-    "Cecilia Corfield",
-    "Franco Mercuriali",
-    "Cristina Pérez"
+    "Enrique Santiago",
+    "Guillermo Carmona",
+    "Lula da Silva",
+    "Malvinas",
+    "Grupo de Puebla",
+    "Telegraph"
    ],
-   "que_paso": "La justicia detuvo e indagó a seis jefes de la policía bonaerense acusados de desviar combustible, robar viandas y cobrar retornos del 50% de horas extras a subalternos.",
-   "cuanto_se_hablo": 8,
+   "que_paso": "La oposición denuncia autoritarismo por impedir la entrada del diputado comunista español Enrique Santiago y critica la diplomacia oficial sobre Malvinas.",
+   "cuanto_se_hablo": 6,
    "oposicion": [
     {
-     "argumento": "La corrupción y precarización afectan duramente a los trabajadores y sectores operativos, desde la policía hasta el ciudadano común.",
-     "quien": "El conductor",
-     "medio": "el mediodía de Rivadavia (Radio Rivadavia)"
+     "argumento": "En Argentina no hay libertad y se rechaza el ingreso a un diputado por persecución ideológica bajo la figura de falso turista.",
+     "quien": "Enrique Santiago",
+     "medio": "Radio 10"
     },
     {
-     "argumento": "La movilización de efectivos para eventos privados y operativos es una fuente histórica de negociados.",
-     "quien": "Un columnista",
-     "medio": "el mediodía de Rivadavia (Radio Rivadavia)"
+     "argumento": "La política exterior en relación con Malvinas es temeraria, autolesiva y da pretextos al Reino Unido para sancionar al país.",
+     "quien": "Guillermo Carmona",
+     "medio": "AM 750"
+    },
+    {
+     "argumento": "Argentina carece de postura internacional propia y se limita a acatar los mandatos de Donald Trump.",
+     "quien": "un columnista",
+     "medio": "AM 750"
+    },
+    {
+     "argumento": "La integración regional es el único camino viable para América del Sur frente a las potencias externas.",
+     "quien": "Lula da Silva",
+     "medio": "El Destape"
     }
    ],
    "oficialismo": [
     {
-     "argumento": "La gestión provincial de seguridad protege a las cúpulas y deja desprotegidos a los agentes de menor rango.",
-     "quien": "El conductor",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "argumento": "Las relaciones exteriores y la apertura comercial atraen inversiones estratégicas de escala para el sector agroindustrial del país.",
+     "quien": "el conductor",
+     "medio": "Radio Rivadavia"
     },
     {
-     "argumento": "La corrupción en las cúpulas de la policía bonaerense deja sin recursos ni seguridad a los vecinos y explota a los subalternos.",
-     "quien": "Un columnista",
-     "medio": "#Majul1079 (El Observador 107.9)"
-    },
-    {
-     "argumento": "Los jefes policiales bonaerenses operaban como una asociación ilícita robando sueldos adicionales y combustible a la tropa.",
-     "quien": "Gustavo Carabajal",
-     "medio": "#Majul1079 (El Observador 107.9)"
-    },
-    {
-     "argumento": "La cúpula de la policía bonaerense está completamente corrompida y operaba un sistema de recaudación ilegal con nafta, viandas y horas extras.",
-     "quien": "El conductor",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "argumento": "El Congreso tratará en agenda legislativa una ley de soberanía frente a las tensiones con Gran Bretaña.",
+     "quien": "un columnista",
+     "medio": "El Observador 107.9"
     }
    ],
    "datos_al_aire": [
     {
-     "dato": "seis detenidos entre comisarios mayores e inspectores; extorsión por 324.000 pesos de un servicio adicional",
-     "quien": "Un columnista",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "dato": "mandar el oro a Gran Bretaña; el pacto Forador y Duncan; el pacto Mondino-Lamy",
+     "quien": "Guillermo Carmona",
+     "medio": "AM 750"
     },
     {
-     "dato": "Seis jefes policiales investigados; Cinco detenidos y un prófugo; Investigación de la fiscal Cecilia Corfield; Robo del 50% de las horas cores en recitales",
-     "quien": "Gustavo Carabajal",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "dato": "informe del medio británico Telegraph sobre represalias económicas",
+     "quien": "Guillermo Carmona",
+     "medio": "AM 750"
     },
     {
-     "dato": "seis jefes policiales detenidos e indagados; cargas de patrulleros de 10.000 pesos",
-     "quien": "El conductor",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "dato": "negación de entrada a la Argentina bajo el argumento de falso turista; asistencia a la undécima cumbre del grupo de Puebla en La Rioja",
+     "quien": "Enrique Santiago",
+     "medio": "Radio 10"
     },
     {
-     "dato": "1.300 efectivos",
-     "quien": "Un columnista",
-     "medio": "el mediodía de Rivadavia (Radio Rivadavia)"
+     "dato": "Mercado Libre invirtió 57 mil millones de reales en Brasil",
+     "quien": "un columnista",
+     "medio": "AM 750"
     },
     {
-     "dato": "el gobierno de la provincia de Buenos Aires se queda con el 30% de lo recaudado en recitales",
-     "quien": "El conductor",
-     "medio": "Pan y circo (Radio Rivadavia)"
+     "dato": "una empresa de Arabia Saudita invertirá 60 millones de dólares en la provincia de Córdoba",
+     "quien": "el conductor",
+     "medio": "Radio Rivadavia"
     }
    ],
    "contradicciones": [
-    "El gobernador felicitó formalmente a la institución policial por supuestas sanciones internas, cuando en los tribunales se comprobó que solo cayeron jerarquías tras denuncias externas de familiares y la intervención de la fiscal Corfield."
+    "El diputado español reconoció viajar explícitamente para una actividad política internacional organizada por el Grupo de Puebla en La Rioja, lo cual invalida su declaración de ingreso bajo condición de simple turista."
    ],
    "como_rebatir": [
-    "Exponer que los fondos provinciales y horas CORES eran retenidos a los propios subalternos al 50%, mientras se desviaba nafta de patrulleros y viandas alimentarias en la Superintendencia de Puente 12."
+    "Recordar que Migraciones aplica la normativa legal a quienes falsean su condición de ingreso como turistas, y resaltar que la política internacional abierta genera desembolsos como los 60 millones de dólares de capitales sauditas en Córdoba."
    ],
-   "indigna_a_los_nuestros": "Que los comisarios de la gestión bonaerense desvíen el dinero de los servicios adicionales y la nafta de los patrulleros que deben cuidar a los vecinos.",
-   "indigna_a_los_rivales": "La exhibición pública del desgobierno y la corrupción interna dentro de la principal fuerza de seguridad bonaerense."
+   "indigna_a_los_nuestros": "Que dirigentes extranjeros de izquierda viajen al país a militar con el kirchnerismo vulnerando controles migratorios y victimizándose al ser rechazados.",
+   "indigna_a_los_rivales": "La negativa de entrada a figuras de izquierda internacional y el alineamiento geopolítico con Estados Unidos."
   },
   {
-   "tema": "Promulgación de la nueva Carta Orgánica del Banco Central",
-   "claves": [
-    "Javier Milei",
-    "Banco Central",
-    "BCRA",
-    "Santiago Caputo",
-    "Pablo Dugan",
-    "Roberto Cachanosky",
-    "Nico Guthmann"
-   ],
-   "que_paso": "El gobierno celebró la promulgación de la nueva Carta Orgánica del BCRA y la remoción de carteles históricos, lo que derivó en fuertes cruces entre quienes celebran el fin de la emisión monetaria y quienes lo calificaron de puesta en escena.",
-   "cuanto_se_hablo": 7,
-   "oposicion": [
-    {
-     "argumento": "El acto en el Banco Central fue una puesta en escena demagógica e inmadura que no cambia el funcionamiento de la entidad.",
-     "quien": "Roberto Cachanosky",
-     "medio": "Revolución Popular (radio)"
-    },
-    {
-     "argumento": "El gobierno hace una simulación de haber destruido el Banco Central cuando la institución continúa operando.",
-     "quien": "Nico Guthmann",
-     "medio": "Gelatina (radio)"
-    },
-    {
-     "argumento": "Tirar las letras del cartel del Banco Central fue un bochorno institucional porque contenía principios compartidos por bancos del mundo.",
-     "quien": "Pablo Dugan",
-     "medio": "la mañana de Radio 10 (radio)"
-    }
-   ],
-   "oficialismo": [
-    {
-     "argumento": "La nueva carta orgánica clausura 91 años de emisión y robo de la política hacia la sociedad mediante el impuesto inflacionario.",
-     "quien": "Javier Milei",
-     "medio": "El Destape (radio)"
-    },
-    {
-     "argumento": "Se retiró el cartel del BCRA por ser un símbolo de corrupción y de subordinación política de la autoridad monetaria.",
-     "quien": "Javier Milei",
-     "medio": "Revolución Popular (radio)"
-    },
-    {
-     "argumento": "Es una ley trascendental que clausura de forma definitiva la estafa de más de nueve décadas del Banco Central.",
-     "quien": "Santiago Caputo",
-     "medio": "El Destape (radio)"
-    }
-   ],
-   "datos_al_aire": [
-    {
-     "dato": "terminando con 91 años de estafa de la política a los argentinos de bien. Esos 13 trillones por ciento de inflación",
-     "quien": "Javier Milei",
-     "medio": "El Destape (radio)"
-    },
-    {
-     "dato": "recibieron con un dólar por debajo de 300 y ahora está en 1.700 el contado con liquidación y en 1.650",
-     "quien": "José Mayans",
-     "medio": "Revolución Popular (radio)"
-    }
-   ],
-   "contradicciones": [
-    "Los críticos aseguran que la reforma es meramente cosmética, pero objetan al mismo tiempo que se elimine legalmente la posibilidad de financiamiento fiscal directo al Tesoro."
-   ],
-   "como_rebatir": [
-    "Sostener con la promulgación de la ley que se cierra formalmente el grifo fiscal que produjo 13 trillones por ciento de inflación acumulada a lo largo de 91 años de historia del organismo."
-   ],
-   "indigna_a_los_nuestros": "Que analistas y dirigentes opositores minimicen el fin de la emisión descontrolada tildándolo de simple cambio de cartel.",
-   "indigna_a_los_rivales": "El acto celebratorio de las autoridades retirando la cartelería histórica y festejando la reforma institucional del BCRA."
-  },
-  {
-   "tema": "Debate por la medición de pobreza de la UCA y Agustín Salvia",
+   "tema": "Debate por pobreza y cruce con la UCA",
    "claves": [
     "Agustín Salvia",
     "UCA",
+    "Observatorio de la Deuda Social",
     "Sandra Pettovello",
-    "Pablo Dugan",
-    "Jonatan Viale",
     "Iglesia Católica"
    ],
-   "que_paso": "El gobierno cuestionó la metodología del Observatorio de la Deuda Social de la UCA por sesgo en la muestra del conurbano, mientras su titular y sectores opositores denunciaron presiones políticas.",
-   "cuanto_se_hablo": 7,
+   "que_paso": "Medios opositores afirman que el gobierno retrocedió en su embestida contra las cifras del Observatorio de la UCA tras un pronunciamiento de respaldo de la Iglesia.",
+   "cuanto_se_hablo": 5,
    "oposicion": [
     {
-     "argumento": "El gobierno descalifica a la UCA e intenta disciplinar a los investigadores mediante hostigamiento político.",
-     "quien": "Pablo Dugan",
-     "medio": "la mañana de Radio 10"
-    },
-    {
-     "argumento": "El Observatorio de la Deuda Social sufre un terrorismo psicológico por parte del poder para disciplinarlo.",
+     "argumento": "El gobierno ejerció terrorismo psicológico sobre investigadores independientes para disciplinar y ocultar el 44% de pobreza.",
      "quien": "Agustín Salvia",
-     "medio": "Alguien tiene que decirlo (Radio Mitre)"
+     "medio": "Radio Mitre"
     },
     {
-     "argumento": "El respaldo institucional de la Iglesia a la UCA marca un límite al autoritarismo oficial.",
-     "quien": "El conductor",
-     "medio": "la mañana de Radio 10"
+     "argumento": "El oficialismo montó una operación contra la UCA pero debió retroceder por temor a confrontar directamente con la Iglesia Católica.",
+     "quien": "Pablo",
+     "medio": "Radio 10"
+    },
+    {
+     "argumento": "Los comunicadores oficialistas muestran cobardía al atacar a Salvia pero callar frente a las autoridades eclesiásticas.",
+     "quien": "el conductor",
+     "medio": "Radio 10"
     }
    ],
    "oficialismo": [
     {
-     "argumento": "Tomar mediciones concentradas en el conurbano bonaerense distorsiona la muestra estadística y no representa la realidad nacional.",
-     "quien": "Javier Milei",
-     "medio": "Gelatina (radio)"
-    },
-    {
-     "argumento": "Los informes de pobreza de la UCA están sesgados y responden a una operación política contra el gobierno.",
-     "quien": "El conductor",
-     "medio": "Pan y circo (Radio Rivadavia)"
-    },
-    {
-     "argumento": "Los datos de pobreza de la UCA buscan disciplinar al gobierno mediante terrorismo psicológico.",
-     "quien": "El conductor",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "argumento": "El Ministerio de Capital Humano promueve la transparencia abriendo datos oficiales vedados por normativas previas, como en las pruebas escolares.",
+     "quien": "un columnista",
+     "medio": "Radio Mitre"
     }
    ],
    "datos_al_aire": [
     {
      "dato": "44% de pobres",
      "quien": "Pablo",
-     "medio": "la mañana de Radio 10"
-    },
-    {
-     "dato": "aumento de la pobreza del 43,4%",
-     "quien": "El conductor",
-     "medio": "#Majul1079 (El Observador 107.9)"
+     "medio": "Radio 10"
     },
     {
      "dato": "las bases de datos se van a subir al CONICET en febrero",
      "quien": "Agustín Salvia",
-     "medio": "Alguien tiene que decirlo (Radio Mitre)"
+     "medio": "Radio Mitre"
+    },
+    {
+     "dato": "Lo he dicho, estoy afectado de un terrorismo psicológico del poder que busca disciplinar y cancelar y produce un efecto deterioro en lo psicológico, en lo personal y en lo emocional.",
+     "quien": "Agustín Salvia",
+     "medio": "Radio Mitre"
+    },
+    {
+     "dato": "una ley del 2003 que prohibía la publicación",
+     "quien": "un columnista",
+     "medio": "Radio Mitre"
     }
    ],
    "contradicciones": [
-    "El titular del observatorio reconoció al aire que sus bases de datos recién estarán disponibles para auditoría pública en el CONICET en febrero, confirmando que las cifras publicadas no podían verificarse de forma abierta."
+    "A pesar de denunciar un intento de disciplinamiento y cancelación por parte del poder, el propio Salvia admitió que sus bases de datos serán publicadas sin censura en el CONICET en febrero."
    ],
    "como_rebatir": [
-    "Explicar la falacia muestral expuesta por el presidente: generalizar al país índices tomados de forma desproporcionada en bolsones vulnerables del conurbano bonaerense equivale a medir hinchadas en un solo estadio."
+    "Sostener que cuestionar metodologías y estimaciones estadísticas no es censura sino debate técnico legítimo, demostrando que el gobierno promueve la transparencia de estadísticas públicas antes vedadas."
    ],
-   "indigna_a_los_nuestros": "La utilización de índices metodológicamente cuestionables para opacar la baja de la inflación y de las canastas básicas.",
-   "indigna_a_los_rivales": "Las críticas directas del presidente y funcionarios hacia las cifras de la UCA y el Instituto de la Iglesia."
+   "indigna_a_los_nuestros": "La utilización política de mediciones de pobreza por parte de sectores eclesiásticos y opositores que callaron durante el gobierno anterior.",
+   "indigna_a_los_rivales": "Las críticas públicas vertidas por el presidente y su entorno hacia las cifras de la UCA y el trabajo de Agustín Salvia."
   },
   {
-   "tema": "Controversias diplomáticas por Malvinas y rechazo de ingreso a Enrique Santiago",
+   "tema": "Red de corrupción en la Policía Bonaerense",
    "claves": [
-    "Guillermo Carmona",
-    "Enrique Santiago",
-    "Gran Bretaña",
-    "Grupo de Puebla",
-    "Lula da Silva",
-    "La Rioja"
+    "Axel Kicillof",
+    "Policía Bonaerense",
+    "Ministerio de Seguridad Bonaerense",
+    "Asuntos Internos",
+    "Comodoro Py"
    ],
-   "que_paso": "Se le impidió la entrada al país al diputado español Enrique Santiago bajo la figura de falso turista para una cumbre política, en medio de críticas opositoras a la postura diplomática frente al Reino Unido.",
-   "cuanto_se_hablo": 5,
+   "que_paso": "Salieron a la luz detenciones e investigaciones contra comisarios e inspectores de la fuerza bonaerense acusados de cobrar coimas, robar combustible y desviar viandas.",
+   "cuanto_se_hablo": 4,
    "oposicion": [
     {
-     "argumento": "La política exterior del gobierno sobre Malvinas es temeraria, autolesiva y funcional a los intereses británicos.",
-     "quien": "Guillermo Carmona",
-     "medio": "la tarde de la AM 750"
-    },
-    {
-     "argumento": "En Argentina no hay libertad y se vulneran los derechos democráticos básicos impidiendo el acceso a dirigentes de izquierda.",
-     "quien": "Enrique Santiago",
-     "medio": "la mañana de Radio 10"
-    },
-    {
-     "argumento": "El gobierno de Milei es autoritario, persigue opositores y destruye las relaciones internacionales.",
-     "quien": "El conductor",
-     "medio": "la mañana de Radio 10"
+     "argumento": "La propia institución policial de la provincia fue la que actuó y sancionó a quienes lucraban con sus subordinados.",
+     "quien": "Axel Kicillof",
+     "medio": "El Observador 107.9"
     }
    ],
    "oficialismo": [
     {
-     "argumento": "El control migratorio debe hacerse cumplir con rigor ante personas que declaran una condición de ingreso falsa.",
-     "quien": "El columnista",
-     "medio": "la tarde de la AM 750"
+     "argumento": "Kicillof protege a las cúpulas policiales implicadas en la recaudación ilegal y solo castiga a los subalternos desprotegidos.",
+     "quien": "el conductor",
+     "medio": "El Observador 107.9"
+    },
+    {
+     "argumento": "Los jefes policiales bonaerenses operaban un entramado ilícito robando viandas, nafta de los patrulleros y extorsionando por servicios adicionales.",
+     "quien": "un columnista",
+     "medio": "El Observador 107.9"
     }
    ],
    "datos_al_aire": [
     {
-     "dato": "asistencia a la undécima cumbre del grupo de Puebla en La Rioja",
-     "quien": "Enrique Santiago",
-     "medio": "la mañana de Radio 10"
+     "dato": "seis detenidos entre comisarios mayores e inspectores; extorsión por 324.000 pesos de un servicio adicional",
+     "quien": "un columnista",
+     "medio": "El Observador 107.9"
     },
     {
-     "dato": "informe del medio británico Telegraph sobre represalias económicas",
-     "quien": "Guillermo Carmona",
-     "medio": "la tarde de la AM 750"
+     "dato": "La nafta se robaban de las motos directamente Y también de los móviles Y las viandas, sí",
+     "quien": "un columnista",
+     "medio": "El Observador 107.9"
     },
     {
-     "dato": "mandar el oro a Gran Bretaña; el pacto Forador y Duncan; el pacto Mondino-Lamy",
-     "quien": "Guillermo Carmona",
-     "medio": "la tarde de la AM 750"
+     "dato": "seis jefes policiales detenidos e indagados; cargas de patrulleros de 10.000 pesos",
+     "quien": "un columnista",
+     "medio": "El Observador 107.9"
+    },
+    {
+     "dato": "de las cabecillas no hay nadie sancionado; son todos subalternos",
+     "quien": "el conductor",
+     "medio": "El Observador 107.9"
     }
    ],
    "contradicciones": [
-    "El diputado español admitió que viajaba con fines políticos a la cumbre del Grupo de Puebla en La Rioja, validando la objeción migratoria de que no ingresaba con estatus de turista."
+    "Kicillof felicitó públicamente a la fuerza por la investigación interna, pero la causa se abrió por el llamado desesperado de la esposa de un efectivo subalterno al 0800 ante las extorsiones sufridas."
    ],
    "como_rebatir": [
-    "Sostener la aplicación estricta de la normativa migratoria argentina respecto a la categoría de ingreso de ciudadanos extranjeros que asisten a actos proselitistas partidarios."
+    "Subrayar los hechos judiciales concretos: seis jefes detenidos (comisarios e inspectores) por robarse las viandas y el combustible de los patrulleros, evidenciando el desgobierno de seguridad en la provincia."
    ],
-   "indigna_a_los_nuestros": "Que dirigentes extranjeros de izquierda pretendan violar controles migratorios nacionales para intervenir en actividades del Grupo de Puebla.",
-   "indigna_a_los_rivales": "La inadmisión en frontera del legislador comunista español y el rumbo de la política bilateral con Gran Bretaña."
+   "indigna_a_los_nuestros": "Que Kicillof encubra a las jerarquías policiales corruptas mientras los móviles de seguridad no tienen nafta para patrullar las calles.",
+   "indigna_a_los_rivales": "Que se responsabilice a la gestión política de la gobernación bonaerense por delitos cometidos por integrantes individuales de la fuerza."
   },
   {
-   "tema": "Denuncia judicial y fallecimiento de funcionario en PAMI Santa Cruz",
+   "tema": "Irregularidades y denuncias en el PAMI",
    "claves": [
-    "PAMI",
-    "Santa Cruz",
+    "PAMI Santa Cruz",
     "Maximiliano Kruger",
-    "Pablo Dugan",
     "Sergio Macagno",
-    "La Libertad Avanza"
+    "Pablo Dugan",
+    "recetas falsas"
    ],
-   "que_paso": "La justicia investiga maniobras de sobreprecios y retornos de fondos a proveedores en el PAMI de Santa Cruz, tras el allanamiento y posterior suicidio del funcionario Maximiliano Kruger.",
+   "que_paso": "Se cruzan acusaciones por el caso de presuntas coimas en el PAMI de Santa Cruz tras el suicidio de un funcionario, junto a causas por fraudes con recetas truchas.",
    "cuanto_se_hablo": 4,
    "oposicion": [
     {
-     "argumento": "La Libertad Avanza montó un esquema de corrupción en el PAMI a través del nombramiento de militantes para financiar la política.",
-     "quien": "Pablo Dugan",
-     "medio": "la mañana de Radio 10"
+     "argumento": "La Libertad Avanza armó un esquema de corrupción y recaudación mediante designaciones militantes en el PAMI provincial.",
+     "quien": "el conductor Pablo Dugan",
+     "medio": "Radio 10"
     },
     {
-     "argumento": "Existen graves hechos de corrupción, coimas y persecución laboral en el PAMI Santa Cruz.",
-     "quien": "Sergio Macagno",
-     "medio": "la mañana de Radio 10"
+     "argumento": "Existen sobreprecios escandalosos y exigencias de retornos directos a cuentas bancarias de autoridades del PAMI Santa Cruz.",
+     "quien": "el doctor Sergio Macagno",
+     "medio": "Radio 10"
     },
     {
-     "argumento": "El suicidio del funcionario del PAMI en Santa Cruz demuestra su culpabilidad en hechos de corrupción.",
-     "quien": "El conductor",
-     "medio": "la mañana de Radio 10"
+     "argumento": "El suicidio tras un allanamiento revela la existencia de culpabilidad en los hechos investigados.",
+     "quien": "el conductor",
+     "medio": "Radio 10"
     }
    ],
    "oficialismo": [
     {
-     "argumento": "Se debe reflexionar sobre el hostigamiento público y las presiones sufridas recordando el respeto humano por encima de cualquier diferencia.",
-     "quien": "Comunicado partidario La Libertad Avanza",
-     "medio": "la mañana de Radio 10"
-    },
-    {
-     "argumento": "Las investigaciones por estafas en el PAMI forman parte del desmantelamiento de bandas que lucran con recetas falsas.",
-     "quien": "Eduardo Feinmann",
-     "medio": "Alguien tiene que decirlo (Radio Mitre)"
+     "argumento": "Las investigaciones y denuncias de afiliados permiten desarmar defraudaciones millonarias contra el PAMI mediante recetas apócrifas.",
+     "quien": "el conductor",
+     "medio": "Radio Mitre"
     }
    ],
    "datos_al_aire": [
     {
      "dato": "un proveedor por un trabajo de un día habría facturado 6.800.000; habían pagado una parte, sobre esa parte le han pedido... un depósito en una cuenta justo del responsable del área de administración",
-     "quien": "Sergio Macagno",
-     "medio": "la mañana de Radio 10"
+     "quien": "el doctor Sergio Macagno",
+     "medio": "Radio 10"
     },
     {
      "dato": "hay cinco personas desplazadas del cargo en PAMI Santa Cruz",
-     "quien": "Pablo Dugan",
-     "medio": "la mañana de Radio 10"
-    },
-    {
-     "dato": "le hallan a la casa le secuestran el celular; Maximiliano Kruger a las 4 de la mañana es llevado por su hermano",
-     "quien": "El conductor",
-     "medio": "la mañana de Radio 10"
+     "quien": "el conductor Pablo Dugan",
+     "medio": "Radio 10"
     },
     {
      "dato": "una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de 13 millones con recetas falsas",
-     "quien": "Eduardo Feinmann",
-     "medio": "Alguien tiene que decirlo (Radio Mitre)"
+     "quien": "el conductor",
+     "medio": "Radio Mitre"
+    },
+    {
+     "dato": "Maximiliano Kruger a las 4 de la mañana es llevado por su hermano",
+     "quien": "el conductor",
+     "medio": "Radio 10"
     }
    ],
    "contradicciones": [
-    "El conductor opositor equipara un suicidio con prueba acabada de culpabilidad penal sin esperar el avance de las pericias forenses y las medidas judiciales de la causa."
+    "El conductor de Radio 10 afirma como certeza absoluta que un suicidio comprueba la culpabilidad procesal de un imputado, omitiendo el principio de inocencia y las pericias judiciales pendientes."
    ],
    "como_rebatir": [
-    "Puntualizar que la dirección nacional del organismo apartó de inmediato a cinco agentes vinculados a las irregularidades y se puso a disposición de la justicia para auditar todas las facturaciones."
+    "Explicar que la administración separó a cinco personas de sus cargos en Santa Cruz para que la Justicia investigue con libertad, y contrastar con el saneamiento de estafas históricas descubiertas en el organismo por más de 13 millones."
    ],
-   "indigna_a_los_nuestros": "El uso político que hacen los medios opositores del trágico fallecimiento de una persona en medio de un hostigamiento mediático.",
-   "indigna_a_los_rivales": "Las acusaciones de cobro de retornos a proveedores de servicios en delegaciones públicas del interior del país."
+   "indigna_a_los_nuestros": "El aprovechamiento político y morboso de una tragedia personal para montar una campaña difamatoria contra el gobierno.",
+   "indigna_a_los_rivales": "Las denuncias de pedidos de retornos y presuntas designaciones arbitrarias de militantes en delegaciones del PAMI."
+  },
+  {
+   "tema": "Privatización de termoeléctricas y reforma estatal",
+   "claves": [
+    "Luis Caputo",
+    "Central Manuel Belgrano",
+    "Central José de San Martín",
+    "INJUVE",
+    "Capital Humano"
+   ],
+   "que_paso": "El Ministerio de Economía lanzó la licitación para privatizar centrales termoeléctricas y la presidencia anunció el cierre de organismos militantes como el INJUVE.",
+   "cuanto_se_hablo": 4,
+   "oposicion": [
+    {
+     "argumento": "El gobierno se apresura a malvender y rifar las usinas energéticas del país en beneficio de grupos privados.",
+     "quien": "el conductor",
+     "medio": "AM 750"
+    },
+    {
+     "argumento": "La presión legislativa y los reclamos presupuestarios son el único freno al ajuste y las desregulaciones del oficialismo.",
+     "quien": "un columnista",
+     "medio": "Radio 10"
+    }
+   ],
+   "oficialismo": [
+    {
+     "argumento": "Las privatizaciones avanzan a través de licitaciones públicas transparentes para ordenar las cuentas y fomentar la inversión privada.",
+     "quien": "un columnista",
+     "medio": "Radio Mitre"
+    },
+    {
+     "argumento": "Es necesario desarmar estructuras estatales copadas por militantes y reconvertirlas en centros formativos para el trabajo.",
+     "quien": "Javier Milei",
+     "medio": "Radio Rivadavia"
+    }
+   ],
+   "datos_al_aire": [
+    {
+     "dato": "potencia instalada en 1.600 megawatts",
+     "quien": "un columnista",
+     "medio": "Radio Mitre"
+    },
+    {
+     "dato": "lanzaron hoy la licitación pública nacional e internacional para la venta de estas dos centrales",
+     "quien": "un columnista",
+     "medio": "Radio Mitre"
+    },
+    {
+     "dato": "Muy pronto vamos a abrir el tercer centro en Devoto, donde estaba ubicado el INJUE, el INJUVE, que no era más que una ratonera quesionista llena de ñoquis y que ahora va a formar argentinos para trabajar.",
+     "quien": "Javier Milei",
+     "medio": "Radio Rivadavia"
+    },
+    {
+     "dato": "9,3 billones",
+     "quien": "un columnista",
+     "medio": "Radio 10"
+    }
+   ],
+   "contradicciones": [
+    "La oposición tilda el proceso de entrega o rifa cuando en realidad se trata de una licitación pública tanto nacional como internacional para centrales con capacidad de 1.600 MW."
+   ],
+   "como_rebatir": [
+    "Aclarar que los activos energéticos se licitan abiertamente para garantizar eficiencia sin sangría fiscal y que los inmuebles ociosos de la militancia política se transforman en escuelas de oficios de Capital Humano."
+   ],
+   "indigna_a_los_nuestros": "Que se defiendan dependencias burocráticas llenas de militantes rentados que pagaba el contribuyente con sus impuestos.",
+   "indigna_a_los_rivales": "La privatización de infraestructura energética estratégica y el cierre definitivo de organismos estatales creados en administraciones anteriores."
   }
  ]
 }
