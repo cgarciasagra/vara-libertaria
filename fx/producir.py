@@ -109,7 +109,7 @@ def producir_uno(c, est, hora, programado, muestra=False):
         "motor_guion": info.get("motor"), "voz": "gemini:" + voz_id, "tema_visual": "v2", "duracion": fin,
         "potencial": n.get("puntaje"), "caption": vp.caption(g, n, c),
         "titulo_youtube": (g.get("titulo_youtube") or n.get("titulo") or "")[:95],
-        "trial": bool(c.get("trial_reels", {}).get("activo")) and random.random() < c.get("trial_reels", {}).get("proporcion", 0),
+        "trial": bool(c.get("trial_reels", {}).get("activo")) and random.SystemRandom().random() < c.get("trial_reels", {}).get("proporcion", 0),
         "musica": musica, "brazos": brazos, "prueba": False, "portada": True, "ranking_clips": ranking_clips,
     }
     if n.get("id") and not muestra:
