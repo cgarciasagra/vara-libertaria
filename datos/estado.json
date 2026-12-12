@@ -6609,6 +6609,252 @@
    "portada": true,
    "issue": 88,
    "motivo_descarte": "el gancho no es bueno no aparece dugan en el video\r\n\r\nEl vie, 11 dic 2026, 11:11, github-actions[bot] ***@***.***>\r\nescribió:\r\n\r\n> Assigned #88 <https://github.com/cgarciasagra/vara-libertaria/issues/88>\r\n> to @cgarciasagra <https://github.com/cgarciasagra>.\r\n>\r\n> —\r\n> Reply to this email directly, "
+  },
+  "20261211-205348-kicillof-destaco-medidas-disci": {
+   "id": "20261211-205348-kicillof-destaco-medidas-disci",
+   "estado": "pendiente",
+   "creado": "2026-12-11T21:02:01-03:00",
+   "programado": "2026-12-11T21:30:00-03:00",
+   "hora": "21:30",
+   "noticia": {
+    "id": "d30793c1d7",
+    "titulo": "Kicillof sobre las irregularidades en la Policía: “No vamos a tolerar ningún hecho de corrupción”",
+    "fuente": "Infobae",
+    "fuentes": [
+     "Infobae",
+     "El Destape",
+     "Codigo Baires",
+     "Diario El Norte - San Nicolás",
+     "La Plata 1",
+     "InfoRegión",
+     "HOY ROJAS",
+     "BAE Negocios",
+     "Diario Conurbano",
+     "La Mañana",
+     "Diagonales"
+    ],
+    "link": "https://www.infobae.com/sociedad/policiales/2026/12/11/kicillof-hablo-sobre-el-escandalo-que-involucro-a-policias-de-la-bonaerense-no-vamos-a-tolerar-corrupcion/",
+    "tema": "kirchnerismo"
+   },
+   "guion": {
+    "formato": "pausa_rebate",
+    "estructura": "ridiculizacion-delirio-rival",
+    "fuente_id": "M0",
+    "noticia": 4,
+    "tesis": "Kicillof destacó medidas disciplinarias en la policía bonaerense mientras desde El Observador señalaron que las investigaciones no alcanzan a las cúpulas.",
+    "argumentos": [
+     "Axel Kicillof afirmó en un acto oficial en Berazategui que no tolerará hechos de corrupción institucional.",
+     "El conductor de El Observador sostuvo al aire que las sanciones aplicadas recaen sobre subalternos y no sobre las cabecillas de la fuerza."
+    ],
+    "datos_usados": [
+     "Kicillof encabezó un acto en el Instituto Universitario Policial Juan Vucetich en Berazategui.",
+     "La Justicia investiga una presunta asociación ilícita en la policía bonaerense.",
+     "El gobernador declaró que no tolerarán hechos de corrupción según reportó Infobae."
+    ],
+    "personas": [
+     "axel-kicillof"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Kicillof defendió a la policía pero en la radio cuestionaron su discurso.",
+      "pantalla": "Kicillof y la policía bonaerense",
+      "acentos": [
+       "policía"
+      ],
+      "etiqueta": "DEBATE AL AIRE",
+      "actuacion": "firme, directo y con ritmo rápido",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "titular",
+      "voz": "En un acto en Berazategui, el gobernador aseguró según Infobae que no tolerarán hechos de corrupción institucional.",
+      "titular": {
+       "medio": "Infobae",
+       "texto": "Kicillof sobre las irregularidades en la Policía: “No vamos a tolerar ningún hecho de corrupción”",
+       "marcar": [
+        "No vamos a tolerar ningún hecho de corrupción"
+       ]
+      },
+      "actuacion": "informativo y claro",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Sin embargo, en el programa conducido por Luis Majul en El Observador plantearon reparos sobre las sanciones anunciadas.",
+      "pantalla": "Cuestionamientos en El Observador",
+      "acentos": [
+       "Cuestionamientos"
+      ],
+      "actuacion": "presentando el audio con expectativa",
+      "imagen": {
+       "persona": "",
+       "escena": "radio studio condenser microphone professional lighting"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-observador-20261211-1600-0",
+      "tramo": "1-3",
+      "pantalla": "El cruce sobre las sanciones policiales",
+      "texto_parte": "Estuvo Kicillof hoy recibiendo a los nuevos agentes de la policía, ¿viste? Ah, sí. Estuvo ahí el día de la policía. No dijo nada. Sí, dijo que quiere felicitar a la policía porque fue la propia institución la que sancionó en las últimas horas a quienes lucraban con sus subalternos. No, mentira, de las cabecillas no hay nadie sancionado.",
+      "_corte": [
+       0.0,
+       20.45
+      ],
+      "_nombrados": [
+       [
+        15.51,
+        "kicillof"
+       ]
+      ],
+      "voz": "«El cruce sobre las sanciones policiales»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Frente a las causas judiciales por presunta asociación ilícita, el debate expone dos posturas: la versión del Ejecutivo provincial que destaca la autodepuración y las críticas periodísticas que afirman que las medidas no alcanzan a las cúpulas.",
+      "pantalla": "Dos posturas enfrentadas",
+      "acentos": [
+       "enfrentadas"
+      ],
+      "actuacion": "reflexivo y analítico",
+      "imagen": {
+       "persona": "axel-kicillof",
+       "escena": ""
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "La discusión queda abierta entre quienes confían en las medidas oficiales y quienes reclaman investigar a los niveles superiores.",
+      "pantalla": "¿Qué opinás de esta polémica?",
+      "actuacion": "concluyente y sobrio",
+      "imagen": {
+       "persona": "",
+       "escena": "argentine flag waving outside government building"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "POLÉMICA CON KICILLOF Y BONAERENSE",
+     "acento": "POLÉMICA",
+     "arriba": "police academy courtyard with uniformed officers in morning sunlight",
+     "tachado": ""
+    },
+    "caption": "Polémica por las declaraciones de Axel Kicillof sobre las investigaciones y sanciones en la policía bonaerense tras las críticas vertidas en El Observador.",
+    "hashtags": [
+     "#Kicillof",
+     "#PoliciaBonaerense",
+     "#PoliticaArgentina",
+     "#Seguridad"
+    ],
+    "titulo_youtube": "Polémica por el discurso de Kicillof sobre la policía bonaerense",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "pausa_rebate",
+    "tono": "ridiculizacion-delirio-rival",
+    "motor": "v2",
+    "idea": {
+     "formato": "pausa_rebate",
+     "estructura": "ridiculizacion-delirio-rival",
+     "fuente": "M0",
+     "clip": "clip-observador-20261211-1600-0",
+     "gancho_voz": "Kicillof felicitó a la policía pero no tocó a las cúpulas.",
+     "gancho_pantalla": "Kicillof encubre a las cabecillas",
+     "conflicto": "Kicillof salió a felicitar a la policía bonaerense en su día y aseguró que sancionaron a los que lucraban con los subalternos.",
+     "giro": "Pará, pará, ¿a quiénes sancionaron? La realidad es que de las cabecillas no hay nadie preso y pagan los de abajo.",
+     "remate": "Le dio la bienvenida a la pobreza. Fin.",
+     "por_que_comentan_los_rivales": "Van a saltar a defender la gestión de seguridad en la provincia y decir que el problema viene de antes.",
+     "por_que_comparten_los_propios": "Para mandárselo al cuñado peronista que te milita la bonaerense y te esconde los curros de la cúpula.",
+     "datos": [
+      "Kicillof estuvo en el Instituto Universitario Policial Juan Vucetich en Berazategui el 11 de diciembre de 2026.",
+      "La Justicia investiga una asociación ilícita en la policía bonaerense.",
+      "La cúpula zafa y los sumariados son todos subalternos según los propios audios radiales."
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 65,
+       "motivo": "Buen conflicto político, pero el respaldo (6) está al límite y no cumple con el mínimo de 7 para pasar el filtro exigido."
+      },
+      {
+       "i": 1,
+       "total": 61,
+       "motivo": "Respaldo bajo (6), repite el tema de la policía bonaerense de manera floja y no aporta datos duros nuevos contundentes."
+      },
+      {
+       "i": 2,
+       "total": 48,
+       "motivo": "Respaldo menor a 7 (5). Opinión subjetiva sobre ladrillos sin datos duros verificables, se descarta automáticamente."
+      },
+      {
+       "i": 3,
+       "total": 52,
+       "motivo": "Respaldo menor a 7 (5). Un cálculo financiero básico de porcentaje no constituye un dato bomba periodístico de alto impacto."
+      },
+      {
+       "i": 4,
+       "total": 31,
+       "motivo": "Respaldo menor a 7 (3). Es una humorada interna de radio sin relevancia para la audiencia masiva."
+      },
+      {
+       "i": 5,
+       "total": 73,
+       "motivo": "Respaldo sólido (8), buen potencial de comentarios y compartidos al tocar la fibra de los planes y Mar del Plata."
+      }
+     ],
+     "elegida": 5,
+     "gancho_voz_mejorado": "Javier Milei inauguró el centro de formación en el Espacio Unzué y les sacó la caja a los punteros.",
+     "gancho_pantalla_mejorado": "Milei cerró la caja de los punteros en Mar del Plata",
+     "notas_para_el_guionista": "Arrancá directo con la inauguración de Milei en el Unzué, contrastando cómo los K usaban ese espacio para desviar fondos frente a la nueva capacitación real. Cero muletillas, ir directo a la yugular del intermediario político."
+    }
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 54.93,
+   "potencial": 0.8196,
+   "caption": "Polémica por las declaraciones de Axel Kicillof sobre las investigaciones y sanciones en la policía bonaerense tras las críticas vertidas en El Observador.\n\n📰 Fuente: Infobae, El Destape, Codigo Baires\n🎧 Audio: #Majul1079 (Luis Majul), El Observador 107.9 · 11/12/2026\n\n#Kicillof #PoliciaBonaerense #PoliticaArgentina #Milei #VaraLibertaria",
+   "titulo_youtube": "Polémica por el discurso de Kicillof sobre la policía bonaerense",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "pausa_rebate"
+    ],
+    [
+     "hora",
+     "21:30"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "estructura",
+     "ridiculizacion-delirio-rival"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 93
   }
  },
  "brazos": {
@@ -6628,7 +6874,7 @@
    "largo": {
     "ok": 0.778,
     "mal": 0.22199999999999998,
-    "usos": 3,
+    "usos": 4,
     "sembrado": true
    },
    "extendido": {
@@ -6782,7 +7028,7 @@
    "21:30": {
     "ok": 0.4944,
     "mal": 0.9056,
-    "usos": 12
+    "usos": 13
    },
    "13:00": {
     "ok": 0.5807,
@@ -6804,7 +7050,7 @@
    "gemini:Fenrir": {
     "ok": 0.4096,
     "mal": 0.3904,
-    "usos": 13
+    "usos": 14
    },
    "gemini:Puck": {
     "ok": 2.1531000000000002,
@@ -6920,7 +7166,7 @@
    "pausa_rebate": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 2
+    "usos": 3
    },
    "refuerzo": {
     "ok": 0.1,
@@ -6982,7 +7228,7 @@
    "v2": {
     "ok": 0.1,
     "mal": 0.1,
-    "usos": 10
+    "usos": 11
    }
   },
   "estructura": {
@@ -7047,6 +7293,78 @@
     "sembrado": true
    },
    "ironia_absurda_cotidiana": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "recorrido-curro-in-situ": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "contraste-hipocresia-progre": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "dato-shock-auditoria": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "gestion-tecnica-vs-politiqueria": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "ley-y-orden-operativo": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "clip-firme-reaccion-streamer": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "denuncia-fraude-complicidad": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "ridiculizacion-delirio-rival": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 1,
+    "sembrado": true
+   },
+   "choque-panel-ubique": {
+    "ok": 2.63,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "domada-callejera-inesperada": {
+    "ok": 2.566666666666667,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "anuncio-epico-soberania": {
+    "ok": 2.533333333333333,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "falso-problema-remate-humor": {
     "ok": 4.0,
     "mal": 0.0,
     "usos": 0,
@@ -7130,7 +7448,8 @@
   "fx-la-casta-politica-mantiene-estructuras-s",
   "2a68659dea",
   "fx-en-radio-10-aseguran-que-el-gobierno-se-",
-  "1402e405e8"
+  "1402e405e8",
+  "d30793c1d7"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -11126,12 +11445,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 1,
+  "publicaciones": 0,
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 0,
   "sin_cupo": 0,
-  "t": "2026-12-11T19:59:54-03:00"
+  "t": "2026-12-11T20:49:19-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
