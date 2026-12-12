@@ -1,0 +1,91 @@
+{
+ "tema": "Resumen radial de jugadas y goles de un partido de fútbol",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Y viene con la pelota",
+  "visual": "Jugador corriendo en la cancha en estadio lleno",
+  "tipo": "otro",
+  "por_que_engancha": "Introduce directamente la jugada en curso generando expectativa inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Comienza la narración de la jugada previa al gol"
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Secuencia rápida de jugadas y goles sucesivos con emoción en relato"
+  },
+  {
+   "seg": 28,
+   "funcion": "remate",
+   "que_pasa": "Grito de gol final y cierre con placa institucional"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 34,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Relator de fútbol profesional con tono hiperenérgico y gritos prolongados"
+ },
+ "recursos": [
+  "repetición de goles",
+  "zoom en jugadas clave",
+  "cámara lenta",
+  "zócalos con nombres y marcadores"
+ ],
+ "tono": "Apasionado, eufórico y deportivo",
+ "remate": "Gol de penal y festejo en la transmisión oficial",
+ "que_comentan": "Comentarios escasos sobre detalles específicos de las jugadas.",
+ "formula": "Relato vertiginoso de jugadas + repetición en cámara lenta + clímax con grito de gol",
+ "por_que_funciono": [
+  "Alto dinamismo visual con repeticiones inmediatas",
+  "Relato radial apasionado y sincronizado con la acción",
+  "Cortes rápidos que mantienen la atención alta"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:01] Y viene con la pelota [0:04] mandó el centro, gol gol gol [0:10] gol [0:15] otro centro, bueno el cabezazo, gol [0:19] gol [0:23] y finalista, ahí está [0:26] se plantó, corrió, le pegó, gol [0:29] gol",
+ "publico": {
+  "que_dispara": "El desarrollo de las jugadas y definiciones del partido",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "",
+  "palabras_del_publico": [
+   "La primera"
+  ],
+  "que_se_comparte": "La secuencia de los goles y penales",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Jugador de espaldas pateando al arco",
+  "encuadre": "primer plano",
+  "colores": "rojo, blanco, verde",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra el momento exacto de la definición de una jugada clave"
+ },
+ "id": "sy-RmV1v8rs",
+ "canal": "Radio Nacional",
+ "canal_id": "UCgcUYL6ODQniPuwD4N-Tlvg",
+ "bando": "",
+ "titulo": "⚽ Independiente se impuso a Vélez en los penales y avanzó a las semifinales del Clausura 2026",
+ "fecha": "2026-11-29T15:33:32Z",
+ "vistas": 11893,
+ "likes": 64,
+ "comentarios": 2,
+ "dur": 35,
+ "formato": "corto",
+ "x": 2.52,
+ "x_debate": 1.04,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=sy-RmV1v8rs",
+ "analizado": "2026-12-12T06:05:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

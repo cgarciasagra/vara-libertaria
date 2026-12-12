@@ -1,0 +1,113 @@
+{
+ "tema": "Un motociclista circula por la banquina y patea espejos retrovisores de autos en la autopista, generando indignación en un programa de TV",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Iba en moto por la banquina y pateaba autos",
+  "visual": "Video de cámara corporal/casco donde se ve una moto circulando por la banquina y pateando el espejo de un auto en medio de un embotellamiento",
+  "tipo": "indignacion",
+  "por_que_engancha": "Muestra una agresión totalmente impune y gratuita en la vía pública que genera rechazo inmediato en el espectador."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación del video del motociclista pateando autos en la banquina."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Los conductores del canal debaten indignados sobre las imágenes y la impunidad del infractor."
+  },
+  {
+   "seg": 48,
+   "funcion": "giro",
+   "que_pasa": "Laje propone castigos extremos como romperle la moto en 40 partes o sacarle el registro de por vida."
+  },
+  {
+   "seg": 115,
+   "funcion": "remate",
+   "que_pasa": "Cierre con la reflexión sobre la ineficacia de las suspensiones cortas y la necesidad de un castigo económico y legal severo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 131,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Veloz, informal, con tono de indignación y sorpresa por parte de los panelistas."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "video en loop",
+  "primer plano de conductor y panelista",
+  "texto fijo en pantalla"
+ ],
+ "tono": "Indignado, punitivo, de asombro ante la agresión urbana",
+ "remate": "No puedes ser que no puedan controlar el paso de las motos así.",
+ "que_comentan": "El público expresa extrema indignación, pidiendo castigos físicos, destrucción de la moto, prohibición permanente para conducir y cárcel, además de cuestionar la falta de control vial y policial.",
+ "formula": "video de agresión urbana indignante + debate con propuestas de castigo desmedidas del conductor",
+ "por_que_funciono": "Combina una agresión cotidiana totalmente inaceptable con un panel televisivo que verbaliza exactamente el instinto punitivo y la bronca del ciudadano común.",
+ "chicanas": [
+  {
+   "texto": "mínimo romperle la moto en cuarenta partes",
+   "autor": "Antonio Laje",
+   "blanco": "El motociclista infractor",
+   "minuto": "0:51",
+   "contexto": "Debatiendo qué castigo merece el conductor de la moto",
+   "tipo": "exageracion",
+   "por_que_funciona": "Traduce la furia colectiva en una solución absurda pero catártica que genera inmediata complicidad."
+  }
+ ],
+ "transcripcion": "[0:00] Se trata de un influencer que grava en Panamericana lo que está haciendo este motociclista... [0:09] Patea todos los espejos retrovisores de los distintos autos que están... [0:51] Mínimo romperle la moto en cuarenta partes... [1:16] El problema es que lo suspenden tres meses... [1:25] Y lo tenés que poner en un registro donde no pueda comprar más motos.",
+ "publico": {
+  "que_dispara": "La absoluta impunidad del motociclista rompiendo propiedad ajena y la falta de castigos ejemplares.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los televidentes y automovilistas",
+    "que_los_enoja": "La prepotencia del motoquero, que destruye autos ajenos sin consecuencia inmediata y la lentitud del Estado.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Algunos señalan que el video es viejo o que el camarógrafo también iba en infracción.",
+  "pelea": "Discuten sobre si la policía y la justicia son demasiado débiles y si hay que tomar justicia por mano propia.",
+  "palabras_del_publico": [
+   "Sacarle el registro de por vida",
+   "Un tiro en el mate",
+   "Tiene q ir preso",
+   "Rifle sanitario"
+  ],
+  "que_se_compartte": "El fragmento donde la moto va pateando los espejos en la banquina.",
+  "humor": "Comentarios irónicos sobre abrirle la puerta del auto sin avisar o chocarlo 'sin querer'."
+ },
+ "miniatura": {
+  "texto": "IBA EN MOTO POR LA BANQUINA Y PATEABA AUTOS",
+  "palabras": 9,
+  "cara": "Mujer (panelista) con expresión de asombro y disgusto, llevándose la mano al pecho",
+  "encuadre": "Pantalla dividida con el video de la moto arriba y la conductora abajo",
+  "colores": "Blanco, rojo, negro y gris",
+  "recursos": [
+   "logo del medio",
+   "texto destacado en recuadro negro",
+   "imagen superpuesta"
+  ],
+  "por_que_hace_tocar": "La combinación de un título provocador con una escena de caos vial insólita genera curiosidad inmediata por ver cómo termina."
+ },
+ "id": "enOK9I9qad4",
+ "canal": "A24",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "🔴 IBA EN MOTO POR LA BANQUINA Y PATEABA AUTOS",
+ "fecha": "2026-12-04T10:52:48Z",
+ "vistas": 45734,
+ "likes": 947,
+ "comentarios": 233,
+ "dur": 132,
+ "formato": "corto",
+ "x": 6.57,
+ "x_debate": 3.68,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=enOK9I9qad4",
+ "analizado": "2026-12-12T06:06:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

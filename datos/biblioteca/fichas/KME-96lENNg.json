@@ -1,0 +1,117 @@
+{
+ "tema": "Chofer de colectivo y pasajeros reducen a un ladrón armado con tijera quirúrgica en Avellaneda",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Acá lo tiene la chica porque lo agarró la misma gente",
+  "visual": "Un pasajero y un policía forcejeando con un delincuente tirado en el piso del colectivo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una situación de violencia en desarrollo y justicia por mano propia dentro de un colectivo, generando tensión inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Forcejeo dentro del colectivo con un delincuente en el suelo."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Explicación de que los pasajeros ayudaron al chofer."
+  },
+  {
+   "seg": 11,
+   "funcion": "giro",
+   "que_pasa": "Se revela que el delincuente sacó una tijera quirúrgica."
+  },
+  {
+   "seg": 17,
+   "funcion": "prueba",
+   "que_pasa": "El chofer y los pasajeros enfrentan y reducen al atacante."
+  },
+  {
+   "seg": 27,
+   "funcion": "cierre",
+   "que_pasa": "Muestran al delincuente reducido en la línea 17 unidad 254."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 29,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Relator con tono periodístico, firme, acelerado y con dramatismo."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "audio de noticiero de fondo",
+  "logo de TN"
+ ],
+ "tono": "Dramático, indignado y de reconocimiento al laburante.",
+ "remate": "Y todo esto se da en la unidad 254 de la línea 17.",
+ "que_comentan": "Los usuarios elogian la actitud del chofer y los pasajeros, critican a la justicia garantista, a los políticos y reclaman mayor seguridad.",
+ "formula": "conflicto de inseguridad + acción heroica de civiles + indignación con la justicia y la política",
+ "por_que_funciono": [
+  "Toca una fibra muy sensible como la inseguridad cotidiana y la inacción estatal.",
+  "Muestra a ciudadanos comunes defendiéndose y haciendo justicia.",
+  "Tiene una narrativa ágil con un delincuente armado con un objeto inusual."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Ese es mío, déjese rodar ahí. [0:04] Acá lo tiene la chica porque lo agarró la misma gente. [0:07] Se sube un delincuente, se sube lo que se llama un punga y en un momento saca una tijera del tipo quirúrgica. [0:13] Imagínense lo que corta eso. [0:16] Inmediatamente el chofer con ayuda de pasajeros lo enfrentan, lo reducen, lo controlan y todo esto se da en la unidad 254 de la línea 17.",
+ "publico": {
+  "que_dispara": "La valentía del colectivero y los pasajeros frente a la delincuencia y la falta de seguridad.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y usuarios",
+    "que_los_enoja": "La delincuencia constante, los jueces liberadores y la falta de seguridad en la provincia.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay debate entre bandos políticos en los comentarios, coinciden en la queja sobre la inseguridad.",
+  "pelea": "Discusión sobre si la gente común debe defenderse o si la justicia y la policía hacen su trabajo.",
+  "palabras_del_publico": [
+   "héroes con huevos de acero",
+   "voten bien",
+   "chorros",
+   "justicia por mano propia",
+   "delincuentes miserables"
+  ],
+  "que_se_compartte": "La acción de los pasajeros reduciendo al delincuente.",
+  "humor": "Ironías sobre la impunidad de los delincuentes y la inacción política."
+ },
+ "miniatura": {
+  "texto": "COLECTIVERO HÉROE",
+  "palabras": 2,
+  "cara": "Hombre forcejeando con otro en el colectivo con gesto de tensión",
+  "encuadre": "Plano medio vertical",
+  "colores": [
+   "rojo",
+   "azul",
+   "blanco",
+   "negro"
+  ],
+  "recursos": [
+   "logo del medio TN",
+   "franja roja inferior",
+   "texto destacado en blanco"
+  ],
+  "por_que_hace_tocar": "La palabra 'héroe' combinada con una escena de violencia explícita dentro de un transporte público genera intriga sobre quién es y qué pasó."
+ },
+ "id": "KME-96lENNg",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "TERROR EN AVELLANEDA: Un colectivero enfrentó a un ladrón armado para defender a dos pasajeras",
+ "fecha": "2026-12-04T14:59:31Z",
+ "vistas": 141692,
+ "likes": 2568,
+ "comentarios": 180,
+ "dur": 30,
+ "formato": "corto",
+ "x": 31.35,
+ "x_debate": 0.75,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=KME-96lENNg",
+ "analizado": "2026-12-12T06:06:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

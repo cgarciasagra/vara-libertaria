@@ -1,511 +1,535 @@
 {
  "estructuras": [
   {
-   "id": "auditoria-del-curro",
-   "nombre": "Auditoría del Curro (Destape In Situ)",
-   "cuando_usar": "Cuando hay evidencia física, documental o judicial de corrupción, propiedades no declaradas o abusos de planes/pensiones del Estado.",
+   "id": "el-tour-del-afano",
+   "nombre": "El Tour del Afano (In Situ)",
+   "cuando_usar": "Cuando hay material de estancias, galpones, mansiones, depósitos o propiedades vinculadas a causas de corrupción o privilegios estatales.",
    "pasos": [
-    "0 a 4s: Gancho visual en el lugar del hecho o mostrando la carpeta/documento con frase de shock ('Se nota que no se usó nunca' o 'En este galpón encontramos...').",
-    "4 a 15s: Recorrido in situ o paneo de pruebas que evidencian el despilfarro y la ostentación con dinero público.",
-    "15 a 30s: Contraste directo con la realidad del laburante o jubilado que cobra la mínima mientras se choreaban eso.",
-    "30 a 45s: Remate seco que deja la conclusión servida para que el espectador sienta asco moral ('Con la tuya pagaban esto')."
+    "0-3s: Gancho visceral recorriendo la propiedad con cámara en mano ('Mirá lo que es esto, no se usó nunca').",
+    "3-12s: Contraste visual explícito (lujo abandonado vs. miseria del ciudadano de a pie).",
+    "12-25s: Detalle documental o inventario de objetos con zoom violento (colchones embolsados, baños de mármol, carpetas de testaferros).",
+    "25-35s: Remate con ironía lapidaria conectando el despilfarro con la guita de los jubilados o los impuestos."
    ],
-   "gancho_modelo": "Cámara en mano recorriendo un espacio de lujo abandonado o mostrando carpetas: 'Entramos a la mansión de [Nombre del político/testaferro] y descubrimos que jamás se usó.'",
-   "duracion_ideal": "35-45",
+   "gancho_modelo": "Primer plano de una cerradura o portón abriéndose: 'Acá está la plata que te faltaba para llegar a fin de mes'.",
+   "duracion_ideal": "35-50s",
    "recursos": [
-    "cámara en mano inestable",
-    "toma cenital de documentos",
-    "zoom a detalles de lujo abandonado",
-    "placas rojas con números de la causa",
-    "subtítulos dinámicos"
+    "cámara en mano",
+    "zoom a detalles de lujo",
+    "sonido ambiente",
+    "subtítulos dinámicos de impacto"
    ],
    "ejemplos": [
     "77ILuXWc8yY",
-    "fhxBSYPVkWU",
-    "fjHht26LaIM"
+    "fhxBSYPVkWU"
    ],
    "canales": 2,
-   "fuerza": 23.04,
-   "provoca": "Indignación visceral de los afines que comparten al grito de 'con la nuestra', y desvío de la culpa ('ah pero Macri/Adorni') por parte del rival."
+   "fuerza": 30.02,
+   "provoca": "Furia masiva en los comentarios, compartidos instantáneos para pegarle al kirchnerismo ('con la nuestra')."
   },
   {
-   "id": "dato-shock-macro",
-   "nombre": "El Dato Shock Macro vs El Relato",
-   "cuando_usar": "Para pulverizar una chicana económica del cuñado peronista sobre emisión, inflación, deuda o reservas con datos duros.",
+   "id": "domada-con-grafico",
+   "nombre": "Domada Técnica con Evidencia Oficial",
+   "cuando_usar": "Para pulverizar una chicana económica del peronismo (inflación, emisión, deuda, consumo) usando datos duros irrebatibles.",
    "pasos": [
-    "0 a 5s: Afirmación rotunda que rompe el sentido común pesimista ('Ya cambió la economía, es otra la dinámica').",
-    "5 a 18s: Gráfico en pantalla o desglose de números oficiales que demuestran la caída de la emisión o el superávit.",
-    "18 a 32s: Explicación didáctica y en criollo de por qué el modelo anterior quebraba al país y por qué este funciona.",
-    "32 a 45s: Remate tajante que desarma el relato de la oposición sin levantar la voz, con frialdad técnica."
+    "0-4s: Afirmación shockeante que descoloca la intuición popular ('Ya cambió la economía, es otra la dinámica').",
+    "4-15s: Pantalla dividida o gráfico oficial superpuesto que muestra la curva en picada o en alza.",
+    "15-30s: Explicación en criollo de la conducta real del mercado sin tecnicismos aburridos.",
+    "30-40s: Demolición del relato rival ('La emisión no reactiva, te licúa'). Remate seguro."
    ],
-   "gancho_modelo": "Primer plano del vocero o economista con gráfico de fondo: 'Te dijeron que se venía el colapso, pero mirá lo que pasó realmente con la base monetaria este mes.'",
-   "duracion_ideal": "35-45",
+   "gancho_modelo": "Voz firme a cámara con gráfico congelado: 'Te dijeron que emitir no generaba inflación. Mirá lo que pasó en 30 días'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
     "pantalla dividida",
-    "gráfico estadístico oficial destacado",
-    "zoom in al rostro en las conclusiones",
-    "subtítulos resaltando cifras en amarillo"
+    "gráfico de barras o líneas de alta visibilidad",
+    "zoom in a la cara",
+    "subtitulado con palabras clave en amarillo"
    ],
    "ejemplos": [
     "yh7SB6AwPq8",
-    "HafOqQOlMfc",
+    "fjHht26LaIM",
     "XVzkfFs8KHY"
    ],
    "canales": 2,
-   "fuerza": 19.34,
-   "provoca": "Armamento discursivo instantáneo para el militante libertario; comentarios de rivales quejándose de que 'la macro no se come en la mesa'."
+   "fuerza": 16.92,
+   "provoca": "Guarda masiva para usar como munición pesada en debates de sobremesa y WhatsApp."
   },
   {
-   "id": "domada-callejera-al-notero",
-   "nombre": "La Domada Callejera al Notero Ensobrado",
-   "cuando_usar": "Cuando un periodista de canal tradicional sale a la calle a buscar quejas contra Milei y el transeúnte le responde con sentido común libertario.",
+   "id": "pantalla-dividida-reaccion",
+   "nombre": "Pausa, Gesto y Domada al Aire",
+   "cuando_usar": "Cuando un dirigente opositor, panelista o referente progre dice una burrada sideral o sale a llorar por perder privilegios.",
    "pasos": [
-    "0 a 4s: El entrevistador hace una pregunta tendenciosa o trivial buscando alimentar la crisis.",
-    "4 a 15s: El ciudadano laburante frena en seco al periodista con una frase descolocante ('Aborrezco este canal' o 'Hay que laburar y no vivir del Estado').",
-    "15 a 30s: Silencio incómodo o intento torpe del notero de retomar el control mientras el entrevistado argumenta con solidez.",
-    "30 a 40s: Reacción gestual final del entrevistado que deja pagando al movilero y corte directo."
+    "0-3s: Título catástrofe en placa roja ('Vergüenza total') mientras el rival arranca con una frase disparatada.",
+    "3-12s: Dejar hablar al oponente 4 segundos para que se entierre solo.",
+    "12-20s: Freeze frame o pausa abrupta: el streamer o conductor clava mirada a cámara, se saca los auriculares o pone cara de incredulidad.",
+    "20-35s: Descargo demoledor con datos o chicana quirúrgica, exponiendo el papelón.",
+    "35-45s: Remate burlón y carcajada final con placa de cierre."
    ],
-   "gancho_modelo": "Primer plano en la calle con micrófono de canal hegemónico: 'El notero fue a buscar bronca contra el gobierno y este laburante lo dejó mudo en 5 segundos.'",
-   "duracion_ideal": "25-35",
+   "gancho_modelo": "Streamer señalando hacia arriba: 'Miren la locura que acaba de decir este tipo con la cara de piedra'.",
+   "duracion_ideal": "30-45s",
    "recursos": [
-    "corte rápido entre movilero y entrevistado",
-    "subtítulos dinámicos palabra por palabra",
-    "zoom a la cara de incomodidad del periodista",
-    "efecto de sonido de golpe seco"
-   ],
-   "ejemplos": [
-    "ZKJj98i4eTo",
-    "-7h6_HHgtJs",
-    "pbJ4hjl3mXc"
-   ],
-   "canales": 3,
-   "fuerza": 6.2,
-   "provoca": "Festejo eufórico de la comunidad propia viralizando al 'chad' laburante; acusaciones de 'actor pagado' por parte del opositor."
-  },
-  {
-   "id": "ley-y-orden-tolerancia-cero",
-   "nombre": "Ley y Orden (Tolerancia Cero)",
-   "cuando_usar": "Ante operativos contra piquetes, desalojos de okupas, captura de narcos o deportación de extranjeros con antecedentes.",
-   "pasos": [
-    "0 a 4s: Titular contundente sobre la resolución implacable de un delito ('Se terminó la joda de los okupas' o 'Desalojo inmediato').",
-    "4 a 16s: Clip de la autoridad firme comunicando la medida o imágenes de las fuerzas de seguridad actuando sin dudar.",
-    "16 a 32s: Evidencia del modus operandi delictivo y contraste con la desprotección histórica que sufrían las víctimas.",
-    "32 a 45s: Celebración del principio de orden: 'El que las hace, las paga. La propiedad privada es sagrada'."
-   ],
-   "gancho_modelo": "Pantalla dividida con operativo policial o vocero de seguridad: '48 horas para irse o van presos: la medida que termina con los delincuentes para siempre.'",
-   "duracion_ideal": "30-40",
-   "recursos": [
-    "pantalla dividida",
-    "tomas de drones o cámaras de seguridad",
-    "franja roja inferior de alerta",
-    "subtítulos en mayúsculas sostenidas"
+    "pantalla dividida vertical",
+    "freeze frame",
+    "pausa de audio dramática",
+    "zoom in rápido al rostro",
+    "recuadros en rojo"
    ],
    "ejemplos": [
     "pJSMfza6Zu0",
-    "hctozNspy-4",
-    "dOuyuKkJ3g8"
+    "Up_ME7swSvM",
+    "vM9BDRCFdnE",
+    "R-ZZQAO0w0M",
+    "-7h6_HHgtJs"
    ],
    "canales": 3,
-   "fuerza": 11.77,
-   "provoca": "Aprobación masiva exigiendo mano dura estilo Bukele; indignación opositora denunciando 'represión y fascismo'."
+   "fuerza": 16.61,
+   "provoca": "Festejo de la hinchada libertaria ('cine', 'humille'), lluvia de comentarios con burlas al derrotado."
   },
   {
-   "id": "reaccion-coral-stream",
-   "nombre": "Reacción Coral a la Bizarreada K",
-   "cuando_usar": "Cuando un dirigente o panelista opositor dice un disparate insostenible en televisión o comete un blooper en el Congreso.",
+   "id": "el-chad-callejero",
+   "nombre": "El Chad Callejero (Sentido Común Popular)",
+   "cuando_usar": "Móviles de TV donde un laburante, jubilado o comerciante le frena el carro al notero que viene a militar el ajuste o la crisis.",
    "pasos": [
-    "0 a 5s: Streamer anticipa con sorna la barbaridad que van a ver ('Miren el papelón que hicieron hoy en el recinto').",
-    "5 a 20s: Clip del político rival cometiendo el furcio, justificando un choreo o perdiendo los estribos.",
-    "20 a 35s: Estallido de risas y burlas despiadadas del panel en streaming desarmando la contradicción.",
-    "35 a 45s: Apodo demoledor o frase de remate que sella la humillación pública del rival."
+    "0-3s: Choque inmediato entre la pregunta con mala leche del movilero y la respuesta tajante del entrevistado.",
+    "3-15s: El laburante argumenta con crudeza de calle sin libreto ni corrección política.",
+    "15-28s: El periodista intenta repreguntar para buscar la queja fácil y el tipo lo vuelve a ubicar.",
+    "28-35s: Remate épico del ciudadano dejando al cronista sin palabras y mirando al piso."
    ],
-   "gancho_modelo": "Cámara del streamer mirando con incredulidad la pantalla: 'No pueden ser tan caraduras, mirá lo que acaba de justificar este diputado.'",
-   "duracion_ideal": "35-50",
+   "gancho_modelo": "Notero mete el micrófono: '¿Está dura la mano?' - Laburante: 'Duro es no laburar como hacían ustedes'.",
+   "duracion_ideal": "25-35s",
    "recursos": [
-    "split screen streamers arriba / clip abajo",
-    "zoom digital a las expresiones faciales",
-    "repetición en bucle del momento exacto del furcio",
-    "risas en off y efectos de sonido cómicos"
+    "corte rápido plano/contraplano",
+    "subtítulos dinámicos palabra por palabra",
+    "micrófono visible del canal mainstream",
+    "zoom in a la reacción del periodista"
    ],
    "ejemplos": [
-    "6eLfA6KcHZ8",
-    "9srpIX5z6N0",
-    "k4JjdyfyKt4",
-    "fXLxxcBFr9k"
+    "-7h6_HHgtJs",
+    "ZKJj98i4eTo",
+    "pbJ4hjl3mXc",
+    "BCvgXcusoy8"
    ],
-   "canales": 2,
-   "fuerza": 8.46,
-   "provoca": "Complicidad humorística total entre jóvenes afines; quejas del bando rival acusando al canal de 'hacer bullying mediático'."
+   "canales": 4,
+   "fuerza": 12.04,
+   "provoca": "Viralización total por empatía. 'Este tipo nos representa a todos', 'basado'."
   },
   {
-   "id": "trampa-retorica-desarmada",
-   "nombre": "La Trampa Retórica Desarmada",
-   "cuando_usar": "Entrevistas donde un periodista malintencionado intenta acorralar a un funcionario con un supuesto tabú o licitación oscura.",
+   "id": "auditoria-del-curro",
+   "nombre": "Auditoría del Curro (Destape de Cifras)",
+   "cuando_usar": "Para exponer cajas negras, pauta a periodistas amigos, comedores fantasma o pensiones por invalidez truchas.",
    "pasos": [
-    "0 a 5s: Pregunta incisiva del periodista formulada con malicia ('¿En qué quedó esa licitación turbia de los caños?').",
-    "5 a 20s: El referente desarma la premisa con calma técnica, revelando el ahorro real y la subasta transparente.",
-    "20 a 35s: Contraste con el sistema anterior ('Antes cazaban en el zoológico con sobreprecios, ahora compiten').",
-    "35 a 45s: Silencio del entrevistador y remate victorioso sobre las reglas del libre mercado."
+    "0-3s: Gancho con cifra sideral o corte masivo ('Esto se suspende a partir de hoy').",
+    "3-15s: Placa con datos contrastados: cómo creció el padrón en años kirchneristas vs. la auditoría actual.",
+    "15-30s: Exposición de las irregularidades más bizarras (radiografías truchas, prestadores amigos, millones a periodistas).",
+    "30-45s: Conclusión de orden moral: 'La plata vuelve a donde tenía que estar, se les acabó el negocio'."
    ],
-   "gancho_modelo": "Primer plano del cruce en estudio de radio: 'Le quisieron tirar una chicana con la licitación y terminó dándole una clase magistral de libre mercado.'",
-   "duracion_ideal": "40-55",
+   "gancho_modelo": "Conductor señalando a cámara: '¿Sabés cuántos millones de dólares cobró esta periodista mientras te decían que no había plata?'.",
+   "duracion_ideal": "40-50s",
    "recursos": [
-    "plano y contraplano continuo",
-    "resaltado de datos técnicos en pantalla",
-    "zoom lento al rostro del funcionario seguro",
-    "subtítulos dinámicos"
+    "placas estadísticas rojas o azules",
+    "fotos de archivo de los involucrados",
+    "subtítulos dinámicos de colores",
+    "efecto de documento o sello"
    ],
    "ejemplos": [
-    "qDROr9qx6o0",
-    "s6cXQP8oG2c",
-    "3mhIyyc_01c"
-   ],
-   "canales": 1,
-   "fuerza": 19.92,
-   "provoca": "Sensación de aplastamiento dialéctico; rivales intentando sembrar dudas diciendo que 'igual se benefician los monopolios'."
-  },
-  {
-   "id": "cero-casta-austeridad",
-   "nombre": "Cero Casta (Austeridad vs Privilegio)",
-   "cuando_usar": "Para contrastar la conducta austera y profesional de los funcionarios actuales con el despilfarro obsceno de las gestiones anteriores.",
-   "pasos": [
-    "0 a 4s: Pregunta descontracturada o imagen insólita de un alto funcionario viajando en turista o comiendo algo simple.",
-    "4 a 18s: Relato en primera persona explicando con humildad la decisión ('Yo soy un empleado del país, no el dueño').",
-    "18 a 30s: Contraste explícito con los aviones sanitarios usados para vacaciones por la gestión kirchnerista.",
-    "30 a 40s: Conclusión de orgullo meritocrático: 'Se acabó la fiesta pagada por los giles'."
-   ],
-   "gancho_modelo": "Foto o video del funcionario en clase turista: 'Maneja una empresa de 10 mil millones de dólares, pero viaja en turista como cualquier mortal. Mirá por qué.'",
-   "duracion_ideal": "30-40",
-   "recursos": [
-    "fotos de archivo de contraste",
-    "pantalla dividida",
-    "subtítulos limpios en blanco y cyan",
-    "zoom suave a fotos reveladoras"
-   ],
-   "ejemplos": [
-    "74O8lWHJPtk",
-    "9YEPCm-_uMs"
-   ],
-   "canales": 1,
-   "fuerza": 14.59,
-   "provoca": "Orgullo identitario y validación del voto; opositores intentando tildarlo de 'puro acting y marketing'."
-  },
-  {
-   "id": "falsa-mala-noticia",
-   "nombre": "La Falsa Mala Noticia",
-   "cuando_usar": "Cuando cierra un antro financiado con pauta o cae una cooperativa trucha que vivía del Estado.",
-   "pasos": [
-    "0 a 4s: Conductor con cara compungida anuncia una supuesta catástrofe: 'Gente, pésima noticia para el país...'.",
-    "4 a 12s: Revelación de la verdad en tono de mofa: 'Cerró el local militante que cobraba 50 millones en subsidios'.",
-    "12 a 28s: Evidencia de los privilegios y la hipocresía de los dueños que ahora lloran que no pueden sostenerse sin la teta del Estado.",
-    "28 a 40s: Brindis o festejo irónico: 'Sin plata de los contribuyentes no existen. A laburar'."
-   ],
-   "gancho_modelo": "Primer plano dramático del streamer: 'Tengo que darles una pésima noticia... mentira, se les terminó el curro a estos parásitos.'",
-   "duracion_ideal": "25-35",
-   "recursos": [
-    "música dramática que corta en seco con sonido de risa",
-    "recortes de tuits o notas periodísticas",
-    "zoom rápido a la cara riéndose",
-    "zócalo irónico"
-   ],
-   "ejemplos": [
-    "9srpIX5z6N0",
-    "eTsIaSR0bxA"
-   ],
-   "canales": 1,
-   "fuerza": 5.57,
-   "provoca": "Carcajada y festejos masivos con emojis de risa; bronca opositora por 'festejar despidos o quiebras'."
-  },
-  {
-   "id": "epica-de-la-eficiencia",
-   "nombre": "La Épica de la Eficiencia Privada",
-   "cuando_usar": "Para comunicar mega-inversiones energéticas, acuerdos internacionales (GNL, Vaca Muerta) o destrabes burocráticos históricos.",
-   "pasos": [
-    "0 a 5s: Cifra astronómica de inversión o récord operativo anunciado sin anestesia ('Vamos a construir una planta 4 veces más grande que la actual').",
-    "5 a 20s: Explicación técnica ágil con metáforas visuales de cómo esto transforma un pueblo o el balance de divisas del país.",
-    "20 a 35s: Comparación con la parálisis y la desidia burocrática del Estado presente que no ponía un tornillo.",
-    "35 a 45s: Remate de soberanía real basada en la riqueza y la libertad: 'Argentina camino a ser potencia'."
-   ],
-   "gancho_modelo": "Plano medio con infografía de fondo: '3.000 millones de dólares de inversión privada real. Esto es lo que pasa cuando sacás al Estado del medio.'",
-   "duracion_ideal": "40-50",
-   "recursos": [
-    "subtítulos dinámicos de colores con palabras resaltadas",
-    "mapa o gráficos industriales superpuestos",
-    "pantalla partida",
-    "música épica instrumental de fondo"
-   ],
-   "ejemplos": [
-    "3OCUEi27SLs",
-    "HSTKBLjXaj4",
+    "fjHht26LaIM",
+    "1rBF_qt8Ap0",
     "La632h74Hk8"
    ],
    "canales": 2,
-   "fuerza": 11.63,
-   "provoca": "Optimismo y sensación de victoria de futuro en el electorado afín; sospechas conspirativas de entrega de soberanía en el rival."
+   "fuerza": 10.82,
+   "provoca": "Indignación visceral de los propios ('que vayan presos', 'que devuelvan la guita')."
   },
   {
-   "id": "meme-archivo-incoherencia",
-   "nombre": "El Archivo Condena (Contradicción Flagrante)",
-   "cuando_usar": "Para demoler el discurso actual de un líder peronista o kirchnerista poniéndolo en espejo con lo que decía o hacía en el poder.",
+   "id": "anecdota-del-gestor",
+   "nombre": "La Anécdota del Gestor Privado",
+   "cuando_usar": "Declaraciones de funcionarios técnicos o CEOs (tipo Horacio Marín) que contrastan la eficiencia de una empresa seria con el aguantadero del Estado.",
    "pasos": [
-    "0 a 4s: Cita textual o declaración actual del rival criticando la inflación o el ajuste.",
-    "4 a 15s: Corte seco en blanco y negro mostrando el archivo histórico del mismo político haciendo exactamente lo que hoy condena.",
-    "15 a 30s: Datos numéricos de la catástrofe que dejaron (inflación del 200%, reservas negativas).",
-    "30 a 40s: Remate con burla: 'Memoria selectiva: se quejan del fuego los que prendieron la mecha'."
+    "0-4s: Pregunta desafiante del entrevistador sobre un tema tabú o negocio gigante.",
+    "4-18s: Relato en primera persona con tono descontracturado y jerga de negocios.",
+    "18-32s: Anécdota insólita de cómo viajaban o negociaban antes (lujos, ineficiencia) frente a la austeridad actual.",
+    "32-45s: Frase demoledora de sentido común corporativo: 'Yo soy empleado, no dueño; la plata se cuida'."
    ],
-   "gancho_modelo": "Texto en placa: 'Salieron a llorar por el ajuste, pero mirá lo que hacían cuando ellos gobernaban.'",
-   "duracion_ideal": "30-40",
+   "gancho_modelo": "'¿Cómo hacés para sentarte con la petrolera número uno del mundo y no regalar la soberanía?'",
+   "duracion_ideal": "40-55s",
    "recursos": [
-    "transición de color a blanco y negro con efecto de distorsión",
-    "recortes de noticias viejas",
-    "subtítulos grandes con tipografía sans serif",
-    "efecto de sonido de disco rayado"
+    "plano medio en estudio de streaming",
+    "corte ágil a risas o asentimiento del conductor",
+    "subtítulos grandes resaltando términos clave",
+    "fotos de archivo"
+   ],
+   "ejemplos": [
+    "3mhIyyc_01c",
+    "74O8lWHJPtk",
+    "s6cXQP8oG2c",
+    "qDROr9qx6o0"
+   ],
+   "canales": 2,
+   "fuerza": 17.92,
+   "provoca": "Orgullo libertario, validación del modelo de mérito y gestión privada por sobre el puntero."
+  },
+  {
+   "id": "justicia-in-fraganti",
+   "nombre": "Justicia In Fraganti (Mano Dura Real)",
+   "cuando_usar": "Tomas de cámaras de seguridad o videos urbanos con chorros atrapados, enfrentamientos o intervenciones policiales.",
+   "pasos": [
+    "0-3s: Acción violenta directa sin preámbulos: forcejeo, persecución o impacto en las vías/calle.",
+    "3-15s: La secuencia completa del hecho con sonido ambiente crudo (gritos, corridas, sirenas).",
+    "15-28s: El momento exacto de la reducción o respuesta armada/civil ('El que las hace, las paga').",
+    "28-35s: Cierre tajante pidiendo condena efectiva o deportación sin filtro."
+   ],
+   "gancho_modelo": "Texto en placa fija roja: 'SE TERMINÓ LA JODA: Quisieron chorear y mirá cómo terminaron'.",
+   "duracion_ideal": "25-35s",
+   "recursos": [
+    "cámara de seguridad o celular vertical",
+    "círculo rojo indicador",
+    "audio ambiente al frente",
+    "placa zócalo inferior"
+   ],
+   "ejemplos": [
+    "cstFQu3A3H4",
+    "0p8Qxrnr9Xo",
+    "6isiBxgXvOk",
+    "KME-96lENNg",
+    "La4DJzpZlqA"
+   ],
+   "canales": 4,
+   "fuerza": 21.05,
+   "provoca": "Alivio y catarsis punitiva masiva. Pedidos unánimes de cárcel, orden y doctrina Bullrich/Bukele."
+  },
+  {
+   "id": "el-chiste-se-cuenta-solo",
+   "nombre": "El Chiste se Cuenta Solo (Incoherencia Total)",
+   "cuando_usar": "Para evidenciar una contradicción absurda del discurso zurdo/kirchnerista sin necesidad de adjetivar de más.",
+   "pasos": [
+    "0-3s: Título irónico arriba ('Nadie puede superar esto') + clip del rival asegurando algo solemne.",
+    "3-15s: Corte abrupto a la prueba real que desmiente lo que acaba de decir en el mismo segundo.",
+    "15-25s: Repetición en loop del furcio, la cara de contradicción o el archivo resistiendo al archivo.",
+    "25-35s: Remate seco con efecto de sonido o silencio total."
+   ],
+   "gancho_modelo": "'Te militan el Estado presente pero mirá lo que hacen cuando se apagan las cámaras...'",
+   "duracion_ideal": "25-35s",
+   "recursos": [
+    "corte de edición tipo látigo",
+    "zoom al gesto de desconcierto",
+    "efecto de sonido cómico o campana",
+    "subtítulo resaltando el furcio"
    ],
    "ejemplos": [
     "V5hTCmy1gIs",
-    "ScKhVTxSEpY",
-    "jjkjGGulLh4"
+    "6eLfA6KcHZ8",
+    "pAXXkZD64Dk",
+    "Kh7vzoK4CNQ"
    ],
    "canales": 2,
-   "fuerza": 12.59,
-   "provoca": "Compartidos masivos para mandar a grupos familiares; opositores respondiendo que 'el contexto era distinto'."
+   "fuerza": 12.98,
+   "provoca": "Cargada destructiva, compartidos por WhatsApp al cuñado con el mensaje 'no te duele militar esto?'."
   },
   {
-   "id": "choque-cultural-internacional",
-   "nombre": "Choque Cultural (Occidente vs Socialismo)",
-   "cuando_usar": "Casos de inmigración descontrolada, persecución religiosa o ruina económica en países gobernados por la izquierda (Cuba, Venezuela, España).",
+   "id": "batalla-cultural-alerta",
+   "nombre": "Batalla Cultural de Alerta Máxima",
+   "cuando_usar": "Amenazas del wokismo internacional, censura, atropellos a libertades individuales o persecución religiosa/ideológica.",
    "pasos": [
-    "0 a 5s: Imagen apocalíptica o dato estadístico aberrante sobre la degradación de un país por políticas socialistas.",
-    "5 a 20s: Video crudo en el lugar que prueba cómo las ideas de izquierda destruyen la seguridad y la economía.",
-    "20 a 35s: Desenmascaramiento de la 'trampa del buenismo' y las paguitas estatales que financian el colapso.",
-    "35 a 45s: Llamado de alerta civilizatoria: 'Esto es lo que quieren para Argentina. Despertemos'."
+    "0-4s: Declaración apocalíptica de peligro inminente con tono grave a cámara.",
+    "4-15s: Evidencia visual cruda del avance de la izquierda (disturbios, tweets oficiales, fallos judiciales insólitos).",
+    "15-30s: Explicación de la ingeniería social y la hipocresía del progresismo que cavó su propia fosa.",
+    "30-45s: Llamado explícito a no callarse y dar la batalla cultural en todos los frentes."
    ],
-   "gancho_modelo": "Primer plano dramático con fuego o disturbios de fondo: 'Mirá cómo arruinaron este país con la mentira del estado de bienestar. No dejemos que pase acá.'",
-   "duracion_ideal": "35-50",
+   "gancho_modelo": "Voz grave, fondo oscuro: 'Occidente está cayendo ante nuestros ojos y te lo disfrazan de progreso'.",
+   "duracion_ideal": "40-55s",
    "recursos": [
-    "imágenes crudas de disturbios o desabastecimiento",
-    "mapa infográfico",
-    "subtítulos dinámicos en rojo y blanco",
-    "zoom enfático al rostro del orador"
+    "primer plano con iluminación contrastada",
+    "imágenes de archivo con fuego/disturbios",
+    "capturas de tweets resaltadas",
+    "música de tensión in crescendo"
    ],
    "ejemplos": [
-    "vM9BDRCFdnE",
     "dErfSaIABKg",
-    "kXIcpVhZp1M",
-    "R-ZZQAO0w0M"
+    "znMKF4Y_zcI",
+    "u_RrQGx6yj4"
    ],
-   "canales": 3,
-   "fuerza": 13.38,
-   "provoca": "Solidaridad anticomunista y alerta doctrinaria en la tropa propia; acusaciones de 'xenofobia y facho' del bando contrario."
+   "canales": 1,
+   "fuerza": 4.42,
+   "provoca": "Alineamiento ideológico furioso, movilización en comentarios defendiendo valores occidentales y cristianos."
   },
   {
-   "id": "busto-al-heroe-del-orden",
-   "nombre": "El Héroe del Orden (Catarsis de Seguridad)",
-   "cuando_usar": "Videos virales de seguridad donde la policía o un civil justiciero neutraliza a un delincuente en flagrancia.",
+   "id": "el-deschave-del-vip",
+   "nombre": "El Deschave del Progre VIP",
+   "cuando_usar": "Para desenmascarar a figuras del espectáculo o la política nacional y popular que viven con lujos burgueses y desprecian al común.",
    "pasos": [
-    "0 a 4s: Imagen de cámara de seguridad con el momento cumbre del asalto o la persecución ('Iban a robar y mirá cómo terminó').",
-    "4 a 18s: Acción física rápida donde las fuerzas o la víctima reducen al criminal con profesionalismo y contundencia.",
-    "18 a 30s: Exposición de la impunidad con la que operaban estos sujetos y el amparo de la doctrina garantista zafaroniana.",
-    "30 a 40s: Celebración del triunfo de los buenos: 'Uno menos. Ley, orden y respaldo absoluto a las fuerzas'."
+    "0-4s: Gancho sobre el acceso restringido ('Esto no querían que lo veas adentro del VIP').",
+    "4-15s: Tomas de copas caras, catering exclusivo o casamientos en Recoleta de quienes militan el conurbano.",
+    "15-28s: Contraste con declaraciones previas de esas mismas personas pidiendo 'empatía' o 'solidaridad'.",
+    "28-40s: Cierre burlón marcando la hipocresía de los que cobran pauta o viven del Estado."
    ],
-   "gancho_modelo": "Cámara de seguridad con círculo rojo: 'Pensaban que se salían con la suya, pero se encontraron con la policía del orden.'",
-   "duracion_ideal": "25-35",
+   "gancho_modelo": "'Son nacionales y populares hasta que cruzan la puerta del salón privado... mirá lo que comen'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
-    "círculo rojo indicador",
-    "cámara lenta en el impacto o desarme",
-    "audio ambiente con gritos o sirenas",
-    "zócalo contundente de noticiero"
+    "historias de Instagram capturadas",
+    "zoom a marcas de lujo",
+    "risas en off o comentarios irónicos",
+    "pantalla dividida"
    ],
    "ejemplos": [
-    "La4DJzpZlqA",
-    "0p8Qxrnr9Xo",
-    "cstFQu3A3H4"
+    "7Gi_EAhEg4E",
+    "FFS2cNlLzzw",
+    "9srpIX5z6N0"
    ],
    "canales": 3,
-   "fuerza": 23.31,
-   "provoca": "Catarsis unánime pidiendo cárcel o plomo; reclamos contra los jueces garantistas."
+   "fuerza": 19.76,
+   "provoca": "Bronca de clase invertida ('con la tuya viven como reyes'), viralización inmediata."
   },
   {
-   "id": "cruce-caliente-en-el-panel",
-   "nombre": "El Cruce Caliente en el Panel",
-   "cuando_usar": "Debates televisivos o de streaming donde un invitado libertario le frena el carro en seco a un periodista soberbio.",
+   "id": "macroinversion-vs-miseria",
+   "nombre": "Macroinversión vs. Miseria Opositora",
+   "cuando_usar": "Anuncios de proyectos de infraestructura, energía, Vaca Muerta o acuerdos internacionales privados.",
    "pasos": [
-    "0 a 4s: Zócalo agresivo que anticipa la piña dialéctica ('Le puso los puntos en vivo').",
-    "4 a 15s: Ataque arrogante del panelista hegemónico o justificador de la casta.",
-    "15 a 32s: Respuesta frontal, sin titubeos y con nombres y apellidos del referente afín.",
-    "32 a 42s: Rostro desconcertado del rival tragando saliva mientras el orador remata con una chicana demoledora."
+    "0-3s: Cifra sideral en el gancho ('Una planta que es 4 veces más grande que todo lo que hay en el país').",
+    "3-15s: Detalle de la escala titánica (empleos reales, barcos de exportación, millones de dólares sin pedirle al FMI).",
+    "15-28s: El cruce con los opositores o periodistas tibios que ponen trabas ('¿Quieren que seamos pobres?').",
+    "28-38s: Conclusión de soberanía auténtica: 'Esto es patria de verdad, no relato de cartel'."
    ],
-   "gancho_modelo": "Primer plano tenso: 'Se quiso hacer el canchero con los jubilados y le cantaron las 40 en la cara.'",
-   "duracion_ideal": "30-45",
+   "gancho_modelo": "'3.000 millones de dólares de inversión privada y los tipos te militan el atraso'.",
+   "duracion_ideal": "35-45s",
    "recursos": [
-    "zócalo sensacionalista permanente",
-    "corte rápido entre miradas",
-    "zoom a la boca o gesto tenso del rival",
-    "subtítulos dinámicos amarillos"
+    "subtítulos gigantes con cifras",
+    "imágenes de refinerías o plantas industriales",
+    "cortes dinámicos de debate en estudio",
+    "música de impacto"
    ],
    "ejemplos": [
-    "6mNmK_2RxkE",
-    "QY5GwQ_N8mA",
-    "C-5gXleg030"
+    "3OCUEi27SLs",
+    "HSTKBLjXaj4"
+   ],
+   "canales": 1,
+   "fuerza": 6.82,
+   "provoca": "Optimismo arrollador, comentarios aplaudiendo a la gestión técnica frente al pobrismo."
+  },
+  {
+   "id": "confesion-disruptiva-shock",
+   "nombre": "Confesión Disruptiva Segundo Cero",
+   "cuando_usar": "Para humanizar al canal o atrapar al algoritmo con una declaración descolocante que rompe el scroll antes de meter contenido de fondo.",
+   "pasos": [
+    "0-2s: Frase bizarra, confesión brutal o insulto fuera de contexto en primer plano cerrado.",
+    "2-10s: Desconcierto del interlocutor (silencio de 1 segundo o carcajada ahogada).",
+    "10-25s: Justificación acelerada con anécdota desopilante y cero filtro.",
+    "25-35s: Remate de complicidad con la audiencia y remate circular."
+   ],
+   "gancho_modelo": "'Yo compro todo trucho en Once y no me importa nada' o 'Estuve a dos horas de fundirme y aprendí esto'.",
+   "duracion_ideal": "25-35s",
+   "recursos": [
+    "primer plano cerrado en blanco y negro que pasa a color",
+    "reacción genuina de la mesa",
+    "subtítulos dinámicos en el centro",
+    "corte de edición seco"
+   ],
+   "ejemplos": [
+    "UM_lwG3ISL8",
+    "2IWRP9bwHgg",
+    "j_x2ErEBVdY",
+    "Feavu-fGS9U"
+   ],
+   "canales": 3,
+   "fuerza": 53.51,
+   "provoca": "Retención del 100% en los primeros 3 segundos, comentarios debatiendo la autenticidad del protagonista."
+  },
+  {
+   "id": "domada-parlamentaria",
+   "nombre": "Circo en el Congreso (La Domada Institucional)",
+   "cuando_usar": "Cruces en comisiones o sesiones donde diputados opositores hacen shows ridículos o legisladores afines los dejan en ridículo.",
+   "pasos": [
+    "0-3s: Título provocador sobre el circo legislativo ('Cobran 5 palos para hacer esto').",
+    "3-15s: Clip del opositor trabándose con su propio cartel o gritando desencajado.",
+    "15-28s: Respuesta gélida, con números o reglamento en mano, del orador libertario.",
+    "28-40s: Cara del opositor queriendo que se lo trague la tierra. Remate sobre el gasto inútil de la política."
+   ],
+   "gancho_modelo": "'Diputado kirchnerista quiso dar clases de economía y mirá la domada que se comió en 20 segundos'.",
+   "duracion_ideal": "30-42s",
+   "recursos": [
+    "plano del recinto con zócalo",
+    "repetición en cámara lenta del blooper",
+    "efecto de zoom in al rostro desencajado",
+    "subtítulos en caja de color"
+   ],
+   "ejemplos": [
+    "fXLxxcBFr9k",
+    "jjkjGGulLh4",
+    "Y4FaTqijjWI"
+   ],
+   "canales": 3,
+   "fuerza": 7.2,
+   "provoca": "Repudio masivo al costo de la casta política, burlas y aplausos al funcionario que 'los ubicó'."
+  },
+  {
+   "id": "triunfo-judicial-soberano",
+   "nombre": "Derrota de la Censura (Victoria de la Libertad)",
+   "cuando_usar": "Cuando un político opositor intentó demandar, censurar o apretar judicialmente a un medio libertario o ciudadano y le salió el tiro por la culata.",
+   "pasos": [
+    "0-3s: Gancho eufórico ('Victoria total de la libertad de expresión').",
+    "3-12s: Exhibición del tuit o demanda judicial ridícula que intentó censurar el debate.",
+    "12-25s: Lectura del fallo o desestimación con mofa colectiva de la mesa de streaming.",
+    "25-35s: Mensaje de resistencia: 'Sigan operando, acá no nos calla nadie. VLLC'."
+   ],
+   "gancho_modelo": "'Quisieron callar al programa con una cautelar y mirá lo que les contestó el juez'.",
+   "duracion_ideal": "30-40s",
+   "recursos": [
+    "pantalla dividida con captura del expediente/tuit",
+    "aplausos en vivo en streaming",
+    "subtítulos con colores de bandera argentina",
+    "remate eufórico a cámara"
+   ],
+   "ejemplos": [
+    "eTsIaSR0bxA",
+    "1aubN5VAsEA"
    ],
    "canales": 2,
-   "fuerza": 6.59,
-   "provoca": "Debate encarnizado en comentarios sobre quién 'domó' a quién; festejo masivo del bando libertario."
-  },
-  {
-   "id": "remate-absurdo-de-sentido-comun",
-   "nombre": "El Remate de Sentido Común",
-   "cuando_usar": "Para contrastar la desconexión psiquiátrica de la clase política tradicional con la lógica básica de cualquier argentino laburante.",
-   "pasos": [
-    "0 a 4s: Presentación de una propuesta o debate ridículo de la oposición ('Están debatiendo si chorear bolsos es un trabajo').",
-    "4 a 16s: Reacción de incredulidad absoluta y carcajada del conductor ('¿En qué mundo viven estos tipos?').",
-    "16 a 28s: Desglose veloz de lo obvio: cómo funciona el trabajo real y el esfuerzo del comerciante.",
-    "28 a 35s: Remate seco: 'No están en contra del ajuste, están a favor del delirio'."
-   ],
-   "gancho_modelo": "Streamer mirando el celular con cara de asco: 'Decime si esto no es una joda. Escuchá lo que propone este iluminado del Estado.'",
-   "duracion_ideal": "25-35",
-   "recursos": [
-    "captura del titular o tuit en pantalla",
-    "zoom in rápido a los ojos del streamer",
-    "subtítulos rojos resaltando palabras absurdas",
-    "corte abrupto al remate"
-   ],
-   "ejemplos": [
-    "C-5gXleg030",
-    "1aubN5VAsEA",
-    "UM_lwG3ISL8"
-   ],
-   "canales": 3,
-   "fuerza": 12.68,
-   "provoca": "Indignación compartida por el absurdo progre; comentarios de bronca contra la vagancia y la pérdida de valores."
+   "fuerza": 7.97,
+   "provoca": "Fidelización extrema de la comunidad, sensación de revancha ganada contra el apriete del poder."
   }
  ],
  "reglas_de_oro": [
-  "Los primeros 3 segundos no se negocian: deben arrancar con una piña dialéctica, una cifra astronómica o una acción visual en marcha (cero intros de logo o saludos de 'hola amigos').",
-  "El contraste 'Castas vs Laburantes' es el motor sagrado: cada peso robado o malgastado debe medirse en jubilaciones mínimas, cloacas no hechas o impuestos asfixiantes.",
-  "El dato mata al relato: no gritar ni adjetivar sin poner antes una placa gráfica, un balance, un tuit de archivo o un recorte judicial que respalde la afirmación.",
-  "Uso obligatorio de subtítulos dinámicos de alto impacto: palabra por palabra, con palabras clave resaltadas en amarillo, rojo o cyan para retener a los que miran sin sonido.",
-  "El ritmo se corta antes del aburrimiento: cambio de plano, zoom digital o inserción de b-roll cada 3 a 5 segundos como máximo.",
-  "Humillación con elegancia técnica: la mejor 'domada' no es el insulto gratuito, sino dejar al oponente callado mostrándole su propia contradicción en números.",
-  "Darle munición al militante: el reel debe estar redactado para que el pibe de 25 años corte el link y se lo mande por WhatsApp al cuñado peronista con un 'mirá esto'.",
-  "Uso de pantalla dividida estratégica: la reacción humana auténtica (indignación, risa, asombro) amplifica el contenido del clip original en un 200%.",
-  "Llamado a la acción visceral sin pedir mendigar likes: cerrar con una pregunta polarizante o una consigna identitaria que obligue a comentar ('¿Estás a favor del orden o defendés delincuentes?').",
-  "Edición cruda con estética stream/podcast: el contenido demasiado pulido con locución publicitaria huele a pauta estatal; la cámara en mano y el micrófono Shure generan credibilidad inmediata."
+  "Arrancá en el hueso: cero saludo, cero 'hola gente', el gancho va en los primeros 1,5 segundos con afirmación shock o video crudo.",
+  "El número que duele siempre manda: cifras astronómicas (ej. '4.378 millones', '21.812 pensiones', '150 metros') congelan el scroll.",
+  "El rival tiene que hablar: dejá que el oponente diga su barbaridad durante 4 a 6 segundos para que el remate no parezca un capricho tuyo.",
+  "Gráficos que se entiendan en medio segundo: barras enormes o curvas empinadas; si hay que pausar para entenderlo, el reel murió.",
+  "Subtítulos dinámicos de alto impacto: palabra por palabra, con fuentes pesadas (The Bold Font, Montserrat Black) y palabras clave en amarillo o rojo.",
+  "Pantalla dividida como arma de reacción: arriba el hecho que indigna, abajo el streamer/conductor poniendo la cara de la audiencia.",
+  "Pausa dramática antes de la domada: cortar el audio o congelar la imagen 0,5 segundos antes de disparar la réplica multiplica la fuerza cómica.",
+  "Bajar la macro a la heladera: no hables de 'base monetaria M2', hablá de 'la guita que te licuaba la compra de fideos en el súper'.",
+  "Sentido común sobre dogma técnico: el mejor vocero siempre es el laburante que frena al periodista con verdades de la calle.",
+  "El cuñado peronista tiene que quedar mudo: cada reel debe dejar 2 argumentos inapelables listos para ser reenviados por WhatsApp.",
+  "Ritmo látigo: cada 3 a 4 segundos tiene que haber un cambio visual (zoom in, corte de plano, placa o inserción de archivo).",
+  "Cierre circular o remate seco: no estires el video con despedidas; un golpe certero o una chicana final y corte en negro."
  ],
  "ganchos": [
   {
-   "patron": "Dato shock con número exorbitante de corrupción o ahorro en los primeros 2 segundos",
-   "fuerza": 23.8
+   "patron": "Pregunta agresiva o descolocante con jerga de la calle ('¿Qué carajo le presentás a...?')",
+   "fuerza": 21.77
   },
   {
-   "patron": "Recorrido in situ de un lujo abandonado pagado 'con la nuestra'",
+   "patron": "Revelación in situ de un bien de la corrupción ('Mirá este galpón, no se usó nunca')",
    "fuerza": 30.02
   },
   {
-   "patron": "Pregunta agresiva desafiando un tabú político o económico ('¿Por qué no admiten que...?')",
-   "fuerza": 20.45
+   "patron": "Dato shock con número masivo oficial ('Se suspenden 21.812 pensiones truchas hoy')",
+   "fuerza": 17.53
   },
   {
-   "patron": "Cruce callejero con frenada en seco al notero tradicional ensobrado",
-   "fuerza": 12.63
+   "patron": "Promesa de humillación o llanto del adversario ('Salió a llorar la ultraizquierda')",
+   "fuerza": 21.82
   },
   {
-   "patron": "Anuncio de medida implacable contra la delincuencia ('Es el fin de los okupas')",
-   "fuerza": 17.58
+   "patron": "Contradicción electoral o sociológica ('Miren cómo votaron los extranjeros en España')",
+   "fuerza": 22.59
   },
   {
-   "patron": "Falsa tragedia o ironía compungida que desemboca en festejo libertario",
-   "fuerza": 10.12
+   "patron": "Ataque frontal a una vaca sagrada o empresa intocable ('Mercado Pago cobra intereses siderales')",
+   "fuerza": 11.22
   },
   {
-   "patron": "Exhibición de archivo contradictorio en blanco y negro desarmando la opereta del día",
-   "fuerza": 14.85
+   "patron": "Cita textual del rival expuesta para el ridículo ('Dice que mide el doble que el Presidente')",
+   "fuerza": 10.26
+  },
+  {
+   "patron": "Confesión íntima o bizarra en el segundo cero ('Yo uso todas cosas truchas de Once')",
+   "fuerza": 21.51
+  },
+  {
+   "patron": "Situación de peligro o violencia urbana inminente ('Estos delincuentes estaban de raid')",
+   "fuerza": 37.27
+  },
+  {
+   "patron": "Anuncio de fin de impunidad social ('Es el fin definitivo de los okupas')",
+   "fuerza": 24.85
   }
  ],
  "errores": [
-  "Arrancar con intros corporativas, zócalos de bienvenida o saludos al chat ('¿Cómo andan muchachos?').",
-  "Discursos académicos largos sin apoyo gráfico, imágenes de apoyo o cambios de plano.",
-  "Insultar sin fundamento: la puteada sin dato previo hace quedar al libertario como violento y pierde la autoridad moral.",
-  "Reels de más de 65 segundos que se van por las ramas y pierden el hilo del conflicto inicial.",
-  "Usar música melancólica o pasiva: los videos exitosos tienen audio ambiente crudo o bases de tensión y rock dinámico.",
-  "Miniaturas con capturas neutras o caras borrosas sin titulares en mayúsculas de alto impacto.",
-  "Victimizarse: el tono de Vara Libertaria siempre es de contraataque seguro, nunca de lamento derrotista."
+  "Arrancar con intros institucionales, logos animados del canal o cortinas musicales largas.",
+  "Dar vueltas con saludos de cortesía: 'Hola amigos de Neura, hoy les traigo una reflexión...'.",
+  "Discursos académicos abstractos sin bajar a cifras de guita, bolsillo o comida.",
+  "Poner al vocero libertario a defenderse desde una postura de víctima o tibieza.",
+  "Videos con ritmo plano: hablar 30 segundos seguidos sin cortes, sin zooms y con la cámara estática.",
+  "Subtítulos largos de tres renglones estáticos en la parte inferior tapados por la interfaz de Instagram/TikTok.",
+  "Usar gráficos aburridos de hojas de cálculo con letras chicas ilegibles en celulares.",
+  "Insultar sin mostrar primero el hecho o la evidencia que justifica la calentura.",
+  "Dejar finales abiertos sin remate o pedir 'dejame en los comentarios qué opinás' en vez de clavar una estocada."
  ],
  "reglas_miniatura": [
-  "Máximo 3 a 5 palabras en el texto de portada, en mayúsculas cerradas y tipografía hiper gruesa (Impact, Montserrat Extra Bold o Bebas).",
-  "Primer plano cerrado del rostro con microexpresiones extremas: indignación visceral, burla sarcástica o sorpresa total con la boca abierta.",
-  "Colores de altísimo contraste: fondos oscuros con texto en amarillo furioso, blanco puro y placas rojas de alerta.",
-  "Encuadre partido si hay choque: rostro del streamer/funcionario a la izquierda mirando con desdén hacia el clip del rival a la derecha.",
-  "Recurso de señalización irresistible: flechas rojas, círculos indicadores o signos de exclamación apuntando al detalle clave del escándalo.",
-  "Cero logos corporativos gigantes: el logo del medio va diminuto en una esquina para no tapar el gancho gráfico.",
-  "Evitar frases completas: usar términos sueltos que generen intriga ('SE LES TERMINÓ', 'CON LA NUESTRA', 'FIN OKUPAS', 'DOMADO').",
-  "Mirada directa al lente: los ojos del protagonista deben clavarse en el usuario que hace scroll para detener el pulgar."
+  "Máximo 3 a 5 palabras en letras catástrofe mayúsculas (ej. 'SALIÓ A LLORAR', 'FIN OKUPAS', 'SE AFANARON TODO').",
+  "Expresiones faciales al límite: sorpresa desorbitada, burla socarrona o gesto adusto de confrontación directa.",
+  "Encuadre en primer plano cerrado (close-up) que ocupe al menos el 60% del cuadro vertical.",
+  "Paleta de alto contraste cromático: fondo oscuro con recuadros rojos y tipografía blanca y amarilla.",
+  "Pantalla dividida en portada: cara del rival sufriendo o desencajado arriba, cara del streamer sonriendo abajo.",
+  "Uso de elementos visuales de urgencia: sellos de 'CERRADO', flechas rojas, candados o gráficos en picada.",
+  "Nunca tapar el tercio inferior central con texto porque los botones y descripción de las plataformas lo cubren.",
+  "Eliminar fondos ruidosos: aislar la silueta del protagonista con un contorno sutil o fondo desenfocado."
  ],
  "disparadores": [
-  "La plata de los impuestos malgastada ('con la mía'): saber que mientras un jubilado come fideos, un testaferro tenía mansiones o canchas de fútbol sin usar.",
-  "La hipocresía de los falsos defensores de los pobres viviendo como reyes en Recoleta, Nordelta o Miami.",
-  "El orgullo del laburante privado harto de sostener a empleados públicos ñoquis, médicos que firman pensiones truchas y punteros de planes sociales.",
-  "Ver a un periodista soberbio de canal tradicional quedando descolocado en vivo por un ciudadano común.",
-  "La catarsis de seguridad: ver a un delincuente esposado en el suelo, llorando o deportado tras años de garantismo judicial.",
-  "El debate sobre si las medidas macroeconómicas de Milei (dólar, superávit, baja de inflación) ya llegaron a la góndola o si todavía falta.",
-  "La reivindicación de símbolos patrios y soberanía real (Malvinas, Fuerzas Armadas, Vaca Muerta) frente al discurso progresista."
+  "La plata de los impuestos malgastada ('Con la nuestra'): ver que se despilfarró en lujos, catering o empleados fantasma enardece a la gente.",
+  "La hipocresía progre: defensores del pobrismo comiendo en salones VIP o veraneando en el exterior.",
+  "La doble vara de la justicia: delincuentes que salen al toque mientras el laburante paga los platos rotos.",
+  "Auditorías a curros intocables: destapar médicos con certificados falsos o pauta millonaria a periodistas militantes.",
+  "Laburantes contra periodistas ensobrados: la satisfacción de ver a un ciudadano común callándole la boca a un notero de TV.",
+  "La contradicción ideológica del oponente: dirigentes que huyeron del socialismo votando estatismo o peronistas que dejaron 200% de inflación quejándose de los precios.",
+  "El fin de privilegios feudales: recortar gastos en provincias improductivas o empresas estatales deficitarias."
  ],
  "indignacion": [
   {
    "bando": "afines",
-   "que_los_enoja": "El choreo descarado del kirchnerismo, las jubilaciones de privilegio de Cristina, las pensiones truchas con radiografías bajadas de Google y los bloqueos extorsivos de los sindicatos.",
-   "como_usarlo": "Mostrar la prueba documental o visual del curro con una cifra concreta de millones de dólares y rematar con: 'Mientras vos te levantás a las 6 de la mañana a laburar, se patinaban esto. Se les terminó la fiesta'."
+   "que_los_enoja": "Que la oposición critique el ajuste fiscal cuando ellos dejaron el país quebrado con 200% de inflación y el 50% de pobres.",
+   "como_usarlo": "Mostrar el clip del opositor quejándose y meter inmediatamente la placa con los datos reales de la herencia recibida y la deuda que dejaron."
   },
   {
    "bando": "afines",
-   "que_los_enoja": "La doble moral del progresismo que huye de Cuba y Venezuela para votar socialismo en España o Argentina, o los famosos que cobran millones del Estado mientras predican empatía.",
-   "como_usarlo": "Armar un espejo entre lo que dicen en Twitter y cómo viven en la realidad, contrastando sus privilegios con datos de la pobreza infantil que dejaron."
+   "que_los_enoja": "El choreo descarado con pensiones por invalidez truchas, comedores que no existían y la pauta oficial a periodistas militantes.",
+   "como_usarlo": "Presentar los expedientes oficiales y las cifras en dólares que se desviaron por mes, cerrando con el monto ahorrado que ahora va a superávit."
+  },
+  {
+   "bando": "afines",
+   "que_los_enoja": "La impunidad con la que operaban okupas, piqueteros y delincuentes con complicidad judicial garantista.",
+   "como_usarlo": "Videos de desalojos inmediatos o detenciones policiales limpias, reforzando la consigna 'el que las hace, las paga' con hechos concretos."
   },
   {
    "bando": "opositores",
-   "que_los_enoja": "El cierre de organismos públicos, el recorte a jubilados, los aumentos de tarifas de servicios y la desregulación total del libre mercado.",
-   "como_usarlo": "No caer en la provocación vacía; responder con el origen del problema: '¿Sabés por qué pasa esto? Porque durante 4 años emitieron 3 bases monetarias y dejaron las reservas en negativo. No hay magia, hay que pagar la fiesta'."
+   "que_los_enoja": "Que se corte el gasto público en jubilaciones o comedores mientras se festeja el superávit financiero.",
+   "como_usarlo": "Demostrar que los intermediarios se quedaban con el 40% de los alimentos y que hoy la asistencia llega directo sin punteros."
   },
   {
    "bando": "opositores",
-   "que_los_enoja": "La figura desafiante de Milei, la ironía de Adorni y las domadas a la prensa militante en las conferencias matutinas.",
-   "como_usarlo": "Cortar el momento exacto donde la respuesta técnica desnuda la falta de formación económica del periodista que pregunta con sesgo."
+   "que_los_enoja": "Que el gobierno libertario dialogue con China o Estados Unidos según convenga a la macroeconomía.",
+   "como_usarlo": "Enfocarlo desde el pragmatismo comercial estricto: 'Se negocia con quien compra lo que producimos para traer dólares genuinos, sin regalar soberanía'."
   }
  ],
  "respuestas_del_rival": [
-  "\"Pero la gente no come con la macro ni con el superávit, no alcanza para llegar a fin de mes.\"",
-  "\"Están gobernando para los ricos, Caputo nos endeudó de nuevo y el ajuste lo pagan los jubilados.\"",
-  "\"Ese del video es un actor pagado por los libertarios, en la calle la gente se está cagando de hambre.\"",
-  "\"Ah, pero con Macri no decían nada de la deuda ni del FMI.\"",
-  "\"Están entregando la soberanía, el oro y los recursos naturales a las potencias extranjeras.\"",
-  "\"Disfruten lo votado, van a terminar pidiendo por favor que vuelva el peronismo.\"",
-  "\"Es todo humo y marketing para las redes, las fábricas y las pymes están quebrando todas los días.\""
+  "Y con el 200% de inflación de Alberto y Massa, ¿dónde estaban guardados?",
+  "Pueblo sin memoria, disfruten lo votado que en unos meses no van a tener para comer.",
+  "Caputo se la fugó toda con Macri y ahora la vuelve a fugar con el oro a Londres.",
+  "Esos son números de Excel, la realidad de la calle no llega a fin de mes ni paga el alquiler.",
+  "Son pauteros de Milei pagados con los servicios de inteligencia y la SIDE.",
+  "Le sacan la comida a los jubilados para pagarle los intereses de la timba a los bancos.",
+  "En cuatro años no dijeron nada y ahora se acuerdan de las pensiones y la pobreza."
  ],
  "palabras_del_publico": [
   "Con la nuestra",
   "VLLC",
-  "Domadísimo",
   "No la ven",
-  "Se les terminó el curro",
-  "A laburar",
-  "Cárcel o bala",
-  "Pueblo sin memoria",
+  "Domada histórica",
+  "Cine total",
+  "Ensobrado",
   "Kuka",
-  "Zurdos empobrecedores",
-  "El mejor presidente de la historia",
-  "Empresaurios prebendarios",
-  "Plata del pueblo",
-  "Genio total",
-  "Libre mercado",
-  "Hizo patria",
-  "Qué bien puse mi voto",
-  "Chorros",
-  "Mano dura",
+  "Viejo meado",
+  "Disfruten lo votado",
+  "Pueblo sin memoria",
+  "El que las hace las paga",
+  "Adentro",
+  "Fisu",
+  "Se afanaron todo",
+  "A laburar",
+  "Basado",
   "La casta tiene miedo",
-  "Viva la libertad carajo"
+  "Fondo de olla"
  ],
- "fecha": "2026-12-12T03:10:30-03:00",
- "fichas": 120,
- "con_publico": 93,
+ "fecha": "2026-12-12T06:08:23-03:00",
+ "fichas": 138,
+ "con_publico": 117,
  "modelo": "gemini-3.7-flash"
 }

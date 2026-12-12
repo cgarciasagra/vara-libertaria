@@ -97,5 +97,29 @@
  "x_debate": 0.66,
  "url": "https://www.youtube.com/watch?v=3OCUEi27SLs",
  "analizado": "2026-12-10T17:54:00-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "El cruce de Horacio Marín con los periodistas en la mesa, cuando menciona que en la audiencia pública solo 3 personas dijeron estar en contra del proyecto y les pregunta irónicamente a los conductores quiénes son los tres que pueden estar en contra, además de la frase '¿Quieren ser pobres? Seamos pobres'.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "El público afín al gobierno y a Marín",
+    "que_los_enoja": "La actitud y las caras de los periodistas durante la entrevista, a quienes acusan de operar en contra del país, ser 'ensobrados' y querer ver a la Argentina pobre.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Los comentarios no reflejan la respuesta directa de los periodistas en el estudio, pero el público los interpreta como que se quedaron callados, con caras de velorio, queriendo meterse debajo de la tierra o sabiendo perfectamente que la indirecta de los 'tres en contra' era para ellos.",
+  "pelea": "Discusión sobre si las grandes inversiones energéticas (como el GNL) benefician o no a la gente de a pie, enfrentando la visión optimista de la gestión actual frente al escepticismo o cuestionamientos del periodismo.",
+  "palabras_del_publico": [
+   "periodistas ensobrados",
+   "caras de velorio",
+   "mandriles",
+   "traidores a la Patria",
+   "Seamos pobres",
+   "humille",
+   "es cine"
+  ],
+  "que_se_comparte": "La frase contundente de Marín sobre la pobreza ('Si no les gusta no hagamos nada y sigamos pobres') y el momento en el que, según el público, sutilmente expone y deja en ridículo a los tres periodistas en la cara.",
+  "humor": "Ironizar sobre las expresiones físicas de los conductores en el piso, comparándolos con personas en un velorio, sugiriendo que uno se puso a ver TikTok o que el canoso se quería meter debajo de la tierra, celebrando la situación como una humillación elegante ('le mandó a guardar', 'lo meo con la primeras palabras')."
+ }
 }
