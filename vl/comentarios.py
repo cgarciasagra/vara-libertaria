@@ -419,6 +419,12 @@ def main():
     ensayo, informe = R["ensayo"], []
     resumen = {"publicaciones": len(reels), "nuevos": 0, "respondidos": 0, "errores_lectura": 0, "sin_cupo": 0}
     redes = ("ig", "fb") + (("yt",) if con_yt else ())
+    if con_yt:    # 12/12: YouTube responde solo con el cupo de la API que sobra después de reservar las subidas del día
+        try:
+            CUPO["yt"]["dia"] = min(CUPO["yt"]["dia"], cont["red"].get("yt", 0) + youtube.respuestas_posibles())
+        except Exception as e:
+            log("YouTube: no pude calcular el cupo de la API (%s): no respondo ahí en esta pasada" % str(e)[:100])
+            CUPO["yt"]["dia"] = cont["red"].get("yt", 0)
     for r in sorted(reels, key=lambda x: x["publicado"], reverse=True):
         if all(libre(red) <= 0 for red in redes):
             break
