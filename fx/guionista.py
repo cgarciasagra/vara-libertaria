@@ -35,6 +35,11 @@ FORMATOS = {
                    "Presentá qué canal era y qué buscaba la pregunta, dejá que la respuesta suene ENTERA y después SUMALE valor: el dato "
                    "que le da la razón al que domó y un remate. El héroe es el que respondió (si es un ciudadano común, nunca su nombre: "
                    "'un jubilado', 'un vecino'); el blanco es el canal o el notero, nunca el ciudadano."),
+        "domadas": ("COMPILADO DE DOMADAS: de 2 a 4 domadas cortas del MISMO tema (ej. 'la economía', 'los jubilados'), una atrás de "
+                    "otra. Cada una suena ENTERA y entre una y otra va un bloque TUYO que suma algo (el dato que le da la razón, la "
+                    "pregunta que el canal no hizo, una chicana): nunca dos domadas pegadas. La segunda mejor abre (para que no lo "
+                    "salteen) y la MEJOR cierra (para que lo vean entero). Héroes los que responden (si son ciudadanos comunes, nunca "
+                    "sus nombres); el blanco es el canal o el notero."),
     },
     "en": {
         "pausa_rebate": "RIVAL CLIP + TAKEDOWN: play the real line from a left-wing host or politician, stop it ('hold on'), dismantle it with ONE fact and a punchline.",
@@ -52,6 +57,10 @@ FORMATOS = {
                    "them live. Say which outlet it was and what the question was fishing for, let the answer play WHOLE, then ADD value: "
                    "the fact that proves the speaker right and a punchline. The hero is whoever answered (if a private citizen, never "
                    "their name); the target is the outlet or the reporter, never the citizen."),
+        "domadas": ("SHUTDOWN COMPILATION: 2 to 4 short shutdowns on the SAME topic, back to back. Each plays WHOLE and between them "
+                    "goes a block of YOURS that adds something (the fact that proves them right, the question the outlet didn't ask, "
+                    "a jab): never two shutdowns glued together. The second best opens and the BEST closes. The heroes are whoever "
+                    "answered (private citizens are never named); the target is the outlet or the reporter."),
     },
 }
 
@@ -60,7 +69,32 @@ CEBO = {
     "en": r"\b(comment below|drop a comment|let me know in the comments|share this|smash|like and subscribe|follow for|subscribe|tag (a|someone|your)|send this to|in the comments|comments below|let (me|us) know|tell (me|us) (in|below|why|what)|sound off)\b",
 }
 NUMERICOS = {"dato_bomba", "antes_ahora"}       # formatos que viven de cifras: nunca dos seguidos
-CON_CLIP = {"pausa_rebate", "refuerzo", "ironia", "domada"}
+CON_CLIP = {"pausa_rebate", "refuerzo", "ironia", "domada", "domadas"}
+# 12/12 (dueño): "si es muy corta la domada se puede unir varias". Una domada que dura menos que esto no se banca sola un
+# reel: si hay otras, van juntas en un COMPILADO (formato "domadas"). Una domada fuerte y larga sale sola, que pega más.
+DOMADA_CORTA_S = 15.0
+DOMADAS_MIN, DOMADAS_MAX = 2, 4
+DOMADAS_CITA_MAX_S = 45.0      # suma de lo que suenan todas: con 4 palabras propias por segundo, el reel queda en ~1:30
+
+
+def _es_domada(m):
+    return str((m or {}).get("tipo") or "").startswith("domada")
+
+
+def _dur_momento(m):
+    """Lo que dura la idea entera del fragmento (sus tramos; si no los tiene, su duración)."""
+    trs = (m or {}).get("tramos") or []
+    return sum(float(x["dur"]) for x in trs) if trs else float((m or {}).get("dur") or 0)
+
+
+def _clips_de(idea):
+    """Los ids de clip de una idea: la lista "clips" del compilado, o el "clip" único de siempre."""
+    out = []
+    for k in list((idea or {}).get("clips") or []) + [(idea or {}).get("clip")]:
+        k = str(k or "").strip()
+        if k and k not in out:
+            out.append(k)
+    return out
 
 PROHIBIDAS_EN = ["retard", "faggot", "nigger", "kill", "shoot", "hang them", "vermin", "rat", "scum", "subhuman", "animals"]
 
@@ -433,13 +467,15 @@ def _pitch(c, p, mats, formato, adn, mem, estructura=None):
 high scores. Return ONLY JSON: {"ideas": [{"formato": "<key>", "estructura": "<id of the proven structure it is built on, or empty>", "fuente": "<M3 | N1 | data>", "clip": "<clip id or empty>",
 "gancho_voz": "<spoken hook, max 12 words>", "gancho_pantalla": "<on-screen hook, max 7 words>", "conflicto": "...",
 "giro": "<the twist>", "remate": "<punchline>", "por_que_comentan_los_rivales": "...", "por_que_comparten_los_propios": "...",
-"datos": ["<exact facts from the material it relies on>"]}]}""")
+"datos": ["<exact facts from the material it relies on>"]}]}
+ONLY for formato "domadas" (compilation) also add "clips": ["<2 to 4 clip ids of shutdowns on the same topic, in playing order: the second best first, the best last>"] and put the first one in "clip".""")
     else:
         txt.append("""Proponé 6 ideas de reel DISTINTAS (distintas fuentes, formatos y ganchos). Priorizá material con audio real ('clip') y
 nota alta. Devolvé SOLO JSON: {"ideas": [{"formato": "<clave>", "estructura": "<id de la estructura comprobada sobre la que se arma, o vacío>", "fuente": "<M3 | N1 | datos>", "clip": "<id del clip o vacío>",
 "gancho_voz": "<gancho hablado, máx 12 palabras>", "gancho_pantalla": "<texto en pantalla, máx 7 palabras>", "conflicto": "...",
 "giro": "<el giro>", "remate": "<remate>", "por_que_comentan_los_rivales": "...", "por_que_comparten_los_propios": "...",
-"datos": ["<hechos exactos del material en los que se apoya>"]}]}""")
+"datos": ["<hechos exactos del material en los que se apoya>"]}]}
+SOLO para el formato "domadas" (compilado) agregá también "clips": ["<de 2 a 4 ids de clip de domadas del mismo tema, en el orden en que suenan: la segunda mejor primero, la mejor al final>"] y poné el primero en "clip".""")
     r, modelo = ia.json_(c, "\n".join(txt), sistema=_sistema(p, c), tipo="rapido", temperatura=1.0)
     ideas = r.get("ideas") if isinstance(r, dict) else r
     return [i for i in (ideas or []) if isinstance(i, dict)], modelo
@@ -586,7 +622,7 @@ def verificar_cita(beats, mats, en=False):
     from .visual import _nombrada
     pr = []
     por_id = {m.get("clip"): m for m in (mats.get("momentos") or []) if m.get("clip")}
-    usados, presentado = {}, set()
+    usados, presentado, medios_ya = {}, set(), set()
     for j, b in enumerate(beats):
         if b.get("visual") != "clip":
             continue
@@ -602,8 +638,12 @@ def verificar_cita(beats, mats, en=False):
         b["tramo"] = "%d-%d" % r if r[1] > r[0] else r[0]
         usados.setdefault(b["clip"], []).append(r)
         if j > 0 and beats[j - 1].get("visual") == "clip":
-            pr.append("two clip blocks in a row: join them in one range (T1-T3)" if en else
-                      "dos bloques clip seguidos: juntalos en un solo rango (T1-T3), que suena de corrido")
+            if mats.get("_formato_idea") == "domadas":
+                pr.append("two shutdowns in a row: put a block of yours between them" if en else
+                          "dos domadas pegadas: entre una y otra va un bloque tuyo que sume algo")
+            else:
+                pr.append("two clip blocks in a row: join them in one range (T1-T3)" if en else
+                          "dos bloques clip seguidos: juntalos en un solo rango (T1-T3), que suena de corrido")
         dur = sum(float(x["dur"]) for x in trs if r[0] <= int(x["n"]) <= r[1])
         total = sum(float(x["dur"]) for x in trs)
         if dur < min(PEDAZO_MIN_S, total) - 0.3:
@@ -615,7 +655,11 @@ def verificar_cita(beats, mats, en=False):
             quien = (m.get("quien") or "").strip()
             medio = (m.get("medio") or "").split(",")[-1].strip()
             ref = quien if len(quien.split()) >= 2 else medio
-            if ref and not (_nombrada(ref, previo) or (medio and _nombrada(medio, previo))):
+            # en un compilado, si las domadas son del mismo canal, el canal se nombra una vez (no antes de cada una)
+            ya = ref == medio and medio in medios_ya
+            if medio:
+                medios_ya.add(medio)
+            if ref and not ya and not (_nombrada(ref, previo) or (medio and _nombrada(medio, previo))):
                 pr.append(("before the quote, introduce who speaks: say %s (and the show) in the block right before it" if en else
                            "antes de la cita presentá a quien habla: nombrá a %s (y el programa) en el bloque justo anterior") % ref)
     for k, rs in usados.items():
@@ -626,7 +670,9 @@ def verificar_cita(beats, mats, en=False):
             pr.append(("the tramos of %s must be consecutive and in order" if en else
                        "los tramos de %s tienen que ser consecutivos y en orden") % k)
     S = _cita_s(beats, mats)
-    if S > CITA_MAX_S + 1:
+    if mats.get("_formato_idea") == "domadas":
+        pr += _verificar_compilado(usados, por_id, S, en)
+    elif S > CITA_MAX_S + 1:
         pr.append(("the quote plays %.0f s: max %.0f s; use a shorter complete idea (consecutive tramos)" if en else
                    "la cita suena %.0f s: como mucho %.0f s; usá una idea completa más corta (tramos consecutivos)") % (S, CITA_MAX_S))
     habladas = sum(len((b.get("voz") or "").split()) for b in beats if b.get("visual") != "clip")
@@ -639,9 +685,58 @@ def verificar_cita(beats, mats, en=False):
     return pr
 
 
+def _verificar_compilado(usados, por_id, S, en=False):
+    """El compilado de domadas: de 2 a 4 domadas distintas, cada una suena una sola vez y entera, y entre todas no se pasan
+    de DOMADAS_CITA_MAX_S. (Que no vayan dos pegadas ya lo exige verificar_cita: "dos bloques clip seguidos".)"""
+    pr = []
+    if not (DOMADAS_MIN <= len(usados) <= DOMADAS_MAX):
+        pr.append(("a shutdown compilation needs %d to %d different clips (it has %d)" if en else
+                   "el compilado de domadas lleva de %d a %d clips distintos (tiene %d)") % (DOMADAS_MIN, DOMADAS_MAX, len(usados)))
+    for k, rs in usados.items():
+        if not _es_domada(por_id.get(k)):
+            pr.append(("clip %s is not a shutdown: the compilation only uses clips marked as shutdowns" if en else
+                       "el clip %s no es una domada: el compilado solo usa fragmentos marcados como domada") % k)
+        if len(rs) > 1:
+            pr.append(("in the compilation each shutdown plays once, whole (clip %s is cut)" if en else
+                       "en el compilado cada domada suena una sola vez y entera (el clip %s está cortado)") % k)
+    if S > DOMADAS_CITA_MAX_S + 1:
+        pr.append(("the shutdowns play %.0f s in total: max %.0f s; drop one or use shorter ranges" if en else
+                   "las domadas suenan %.0f s en total: como mucho %.0f s; sacá una o usá rangos más cortos") % (S, DOMADAS_CITA_MAX_S))
+    return pr
+
+
+def _plan_compilado(mats, ids, en=False):
+    """Tabla del compilado: cuánto suena cada domada entera y cuántas palabras propias pide el total."""
+    por_id = {m.get("clip"): m for m in (mats.get("momentos") or []) if m.get("clip")}
+    filas, total = [], 0.0
+    for n, k in enumerate(ids[:DOMADAS_MAX]):
+        m = por_id.get(k) or {}
+        trs = m.get("tramos") or []
+        d = _dur_momento(m)
+        total += d
+        rango = ("T1-T%d" % len(trs)) if len(trs) > 1 else "T1"
+        filas.append(("- shutdown %d: clip %s, \"tramo\": \"%s\" (%.0f s, plays whole) · %s" if en else
+                      "- domada %d: clip %s, \"tramo\": \"%s\" (%.0f s, suena entera) · %s")
+                     % (n + 1, k, rango, d, (m.get("medio") or "").split(",")[0]))
+    pal = int(PALABRAS_POR_SEG_CITA * min(total, DOMADAS_CITA_MAX_S))
+    if en:
+        return ("COMPILATION PLAN (%d shutdowns, %.0f s of quotes in total → at least %d words of yours):\n%s\n"
+                "Shape: hook (max 12 words) → block that says which outlet and what the reporter was fishing for → shutdown 1 → "
+                "YOUR block (a fact or a jab that adds something) → shutdown 2 → ... → the BEST one last → short closing punchline. "
+                "Never two clip blocks in a row. If they are all from the same outlet, name it once at the start."
+                % (len(filas), total, pal, "\n".join(filas)))
+    return ("PLAN DEL COMPILADO (%d domadas, %.0f s de citas en total → al menos %d palabras tuyas):\n%s\n"
+            "Forma: gancho (máx 12 palabras) → bloque que dice qué canal era y qué buscaba el notero → domada 1 → bloque TUYO "
+            "(un dato o una chicana que sume) → domada 2 → ... → la MEJOR al final → remate corto. Nunca dos bloques clip "
+            "seguidos. Si son todas del mismo canal, nombralo una vez al principio."
+            % (len(filas), total, pal, "\n".join(filas)))
+
+
 def _plan_cita(mats, idea, en=False):
     """Números concretos para la cita elegida: cuántas palabras propias exige cada rango de tramos y una estructura
     que llega solo. Los modelos no calculan bien '9 por segundo'; con la tabla delante, sí cumplen."""
+    if len(_clips_de(idea)) > 1:
+        return _plan_compilado(mats, _clips_de(idea), en)
     m = next((m for m in (mats.get("momentos") or []) if m.get("clip") and m.get("clip") == str(idea.get("clip") or "").strip()), None)
     trs = (m or {}).get("tramos") or []
     if not trs:
@@ -1153,6 +1248,27 @@ def _blando(problema, g, mats, dur):
 # ---------------------------------------------------------------------------
 # PRINCIPAL
 # ---------------------------------------------------------------------------
+def _armar_compilado(idea, domadas):
+    """Deja en la idea del compilado solo clips que son domadas de verdad (de 2 a 4). Si la IA puso de menos, se completa
+    con las mejores domadas del mismo tema; si no alcanza, la idea pasa a ser una domada sola."""
+    validas = {m["clip"]: m for m in domadas if m.get("clip")}
+    ids = [k for k in _clips_de(idea) if k in validas][:DOMADAS_MAX]
+    if len(ids) < DOMADAS_MIN and ids:
+        tema = norm(validas[ids[0]].get("tema", ""))
+        extra = sorted((m for m in domadas if m["clip"] not in ids),
+                       key=lambda m: (-len(set(norm(m.get("tema", "")).split()) & set(tema.split())), -float(m.get("nota") or 0)))
+        ids += [m["clip"] for m in extra][:DOMADAS_MIN - len(ids)]
+    if len(ids) < DOMADAS_MIN:
+        ids = [m["clip"] for m in domadas if m.get("clip")][:DOMADAS_MIN]
+    if len(ids) >= DOMADAS_MIN:
+        idea["clips"], idea["clip"] = ids, ids[0]
+    else:
+        idea["formato"] = "domada"
+        idea.pop("clips", None)
+        if ids:
+            idea["clip"] = ids[0]
+
+
 def escribir(c, est, forzar_formato=None):
     """Devuelve (guion, info). Lanza RuntimeError si no se logró un guion verificado."""
     p = canal.persona(c)
@@ -1179,11 +1295,15 @@ def escribir(c, est, forzar_formato=None):
             opciones = de_cita
             mats["momentos"].sort(key=lambda m: (not m.get("audio"), not (m.get("video") and m.get("tramos")), -float(m.get("nota") or 0)))
     # 12/12 (dueño): LA DOMADA va primero cuando hay una al aire: es lo que más rinde en los referentes ("El Chad de la Calle",
-    # 11,7 veces su promedio). Salvo que uno de los dos últimos reels ya haya sido domada (variedad).
-    domadas = [m for m in aire if str(m.get("tipo") or "").startswith("domada")]
-    if domadas and not forzar_formato and "domada" not in usados:
-        opciones = ["domada"]
-        mats["momentos"].sort(key=lambda m: (not str(m.get("tipo") or "").startswith("domada"), not m.get("audio"), -float(m.get("nota") or 0)))
+    # 11,7 veces su promedio). Salvo que uno de los dos últimos reels ya haya sido domada o compilado (variedad).
+    # Si la mejor domada es corta (menos de DOMADA_CORTA_S) y hay otras, van juntas en un compilado; si es larga, sale sola.
+    domadas = sorted([m for m in aire if _es_domada(m)], key=lambda m: -float(m.get("nota") or 0))
+    if domadas and not forzar_formato and not {"domada", "domadas"} & set(usados):
+        compilado = len(domadas) >= DOMADAS_MIN and _dur_momento(domadas[0]) < DOMADA_CORTA_S
+        opciones = ["domadas"] if compilado else ["domada"]
+        log("🗣️ %d domada(s) al aire (la mejor dura %.0f s): %s" % (len(domadas), _dur_momento(domadas[0]),
+            "van juntas en un compilado" if compilado else "sale sola"))
+        mats["momentos"].sort(key=lambda m: (not _es_domada(m), not m.get("audio"), -float(m.get("nota") or 0)))
     formato = forzar_formato or os.environ.get("VL_FORMATO") or vl_aprender.elegir(est, "formato", opciones, 0.15)
     mats["_evitar"] = {"formatos": usados, "comparacion": numerico_antes,
                        "ganchos": [r.get("gancho", "") for r in ult]}
@@ -1205,6 +1325,9 @@ def escribir(c, est, forzar_formato=None):
         log("Jefe de contenido no disponible (%s): elijo la primera idea" % str(e)[:100])
     k = jefe.get("elegida", 0)
     idea = ideas[k] if isinstance(k, int) and 0 <= k < len(ideas) else ideas[0]
+    for i in ideas:
+        if i.get("formato") == "domadas":
+            _armar_compilado(i, domadas)
     if aire and not forzar_formato and not str(idea.get("clip") or "").strip():
         # el jefe eligió una idea de diario habiendo material al aire: va la mejor idea con clip (regla del dueño)
         pts = {int(x.get("i", -1)): float(x.get("total") or 0) for x in (jefe.get("puntajes") or []) if isinstance(x, dict)}
@@ -1218,7 +1341,7 @@ def escribir(c, est, forzar_formato=None):
         def _ok(i):
             cl = str(i.get("clip") or "").strip()
             return cl in _vid or cl not in _es_clip
-        if not _ok(idea):
+        if not _ok(idea) and idea.get("formato") != "domadas":   # el compilado puede mezclar domadas con y sin video
             alt = [i for i in ideas if str(i.get("clip") or "").strip() in _vid]
             if alt:
                 log("🎥 La idea elegida era de solo audio: paso a una con VIDEO de la persona")
@@ -1244,6 +1367,7 @@ def escribir(c, est, forzar_formato=None):
     candidatas = [(idea, 4)] + ([(ideas[otras[0]], 2)] if otras else [])
     problemas, previo, modelo = None, None, m1
     for n_idea, (idea, intentos) in enumerate(candidatas):
+        mats["_formato_idea"] = idea.get("formato")
         if n_idea:
             log("🔁 La idea elegida no pasó el verificador: pruebo la segunda mejor (%s)" % idea.get("gancho_voz", "")[:100])
             problemas, previo = None, None
