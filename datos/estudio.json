@@ -1,106 +1,171 @@
 {
- "fecha": "2026-12-11T08:18:23-03:00",
+ "fecha": "2026-12-12T07:47:26-03:00",
  "fuentes": {
   "Agarrá la Pala": "11 videos, 3 destacados",
-  "Carajo": "15 videos, 1 destacados",
-  "Neura": "pocos videos",
-  "La Derecha Diario TV": "11 videos, 4 destacados",
+  "Carajo": "15 videos, 0 destacados",
+  "Neura": "9 videos, 2 destacados",
+  "La Derecha Diario TV": "8 videos, 2 destacados",
   "La Derecha Diario": "15 videos, 0 destacados",
   "LN+ (Majul)": "✗ no encontré el canal @lanacionmas",
   "Radio Mitre": "pocos videos",
-  "Gelatina": "13 videos, 6 destacados",
-  "Blender": "14 videos, 2 destacados",
-  "C5N": "9 videos, 2 destacados",
-  "El Destape": "4 videos, 1 destacados",
+  "Gelatina": "14 videos, 5 destacados",
+  "Blender": "14 videos, 3 destacados",
+  "C5N": "9 videos, 3 destacados",
+  "El Destape": "9 videos, 1 destacados",
   "Revolución Popular": "pocos videos",
   "Futurock": "pocos videos",
-  "@luis_majul": "274046 seguidores, 0 destacados",
-  "@vialejonatan": "563649 seguidores, 0 destacados",
-  "@lanacionmas": "1093569 seguidores, 9 destacados",
-  "@pedrorosemblat": "1161594 seguidores, 0 destacados",
-  "@c5n": "2215182 seguidores, 8 destacados"
+  "@luis_majul": "274036 seguidores, 0 destacados",
+  "@vialejonatan": "563673 seguidores, 0 destacados",
+  "@lanacionmas": "1094773 seguidores, 9 destacados",
+  "@pedrorosemblat": "1162106 seguidores, 0 destacados",
+  "@c5n": "2216095 seguidores, 10 destacados"
  },
  "con_comentarios": true,
  "destacados": [
   {
    "red": "youtube",
-   "canal": "Gelatina",
+   "canal": "C5N",
    "bando": "opositores",
-   "titulo": "MILEI EMPAPADO I INDUSTRIA NACIONAL con Pedro ROSEMBLAT",
-   "x_promedio": 48.8,
-   "x_debate": 0.1,
-   "vistas": 140418,
-   "likes": 4110,
-   "comentarios": 36,
-   "polemica": 0.009,
-   "url": "https://youtu.be/XTJ1ughl2qs",
+   "titulo": "JAVIER MILEI se despidió de Mar del Plata entre gritos e insultos",
+   "x_promedio": 9.2,
+   "x_debate": 0.7,
+   "vistas": 76681,
+   "likes": 1010,
+   "comentarios": 207,
+   "polemica": 0.205,
+   "url": "https://youtu.be/rMYB2KjvHtY",
+   "visto": {
+    "resumen": "La cobertura de C5N muestra la salida de Javier Milei en Mar del Plata rodeado de un vallado de seguridad que separa a sus militantes de manifestantes opositores. La transmisión destaca el marcado contraste entre simpatizantes que lo saludan y vecinos que lanzan insultos y críticas contra sus medidas económicas.",
+    "momentos": [
+     {
+      "minuto": "0:14",
+      "quien": "Manifestantes opositores",
+      "frase": "¡Hijo de puta! ¡Hijo de puta!",
+      "por_que_pega": "Muestra la hostilidad y el clima de tensión en la calle contra la presencia del mandatario en la ciudad."
+     },
+     {
+      "minuto": "7:48",
+      "quien": "Vecino entrevistado",
+      "frase": "Es un chorro, que deje a los jubilados tranquilos, es un chorro de mierda este. ¿Cómo va a venir acá a Mar del Plata?",
+      "por_que_pega": "Refleja el descontento social directo, particularmente enfocado en la situación de los jubilados y la pérdida del poder adquisitivo."
+     },
+     {
+      "minuto": "11:25",
+      "quien": "Joven entrevistado",
+      "frase": "Yo le digo que es un vendepatria, simplemente. Un chupaculo de Netanyahu y de Trump.",
+      "por_que_pega": "Expone las críticas juveniles hacia el alineamiento geopolítico internacional del gobierno."
+     },
+     {
+      "minuto": "13:46",
+      "quien": "Simpatizante entrevistado",
+      "frase": "Lo vi, lo abracé y es el futuro de la Argentina, por supuesto (...) La gente con esperanza y fe, y con una inflación a la baja, ¿no?",
+      "por_que_pega": "Contrasta con las protestas al manifestar optimismo y respaldo a las políticas económicas de Milei."
+     }
+    ],
+    "tono": "Crítico y de alta tensión, focalizado en la polarización y las expresiones de repudio popular.",
+    "gancho": "La cronista relata en vivo desde el vallado del Hotel Hermitage mientras de fondo se escuchan gritos e insultos hacia la comitiva presidencial.",
+    "modelo": "gemini-3.7-flash"
+   }
+  },
+  {
+   "red": "youtube",
+   "canal": "Blender",
+   "bando": "opositores",
+   "titulo": "LA JOAQUI con MARTA FORT: \"Me siento juzgada, pero también hago cosas juzgables\" | Fort Night Show",
+   "x_promedio": 10.0,
+   "x_debate": 1.0,
+   "vistas": 122627,
+   "likes": 1214,
+   "comentarios": 79,
+   "polemica": 0.065,
+   "url": "https://youtu.be/l_sMpuydcHM",
+   "visto": {
+    "resumen": "La Joaqui visita el programa de Marta Fort en Blender y reflexiona sobre la fama, las críticas y su proceso creativo en la música. Además, repasa sus inicios en las batallas de rap enfrentando el machismo de la escena y debate con la conductora sobre el machismo y el arte.",
+    "momentos": [
+     {
+      "minuto": "01:44",
+      "quien": "La Joaqui",
+      "frase": "Me siento juzgada pero también hago cosas juzgables, ¿no? Mi proyecto es disruptivo, border, pero a mí me gusta.",
+      "por_que_pega": "Autenticidad sin filtro sobre cómo asume las críticas y polémicas que genera su estilo."
+     },
+     {
+      "minuto": "07:00",
+      "quien": "La Joaqui",
+      "frase": "Antes el argumento era como 'ah bueno, sos re puta, ¡uau! Listo, te ganó'. No importa el contexto, si es mentira.",
+      "por_que_pega": "Describe con crudeza el machismo explícito que enfrentaba al batallar contra hombres en el freestyle."
+     },
+     {
+      "minuto": "07:35",
+      "quien": "La Joaqui",
+      "frase": "Si yo le digo a un chabón 'te comiste a tres', ¡no, qué capo! Si se comió a tres una mujer, 'no, qué puta'. El mismo adjetivo a un hombre lo enaltece y a una mujer la degrada.",
+      "por_que_pega": "Un señalamiento directo y contundente sobre la doble vara moral de género en la sociedad."
+     },
+     {
+      "minuto": "09:54",
+      "quien": "La Joaqui",
+      "frase": "No hago nada que no esté dispuesta a defender si se viraliza.",
+      "por_que_pega": "Regla de vida que resuena mucho con la cultura de la cancelación y la exposición en redes."
+     }
+    ],
+    "tono": "Descontracturado, íntimo, reflexivo y entretenido",
+    "gancho": "Un compilado picante de frases y momentos destacados de la charla con cortes rápidos y música enérgica.",
+    "modelo": "gemini-3.7-flash"
+   }
+  },
+  {
+   "red": "instagram",
+   "canal": "@c5n",
+   "bando": "opositores",
+   "titulo": "🗣️ \"Es un horror lo que está pasando, todo forma parte de la misma crueldad\"\n\n🎙️ Fena Della Maggiora habló con nicolas_munafo desde Retiro, donde familiares de personas con discapacidad hacen largas filas para sacar un p",
+   "x_promedio": 9.2,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 10928,
+   "comentarios": 843,
+   "polemica": 0.077,
+   "url": "https://www.instagram.com/reel/Dg0bSb7DVlG/",
    "visto": null
   },
   {
    "red": "instagram",
    "canal": "@lanacionmas",
    "bando": "afines",
-   "titulo": "🔴 Una mujer agredió a Javier Milei en Pilar\n\nCuando el Presidente llegaba a un acto de La Libertad Avanza, la joven corrió hacia la camioneta que lo transportaba y le arrojó un objeto desde pocos metros.\n\n📌 Siempre+ por ",
-   "x_promedio": 13.1,
+   "titulo": "🔴 Murió tras denunciar bullying en su colegio: el caso de Denisse Agüero\n\nTenía 16 años, vivía en Resistencia, Chaco, y había advertido que sufría acoso de dos compañeros. Los dos fueron imputados por instigación al suic",
+   "x_promedio": 8.4,
    "x_debate": null,
    "vistas": null,
-   "likes": 7555,
-   "comentarios": 2519,
-   "polemica": 0.333,
-   "url": "https://www.instagram.com/reel/DgyR7ith-6m/",
+   "likes": 4370,
+   "comentarios": 371,
+   "polemica": 0.085,
+   "url": "https://www.instagram.com/reel/Dg1S0s-A3Zc/",
    "visto": null
   },
   {
-   "red": "youtube",
-   "canal": "C5N",
-   "bando": "opositores",
-   "titulo": "TEMPORAL en PARAGUAY | 12 MUERTOS y estado de EMERGENCIA",
-   "x_promedio": 10.6,
-   "x_debate": 0.3,
-   "vistas": 50975,
-   "likes": 194,
-   "comentarios": 25,
-   "polemica": 0.129,
-   "url": "https://youtu.be/JwMexMpxGmU",
-   "visto": {
-    "resumen": "Un informe periodístico en vivo desde Asunción muestra las devastadoras consecuencias del temporal e inundaciones en Paraguay. Los vecinos de las zonas afectadas deben evacuar sus casas entre la crecida del río, la falta de servicios básicos y la escasa asistencia estatal.",
-    "momentos": [
-     {
-      "minuto": "01:12",
-      "quien": "Vecina evacuada",
-      "frase": "Nos mudamos... está creciendo el río mucho. Estamos sin luz, sin agua, sin internet.",
-      "por_que_pega": "Muestra la desesperación de las familias obligadas a abandonar sus hogares en medio de la tormenta y sin servicios esenciales."
-     },
-     {
-      "minuto": "04:51",
-      "quien": "Vecino histórico del barrio",
-      "frase": "Un desastre. A mucha gente le perjudicó mal... se murieron unos cuantos animales ahogados.",
-      "por_que_pega": "Relato desgarrador de un residente de más de 60 años en el lugar que grafica el nivel de pérdidas materiales y de animales."
-     },
-     {
-      "minuto": "05:09",
-      "quien": "Vecino histórico del barrio",
-      "frase": "Todo el pueblo necesita ayuda... gente que está en la calle, poca ayuda hay.",
-      "por_que_pega": "Denuncia abierta sobre la falta de presencia institucional y la desprotección de los damnificados."
-     }
-    ],
-    "tono": "Alarmista, empático y crítico con la gestión de la emergencia",
-    "gancho": "La placa de 'AHORA' y las imágenes en vivo de camionetas atravesando calles completamente tapadas por el agua en Asunción.",
-    "modelo": "gemini-3.5-flash"
-   }
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "🔴 La trampa de La Cámpora para intentar ganarle a Milei\n\nEl Senado bonaerense aprobó la regulación del juego online que crea fondos de hasta $800 mil millones mediante subas de Ingresos Brutos y aportes sobre premios y p",
+   "x_promedio": 8.5,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 4491,
+   "comentarios": 364,
+   "polemica": 0.081,
+   "url": "https://www.instagram.com/reel/Dg06DdhPjR6/",
+   "visto": null
   },
   {
-   "red": "youtube",
-   "canal": "Gelatina",
-   "bando": "opositores",
-   "titulo": "MILEI se QUEDA PELADO | Pedro ROSEMBLAT en ESTA SEMANA EN SPRINGFIELD",
-   "x_promedio": 13.1,
-   "x_debate": 0.8,
-   "vistas": 37656,
-   "likes": 911,
-   "comentarios": 56,
-   "polemica": 0.061,
-   "url": "https://youtu.be/h5gv_ZTljSo",
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "🇦🇷🏛️ Javier Milei inauguró un Centro de Formación de Capital Humano en el histórico Palacio Unzué de Mar del Plata\n\nAcompañado por Karina Milei y la ministra Sandra Pettovello, el Presidente encabezó en la zona de La Per",
+   "x_promedio": 7.3,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 3176,
+   "comentarios": 533,
+   "polemica": 0.168,
+   "url": "https://www.instagram.com/reel/Dg0gIfYokbY/",
    "visto": null
   },
   {
@@ -108,456 +173,397 @@
    "canal": "Gelatina",
    "bando": "opositores",
    "titulo": "\"GORDON es la SERIE MÁS IMPORTANTE de mi CARRERA\" | Adrián SUAR con Pedro ROSEMBLAT",
-   "x_promedio": 14.5,
-   "x_debate": 0.3,
-   "vistas": 42052,
-   "likes": 682,
-   "comentarios": 27,
-   "polemica": 0.04,
+   "x_promedio": 11.1,
+   "x_debate": 0.5,
+   "vistas": 116596,
+   "likes": 1442,
+   "comentarios": 61,
+   "polemica": 0.042,
    "url": "https://youtu.be/BGoOuG-5cJk",
    "visto": null
   },
   {
    "red": "youtube",
-   "canal": "La Derecha Diario TV",
+   "canal": "Neura",
    "bando": "afines",
-   "titulo": "🚨🇸🇻BUKELE DENUNCIA QUE LAS PANDILLAS UTILIZAN A CIVILES COMO ESCUDOS HUMANOS EN HAITÍ",
-   "x_promedio": 12.0,
-   "x_debate": 0.4,
-   "vistas": 46841,
-   "likes": 335,
-   "comentarios": 19,
-   "polemica": 0.057,
-   "url": "https://youtu.be/Yf_XbcFY-mw",
+   "titulo": "Las PyMEs y la presión impositiva en Argentina 🏭",
+   "x_promedio": 1.0,
+   "x_debate": 15.6,
+   "vistas": 1028,
+   "likes": 48,
+   "comentarios": 8,
+   "polemica": 0.167,
+   "url": "https://youtu.be/KDGrKJRgw8A",
    "visto": {
-    "resumen": "El video denuncia y analiza cómo las bandas armadas en Haití utilizan a civiles como escudos humanos ante las operaciones de seguridad salvadoreñas, generando indignación y debate internacional.",
+    "resumen": "En el programa debaten sobre la dura realidad de las PyMEs argentinas que deben trabajar más para obtener menor rentabilidad mientras sufren una altísima presión impositiva. El conductor interpela tanto a los gobernantes por no reducir el gasto público como a los propios ciudadanos por quejarse solo en privado y no exigirles el cumplimiento de los pactos fiscales.",
     "momentos": [
      {
-      "minuto": "0:55",
-      "quien": "Narradora / Vocero de La Derecha Diario TV",
-      "frase": "Cercadas y desesperadas ante la ofensiva de las tropas salvadoreñas y de las fuerzas haitianas, las pandillas intentan tomar oxígeno usando a civiles como escudos humanos.",
-      "por_que_pega": "Expone con crudeza el uso de la población civil como rehén, generando indignación por la cobardía de las bandas."
+      "minuto": "0:13",
+      "quien": "Panelista",
+      "frase": "Hoy los empresarios pymes tienen que trabajar más para ganar menos, porque cayeron los márgenes de rentabilidad.",
+      "por_que_pega": "Resume de forma directa la angustia y el desincentivo que viven comerciantes e industriales frente a la caída de ventas y la pérdida de margen."
      },
      {
-      "minuto": "1:55",
-      "quien": "Nayib Bukele (en tweet citado en pantalla)",
-      "frase": "Las bandas de Carrefour están utilizando deliberadamente a civiles como escudos humanos... Puedes correr, pero no puedes esconderte.",
-      "por_que_pega": "La contundencia de la advertencia del mandatario salvadoreño resuena con fuerza y autoridad frente a los criminales."
+      "minuto": "0:46",
+      "quien": "Conductor",
+      "frase": "¿Cuando vos achicás tus gastos y vendés menos, qué hace el gobernador de tu provincia? ¿Qué hace el intendente de tu municipio? ¿Qué hacen los legisladores... para que ellos gasten menos?",
+      "por_que_pega": "Expone la brecha entre el ajuste obligado del sector privado y la aparente falta de austeridad de los cargos políticos provinciales y municipales."
      },
      {
-      "minuto": "3:04",
-      "quien": "Testigo / Exconductor de mototaxi (autodefensa)",
-      "frase": "Yo era conductor de mototaxi, me unía a una brigada de autodefensa debido a los abusos que cometían las bandas armadas contra la población.",
-      "por_que_pega": "Muestra el drama cotidiano y la desesperación de los ciudadanos comunes que deben tomar las armas para defenderse."
+      "minuto": "1:23",
+      "quien": "Conductor",
+      "frase": "Ingresos Brutos te saca el 50% de tu ganancia. Te contamos acá que la tasa municipal otro tanto.",
+      "por_que_pega": "Ilustra con cifras contundentes la carga de impuestos distorsivos y tasas locales que asfixian la actividad económica."
      },
      {
-      "minuto": "4:18",
-      "quien": "Presentador de noticias",
-      "frase": "El derecho internacional humanitario es contundente frente al uso de civiles como escudos humanos... El artículo 28 del IV Convenio de Ginebra prohíbe utilizar a personas protegidas.",
-      "por_que_pega": "Aporta el marco legal internacional que tipifica esta práctica como un crimen de guerra, aumentando el peso de la denuncia."
+      "minuto": "1:43",
+      "quien": "Conductor",
+      "frase": "¿Sabés quién lo cumple hoy? Ninguna. ¿Sabés por responsabilidad de quién? Nuestra. Nadie le exige a un gobernador y a un intendente cumplir lo que promete.",
+      "por_que_pega": "Pasa del reclamo a la autocrítica ciudadana, señalando que la falta de exigencia pública permite que la dirigencia política incumpla los acuerdos fiscales firmados en 2017."
      }
     ],
-    "tono": "alarmista e indignado",
-    "gancho": "Imágenes aéreas de vigilancia militar y tomas de drones que muestran a criminales armados caminando con civiles en Haití, acompañadas por el titular de Bukele denunciando el uso de escudos humanos.",
-    "modelo": "gemini-3.5-flash-lite"
-   }
-  },
-  {
-   "red": "instagram",
-   "canal": "@lanacionmas",
-   "bando": "afines",
-   "titulo": "🔴 Amenaza, extorsión y poder: polémico audio de Ricardo Quintela\n\nUn audio atribuido al gobernador de La Rioja amenaza con despedir y quitarle la casa a un hombre por su apoyo a Martín Menem, presidente de la Cámara de D",
-   "x_promedio": 7.6,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 5540,
-   "comentarios": 1100,
-   "polemica": 0.199,
-   "url": "https://www.instagram.com/reel/DgyaYffo2hD/",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@c5n",
-   "bando": "opositores",
-   "titulo": "⭕ “Javier Milei = hambre”\n\n📍 Vecinos y organizaciones sociales realizaron este jueves una protesta en Pilar para rechazar la llegada del presidente Javier Milei al distrito bonaerense, donde el mandatario participa del s",
-   "x_promedio": 6.4,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 8293,
-   "comentarios": 1082,
-   "polemica": 0.13,
-   "url": "https://www.instagram.com/reel/DgyU045EpEO/",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@lanacionmas",
-   "bando": "afines",
-   "titulo": "🔴 Juan Grabois admitió que había robos y abusos de poder en movimientos sociales\n\nEl diputado nacional reconoció esas prácticas dentro de organizaciones que promovió e integró y afirmó que “hizo lo que pudo” frente a la ",
-   "x_promedio": 6.2,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 5064,
-   "comentarios": 710,
-   "polemica": 0.14,
-   "url": "https://www.instagram.com/reel/DgyiBWaBb-h/",
-   "visto": null
-  },
-  {
-   "red": "youtube",
-   "canal": "Blender",
-   "bando": "opositores",
-   "titulo": "LA JOAQUI con MARTA FORT: \"Me siento juzgada, pero también hago cosas juzgables\" | Fort Night Show",
-   "x_promedio": 7.6,
-   "x_debate": 1.2,
-   "vistas": 87457,
-   "likes": 944,
-   "comentarios": 58,
-   "polemica": 0.061,
-   "url": "https://youtu.be/l_sMpuydcHM",
-   "visto": {
-    "resumen": "La Joaqui visitó el programa de Marta Fort en Blender para hablar sin filtro sobre su carrera musical, la misoginia en las batallas de freestyle y la exposición mediática. Además, explicó cómo maneja la falta de privacidad y los falsos vínculos en la industria de la música.",
-    "momentos": [
-     {
-      "minuto": "01:44",
-      "quien": "La Joaqui",
-      "frase": "Me siento juzgada, pero también hago cosas juzgables, ¿no? Mi proyecto es disruptivo, border, pero a mí me gusta romper cosas.",
-      "por_que_pega": "Muestra una postura autoconsciente ante las críticas del público y reivindica la provocación como parte de su estilo artístico."
-     },
-     {
-      "minuto": "07:01",
-      "quien": "La Joaqui",
-      "frase": "Antes el argumento era: 'ah bueno, sos re puta'. ¡Wow! Listo, te ganó. No importaba si era mentira.",
-      "por_que_pega": "Expone con ironía la violencia machista y el reduccionismo que sufrían las mujeres al competir en el freestyle."
-     },
-     {
-      "minuto": "09:53",
-      "quien": "La Joaqui",
-      "frase": "No hago nada que no esté dispuesta a defender si se viraliza.",
-      "por_que_pega": "Sienta una regla de conducta frente a la pérdida de privacidad y la cultura de la cancelación en redes sociales."
-     },
-     {
-      "minuto": "14:05",
-      "quien": "La Joaqui",
-      "frase": "Me llevo bien con muchísima gente, pero tengo pocas amistades amistades en la industria.",
-      "por_que_pega": "Revela la distancia y la desconfianza que mantiene hacia el ambiente del espectáculo pese a su popularidad."
-     }
-    ],
-    "tono": "Descontracturado, irónico y picante, con un clima de charla entre amigas e intimidad de streaming.",
-    "gancho": "Un edit rápido tipo reel con ráfagas de las frases más polémicas del episodio acompañadas de textos en pantalla y sonidos de tensión.",
-    "modelo": "gemini-3.5-flash"
+    "tono": "Crítico, interpelador e indignado",
+    "gancho": "¿Te bajaron las ventas este último año? ¿Vos escuchaste algo de eso?",
+    "modelo": "gemini-3.7-flash"
    }
   },
   {
    "red": "youtube",
-   "canal": "Carajo",
-   "bando": "afines",
-   "titulo": "🚨 MISA FINAL 🚨 JENSEN HUANG, JUANPI TORRICO Y FINAL DE LA TIERLIST | La Misa",
-   "x_promedio": 7.1,
-   "x_debate": 3.0,
-   "vistas": 152100,
-   "likes": 9029,
-   "comentarios": 452,
-   "polemica": 0.05,
-   "url": "https://youtu.be/whmB84loMfw",
-   "visto": null
-  },
-  {
-   "red": "youtube",
-   "canal": "C5N",
+   "canal": "Gelatina",
    "bando": "opositores",
-   "titulo": "MAR DEL PLATA: \"En julio se COMPLICÓ. Ahora CIERRO el LOCAL porque no hay ventas\"",
-   "x_promedio": 4.9,
-   "x_debate": 2.4,
-   "vistas": 23551,
-   "likes": 195,
-   "comentarios": 97,
-   "polemica": 0.497,
-   "url": "https://youtu.be/N5DbvVAsHGA",
-   "visto": {
-    "resumen": "Una comerciante de ropa de Mar del Plata relata angustiada la decisión de cerrar su local comercial debido a la drástica caída de ventas desde el mes de julio. Explica cómo la recesión económica afectó su emprendimiento, sus ventas virtuales y la sustentación económica de su familia.",
-    "momentos": [
-     {
-      "minuto": "01:05",
-      "quien": "Sol (comerciante)",
-      "frase": "Hasta julio vendía todo el stock en una semana. En julio fue prácticamente tener casi el mismo stock por meses.",
-      "por_que_pega": "Muestra el punto de quiebre drástico y la parálisis de las ventas de un momento a otro."
-     },
-     {
-      "minuto": "01:49",
-      "quien": "Sol (comerciante)",
-      "frase": "Ahí estaba toda la ilusión. Por ahí crear algo que acá no había, pero bueno, no se pudo... Me duele un montón.",
-      "por_que_pega": "Refleja el impacto emocional y la frustración personal tras perder un proyecto propio."
-     },
-     {
-      "minuto": "03:37",
-      "quien": "Sol (comerciante)",
-      "frase": "Tengo dos hijos... El más grande se quedó sin trabajo en invierno y la casa la sostengo yo.",
-      "por_que_pega": "Evidencia la vulnerabilidad familiar y la falta de ingresos alternativos en el hogar."
-     },
-     {
-      "minuto": "04:39",
-      "quien": "Sol (comerciante)",
-      "frase": "Hay un negacionismo de la crisis tremendo, porque no es de qué partido político sos... Hay que ver la realidad y es que no hay consumo en ningún rubro.",
-      "por_que_pega": "Apunta directamente al debate político y social sobre la percepción de la recesión actual."
-     }
-    ],
-    "tono": "Angustioso, dramático y crítico de la situación económica actual.",
-    "gancho": "La entrevista comienza indagando sobre los inicios del emprendimiento de Sol para contrastar su ilusión inicial con el posterior e inevitable cierre del local.",
-    "modelo": "gemini-3.5-flash"
-   }
-  },
-  {
-   "red": "instagram",
-   "canal": "@c5n",
-   "bando": "opositores",
-   "titulo": "🗣️ “Es el evento más antizurdo del país”\n\n🎙️ Durante #ElDiario, instaernan habló con Nicolás, un militante que viajó desde Florencio Varela para participar de la Derecha Fest, realizada en el Teatro del Globo, con la pre",
-   "x_promedio": 5.7,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 1698,
-   "comentarios": 2895,
-   "polemica": 1.705,
-   "url": "https://www.instagram.com/reel/Dgya37clRdm/",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@c5n",
-   "bando": "opositores",
-   "titulo": "🚨 El Gobierno le negó la entrada a un diputado español\n\n⭕ Las autoridades migratorias impidieron el ingreso al país de Enrique Santiago, legislador español que había viajado para participar de un encuentro del Grupo de P",
-   "x_promedio": 5.4,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 6192,
-   "comentarios": 1205,
-   "polemica": 0.195,
-   "url": "https://www.instagram.com/reel/DgydlDNk4Dy/",
+   "titulo": "MILEI EMPAPADO | INDUSTRIA NACIONAL con Pedro ROSEMBLAT",
+   "x_promedio": 14.6,
+   "x_debate": 0.3,
+   "vistas": 154379,
+   "likes": 4344,
+   "comentarios": 46,
+   "polemica": 0.011,
+   "url": "https://youtu.be/XTJ1ughl2qs",
    "visto": null
   },
   {
    "red": "youtube",
    "canal": "Gelatina",
    "bando": "opositores",
-   "titulo": "VIDEOMATCH: TINELLI y la REVOLUCIÓN del HUMOR en la TELEVISIÓN | Adrián LAKERMAN con Pedro ROSEMBLAT",
-   "x_promedio": 6.3,
-   "x_debate": 0.6,
-   "vistas": 18256,
-   "likes": 326,
-   "comentarios": 22,
-   "polemica": 0.067,
-   "url": "https://youtu.be/6GNzp2p5BuA",
+   "titulo": "MILEI se QUEDA PELADO | Pedro ROSEMBLAT en ESTA SEMANA EN SPRINGFIELD",
+   "x_promedio": 7.8,
+   "x_debate": 1.0,
+   "vistas": 81774,
+   "likes": 1624,
+   "comentarios": 79,
+   "polemica": 0.049,
+   "url": "https://youtu.be/h5gv_ZTljSo",
    "visto": null
   },
   {
    "red": "youtube",
-   "canal": "Agarrá la Pala",
-   "bando": "afines",
-   "titulo": "SE PUDRIÓ TODO CON BABY ETCHECOPAR Y GRABOIS QUE SE VOLVIÓ LOCO EN ENTREVISTA QUE HACE GANAR A MILEI",
-   "x_promedio": 3.8,
-   "x_debate": 2.0,
-   "vistas": 65090,
-   "likes": 1286,
-   "comentarios": 556,
-   "polemica": 0.432,
-   "url": "https://youtu.be/MVuHACkwxkY",
+   "canal": "Blender",
+   "bando": "opositores",
+   "titulo": "CLAN PUCCIO: Lo que las series no contaron y por qué nadie cumplió perpetua | Confesiones de Bar",
+   "x_promedio": 6.2,
+   "x_debate": 0.8,
+   "vistas": 75564,
+   "likes": 522,
+   "comentarios": 39,
+   "polemica": 0.075,
+   "url": "https://youtu.be/3yxNrqezBqE",
    "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "🔴 “Me da indignación que hacen un motín y a las horas ya tienen respuestas”\n\nLaura Fernández, madre de Lara, asesinada por un menor, cuestionó que los jóvenes que protagonizaron un motín en un instituto de Lomas de Zamor",
+   "x_promedio": 6.2,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 3247,
+   "comentarios": 262,
+   "polemica": 0.081,
+   "url": "https://www.instagram.com/reel/Dg1Py55sCi9/",
+   "visto": null
+  },
+  {
+   "red": "youtube",
+   "canal": "Gelatina",
+   "bando": "opositores",
+   "titulo": "TINELLI y la REVOLUCIÓN del HUMOR en la TV | Adrián LAKERMAN con Pedro ROSEMBLAT",
+   "x_promedio": 5.7,
+   "x_debate": 1.0,
+   "vistas": 60570,
+   "likes": 831,
+   "comentarios": 65,
+   "polemica": 0.078,
+   "url": "https://youtu.be/6GNzp2p5BuA",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@c5n",
+   "bando": "opositores",
+   "titulo": "🎸💥 Airbag abrió su show con “Reptiles”\n\n🎤 La banda de los hermanos Sardelli cierra el año con su sexto River, nuevamente agotado. El recital comenzó con Reptiles, uno de los temas de su último álbum.",
+   "x_promedio": 10.6,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 14577,
+   "comentarios": 325,
+   "polemica": 0.022,
+   "url": "https://www.instagram.com/reel/Dg1NJX7lDqe/",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "🔴 El video que grabó el argentino condenado a 30 años de prisión en Venezuela \n\nEl abogado Germán Darío Giuliani está detenido desde mayo de 2025 por la dictadura venezolana con cargos de narcotráfico que su familia rech",
+   "x_promedio": 4.4,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 2146,
+   "comentarios": 237,
+   "polemica": 0.11,
+   "url": "https://www.instagram.com/reel/Dg0v0C-oTHW/",
+   "visto": null
+  },
+  {
+   "red": "youtube",
+   "canal": "La Derecha Diario TV",
+   "bando": "afines",
+   "titulo": "🚨🇦🇷ANDREI SERBIN ADVIERTE SOBRE POSIBLES REPRESALIAS DEL REINO UNIDO CONTRA ARGENTINA POR MALVINAS",
+   "x_promedio": 2.3,
+   "x_debate": 4.8,
+   "vistas": 23073,
+   "likes": 336,
+   "comentarios": 339,
+   "polemica": 1.009,
+   "url": "https://youtu.be/jIqWZ9wT5Ig",
+   "visto": {
+    "resumen": "El panel analiza un informe de la prensa británica que revela posibles medidas legislativas del Reino Unido en respuesta al endurecimiento argentino sobre las petroleras en Malvinas. Andrei Serbin explica que Londres evalúa prohibir a sus empresas acatar sanciones argentinas y habilitar demandas en cortes británicas que deriven en embargos de activos.",
+    "momentos": [
+     {
+      "minuto": "00:35",
+      "quien": "Andrei Serbin Pont",
+      "frase": "El paquete tiene dos piezas centrales: una, volver ilegal que empresas británicas cumplan las sanciones argentinas... y dos, permitir que las empresas afectadas demanden en tribunales británicos a los responsables de aplicar esas sanciones.",
+      "por_que_pega": "Expone una confrontación jurídica directa donde Gran Bretaña busca bloquear y neutralizar la legislación argentina sobre la explotación en Malvinas."
+     },
+     {
+      "minuto": "01:04",
+      "quien": "Andrei Serbin Pont",
+      "frase": "Podría llevar a embargo y venta de activos o acciones radicadas en el Reino Unido de parte de los afectados, obviamente.",
+      "por_que_pega": "Alerta sobre el riesgo tangible de que se confisquen fondos o bienes vinculados al Estado argentino en jurisdicción británica."
+     },
+     {
+      "minuto": "03:53",
+      "quien": "Andrei Serbin Pont",
+      "frase": "Pensemos Halliburton, que fue clara en decir de que iban a preferenciar sus negocios en Argentina por encima de tener que sufrir o estar posiblemente sujetos a sanciones si participaban en el proyecto Sea Lion.",
+      "por_que_pega": "Demuestra la efectividad real de las advertencias argentinas al forzar a multinacionales a priorizar Vaca Muerta por sobre las islas."
+     },
+     {
+      "minuto": "07:28",
+      "quien": "Andrei Serbin Pont",
+      "frase": "No es lo mismo embargar activos de una empresa internacional como YPF por decir algo, que embargar bienes del Banco Central de la República Argentina que pudieran estar en los mercados internacionales.",
+      "por_que_pega": "Plantea la incertidumbre sobre el alcance del contraataque británico y qué recursos soberanos podrían quedar desprotegidos en el exterior."
+     }
+    ],
+    "tono": "Analítico, sobrio y de alerta geopolítica.",
+    "gancho": "La conductora abre advirtiendo que Inglaterra alista represalias y que no se iba a quedar de brazos cruzados ante las iniciativas de Argentina sobre Malvinas.",
+    "modelo": "gemini-3.7-flash"
+   }
   },
   {
    "red": "youtube",
    "canal": "El Destape",
    "bando": "opositores",
-   "titulo": "MILEI, BOCHORNO BAJO LA LLUVIA 🌧️ PALO Y ZANAHORIA EN VIVO CON MARIANO MARTÍN | El Destape",
-   "x_promedio": 12.0,
+   "titulo": "PALO Y ZANAHORIA EN VIVO CON MARIANO MARTÍN | El Destape",
+   "x_promedio": 11.4,
    "x_debate": 0.0,
-   "vistas": 218198,
-   "likes": 6932,
-   "comentarios": 4,
+   "vistas": 184457,
+   "likes": 5895,
+   "comentarios": 5,
    "polemica": 0.001,
-   "url": "https://youtu.be/jxFHcGDvpO8",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@lanacionmas",
-   "bando": "afines",
-   "titulo": "💬 \"Ella hablaba con el ángel de la guarda, le decía que no se quería ir\"\n\nEl crudo relato de Flavia, la mamá de una de las nenas arrastradas por el río en Anisacate, donde murieron una monja y una menor.\n\n👉 En Código Nac",
-   "x_promedio": 7.3,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 7729,
-   "comentarios": 234,
-   "polemica": 0.03,
-   "url": "https://www.instagram.com/reel/Dgx0_vsoGs-/",
+   "url": "https://youtu.be/VUHMR6mbaz4",
    "visto": null
   },
   {
    "red": "youtube",
    "canal": "Agarrá la Pala",
    "bando": "afines",
-   "titulo": "FEINMAN QUEDÓ EN SHOCK CON MILEI Y LAS FUERZAS DEL CIELO EN CASA ROSADA: \"LES RESPONDIÓ A TODOS\"",
-   "x_promedio": 3.6,
-   "x_debate": 0.7,
-   "vistas": 62731,
-   "likes": 1514,
-   "comentarios": 174,
-   "polemica": 0.115,
-   "url": "https://youtu.be/wuvhpG7WNtk",
+   "titulo": "EXPRESIDENTE DEL BANCO CENTRAL PRENDIÓ FUEGO A CRISTINA KIRCHNER: \"MANOTEÓ 6500 MILLONES DE DÓLARES\"",
+   "x_promedio": 3.2,
+   "x_debate": 0.5,
+   "vistas": 61234,
+   "likes": 874,
+   "comentarios": 80,
+   "polemica": 0.092,
+   "url": "https://youtu.be/7-AquEiKQFc",
    "visto": null
   },
   {
-   "red": "instagram",
-   "canal": "@lanacionmas",
+   "red": "youtube",
+   "canal": "Agarrá la Pala",
    "bando": "afines",
-   "titulo": "🔴 Torturas y corrupción: el oscuro entramado de la policía bonaerense\n\nLa causa, impulsada por la fiscal Cecilia Corfield y ordenada por el juez Guillermo Atencio, derivó en seis detenciones y allanamientos en La Plata, ",
-   "x_promedio": 3.0,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 2716,
-   "comentarios": 257,
-   "polemica": 0.095,
-   "url": "https://www.instagram.com/reel/DgyPznzh-S1/",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@lanacionmas",
-   "bando": "afines",
-   "titulo": "🔴 Escándalo por los policías bonaerenses detenidos por presunta corrupción \n\nDos comisarios mayores, dos comisarios inspectores y otros dos efectivos quedaron arrestados por presuntas irregularidades con horas extras cob",
+   "titulo": "MILEI IRRUMPIÓ EN EL BASTIÓN DE LA PROVINCIA CONTRA KICILLOF Y TIRÓ TERRIBLE BOMBA: \"HÁGANSE CARGO\"",
    "x_promedio": 2.8,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 2535,
-   "comentarios": 242,
-   "polemica": 0.095,
-   "url": "https://www.instagram.com/reel/DgyLuurTUGr/",
+   "x_debate": 1.1,
+   "vistas": 53496,
+   "likes": 1668,
+   "comentarios": 165,
+   "polemica": 0.099,
+   "url": "https://youtu.be/928bkLM8CIk",
    "visto": null
   },
   {
    "red": "instagram",
    "canal": "@c5n",
    "bando": "opositores",
-   "titulo": "🚨 Callejero Fino irá a juicio por portación ilegal de arma de guerra\n\n⭕ El Juzgado de Garantías N°5 de Tigre dispuso que el cantante enfrente un juicio oral por portación ilegal de arma de fuego de guerra y supresión de ",
-   "x_promedio": 3.9,
+   "titulo": "🗣️ “No me vuelvo a atender con él”\n\n🎙️ Walter, un paciente oncológico de Mar del Plata, habló con jimepaternoster para el móvil de #Argenzuela y contó su sorpresa al reconocer por televisión al médico libertario detenido",
+   "x_promedio": 3.3,
    "x_debate": null,
    "vistas": null,
-   "likes": 6227,
-   "comentarios": 305,
-   "polemica": 0.049,
-   "url": "https://www.instagram.com/p/DgyFGqTBLuD/",
-   "visto": null
-  },
-  {
-   "red": "youtube",
-   "canal": "La Derecha Diario TV",
-   "bando": "afines",
-   "titulo": "🇦🇷 ANTONIO LAJE CELEBRÓ EL CAMBIO EN EL BCRA: \"ESTO ES MUY IMPORTANTE PARA LA ARGENTINA\"",
-   "x_promedio": 2.6,
-   "x_debate": 1.5,
-   "vistas": 10001,
-   "likes": 206,
-   "comentarios": 14,
-   "polemica": 0.068,
-   "url": "https://youtu.be/vkzlR84B12w",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@lanacionmas",
-   "bando": "afines",
-   "titulo": "🔴 Massa rearma la oposición con “el más peronista de los radicales”\n\nSergio Massa y el senador Gerardo Zamora compartieron en Chascomús un acto por los 43 años de la vuelta de la democracia —con la entrega de la última c",
-   "x_promedio": 2.4,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 922,
-   "comentarios": 614,
-   "polemica": 0.666,
-   "url": "https://www.instagram.com/reel/DgyeAThBvLR/",
-   "visto": null
-  },
-  {
-   "red": "instagram",
-   "canal": "@lanacionmas",
-   "bando": "afines",
-   "titulo": "🔴 Escándalo en la policía bonaerense: “Hablamos de comisarios mayores”\n\nLa fiscal Cecilia Corfield, de la UFI 15 de La Plata, habló con Luis Majul y Cristina Pérez sobre los seis jefes policiales detenidos. Confirmó que,",
-   "x_promedio": 2.5,
-   "x_debate": null,
-   "vistas": null,
-   "likes": 2293,
-   "comentarios": 199,
-   "polemica": 0.087,
-   "url": "https://www.instagram.com/reel/DgyVdrfBNYv/",
-   "visto": null
-  },
-  {
-   "red": "youtube",
-   "canal": "La Derecha Diario TV",
-   "bando": "afines",
-   "titulo": "🇦🇷 DAMIAN DI PACE EXPLICÓ POR QUÉ LA REFORMA DEL BCRA ES LA MEDIDA MÁS IMPORTANTE DE MILEI",
-   "x_promedio": 3.0,
-   "x_debate": 0.6,
-   "vistas": 11861,
-   "likes": 130,
-   "comentarios": 7,
-   "polemica": 0.054,
-   "url": "https://youtu.be/0P-dO7DkT6Q",
-   "visto": null
-  },
-  {
-   "red": "youtube",
-   "canal": "La Derecha Diario TV",
-   "bando": "afines",
-   "titulo": "🇲🇽 RUCKAUF CUESTIONÓ A SHEINBAUM POR EL NARCOTRÁFICO Y LA PRESIÓN DE TRUMP SOBRE MÉXICO",
-   "x_promedio": 2.9,
-   "x_debate": 1.0,
-   "vistas": 11404,
-   "likes": 224,
-   "comentarios": 11,
-   "polemica": 0.049,
-   "url": "https://youtu.be/8dVWR0FoUCE",
+   "likes": 3811,
+   "comentarios": 349,
+   "polemica": 0.092,
+   "url": "https://www.instagram.com/reel/Dg0zswsCghd/",
    "visto": null
   },
   {
    "red": "instagram",
    "canal": "@c5n",
    "bando": "opositores",
-   "titulo": "🚨 Mar del Plata: identificaron a un joven desaparecido durante la dictadura\n\n📍 El Equipo Argentino de Antropología Forense (EAAF) logró identificar los restos de Gerardo Alfredo Barone, un joven de 20 años secuestrado y ",
+   "titulo": "🚨🇪🇸 Ley de Nietos en peligro\n\n📍 Casi medio millón de argentinos solicitaron la ciudadanía española mediante la Ley de Nietos y ahora el partido que asumirá el Gobierno en España anunció que buscará derogarla.\n\n📌 La norma",
    "x_promedio": 3.1,
    "x_debate": null,
    "vistas": null,
-   "likes": 5089,
-   "comentarios": 180,
-   "polemica": 0.035,
-   "url": "https://www.instagram.com/p/DgygMKuh13W/",
-   "visto": null
-  },
-  {
-   "red": "youtube",
-   "canal": "Agarrá la Pala",
-   "bando": "afines",
-   "titulo": "FANTINO ENFRENTÓ AL SINDIGARKA KUKA AGUIAR POR SU PARO ANTI-MILEI: \"NO ARRUGUÉS, NO SEAS CAG*N\"",
-   "x_promedio": 2.1,
-   "x_debate": 0.4,
-   "vistas": 35907,
-   "likes": 967,
-   "comentarios": 63,
-   "polemica": 0.065,
-   "url": "https://youtu.be/YU-Dka0p9z8",
+   "likes": 3447,
+   "comentarios": 356,
+   "polemica": 0.103,
+   "url": "https://www.instagram.com/reel/Dg0pNuqiB3E/",
    "visto": null
   },
   {
    "red": "instagram",
    "canal": "@c5n",
    "bando": "opositores",
-   "titulo": "⭕ La UCA respaldó a Agustín Salvia tras los insultos de Javier Milei y ratificó “el compromiso con la libertad de investigación”\n\n🏫 El Consejo Superior de la Universidad Católica Argentina expresó su apoyo al director de",
-   "x_promedio": 2.2,
+   "titulo": "“El Gobierno nos falta el respeto a las personas con discapacidad”\n\nEl testimonio de un joven sobre las dificultades que enfrenta para sacar pasaje con el Certificado Único de Discapacidad: “No lo estoy pudiendo hacer, e",
+   "x_promedio": 3.1,
    "x_debate": null,
    "vistas": null,
-   "likes": 3560,
-   "comentarios": 159,
-   "polemica": 0.045,
-   "url": "https://www.instagram.com/p/DgyoUnpB6qS/",
+   "likes": 3360,
+   "comentarios": 415,
+   "polemica": 0.124,
+   "url": "https://www.instagram.com/reel/Dg0P6R7jlSz/",
+   "visto": null
+  },
+  {
+   "red": "youtube",
+   "canal": "La Derecha Diario TV",
+   "bando": "afines",
+   "titulo": "🇦🇷🇪🇸 RUCKAUF EXPLICÓ EN LA TV ESPAÑOLA POR QUÉ MILEI SE CONVIRTIÓ EN UN FENÓMENO MUNDIAL",
+   "x_promedio": 3.6,
+   "x_debate": 0.5,
+   "vistas": 36245,
+   "likes": 833,
+   "comentarios": 60,
+   "polemica": 0.072,
+   "url": "https://youtu.be/-3mRsM9841c",
+   "visto": null
+  },
+  {
+   "red": "youtube",
+   "canal": "Agarrá la Pala",
+   "bando": "afines",
+   "titulo": "LAJE QUEDÓ EN SHOCK CON FILAS INTERMINABLES Y PRECIOS EN UNA CARNICERÍA: \"NO PARABA DE ENTRAR GENTE\"",
+   "x_promedio": 2.7,
+   "x_debate": 0.8,
+   "vistas": 52755,
+   "likes": 824,
+   "comentarios": 122,
+   "polemica": 0.148,
+   "url": "https://youtu.be/2xAUHfILLu4",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@c5n",
+   "bando": "opositores",
+   "titulo": "🗣️ \"Nos preparamos para una evacuación total\"\n\n👉Tras el fuerte temporal que azotó a Paraguay el martes, el equipo de #C5N con adriansalonia recorre las zonas más afectadas de Asunción. Allí, la intendenta Soledad Núñez r",
+   "x_promedio": 4.6,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 6008,
+   "comentarios": 236,
+   "polemica": 0.039,
+   "url": "https://www.instagram.com/reel/Dg0ivqNE3zx/",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "🔴 Se encienden las alarmas por el dólar: el Banco Central no compró reservas en siete de las últimas 13 ruedas\n\nEs la pausa más extensa del año, con el mayorista en un máximo nominal de $1.629. El FMI le pidió que increm",
+   "x_promedio": 2.7,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 800,
+   "comentarios": 326,
+   "polemica": 0.407,
+   "url": "https://www.instagram.com/p/Dg1CCIeIekO/",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@c5n",
+   "bando": "opositores",
+   "titulo": "🚨 Advierten por los activos argentinos que podrían ser embargados\n\n🇬🇧🇦🇷 Reino Unido analiza posibles represalias contra Argentina por las sanciones del gobierno de Javier Milei a empresas que operan en las Islas Malvinas",
+   "x_promedio": 2.1,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 1730,
+   "comentarios": 434,
+   "polemica": 0.251,
+   "url": "https://www.instagram.com/p/Dg0xF6bNs-M/",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "🚀🎶 Xuxa: \"Estoy muy feliz y ansiosa porque mi gira va a pasar por mi Argentina querida\", escribió al confirmar su regreso tras casi 30 años.\n\nPresentará El Último Vuelo de la Nave el 27 de noviembre de 2027 en Vélez. Ent",
+   "x_promedio": 2.5,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 1388,
+   "comentarios": 89,
+   "polemica": 0.064,
+   "url": "https://www.instagram.com/p/Dg0Wy_hIpji/",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@c5n",
+   "bando": "opositores",
+   "titulo": "Murió a los 117 años Ethel Caterham, la persona más longeva del mundo\n\nLa británica falleció el 10 de diciembre a los 117 años y 111 días, tras haber sido reconocida como la persona viva de mayor edad y la más longeva en",
+   "x_promedio": 3.4,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 4651,
+   "comentarios": 107,
+   "polemica": 0.023,
+   "url": "https://www.instagram.com/p/Dg0UpVLhfPG/",
+   "visto": null
+  },
+  {
+   "red": "instagram",
+   "canal": "@lanacionmas",
+   "bando": "afines",
+   "titulo": "⚽ Netflix ahora transmitirá fútbol y se quedó con los mundiales masculinos de 2030 y 2034\n\nEl acuerdo aplica exclusivamente para Estados Unidos —en inglés y español—, donde la plataforma desplazó a Fox Sports tras una of",
+   "x_promedio": 3.3,
+   "x_debate": null,
+   "vistas": null,
+   "likes": 2015,
+   "comentarios": 42,
+   "polemica": 0.021,
+   "url": "https://www.instagram.com/p/Dg01zR5Ia-v/",
    "visto": null
   }
  ],
@@ -565,7 +571,7 @@
   {
    "tema": "milei",
    "canales": 5,
-   "x": 7.2,
+   "x": 3.1,
    "quienes": [
     "Agarrá la Pala",
     "C5N",
@@ -575,126 +581,167 @@
    ]
   },
   {
-   "tema": "importante",
-   "canales": 2,
-   "x": 6.7,
-   "quienes": [
-    "Gelatina",
-    "La Derecha Diario TV"
-   ]
-  },
-  {
    "tema": "plata",
    "canales": 2,
-   "x": 3.2,
+   "x": 3.6,
    "quienes": [
     "C5N",
     "El Destape"
    ]
   },
   {
-   "tema": "reforma",
+   "tema": "libertario",
    "canales": 2,
-   "x": 1.8,
+   "x": 2.1,
    "quienes": [
-    "Agarrá la Pala",
+    "C5N",
+    "El Destape"
+   ]
+  },
+  {
+   "tema": "motosierra",
+   "canales": 2,
+   "x": 1.9,
+   "quienes": [
+    "C5N",
+    "El Destape"
+   ]
+  },
+  {
+   "tema": "ruckauf",
+   "canales": 2,
+   "x": 1.7,
+   "quienes": [
+    "Carajo",
+    "La Derecha Diario TV"
+   ]
+  },
+  {
+   "tema": "israel",
+   "canales": 2,
+   "x": 1.6,
+   "quienes": [
+    "Carajo",
+    "La Derecha Diario TV"
+   ]
+  },
+  {
+   "tema": "cambia",
+   "canales": 2,
+   "x": 1.4,
+   "quienes": [
+    "Carajo",
     "La Derecha Diario TV"
    ]
   }
  ],
  "titulos": {
-  "n": 73,
+  "n": 82,
   "rasgos": [
    {
-    "rasgo": "nombra a un periodista o figura de medios",
-    "efecto": 4.02,
-    "con": 8,
-    "sin": 65
+    "rasgo": "título corto (45 letras o menos)",
+    "efecto": 0.34,
+    "con": 12,
+    "sin": 70
    },
    {
     "rasgo": "nombra a Milei",
-    "efecto": 3.23,
-    "con": 13,
-    "sin": 60
+    "efecto": 2.11,
+    "con": 16,
+    "sin": 66
    },
    {
-    "rasgo": "título corto (45 letras o menos)",
-    "efecto": 0.46,
-    "con": 11,
+    "rasgo": "emoji o 🚨",
+    "efecto": 0.56,
+    "con": 20,
     "sin": 62
    },
    {
     "rasgo": "casi todo en MAYÚSCULAS",
-    "efecto": 1.59,
-    "con": 41,
-    "sin": 32
-   },
-   {
-    "rasgo": "cita textual entre comillas",
-    "efecto": 1.43,
-    "con": 17,
-    "sin": 56
+    "efecto": 1.24,
+    "con": 35,
+    "sin": 47
    }
   ]
  },
  "analisis": {
   "temas_que_funcionan": [
    {
-    "tema": "El clima y las apariciones públicas accidentadas de Milei (como la lluvia en el acto)",
-    "bando": "ambos",
-    "por_que": "Genera altísima visualización y memes tanto en canales afines (que reportan la agresión o el hecho) como opositores (que se burlan de la situación)."
+    "tema": "Presión impositiva local vs. ajuste nacional (tasas municipales e Ingresos Brutos)",
+    "bando": "afines",
+    "por_que": "En Neura generó un debate récord (x_debate 15.6) interpelando a gobernadores e intendentes que no bajan gastos mientras las PyMEs sufren."
    },
    {
-    "tema": "Cierres de locales y caída del consumo (crisis económica real)",
+    "tema": "Soberanía, conflicto por Malvinas y activos internacionales",
+    "bando": "ambos",
+    "por_que": "La discusión en La Derecha Diario sobre represalias británicas y recursos logró altísima polémica (1.009 polemica), activando tanto el nacionalismo como chicanas opositoras sobre el oro del BCRA."
+   },
+   {
+    "tema": "La calle partida: visitas de Milei en el conurbano y la costa",
+    "bando": "ambos",
+    "por_que": "Tanto C5N como LN+ rinden con la polarización pura: cruces entre el apoyo militante y los insultos u hostilidad en la vía pública."
+   },
+   {
+    "tema": "Nostalgia pop de los 90 y cultura televisiva",
     "bando": "opositores",
-    "por_que": "Los informes sobre comercios que cierran en Mar del Plata o la situación social concentran picos altos de comentarios y debate por la dureza de la realidad."
-   },
-   {
-    "tema": "Cierres de año, balances y despedidas de canales de streaming (Carajo, Gelatina)",
-    "bando": "ambos",
-    "por_que": "Los especiales de fin de año y cierres de temporada tienen un alto engagement de comunidad, mostrando fidelidad de los seguidores."
+    "por_que": "Gelatina explota números masivos (más de 10x de su promedio) entrevistando a figuras como Suar o debatiendo el humor noventero de Tinelli."
    }
   ],
   "ganchos_que_funcionan": [
-   "Usar mayúsculas y emojis de alerta (🚨, 🔴) en incidentes o situaciones bochornosas bajo la lluvia",
-   "Títulos directos con frases textuales impactantes entre comillas (\"En julio se complicó\", \"Javier Milei = hambre\")",
-   "Dinámicas de fin de año, balances y cierres de ciclos políticos o de streaming"
+   "Planteo de asimetría o injusticia directa: 'trabajar más para ganar menos' o 'achicar gastos mientras la política no achica'.",
+   "Alerta de conflicto geopolítico o amenaza externa inminente: 'Inglaterra alista represalias / embargos'.",
+   "Ridiculización o contraste visual fuerte de figuras públicas bajo el mal clima ('empapado', comparaciones caricaturescas).",
+   "Chocantes declaraciones callejeras en primera persona capturadas al paso en vivo."
   ],
   "indignacion": [
    {
-    "tema": "La crisis económica y los cierres de negocios",
+    "tema": "Soberanía, Malvinas y reservas de oro",
     "nivel": 9,
     "quien_se_enoja": "opositores",
-    "que_los_enoja": "La pérdida de fuentes de trabajo, la falta de ventas y lo que consideran negacionismo de la situación actual.",
+    "que_los_enoja": "Sienten que el gobierno cede soberanía y usan el envío del oro del BCRA a Londres como chicana de debilidad estratégica.",
     "palabras_del_publico": [
-     "Ahora cierro el local porque no hay ventas",
-     "Patético vivir hoy en Argentina",
-     "No hay consumo en ningún rubro"
+     "las 1000 barras de oro",
+     "dejaron al zorro cuidar el gallinero",
+     "vendepatria",
+     "jugando con fuego"
     ]
    },
    {
-    "tema": "Agresiones y escraches políticos",
+    "tema": "Tasas municipales e impuestos provinciales que asfixian al comerciante",
     "nivel": 8,
     "quien_se_enoja": "afines",
-    "que_los_enoja": "Los ataques y la violencia física o verbal contra el Presidente y los actos de La Libertad Avanza.",
+    "que_los_enoja": "Que intendentes y gobernadores aumenten tasas o Ingresos Brutos mientras el sector privado baja persianas.",
     "palabras_del_publico": [
-     "Una mujer agredió a Javier Milei",
-     "Fuerzas del cielo"
+     "los mismos runflas de siempre",
+     "se rascan a dos manos",
+     "bajaron varias persianas",
+     "la sociedad fue muy pasiva"
+    ]
+   },
+   {
+    "tema": "Visitas oficiales y clima de protesta callejera",
+    "nivel": 8,
+    "quien_se_enoja": "opositores",
+    "que_los_enoja": "La presencia de funcionarios en centros urbanos mientras denuncian caída en jubilaciones y empleo.",
+    "palabras_del_publico": [
+     "cosecha lo que sembró",
+     "eran cuatro gatos",
+     "hambreador",
+     "aprendan a votar"
     ]
    }
   ],
   "como_usarlo": [
-   "Hacer foco en la contradicción entre los discursos oficiales de mejora y los testimonios reales de comerciantes que cierran por la caída de ventas.",
-   "Utilizar el humor gráfico y los apodos o referencias virales (como el meme del pingüino bajo la lluvia) sin caer en insultos personales directos.",
-   "Rescatar los debates sobre la economía cotidiana que surgen en los comentarios de los videos con mayor índice de polémica.",
-   "Aprovechar la alta interacción en los cierres de año de los streams para proponer un balance político picante pero basado en hechos.",
-   "Monitorear los cruces entre dirigentes opositores y oficialistas que generan picos de comentarios por vista (x_debate alto)."
+   "Hacer humor comparando el esfuerzo de un comerciante de barrio con las tasas insólitas que inventan intendentes o la suba de IIBB en PBA (basado en datos duros de ordenanzas fiscales).",
+   "Chicanear la contradicción opositora sobre Malvinas mostrando cómo multinacionales prefieren Vaca Muerta por sobre las islas gracias a las advertencias de sanciones.",
+   "Parodiar el montaje de los móviles televisivos que buscan放大 'escraches' mostrando el contraste con la gente común que pide una selfie o apoya el orden económico.",
+   "Aprovechar la ola de nostalgia de los 90 para hacer sketches cruzando figuras televisivas de esa época con la dirigencia política actual."
   ],
   "evitar": [
-   "Inventar datos sobre cierres de comercios o situaciones climáticas que no figuren en los registros de los medios.",
-   "Usar insultos agraviantes o descalificaciones personales a figuras públicas que puedan voltear la cuenta o generar rechazo masivo.",
-   "Tocar temas internacionales ajenos a la agenda argentina (como el conflicto en Haití o Paraguay) que no mueven la aguja del público local."
+   "Hacer humor o minimizar temas hiper sensibles como discapacidad, pacientes oncológicos o bullying, que concentran dolor genuino y generan repudio unánime.",
+   "Negar la caída de ventas en comercios minoristas; la propia audiencia afín en Neura admite que 'bajaron persianas' y exige soluciones, no relato ciego.",
+   "Ataques basados únicamente en el aspecto físico o burlas superficiales sobre la lluvia, que quedan infantiles frente al debate de gestión."
   ]
  },
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.7-flash"
 }
