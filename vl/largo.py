@@ -276,6 +276,15 @@ def _json(txt):
         return json.loads(t)
 
 
+def _mini(ep):
+    """La miniatura siempre como diccionario (si la IA la manda como texto suelto, es el texto grande)."""
+    m = ep.get("miniatura") or {}
+    if not isinstance(m, dict):
+        m = {"texto": str(m)}
+    ep["miniatura"] = m
+    return m
+
+
 def _aplanar(ep):
     beats, marcas = [], []
     for k, ch in enumerate(ep.get("capitulos") or []):
@@ -372,7 +381,7 @@ def reparar(ep, problemas):
     ep["capitulos"] = [ch for ch in caps if ch.get("beats")]
     # el texto de la miniatura también se verifica: si el número rechazado está ahí, se saca esa palabra
     # (el 08/12 Liberty perdió el episodio 4 veces por un "100" que estaba en la miniatura, no en el guion)
-    m = ep.get("miniatura") or {}
+    m = _mini(ep)
     for k2 in ("texto", "dato"):
         if m.get(k2) and any(k and re.search(r"(?<![\d.,])" + re.escape(k) + r"(?!\d)", norm(str(m[k2]))) for k in claves):
             quedan = [w for w in str(m[k2]).split() if not re.search(r"\d", w)]
@@ -425,13 +434,13 @@ def escribir(c, est, items, dichos, L, idi):
         ep, modelo = _ia(prompt, sistema, c)
         ep = _citas_textuales(ep, pseudo["resumen"] + " " + pseudo["titulo"])
         beats, marcas = _aplanar(ep)
-        g = {"beats": beats, "gancho_pantalla": (ep.get("miniatura") or {}).get("texto", "")}
+        g = {"beats": beats, "gancho_pantalla": _mini(ep).get("texto", "")}
         problemas = [p for p in guion.verificar(g, pseudo, "largo", c) if not re.search(r"words and a|palabras y un|para un reel|Clip ", p)]
         if problemas:   # un episodio largo no se tira entero por 2 o 3 frases: se sacan los bloques con datos que no están en la fuente
             ep2 = reparar(ep, problemas)
             if ep2:
                 b2, m2 = _aplanar(ep2)
-                g2 = {"beats": b2, "gancho_pantalla": (ep2.get("miniatura") or {}).get("texto", "")}
+                g2 = {"beats": b2, "gancho_pantalla": _mini(ep2).get("texto", "")}
                 p2 = [p for p in guion.verificar(g2, pseudo, "largo", c) if not re.search(r"words and a|palabras y un|para un reel|Clip ", p)]
                 if not p2:
                     log("Episodio reparado: saqué %d bloques con datos que no estaban en la fuente" % (len(beats) - len(b2)))
@@ -697,6 +706,8 @@ def miniatura(rid, ep, cat, tema, c, destino):
     from . import imagenes, portadas
     b = portadas.leer(c)
     m = ep.get("miniatura") or {}
+    if not isinstance(m, dict):      # si la IA la manda como texto suelto, se usa como el texto grande
+        m = ep["miniatura"] = {"texto": str(m)}
     im = m.get("imagen") if m.get("imagen") in cat else None
     im = im or _foto_mini(m.get("quien"), cat)
     _conf = lambda x: bool(x) and (bool(os.environ.get("VL_PRUEBA")) or
@@ -955,6 +966,10 @@ def producir(prueba=False):
             for k in ("titulo", "descripcion", "miniatura", "titulo_miniatura"):
                 if isinstance(ep.get(k), str):
                     ep[k] = insultos.tachar(ep[k], c)
+            if isinstance(ep.get("miniatura"), dict):   # el texto ENORME de la miniatura también se tacha
+                for k in ("texto", "subtexto"):
+                    if isinstance(ep["miniatura"].get(k), str):
+                        ep["miniatura"][k] = insultos.tachar(ep["miniatura"][k], c)
         except Exception as e:
             log("No pude preparar el pip:", str(e)[:120])
     # imágenes de apoyo (mismo circuito que los reels)

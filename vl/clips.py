@@ -527,6 +527,11 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
             vistos = set()
     else:
         vistos = set(est.get("clips_revisados", []))
+    arch_re = (local + ".reintentos") if local else None
+    try:
+        reintentos = json.load(open(arch_re, encoding="utf-8")) if arch_re else dict(est.get("clips_reintentos") or {})
+    except Exception:
+        reintentos = {}
     tope = int(os.environ.get("VL_CLIPS_MAX") or max(maximo, 3))
     ind, nuevos, t0 = catalogo(), 0, time.time()
     fuentes = list(C.get("fuentes", []))
@@ -548,14 +553,14 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
             url = "https://www.youtube.com/watch?v=" + vid
             try:
                 meta = json.loads(_ytdlp(["-J", "--skip-download", url], 90))
+                if meta.get("live_status") in ("is_live", "is_upcoming", "post_live"):
+                    continue      # 12/12: al aire o procesándose: NO se da por visto, se revisa cuando el programa está completo
                 vistos.add(vid)
                 if f.get("solo_canales") and meta.get("channel_id") not in f["solo_canales"]:
                     continue      # fuente por búsqueda (un programa): solo el canal oficial, nunca resubidas de terceros
                 fecha = meta.get("timestamp") or 0
                 if fecha and (time.time() - fecha) > C.get("horas", 48) * 3600:
                     continue
-                if meta.get("live_status") in ("is_live", "is_upcoming", "post_live"):
-                    continue      # todavía al aire o procesándose: se revisa cuando el programa ya está completo
                 if es_tv(f) and not en_horario_tv(meta):
                     continue      # de la TV solo los programas políticos de 19 a 23
                 if (meta.get("duration") or 0) > 7 * 3600:
@@ -619,12 +624,28 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 guardar_estado(est)
                 return nuevos
             except Exception as ex:
+                if re.search(r"live event will begin|Premieres in|is not available yet|will begin in", str(ex), re.I):
+                    # 12/12: un vivo o un estreno que todavía no empezó NO se da por visto (antes se perdía el programa entero)
+                    log("Clips: %s todavía no empezó: se reintenta en la próxima pasada" % vid)
+                    continue
+                if isinstance(ex, ValueError) and "Expecting value" in str(ex):
+                    # YouTube respondió vacío (corte momentáneo): se reintenta hasta 3 pasadas antes de darlo por perdido
+                    reintentos[vid] = reintentos.get(vid, 0) + 1
+                    if reintentos[vid] < 3:
+                        log("Clips: %s respondió vacío (intento %d de 3): se reintenta" % (vid, reintentos[vid]))
+                        continue
                 vistos.add(vid)
                 log("Clips: %s falló (%s)" % (vid, str(ex)[:150]))
+    reintentos = {k: n for k, n in list(reintentos.items())[-300:] if k not in vistos}
     if local:
         json.dump(sorted(vistos)[-2000:], open(local, "w", encoding="utf-8"))
+        try:
+            json.dump(reintentos, open(arch_re, "w", encoding="utf-8"))
+        except Exception:
+            pass
         return nuevos
     est["clips_revisados"] = list(vistos)[-500:]
+    est["clips_reintentos"] = reintentos
     guardar_estado(est)
     return nuevos
 

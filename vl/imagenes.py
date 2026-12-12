@@ -118,6 +118,7 @@ def catalogo():
     try:
         from . import bancos
         auto = bancos.catalogo()
+        auto = {k: v for k, v in auto.items() if not bancos.es_web_de_cosa(k, v, auto)}   # cosas y lugares: solo IA
     except Exception:
         auto = {}
     cat = dict(auto, **propio)
@@ -143,6 +144,7 @@ def catalogo():
         if v.get("credito"):
             c2 = re.sub(r"^Photo:", "Foto:", v["credito"])
             c2 = re.sub(r"\bRevised by Reworked\b", "editada", c2)
+            c2 = re.sub(r"(?i)(?:unknown(?: author)?\s*)+(?=·|$)", "autor desconocido ", c2)   # "Unknown authorUnknown author"
             v["credito"] = re.sub(r"\bfrom\b", "de", re.sub(r"\bby\b", "por", c2))
     try:   # fotos que la auditoría (vl/auditar.py) marcó como de otra persona o inapropiadas: nunca se usan
         with open(os.path.join(RAIZ, "datos", "fotos_bloqueadas.json"), encoding="utf-8") as f:

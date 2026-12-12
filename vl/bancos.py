@@ -67,9 +67,53 @@ def catalogo():
         return {}
 
 
+_CARGO = re.compile(r"^(?:presidente|presidenta|dirigente|empresario|empresaria|conductor|conductora|ministro|ministra|"
+                    r"diputado|diputada|senador|senadora|gobernador|gobernadora|intendente|periodista|economista|"
+                    r"juez|jueza|fiscal|rector|sindicalista)\s+", re.I)
+_NO_NOMBRE = {"banco", "sede", "hotel", "hosteria", "hostería", "universidad", "comodoro", "tribunales", "puerto", "planta",
+              "barco", "bolsa", "cancilleria", "cancillería", "carta", "cosecha", "documento", "edificio", "fachada", "hall",
+              "linea", "línea", "oro", "propiedades", "recinto", "banderas", "malvinas", "provincial", "diario", "casa",
+              "plaza", "congreso", "senado", "camara", "cámara", "palacio", "quinta", "ministerio", "estadio", "calle"}
+
+
+def parece_persona(q):
+    """¿La búsqueda es el nombre de una persona? ('Agustín Salvia', 'Dirigente Daniel Yofra entrevista' → sí;
+    'Sede Banco Central', 'confused politician' → no)."""
+    q = _CARGO.sub("", (q or "").strip())
+    t = [w for w in q.split() if w.lower() not in ("de", "del", "da", "la")]
+    if len(t) < 2 or norm(t[0]) in {norm(x) for x in _NO_NOMBRE}:
+        return False
+    return all(w[:1].isupper() and w[1:].replace("-", "").isalpha() for w in t[:2])
+
+
+def es_web_de_cosa(k, v, ind=None):
+    """11/12 (dueño: "todo debe tener coherencia"): foto bajada de la web ANTES de la regla que no es de una persona real
+    (billetes, maletines, fachadas, 'confused politician' de stock). Ya no se ofrece: las cosas y lugares los hace la IA."""
+    if v.get("dibujo"):
+        return False
+    try:
+        from .imagenes import persona_de
+        if persona_de(k, ind or {k: v}):
+            return False
+    except Exception:
+        pass
+    if "pexels" in str(v.get("credito", "")).lower():
+        return True     # de stock: aunque sea una cara, no es la de nadie con nombre
+    return not parece_persona(v.get("busqueda", ""))
+
+
 def _guardar(ind):
     os.makedirs(AUTO, exist_ok=True)
     json.dump(ind, open(INDICE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def _autor(meta):
+    """Autor de Commons sin repeticiones ("Unknown authorUnknown author" viene del HTML) y en castellano si es desconocido."""
+    a = _limpiar((meta.get("Artist") or {}).get("value", ""), 80)
+    a = re.sub(r"^(.{4,}?)\s*\1$", r"\1", a)
+    if not a or re.fullmatch(r"(?i)(unknown( author)?|anonymous|desconocido|author unknown)", a):
+        return "autor desconocido"
+    return a[:40]
 
 
 def _limpiar(t, n=48):
@@ -149,7 +193,7 @@ def _wikipedia(q):
     lic = _limpiar((meta.get("LicenseShortName") or {}).get("value", ""), 40)
     if not ii.get("url") or not LICENCIAS_OK.match(lic):
         return None
-    autor = _limpiar((meta.get("Artist") or {}).get("value", ""), 40) or "autor desconocido"
+    autor = _autor(meta)
     return [{"url": ii.get("thumburl") or ii.get("url"), "pagina": ii.get("descriptionurl"),
              "credito": "%s %s · Wikimedia Commons (%s)" % ("Photo:" if lang == "en" else "Foto:", autor, lic)}]
 
@@ -178,7 +222,7 @@ def _commons(q):
             continue
         if (_es_persona(q) or getattr(_commons, "estricto", False)) and norm(q).split()[-1] not in norm(titulo):   # una persona: el apellido tiene que estar en la foto
             continue
-        autor = _limpiar((meta.get("Artist") or {}).get("value", ""), 40) or "autor desconocido"
+        autor = _autor(meta)
         out.append({"url": ii.get("thumburl") or ii.get("url"), "pagina": ii.get("descriptionurl"),
                     "credito": "Foto: %s · Wikimedia Commons (%s)" % (autor, lic)})
         if len(out) >= 4:
