@@ -101,7 +101,7 @@ def _cuerpo(r, url_video):
             dt.strftime("%d/%m"), dt.strftime("%H:%M"), r["duracion"], r.get("motor_guion"), (r.get("estilo") or {}).get("tono") or (r.get("estilo") or {}).get("formato") or "-",
             (r["voz"].split(":", 1)[1] + " (Google)") if r["voz"].startswith("gemini:") else r["voz"].split("-")[-1].replace("Neural", ""), " · **Trial reel**" if r.get("trial") else ""),
         "", "**📰 Noticia:** [%s](%s) — %s (%d diarios)" % (n["titulo"], n.get("link") or "#", n["fuente"], len(n.get("fuentes") or [1])),
-        ] + _por_que_fragmento(r) + _linea_guionista(r) + [
+        ] + _por_que_fragmento(r) + _linea_guionista(r) + _seccion_respuestas(r) + [
         "", "**Guion:**", "```", guion, "```",
         "**Texto de la publicación:**", "```", r["caption"], "```",
         ] + _seccion_portada(r) + ["---",
@@ -133,6 +133,23 @@ def _linea_guionista(r):
                     "lecciones, ni la regla de canal partidario. **No sale solo:** si igual te sirve, respondé `publicar`."]
     return ["", "✍️ **Guionista nuevo** · formato: %s · usa la biblioteca de chicanas (las de nuestro lado como modelo de tono) "
                 "y tus %d lecciones" % ((r.get("estilo") or {}).get("formato") or "-", n_lec)]
+
+
+def _seccion_respuestas(r):
+    """12/12 (dueño): si el reel contesta al rival con una respuesta verificada (fx/rebatir.py), el aviso muestra de dónde
+    sale cada dato (medio, titular y enlace) para revisarlo en 5 segundos antes de que salga."""
+    try:
+        from fx import rebatir
+        fs = rebatir.fuentes_de(r.get("guion") or {})
+    except Exception:
+        return []
+    if not fs:
+        return []
+    out = ["", "🛡️ **Respuesta al rival: de dónde sale cada dato** (revisalo; es lo que te cubre ante una denuncia):"]
+    for f in fs[:5]:
+        fuente = ("[%s](%s)" % (f.get("fuente") or "fuente", f["url"])) if f.get("url") else (f.get("fuente") or "")
+        out.append("- %s — %s%s" % (f.get("hecho", ""), fuente, (" · _%s_" % f["titular"][:90]) if f.get("titular") else ""))
+    return out
 
 
 def _seccion_portada(r):
