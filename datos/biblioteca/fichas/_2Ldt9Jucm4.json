@@ -1,0 +1,115 @@
+{
+ "tema": "Un joven haciendo willy en moto frente a la cámara de TN y la reacción del equipo periodístico",
+ "es_politico": false,
+ "gancho": {
+  "texto": "En pleno móvil, un joven hizo \"willy\" delante de la cámara y sorprendió al equipo periodístico",
+  "visual": "Un joven en moto circulando en una sola rueda por la calle en medio de un móvil periodístico.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera sorpresa inmediata al ver una maniobra imprudente en plena transmisión en vivo frente a las cámaras."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se ve al motociclista haciendo willy frente al móvil de TN en la calle."
+  },
+  {
+   "seg": 3,
+   "funcion": "prueba",
+   "que_pasa": "El equipo periodístico reacciona y discute sobre la imprudencia y la ley de destrucción de motos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 19,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Informal, sorprendida y polémica por parte de los conductores."
+ },
+ "recursos": [
+  "cámara en movimiento",
+  "zócalo explicativo",
+  "logo del medio"
+ ],
+ "tono": "Sorprendido e indignado",
+ "remate": "No porque debería salir el escape... bueno porque tendrías el escape no sé adelantándose a la cámara",
+ "que_comentan": "Los usuarios debaten sobre la falta de normas, la ausencia de casco, patente y seguridad del motociclista, además de cruces sobre leyes de tránsito y delincuencia.",
+ "formula": "imprudencia en vivo + reacción sorprendida del periodista + debate sobre seguridad vial",
+ "por_que_funciono": [
+  "Muestra una infracción insólita y peligrosa en vivo durante un móvil.",
+  "La reacción de los periodistas genera debate inmediato en la audiencia.",
+  "Toca un tema sensible como la inseguridad vial y el cumplimiento de las normas."
+ ],
+ "chicanas": [
+  {
+   "texto": "favor la ley de destrucción de motos ya",
+   "autor": "Periodista / Conductor",
+   "blanco": "Infracciones de tránsito",
+   "minuto": "0:09",
+   "contexto": "Ante el peligro de la maniobra en moto",
+   "tipo": "exageracion",
+   "por_que_funciona": "Plantea una medida extrema ante una conducta irresponsable en la vía pública."
+  },
+  {
+   "texto": "¿Por qué te van a destruir una moto si tenés un loco que pasa así cruzando hacia delante de la cámara?",
+   "autor": "Conductor",
+   "blanco": "La normativa vigente",
+   "minuto": "0:14",
+   "contexto": "Discusión sobre las sanciones a las motos",
+   "tipo": "ironia",
+   "por_que_funciona": "Cuestiona la efectividad y lógica de las leyes actuales frente a infractores seriales."
+  }
+ ],
+ "transcripcion": "[0:00] final en la imagen... [0:03] se ve llegar una camioneta, bueno... [0:06] escúchame, cualquiera hace cualquier cosa, ¿no? [0:08] A favor la ley de destrucción de motos ya. [0:12] Pero Ale, pero acá, pero ¿por qué te van a destruir una moto si tenés un loco que pasa así, cruzando así, adelantándose a la cámara?",
+ "publico": {
+  "que_dispara": "La imprudencia del motociclista sin casco ni patente haciendo willy frente a la cámara de TN.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "La total falta de normas, ausencia de casco, patente y el peligro constante en la calle.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten sobre si las leyes de destrucción de motos sirven o si solo afectan a los trabajadores, además de cruces políticos.",
+  "pelea": "Entre quienes piden mano dura y destrucción de vehículos y quienes lo ven como parte de la marginalidad o falta de control urbano.",
+  "palabras_del_publico": [
+   "Haciendo Willy, sin patente, sin casco",
+   "Ley de destrucción de motos ya",
+   "Tierra de nadie",
+   "Tremendo kabeza",
+   "Sin patente sin luces sin casco"
+  ],
+  "que_se_compartte": "La insólita maniobra en pleno móvil periodístico.",
+  "humor": "Ironías sobre el estado de la moto y comentarios despectivos hacia el infractor."
+ },
+ "miniatura": {
+  "texto": "LA MANIOBRA QUE ASUSTÓ A TODOS",
+  "palabras": 6,
+  "cara": "ninguna",
+  "encuadre": "primer plano de la moto",
+  "colores": "rojo, blanco, negro",
+  "recursos": [
+   "logo del medio",
+   "recuadro rojo"
+  ],
+  "por_que_hace_tocar": "Genera intriga y alerta sobre un peligro inminente o situación descontrolada en la calle."
+ },
+ "id": "_2Ldt9Jucm4",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "En pleno móvil, un joven hizo \"willy\" delante de la cámara y sorprendió al equipo periodístico",
+ "fecha": "2026-12-01T17:56:11Z",
+ "vistas": 149888,
+ "likes": 2345,
+ "comentarios": 276,
+ "dur": 20,
+ "formato": "corto",
+ "x": 33.16,
+ "x_debate": 1.09,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=_2Ldt9Jucm4",
+ "analizado": "2026-12-12T03:07:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

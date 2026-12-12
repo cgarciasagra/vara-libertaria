@@ -1,0 +1,87 @@
+{
+ "tema": "Gol y victoria de River Plate en semifinal del torneo",
+ "es_politico": false,
+ "gancho": {
+  "texto": "RIVER LE GANÓ A INSTITUTO Y SE METIÓ EN LA SEMIFINAL DEL CLAUSURA 2026",
+  "visual": "Jugadores de River celebrando en la miniatura del video",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera impacto inmediato al mostrar el resultado y la clasificación de un equipo grande."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Título de la victoria de River y jugada rápida en el campo de juego."
+  },
+  {
+   "seg": 2,
+   "funcion": "prueba",
+   "que_pasa": "Narración del gol, rebote y festejo de la hinchada."
+  },
+  {
+   "seg": 7,
+   "funcion": "remate",
+   "que_pasa": "Repetición del gol con marcador Instituto 0 - River Plate 1 y cierre con logo institucional."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 14,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Narrador deportivo de radio con tono eufórico y acelerado en el gol"
+ },
+ "recursos": [
+  "marcador en pantalla",
+  "rebelado gráfico de ubicación",
+  "repetición de jugada"
+ ],
+ "tono": "Deportivo, eufórico y periodístico",
+ "remate": "Instituto: 0 River Plate: 1",
+ "que_comentan": "Los hinchas expresan su apoyo incondicional al equipo y hacen bromas tácticas sobre jugadores.",
+ "formula": "gancho con resultado clave + narración vibrante del gol + marcador final",
+ "por_que_funciono": "Combina la pasión del fútbol argentino, una narración radial muy enérgica y la inmediatez de un gol definitorio.",
+ "chicanas": [],
+ "transcripcion": "[0:01] larga largo la pelota del área atención remate largo que viene le pega al rebote y está gol de River [0:06] gol [0:07] [música]",
+ "publico": {
+  "que_dispara": "El gol y el triunfo que aseguran el pase a semifinales.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay comentarios de rivales visibles.",
+  "pelea": "No hay pelea significativa.",
+  "palabras_del_publico": [
+   "Vamos RIVER",
+   "falta menos"
+  ],
+  "que_se_compartte": "La jugada del gol y el resultado final.",
+  "humor": "Comentarios irónicos sobre las posiciones de los jugadores."
+ },
+ "miniatura": {
+  "texto": "Instituto: 0 River Plate: 1",
+  "palabras": 4,
+  "cara": "Ninguna cara destacada",
+  "encuadre": "Plano general de la jugada en el campo",
+  "colores": "Verde césped, blanco y negro, letras blancas",
+  "recursos": [
+   "marcador superpuesto"
+  ],
+  "por_que_hace_tocar": "Muestra el momento exacto del partido con el marcador en juego, generando intriga por la jugada."
+ },
+ "id": "b-qhPmQgaCc",
+ "canal": "Radio Nacional",
+ "canal_id": "UCgcUYL6ODQniPuwD4N-Tlvg",
+ "bando": "",
+ "titulo": "⚽ River le ganó 1 a 0 a Instituto y se metió en la semifinal del Clausura.",
+ "fecha": "2026-11-29T16:41:39Z",
+ "vistas": 11431,
+ "likes": 144,
+ "comentarios": 3,
+ "dur": 15,
+ "formato": "corto",
+ "x": 2.42,
+ "x_debate": 1.62,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 3,
+ "url": "https://www.youtube.com/watch?v=b-qhPmQgaCc",
+ "analizado": "2026-12-12T03:06:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

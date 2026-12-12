@@ -1,0 +1,112 @@
+{
+ "tema": "Exhibición de cuerpos humanos plastinados y su procedencia dudosa",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Son cuerpos humanos reales y millones de personas pagan una entrada para verlos",
+  "visual": "Un cadáver plastinado con forma de persona tocando un saxofón, con texto en pantalla.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera impacto inmediato al revelar que las esculturas anatómicas son personas de verdad, despertando morbo y curiosidad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el tema con la revelación de que son cuerpos humanos reales."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica la técnica de la plastinación y quién la inventó."
+  },
+  {
+   "seg": 25,
+   "funcion": "giro",
+   "que_pasa": "Plantea la gran duda: ¿De dónde vienen los cuerpos?"
+  },
+  {
+   "seg": 32,
+   "funcion": "prueba",
+   "que_pasa": "Contrasta la versión oficial de donantes voluntarios con las denuncias de cuerpos no reclamados de China y presos ejecutados."
+  },
+  {
+   "seg": 54,
+   "funcion": "remate",
+   "que_pasa": "Cierra con una reflexión ambigua sobre si es ciencia o cuerpos sin permiso."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 58,
+  "cortes_por_10s": 6,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Narrador con tono serio, intrigante y pausado, acentuando el misterio."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto dinámico palabra por palabra",
+  "fotografías de archivo",
+  "imágenes de exposiciones"
+ ],
+ "tono": "Investigativo, perturbador y revelador",
+ "remate": "Para otros, cuerpos sin nombre y sin permiso.",
+ "que_comentan": "Debate ético y moral sobre la dignidad de los muertos, comparación con momias modernas, sospechas sobre presos chinos y la sorpresa de algunos que lo vieron en persona.",
+ "formula": "gancho de impacto + explicación técnica + revelación de conflicto ético + cierre reflexivo",
+ "por_que_funciono": [
+  "Toca un tema tabú y morboso que genera fascinación y rechazo a partes iguales.",
+  "Plantea un misterio legal/ético sobre el origen de los cuerpos que engancha hasta el final.",
+  "Uso de ritmo dinámico con cortes frecuentes y texto resaltado para retener la atención."
+ ],
+ "chicanas": [],
+ "transcripcion": "Son cuerpos humanos reales [0:00] y millones de personas pagan una entrada para verlos [0:02]. La técnica se llama plastinación [0:06]. El agua y la grasa del cuerpo se reemplazan por silicona [0:08], que se endurece y lo conserva para siempre [0:12]. La inventó el anatomista alemán Gunther von Hagens [0:15], creador de Body Worlds [0:19], que murió en julio de este año [0:20]. Su propio cuerpo también será plastinado [0:23]. Pero hay una pregunta que persigue a estas muestras desde hace veinte años [0:26]: ¿De dónde vienen los cuerpos [0:30]? Body Worlds asegura que son donantes que firmaron en vida [0:33], más de veintiún mil personas se anotaron [0:37]. Otras exhibiciones usaron cuerpos llegados de China no reclamados [0:41], entregados por la policía [0:44]. En 2008, Nueva York obligó a una de ellas a advertir que no podía probar que no fueran presos ejecutados [0:50]. Ciencia para algunos [0:54], para otros, cuerpos sin nombre y sin permiso [0:56].",
+ "publico": {
+  "que_dispara": "La duda sobre la procedencia de los cuerpos y el debate ético de exponer cadáveres.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Público general",
+    "que_los_enoja": "La falta de respeto a la dignidad humana, la morbosidad y la posibilidad de que sean personas no reclamadas o presos.",
+    "nivel": 8
+   }
+  ],
+  "que_contestas_los_rivales": "Se debate entre los que lo ven como algo educativo e interesante y los que lo consideran una falta de respeto total.",
+  "pelea": "Si es una muestra educativa útil para la medicina o un negocio morboso con cuerpos sin consentimiento.",
+  "palabras_del_publico": [
+   "indigno",
+   "momias modernas",
+   "morbosidad",
+   "presos políticos",
+   "negocio"
+  ],
+  "que_se_comparte": "La reflexión sobre el origen de los cuerpos y la sorpresa de la técnica.",
+  "humor": "Alguien los encontró en un volquete y se mandó un negocio"
+ },
+ "miniatura": {
+  "texto": "TAMBIÉN SERÁ PLASTINADO",
+  "palabras": 3,
+  "cara": "Gunther von Hagens con sombrero y expresión seria",
+  "encuadre": "Primer plano",
+  "colores": "Fondo oscuro con letras blancas y rojas",
+  "recursos": [
+   "logo del medio",
+   "texto central destacado"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad mórbida al mostrar al creador de la exposición y sugerir que su propio cadáver terminó plastinado."
+ },
+ "id": "_yaTgUk826M",
+ "canal": "Canal 26",
+ "canal_id": "UCrpMfcQNog595v5gAS-oUsQ",
+ "bando": "",
+ "titulo": "🧬CUERPOS HUMANOS EN EXHIBICIÓN: DE DÓNDE PROVIENEN, CÓMO SE CONSERVAN Y POR QUÉ GENERAN CONTROVERSIA",
+ "fecha": "2026-12-07T16:26:49Z",
+ "vistas": 15037,
+ "likes": 322,
+ "comentarios": 20,
+ "dur": 60,
+ "formato": "corto",
+ "x": 5.01,
+ "x_debate": 1.11,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 15,
+ "url": "https://www.youtube.com/watch?v=_yaTgUk826M",
+ "analizado": "2026-12-12T03:07:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

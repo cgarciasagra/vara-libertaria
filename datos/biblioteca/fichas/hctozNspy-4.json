@@ -1,0 +1,110 @@
+{
+ "tema": "Crisis migratoria y operativos de deportación policial en Ceuta, España",
+ "es_politico": true,
+ "gancho": {
+  "texto": "CRISIS MIGRATORIA EN ESPAÑA: LA POLICÍA AVANZÓ CON DEPORTACIONES EN CEUTA Y HUBO CORRIDAS",
+  "visual": "Imágenes aéreas nocturnas de operativos policiales con oficiales corriendo y furgones en la calle",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra acción policial directa y enfrentamientos urbanos sobre un tema de alta sensibilidad internacional y debate público."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Texto en placa y vista aérea de policías corriendo de noche."
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "Buses policiales llegando a la zona para los operativos."
+  },
+  {
+   "seg": 13,
+   "funcion": "prueba",
+   "que_pasa": "Migrantes subiendo a los buses custodiados por la policía nacional."
+  },
+  {
+   "seg": 21,
+   "funcion": "escalada",
+   "que_pasa": "Corridas, tensión y operativos en zonas descampadas y pasos fronterizos."
+  },
+  {
+   "seg": 44,
+   "funcion": "cierre",
+   "que_pasa": "Vehículos de transporte partiendo tras los procedimientos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 46,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sin locución en off, solo música de tensión y sonido ambiente"
+ },
+ "recursos": [
+  "tapa de texto con tipografía de noticiero (A24)",
+  "toma aérea de dron",
+  "cámara rápida en momentos de corridas"
+ ],
+ "tono": "Informativo, urgente y tenso",
+ "remate": "La policía concretando las deportaciones y restableciendo el orden en la zona.",
+ "que_comentan": "El público celebra mayoritariamente la acción policial exigiendo orden y fronteras estrictas, criticando al gobierno anterior y comparando la situación con otros países europeos.",
+ "formula": "Titulo impactante sobre crisis migratoria + imágenes de operativos y deportaciones en vivo",
+ "por_que_funciono": [
+  "Aborda un tema polarizante de gran interés en Europa sobre la gestión migratoria.",
+  "Muestra acción visual directa (policías corriendo, detenciones, autobuses) que retiene la atención en formato short."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] [Placa de Zócalo: CRISIS MIGRATORIA EN ESPAÑA: LA POLICÍA AVANZÓ CON DEPORTACIONES EN CEUTA Y HUBO CORRIDAS]",
+ "publico": {
+  "que_dispara": "Las imágenes de la policía interviniendo y sacando a inmigrantes ilegales",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y votantes críticos de la inmigración ilegal",
+    "que_los_enoja": "Que se permita la entrada masiva de personas sin control y que tengan mejores condiciones o ropa nueva mientras los locales trabajan",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Discusión sobre si la gestión anterior permitió una invasión o si las políticas de los partidos (PP y PSOE) fueron ineficaces",
+  "pelea": "Debate entre soberanía nacional, control fronterizo y la definición exacta de si es una crisis migratoria o una invasión",
+  "palabras_del_publico": [
+   "INVASIÓN",
+   "ilegales",
+   "orden",
+   "Tutti a casa",
+   "fronteras",
+   "sentido común"
+  ],
+  "que_se_compartes": "La sensación de que finalmente se está aplicando la ley y poniendo orden",
+  "humor": "Ironías sobre la ayuda social a los inmigrantes frente a los ciudadanos locales"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Ninguna",
+  "encuadre": "Plano general picado en zona montañosa",
+  "colores": "Tonos marrones, tierra, camperas rojas de los migrantes y chaquetas reflectantes de seguridad",
+  "recursos": [
+   "logo del medio (A24)"
+  ],
+  "por_que_hace_tocar": "Muestra una confrontación o tensión en un terreno agreste con fuerzas de seguridad y migrantes reunidos, generando intriga."
+ },
+ "id": "hctozNspy-4",
+ "canal": "A24",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "🚨 CRISIS MIGRATORIA EN ESPAÑA: LA POLICÍA AVANZÓ CON DEPORTACIONES EN CEUTA Y HUBO CORRIDAS",
+ "fecha": "2026-12-03T16:30:49Z",
+ "vistas": 48049,
+ "likes": 1698,
+ "comentarios": 187,
+ "dur": 47,
+ "formato": "corto",
+ "x": 6.9,
+ "x_debate": 2.81,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=hctozNspy-4",
+ "analizado": "2026-12-12T03:07:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

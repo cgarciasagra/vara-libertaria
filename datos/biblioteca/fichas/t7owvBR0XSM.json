@@ -1,0 +1,146 @@
+{
+ "tema": "Mario Pergolini contando su supuesta invención del streaming y negociaciones tecnológicas",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Yo negocio con la radio en ese momento, Rock and Pop, le digo por qué no me ayudan a armar un sistema que la radio pueda ser escuchado a través de estas nuevas líneas que puede llegar a ser Internet?",
+  "visual": "Mario Pergolini hablando enérgicamente con las manos gesticulando en un estudio con fondo de ladrillos oscuros y cortinado azul.",
+  "tipo": "otro",
+  "por_que_engancha": "Introduce directamente una narrativa de pionero tecnológico atribuyéndose una innovación global que genera curiosidad y debate."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Mario Pergolini plantea su charla con Rock and Pop sobre Internet y streaming."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Explica la idea de hacer transmisiones simultáneas con publicidades distintas."
+  },
+  {
+   "seg": 31,
+   "funcion": "prueba",
+   "que_pasa": "Detalla cómo pidió mudar las oficinas del último piso para armar estudio, servidores e infraestructura."
+  },
+  {
+   "seg": 113,
+   "funcion": "escalada",
+   "que_pasa": "Explica el funcionamiento del sistema peer-to-peer y cómo optimizaban las conexiones."
+  },
+  {
+   "seg": 138,
+   "funcion": "giro",
+   "que_pasa": "Cuenta que una empresa estadounidense llamada Auto Shape se contactó con ellos al ver sus nodos auto-comunicados."
+  },
+  {
+   "seg": 154,
+   "funcion": "remate",
+   "que_pasa": "Concluye afirmando que así comenzaron a trabajar en el primer protocolo de streaming a nivel mundial."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 120,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, acelerada, histriónica, con ironías y risas propias."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtítulos dinámicos palabra por palabra",
+  "cortes de plano sutiles",
+  "interacción con otro entrevistador de fondo que se ríe"
+ ],
+ "tono": "Autobombo, anecdótico, vanidoso, irónico",
+ "remate": "Y empezamos a trabajar en el primer protocolo de streaming que va a haber a nivel mundial.",
+ "que_comentan": "Muchos usuarios debaten y dudan de las afirmaciones de Pergolini, tildándolo de mitómano o comparándolo con el inventor de todo, mientras otros reconocen su rol pionero en el mainstream argentino.",
+ "formula": "anécdota de grandeza + tono conversacional relajado + autoproclamación de pionero tecnológico",
+ "por_que_funciono": [
+  "El personaje genera amores y odios muy marcados, lo que dispara comentarios masivos.",
+  "La afirmación de haber creado un protocolo mundial de streaming suena a exageración mítica que el público adora discutir.",
+  "El formato de entrevista descontracturada permite que fluya una historia atractiva aunque sea cuestionable."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo negocio con la radio en ese momento, Rock and Pop, le digo por qué no me ayudan a armar un sistema que la radio pueda ser escuchado a través de estas nuevas líneas que puede llegar a ser Internet? [0:12] Si nosotros podemos hacer dos transmisiones en simultáneas, pero la publicidad de la nueva es distinta a la otra publicidad, tendríamos con un mismo... una enfermedad, no sé si lo que estoy explicando está bien, bueno, era lo que se nos ocurrió. [0:27] Está perfecto acá estamos, claro, claro. [0:32] Y veo que el último piso de donde sigue estando Rock and Pop eran oficinas y le digo por qué no sacan todas las oficinas de ahí y ahí armamos el piso de cuál es? La casita cuál es? [0:44] Quiero un estudio grande, quiero que tenga un estudio de grabación y a su vez tener servidores para poder mantener esta infraestructura. [0:58] Me dicen ok, pero nosotros no nos vamos a encargar de la infraestructura de internet, yo había vendido Cuatro Cabezas hacía poquitito y dije ok, yo me hago cargo de todo eso, pero todo lo que pase por ahí es negocio mío. [1:13] Armamos la casita cuál es? Y mientras estamos en ese proceso de armar el cliente, el peer to peer, que lo que hacía era, vos sos quien está transmitiendo, me conecto yo el 100%, me lo das a mí de la conexión porque soy el único conectado. [1:27] Si se conectaba otro, ya no, me dabas un poco a mí, ya no el 100%, y un poco al otro en proporción, y entre nosotros dos nos dábamos la parte que faltaba de conexión. [1:37] OK. Cuando hacemos eso, nos escriben de Estados Unidos, una empresa que se llama Auto Shape, y nos dicen que estábamos armando nodos que se autocomunicaban entre sí y que no dependía tanto de la fuerza original. [1:48] Decía por qué no trabajan juntos? Y ellos nos muestran que dicen que a lo mejor se puede pasar video por ahí y empezamos a trabajar en el primer protocolo de streaming que va a haber a nivel mundial.",
+ "afirmaciones": [
+  {
+   "texto": "Nosotros armamos nodos que se autocomunicaban entre sí y no dependía tanto de la fuerza original.",
+   "quien": "Mario Pergolini",
+   "minuto": "1:43",
+   "dato": "Creación de nodos P2P para transmisión",
+   "se_puede_contrastar": true,
+   "con_que": "Registros históricos de redes P2P y arquitecturas de streaming de finales de los 90."
+  },
+  {
+   "texto": "Empezamos a trabajar en el primer protocolo de streaming que va a haber a nivel mundial.",
+   "quien": "Mario Pergolini",
+   "minuto": "1:55",
+   "dato": "Primer protocolo de streaming mundial",
+   "se_puede_contrastar": true,
+   "con_que": "Documentación técnica de protocolos de streaming como RTP/RTCP o Shoutcast previos a su proyecto."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Mario Pergolini fue un pionero absoluto en la implementación tecnológica de la radio por internet y el streaming.",
+   "quien": "Mario Pergolini",
+   "datos_citados": [
+    "Negociación con Rock and Pop",
+    "Uso de tecnología peer-to-peer (P2P)",
+    "Contacto con la empresa estadounidense Auto Shape"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "Las declaraciones de Mario Pergolini atribuyéndose hitos tecnológicos globales.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios técnicos y oyentes",
+    "que_los_enoja": "Que se adjudique la invención del streaming o de tecnologías que ya existían antes a nivel mundial (Shoutcast, protocolos RTP, etc.).",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan mencionando que Pergolini inventó el dulce de leche, la imprenta o la brújula.",
+  "pelea": "Discuten si es un verdadero genio innovador y visionario o simplemente un mitómano fabulador.",
+  "palabras_del_publico": [
+   "fantasma",
+   "inventó la pólvora",
+   "visionario",
+   "mitómano",
+   "pionero"
+  ],
+  "que_se_comparte": "Las partes donde relata con absoluta seguridad anécdotas incomprobables sobre tecnología.",
+  "humor": "Ironizar diciendo que Pergolini inventó Tesla, el streaming, el rock y hasta el colectivo."
+ },
+ "miniatura": {
+  "texto": "EL PIER TO PIER",
+  "palabras": 4,
+  "cara": "Mario Pergolini gesticulando con los dedos explicando un concepto",
+  "encuadre": "primer plano vertical",
+  "colores": "Fondo oscuro con cortina azul, letras blancas",
+  "recursos": [
+   "logo de Gelatina arriba a la izquierda",
+   "subtítulos integrados"
+  ],
+  "por_que_hace_tocar": "Muestra a una figura pública conocida gesticulando con intensidad sobre un tema técnico complejo con una frase llamativa en pantalla."
+ },
+ "id": "t7owvBR0XSM",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Llegar antes al futuro.",
+ "fecha": "2026-11-21T00:00:32Z",
+ "vistas": 140365,
+ "likes": 2623,
+ "comentarios": 184,
+ "dur": 121,
+ "formato": "corto",
+ "x": 17.05,
+ "x_debate": 1.17,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=t7owvBR0XSM",
+ "analizado": "2026-12-12T03:08:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

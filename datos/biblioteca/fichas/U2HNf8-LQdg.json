@@ -1,0 +1,111 @@
+{
+ "tema": "Una mujer relata en radio su dura y extrema experiencia con tratamientos de fertilización in vitro en el pasado",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Durante nueve meses me dieron doce inyecciones de hormonas por día",
+  "visual": "Mujer rubia con auriculares hablando apasionadamente frente a un micrófono con un vaso y una botella de agua al lado",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Un volumen tan alto y diario de inyecciones impresiona de inmediato y obliga a escuchar para entender la magnitud del sufrimiento."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Suelta el dato brutal de las doce inyecciones diarias durante nueve meses."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica que cuando tuvo a su hija por fertilización in vitro era un tabú absoluto."
+  },
+  {
+   "seg": 13,
+   "funcion": "escalada",
+   "que_pasa": "Cuenta las restricciones de las prepagas de antes hacia los hijos in vitro."
+  },
+  {
+   "seg": 26,
+   "funcion": "prueba",
+   "que_pasa": "Detalla cómo el cuerpo le reaccionó con callos y moretones por tantas hormonas."
+  },
+  {
+   "seg": 57,
+   "funcion": "cierre",
+   "que_pasa": "Cierre institucional del canal con placa de Yanina en El Observador 107.9"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 63,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Habla rápido, con tono de confesión íntima, indignada y enfática."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtítulos dinámicos palabra por palabra destacados en color",
+  "micrófono de estudio con logo"
+ ],
+ "tono": "Confesional, dramático y exagerado",
+ "remate": "Me quedó durante, ponele, dos años dos moretones en la cola negros",
+ "que_comentan": "Muchos debaten si es para tanto o si es algo común que le pasa a miles de mujeres, generando críticas por dramatizar algo que otros viven igual.",
+ "formula": "dato_shock_de_sufrimiento + contexto_de_epoca + remate_grafico_sobre_el_cuerpo",
+ "por_que_funciono": [
+  "Usa un inicio con un número exagerado y shockeante (12 inyecciones por día).",
+  "El relato físico y visceral (moretones, callos) genera empatía inmediata o rechazo.",
+  "Toca un tema sensible de maternidad y medicina con anécdotas crudas."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Durante nueve meses me dieron doce inyecciones de hormonas por día. Cuando yo tuve a Lola por fertilización in vitro era un tabú. De hecho yo no se lo conté a nadie, yo cuento esto ahora cuando Lola pasó más de los veinte. Es más, era tan tabú si la prepaga sabía que tu hijo era de in vitro, no te lo tomaba porque no se sabía si eran chicos que iban a vivir. El embarazo mío, por ejemplo, de in vitro fue un embarazo de mierda, hoy ya no es así. Durante nueve meses me dieron doce inyecciones de hormonas por día para soportar el embarazo y tuve que hacer reposo casi absoluto. De tantas inyecciones que eran hormonas se me empezó a hacer callos en el cuerpo, por ejemplo, en un momento los glúteos me dejaron de dar inyección, nueve meses todos los días doce inyecciones, venía una señora enfermera contratada que le pagaba una mensualidad y me daba... una carnicería, porque ponías el cuerpo... me quedó durante, ponele, dos años dos moretones en la cola negros.",
+ "publico": {
+  "que_dispara": "El relato crudo y exagerado sobre las inyecciones y el sufrimiento durante el tratamiento in vitro.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores críticos",
+    "que_los_enoja": "Sienten que exagera y se hace la víctima por algo que pasan miles de mujeres.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Comentan contando sus propias experiencias familiares con total naturalidad para contrastar.",
+  "pelea": "Discusión entre quienes la admiran o empatizan y quienes la acusan de ridícula y de romper las bolas con el tema.",
+  "palabras_del_publico": [
+   "Uh como rompe la bolas",
+   "No sos más ridícula",
+   "A quien le ganas contando eso",
+   "Mentira"
+  ],
+  "que_se_comparte": "El fragmento donde detalla la cantidad de inyecciones diarias.",
+  "humor": "Ironías sobre lo baja o insoportable que resulta la queja."
+ },
+ "miniatura": {
+  "texto": "PARA SOPORTAR",
+  "palabras": 2,
+  "cara": "Yanina con expresión seria y gesticulando con la mano",
+  "encuadre": "primer plano",
+  "colores": "Fondo gris/negro, letras blancas",
+  "recursos": [
+   "logo del medio",
+   "micrófono",
+   "botella de agua con etiqueta"
+  ],
+  "por_que_hace_tocar": "La cara de tensión y la frase incompleta en la miniatura generan intriga sobre qué tuvo que soportar."
+ },
+ "id": "U2HNf8-LQdg",
+ "canal": "El Observador 107.9",
+ "canal_id": "UC-rI_XNppHJO-Ga4RW_CDKw",
+ "bando": "afin",
+ "titulo": "🤰 EL DURÍSIMO CAMINO DE YANINA LATORRE PARA SER MAMÁ.🟠 #Yanina1079 con @yanilatorre",
+ "fecha": "2026-12-04T20:58:23Z",
+ "vistas": 11437,
+ "likes": 234,
+ "comentarios": 12,
+ "dur": 65,
+ "formato": "corto",
+ "x": 2.8,
+ "x_debate": 1.0,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 10,
+ "url": "https://www.youtube.com/watch?v=U2HNf8-LQdg",
+ "analizado": "2026-12-12T03:05:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

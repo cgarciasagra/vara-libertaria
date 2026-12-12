@@ -1,0 +1,109 @@
+{
+ "tema": "YPF baja el precio de sus lubricantes y se compara con la competencia",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿En qué andás con el tema lubricantes?",
+  "visual": "Hombre con auriculares en un estudio de podcast, con camisa a cuadros y tatuajes en los brazos, hablando frente a un micrófono y mirando una tablet.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea una duda directa al entrevistado sobre un producto de consumo masivo, generando expectativa sobre la respuesta de una empresa estatal o de alta exposición pública."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistador pregunta directamente sobre el tema de los lubricantes."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "El entrevistado detalla la participación de mercado de YPF en combustibles y lubricantes."
+  },
+  {
+   "seg": 17,
+   "funcion": "prueba",
+   "que_pasa": "Explica la aplicación de benchmarks y la decisión de bajar los precios un 20%."
+  },
+  {
+   "seg": 44,
+   "funcion": "escalada",
+   "que_pasa": "Presenta el acuerdo con los consumidores y el compromiso de alinear precios con los valores internacionales."
+  },
+  {
+   "seg": 112,
+   "funcion": "remate",
+   "que_pasa": "Añade el descuento adicional por compras mediante la aplicación y cierra justificando la medida."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 139,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Habla con tono ejecutivo, pausado, firme y con seguridad en los datos que aporta."
+ },
+ "recursos": [
+  "plano alternado entre entrevistador y entrevistado",
+  "uso de datos porcentuales precisos como argumento de gestión"
+ ],
+ "tono": "Informativo y de rendición de cuentas",
+ "remate": "Es el precio honesto lógico que tenía que que haber.",
+ "que_comentan": "Los usuarios discuten sobre la calidad real de los combustibles y lubricantes de YPF, cuestionando si las bajas de precios se reflejan en la práctica o si se trata de propaganda.",
+ "formula": "Pregunta directa sobre un sector clave + aportación de datos de mercado + anuncio de baja de precios con justificación técnica",
+ "por_que_funciono": [
+  "Toca el bolsillo de la gente al hablar de precios de combustibles y lubricantes.",
+  "Aporta porcentajes concretos y decisiones empresariales directas.",
+  "El formato de entrevista en estudio con referentes genera credibilidad institucional."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿En qué andás con el tema lubricantes? Y PF tiene un market share muy bajo en lubricantes. [0:05] ¿Qué es market share? Participación de mercado. [0:08] Exacta, la participación de mercado de IPF hoy en combustibles es 62%. [0:13] Lubricantes está del orden del 32%. [0:17] ¿Qué marcas tenés ahí en el Ion? [0:18] Es un mercado que puede llegar a crecer mucho y vos lo veías como muy planchado. [0:23] Empezamos a hacer benchmark significa comparar, [0:27] ver el import parity de precios, todo [0:30] y llegamos a la conclusión de que podemos bajar el precio. [0:34] Entonces yo creo que a partir de mañana vamos a bajar 20% [0:38] el precio de los de los lubricantes. [0:41] ¿20% el precio de los lubricantes? ¿No querés revisar bien? [0:44] Nosotros vamos a hacer un acuerdo honesto con los consumidores. [0:48] Si sube el precio te vamos a subir, si baja el precio te vamos a bajar [0:52] y nuestro benchmark tiene que ser siempre los valores de precios internacionales. [0:56] No te podemos cobrar más de eso. [0:58] Y empezamos a analizarlo porque estaba y bueno, seguramente venía de hacía tanto tiempo [1:03] y no le habíamos puesto el foco. [1:05] Y tenemos también los los boxes. [1:07] Entonces, ¿qué dijimos? [1:08] Lo analizamos, lo miramos y dijimos, che, ¿podemos bajar esto? Sí. [1:13] Hay otra más que te digo, [1:15] si compras con la aplicación o cambiás el aceite en los boxes de IPF, [1:20] te vamos a bajar 35% del precio que se paga hoy. [1:23] O sea, vamos a bajar los precios 20% [1:26] y si comprás con la aplicación te vamos a dar 15 más, [1:30] o sea, 35 respecto de hoy. [1:32] Bueno, ahora sí, empieza el verano. [1:34] Espero que masivamente vayan a los boxes de IPF. [1:36] Es el precio honesto lógico que tenía que que haber.",
+ "publico": {
+  "que_dispara": "El anuncio de la baja de precios en lubricantes y el estado de situación de YPF.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Consumidores y automovilistas",
+    "que_los_enoja": "La percepción de que la calidad de los combustibles y lubricantes es mala o que los precios no bajan al ritmo de los mercados internacionales.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan que se trata de un kiosko político o que prefieren otras marcas por desconfianza en la calidad actual.",
+  "pelea": "Discusión sobre la relación entre calidad, precios internacionales y gestión empresaria estatal vs. privada.",
+  "palabras_del_publico": [
+   "calidad de combustibles",
+   "los fierros no mienten",
+   "curro más de la casta",
+   "kiosko",
+   "precio honesto"
+  ],
+  "que_se_comparte": "El dato de la reducción de precios y las críticas sobre la calidad de los productos.",
+  "humor": "Ironías sobre las horas de sueño de los directivos y la efectividad de las medidas."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Hombre con auriculares sonriendo y cruzado de brazos",
+  "encuadre": "Plano medio",
+  "colores": "Azul, blanco y gris",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra a una figura conocida en actitud relajada y expresiva dentro de un estudio de streaming, generando curiosidad por el tema de conversación."
+ },
+ "id": "vd4eCMu_5FY",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "YPF baja un 20% el precio de sus lubricantes 📉",
+ "fecha": "2026-11-17T11:31:10Z",
+ "vistas": 18937,
+ "likes": 432,
+ "comentarios": 25,
+ "dur": 100,
+ "formato": "corto",
+ "x": 9.74,
+ "x_debate": 0.86,
+ "tipo_medio": "",
+ "comentarios_leidos": 11,
+ "url": "https://www.youtube.com/watch?v=vd4eCMu_5FY",
+ "analizado": "2026-12-12T03:07:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,117 @@
+{
+ "tema": "Falta de saludo entre Lula y Milei en cumbre",
+ "es_politico": true,
+ "gancho": {
+  "texto": "NO HUBO SALUDO ENTRE LULA Y MILEI",
+  "visual": "Placa de título con los mandatarios en la cumbre del Mercosur",
+  "tipo": "conflicto",
+  "por_que_engancha": "Expone una tensión personal y diplomática esperada por la audiencia"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Placa con el título en pantalla y fondo de los mandatarios formados."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Panorámica de los líderes políticos en la Cumbre de Presidentes del Mercosur."
+  },
+  {
+   "seg": 23,
+   "funcion": "cierre",
+   "que_pasa": "Recorrido de cámara mostrando a los distintos funcionarios y presidentes presentes."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 57,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sin locución, video musicalizado con placa de texto fija"
+ },
+ "recursos": [
+  "placa zócalo inferior",
+  "panorámica lenta",
+  "logo del medio en pantalla"
+ ],
+ "tono": "informativo y expectante",
+ "remate": "Finaliza con la formación de los líderes en la cumbre.",
+ "que_comentan": "Apoyos a Milei, insultos hacia el mandatario y burlas sobre su comportamiento.",
+ "formula": "conflicto en evento internacional + placa con la tensión de las figuras",
+ "por_que_funciono": [
+  "Toca una rivalidad política muy comentada",
+  "Usa una placa clara y directa que anticipa el conflicto"
+ ],
+ "chicanas": [],
+ "transcripcion": "NO HUBO SALUDO ENTRE LULA Y MILEI [0:00] LXIX REUNIÓN DEL CONSEJO DEL MERCADO [0:01] Cumbre de Presidentes de los Estados Partes del MERCOSUR y Estados Asociados [0:01]",
+ "afirmaciones": [
+  {
+   "texto": "NO HUBO SALUDO ENTRE LULA Y MILEI",
+   "quien": "Del Plata AM 1030",
+   "minuto": "0:00",
+   "dato": "Ausencia de saludo formal o físico en cumbre",
+   "se_puede_contrastar": true,
+   "con_que": "Transmisión oficial completa del evento"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La tensión entre Lula y Milei se evidencia en la falta de saludo durante la cumbre",
+   "quien": "Del Plata AM 1030",
+   "datos_citados": [
+    "Imágenes de la formación en la cumbre del Mercosur"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La tensión explícita entre Lula y Milei",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes de ambos sectores",
+    "que_los_enoja": "La actitud y postura de los mandatarios",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Comentarios divididos entre apoyo a la postura y descalificaciones personales",
+  "pelea": "Discusión sobre la madurez y la postura política de Milei",
+  "palabras_del_publico": [
+   "Pañal no es apto",
+   "Es un pltd importante",
+   "Bien ,,Miley"
+  ],
+  "que_se_compartte": "El título principal sobre el no saludo",
+  "humor": "Burlas sobre la edad y el comportamiento"
+ },
+ "miniatura": {
+  "texto": "NO HUBO SALUDO ENTRE LULA Y MILEI",
+  "palabras": 7,
+  "cara": "Lula y Milei en plano general",
+  "encuadre": "plano general de la cumbre",
+  "colores": "azul, rojo, blanco",
+  "recursos": [
+   "logo del canal",
+   "franja roja inferior"
+  ],
+  "por_que_hace_tocar": "Anticipa un conflicto diplomático de alto perfil"
+ },
+ "id": "zeizWQ1K3_g",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "NO HUBO SALUDO ENTRE LULA Y MILEI",
+ "fecha": "2026-12-04T14:23:54Z",
+ "vistas": 1046,
+ "likes": 14,
+ "comentarios": 6,
+ "dur": 58,
+ "formato": "corto",
+ "x": 4.09,
+ "x_debate": 5736.14,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 4,
+ "url": "https://www.youtube.com/watch?v=zeizWQ1K3_g",
+ "analizado": "2026-12-12T03:06:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
