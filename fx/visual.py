@@ -111,6 +111,11 @@ def _coincide(toks_persona, toks_archivo):
     return bool(toks_persona) and toks_persona <= toks_archivo
 
 
+# 12/12: fotos que no se usan para componer (heridas, enfermedad, velorios): el chiste lo hace la composición, nunca el
+# cuerpo de la persona (regla del canal). Salió Néstor con la herida de la frente al lado de "usaban a los abuelos".
+FOTO_SENSIBLE = re.compile(r"herid|sangr|golpe|lastim|hospital|internad|enferm|velorio|ataud|funeral|muerte|cajon", re.I)
+
+
 class Elector:
     def __init__(self, c):
         self.c = c
@@ -163,6 +168,7 @@ class Elector:
             return None
         claves = [k for k, v in self.cat.items() if (self.im.persona_de(k, self.cat) or "") == persona
                   and (v.get("tipo") == "recorte") == recorte and self._libre(os.path.join(RAIZ, v["archivo"]))]
+        claves = [k for k in claves if not FOTO_SENSIBLE.search(k)] or claves   # sin heridas ni hospitales si hay otra
         if not claves:
             tp = _persona_toks(persona)
             claves = [k for k, v in self.cat.items() if (v.get("tipo") == "recorte") == recorte and _coincide(tp, _toks(k))
@@ -254,7 +260,7 @@ class Elector:
         if not self.im:
             return None
         claves = [k for k, v in self.cat.items() if (self.im.persona_de(k, self.cat) or "") == persona and v.get("tipo") == "recorte"
-                  and self._libre(os.path.join(RAIZ, v["archivo"]))]
+                  and self._libre(os.path.join(RAIZ, v["archivo"])) and not FOTO_SENSIBLE.search(k)]
         orden = [k for pt in patrones for k in claves if re.search(pt, k)]
         orden += [k for k in claves if k not in orden]
         from vl import placas
@@ -411,7 +417,9 @@ class Elector:
         out = []
         if persona:
             for j in range(n):
-                quiere_recorte = tipo_bloque in ("gancho", "golpe", "cierre") and j == 0
+                # 12/12: si el guion pide DOS personas (persona2: el criticado, o los dos de una época) siempre va la composición
+                # recortada; con una foto sola, la segunda persona se perdía
+                quiere_recorte = (tipo_bloque in ("gancho", "golpe", "cierre") or bool(imagen.get("persona2"))) and j == 0
                 m = (self.foto(persona, recorte=True) if quiere_recorte else None) or self.video_hd(persona=persona) \
                     or self.foto(persona) or self.foto(persona, recorte=True) or self.vieja(persona=persona) \
                     or (self.foto_web(nombres.legible(persona)) if j == 0 else None)
@@ -654,9 +662,9 @@ def _nombrada(persona, b):
 
 def _clip_quien(cl):
     """Nombre y apellido de quien habla, o "". Sale de vl/criterio.py (lo mismo que usa el puntaje, así la imagen y el
-    ranking nunca se contradicen): "el conductor" de "Pan y circo (Jonatan Viale)" es Viale (muestra #345: se vio un
-    micrófono 7 s en vez de su cara); "el presidente Javier Milei" es Javier Milei. Un columnista, oyente o invitado
-    sin nombre sigue sin cara: nunca la de otro."""
+    ranking nunca se contradicen): "el presidente Javier Milei" es Javier Milei. "El conductor", un columnista, oyente o
+    invitado sin nombre en el audio va sin cara: nunca la de otro (12/12: se puso a Feinmann y hablaba un panelista).
+    Con el video real (grabador en vivo de la PC) se ve a quien habla de verdad."""
     from vl import criterio
     tipo, nombre = criterio.quien_es(cl)
     return nombre if tipo in ("figura", "nombre") else ""

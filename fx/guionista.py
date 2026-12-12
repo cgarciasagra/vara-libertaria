@@ -85,7 +85,10 @@ def material(c, est):
         except Exception as e:
             log("Tramos no disponibles para %s: %s" % (k, str(e)[:100]))
             trs = []
-        mats["momentos"].append({"id": k, "clip": k, "quien": nombres.corregir(v.get("quien", ""), p["idioma"]), "medio": v.get("canal", ""),
+        from vl import criterio as _crit   # 12/12: quien habla sale del criterio único; sin nombre en el audio = sin nombre
+        _tq, _nq = _crit.quien_es(v)
+        mats["momentos"].append({"id": k, "clip": k, "quien": nombres.corregir(_nq, p["idioma"]) if _tq in ("figura", "nombre") else "",
+                                 "sin_identificar": _tq in ("conductor", "rol", ""), "medio": v.get("canal", ""),
                                  "bando": v.get("bando", ""), "cita": v.get("texto", "")[:700], "tema": v.get("tema", ""),
                                  "tipo": v.get("tipo", ""), "por_que": v.get("por_que", ""), "respuesta": v.get("respuesta", ""),
                                  "nota": v.get("nota"), "dur": v.get("dur"), "cuando": clips.fecha_emision(v), "audio": True,
@@ -187,7 +190,10 @@ def _bloque_material(m, idioma):
             etiqueta = (("CLIP id=%s" if not en else "CLIP id=%s") % x["clip"]) if x.get("clip") else \
                 ("SIN AUDIO: solo para citar o rebatir, NUNCA como bloque clip" if not en else "NO AUDIO: quote or rebut only, NEVER as a clip block")
             L.append('[M%d] %s · %s%s (%s · %s) · nota %s · %s%s\n     "%s"%s' % (
-                i, etiqueta, (x["quien"] + " en ") if x["quien"] else "", x["medio"], x["bando"], x["cuando"], x.get("nota"),
+                i, etiqueta, (x["quien"] + " en ") if x["quien"] else
+                (("SPEAKER NOT IDENTIFIED (do NOT name or show anyone, not even the host) · " if en else
+                  "HABLA ALGUIEN NO IDENTIFICADO (NO lo nombres ni pongas la cara de nadie, ni la del conductor) · ")
+                 if x.get("sin_identificar") else ""), x["medio"], x["bando"], x["cuando"], x.get("nota"),
                 x.get("tipo") or "", (" · %.0f s" % float(x["dur"])) if x.get("dur") else "", x["cita"][:420],
                 ("\n     why it explodes: " if en else "\n     por qué explota: ") + x["por_que"][:200] if x.get("por_que") else ""))
             if x.get("tramos"):
@@ -263,7 +269,17 @@ def _sistema(p, c):
             "5. Todo en castellano rioplatense, con voseo. Ni una palabra en inglés.\n"
             "6. NO somos un canal informativo: somos un canal PARTIDARIO (dueño, 11/12). Cada reel toma partido, tiene chicana y "
             "dice algo que haga reaccionar al opositor. Prohibido el tono de agencia ('según Infobae', 'repudió', 'afirmó que no "
-            "tolerará'): si el rival dice algo, se lo da vuelta con ironía o con un dato que lo contradice.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]}
+            "tolerará'): si el rival dice algo, se lo da vuelta con ironía o con un dato que lo contradice.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]} \
+        + _lecciones()
+
+
+def _lecciones():
+    """12/12: lo que el dueño corrigió después de ver reels (vl/lecciones.py), como reglas que no se negocian."""
+    try:
+        from vl import lecciones
+        return lecciones.para_pedido()
+    except Exception:
+        return ""
 
 
 RETENCION_ES = """CÓMO SE GANA LA RETENCIÓN (esto es lo que separa 300 vistas de 300.000):
@@ -445,6 +461,12 @@ LA CITA (bloques clip): la idea del otro va ENTERA y en su orden, nunca recortad
 - Tus palabras habladas: al menos {PPC} por cada segundo de cita. El largo del reel sale de la cita.
 IMAGEN: "persona" es SOLO quien protagoniza lo que se dice en ESE bloque. Nunca muestres a alguien al lado de una frase
 que no dijo ni de un hecho que no le corresponde (en un clip con voz anónima no va ninguna persona).
+- Que el clip salga del programa de un conductor NO quiere decir que hable él: si el material dice "HABLA ALGUIEN NO
+  IDENTIFICADO", ni su nombre ni su cara (ni "FEINMANN:" en pantalla). Se presenta como "en <programa>, por <radio>".
+- ÉPOCA (dueño, 12/12): cuando un bloque apunta a un gobierno anterior ("el Estado presente", "la década ganada", el
+  kirchnerismo, "los K"), la imagen muestra a quienes gobernaban, para que se sepa de qué mandato se habla:
+  persona "cristina-kirchner" y persona2 "nestor-kirchner" (2003-2015) o persona "alberto-fernandez" y persona2
+  "cristina-kirchner" (2019-2023).
 "persona2" solo en 1 o 2 bloques fuertes (gancho, golpe) y solo si ese bloque habla del criticado; nunca en una situación que
 no pasó: el chiste lo hacen el gesto y la composición, nunca deformar ni ridiculizar el cuerpo.
 "objeto": cuando la escena sola no cuenta la idea, un objeto concreto la cuenta (la plata que se gasta, el recorte, el
@@ -785,6 +807,65 @@ def _tibio(g):
     return None
 
 
+def _atribucion_falsa(beats, en=False):
+    """12/12 (dueño: "pusiste la imagen de Eduardo Feinmann pero no es él quien habla sino uno de sus panelistas"):
+    si en el clip habla alguien NO identificado, el conductor del programa no puede aparecer: ni su cara en ningún
+    bloque ni su apellido como firma en pantalla ("FEINMANN: ...")."""
+    from vl import clips, criterio
+    from vl.comun import slug
+    pr, conductores = [], {}
+    cat = clips.catalogo()
+    for b in beats:
+        if b.get("visual") != "clip":
+            continue
+        cl = cat.get(str(b.get("clip") or "").replace("clip:", "")) or {}
+        if criterio.quien_es(cl)[0] in ("figura", "nombre"):
+            continue
+        m = re.search(r"\(([^()]+)\)", (cl.get("canal") or "").split(",")[0])
+        if m and not re.search(r"\d|#", m.group(1)) and len(m.group(1).split()) >= 2:
+            conductores[slug(m.group(1))] = m.group(1).strip()
+    for j, b in enumerate(beats):
+        per = slug(str((b.get("imagen") or {}).get("persona") or ""))
+        pant = norm(str(b.get("pantalla") or ""))
+        for sl, nombre in conductores.items():
+            apellido = norm(nombre.split()[-1])
+            if per and (per == sl or apellido in per.split("-")):
+                pr.append(("block %d shows %s, who is not the speaker in the clip (speaker not identified): remove that face" if en else
+                           "el bloque %d muestra a %s, pero no es quien habla en el clip (no está identificado): sacá esa cara") % (j + 1, nombre))
+            if re.match(r"^\W*%s\s*:" % re.escape(apellido), pant):
+                pr.append(("block %d signs the screen text with \"%s:\" but he is not who speaks: remove it" if en else
+                           "el bloque %d firma la pantalla con \"%s:\" y no es quien habla: sacalo") % (j + 1, nombre.split()[-1].upper()))
+    return pr
+
+
+EPOCAS = (   # 12/12 (dueño): "cuando dice 'te militaban el Estado presente' hay que poner a Cristina junto con Néstor"
+    (re.compile(r"estado presente|d[eé]cada ganada|kirchneris|kirchnerist|\blos k\b|cristinis|modelo k\b|nac ?& ?pop|"
+                r"(los )?(doce|12) años k", re.I), "cristina-kirchner", "nestor-kirchner"),
+    (re.compile(r"gobierno de alberto|alberto fern[aá]ndez|cuarentena eterna|vacunatorio vip|fiesta de olivos", re.I),
+     "alberto-fernandez", "cristina-kirchner"),
+)
+
+
+def aplicar_epoca(g):
+    """Si un bloque apunta a un gobierno anterior y quedó sin cara, se pone a quienes gobernaban (para que se sepa de qué
+    mandato se habla). No pisa a nadie que el guion ya haya elegido. Devuelve cuántos bloques completó."""
+    n = 0
+    for b in g.get("beats") or []:
+        if b.get("visual") == "clip":
+            continue
+        img = b.setdefault("imagen", {}) if isinstance(b.get("imagen", {}), dict) else None
+        if img is None or (img.get("persona") or "").strip():
+            continue
+        texto = " ".join(str(b.get(k) or "") for k in ("voz", "pantalla"))
+        for patron, a, b2 in EPOCAS:
+            if patron.search(texto):
+                img["persona"], img["persona2"] = a, b2
+                img.setdefault("choque", "")
+                n += 1
+                break
+    return n
+
+
 def verificar(g, mats, c, p, dur):
     from vl import clips
     from vl.comun import idioma_mal
@@ -797,6 +878,7 @@ def verificar(g, mats, c, p, dur):
         pr.append(("the script needs 6 to %d blocks (it has %d)" if en else "el guion tiene que tener de 6 a %d bloques (tiene %d)") % (tope, len(beats)))
     if not beats:
         return pr
+    pr += _atribucion_falsa(beats, en)
     if beats[0].get("visual") != "gancho":
         beats[0]["visual"] = "gancho"
     _nombrar_en_gancho(beats[0], en)
@@ -826,7 +908,9 @@ def verificar(g, mats, c, p, dur):
     if not p0:
         pr.append(("the hook has no face: set imagen.persona to the protagonist%s and name them in the hook" if en else
                    "el gancho no tiene cara: poné en imagen.persona al protagonista%s y nombralo en el gancho") %
-                  ((" (" + hablantes[0] + ", who speaks in the clip)" if en else " (" + hablantes[0] + ", que habla en el clip)") if hablantes else ""))
+                  ((" (" + hablantes[0] + ", who speaks in the clip)" if en else " (" + hablantes[0] + ", que habla en el clip)") if hablantes else
+                   (" (the one responsible for what is denounced, or the government of that time; NEVER the host of the show the clip comes from)"
+                    if en else " (el responsable de lo que se denuncia, o quienes gobernaban en esa época; NUNCA el conductor del programa del clip)")))
     elif re.search(r"(^|-)(conductor|conductora|periodista|presentador|locutor|panelista|columnista|oyente|host|anchor|radio|programa)(-|$)", p0):
         pr.append(("the hook's face must be a real person's name (first and last name), not '%s'" if en else
                    "la cara del gancho tiene que ser una persona con nombre y apellido, no '%s'") % p0)
@@ -1135,6 +1219,10 @@ def escribir(c, est, forzar_formato=None):
                 noti = None
                 if isinstance(g.get("noticia"), int) and 0 <= g["noticia"] < len(mats["noticias"]):
                     noti = mats["noticias"][g["noticia"]]
+                if p["idioma"] != "en":
+                    n_ep = aplicar_epoca(g)
+                    if n_ep:
+                        log("🕰️ %d bloque(s) que hablan de un gobierno anterior llevan a quienes gobernaban" % n_ep)
                 try:   # 11/12 (dueño): un insulto no descarta el video: pip en la voz y palabra tachada en pantalla
                     from vl import insultos
                     n_pip = insultos.censurar(g, c, voz="pip")
