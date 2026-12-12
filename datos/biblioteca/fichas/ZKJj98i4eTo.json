@@ -109,5 +109,37 @@
  "x_debate": 2.01,
  "url": "https://www.youtube.com/watch?v=ZKJj98i4eTo",
  "analizado": "2026-12-10T20:49:33-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "La entrevista de C5N a un ciudadano en la calle que insulta al canal y afirma que ahora hay confianza para invertir en la Argentina gracias al gobierno actual, lo que es retrucado por el periodista sobre los planos inclinados.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los espectadores críticos del gobierno actual y seguidores del canal",
+    "que_los_enoja": "Las declaraciones del entrevistado sobre la supuesta confianza para invertir y el estado de la economía, contrastándolo con la situación del riesgo país, el cierre de empresas y la pérdida de oro.",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Simpatizantes del gobierno actual",
+    "que_los_enoja": "Los insultos del entrevistado hacia el canal y las burlas de los televidentes opositores hacia su forma de hablar y nivel intelectual.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan del entrevistado tratándolo de 'libertario', 'libertucho', 'termotanque' o 'hueco' por contradecirse o quedar en ridículo frente al notero, mientras señalan datos económicos negativos como el riesgo país en 1000 puntos y el cierre de comercios.",
+  "pelea": "Discuten sobre la situación económica actual versus la de gobiernos anteriores (kirchnerismo), la llegada real de inversiones extranjeras, el aumento del riesgo país y quién salió victorioso o humillado en el intercambio callejero.",
+  "palabras_del_publico": [
+   "ahora hay confianza y se puede invertir en la Argentina",
+   "riesgo pais",
+   "liberto",
+   "repugnante",
+   "detestable",
+   "liberboludos",
+   "libertucho",
+   "la tenes adentro",
+   "Santiago Plano Inclinado",
+   "pobre termo"
+  ],
+  "que_se_comparte": "La frase del entrevistado 'ahora hay confianza y se puede invertir en la Argentina' y la mención al momento de los planos inclinados y la rápida respuesta del periodista de C5N.",
+  "humor": "Se ríen sarcásticamente de la contradicción de hablar de inversiones mientras el riesgo país sube, usan carcajadas (jajaja, juuaaaaa, 😂) para celebrar la 'meada' o 'domada' del periodista al ciudadano, y bromean con la frase de los planos inclinados."
+ }
 }

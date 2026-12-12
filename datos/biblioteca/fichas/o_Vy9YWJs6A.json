@@ -102,5 +102,34 @@
  "x_debate": 1.11,
  "url": "https://www.youtube.com/watch?v=o_Vy9YWJs6A",
  "analizado": "2026-12-11T03:13:59-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "La desaparición y presunto fallecimiento del operario Marcelo García en la explosión de Lanús, la falta de respuestas de Metrogas, la tercerización laboral y la burocracia judicial por el fin de semana largo.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y televidentes críticos de las privatizaciones",
+    "que_los_enoja": "El rol de las empresas privadas, las tercerizaciones, la falta de mantenimiento de Metrogas y la desprotección del trabajador al que consideran 'descartable'.",
+    "nivel": 10
+   },
+   {
+    "quien_se_enoja": "Usuarios indignados con la justicia",
+    "que_los_enoja": "Que la familia no tenga respuestas sobre el cuerpo debido al feriado judicial por el día del empleado judicial.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "No hay comentarios de defensa a la empresa o al gobierno en la muestra, la postura es unánimemente crítica hacia Metrogas, las privatizaciones y la burocracia.",
+  "pelea": "Discusión sobre la responsabilidad de las empresas privadas, las privatizaciones de los recursos del Estado, la ley laboral y las consecuencias de tercerizar los servicios públicos.",
+  "palabras_del_publico": [
+   "trabajador es descartable",
+   "Metrogas lcdtm",
+   "tienen que sacarle la concesionaria",
+   "empresas privadas no se hacen cargo",
+   "estado o un privado",
+   "que feriado ni feriado",
+   "vienen por todos los laburantes"
+  ],
+  "que_se_comparte": "La crítica a la tercerización laboral, la mención de los dueños de Metrogas (Manzano/Vila) y la bronca por la burocracia y la falta de empatía institucional ante la tragedia.",
+  "humor": ""
+ }
 }

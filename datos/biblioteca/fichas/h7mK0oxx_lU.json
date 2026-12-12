@@ -1,0 +1,140 @@
+{
+ "tema": "Entrevista a Sergio Massa en una cumbre del PJ en San Fernando sobre la unidad del peronismo y el gobierno de Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Sí, Gustavo, bueno, acá frenó un cachito Sergio Massa, ya lo adelantó, sos optimista en lo que pueda llegar a pasar con la unidad",
+  "visual": "Reportero con micrófono de C5N entrevistando a Sergio Massa en la entrada de un evento nocturno",
+  "tipo": "pregunta",
+  "por_que_engancha": "Aparece una figura política de peso nacional (Massa) tras un tiempo de bajo perfil, generando expectativa inmediata sobre sus declaraciones."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El periodista introduce a Sergio Massa en la cumbre del PJ en San Fernando."
+  },
+  {
+   "seg": 11,
+   "funcion": "contexto",
+   "que_pasa": "Massa responde sobre la suspensión de las PASO y la necesidad de evitar fracturas en el peronismo."
+  },
+  {
+   "seg": 60,
+   "funcion": "escalada",
+   "que_pasa": "Massa habla de la responsabilidad de ayudar a otros, la unidad y la necesidad de sumar a sectores más allá del peronismo."
+  },
+  {
+   "seg": 111,
+   "funcion": "giro",
+   "que_pasa": "Se abre pantalla dividida mostrando al conductor del programa en estudio analizando la entrevista en paralelo."
+  },
+  {
+   "seg": 202,
+   "funcion": "cierre",
+   "que_pasa": "Massa confirma que todos estaban invitados al acto y se despide de la entrevista."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 130,
+  "cortes_por_10s": 1,
+  "texto_in_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sergio Massa habla de forma pausada, reflexiva y con tono de dirigente experimentado."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zócalo con placa roja de C5N",
+  "micrófono con identificador del canal",
+  "títulos en placa inferior actualizados en vivo"
+ ],
+ "tono": "Periodístico, político y analítico",
+ "remate": "Muchas gracias, Sergio. Bueno, las palabras...",
+ "que_comentan": "Genera furia, indignación y rechazo absoluto en el público opositor al kirchnerismo, quienes lo culpan de la inflación, de la victoria de Milei y cuestionan su legitimidad como peronista.",
+ "formula": "Entrevista exclusiva a dirigente opositor clave + placa zócalo fuerte + análisis en estudio",
+ "por_que_funciono": [
+  "Vuelve a la escena pública una de las figuras más polarizantes de la política argentina.",
+  "El uso de placas con títulos fuertes («Frente anti milei») moviliza a la audiencia de ambos bandos.",
+  "La presencia visual de conductores en estudio comentando en paralelo dinamiza la pieza."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:01] Sí, Gustavo, bueno, acá frenó un cachito Sergio Massa, ya lo adelantó, ¿sos optimista en lo que pueda llegar a pasar con la unidad? ¿Qué pasa si si si se suspende las PASO?\n[0:11] Yo creo que el deseo, digamos, de aquellos que por ahí eh quieren defender el gobierno es el de tratar de que la suspensión de las PASO sea una herramienta que fracture al peronismo.\n[0:24] Y me parece que la obligación que tenemos con millones de argentinos que tienen una lista de problemas que ustedes reflejan todos los días en la pantalla son suficiente argumento para que no prime ni la mezquindad, ni el egoísmo, ni la vanidad.\n[0:41] Eh creo que en eso, no sé si viste el el perón con inteligencia artificial eh plantea una cosa muy muy interesante de la unidad y me parece que hay que trabajar por la unidad y hay que trabajar para que de alguna manera los más preparados ocupen los lugares.\n[1:00] Hoy acá había tres candidatos a presidentes, Gerardo Zamora, Sergio Uñac, Natalia de la Sota...\n[1:05] ¿Bueno te sumas ahí?\n[1:06] Yo creo que hoy me toca más la responsabilidad de ayudar a otros y después en todo caso digamos, llegado el momento que se decida, pero cuatro candidatos a gobernadores, gente que tiene ganas de ser.\n[1:19] Ahora, siempre tiene que ser digamos privilegiando la unidad y no pretendiendo llevarse al otro por delante, tratando de abrazar, de unir y además de sumar, no alcanza solo con el peronismo, hay ir a buscar a sectores del radicalismo, hay ir a buscar a sectores independientes de la producción, del campo, que tienen ganas de de alguna manera de construir un proyecto diferente de país.\n[1:42] Resuelta la interna, dijo el perón de inteligencia artificial.\n[1:45] Eso eh me parece que el año pasado, ¿te acordás que también dijeron se rompe, se rompe, se rompe, se rompe y un día se encontraron con que había lista de unidad y eh la responsabilidad que tenemos frente a la sociedad es más grande que la vanidad de cualquier dirigente.\n[2:00] ¿Había muchos referentes de diferentes espacios, faltaban otros, en el próximo acto hay chances de que estén?\n[2:05] Estaban todos invitados, eh, todos. Chao.\n[2:07] Muchas gracias, Sergio. Bueno, las palabras eh...",
+ "afirmaciones": [
+  {
+   "texto": "El deseo de aquellos que por ahí quieren defender el gobierno es el de tratar de que la suspensión de las PASO sea una herramienta que fracture al peronismo.",
+   "quien": "Sergio Massa",
+   "minuto": "0:11",
+   "dato": "Suspensión de las PASO como fractura opositora",
+   "se_puede_contrastar": false,
+   "con_que": "Opinión subjetiva"
+  },
+  {
+   "texto": "Hoy acá había tres candidatos a presidentes, Gerardo Zamora, Sergio Uñac, Natalia de la Sota",
+   "quien": "Sergio Massa",
+   "minuto": "1:00",
+   "dato": "Presencia de figuras políticas concretas en el evento",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de asistentes al congreso del PJ en San Fernando"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Es necesario priorizar la unidad del peronismo y sumar a otros sectores para construir un proyecto de país alternativo.",
+   "quien": "Sergio Massa",
+   "datos_citados": [
+    "Mención a la existencia de diversos candidatos a gobernadores y referentes en el acto"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La reaparición pública de Sergio Massa hablando de unidad opositora y armando un frente contra Milei.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores al kirchnerismo y autodenominados liberales/libertarios",
+    "que_los_enoja": "Que Massa hable de solucionar problemas económicos cuando formó parte de la gestión anterior con alta inflación y pobreza, y que vuelva a postularse.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Lo culpan directamente de la gobernabilidad de Milei, le recuerdan la inflación anual, el manejo de la pandemia y lo tildan de traidor o farsante.",
+  "pelea": "Discusión sobre la responsabilidad de la crisis económica actual y el rol opositor frente al gobierno de Javier Milei.",
+  "palabras_del_publico": [
+   "Frente anti milei",
+   "Inflación",
+   "Traidor",
+   "Plandemia",
+   "Oposición controlada",
+   "201%"
+  ],
+  "que_se_compartir": "Los fragmentos donde habla de armar un frente anti-Milei y la ironía sobre sus declaraciones económicas.",
+  "humor": "Comparaciones sobre su estado físico («está más duro que sábana de lata») y burlas hacia la idea de que sea una alternativa potable."
+ },
+ "miniatura": {
+  "texto": "REUNIÓN DEL PJ EN SAN FERNANDO",
+  "palabras": 5,
+  "cara": "Sergio Massa hablando con expresión seria frente a un micrófono con bandera roja",
+  "encuadre": "Primer plano",
+  "colores": "Blanco, rojo, negro y gris",
+  "recursos": [
+   "logo del medio (C5N)",
+   "texto superpuesto en placa grande"
+  ],
+  "por_que_hace_tocar": "Muestra el rostro de una figura política muy cuestionada y polarizante en un contexto de reacomodamiento partidario."
+ },
+ "id": "h7mK0oxx_lU",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "SERGIO MASSA, mano a mano con C5N | Los tres posibles CANDIDATOS a presidente del PERONISMO",
+ "fecha": "2026-11-18T01:06:38Z",
+ "vistas": 36103,
+ "likes": 165,
+ "comentarios": 117,
+ "dur": 131,
+ "formato": "corto",
+ "x": 5.54,
+ "x_debate": 1.68,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=h7mK0oxx_lU",
+ "analizado": "2026-12-12T08:43:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

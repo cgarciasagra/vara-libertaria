@@ -1,0 +1,132 @@
+{
+ "tema": "Crítica del diputado Martín Lousteau al rumbo económico del gobierno y su impacto en PyMEs y empleo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "que el gobierno se jacta del superávit, pero logró el superávit pasándole el déficit que tenía las familias a las PyMEs.",
+  "visual": "Pantalla dividida con el conductor arriba en estudio y Martín Lousteau abajo con zócalo 'Martín Lousteau - Diputado Nacional'",
+  "tipo": "conflicto",
+  "por_que_engancha": "Ataca directamente un logro insignia del gobierno (el superávit fiscal) dándole la vuelta para mostrarlo como un perjuicio a la gente común."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Lousteau cuestiona el superávit fiscal y dice que se lo pasaron a las familias y PyMEs."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Explica que el gobierno heredó un déficit, lo corrigió de forma abrupta y desequilibrada."
+  },
+  {
+   "seg": 14,
+   "funcion": "prueba",
+   "que_pasa": "Detalla los ajustes en salarios, jubilaciones y servicios públicos."
+  },
+  {
+   "seg": 23,
+   "funcion": "escalada",
+   "que_pasa": "Señala que a los más ricos les bajaron impuestos y al resto (sociedad, PyMEs) los llevaron al déficit y cierres."
+  },
+  {
+   "seg": 60,
+   "funcion": "remate",
+   "que_pasa": "Concluye con la caída del poder adquisitivo y el cierre de más de 30 mil empresas que despiden gente."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 90,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tono analítico, pausado, firme, con seguridad técnica"
+ },
+ "recursos": [
+  "Pantalla dividida (split screen)",
+  "Zócalo con nombre y cargo político",
+  "Gráfico en miniatura con titular fuerte"
+ ],
+ "tono": "Crítico, opositor y técnico",
+ "remate": "Las empresas que cierran más las que se achican despide gente.",
+ "que_comentan": "Los usuarios de redes sociales critican fuertemente al orador recordando su pasado político (resolución 125 y conflicto con el campo).",
+ "formula": "logro del gobierno + explicación de por qué es perjudicial para la gente + consecuencia directa (cierre de empresas)",
+ "por_que_funciono": [
+  "Ataca directamente el relato económico oficial del superávit.",
+  "Utiliza ejemplos cotidianos y cercanos a la audiencia (PyMEs, bolsillos, comercios cerrados).",
+  "Genera fuerte polarización con los seguidores del gobierno que salen a responder en los comentarios."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] que el gobierno se jacta del superávit, pero logró el superávit pasándole el déficit que tenía las familias a las PyMEs. [0:07] Este gobierno heredó un déficit y dijo lo voy a corregir y lo corrigió de manera muy abrupta, pero muy desequilibrada. [0:14] Entonces, ¿qué hizo? Hizo un ajuste muy grande en los salarios, en los salarios públicos, [0:19] hizo un ajuste en las jubilaciones, hizo un ajuste en los servicios públicos de todo tipo y color. [0:23] Entonces, el gobierno resolvió su déficit pasándole el déficit a las familias, no a todas, [0:29] porque hay algunos a los que les bajó impuestos. A los más ricos les bajó impuestos. [0:33] Entonces, a esos les regaló más superávit; al resto de la sociedad argentina, la llevó al déficit. [0:37] Y lo mismo a las grandes empresas le regaló superávit porque les regaló baja de impuesto de todo tipo y color, [0:44] como el RIGGI, y a la PyME, al comercio la metió en déficit. [0:47] ¿Qué quiere decir en déficit? Preguntale a aquellos que están tecleando, [0:51] que están haciendo un esfuerzo enorme los empresarios poniendo plata de su bolsillo [0:56] para no despedir o para no bajar la persiana cuando no abren caja, que quiere decir que no venden nada. [1:01] Y vos recorrés las arterias comerciales de la ciudad y hay cada vez más locales cerrados. [1:05] Entonces eso es lo que está pasando y eso es lo que expulsa mano de obra. [1:09] En primer lugar, caída del poder adquisitivo muy grande que te llevó a las familias y a las PyMEs al déficit. [1:15] En segundo lugar, mientras la demanda interna es cada vez más chica, la abastecés cada vez más con importados. [1:21] Entonces se produce menos, y cuando se produce menos, cierran empresas, [1:26] que ya llevamos 30 y pico mil empresas cerradas. Las empresas que cierran más las que se achican despide gente.",
+ "afirmaciones": [
+  {
+   "texto": "Ya llevamos 30 y pico mil empresas cerradas.",
+   "quien": "Martín Lousteau",
+   "minuto": "1:26",
+   "dato": "30 y pico mil empresas cerradas",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de AFIP y cámaras empresarias PyME"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El superávit fiscal del gobierno se logró a costa de generar déficit en las familias y PyMEs argentinas.",
+   "quien": "Martín Lousteau",
+   "datos_citados": [
+    "Ajuste en salarios públicos y jubilaciones",
+    "Baja de impuestos a sectores de altos ingresos y grandes empresas",
+    "Cierre de más de 30 mil empresas y caída de la demanda interna"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El título y la temática sobre la crisis de las empresas y el rumbo económico del gobierno",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores del oficialismo / votantes contrarios a Lousteau",
+    "que_los_enoja": "La figura de Martín Lousteau y su rol en conflictos económicos pasados (resolución 125)",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Recuerdan el pasado político del diputado y piden que renuncie o se calle.",
+  "pelea": "Entre la validez de la crítica económica actual y el pasado político del entrevistado.",
+  "palabras_del_publico": [
+   "impresentable",
+   "resolución 125",
+   "fundir al país",
+   "renuncie"
+  ],
+  "que_se_compartte": "El fragmento donde menciona el número de empresas cerradas y el cuestionamiento al superávit fiscal.",
+  "humor": "Ironías sobre la autoridad moral de Lousteau para hablar de economía"
+ },
+ "miniatura": {
+  "texto": "LOUSTEAU CUESTIONÓ EL RUMBO ECONÓMICO: 'YA CERRARON MÁS DE 30 MIL EMPRESAS'",
+  "palabras": 11,
+  "cara": "Martín Lousteau con gesto serio y mirada neutra",
+  "encuadre": "Primer plano centrado con fondo natural desenfocado",
+  "colores": "Azul marino, rojo institucional del medio, blanco y negro",
+  "recursos": [
+   "logo del medio",
+   "franja azul y roja institucional",
+   "zócalo con tipografía blanca y fondo rojo"
+  ],
+  "por_que_hace_tocar": "Combina una afirmación contundente y alarmante sobre la economía con la imagen de un referente político conocido."
+ },
+ "id": "0ODE5gLb35o",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "Lousteau cuestionó el rumbo económico: “Ya cerraron más de 30 mil empresas”",
+ "fecha": "2026-12-03T16:07:26Z",
+ "vistas": 383,
+ "likes": 6,
+ "comentarios": 2,
+ "dur": 92,
+ "formato": "corto",
+ "x": 1.5,
+ "x_debate": 5221.93,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=0ODE5gLb35o",
+ "analizado": "2026-12-12T08:45:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

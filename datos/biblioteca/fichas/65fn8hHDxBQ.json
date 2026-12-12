@@ -1,0 +1,143 @@
+{
+ "tema": "Entrevista humorística y política sobre candidaturas, la foto de Olivos y la relación entre algoritmos y política",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Y estás culeando mucho che? ¿Cómo venís?",
+  "visual": "Hombre sentado en un sillón amarillo con camisa blanca sosteniendo papeles, frente a una pared rosa",
+  "tipo": "pregunta",
+  "por_que_engancha": "Rompe el hielo de inmediato con una pregunta sexual desubicada y directa en un contexto de entrevista pública."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta desubicada sobre vida sexual."
+  },
+  {
+   "seg": 2,
+   "funcion": "giro",
+   "que_pasa": "Respuesta relajada del invitado seguida de risas del público."
+  },
+  {
+   "seg": 18,
+   "funcion": "escalada",
+   "que_pasa": "Hablan de candidaturas y afiliación al Partido Justicialista."
+  },
+  {
+   "seg": 47,
+   "funcion": "prueba",
+   "que_pasa": "Mencionan la foto de Olivos y quién la sacó."
+  },
+  {
+   "seg": 122,
+   "funcion": "remate",
+   "que_pasa": "Reflexión final sobre el algoritmo versus la familia."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 135,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": false,
+  "subtitulos": true,
+  "voz": "Tono de charla de café, humorístico, rápido, cargado de ironía y complicidad."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "reacciones del público en vivo",
+  "subtitulos dinámicos",
+  "cortes de plano entre entrevistador y entrevistado"
+ ],
+ "tono": "Humorístico, político, irónico y distendido",
+ "remate": "Que tiene a disposición para esa construcción.",
+ "que_comentan": "Los comentarios celebran la rapidez mental del invitado (Rechi), la buena química de la dupla y la inteligencia del mensaje final, con mezcla de humor y afecto.",
+ "formula": "Pregunta personal descolocada + giro político irónico + remate reflexivo con humor",
+ "por_que_funciono": [
+  "La química y complicidad inmediata entre los dos protagonistas.",
+  "El uso constante del humor ácido para tratar temas políticos sensibles.",
+  "La reacción genuina y risas del público presente en el teatro."
+ ],
+ "chicanas": [
+  {
+   "texto": "A vos te borré con Photoshop porque digo se le viene un quilombo a este",
+   "autor": "Rechi",
+   "blanco": "El entrevistador",
+   "minuto": "1:01",
+   "contexto": "Hablando sobre la foto de Olivos y quién estuvo presente",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa un hecho político real y lo lleva al terreno del humor absurdo y personal."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Y estás culeando mucho che? ¿Cómo venís? [0:02] Sí, la verdad que sí. No me puedo quejar. ¿Vos? [0:05] Yo no. [0:10] Dale compa, contá. [0:14] Que cuente, que cuente. [0:18] Vos te afiliaste al partido justicialista. [0:19] Así es. [0:20] Y voy de candidato. [0:21] Vamos compañero. [0:24] Voy octavo en la lista. [0:25] ¿Ya cerraste? Sí, ya cerré. [0:27] ¿Con quién cerraste? [0:28] Ah... [0:31] Pero octavo, ¿en qué lista? [0:34] Y, a mí me dijeron en una, o sea... [0:37] ¿Vas octavo en la lista? Sí, yo dije que sí porque... [0:39] ¿Diputado o senador? [0:41] Y estamos viendo... ¿Octavo senador hay? [0:44] Ah no, me pareció. No, octavo senador no. [0:47] Quizás hay mucha gente que no lo sabe, pero ya que hablamos de la foto de Olivos, vos que sos quien sacó la foto, ¿qué no puedes contar de ese día que por ahí no se vio? [0:58] Y bueno, a ver, había mucha más gente. [1:00] A vos te borré con Photoshop porque digo se le viene un quilombo a este. [1:08] Mirá ahí tenés, ahí tienen un dron. Bueno, esto lo manda el gobierno, los están filmando a todos. [1:22] Recién hacía el equipo de redes hacía unas preguntas a quienes charlamos acá y me preguntaban: ¿Quién te conoce más, tu algoritmo o tu familia? La primera respuesta fue el algoritmo, pero rápidamente me corregí y dije bueno no, probablemente el algoritmo conoce de algo, pero el algoritmo no conoce cuáles son mis inflexiones de voz cuando estoy por reírme o por llorar, no conoce mi olor, no conoce un montón de cosas... [1:47] un montón de toda la disponibilidad que el cuerpo también es una gran maquinaria de entendimiento que tiene a disposición para esa construcción.",
+ "afirmaciones": [
+  {
+   "texto": "Me afilié al partido justicialista y voy de candidato octavo en la lista",
+   "quien": "Rechi",
+   "minuto": "0:18",
+   "dato": "Octavo en la lista",
+   "se_puede_contrastar": true,
+   "con_que": "Listas oficiales de candidatos presentadas ante la junta electoral"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El cuerpo humano y su corporalidad superan al algoritmo en el conocimiento integral de una persona.",
+   "quien": "Rechi",
+   "datos_citados": [
+    "Inflexiones de voz",
+    "Olor",
+    "Disponibilidad corporal"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El ida y vuelta picante y las respuestas ingeniosas del invitado",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Un sector del público en comentarios",
+    "que_los_enoja": "Que voten todo ok a Milei o cuestionan que paguen para ver eso",
+    "nivel": 3
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan si son verdaderamente artistas o políticos y critican el formato de entrevista.",
+  "pelea": "Discusión sobre la validez del contenido de entretenimiento político frente a la realidad económica.",
+  "palabras_del_publico": [
+   "genio",
+   "dupla",
+   "hermosos",
+   "inteligente",
+   "cracks"
+  ],
+  "que_se_compartte": "Los momentos de remate irónico y la química entre los dos conductores.",
+  "humor": "Chistes sobre afiliaciones políticas truchas, fotos de Olivos y Photoshop."
+ },
+ "miniatura": {
+  "texto": "VIENE UN QUILOMBO A ESTE",
+  "palabras": 5,
+  "cara": "El entrevistador riéndose a carcajadas con la boca abierta",
+  "encuadre": "Primer plano enfocado en la cara del entrevistador riendo",
+  "colores": "Fondo rosa, letras blancas",
+  "recursos": [
+   "logo del medio arriba a la izquierda",
+   "texto en pantalla"
+  ],
+  "por_que_hace_tocar": "La risa exagerada y genuina del protagonista genera curiosidad por saber qué causó tanta gracia."
+ },
+ "id": "65fn8hHDxBQ",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "DIGITALIDAD, LOCURA Y AMOR | CAD",
+ "fecha": "2026-11-22T01:00:12Z",
+ "vistas": 122812,
+ "likes": 3380,
+ "comentarios": 59,
+ "dur": 116,
+ "formato": "corto",
+ "x": 14.91,
+ "x_debate": 0.43,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=65fn8hHDxBQ",
+ "analizado": "2026-12-12T08:42:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -75,5 +75,35 @@
  "x_debate": 0.8,
  "url": "https://www.youtube.com/watch?v=Y4FaTqijjWI",
  "analizado": "2026-12-11T09:00:40-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "Una diputada jurando pidiendo por la libertad de Cristina Fernández de Kirchner frente a Martín Menem.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes kirchneristas y peronistas",
+    "que_los_enoja": "Que los Menem y funcionarios del gobierno actual estén en el poder, manejen negocios del Estado y no estén presos, mientras consideran que Cristina es inocente y está injustamente presa.",
+    "nivel": 10
+   },
+   {
+    "quien_se_enoja": "Opositores al kirchnerismo / votantes del gobierno actual",
+    "que_nos_enoja": "Que la diputada defienda y ampare a una persona condenada por la justicia, usando el juramento para cuestiones políticas en lugar de jurar por la patria.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se acusan mutuamente de corrupción, de que los políticos actuales (Menem, Milei, Caputo, Adorni) o los anteriores (Cristina) deben estar presos, y cuestionan la validez de la justicia.",
+  "pelea": "Discuten sobre quiénes son los verdaderos corruptos y ladrones, si el gobierno actual (los Menem, Milei) o el kirchnerismo (Cristina Fernández), y si la expresidenta es inocente o una delincuente condenada.",
+  "palabras_del_publico": [
+   "CRISTINA LIBRE",
+   "INOCENTE",
+   "Menem chorros",
+   "los Menem y los Miley tienen que estar presos",
+   "delincuente",
+   "coimas",
+   "Pobre gente ciega",
+   "Nadie jura por la patria ?"
+  ],
+  "que_se_comparte": "El pedido de libertad para Cristina Fernández y el reclamo de que los Menem y el gobierno actual deberían estar presos.",
+  "humor": "Ironías sobre que Cristina estará libre 'mañana', burlas pidiendo que 'sueñen' con su liberación y comentarios sarcásticos sobre payasos."
+ }
 }
