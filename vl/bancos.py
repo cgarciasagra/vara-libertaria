@@ -46,7 +46,7 @@ def es_apta(im, q):
                   "Respondé SOLO un JSON {\"apta\": true|false, \"motivo\": \"...\"}. apta=false si muestra o alude a: víctimas, "
                   "desaparecidos, memoriales, carteles de derechos humanos o de 'Nunca Más', fotos de personas fallecidas, muerte, "
                   "heridos, sangre, funerales, cementerios, tragedias, atentados, guerra, niños, desnudos, símbolos de odio, "
-                  "religión usada como burla, o si no tiene nada que ver con lo buscado. Si lo buscado nombra a una persona, tiene que ser ESA persona (no un homónimo: José López ≠ José López Portillo) o una escena del hecho, no otra gente." % q)
+                  "religión usada como burla, o si no tiene nada que ver con lo buscado. También apta=false si NO es una fotografía real y actual: dibujo, caricatura, grabado, pintura, ilustración, historieta, afiche antiguo o foto en blanco y negro de época (regla del dueño: nunca caricaturas). Si lo buscado nombra a una persona, tiene que ser ESA persona (no un homónimo: José López ≠ José López Portillo) o una escena del hecho, no otra gente." % q)
         txt = _gemini_vision([{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
                               {"text": pedido}], cfg())
         m = re.search(r"\{.*\}", txt, re.S)
@@ -207,6 +207,18 @@ def variantes(q):
             and os.path.exists(os.path.join(RAIZ, ind[k]["archivo"]))]
 
 
+ARTE_VIEJO = re.compile(r"caricatur|cartoon|engrav|etching|lithograph|print made by|published by|grabado|litograf|"
+                        r"ilustraci|illustration|drawing|dibujo|painting|pintura|oil on canvas|óleo|watercolou?r|acuarela|"
+                        r"gillray|cruikshank|daumier|hogarth|punch magazine|\b1[5-8]\d\d\b|\b19[0-5]\d\b|siglo xi|century", re.I)
+
+
+def es_arte_viejo(v):
+    """Grabado, caricatura, pintura u obra antigua (no las imágenes de IA, que son fotos hiperrealistas)."""
+    if not v or v.get("dibujo") or str(v.get("archivo", "")).split("/")[-1].startswith("dibujo-"):
+        return False
+    return bool(ARTE_VIEJO.search(" ".join(str(v.get(k, "")) for k in ("credito", "url", "pagina", "titulo", "descripcion", "autor"))))
+
+
 def buscar(q, evitar=(), variedad=3):
     """Devuelve el nombre de catálogo de una foto de apoyo para la búsqueda q (o None).
     ANTES guardaba UNA sola foto por búsqueda: todos los bloques sobre Milei terminaban con la misma foto de Commons,
@@ -216,7 +228,8 @@ def buscar(q, evitar=(), variedad=3):
     if len(q) < 3:
         return None
     from .imagenes import menos_usada
-    hechas = variantes(q)
+    cat0 = catalogo()
+    hechas = [k for k in variantes(q) if not es_arte_viejo(cat0.get(k))]    # las caricaturas viejas guardadas, nunca más
     libres = [k for k in hechas if k not in evitar]
     if libres and (len(hechas) >= variedad or len(libres) > 1 or os.environ.get("VL_SIN_RED")):
         return menos_usada(libres)
@@ -263,6 +276,8 @@ def _bajar(q, ind, excluir=(), n_ya=0, motores=None, persona=None):
                 break
         if hallado:
             break
+    if hallado:   # 11/12 (dueño: "nunca esas caricaturas, jamás"): fuera grabados, caricaturas, pinturas y obras antiguas
+        hallado = [x for x in hallado if not ARTE_VIEJO.search(" ".join(str(v) for v in x.values()))] or None
     if not hallado:
         if not n_ya:
             log("Sin foto libre para: %s" % q)

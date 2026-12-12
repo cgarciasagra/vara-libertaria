@@ -498,13 +498,26 @@ def _fondo_lugar(p, n, cat):
         try:
             from . import dibujos, bancos
             clave_l = slug(lugar, 30)
-            previo = next((k for k, v in bancos.catalogo().items() if v.get("dibujo") and v.get("lugar_placa") == clave_l), None)
-            if not previo and dibujos.activo():
+            # 11/12 (dueño: "hay que variar siempre"): hasta 3 fondos distintos por lugar (otro encuadre y otra luz cada uno);
+            # después rotan, el menos usado primero. Así el mismo lugar no repite siempre la misma imagen.
+            from . import imagenes as _im
+            previos = [k for k, v in bancos.catalogo().items() if v.get("dibujo") and v.get("lugar_placa") == clave_l]
+            previo = None
+            if len(previos) < 3 and dibujos.activo():
                 desc = dibujos.escena_en_ingles("Lugar: %s (Argentina). Noticia: %s" % (lugar, n.get("titulo", "")))
                 if desc:
-                    previo = dibujos.dibujar(desc + ", wide establishing shot, empty center for a portrait in the foreground")
+                    toma = ("wide establishing shot, golden hour light", "medium shot from a low angle, dramatic evening light",
+                            "detail shot with shallow depth of field, cool morning light")[len(previos)]
+                    previo = dibujos.dibujar(desc + ", " + toma + ", empty center for a portrait in the foreground")
                     if previo:
                         ind = bancos.catalogo(); ind[previo]["lugar_placa"] = clave_l; bancos._guardar(ind)
+            if not previo and previos:
+                previo = _im.menos_usada(previos)
+            if previo and not os.environ.get("VL_PRUEBA"):
+                try:
+                    _im.marcar_usadas({"beats": [{"imagen": previo}]})
+                except Exception:
+                    pass
             if previo:
                 v = bancos.catalogo().get(previo) or {}
                 ruta = os.path.join(os.path.dirname(MOTOR), v.get("archivo", "-"))
@@ -645,7 +658,9 @@ def producir(prueba=False, muestra=False):
                 duelo = elegir_duelo(n, p)
             except Exception as e:
                 log("Duelo no disponible:", str(e)[:200])
-        if not duelo and (c.get("placas") or {}).get("escenas", True):
+        # 1 de cada 5 placas sale con la foto completa (variedad, y el aprendizaje compara: el tipo de fondo queda anotado)
+        prob = float((c.get("placas") or {}).get("escenas_prob", 0.8))
+        if not duelo and (c.get("placas") or {}).get("escenas", True) and (random.random() < prob or os.environ.get("VL_PRUEBA")):
             try:
                 escena = elegir_escena(n, p)
             except Exception as e:
