@@ -481,7 +481,10 @@ class Elector:
             v = self.video_hd(escena=desc) or self.vieja(escena=desc)
             if v:
                 out.append(v)
-        if len(out) < n:
+        # 11/12 (dueño): ya NO se buscan fotos de cosas en la web (traían fotos al azar, viejas, de otro país o caricaturas
+        # y rompían la estética). Si Cloudflare no pudo y no hay escena aprobada ni toma propia, el bloque queda con el
+        # objeto o el fondo de la marca. Las personas siguen siendo SIEMPRE fotos reales verificadas.
+        if len(out) < n and os.environ.get("VL_ESCENAS_WEB"):
             out += self._fotos_escena(desc, n - len(out))
         return out[:n]
 
@@ -730,7 +733,9 @@ def _cara_rival(el, g, noticia, c, protagonista):
                 m["_persona"] = slug(nombre, 40)
                 log("Portada: abajo va %s (el otro lado de la noticia)" % nombre)
         if not m and grupo:
-            m = el.banco(grupo)          # foto REAL de Commons, con el control de la IA (que ilustre el tema)
+            # 11/12 (dueño): el grupo (jubilados, piqueteros…) sale de las escenas aprobadas o de una imagen IA hiperrealista
+            # verificada; ya no de una foto al azar de la web
+            m = (el._biblioteca(grupo, 1) or el._dibujos(grupo, 1) or [None])[0]
             if m:
                 log("Portada: abajo va el grupo «%s»" % grupo)
         if m:
