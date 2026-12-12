@@ -13,6 +13,7 @@ from . import github, aprender, meta, youtube
 
 APROBAR = re.compile(r"^\s*(publicar|publicalo|ok|okey|si|sí|dale|aprobado|aprobar|ahora)\b", re.I)
 DESCARTAR = re.compile(r"^\s*(descartar|descartalo|no|rechazar|borrar)\b", re.I)
+PORTADA_NO = re.compile(r"^\s*portada\s*(no\b|mal\b|fea\b|cambiar\b|cambiala\b|sin\b|:)", re.I)   # 12/12: se aprueba aparte
 
 
 def _por_que_fragmento(r):
@@ -38,6 +39,25 @@ def _por_que_fragmento(r):
     return out
 
 
+def _rechazar_portada(r, txt):
+    """El reel sigue su curso (lo decide 'publicar' o 'descartar'); la portada diseñada no se usa: las redes toman el
+    primer cuadro del video. El motivo queda como lección para las próximas portadas (vl/lecciones.py)."""
+    if r.get("portada_rechazada"):
+        return
+    motivo = re.sub(r"^\s*portada\s*(no|mal|fea|cambiar|cambiala|sin)?\s*:?\s*", "", github.motivo(txt) or txt, flags=re.I).strip()
+    r["portada"] = False
+    r["portada_rechazada"] = motivo or "sin motivo"
+    try:
+        from . import lecciones
+        if motivo:
+            lecciones.agregar("Portada: " + motivo, "portada rechazada en el aviso de %s" % r["id"])
+    except Exception:
+        pass
+    github.comentar(r["issue"], "🖼️ Portada rechazada: el reel sale sin esa portada%s." % (
+        " y el motivo queda como regla para las próximas" if motivo else ""))
+    log("Portada rechazada", r["id"], motivo[:120])
+
+
 def _cuerpo(r, url_video):
     c = cfg()
     dt = desde_iso(r["programado"])
@@ -54,9 +74,26 @@ def _cuerpo(r, url_video):
         "", "**📰 Noticia:** [%s](%s) — %s (%d diarios)" % (n["titulo"], n.get("link") or "#", n["fuente"], len(n.get("fuentes") or [1])),
         ] + _por_que_fragmento(r) + [
         "", "**Guion:**", "```", guion, "```",
-        "**Texto de la publicación:**", "```", r["caption"], "```", "---",
+        "**Texto de la publicación:**", "```", r["caption"], "```",
+        ] + _seccion_portada(r) + ["---",
         "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo` · "
-        "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)", "", "_%s_" % nota])
+        "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)",
+        "**La portada se aprueba aparte:** si el reel está bien pero la portada no, respondé `portada no: motivo` "
+        "(el reel sale igual, sin esa portada, y el motivo queda como regla para las próximas).", "", "_%s_" % nota])
+
+
+def _seccion_portada(r):
+    """12/12 (dueño): la portada viaja en el mismo mail que el reel, para aprobar uno y el otro no."""
+    if not r.get("portada"):
+        return []
+    try:
+        url = github.url_asset(r["id"] + ".jpg")
+    except Exception:
+        url = None
+    if not url:
+        return []
+    return ["", "**🖼️ Portada** (es lo primero que se ve en el perfil y en YouTube):", "", "![portada](%s)" % url, "",
+            "[Ver la portada en grande](%s)" % url, ""]
 
 
 def subir_pendientes():
@@ -101,6 +138,14 @@ def leer_respuestas(est):
                 if com.get("author_association") not in ("OWNER", "MEMBER", "COLLABORATOR"):
                     continue
                 txt = com.get("body", "")
+                lineas = txt.splitlines()
+                for k, linea in enumerate(lineas):           # la portada se decide aparte, en su propia línea
+                    if PORTADA_NO.search(linea):
+                        _rechazar_portada(r, linea)
+                        txt = "\n".join(lineas[:k] + lineas[k + 1:]).strip()
+                        break
+                if not txt:
+                    continue
                 if DESCARTAR.search(txt):
                     decision = ("descartar", txt)
                 elif APROBAR.search(txt):
