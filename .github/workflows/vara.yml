@@ -131,7 +131,7 @@ jobs:
                               pip install -q -r requirements.txt && python -m vl.placas producir
                             fi ;;
             semanal)        python -m vl.semanal ;;
-            medir)          python -m vl.medir; python -m vl.placas medir ;;
+            medir)          python -m vl.medir; python -m vl.placas medir; python -m vl.salud || true ;;   # 12/12: salud de todas las cuentas, cada mañana
             comentarios)    python -m vl.comentarios; python -m vl.medir; python -m vl.placas medir ;;
             # GitHub cancela la tarea que estaba ESPERANDO turno cuando llega otra al mismo grupo: si esta pasada rápida
             # canceló una publicación de las :32/:02, la hace ella misma (si no hay nada para publicar, tarda segundos)

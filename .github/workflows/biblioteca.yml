@@ -28,7 +28,7 @@ jobs:
       GEMINI_API_KEY_ESTUDIO_3: ${{ secrets.GEMINI_API_KEY_ESTUDIO_3 }}
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      VL_BIB_VIDEOS: ${{ vars.VL_BIB_VIDEOS || '8' }}
+      VL_BIB_VIDEOS: ${{ vars.VL_BIB_VIDEOS || '18' }}   # 12/12: 18 por tanda × 8 tandas = 144 por día (techo de la clave del estudio: 150)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
