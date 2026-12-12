@@ -1,0 +1,106 @@
+{
+ "tema": "El truco que usaba Marcelo de Bellis para no reírse en las grabaciones con Guillermo Francella",
+ "es_politico": false,
+ "gancho": {
+  "texto": "había cosas que nos pasaban Luisana, se reía... [0:00]",
+  "visual": "Invitado hablando en estudio de streaming con micrófono, subtítulos llamativos en pantalla y logo de Smirnoff",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera intriga sobre anécdotas de un programa clásico y muy querido por la audiencia."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El invitado introduce que había cosas graciosas y anécdotas de grabación."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "Explica cómo Guillermo Francella redoblaba la apuesta cuando los veía tentados."
+  },
+  {
+   "seg": 22,
+   "funcion": "giro",
+   "que_pasa": "Revela el doloroso truco físico que utilizaba para evitar tentarse en escena."
+  },
+  {
+   "seg": 36,
+   "funcion": "remate",
+   "que_pasa": "Cierra la anécdota explicando el sufrimiento y la complicidad detrás de cámara."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 54,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, anecdótica, expresiva y con toques de humor."
+ },
+ "recursos": [
+  "subtitulos grandes centrados",
+  "marca de agua Smirnoff",
+  "cortes y reacciones de los panelistas",
+  "zoom in en la cara del invitado"
+ ],
+ "tono": "Humorístico, nostálgico y distendido",
+ "remate": "Estaba... era tremendo.",
+ "que_comentan": "La gran mayoría se indigna por las interrupciones constantes de los panelistas que no dejan hablar al invitado, y otros destacan el carisma de Francella y los trucos del actor.",
+ "formula": "Anécdota de un clásico de la TV + revelación de un secreto detrás de escena + reacción del panel",
+ "por_que_funciono": [
+  "Nostalgia pura de una serie icónica argentina (Casados con Hijos).",
+  "Revelación de un detalle curioso que los espectadores atentos ya habían notado.",
+  "Dinámica cómica y anécdota contada con mucha gracia por su propio protagonista."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Había cosas que nos pasaban Luisana, se reía...\n[0:03] Hay muchas escenas que se veían al aire... son cosas que imagínense las en las que no se vio.\n[0:08] Y Flor también.\n[0:09] Imposible no reírte ahí.\n[0:10] Guillermo te triplicaba la apuesta, porque si te veía riéndote... te retaba pero te ponía tres fichas más.\n[0:18] Claro, lo hacía más grande.\n[0:20] Entonces yo dije, bueno, ¿qué tengo que hacer para no reírme?\n[0:22] ¿Te mordías el labio?\n[0:23] No, me hundía el ojo.\n[0:25] Entonces, hay un montón de escenas que vos me vas a ver así, y yo estoy produciéndome un dolor.\n[0:31] Es verdad.\n[0:32] Y después veía nublado.\n[0:35] Claro, cuando yo recién, imagínate, no lo conocía tanto, me decía 'veni por favor, vamos al control, fíjate este modín' y yo estaba '¿te estás riendo?' digo 'no, no' 'Marcelo, me subestimaste, te estás riendo'\n[0:48] Digo 'puede ser, no, puede ser, no, no te podés reír'.\n[0:50] Entonces yo digo 'me muero'.\n[0:53] Estaba... era tremendo.",
+ "publico": {
+  "que_dispara": "La anécdota de Marcelo de Bellis sobre Casados con Hijos y las constantes interrupciones de los integrantes del streaming.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "La gran mayoría de los espectadores",
+    "que_los_enoja": "Que los panelistas interrumpan y hablen encima del invitado todo el tiempo sin dejarlo desarrollar.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "N/A",
+  "pelea": "Audiencia enojada vs panelistas egocéntricos que no dejan hablar.",
+  "palabras_del_publico": [
+   "NO SE PUEDEN CALLAR LA BOCA",
+   "GENTE INSOPORTABLE Y EGOCENTRICA",
+   "Dejen hablar",
+   "Inmirable el programa",
+   "Dardo un genio"
+  ],
+  "que_se_compartte": "La revelación de por qué se apretaba el ojo en las escenas.",
+  "humor": "Las referencias a Dardo, María Elena y Casados con Hijos."
+ },
+ "miniatura": {
+  "texto": "EL TRUCO QUE DESCUBRIÓ DE BELLIS PARA NO TENTARSE CON FRANCELLA",
+  "palabras": 11,
+  "cara": "Marcelo de Bellis con los ojos cerrados y tocándose la cara con gesto de dolor o concentración",
+  "encuadre": "Primer plano",
+  "colores": "Rosa, blanco y negro",
+  "recursos": [
+   "texto central en pantalla"
+  ],
+  "por_que_hace_tocar": "Muestra al invitado en una expresión muy particular y promete revelar un secreto de grabación de una serie famosa."
+ },
+ "id": "oVM7XIwBV4I",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "EL MAYOR SECRETO DE CASADOS CON HIJOS",
+ "fecha": "2026-12-01T00:00:10Z",
+ "vistas": 924912,
+ "likes": 18083,
+ "comentarios": 145,
+ "dur": 55,
+ "formato": "corto",
+ "x": 19.95,
+ "x_debate": 0.64,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=oVM7XIwBV4I",
+ "analizado": "2026-12-12T00:09:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,152 @@
+{
+ "tema": "Entrevista callejera a un inmigrante senegalés opinando sobre la situación económica de Argentina y los funcionarios del gobierno",
+ "es_politico": true,
+ "gancho": {
+  "texto": "La gente lo votaron. Entonces hay que fumarla también, ¿no?",
+  "visual": "Primer plano en blanco y negro de un hombre negro con gorra hablando frente al micrófono de C5N con texto destacado",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga y contraste inmediato al ver a un extranjero hablando de la política local con tanta franqueza y resignación popular."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistado afirma que la gente votó al gobierno y ahora hay que aguantarlo."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "El periodista le pregunta por la situación económica del país."
+  },
+  {
+   "seg": 6,
+   "funcion": "prueba",
+   "que_pasa": "El hombre describe que la cosa está muy dura y se complica comprar comida."
+  },
+  {
+   "seg": 13,
+   "funcion": "contexto",
+   "que_pasa": "Comenta que es de África, Senegal, y hace 18 años que vive en Argentina."
+  },
+  {
+   "seg": 34,
+   "funcion": "giro",
+   "que_pasa": "El entrevistado arremete contra las declaraciones de Caputo diciendo que habla cualquier cosa."
+  },
+  {
+   "seg": 53,
+   "funcion": "remate",
+   "que_pasa": "Confiesa su afinidad por Cristina y reafirma que la democracia es aceptar el resultado y aguantar."
+  },
+  {
+   "seg": 135,
+   "funcion": "cierre",
+   "que_pasa": "Cierre con placa institucional de C5N."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 96,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Habla con acento extranjero marcado, ritmo pausado pero firme, tono reflexivo y directo"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto dinámico en pantalla resaltando frases",
+  "micrófono con logo del medio",
+  "alternancia entre plano y contraplano del periodista"
+ ],
+ "tono": "Crítico, popular, reflexivo y directo",
+ "remate": "La democracia no toca, es la que toca. Y hay que fumarla.",
+ "que_comentan": "Los usuarios elogian la inteligencia, claridad y objetividad del inmigrante para ver la realidad del país mejor que muchos nativos, destacando su humildad y apoyo a Cristina.",
+ "formula": "Inmigrante extranjero con calle + crítica económica sin pelos en la lengua + elogio a Cristina",
+ "por_que_funciono": [
+  "El contraste de ver a un extranjero opinando con más lucidez que muchos argentinos.",
+  "La naturalidad y franqueza con la que describe la dureza de la crisis económica.",
+  "El toque de humor y resignación popular en la frase 'hay que fumarla'."
+ ],
+ "chicanas": [
+  {
+   "texto": "Caputo habla cualquier cosa... viene la lluvia habla otra cosa, viene el Papa habla otra cosa",
+   "autor": "El entrevistado senegalés",
+   "blanco": "Luis Caputo",
+   "minuto": "0:34",
+   "contexto": "Hablando sobre las declaraciones de los funcionarios económicos",
+   "tipo": "exageracion",
+   "por_que funciona": "Compara la imprevisibilidad del ministro con cambios climáticos o figuras religiosas con total frescura."
+  }
+ ],
+ "transcripcion": "[0:00] La gente lo votaron. Entonces hay que fumarla también, ¿no? [0:04] Vengo a preguntar por la situación económica, ¿cómo la viene llevando? [0:06] La cosa está medio... duro el país, la verdad. Estamos haciendo cualquier cosa, pero está medio dura la cosa. [0:13] ¿De dónde sos? De África, Senegal. [0:15] ¿Hace mucho estás acá en Argentina? [0:16] Sí, hace como 18 años. Estamos luchando día a día. Está complicada la cosa. [0:20] ¿En dónde notas que está difícil? [0:22] A veces vas uno al mercado, está complicado para comprar todas las cosas que uno quiere. [0:27] ¿Para comer y eso? [0:28] Sí, es complicado, complicado, la verdad. [0:31] ¿No son los mejores 18 meses que has vivido en la Argentina estos? [0:34] No, no, no, Caputo habla cualquier cosa... [0:53] Sí, obvio, sí, ya sé, Caputo si está lloviendo dice 'el problema de la economía que hay es la lluvia'. [1:03] ¿No te gusta este gobierno? [1:05] No, pero de verdad te digo la verdad, yo soy muy de Cristina... [1:25] La gente lo votaron, entonces hay que fumarla también, ¿no? [1:32] Democracia es la que toca.",
+ "afirmaciones": [
+  {
+   "texto": "El país está muy duro y se complica para comprar comida",
+   "quien": "El entrevistado senegalés",
+   "minuto": "0:06",
+   "dato": "La situación económica es muy complicada para la canasta básica",
+   "se_puede_contrastar": true,
+   "con_que": "Índices de inflación y pobreza del INDEC"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La economía está complicada y la gente eligió este camino democráticamente, por lo que hay que afrontarlo.",
+   "quien": "El entrevistado senegalés",
+   "datos_citados": [
+    "18 años viviendo en el país",
+    "Dificultades en el mercado para comprar alimentos"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La lucidez del extranjero al describir la crisis económica y su sinceridad política.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes opositores al gobierno actual",
+    "que_los_enoja": "La situación de ajuste y que no alcance para vivir",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Destacan que un extranjero entiende mejor la realidad social que muchos argentinos.",
+  "pelea": "Discusión sobre si la situación económica actual es insostenible o producto de una herencia recibida.",
+  "palabras_del_publico": [
+   "inteligente",
+   "la tiene más clara",
+   "genio",
+   "hay que fumarla",
+   "no alcanza"
+  ],
+  "que_se_compartte": "La frase sobre la dificultad económica y la reflexión final sobre la democracia.",
+  "humor": "Chistes sobre 'fumarse' la situación y bromas pidiendo documentos al entrevistado."
+ },
+ "miniatura": {
+  "texto": "Caputo habla cualquier cosa",
+  "palabras": 4,
+  "cara": "Hombre negro con gorra mirando serio y hablando hacia el micrófono",
+  "encuadre": "Primer plano",
+  "colores": "Fondo rojo y negro con letras blancas y recuadro negro",
+  "recursos": [
+   "logo del medio C5N",
+   "recuadro de texto destacado"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad e indignación anticipada por la frase fuerte dirigida a un ministro del gobierno."
+ },
+ "id": "w5OYwqnQFCU",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "“Caputo habla cualquier cosa”",
+ "fecha": "2026-11-16T23:39:20Z",
+ "vistas": 40379,
+ "likes": 1412,
+ "comentarios": 114,
+ "dur": 99,
+ "formato": "corto",
+ "x": 6.2,
+ "x_debate": 1.46,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=w5OYwqnQFCU",
+ "analizado": "2026-12-12T00:08:15-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}
