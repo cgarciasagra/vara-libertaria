@@ -599,11 +599,14 @@ def chicanas_del_mapa():
     n = 0
     for r in escucha.leer_mapa(24 * 13):
         for m in r.get("momentos", []):
-            if (m.get("tipo") in ("chicana", "humor", "jab", "contradiccion", "contradiction", "confesion", "confession")
+            if ((m.get("tipo") in ("chicana", "humor", "jab", "contradiccion", "contradiction", "confesion", "confession")
+                 or str(m.get("tipo") or "").startswith("domada"))
                     and float(m.get("nota") or 0) >= 7 and m.get("cita")):
                 guardar_chicana({"texto": m["cita"], "autor": m.get("quien", ""), "blanco": "", "contexto": m.get("tema", ""),
                                  "tipo": m.get("tipo", ""), "por_que_funciona": m.get("por_que_explota", ""), "fuente": "%s, %s" % (r.get("programa", ""), r.get("medio", "")),
-                                 "fecha": str(r.get("fecha", ""))[:10], "bando": r.get("bando", ""), "fuerza": m.get("nota"),
+                                 "fecha": str(r.get("fecha", ""))[:10], "fuerza": m.get("nota"),
+                                 # la domada pasa en el programa del rival, pero el que la hace es de nuestro lado: es modelo de tono
+                                 "bando": "afin" if str(m.get("tipo") or "").startswith("domada") else r.get("bando", ""),
                                  "origen": "radio", "clip": m.get("clip", "")}, "r-%s-%s" % (r["id"], m.get("inicio", "")))
                 n += 1
     return n
