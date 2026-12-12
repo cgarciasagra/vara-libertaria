@@ -538,11 +538,11 @@ class Elector:
     # (Flux no entiende negaciones: "sin banderas" DIBUJA banderas. Todo en positivo; la verificación descarta lo que se cuele.)
     PAIS = {"es": "in Argentina, Argentine architecture and streets, plain unmarked walls and surfaces",
             "en": "in Washington D.C., United States, plain unmarked walls and surfaces"}
-    VERIFICAR = {"es": " Si aparece CUALQUIER bandera, escudo, mapa o letras/carteles legibles, NO sirve (la IA los dibuja mal). Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
+    VERIFICAR = {"es": " Tiene que ser una FOTO realista y actual: si es una caricatura, un grabado, una pintura, un dibujo o una ilustración, NO sirve (regla del dueño: nunca). Si aparece CUALQUIER bandera, escudo, mapa o letras/carteles legibles, NO sirve (la IA los dibuja mal). Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
                        "una bandera argentina SIN el sol dorado en el centro de la franja blanca, con azul oscuro en vez de "
                        "celeste, con las franjas en VERTICAL (11/12: salió una así colgada de un atril; la argentina tiene las "
                        "tres franjas HORIZONTALES: celeste arriba, blanca al medio, celeste abajo), o una cara reconocible, NO sirve.",
-                 "en": " If it shows ANY flag, emblem, map or readable letters/signs, it does NOT work. It must look like the United States; if it shows another country's landmarks or flags, or a "
+                 "en": " It must be a realistic, current PHOTO: a caricature, engraving, painting, drawing or illustration does NOT work. If it shows ANY flag, emblem, map or readable letters/signs, it does NOT work. It must look like the United States; if it shows another country's landmarks or flags, or a "
                        "recognizable face, it does NOT work."}
 
     def _dibujos(self, desc, n):
