@@ -751,12 +751,27 @@ def para_el_guion(idioma="es", tema=""):
     chs = chicanas()
     if chs:
         tt = set(re.findall(r"[a-z]{5,}", norm(tema)))
-        rel = sorted(chs, key=lambda x: (-(len(tt & set(re.findall(r"[a-z]{5,}", norm(x.get("texto", "") + " " + x.get("contexto", "")))))),
-                                         -float(x.get("fuerza") or 0)))[:14]
-        L.append(("ZINGER ARCHIVE (tone reference; if you quote one, it must be verbatim and credited to its author; never pass it off as ours):" if en else
-                  "ARCHIVO DE CHICANAS (referencia de tono; si citás una, textual y con el crédito de quien la dijo; nunca como propia):"))
-        for x in rel:
-            L.append('- "%s" — %s (%s, %s) · contra: %s' % (x.get("texto", "")[:200], x.get("autor", ""), x.get("fuente", ""), x.get("fecha", ""), x.get("blanco", "")))
+
+        def _rel(x):
+            return (-(len(tt & set(re.findall(r"[a-z]{5,}", norm(x.get("texto", "") + " " + x.get("contexto", "")))))),
+                    -float(x.get("fuerza") or 0))
+        # 12/12 (dueño): el TONO se aprende de NUESTRO lado. Lo que tira el rival no es modelo: es material para dar vuelta con datos.
+        nuestras = sorted([x for x in chs if x.get("bando") != "opositor"], key=_rel)[:12]
+        del_rival = sorted([x for x in chs if x.get("bando") == "opositor"], key=_rel)[:6]
+        if nuestras:
+            L.append(("ZINGER ARCHIVE FROM OUR SIDE (TONE MODEL: this is how to hit the rival, with wit and a fact; copy the mechanics, "
+                      "never the words; if you quote one, verbatim and credited):" if en else
+                      "ARCHIVO DE CHICANAS DE NUESTRO LADO (MODELO DE TONO: así se le pega al rival, con gracia y con un dato; copiá la "
+                      "mecánica, nunca las palabras; si citás una, textual y con el crédito de quien la dijo):"))
+            for x in nuestras:
+                L.append('- "%s" — %s (%s, %s) · contra: %s' % (x.get("texto", "")[:200], x.get("autor", ""), x.get("fuente", ""), x.get("fecha", ""), x.get("blanco", "")))
+        if del_rival:
+            L.append(("WHAT THE RIVAL IS SAYING (NOT a tone model: material to TURN AROUND with irony and a verified fact; quote verbatim "
+                      "with who said it and rebut it with the material):" if en else
+                      "LO QUE TIRA EL RIVAL (NO es modelo de tono: es material para DAR VUELTA con ironía y un dato verificado; si lo citás, "
+                      "textual y con quién lo dijo, y la respuesta sale de los datos y las RESPUESTAS VERIFICADAS del material):"))
+            for x in del_rival:
+                L.append('- "%s" — %s (%s, %s)' % (x.get("texto", "")[:200], x.get("autor", ""), x.get("fuente", ""), x.get("fecha", "")))
     return "\n".join(L)
 
 
