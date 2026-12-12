@@ -256,7 +256,10 @@ def _sistema(p, c):
             "3. Se ataca lo que dicen y hacen, nunca rasgos de las personas (origen, religión, sexo, discapacidad, aspecto). "
             "Sin insultos, sin palabras que deshumanicen, sin llamar a la violencia ni al acoso.\n"
             "4. Nunca pidas comentarios, me gusta, compartir, seguir ni etiquetar (las redes lo castigan). La reacción la provoca el contenido.\n"
-            "5. Todo en castellano rioplatense, con voseo. Ni una palabra en inglés.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]}
+            "5. Todo en castellano rioplatense, con voseo. Ni una palabra en inglés.\n"
+            "6. NO somos un canal informativo: somos un canal PARTIDARIO (dueño, 11/12). Cada reel toma partido, tiene chicana y "
+            "dice algo que haga reaccionar al opositor. Prohibido el tono de agencia ('según Infobae', 'repudió', 'afirmó que no "
+            "tolerará'): si el rival dice algo, se lo da vuelta con ironía o con un dato que lo contradice.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]}
 
 
 RETENCION_ES = """CÓMO SE GANA LA RETENCIÓN (esto es lo que separa 300 vistas de 300.000):
@@ -760,6 +763,24 @@ def _nombrar_en_gancho(g0, en=False):
     log("Gancho: muestra a %s y no lo nombraba → en pantalla «%s»" % (p0, g0["pantalla"]))
 
 
+# 11/12 (dueño: "le falta chicana, es muy tibio, no es un canal informativo"): el texto de agencia se detecta y se devuelve
+# para reescribir (mismo criterio que en las placas). Solo en castellano.
+TIBIO_ES = (r"\bseg[uú]n (reportes|informes|fuentes|medios|la prensa|infobae|clar[ií]n|la naci[oó]n|el destape|p[aá]gina ?12|tn|perfil)",
+            r"\b(infobae|clar[ií]n|el destape|p[aá]gina ?12|perfil|tn|la naci[oó]n) (inform[oó]|report[oó]|inform(aron|an)|public[oó])",
+            r"\breportes? de prensa\b", r"\bgenera (debate|pol[eé]mica|posturas)\b", r"\bqu[eé] impacto (tendr[aá]|tiene|tienen|podr[ií]a)",
+            r"\bdiversas opiniones\b", r"\bse(ñ|n)alan que\b", r"\bse pronunci[oó] (sobre|tras)\b", r"\brepudi[oó] (los hechos|lo ocurrido)\b")
+
+
+def _tibio(g):
+    todo = norm(" ".join(str(b.get("voz") or "") + " " + str(b.get("pantalla") or "") for b in (g.get("beats") or [])[:4]))
+    for pat in TIBIO_ES:
+        m = re.search(norm(pat), todo)
+        if m:
+            return ("Tono de agencia ('%s'): somos un canal PARTIDARIO, no informativo. Tomá partido con chicana: dalo vuelta "
+                    "con ironía o con un dato que lo contradiga, para que el opositor reaccione." % m.group(0))
+    return None
+
+
 def verificar(g, mats, c, p, dur):
     from vl import clips
     from vl.comun import idioma_mal
@@ -775,6 +796,10 @@ def verificar(g, mats, c, p, dur):
     if beats[0].get("visual") != "gancho":
         beats[0]["visual"] = "gancho"
     _nombrar_en_gancho(beats[0], en)
+    if not en:
+        t = _tibio(g)
+        if t:
+            pr.append(t)
     if len((beats[0].get("voz") or "").split()) > 14:
         pr.append("the spoken hook is too long: max 12 words" if en else "el gancho hablado es largo: máximo 12 palabras")
     if len((beats[0].get("pantalla") or "").split()) > 8:
