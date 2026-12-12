@@ -230,6 +230,27 @@ def miniatura(video_id, jpg):
     log("Miniatura puesta en", video_id)
 
 
+def cambiar_titulo(video_id, titulo):
+    """12/12: corrige el título de un video ya publicado (lo usa vl/corregir.py). Lee el snippet y cambia solo el título."""
+    _gastar("leer")
+    tok = _token()
+    h = {"Authorization": "Bearer " + tok}
+    r = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet", "id": video_id}, headers=h, timeout=60)
+    items = r.json().get("items") or [] if r.status_code < 400 else []
+    if not items:
+        raise RuntimeError("No encontré el video %s: %s" % (video_id, r.text[:200]))
+    sn = items[0]["snippet"]
+    nuevo = {"title": _yt_texto(titulo, 400)[:100], "description": sn.get("description", ""), "categoryId": sn.get("categoryId", "25")}
+    if sn.get("tags"):
+        nuevo["tags"] = sn["tags"]
+    _gastar("lista")      # actualizar cuesta 50 unidades, igual que agregar a una lista
+    r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet"}, headers=h, timeout=60,
+                     json={"id": video_id, "snippet": nuevo})
+    if r.status_code >= 400:
+        raise RuntimeError(r.text[:300])
+    log("Título de YouTube corregido:", nuevo["title"])
+
+
 # ---------------------------------------------------------------------------
 # COMENTARIOS (para conversar con la gente, igual que en Instagram y Facebook)
 # ---------------------------------------------------------------------------
