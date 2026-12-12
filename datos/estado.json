@@ -7180,7 +7180,7 @@
   },
   "20261212-070855-una-denuncia-destapo-una-banda": {
    "id": "20261212-070855-una-denuncia-destapo-una-banda",
-   "estado": "pendiente",
+   "estado": "publicado",
    "creado": "2026-12-12T07:41:31-03:00",
    "programado": "2026-12-12T08:30:00-03:00",
    "hora": "08:30",
@@ -7577,7 +7577,19 @@
      "horas": 21.6
     }
    ],
-   "issue": 96
+   "issue": 96,
+   "aprobado_por_silencio": true,
+   "media_id": "17924131806536555",
+   "permalink": "https://www.instagram.com/reel/Dg2NliUPIxO/",
+   "facebook_id": "1014258124601501",
+   "facebook_post_id": "1041857249014458_122135226404847642",
+   "youtube_id": "h-4-qUzvzF4",
+   "youtube_t": "2026-12-12T08:38:38-03:00",
+   "publicado": "2026-12-12T08:38:40-03:00",
+   "borrar_video": "2026-12-15T08:38:41-03:00",
+   "respuestas_red": {
+    "fb": 0
+   }
   }
  },
  "brazos": {
@@ -7826,6 +7838,11 @@
     "ok": 0.0,
     "mal": 0.0,
     "usos": 1
+   },
+   "tierlist": {
+    "ok": 0,
+    "mal": 0.5,
+    "usos": 0
    }
   },
   "angulo": {
@@ -11750,7 +11767,7 @@
   },
   "placa-20261212-082923-el-ranking-de-la-semana": {
    "id": "placa-20261212-082923-el-ranking-de-la-semana",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-12T08:29:25-03:00",
    "programado": "2026-12-12T10:30:00-03:00",
    "hora": "10:30",
@@ -11822,7 +11839,8 @@
    },
    "brazos": [],
    "fondo": "diseno",
-   "issue": 97
+   "issue": 97,
+   "motivo_descarte": "demasiado texto"
   }
  },
  "fotos_pedidas": {
@@ -12691,12 +12709,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 0,
+  "publicaciones": 1,
   "nuevos": 0,
   "respondidos": 0,
-  "errores_lectura": 0,
+  "errores_lectura": 1,
   "sin_cupo": 0,
-  "t": "2026-12-12T08:27:33-03:00"
+  "t": "2026-12-12T08:38:48-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-12",
