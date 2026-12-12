@@ -60,6 +60,15 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 .min .frase{font-size:110px;line-height:1.0}
 .min #pie{font-size:22px;opacity:.75}
 #duelo{position:absolute;inset:0;z-index:-2;background:#050505}
+/* 11/12 (dueño): ESCENA. Protagonista recortado adelante, el criticado atrás (más chico y apagado), el lugar de fondo */
+#esc{position:absolute;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(900px 760px at 50% 32%,var(--bg2),var(--bg1) 75%)}
+#esc .lugar{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(5px) brightness(.5) saturate(.8)}
+#esc .tinte{position:absolute;inset:0;background:linear-gradient(160deg,var(--bg2),var(--bg1));mix-blend-mode:multiply;opacity:.55}
+#esc .luz{position:absolute;inset:0;background:radial-gradient(620px 520px at 38% 34%,rgba(255,255,255,.16),transparent 70%)}
+#esc img{position:absolute;display:block}
+#esc .b{filter:saturate(.55) brightness(.72) contrast(.95) blur(.6px) drop-shadow(0 20px 30px rgba(0,0,0,.55))}
+#esc .a{filter:drop-shadow(0 0 1.4px rgba(255,255,255,.9)) drop-shadow(0 0 22px rgba(255,212,0,.28)) drop-shadow(0 34px 44px rgba(0,0,0,.7))}
+#esc .piso{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55) 38%,rgba(0,0,0,.93) 70%,#000)}
 #duelo .pan{position:absolute;inset:0;overflow:hidden}
 #duelo .pan img{position:absolute;filter:saturate(1.1) contrast(1.06) brightness(1.04)}
 #duelo .pan.b img{filter:saturate(.8) contrast(1.08) brightness(.92)}
@@ -89,9 +98,11 @@ const MIN=S.tipo!=='tierlist'&&S.simple!==false;if(MIN){P.classList.add('min');i
 const HMAX=(S.foto||S.duelo)?440:720;
 // 11/12 (dueño): DUELO. El que habla a la izquierda, a quien apunta a la derecha, una grieta en el medio
 function duelo(D){
-  const W=1080,H=1350,G=18,box=[[0,560],[520,560]],cy=H*0.36;
+  const W=1080,H=1350,G=26,box=[[0,560],[520,560]],cy=H*0.36;
   const d=document.createElement('div');d.id='duelo';P.insertBefore(d,P.firstChild);
-  const pts=[];let x=540;for(let y=-20,i=0;y<=H+40;y+=95,i++){pts.push([x+(i%2?34:-34)+((i*37)%23-11),y])}
+  // 11/12 (dueño): grieta profesional: recorrido irregular (paso corto, desvío acumulado), ramitas y relieve
+  const rnd=(()=>{let z=(S.id||'v').split('').reduce((q,c)=>q*31+c.charCodeAt(0)>>>0,7);return()=>((z=(z*1103515245+12345)>>>0)/4294967296)})();
+  const pts=[];let x=540+(rnd()-.5)*40;for(let y=-30;y<=H+40;y+=26+rnd()*30){x+=(rnd()-.5)*46;x=Math.max(470,Math.min(610,x));pts.push([Math.round(x),Math.round(y)])}
   const pol=(dx,izq)=>{const z=pts.map(([x,y])=>(x+dx)+'px '+y+'px');return 'polygon('+(izq?['0 0',...z,'0 '+H+'px']:[W+'px 0',...z,W+'px '+H+'px']).join(',')+')'};
   [[D.a,'a',-G/2,true],[D.b,'b',G/2,false]].forEach(([L,k,dx,izq],j)=>{
     const p=document.createElement('div');p.className='pan '+k;p.style.clipPath=pol(dx,izq);d.appendChild(p);
@@ -103,10 +114,35 @@ function duelo(D){
       l=Math.min(bx,Math.max(bx+bw-iw*s,l));t=Math.min(0,Math.max(H-ih*s,t));
       Object.assign(im.style,{width:iw*s+'px',height:ih*s+'px',left:l+'px',top:t+'px'})})});
   const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('viewBox','0 0 '+W+' '+H);
-  sv.innerHTML='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="#D62828" stroke-width="5" stroke-linejoin="miter" style="filter:drop-shadow(0 0 10px rgba(214,40,40,.9))"/>';
+  const path=q=>'M'+q.map(p=>p.join(',')).join(' L');
+  let ramas='';for(let i=2;i<pts.length-2;i+=2+Math.floor(rnd()*3)){let [bx,by]=pts[i],q=[[bx,by]],dir=rnd()<.5?-1:1,n=2+Math.floor(rnd()*3);
+    for(let j=0;j<n;j++){bx+=dir*(14+rnd()*34);by+=(rnd()-.35)*34;q.push([Math.round(bx),Math.round(by)])}
+    ramas+='<path d="'+path(q)+'" stroke="#000" stroke-width="'+(6-0.8*n).toFixed(1)+'" fill="none" stroke-linecap="round" opacity=".85"/>'+
+           '<path d="'+path(q.map(([u,v])=>[u+1.4,v+1.2]))+'" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/>'}
+  const m=path(pts);
+  sv.innerHTML='<defs><filter id="bl" x="-50%" y="-5%" width="200%" height="110%"><feGaussianBlur stdDeviation="7"/></filter></defs>'+
+    '<path d="'+m+'" stroke="rgba(0,0,0,.9)" stroke-width="70" fill="none" filter="url(#bl)"/>'+
+    '<path d="'+m+'" stroke="#050505" stroke-width="'+(G+6)+'" fill="none" stroke-linejoin="round"/>'+
+    '<path d="'+path(pts.map(([u,v])=>[u-(G/2+3),v]))+'" stroke="rgba(255,255,255,.8)" stroke-width="3" fill="none" stroke-linejoin="round"/>'+
+    '<path d="'+path(pts.map(([u,v])=>[u+(G/2+3),v]))+'" stroke="rgba(255,255,255,.22)" stroke-width="1.5" fill="none" stroke-linejoin="round"/>'+
+    '<path d="'+m+'" stroke="var(--ac)" stroke-width="3" fill="none" opacity=".85" style="filter:drop-shadow(0 0 10px var(--ac)) drop-shadow(0 0 22px var(--ac))"/>'+ramas;
   d.appendChild(sv);const so=document.createElement('div');so.className='sombra';d.appendChild(so);
   ['foto','rayas','bg'].forEach(i=>document.getElementById(i).style.display='none');
 }
+function escena(E){
+  const W=1080,H=1350,d=document.createElement('div');d.id='esc';P.insertBefore(d,P.firstChild);
+  if(E.fondo){const l=document.createElement('div');l.className='lugar';l.style.backgroundImage='url('+E.fondo+')';d.appendChild(l)}
+  ['tinte','luz'].forEach(k=>{const x=document.createElement('div');x.className=k;d.appendChild(x)});
+  const pon=(src,cls,alto,ancla,top)=>{const im=new Image();im.className=cls;im.src=src;d.appendChild(im);
+    im.addEventListener('load',()=>{const r=im.naturalWidth/im.naturalHeight;let h=alto,w=h*r;
+      if(w>W*(cls==='a'?0.92:0.6)){w=W*(cls==='a'?0.92:0.6);h=w/r}
+      const l=ancla==='izq'?-W*0.02:ancla==='der'?W-w+W*0.03:(W-w)/2;
+      Object.assign(im.style,{width:w+'px',height:h+'px',left:l+'px',top:top+'px'})});return im};
+  if(E.b){pon(E.b,'b',600,'der',150);pon(E.a,'a',860,'izq',170)} else pon(E.a,'a',900,'centro',150);
+  const pi=document.createElement('div');pi.className='piso';d.appendChild(pi);
+  ['foto','rayas','bg'].forEach(i=>document.getElementById(i).style.display='none');
+}
+if(S.escena&&S.escena.a){escena(S.escena);P.classList.add('confoto')}
 if(S.duelo&&S.duelo.a&&S.duelo.b){duelo(S.duelo);P.classList.add('confoto')}
 if(S.credito){const cr=document.createElement('div');cr.id='cred';cr.textContent=S.credito;document.getElementById('P').appendChild(cr)}
 if(S.contexto&&!MIN)AJ.push([h('ctx',acento(S.contexto)),950,170,44,30]);
