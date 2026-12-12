@@ -141,7 +141,7 @@ def _desde_bancos(nombre):
     try:
         from vl import bancos
         if not bancos.variantes(nombre):
-            bancos.buscar(nombre)                     # la baja de Commons si todavía no estaba
+            bancos.foto_persona(nombre)                     # la baja de Commons si todavía no estaba
         cat = bancos.catalogo()
         out = []
         for k in bancos.variantes(nombre):
@@ -471,7 +471,7 @@ def hacer(nombre, clave, c, cupo, pedida=False):
     if cara is not None and b["solo_sin_foto_libre"] and not pedida:
         try:
             from vl import bancos
-            bancos.buscar(nombre)                     # que la foto libre quede en el banco para los reels
+            bancos.foto_persona(nombre)                     # que la foto libre quede en el banco para los reels
         except Exception:
             pass
         est["personas"][nombre] = {"estado": "tiene_foto_libre", "fecha": iso(), "autor": info.get("autor", ""),
