@@ -31,6 +31,10 @@ FORMATOS = {
         "pregunta_incomoda": "LA PREGUNTA INCÓMODA: una sola pregunta que el rival no puede contestar sin quedar mal, y por qué la esquiva.",
         "profecia": "PROFECÍA FALLIDA: lo que anunciaron que iba a pasar (con fecha y fuente) contra lo que pasó.",
         "detras": "LO QUE NO TE CONTARON: el dato o el detalle que el clip o la noticia se calla, contado como un secreto.",
+        "domada": ("LA DOMADA: el movilero o el conductor buscaba la queja contra el gobierno y alguien le dio vuelta la nota en la cara. "
+                   "Presentá qué canal era y qué buscaba la pregunta, dejá que la respuesta suene ENTERA y después SUMALE valor: el dato "
+                   "que le da la razón al que domó y un remate. El héroe es el que respondió (si es un ciudadano común, nunca su nombre: "
+                   "'un jubilado', 'un vecino'); el blanco es el canal o el notero, nunca el ciudadano."),
     },
     "en": {
         "pausa_rebate": "RIVAL CLIP + TAKEDOWN: play the real line from a left-wing host or politician, stop it ('hold on'), dismantle it with ONE fact and a punchline.",
@@ -44,6 +48,10 @@ FORMATOS = {
         "pregunta_incomoda": "THE QUESTION THEY DODGE: one question the rival can't answer without looking bad, and why they avoid it.",
         "profecia": "FAILED PROPHECY: what they said would happen (with date and source) vs what actually happened.",
         "detras": "WHAT THEY LEFT OUT: the detail the clip or the story hides, told like a secret.",
+        "domada": ("THE SHUTDOWN: a hostile reporter or host fished for a complaint against the government and someone flipped it on "
+                   "them live. Say which outlet it was and what the question was fishing for, let the answer play WHOLE, then ADD value: "
+                   "the fact that proves the speaker right and a punchline. The hero is whoever answered (if a private citizen, never "
+                   "their name); the target is the outlet or the reporter, never the citizen."),
     },
 }
 
@@ -52,7 +60,7 @@ CEBO = {
     "en": r"\b(comment below|drop a comment|let me know in the comments|share this|smash|like and subscribe|follow for|subscribe|tag (a|someone|your)|send this to|in the comments|comments below|let (me|us) know|tell (me|us) (in|below|why|what)|sound off)\b",
 }
 NUMERICOS = {"dato_bomba", "antes_ahora"}       # formatos que viven de cifras: nunca dos seguidos
-CON_CLIP = {"pausa_rebate", "refuerzo", "ironia"}
+CON_CLIP = {"pausa_rebate", "refuerzo", "ironia", "domada"}
 
 PROHIBIDAS_EN = ["retard", "faggot", "nigger", "kill", "shoot", "hang them", "vermin", "rat", "scum", "subhuman", "animals"]
 
@@ -1170,6 +1178,12 @@ def escribir(c, est, forzar_formato=None):
         if de_cita:
             opciones = de_cita
             mats["momentos"].sort(key=lambda m: (not m.get("audio"), not (m.get("video") and m.get("tramos")), -float(m.get("nota") or 0)))
+    # 12/12 (dueño): LA DOMADA va primero cuando hay una al aire: es lo que más rinde en los referentes ("El Chad de la Calle",
+    # 11,7 veces su promedio). Salvo que uno de los dos últimos reels ya haya sido domada (variedad).
+    domadas = [m for m in aire if str(m.get("tipo") or "").startswith("domada")]
+    if domadas and not forzar_formato and "domada" not in usados:
+        opciones = ["domada"]
+        mats["momentos"].sort(key=lambda m: (not str(m.get("tipo") or "").startswith("domada"), not m.get("audio"), -float(m.get("nota") or 0)))
     formato = forzar_formato or os.environ.get("VL_FORMATO") or vl_aprender.elegir(est, "formato", opciones, 0.15)
     mats["_evitar"] = {"formatos": usados, "comparacion": numerico_antes,
                        "ganchos": [r.get("gancho", "") for r in ult]}
