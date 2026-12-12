@@ -1,0 +1,110 @@
+{
+ "tema": "Entrevista de entretenimiento con anécdotas de vedettes y baile sexy",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Alguna vez te pidieron un baile sexy?",
+  "visual": "Marta Fort hablando a cámara en primer plano con fondo de cebra y micrófono de Blender.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera curiosidad inmediata sobre una intimidad o anécdota picante del mundo del espectáculo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "¿Alguna vez te pidieron un baile sexy?"
+  },
+  {
+   "seg": 1,
+   "funcion": "prueba",
+   "que_pasa": "Marixa Balli responde que sí y comenta que le gusta la ropa de vedette."
+  },
+  {
+   "seg": 4,
+   "funcion": "giro",
+   "que_pasa": "Marta Fort pregunta con humor si la sigue usando en privado, generando risas cómplices."
+  },
+  {
+   "seg": 12,
+   "funcion": "remate",
+   "que_pasa": "Debaten sobre el conocimiento del cuerpo de las bailarinas y vedettes."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 31,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, rápida, informal y con risas."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos dinámicos resaltados",
+  "micrófono con marca visible"
+ ],
+ "tono": "Divertido, picaresco y relajado",
+ "remate": "Pero mucho.",
+ "que_comentan": "La gente comenta sobre la simpatía de Marta Fort, la figura de Marixa Balli y lo divertido de la charla entre ambas.",
+ "formula": "pregunta picante + respuesta rápida con humor + complicidad",
+ "por_que_funciono": [
+  "Química y contraste simpático entre las entrevistadas.",
+  "Pregunta directa y descontracturada al hueso.",
+  "Edición ágil con subtitulado dinámico."
+ ],
+ "chicanas": [
+  {
+   "texto": "¿La seguís usando en privado?",
+   "autor": "Marta Fort",
+   "blanco": "Marixa Balli",
+   "minuto": "0:04",
+   "contexto": "Hablando de la ropa de vedette",
+   "tipo": "doble_sentido",
+   "por_que_funciona": "Genera una situación de complicidad y humor con un toque atrevido que sorprende a la invitada."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Alguna vez te pidieron un baile sexy? Sí. [0:02] A mí me gusta mucho la ropa de vedette. Me encanta. [0:04] ¿La seguís usando en privado? [0:05] [risas] Ah disculpáme, fuera de confianza. ¿Me fui de zona, che? Ay, dios, me mata. [0:12] ¿Alguna vez te pidieron un baile sexy? Sí, claro, sí. [0:15] ¿Has aprovechado tus dotes de bailarina y de vedette? [0:18] Yo creo que todas las bailarinas aprovechamos esa profesión, sí se aprovecha. [0:23] Lo que pasa es que la bailarina conoce muy bien su cuerpo, cada músculo. [0:26] Los movimientos, tenemos re claro cómo movernos, claro, si conocemos mucho nuestro cuerpo, pero mucho.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El ida y vuelta picaresco entre Marta Fort y Marixa Balli.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No aplica",
+  "pelea": "No hay pelea política ni discusión, comentarios de afecto y humor.",
+  "palabras_del_publico": [
+   "Marixia se quedó con la imagen",
+   "Qué hermosa Martita Fort",
+   "Brillas en todos lados genia",
+   "El pasado la condena"
+  ],
+  "que_se_compartes": "El momento del chiste sobre el uso privado de la ropa de vedette.",
+  "humor": "Risas por la pregunta sin filtro de Marta a Marixa."
+ },
+ "miniatura": {
+  "texto": "Yo creo que todas las bailarinas",
+  "palabras": 6,
+  "cara": "Marta Fort hablando seria con micrófono",
+  "encuadre": "Primer plano",
+  "colores": "Fondo oscuro, letras blancas",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Genera intriga sobre el tema que está desarrollando en ese instante."
+ },
+ "id": "Cwr3ZeMTEZE",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Se puso picante la conversación entre Martita y Marixa Balli #FortNightShow",
+ "fecha": "2026-11-12T21:00:17Z",
+ "vistas": 93135,
+ "likes": 0,
+ "comentarios": 25,
+ "dur": 32,
+ "formato": "corto",
+ "x": 25.16,
+ "x_debate": 0.43,
+ "tipo_medio": "",
+ "comentarios_leidos": 18,
+ "url": "https://www.youtube.com/watch?v=Cwr3ZeMTEZE",
+ "analizado": "2026-12-12T11:49:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

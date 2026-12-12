@@ -109,5 +109,34 @@
  "x_debate": 3.28,
  "url": "https://www.youtube.com/watch?v=t2gadrmc9yE",
  "analizado": "2026-12-11T06:27:34-03:00",
- "modelo": "gemini-3.5-flash-lite"
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "El testimonio de los vecinos y comerciantes afectados en Lanús por la falta de luz, mercadería perdida y la ausencia total del Estado y las empresas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores al gobierno actual / liberales",
+    "que_los_enoja": "Culpan a los vecinos por haber votado al peronismo/kirchnerismo en la provincia y el municipio, señalando que el gobernador Kicillof y el intendente son los responsables.",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Votantes críticos del ajuste y privatizaciones",
+    "que_los_enoja": "El abandono del Estado, la desregulación, la privatización de empresas como MetroGas y que las compañías privadas no se hagan cargo de los daños.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Se cruzan echándose la culpa mutuamente entre la gestión provincial/municipal (Kicillof/intendente) y las políticas nacionales de desregulación y privatización de empresas.",
+  "pelea": "Discuten sobre si la culpa es de los vecinos por 'votar mal' al peronismo o si la responsabilidad es del gobierno nacional actual y las empresas privadas desreguladas.",
+  "palabras_del_publico": [
+   "DEBEN APRENDER A VOTAR",
+   "el topo que vino a destruir el estado",
+   "METROGAS EMPRESA CRIMINAL",
+   "genios del voto",
+   "Sigan votando a peronistas",
+   "Pidanle a kichiloff",
+   "Argentina avanza"
+  ],
+  "que_se_comparte": "La crítica a cómo las empresas privadas manejan los servicios públicos sin control y la situación crítica de los comerciantes que perdieron todo.",
+  "humor": "Ironías políticas como 'almenos tienen libertad' y 'voten peronismo es lo que a uds les gusta'."
+ }
 }

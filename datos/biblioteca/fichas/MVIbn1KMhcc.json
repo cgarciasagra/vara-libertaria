@@ -1,0 +1,127 @@
+{
+ "tema": "Lilia Lemoine confirma que usaron inteligencia artificial para escribir el libro de Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Yo te digo, todo esto está, bueno, te vas a memorizar el boletín oficial, pero naturalmente vas a ir incorporando todas estas cosas en la cotidiana.",
+  "visual": "Lilia Lemoine hablando con anteojos y campera marrón frente a una pantalla de televisión en un estudio de TV.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera curiosidad y rechazo inmediato al revelar informalmente que el libro oficialista fue hecho con inteligencia artificial en poco tiempo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Lilia Lemoine habla sobre incorporar la IA en la cotidiana."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Muestra una pila de libros de Javier Milei ('La moral como política de Estado')."
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "La periodista pregunta cuánto tiempo de trabajo llevó hacer esto."
+  },
+  {
+   "seg": 10,
+   "funcion": "giro",
+   "que_pasa": "Lemoine responde que estuvieron solo una semana con colaboradores entrenando agentes de IA."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 36,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Natural, rápida, displicente ante una crítica implícita."
+ },
+ "recursos": [
+  "título zócalo destacado fijo",
+  "toma de los libros apilados",
+  "pantalla partida o cambio de plano con la periodista repreguntando"
+ ],
+ "tono": "Polémico e informal",
+ "remate": "Está bien, los podés encargar...",
+ "que_comentan": "Indignación generalizada de la oposición y burlas sobre la falta de originalidad, capacidad intelectual y el uso de inteligencia artificial en lugar de trabajo genuino.",
+ "formula": "revelación escandalosa de un funcionario + pregunta punzante del periodista + respuesta insólita",
+ "por_que_funciono": [
+  "Confirma una sospecha de plagio o falta de autoría real por parte del presidente.",
+  "El plazo de una semana para tres tomos resulta insólito y risible para los espectadores.",
+  "La desconexión de la funcionaria al responder genera indignación inmediata."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo te digo, todo esto está, bueno, te vas a memorizar el boletín oficial, pero naturalmente vas a ir incorporando todas estas cosas en la cotidiana. [0:07] ¿Cuánto tiempo de trabajo llevó hacer esto? [0:10] Estuvimos, sí, una semana. Estuve con un colaborador, le mando un saludo a Frenchi, ahí a Blanca, este, que se puso con entrenamos agentes de IA de clon. Claro. [0:20] Obviamente siguiendo un criterio y revisando que lo hiciera correctamente. [0:23] Correcto. Ahora, que es automatización y por qué la decisión fue salir a con precio de venta. [0:31] ¿Cómo? No entiendo. ¿Por qué sale con precio de venta? [0:35] Está bien, los podés encargar.",
+ "afirmaciones": [
+  {
+   "texto": "Estuvimos, sí, una semana. Estuve con un colaborador [...] entrenamos agentes de IA",
+   "quien": "Lilia Lemoine",
+   "minuto": "0:10",
+   "dato": "1 semana de trabajo con IA",
+   "se_puede_contrastar": true,
+   "con_que": "Metodología real de edición y redacción de libros de ensayo presidencial."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El libro de Milei fue redactado mediante inteligencia artificial en una semana.",
+   "quien": "Lilia Lemoine",
+   "datos_citados": [
+    "Una semana de trabajo",
+    "Entrenamiento de agentes de IA"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La confesión de que el libro presidencial se hizo en una semana usando inteligencia artificial.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Bando opositor / votantes opositores",
+    "que_los_enoja": "La falta de esfuerzo intelectual, el desprecio por la cultura y la literatura, y que gobiernen con ignorancia.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan de la inutilidad del gobierno, comparan a los colaboradores con personajes históricos o de ficción, y acusan al oficialismo de carecer de contenido propio.",
+  "pelea": "Discusión sobre la validez del contenido generado por IA y la incapacidad de los funcionarios para responder preguntas básicas de mercado o edición.",
+  "palabras_del_publico": [
+   "pelotudez",
+   "IA",
+   "Ignorancia auténtica",
+   "vergüenza ajena",
+   "un desquiciado",
+   "papeles higiénicos"
+  ],
+  "que_se_compartte": "El fragmento donde dice que tardaron solo una semana y usaron inteligencia artificial.",
+  "humor": "Ironías sobre la inteligencia artificial como única forma de coordinar las ideas del presidente, y chistes sobre 'Frenchi y Berrutti'."
+ },
+ "miniatura": {
+  "texto": "LILIA LEMOINE CONFIRMA QUE EL LIBRO DE MILEI LO ESCRIBIERON CON IA",
+  "palabras": 11,
+  "cara": "Lilia Lemoine con anteojos y campera marrón, mirando seria al frente",
+  "encuadre": "Plano medio",
+  "colores": "Fondo azul de estudio, letras blancas y negras sobre zócalo azul",
+  "recursos": [
+   "zócalo institucional con tipografía grande",
+   "logo de canal/medio (RP)"
+  ],
+  "por_que_hace_tocar": "Plantea una primicia polémica e insólita sobre el presidente y su entorno que genera inmediata curiosidad y enojo."
+ },
+ "id": "MVIbn1KMhcc",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "LILIA LEMOINE CONFIRMA QUE EL LIBRO DE MILEI LO ESCRIBIERON CON IA",
+ "fecha": "2026-12-08T14:44:27Z",
+ "vistas": 46057,
+ "likes": 608,
+ "comentarios": 266,
+ "dur": 37,
+ "formato": "corto",
+ "x": 6.01,
+ "x_debate": 2.07,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=MVIbn1KMhcc",
+ "analizado": "2026-12-12T11:50:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
