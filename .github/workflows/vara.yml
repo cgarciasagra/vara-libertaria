@@ -99,9 +99,9 @@ jobs:
           OBJ: ${{ github.event.inputs.objetivo }}
         run: |
           case "${{ steps.t.outputs.tarea }}" in
-            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && (python -m fx.rebatir || true) && (python -m vl.clips rendimiento || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && (timeout 300 python -m fx.rebatir || true) && (python -m vl.clips rendimiento || true) && python -m vl.noticias && python -m vl.fotos informe ;;
             pulso)          python -m vl.pulso ;;   # qué gusta y qué indigna en NUESTROS comentarios (también corre con el radar)
-            rebatir)        python -m fx.rebatir && python -m fx.rebatir estado ;;   # 12/12: respuestas con fuente web a lo que dice el rival (fx/rebatir.py)
+            rebatir)        timeout 600 python -m fx.rebatir; python -m fx.rebatir estado ;;   # 12/12: respuestas con fuente web a lo que dice el rival (fx/rebatir.py)
             estudio)        python -m vl.estudio forzar ;;
             escenas)        python -m fx.escenas aplicar; python -m fx.escenas bajar ;;
             stock)          python -m fx.stock aplicar; python -m fx.stock bajar; VL_FOTOS_SEG=1500 python -m vl.fotos preparar ;;   # stock de caras: fotos libres para que el dueño las revise   # biblioteca de escenas: fotos libres para que el dueño las revise
