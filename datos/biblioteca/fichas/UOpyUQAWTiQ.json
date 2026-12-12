@@ -1,0 +1,180 @@
+{
+ "tema": "Reacción burlona a un video del Presidente Javier Milei caracterizado como Capitán América en un ascensor",
+ "es_politico": true,
+ "gancho": {
+  "texto": "El presidente cagado a trompadas a Pedro Rosemblat",
+  "visual": "Conductor hablando al micrófono mientras de fondo se ve un video editado de Milei peleando",
+  "tipo": "humor",
+  "por_que_engancha": "Genera curiosidad inmediata al mezclar una figura presidencial seria con una parodia física absurda y violenta."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la premisa humorística sobre el video de Milei."
+  },
+  {
+   "seg": 19,
+   "funcion": "prueba",
+   "que_pasa": "Muestra fragmentos del video editado del presidente en el ascensor."
+  },
+  {
+   "seg": 32,
+   "funcion": "escalada",
+   "que_pasa": "Reacción exagerada y risas en el estudio ante los golpes de la parodia."
+  },
+  {
+   "seg": 108,
+   "funcion": "remate",
+   "que_pasa": "Comentarios irónicos sobre la complexión física de los personajes del video."
+  },
+  {
+   "seg": 133,
+   "funcion": "cierre",
+   "que_pasa": "Reflexión final en tono de burla sobre el estado físico de los involucrados."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 147,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, informal, cargada de ironía y risas constantes"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "freeze frame",
+  "zoom en la cara",
+  "apodos despectivos",
+  "efectos de sonido"
+ ],
+ "tono": "Burlón, irónico, humorístico y crítico",
+ "remate": "Y, imaginante... Perdimos la cola, imaginate.",
+ "que_comentan": "Los espectadores debaten entre la risa por la parodia, la indignación por la falta de seriedad ante la crisis económica, y críticas a la complexión física y mental del presidente.",
+ "formula": "parodia del rival + reacción en vivo con risas y burlas físicas + remate irónico",
+ "por_que_funciono": [
+  "Utiliza un recurso visual ajeno y bizarro (el video del presidente) para transformarlo en contenido humorístico propio.",
+  "La dinámica de panelistas riéndose en tiempo real contagia y valida la burla.",
+  "Toca fibras sensibles de la política actual mezclando discusiones económicas con chistes físicos directos."
+ ],
+ "chicanas": [
+  {
+   "texto": "El presidente cagado a trompadas a Pedro Rosemblat, que Pedro Rosemblat estuvo dos años haciéndose el malo, yendo a boxeo",
+   "autor": "Conductor",
+   "blanco": "Pedro Rosemblat",
+   "minuto": "0:00",
+   "contexto": "Presentación del sketch",
+   "tipo": "ironia",
+   "por_que_funciona": "Contrasta una supuesta faceta de duro con la realidad de un sketch cómico."
+  },
+  {
+   "texto": "Y el presidente, con dos pañaletas, lo cago a palo",
+   "autor": "Conductor",
+   "blanco": "Javier Milei",
+   "minuto": "0:15",
+   "contexto": "Comentario sobre el video editado",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa un término infantilizador para ridiculizar la imagen de héroe del video."
+  },
+  {
+   "texto": "Novaro tiene pinta de agente secreto de las películas realmente",
+   "autor": "Panelista",
+   "blanco": "Marcos Novaro",
+   "minuto": "0:58",
+   "contexto": "Viendo el video del ascensor",
+   "tipo": "comparacion",
+   "por_que_funciona": "Compara una situación real o ficcional con estereotipos cinematográficos."
+  },
+  {
+   "texto": "A Manu Jove lo hicieron gordito y petiso... Y chiquito",
+   "autor": "Panelista",
+   "blanco": "Manu Jove",
+   "minuto": "1:24",
+   "contexto": "Analizando el tratamiento de los personajes en el video original",
+   "tipo": "comparacion",
+   "por_que_funciona": "Señala las supuestas discrepancias estéticas del video oficial con la realidad."
+  }
+ ],
+ "transcripcion": "[0:00] El presidente cagado a trompadas a Pedro Rosemblat... Que Pedro Rosemblat estuvo dos años haciéndose el malo, yendo a boxeo... [0:19] [Música de fondo y fragmento del video del ascensor] [0:33] ¡Dale, Perito! ¡No! ¡Pedro! ¡No, no, no, otra vez! [1:08] Solo quiero decirte, presi... Hoy hablábamos con Manu Jove... que no solo tiene línea de texto, sino que todos en el video hasta Nelson Castro están musculosos, y a Manu Jove lo hicieron gordito y petiso... [1:33] Bueno, gente, para los que se preguntaban por qué no estaba vendiendo Pedro y la jeta así... Sí, sí, sí, los huevo así... Tiene rota una costilla y la cara así... [1:44] Y sí, está humillado además... Imaginarte.",
+ "afirmaciones": [
+  {
+   "texto": "Pedro Rosemblat estuvo dos años haciéndose el malo, yendo a boxeo, subiendo videos con el picante",
+   "quien": "Conductor",
+   "minuto": "0:05",
+   "dato": "Dos años de entrenamiento de boxeo",
+   "se_puede_contrastar": false,
+   "con_que": "Registros de actividades personales del aludido"
+  },
+  {
+   "texto": "Hoy hablábamos con Manu Jove... que no solo tiene línea de texto, sino que todos en el video... están musculosos",
+   "quien": "Conductor",
+   "minuto": "1:10",
+   "dato": "Participación de periodistas en un video editado oficial",
+   "se_puede_contrastar": true,
+   "con_que": "El video original difundido por la Juventud de La Libertad Avanza"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El video difundido por sectores oficiales es ridículo y estiliza de forma poco realista a sus protagonistas mientras ridiculiza a otros.",
+   "quien": "Panel de Gelatina",
+   "datos_citados": [
+    "Aparición de figuras políticas y periodísticas en el video del ascensor",
+    "Tratamiento estético diferencial de los personajes"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La reacción desopilante del panel ante el video editado del presidente como superhéroe en un ascensor.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes o críticos de la oposición",
+    "que_los_enoja": "La utilización de recursos estatales o partidarios para hacer videos de dudosa calidad en medio de una crisis económica, o bien la falta de respeto institucional.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Se ríen de la ocurrencia o critican la pérdida de seriedad de la investidura presidencial, comparándolo con administraciones anteriores.",
+  "pelea": "Discusión sobre si el video es una apología a la violencia, una falta de respeto a la democracia o simplemente un producto bizarro digno de burla.",
+  "palabras_del_publico": [
+   "Capitán Pañales",
+   "Capitán Recesión",
+   "Capitán Plenitud",
+   "zapallo anco",
+   "papada",
+   "infancia perdida"
+  ],
+  "que_se_compartes": "La comparación entre la fantasía del video del presidente y la dura realidad económica o física.",
+  "humor": "Apodos constantes al presidente (Capitán Pañales, Capitán Recesión) y chistes sobre su físico y su falta de agilidad."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Conductor sonriendo a la cámara en primer plano inferior; arriba, dos personajes enfrentados en un pasillo",
+  "encuadre": "Pantalla dividida en dos mitades (superior e inferior)",
+  "colores": "Gris, negro, azul y tonos neutros de oficina",
+  "recursos": [
+   "pantalla dividida",
+   "logo del medio en la esquina superior izquierda",
+   "captura de video externo"
+  ],
+  "por_que_hace_tocar": "Muestra la confrontación bizarra entre un personaje paródico y la reacción divertida del conductor en el estudio, generando curiosidad por el contexto."
+ },
+ "id": "UOpyUQAWTiQ",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Milei vs Pedrito",
+ "fecha": "2026-12-04T14:08:01Z",
+ "vistas": 91532,
+ "likes": 2920,
+ "comentarios": 197,
+ "dur": 108,
+ "formato": "corto",
+ "x": 11.12,
+ "x_debate": 1.92,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=UOpyUQAWTiQ",
+ "analizado": "2026-12-12T14:38:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

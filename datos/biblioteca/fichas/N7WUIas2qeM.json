@@ -1,0 +1,105 @@
+{
+ "tema": "Tragedia en Chubut: adolescente de 17 años murió tras saltar al río Tecka",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Tragedia en la provincia de Chubut tras el fallecimiento de un adolescente que se arrojó a un río.",
+  "visual": "Placa roja de Radio Mitre con la noticia, texto en pantalla y fondo de los equipos de rescate.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce una noticia de alto impacto emocional y tragedia de forma directa."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el título de la tragedia en Chubut."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Detalla cómo ocurrió el hecho con el joven de 17 años buscando refrescarse."
+  },
+  {
+   "seg": 17,
+   "funcion": "prueba",
+   "que_pasa": "Muestra la temperatura de 35 grados que motivó a los jóvenes."
+  },
+  {
+   "seg": 26,
+   "funcion": "giro",
+   "que_pasa": "Cita textual de fuentes policiales sobre el impacto."
+  },
+  {
+   "seg": 37,
+   "funcion": "cierre",
+   "que_pasa": "Detalles adicionales y recomendación final a la comunidad."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución periodística sobria, seria y pausada."
+ },
+ "recursos": [
+  "Placas informativas con grandes números",
+  "Citas entrecomilladas con fondo amarillo",
+  "Imágenes de archivo de la zona",
+  "Texto resaltado en amarillo"
+ ],
+ "tono": "Trágico y periodístico",
+ "remate": "Las autoridades recomiendan extremar los cuidados en espejos de agua ante las elevadas temperaturas registradas actualmente.",
+ "que_comentan": "La audiencia expresa profunda tristeza, condolencias a la familia y reflexiones sobre los peligros de saltar a cuerpos de agua en verano.",
+ "formula": "Titulo trágico de alto impacto + contexto del hecho + datos de temperatura y lugar + llamado de prevención",
+ "por_que_funciono": [
+  "Toca un tema de sensibilidad universal (la muerte joven por un accidente de verano).",
+  "Usa recursos visuales claros y directos que facilitan la lectura rápida.",
+  "Genera rápida identificación y empatía en la audiencia."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Tragedia en la provincia de Chubut tras el fallecimiento de un adolescente que se arrojó a un río.\n[0:05] El joven de 17 años se encontraba junto a un grupo de amigos buscando refrescarse ante las altas temperaturas.\n[0:12] Tras arrojarse desde el puente de la Ruta Nacional 40, el chico no volvió a salir a la superficie.\n[0:18] La temperatura alcanzó los treinta y cinco grados en la zona cordillerana, lo que motivó a los jóvenes a buscar alivio en el agua del río Tecka durante esta tarde.\n[0:26] El adolescente perdió la vida tras arrojarse al agua desde una altura considerable, sin que sus amigos pudieran rescatarlo tras el impacto inicial en el río Tecka durante la tarde del viernes.\n[0:37] Las autoridades locales trabajan en la zona para esclarecer los detalles del hecho.\n[0:41] El acceso al río se encuentra bajo supervisión mientras se realizan las pericias correspondientes tras el triste suceso.\n[0:48] La comunidad de Tecka se encuentra conmocionada por este desenlace fatal.\n[0:53] Las autoridades recomiendan extremar los cuidados en espejos de agua ante las elevadas temperaturas registradas actualmente.",
+ "publico": {
+  "que_dispara": "La noticia trágica sobre un joven y el contexto de altas temperaturas.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "Discusión menor sobre la ubicación geográfica de la Ruta 40 y la física del impacto contra el agua.",
+  "palabras_del_publico": [
+   "Pobrecito",
+   "QEPD",
+   "Qué tristeza",
+   "Pobre familia",
+   "Ruta 40"
+  ],
+  "que_se_compartte": "La noticia sobre la imprudencia juvenil y las altas temperaturas en la cordillera.",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "MURIÓ AHOGADO UN CHICO DE 17 AÑOS EN CHUBUT TRAS SALTAR DESDE UN PUENTE AL RÍO CON SUS AMIGOS",
+  "palabras": 18,
+  "cara": "ninguna",
+  "encuadre": "plano general de un río",
+  "colores": "Fondo natural del río y pastizal, textos en blanco sobre rectángulo rojo",
+  "recursos": [
+   "logo del medio Mitre"
+  ],
+  "por_que_hace_tocar": "Despierta curiosidad e intriga morbosa por conocer los detalles de una muerte joven en un contexto cotidiano de verano."
+ },
+ "id": "N7WUIas2qeM",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Murió ahogado un chico de 17 años en Chubut tras saltar desde un puente al río con sus amigos",
+ "fecha": "2026-12-06T13:03:58Z",
+ "vistas": 16522,
+ "likes": 317,
+ "comentarios": 35,
+ "dur": 62,
+ "formato": "corto",
+ "x": 7.67,
+ "x_debate": 2.5,
+ "tipo_medio": "",
+ "comentarios_leidos": 31,
+ "url": "https://www.youtube.com/watch?v=N7WUIas2qeM",
+ "analizado": "2026-12-12T14:36:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

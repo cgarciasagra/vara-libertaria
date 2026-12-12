@@ -1,0 +1,112 @@
+{
+ "tema": "Análisis económico de la inflación de precios regulados vs. núcleo según gráfico del INDEC",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Esto que ven ahí que es una, como si fuera una V corta media, media, esa V corta rara que no tiene forma",
+  "visual": "Una mujer con auriculares y micrófono en un estudio de televisión señalando con el dedo índice hacia arriba y a la izquierda, con un gráfico de inflación debajo.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Introduce un elemento visual complejo (gráfico con forma extraña) y genera curiosidad inmediata sobre qué significa esa figura en la economía."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Señala un gráfico de inflación comparando regulados y núcleo con una forma de V."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Explica qué representa el cero y el menos cinco ocho en los precios relativos."
+  },
+  {
+   "seg": 16,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el punto de partida en enero de 2020 y argumenta la falta de equilibrio anterior."
+  },
+  {
+   "seg": 57,
+   "funcion": "giro",
+   "que_pasa": "Revela que estamos a menos de seis puntos de llegar al precio de equilibrio de enero de 2020."
+  },
+  {
+   "seg": 121,
+   "funcion": "remate",
+   "que_pasa": "Concluye que al llegar a la tarifa plena con menor distorsión se pagará un precio mucho más estable."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 142,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Velocidad media-alta, tono didáctico, firme y persuasivo."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "gráfico estadístico animado",
+  "apuntar con el dedo",
+  "gesticulación enfática con las manos"
+ ],
+ "tono": "Analítico, didáctico y optimista respecto a las medidas económicas.",
+ "remate": "Entonces eso se va a contemplar ya en el índice y no va a tener saltos constantemente cada vez que aparece una tasa mensual.",
+ "que_comentan": "Divide aguas entre quienes celebran el ordenamiento macroeconómico de la gestión actual y quienes critican la caída del poder adquisitivo, la dolarización de tarifas y el atraso cambiario.",
+ "formula": "Gráfico oficial del INDEC + explicación técnica simplificada + proyección optimista para la economía",
+ "por_que_funciono": [
+  "Usa un soporte visual claro (gráfico del INDEC) que da autoridad a la explicación.",
+  "Simplifica un concepto técnico complejo (precios relativos y equilibrio) para el público general.",
+  "Presenta una narrativa optimista sobre el rumbo de la inflación y las tarifas."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Esto que ven ahí que es una, como si fuera una V corta media, media, esa V corta rara que no tiene forma, el cero es el equilibrio de los precios relativos [0:10] y el menos cinco ocho es lo que le falta a los precios relativos para estar en equilibrio. Mire dónde arrancó enero 2024 en el pico. [0:20] Eso qué quiere decir? Que todos los precios tenían dinámica propia, que ningún precio estaba en equilibrio, ni con el de al lado, ni con el régimen general de precios. [0:30] Es decir, si todos comparamos, por ejemplo, los precios contra el dólar o contra cualquier medida, todos los precios nos daban desigual. [0:38] Bueno, eso se llama como que los precios relativos no tienen equilibrio. Por qué? Porque el ruido que genera la falta de información en los actores de la economía hace que el precio llegue tan dilatado, tan distorsionado al mostrador, [0:48] que se le van agregando conceptos al precio final que el consumidor no tiene por qué saber qué tiene, y todas las cadenas le van mordiendo un poquito. [0:57] Bueno, esto es lo que está queriendo decir este gráfico, que es en base a INDEC, te lo hizo una consultora, [1:03] es que estamos a menos de seis puntos de llegar al precio de equilibrio de enero del 2020, [1:09] de enero del 2020 y eso que en enero del 2020 había mucha inflación, [1:13] pero significa que estamos volviendo a un nivel de equilibrio que se había desbaratado justamente por la emisión de masa. [1:19] Entonces esto es positivo porque vamos a empezar a tener, cuando lleguemos a la tarifa plena y no haya aumentos en el mundo de combustibles, [1:26] vamos a empezar a pagar un precio del gas o de por ejemplo la electricidad mucho más estable [1:31] y ya no vamos a tener esos saltos todos los meses. [1:35] Entonces eso se va a contemplar ya en el índice y no va a tener saltos constantemente cada vez que aparece una tasa mensual.",
+ "publico": {
+  "que_dispara": "El análisis sobre la recuperación del equilibrio de precios relativos y tarifas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Opositores y críticos de la gestión económica",
+    "que_los_enoja": "Consideran que los precios están artificialmente atrasados, las tarifas son impagables y los salarios son bajos en comparación con los servicios.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que el equilibrio es falso debido al atraso cambiario y que las tarifas están dolarizadas con sueldos de tercer mundo.",
+  "pelea": "Discusión sobre si la baja de la inflación y el reacomodamiento de precios es un equilibrio sostenible o un ajuste ficticio e insostenible.",
+  "palabras_del_publico": [
+   "equilibrio de precios",
+   "tarifas impagables",
+   "dolarizar",
+   "sostenible en el tiempo",
+   "peronismo de manual"
+  ],
+  "que_se_compartte": "La explicación técnica del gráfico como muestra de normalización económica.",
+  "humor": "Ironías sobre los festejos de una economía en recesión."
+ },
+ "miniatura": {
+  "texto": "Inflación Regulados vs Núcleo",
+  "palabras": 4,
+  "cara": "Mujer seria explicando con gesto de conteo con los dedos",
+  "encuadre": "Plano medio con gráfico superpuesto abajo",
+  "colores": "Azul, blanco y negro",
+  "recursos": [
+   "logo del medio",
+   "gráfico estadístico"
+  ],
+  "por_que_hace_tocar": "Genera intriga al mostrar un gráfico complejo acompañado de una figura política o periodista conocida analizando datos oficiales."
+ },
+ "id": "kIX_1GXL7Mw",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "Los precios relativos están cada vez más cerca de recuperar el equilibrio 📊",
+ "fecha": "2026-11-14T17:46:03Z",
+ "vistas": 12866,
+ "likes": 437,
+ "comentarios": 58,
+ "dur": 102,
+ "formato": "corto",
+ "x": 6.62,
+ "x_debate": 2.93,
+ "tipo_medio": "",
+ "comentarios_leidos": 23,
+ "url": "https://www.youtube.com/watch?v=kIX_1GXL7Mw",
+ "analizado": "2026-12-12T14:38:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,113 @@
+{
+ "tema": "Empleado frustra golpe comando en fábrica y denuncia complicidad policial",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Y en el momento que se me corta el llamado, se escucha un grito de saltó, saltó, saltó",
+  "visual": "Hombre joven hablando ante un micrófono con el logo de TN en una tienda, gesticulando.",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera intriga inmediata sobre una situación límite de inseguridad y presunta traición."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Testimonio del empleado contando el momento exacto en que se corta el llamado."
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Imágenes de cámaras de seguridad mostrando patrulleros y personal en la fábrica."
+  },
+  {
+   "seg": 35,
+   "funcion": "contexto",
+   "que_pasa": "Detalles sobre cómo estaban vestidos los falsos gendarmes y policías."
+  },
+  {
+   "seg": 109,
+   "funcion": "escalada",
+   "que_pasa": "Testimonio del dueño de la empresa denunciando pedidos de coima y extorsión policial."
+  },
+  {
+   "seg": 137,
+   "funcion": "cierre",
+   "que_pasa": "Reclamo final por seguridad y el pedido de coimas por parte de la comisaría local."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 156,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Relato firme, serio, con tono de denuncia e indignación contenida."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "material de cámaras de seguridad",
+  "entrevista a dos voces (empleado y dueño)",
+  "zoom en la cara"
+ ],
+ "tono": "Denuncia, indignación y alerta por inseguridad.",
+ "remate": "No, vos no podés poner a nadie armado en en en en tu empresa.",
+ "que_comentan": "La gente expresa enorme indignación contra la policía bonaerense, exigiendo la intervención de la comisaría y destacando la valentía del empleado.",
+ "formula": "Testimonio en primera persona + imágenes de seguridad + denuncia de complicidad policial",
+ "por_que_funciono": [
+  "Involucra a fuerzas de seguridad en un delito (zona liberada/complicidad).",
+  "Tiene material visual real de cámaras de seguridad que valida el relato.",
+  "Los testimonios directos de las víctimas generan empatía inmediata."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Y en el momento que se me corta el llamado, se escucha un grito de saltó, saltó, saltó. Vámonos, vámonos y se empezaron ahí. [0:08] Supuestos gendarmes que van con uniforme a poner un conito en la esquina para frenar el tránsito, ¿por qué? Porque había un allanamiento en dónde en esta empresa Iluminarte, que es una manzana entera. Dos móviles de Gendarmería, uno de Arca de la agencia de recaudación, ploteados con el logo de Arca, ploteados con el logo de Gendarmería. Y llegaron a este lugar porque era un allanamiento, como la puerta estaba abierta, eh se metieron. [0:35] Estaban encapuchados, vestidos de jean, con zapatillas, cosas que la Gendarmería no se viste así habitualmente. Había un móvil que sí era igual que la Gendarmería y una camioneta de Arca, pero todo sospechoso me pareció. Yo directamente ya ve a la policía y en el momento que se me corta el llamado se escucha un grito de saltó, saltó, saltó. Vámonos, vámonos y se empezaron ahí. [1:00] Algo le avisaron a ellos porque en el momento donde yo corto la llamada, o sea la llamada se me corta directamente y ellos tienen el la alerta y se van. Venían con la condición de que venían una investigación de Arca. Tenía fotos mías, fotos de mi gerente. En la carpeta tenía una carpeta simulando que era una carpeta de Arca, gorda, así, dos carpetas increíbles, realmente. [1:20] ¿Hasta dónde llegaron? Llegaron hasta contaduría y tenía la foto de mi personal contable porque querían creían que él tenía el dinero. Es más, engancharon a una persona que es personal y le preguntaron, che, vos sos Marcelo, o sea, lo nombraron, le dieron un nombre, estaban buscando un nombre. [1:38] ¿Qué pedir? Un poco de seguridad. Somos una empresa de 500 empleados. Pedí una seguridad acá y me quisieron una colaboración de 2 millones de peso. ¿Quién? Eh la señora comisaria de acá, a tres cuadras. Y le dije, bueno, pongo solo la seguridad. No, vos no podés poner a nadie armado en en tu empresa.",
+ "publico": {
+  "que_dispara": "La revelación de que la propia policía local o comisaría estaría detrás del intento de asalto y pidiendo coimas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los espectadores y ciudadanos",
+    "que_los_enoja": "La corrupción policial, la complicidad con delincuentes y la falta de protección al que trabaja.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay comentarios de defensa hacia la policía, hay unanimidad en la condena.",
+  "pelea": "Discusión sobre el nivel de corrupción institucional y la inacción de la justicia o del gobierno provincial.",
+  "palabras_del_publico": [
+   "INVESTIGUEN ESA COMISARIAAAAAA",
+   "Entregados por la misma policía",
+   "COMISARIA ALTA COIMERA",
+   "POLICIA CORRUPTA",
+   "zona liberada"
+  ],
+  "que_se_compartte": "La denuncia sobre el pedido de coimas de la comisaría y la valentía del empleado.",
+  "humor": "Ironías sobre que la policía va a 'cuidarlos' ahora o que los delincuentes eran los mismos policías sin pasamontañas."
+ },
+ "miniatura": {
+  "texto": "Habló el empleado que frustró el golpe comando en una fábrica de Ciudadela",
+  "palabras": 13,
+  "cara": "Ninguna visible claramente en la miniatura principal del video, predomina la escena del operativo.",
+  "encuadre": "Plano general cenital / de seguridad de la calle con patrulleros.",
+  "colores": "Blanco, verde, negro y rojo.",
+  "recursos": [
+   "logo del medio",
+   "captura de cámara de seguridad",
+   "franja roja de texto"
+  ],
+  "por_que_hace_tocar": "Combina la tensión de un operativo policial real con un título que promete la palabra exclusiva del protagonista que lo evitó."
+ },
+ "id": "2HzKcPlQAjo",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "Habló el empleado que frustró el golpe comando en una fábrica de Ciudadela",
+ "fecha": "2026-12-08T14:45:04Z",
+ "vistas": 117773,
+ "likes": 3184,
+ "comentarios": 393,
+ "dur": 117,
+ "formato": "corto",
+ "x": 26.06,
+ "x_debate": 1.98,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=2HzKcPlQAjo",
+ "analizado": "2026-12-12T14:38:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,102 @@
+{
+ "tema": "Entrevista a Marta Fort sobre su paso por MasterChef y los platos que cocinó",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Hasta ahora de lo que vos cocinaste en MasterChef, ¿qué es lo que más te gustó que vos decís esto me salió perfecto?",
+  "visual": "Conductor hablando a cámara con micrófono de Blender y rótulo",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera intriga directa sobre el reality show popular y busca una autoevaluación sincera de la invitada."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El conductor le pregunta a Marta Fort qué plato le salió perfecto en MasterChef."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Marta explica que no le gusta cocinar platos que ella no come."
+  },
+  {
+   "seg": 16,
+   "funcion": "prueba",
+   "que_pasa": "Menciona platos que no le gustan como humus o lentejas."
+  },
+  {
+   "seg": 32,
+   "funcion": "giro",
+   "que_pasa": "Revela el plato que le salió riquísimo: salmón con costra de chucrut de pistacho."
+  },
+  {
+   "seg": 39,
+   "funcion": "remate",
+   "que_pasa": "Sorpresa en la mesa con el plato elaborado y la invitación a comer a su casa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 44,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, fluida y casual"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "rótulos de texto en pantalla",
+  "micrófono con logo de Blender"
+ ],
+ "tono": "Entrevistas, entretenido, casual",
+ "remate": "¿Pero cuándo nos invitás a comer a tu casa?",
+ "que_comentan": "Los comentarios debaten sobre el maquillaje de Marta, detalles culinarios específicos como el error al decir chucrut en lugar de croute, y elogios a su carisma.",
+ "formula": "Pregunta sobre reality show + revelación de plato preferido + remate descontracturado",
+ "por_que_funciono": "La naturalidad de la invitada, el atractivo de un programa de cocina masivo como MasterChef y la complicidad de la mesa.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Hasta ahora de lo que vos cocinaste en MasterChef, ¿qué es lo que más te gustó que vos decís 'esto me salió perfecto'? [0:05] Bueno, a mí no me gusta cocinar platos que yo no como, [0:08] porque siento que me cuesta, entonces deliberar si lo hice bien o no, por mi cuenta. [0:12] Claro. [0:13] Pero lo que más estoy apostando es en el pescado también. [0:16] El pescado y lo que cocinaste que no te gustó o que no comés, qué es lo que... [0:20] Y un humus, ponele. [0:22] ¿Humus no comés? [0:23] Que salió hace poco, que cociné. [0:24] No como ni humus, si tengo que hacer lenteja, malísimo. [0:28] Pero bueno, qué sé yo. [0:30] Y después lo que más me gustó que hice, que me salió riquísimo, [0:32] un salmón con costra, chucrut se llama, [0:37] con chucrut de pistacho. [0:39] Uy, boluda, chucrut de pistacho. [0:40] Uy, bien. ¡Chucrut de pistacho! [0:41] ¡Por Dios! [0:43] ¿Pero cuándo nos invitás a comer a tu casa?",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El aspecto físico, el maquillaje y la confusión culinaria con el término chucrut",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "Discusión menor sobre si se llama chucrut o croute",
+  "palabras_del_publico": [
+   "hermosa",
+   "revelación del año",
+   "croute",
+   "maquillaje"
+  ],
+  "que_se_compartte": "La simpatía de Marta Fort y sus ocurrencias culinarias",
+  "humor": "Las reacciones de asombro de los conductores ante el plato sofisticado"
+ },
+ "miniatura": {
+  "texto": "BLENDER",
+  "palabras": 1,
+  "cara": "Marta Fort hablando seria en primer plano",
+  "encuadre": "primer plano",
+  "colores": "Fondo rosa y letras blancas",
+  "recursos": [
+   "logo del medio",
+   "micrófono"
+  ],
+  "por_que_hace_tocar": "Muestra a la figura invitada en primer plano generando curiosidad sobre la entrevista"
+ },
+ "id": "-L6wBwjfH_U",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Cual es el mejor y peor plato de Marta en MasterChef? #blenderatnight",
+ "fecha": "2026-11-05T14:18:47Z",
+ "vistas": 83775,
+ "likes": 0,
+ "comentarios": 33,
+ "dur": 44,
+ "formato": "corto",
+ "x": 22.63,
+ "x_debate": 0.63,
+ "tipo_medio": "",
+ "comentarios_leidos": 22,
+ "url": "https://www.youtube.com/watch?v=-L6wBwjfH_U",
+ "analizado": "2026-12-12T14:39:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

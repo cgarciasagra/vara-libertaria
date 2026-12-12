@@ -1,0 +1,100 @@
+{
+ "tema": "Reunión de Wanda Nara y Maxi López para la graduación de su hijo Valentino",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Juntos. Wanda Nara y Maxi López se reunieron para la graduación de su hijo Valentino",
+  "visual": "Un joven abrazando a otro en un estadio de fútbol",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera curiosidad inmediata ver juntos a figuras mediáticas famosas que tuvieron un pasado conflictivo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Maxi López saluda y abraza afectuosamente a familiares en las gradas de un estadio."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Una mujer da un discurso en el escenario frente a una multitud sentada en las tribunas."
+  },
+  {
+   "seg": 20,
+   "funcion": "cierre",
+   "que_pasa": "Se ve a los asistentes sentados en las gradas del estadio disfrutando del evento."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 27,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Música de fondo, sin narrador."
+ },
+ "recursos": [
+  "zocalo con titulo",
+  "logo del medio LN+",
+  "toma de dron o plano general de estadio",
+  "camara en movimiento con celular"
+ ],
+ "tono": "Informativo y de espectáculo",
+ "remate": "",
+ "que_comentan": "La gente debate sobre si es una noticia relevante, comparándolo con la vida de padres separados comunes y criticando o felicitando la situación.",
+ "formula": "famosos juntos + evento familiar + debate en comentarios sobre la normalidad del hecho",
+ "por_que_funciono": [
+  "Involucra a figuras mediáticas muy conocidas",
+  "Toca un tema universal de familia y padres separados",
+  "Genera debate inmediato en la sección de comentarios"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:11] De Fernando Guarini, Clara Donofrio, presidentes y dirigentes de fútbol formativo. Santiago David, gerente de fútbol formativo... post-técnicos, equipo de psicología, nutrición, medicina, detu fútbol... [0:26]",
+ "publico": {
+  "que_dispara": "La reunión de Wanda Nara y Maxi López tras su conflictivo pasado.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Parte del público",
+    "que_los_enoja": "Consideran que no es una noticia relevante y que cualquier padre separado hace lo mismo.",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "No aplica",
+  "pelea": "Discuten sobre si la separación y el reencuentro de famosos es noticia o si es la realidad de cualquier familia común.",
+  "palabras_del_publico": [
+   "Es la realidad de todos los padres separados",
+   "Y cuál es la noticia todos los padres lo hacen",
+   "No hizo ningún quilombo la Wanda"
+  ],
+  "que_se_comparte": "El reencuentro de los famosos en un estadio de fútbol.",
+  "humor": "Comentarios irónicos sobre las actitudes pasadas de los protagonistas."
+ },
+ "miniatura": {
+  "texto": "Juntos. Wanda Nara y Maxi López se reunieron para la graduación de su hijo Valentino",
+  "palabras": 14,
+  "cara": "Mujer hablando frente a un micrófono en un escenario",
+  "encuadre": "Plano general",
+  "colores": "Verde del cesped, blanco, tonos pasteles",
+  "recursos": [
+   "logo del medio LN+",
+   "texto en zócalo"
+  ],
+  "por_que_hace_tocar": "Muestra a una oradora en un estadio y un título llamativo sobre Wanda Nara y Maxi López."
+ },
+ "id": "D3XbswaqV9Q",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "Wanda Nara y Maxi López se reunieron para la graduación de su hijo Valentino",
+ "fecha": "2026-12-06T19:47:51Z",
+ "vistas": 82271,
+ "likes": 550,
+ "comentarios": 16,
+ "dur": 28,
+ "formato": "corto",
+ "x": 9.88,
+ "x_debate": 0.12,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 14,
+ "url": "https://www.youtube.com/watch?v=D3XbswaqV9Q",
+ "analizado": "2026-12-12T14:38:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

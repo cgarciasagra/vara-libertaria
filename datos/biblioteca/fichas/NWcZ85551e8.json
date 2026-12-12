@@ -1,0 +1,170 @@
+{
+ "tema": "Crítica irónica al ajuste económico del gobierno libertario y sus promesas de prosperidad incumplidas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "\"¿Qué este es un gobierno que realmente asumió prometiendo hacer el ajuste más grande de la historia de la humanidad?\"",
+  "visual": "Hombre con maquillaje teatral de golpeado en la cara (ojo morado, sangre falsa) gesticulando frente a cortinado rojo con zócalo de placa informativa",
+  "tipo": "pregunta",
+  "por_que_engancha": "Combina una premisa provocadora con una estética visual bizarra y llamativa (el personaje golpeado), generando curiosidad inmediata sobre el remate."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la premisa sobre el ajuste más grande de la historia y sus promesas."
+  },
+  {
+   "seg": 12,
+   "funcion": "contexto",
+   "que_pasa": "Cuestiona para qué era el ajuste si la economía no creció como prometían."
+  },
+  {
+   "seg": 35,
+   "funcion": "escalada",
+   "que_pasa": "Lanza la pregunta clave sobre el empeoramiento de la situación y la falta de resultados."
+  },
+  {
+   "seg": 51,
+   "funcion": "remate",
+   "que_pasa": "Ironiza sobre las sucesivas comparaciones con países desarrollados (Irlanda, EE.UU., Noruega) que nunca se concretan."
+  },
+  {
+   "seg": 105,
+   "funcion": "cierre",
+   "que_pasa": "Concluye cuestionando si el superajuste es solo para diversión o perjuicio del pueblo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 82,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, fluida, muy enfática, cargada de ironía y sarcasmo."
+ },
+ "recursos": [
+  "zocalo de placa estilo noticiero",
+  "maquillaje teatral de agresion fisica",
+  "gesticulacion expansiva con las manos",
+  "zoom in sutil",
+  "cortinado rojo de fondo"
+ ],
+ "tono": "irónico, burlón, indignado y político",
+ "remate": "\"¿Es solo diversión?\"",
+ "que_comentan": "Los espectadores expresan indignación profunda con el gobierno actual, comparándolo con estafas, robos y mentiras, mencionando además el saqueo a jubilados, la inflación y los negociados de la casta.",
+ "formula": "pregunta retórica sobre la promesa incumplida + ironía sobre la meta inalcanzable + remate confrontativo",
+ "por_que_funciono": [
+  "El uso de una metáfora visual fuerte (el personaje golpeado) que anticipa el sufrimiento económico del pueblo",
+  "El tono irónico y humorístico que facilita la asimilación de la crítica dura",
+  "La progresión lógica y absurda de las promesas incumplidas (Irlanda -> EE.UU. -> Noruega)"
+ ],
+ "chicanas": [
+  {
+   "texto": "\"¿En exactamente cuántos años somos Suiza?\"",
+   "autor": "Pedro Rebord",
+   "blanco": "Gobierno libertario",
+   "minuto": "0:56",
+   "contexto": "Burla sobre cómo se van corriendo las metas de desarrollo prometidas",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone la contradicción temporal de las promesas de campaña mediante una pregunta imposible de responder con precisión."
+  },
+  {
+   "texto": "\"Primero éramos Irlanda en cuatro, después fuimos Estados Unidos en ocho, ahora somos Noruega en veinte\"",
+   "autor": "Pedro Rebord",
+   "blanco": "Gobierno libertario",
+   "minuto": "1:00",
+   "contexto": "Desarrollo de la crítica sobre las sucesivas mentiras en los plazos económicos",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa una progresión ridícula y acelerada de modelos internacionales para ridiculizar el relato oficial."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Qué este es un gobierno que realmente asumió prometiendo hacer el ajuste más grande de la historia de la humanidad? [0:07] Es dixit, son sus palabras, sí, así lo describieron ellos. [0:12] Este ajuste para qué era? Para que la economía creciera como pedo de buzo, para que se vengan, no, el año que viene inflación cero, para que se vengan los mejores 18 meses, [0:22] la la metáfora que quieras, la que quieras. Lo único que no se puede alegar a esta altura es inconsciencia, [0:27] porque realmente, en teoría, solo quiero decir en teoría, uno se comía un superpijazo para algo, [0:34] ¿sí? [0:35] Yo lo voy a preguntar de la manera más concreta que tenga, [0:40] si somos más pobres que antes, ¿para qué carajos hizo el ajuste más grande de la historia? [0:46] ¿En qué momento viene la superbonanza prometida? [0:50] Porque en el primer año dijimos, bueno, no, hay que esperar, hermano, no, va a ser el segundo, cada vez se corre más la vara, [0:55] ¿en exactamente cuántos años somos Suiza? [0:58] Para entender, primer, primero éramos Irlanda en cuatro, [1:02] ¿sí? Después fuimos, Estados Unidos en ocho, [1:06] ahora somos Noruega en veinte, ¿viste? Ya, ya no es ni corroborable, [1:10] no se entiende, no se entiende, se va corriendo eso y ya estamos concretamente en algo donde uno debería ver, [1:15] este tercer año, es un gobierno aplicó todo lo que quiso aplicar, [1:18] porque somos más pobres, ¿para qué carajos sirve el superajuste entonces? ¿Es solo diversión?",
+ "afirmaciones": [
+  {
+   "texto": "Este es un gobierno que realmente asumió prometiendo hacer el ajuste más grande de la historia de la humanidad",
+   "quien": "Pedro Rebord",
+   "minuto": "0:00",
+   "dato": "Ajuste fiscal histórico",
+   "se_puede_contrastar": true,
+   "con_que": "Informes de déficit fiscal y recorte del gasto público del INDEC y ministerios"
+  },
+  {
+   "texto": "En el primer año... el año que viene inflación cero",
+   "quien": "Pedro Rebord (citando promesas)",
+   "minuto": "0:16",
+   "dato": "Inflación cero proyectada",
+   "se_puede_contrastar": true,
+   "con_que": "Índices de inflación mensuales publicados por el INDEC"
+  },
+  {
+   "texto": "Primero éramos Irlanda en cuatro, después fuimos Estados Unidos en ocho, ahora somos Noruega en veinte",
+   "quien": "Pedro Rebord",
+   "minuto": "0:59",
+   "dato": "Plazos de convergencia económica con países desarrollados",
+   "se_puede_contrastar": true,
+   "con_que": "Discursos oficiales de funcionarios libertarios sobre plazos de crecimiento"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El ajuste económico prometido como solución no trajo prosperidad sino mayor pobreza, alargando indefinidamente los plazos de mejora.",
+   "quien": "Pedro Rebord",
+   "datos_citados": [
+    "Comparaciones de modelos internacionales (Irlanda, EE.UU., Noruega)",
+    "Evolución de los plazos temporales de las promesas de gobierno"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La constatación de que el ajuste no trajo beneficios para la sociedad y que los plazos de mejora se postergan indefinidamente.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores opositores y autodenominados pueblo autoconvocado",
+    "que_los_enoja": "El ajuste a jubilados, discapacitados, trabajadores y la suba de sueldos de los legisladores mientras el pueblo se empobrece",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Acusan al gobierno de estafa, mentira sistemática, asociación ilícita y de gobernar solo para beneficiar al poder económico y la casta.",
+  "pelea": "Discusión sobre si el ajuste era inevitable y necesario o si constituyó un robo deliberado a la clase trabajadora y jubilados.",
+  "palabras_del_publico": [
+   "asociación ilícita",
+   "ajuste a los jubilados",
+   "estafa",
+   "gobierno más mentiroso",
+   "vaca muerta",
+   "la casta",
+   "empobreciendo"
+  ],
+  "que_se_compartte": "La pregunta sobre cuándo seremos Suiza y la crítica al corrimiento constante de las metas económicas.",
+  "humor": "Ironías sobre la 'bonanza' que nunca llega y bromas ácidas sobre los plazos temporales imposibles."
+ },
+ "miniatura": {
+  "texto": "¿EN EXACTAMENTE CUÁNTOS AÑOS SOMOS SUIZA?",
+  "palabras": 6,
+  "cara": "Hombre con ojo morado y sangre falsa, expresión seria y gesticulando con ambas manos",
+  "encuadre": "Plano medio con zócalo informativo inferior",
+  "colores": "Rojo dominante de fondo, azul y blanco en el zócalo, letras blancas y amarillas",
+  "recursos": [
+   "logo superior derecho de canal (RP)",
+   "zócalo estilo noticiero"
+  ],
+  "por_que_hace_tocar": "La combinación de una estética de golpeado junto a una pregunta provocadora e irónica sobre la promesa de convertir al país en Suiza despierta curiosidad inmediata."
+ },
+ "id": "NWcZ85551e8",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "A LO SILLAZOS EN DOMINBORD",
+ "fecha": "2026-12-07T14:13:38Z",
+ "vistas": 46134,
+ "likes": 1743,
+ "comentarios": 223,
+ "dur": 83,
+ "formato": "corto",
+ "x": 6.02,
+ "x_debate": 1.73,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=NWcZ85551e8",
+ "analizado": "2026-12-12T14:39:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

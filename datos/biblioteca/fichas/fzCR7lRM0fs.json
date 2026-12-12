@@ -1,0 +1,140 @@
+{
+ "tema": "Desempleo en el sector IT y la necesidad de reinventarse como electricista matriculado",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Yo de electricista matriculado. O sea, tengo 35, me dediqué al campo de la IT",
+  "visual": "Hombre de espaldas a la calle hablando con un micrófono de C5N, abajo gente haciendo fila sentada",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera curiosidad inmediata ver a alguien de IT reconvirtiéndose en un oficio tradicional y justificando la crisis laboral globalmente."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistado se presenta como electricista matriculado y extrabajador de IT."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica que por la inteligencia artificial se complicó su trabajo anterior."
+  },
+  {
+   "seg": 18,
+   "funcion": "giro",
+   "que_pasa": "Comenta que decidió reinventarse y buscar oficio ante los despidos masivos."
+  },
+  {
+   "seg": 27,
+   "funcion": "prueba",
+   "que_pasa": "Sostiene que es un problema global y no exclusivo de Argentina."
+  },
+  {
+   "seg": 59,
+   "funcion": "remate",
+   "que_pasa": "Afirma que los robots aprenden más rápido que los humanos y es difícil competir contra eso."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 70,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Tranquila, reflexiva, buscando justificar la situación con tono calmo"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtitulos destacados palabra por palabra",
+  "logo C5N en micrófono y gráfica"
+ ],
+ "tono": "Reflexivo / Justificador",
+ "remate": "Entonces es difícil competir contra eso.",
+ "que_comentan": "Los usuarios identifican rápidamente al entrevistado como votante libertario ('libertario', 'liberto', 'votante del javo') y discuten si su despido fue realmente por la IA o por la crisis económica actual.",
+ "formula": "Entrevista a ciudadano en la calle + justificación de desempleo por IA + indignación de la audiencia opositora",
+ "por_que_funciono": "Porque el entrevistado, buscando dar una explicación tecnológica, terminó encendiendo la bronca de los televidentes opositores que lo catalogaron como militante oficialista encubierto justificando el ajuste.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo de electricista matriculado. [0:03] O sea, tengo 35, [0:05] me dediqué al campo de la IT [0:07] hace unos meses. [0:09] Con el tema de las avances de la inteligencia artificial, [0:11] que hoy en día con dos palabras poder realizar cualquier tipo de trabajo, [0:15] se complicó mucho lo que es el tema ese, [0:18] entonces decidí reinventarme [0:21] y ver al al oficio, [0:23] a ver qué qué por dónde puedo encontrar la vuelta. [0:26] Claro. [0:26] O sea, yo ahora estoy desempleado, [0:28] justamente por tema de recorte mundial, [0:31] es algo global, esto no es algo que solo sucede acá, [0:34] pasó en todo el mundo, [0:35] que todo lo que es IT, [0:37] con temas de inteligencias artificiales [0:40] echaron mucha gente a lo largo de todo el mundo. [0:42] Hoy en día está complicado. [0:44] ¿Hace cuánto que te echaron? [0:45] Y más o menos unos meses. [0:47] ¿Y habías trabajado mucho tiempo? [0:49] Tres años. [0:50] Y ya a mí ya [0:53] ya eso ya yo ya sé que esto va a ser así [0:57] y va a ser de acá y cada vez peor, [0:59] cuanto más tiempo pasa, más avanza [1:01] y el robot aprende mucho más rápido que un ser humano, [1:05] aprende más rápido y mejor. [1:07] Entonces es difícil competir contra eso.",
+ "afirmaciones": [
+  {
+   "texto": "Echaron mucha gente a lo largo de todo el mundo en IT con temas de inteligencias artificiales",
+   "quien": "Entrevistado",
+   "minuto": "0:39",
+   "dato": "Despidos globales en IT por IA",
+   "se_puede_contrastar": true,
+   "con_que": "Informes de empleo tecnológico global y local"
+  },
+  {
+   "texto": "El robot aprende mucho más rápido que un ser humano",
+   "quien": "Entrevistado",
+   "minuto": "1:01",
+   "dato": "Velocidad de aprendizaje de la IA",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El desempleo actual en IT se debe al avance global de la inteligencia artificial y no a políticas locales.",
+   "quien": "Entrevistado",
+   "datos_citados": [
+    "Recorte mundial",
+    "Avance de inteligencias artificiales"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El testimonio del entrevistado hablando de inteligencia artificial y su situación laboral",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Bando opositor / votantes kirchneristas",
+    "que_los_enoja": "Que el entrevistado intente culpar a la inteligencia artificial de su desempleo en lugar de criticar la situación económica del gobierno actual",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Lo tildan de 'libertario', 'liberto', 'libertarado' y lo acusan de justificar el ajuste y la pérdida de empleo.",
+  "pelea": "Discuten si el desempleo es producto de la inteligencia artificial a nivel global o consecuencia directa de las políticas económicas y caída de consumo en Argentina.",
+  "palabras_del_publico": [
+   "innombrable",
+   "voté a Milei",
+   "libertario",
+   "Pelotudo",
+   "Narnia",
+   "hambre",
+   "liberbobis",
+   "libertarado",
+   "libervirgo"
+  ],
+  "que_se_compartte": "La frase sobre la inteligencia artificial y la reconversión a electricista matriculado",
+  "humor": "Ironías sobre que la IA no puede arreglar cables ni hacer instalaciones eléctricas de forma autónoma"
+ },
+ "miniatura": {
+  "texto": "Filas para aprender un oficio: \"Hoy en día está muy complicado\"",
+  "palabras": 11,
+  "cara": "Hombre con barba y expresión seria mirando a cámara con micrófono de C5N",
+  "encuadre": "Primer plano del entrevistado sobre fondo de calle y auto rojo, con recuadro y placa de C5N",
+  "colores": "Rojo, negro, blanco",
+  "recursos": [
+   "logo del medio C5N",
+   "placa roja de actualidad",
+   "texto resaltado en caja blanca"
+  ],
+  "por_que_hace_tocar": "Plantea un drama social cotidiano actual (hacer fila para aprender un oficio) con una frase directa y dramática."
+ },
+ "id": "fzCR7lRM0fs",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "Filas para APRENDER un OFICIO",
+ "fecha": "2026-12-03T18:11:15Z",
+ "vistas": 26314,
+ "likes": 596,
+ "comentarios": 173,
+ "dur": 73,
+ "formato": "corto",
+ "x": 4.04,
+ "x_debate": 3.41,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=fzCR7lRM0fs",
+ "analizado": "2026-12-12T14:39:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
