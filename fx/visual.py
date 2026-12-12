@@ -624,6 +624,10 @@ def _vieja_o_gris(ruta, credito=""):
     if re.search(r"archive|archivo|library of congress|new york times|national archives|public domain|dominio p", credito or "", re.I):
         if re.search(r"archive|archivo|library of congress|new york times|national archives", credito or "", re.I):
             return True
+    # 11/12: grabados y caricaturas de siglos pasados (salió un James Gillray de 1800 para "político confundido")
+    if re.search(r"print made by|published by|engrav|etching|lithograph|grabado|litograf|caricatur|gillray|cruikshank|daumier|"
+                 r"\b1[5-8]\d\d\b|\b19[0-6]\d\b|century|siglo", credito or "", re.I):
+        return True
     try:
         from PIL import Image, ImageStat
         im = Image.open(ruta).convert("HSV").resize((96, 96))
