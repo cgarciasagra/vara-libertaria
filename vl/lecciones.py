@@ -1,29 +1,43 @@
 """
 LECCIONES DEL DUEÑO · lo que el dueño corrige queda registrado para siempre y el guionista lo lee en cada guion
 ==============================================================================================================
-12/12 (dueño): "tomá en cuenta lo que te digo para que quede registrado y el sistema aprenda".
+12/12 (dueño): "tomá en cuenta lo que te digo para que quede registrado y el sistema aprenda". Y: "no quiero que nada
+dependa de mi revisión semanal: mi revisión es diaria, con cada reel".
 
-Hasta ahora el sistema aprendía de los DESCARTES (el motivo de "descartar: ..."). Pero cuando un reel sale aceptable con
-errores, lo que el dueño corrige se perdía. Ahora:
-  · datos/lecciones.json guarda cada lección (fecha, regla, de dónde vino).
-  · El guionista (fx/guionista.py) y las placas (vl/placas.py) las reciben en cada pedido como reglas del dueño.
-  · Se cargan solas desde el mail: respondiendo al aviso de un reel o una placa con una línea que empiece con
-    "aprender:", "regla:" o "corregir:" (ej. "aprender: cuando se habla del Estado presente, poné a Cristina con Néstor").
-  · Los motivos de "descartar: ..." también quedan como lección (vl/publicar.py).
-  · REVISIÓN SEMANAL (vl/revision.py): cada domingo la IA propone reglas nuevas y lecciones viejas para borrar; el dueño
-    responde "sí 1, 3" / "todas" / "borrar B1" / "todo" / "ninguna" y se aplica acá (leer_revision). Así las lecciones
-    no se acumulan sin control: las repetidas o desmentidas por los números se van.
+  · datos/lecciones.json guarda cada lección (fecha, regla, de dónde vino y su FUENTE: "dueño" o "numeros").
+  · Del dueño, todos los días, con cada reel: los motivos de "descartar: ..." (vl/publicar.py) y las respuestas a un aviso
+    que empiezan con "aprender:", "regla:" o "corregir:".
+  · De los números, cada domingo (vl/revision.py): reglas sacadas de comparar los reels que más y menos rindieron. Se
+    aplican solas, sin esperar respuesta.
+  · ORDENAR (ordenar): cada vez que entra una lección nueva, la IA reescribe la lista entera en limpio: une las repetidas
+    sin perder ningún detalle, saca la basura del mail citado, y si dos se contradicen gana la más nueva del dueño. Lo del
+    dueño NUNCA se pierde (se verifica una por una antes de guardar; si no se cumple, la lista queda como estaba) y una
+    regla de los números nunca pisa una del dueño. Cada versión anterior queda guardada ("versiones") por si hay que volver.
+  · El guionista (fx/guionista.py), las placas (vl/placas.py) y las correcciones las reciben en cada pedido: primero las
+    del dueño (no se negocian), después las de los números.
 """
-import os, re
+import os, re, json, hashlib
 from .comun import DATOS, log, iso, leer_json, guardar_json, norm
 
 ARCH = os.path.join(DATOS, "lecciones.json")
 PATRON = re.compile(r"^\s*(aprender|aprend[eé]|regla|corregir|correg[ií])\s*:\s*(.+)", re.I | re.S)
+TOPE = 25            # más reglas que esto y el guionista deja de cumplirlas todas: se unen, no se tiran
+BASURA = re.compile(r"escribi[oó]\s*:|github-actions|\*\*\*@|<https?://|reply to this email|assigned #\d", re.I)
+
+
+def fuente_de(x):
+    """'dueño' (sus descartes, sus "aprender:") o 'numeros' (la revisión de cada domingo)."""
+    if x.get("fuente") in ("dueño", "numeros"):
+        return x["fuente"]
+    o = norm(x.get("origen") or "")
+    return "numeros" if o.startswith(("revision semanal", "numeros")) else "dueño"
+
 
 def todas():
     return list((leer_json(ARCH, {}) or {}).get("lecciones") or [])
 
-def agregar(regla, origen):
+
+def agregar(regla, origen, fuente="dueño"):
     regla = re.sub(r"\s+", " ", (regla or "")).strip()
     if len(regla) < 8:
         return False
@@ -31,10 +45,11 @@ def agregar(regla, origen):
     ls = d.setdefault("lecciones", [])
     if any(norm(x["regla"]) == norm(regla) for x in ls):
         return False
-    ls.append({"fecha": iso(), "regla": regla, "origen": origen})
+    ls.append({"fecha": iso(), "regla": regla, "origen": origen, "fuente": fuente})
     guardar_json(ARCH, d)
-    log("📝 Lección del dueño registrada:", regla[:160])
+    log("📝 Lección registrada (%s):" % fuente, regla[:160])
     return True
+
 
 def quitar(regla, motivo=""):
     """Borra una lección (la deja en el historial "borradas", por si hay que recuperarla)."""
@@ -49,77 +64,141 @@ def quitar(regla, motivo=""):
     log("🗑️ Lección borrada:", regla[:160])
     return True
 
-def para_pedido(tope=30):
-    """El bloque que va en el pedido a la IA (las más nuevas primero si hay muchas)."""
+
+def para_pedido(tope=TOPE + 5):
+    """El bloque que va en el pedido a la IA: primero lo del dueño, después lo aprendido de los números."""
     ls = todas()[-tope:]
     if not ls:
         return ""
-    return ("\nLECCIONES DEL DUEÑO (las corrigió él mismo después de ver reels; cumplilas al pie de la letra):\n" +
-            "\n".join("- " + x["regla"] for x in ls))
+    duenio = [x["regla"] for x in ls if fuente_de(x) == "dueño"]
+    nums = [x["regla"] for x in ls if fuente_de(x) == "numeros"]
+    out = ""
+    if duenio:
+        out += ("\nLECCIONES DEL DUEÑO (las corrigió él mismo después de ver reels; cumplilas al pie de la letra):\n" +
+                "\n".join("- " + r for r in duenio))
+    if nums:
+        out += ("\nAPRENDIDO DE LOS NÚMEROS DEL CANAL (lo que más rindió; cumplilo salvo que choque con una lección del dueño):\n" +
+                "\n".join("- " + r for r in nums))
+    return out
 
-def _sin_cita(cuerpo):
-    """Solo lo que escribió el dueño: se corta donde empieza el mail citado ("El dom, ... escribió:", "> ...")."""
-    out = []
-    for linea in (cuerpo or "").splitlines():
-        if re.match(r"^\s*>", linea) or re.search(r"(escribi[oó]|wrote)\s*:\s*$", linea.strip(), re.I) or linea.strip() == "---":
-            break
-        out.append(linea)
-    return "\n".join(out[:6])
 
-def _elegidos(texto, n_nuevas, n_borrar):
-    """'sí 1, 3' · 'todas' · 'borrar B1, B2' · 'todo' · 'ninguna' → (índices de reglas nuevas, índices de lecciones a borrar)."""
-    t = norm(texto)
-    borrar = {int(m) - 1 for m in re.findall(r"\bb\s*(\d+)\b", t)}
-    nuevas = {int(m) - 1 for m in re.findall(r"\b(\d+)\b", re.sub(r"\bb\s*\d+\b", " ", t))}
-    if re.search(r"\btodo\b", t):
-        nuevas, borrar = set(range(n_nuevas)), set(range(n_borrar))
-    if re.search(r"\btodas\b", t) and not re.search(r"borr\w*\s+todas", t):
-        nuevas = set(range(n_nuevas))
-    if re.search(r"borr\w*\s+(todas|todo|las)\b", t):
-        borrar = set(range(n_borrar))
-    if re.search(r"\bninguna\b", t) and not nuevas and not borrar:
-        return set(), set()
-    return {i for i in nuevas if 0 <= i < n_nuevas}, {i for i in borrar if 0 <= i < n_borrar}
+PEDIDO_ORDEN = """Sos el editor de las reglas que sigue el guionista de Vara Libertaria (reels partidarios de humor político,
+pro Milei, para máximas visualizaciones). Abajo está la lista de reglas tal como se fueron cargando: algunas repetidas, otras
+con texto del mail pegado, otras escritas como queja de un reel puntual. Reescribila ENTERA en limpio.
 
-def leer_revision(est):
-    """Aplica la respuesta del dueño a la revisión semanal (vl/revision.py). Solo cuenta la primera respuesta suya."""
-    from . import github
-    rv = est.get("revision") or {}
-    if not rv.get("issue") or rv.get("aplicada"):
-        return 0
-    for com in github.comentarios(rv["issue"]):
-        if com.get("author_association") not in ("OWNER", "MEMBER", "COLLABORATOR"):
-            continue
-        texto = _sin_cita(com.get("body", ""))
-        if not re.search(r"\d|\btod[ao]s?\b|\bninguna\b", norm(texto)):
-            continue
-        nuevas, borrar = _elegidos(texto, len(rv.get("nuevas") or []), len(rv.get("borrar") or []))
-        hechas = sum(1 for i in sorted(nuevas) if agregar(rv["nuevas"][i], "revisión semanal %s" % rv.get("semana", "")))
-        quitadas = sum(1 for i in sorted(borrar) if quitar(rv["borrar"][i]["regla"], "revisión semanal %s" % rv.get("semana", "")))
-        rv["aplicada"], rv["respuesta"] = iso(), texto[:200]
-        est["revision"] = rv
+CÓMO:
+1. Cada regla: clara, general (sirve para todos los reels que vienen), que el guionista pueda cumplir, en castellano
+   rioplatense, idealmente empezando con "Siempre…" o "Nunca…". Sin ids de reels, sin fechas, sin restos del mail.
+   Convertí las quejas en regla: "descartó porque no aparece Dugan en el video" → "Siempre que nombres a alguien, que se
+   vea su cara cuando se lo nombra".
+2. Uní las que dicen lo mismo o se pisan, en UNA regla que conserve TODOS los detalles concretos de cada una (nombres,
+   ejemplos, cifras: si una dice "la bandera argentina tiene franjas horizontales", eso queda).
+3. Las del DUEÑO no se pierden nunca: cada número del dueño tiene que aparecer en "de" de alguna regla, salvo que una
+   regla MÁS NUEVA del dueño diga lo contrario; ahí va a "fuera" con "pisada_por" = el número de la más nueva.
+4. Las de los NÚMEROS van igual, pero si chocan con una del dueño, gana la del dueño (la de los números va a "fuera" con
+   "pisada_por" = el número del dueño). Si una de los números dice lo mismo que una del dueño, se unen.
+5. "fuente" de cada regla: "dueño" si une al menos una del dueño; si no, "numeros".
+6. Una regla que ya está en limpio y no se une con ninguna otra queda EXACTAMENTE igual (no la reescribas: cada vez que se
+   reescribe algo bien escrito, se pierde un matiz).
+7. Como mucho %(tope)d reglas en total (si hay más, uní las parecidas; no tires ninguna del dueño).
+
+REGLAS ACTUALES (número · fuente · fecha · texto):
+%(lista)s
+
+Devolvé SOLO JSON:
+{"reglas": [{"regla": "Siempre…/Nunca…", "fuente": "dueño|numeros", "de": [<números que une>]}],
+ "fuera": [{"n": <número>, "pisada_por": <número>, "por_que": "<corto>"}]}"""
+
+
+def _huella(ls):
+    return hashlib.sha1(json.dumps([(x["regla"], fuente_de(x)) for x in ls], ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
+def _validar(ls, r):
+    """Devuelve (reglas nuevas, fuera) o lanza ValueError con el motivo. Nada del dueño puede perderse."""
+    if not isinstance(r, dict) or not isinstance(r.get("reglas"), list) or not r["reglas"]:
+        raise ValueError("la IA no devolvió reglas")
+    n = len(ls)
+    nuevas, cubiertas = [], set()
+    for x in r["reglas"]:
+        t = re.sub(r"\s+", " ", str((x or {}).get("regla") or "")).strip()
+        de = sorted({int(k) for k in ((x or {}).get("de") or []) if str(k).strip().lstrip("-").isdigit() and 1 <= int(k) <= n})
+        if not de:
+            raise ValueError("una regla no dice de cuáles sale: %s" % t[:80])
+        if not (15 <= len(t) <= 450) or BASURA.search(t):
+            raise ValueError("regla vacía, larguísima o con restos del mail: %s" % t[:80])
+        f = "dueño" if any(fuente_de(ls[k - 1]) == "dueño" for k in de) else "numeros"
+        nuevas.append({"regla": t, "fuente": f, "de": de})
+        cubiertas |= set(de)
+    if len(nuevas) > TOPE:
+        raise ValueError("%d reglas: más que el tope de %d" % (len(nuevas), TOPE))
+    fuera = {}
+    for x in r.get("fuera") or []:
         try:
-            github.comentar(rv["issue"], "✅ Listo: %d regla(s) nueva(s) guardada(s) y %d lección(es) borrada(s). Desde el próximo "
-                                         "reel el guionista trabaja con esto." % (hechas, quitadas))
-            github.cerrar(rv["issue"], ["aviso"])
-        except Exception as e:
-            log("Revisión semanal aplicada, pero no pude cerrar el aviso:", str(e)[:120])
-        log("📋 Revisión semanal aplicada: %d nuevas, %d borradas" % (hechas, quitadas))
-        return hechas + quitadas
-    return 0
+            k, por = int(x.get("n")), int(x.get("pisada_por"))
+        except Exception:
+            continue
+        if 1 <= k <= n and 1 <= por <= n and k != por:
+            fuera[k] = {"por": por, "por_que": str(x.get("por_que") or "")[:200]}
+    for k in range(1, n + 1):
+        if k in cubiertas:
+            continue
+        f, fz = fuente_de(ls[k - 1]), fuera.get(k)
+        if not fz:
+            raise ValueError("la regla %d quedó afuera sin explicación" % k)
+        pisa = ls[fz["por"] - 1]
+        if f == "dueño" and not (fuente_de(pisa) == "dueño" and str(pisa.get("fecha", "")) >= str(ls[k - 1].get("fecha", ""))):
+            raise ValueError("la regla %d del dueño solo la puede reemplazar una más nueva del dueño" % k)
+        if f == "numeros" and fz["por"] not in cubiertas and fuera.get(fz["por"]):
+            raise ValueError("la regla %d se reemplaza por otra que también quedó afuera" % k)
+    return nuevas, {k: v for k, v in fuera.items() if k not in cubiertas}
+
+
+def ordenar(c=None, forzar=False):
+    """Reescribe la lista en limpio si cambió desde la última vez. Devuelve un resumen o None si no hizo falta / falló."""
+    from .comun import cfg
+    d = leer_json(ARCH, {}) or {}
+    ls = list(d.get("lecciones") or [])
+    h = _huella(ls)
+    if not forzar and (d.get("ordenado") or {}).get("huella") == h:
+        return None
+    if len(ls) < 2:
+        d["ordenado"] = {"huella": h, "fecha": iso()}
+        guardar_json(ARCH, d)
+        return None
+    lista = "\n".join("%d · %s · %s · %s" % (i + 1, fuente_de(x), str(x.get("fecha", ""))[:10], x["regla"][:600]) for i, x in enumerate(ls))
+    try:
+        from fx import ia
+        r, modelo = ia.json_(c or cfg(), PEDIDO_ORDEN % {"tope": TOPE, "lista": lista}, tipo="texto", temperatura=0.2)
+        nuevas, fuera = _validar(ls, r)
+    except (RuntimeError, ValueError) as e:
+        log("Lecciones sin ordenar (quedan como estaban): %s" % str(e)[:200])
+        d["ordenado"] = {"huella": h, "fecha": iso(), "fallo": str(e)[:200]}     # no reintenta hasta que entre otra lección
+        guardar_json(ARCH, d)
+        return None
+    ahora_ = iso()
+    d.setdefault("versiones", []).append({"fecha": ahora_, "lecciones": ls})
+    d["versiones"] = d["versiones"][-15:]
+    d["lecciones"] = [{"fecha": max(str(ls[k - 1].get("fecha", "")) for k in x["de"]), "regla": x["regla"], "fuente": x["fuente"],
+                       "origen": "ordenada el %s (une %d)" % (ahora_[:10], len(x["de"])),
+                       "une": [ls[k - 1]["regla"][:300] for k in x["de"]]} for x in nuevas]
+    for k, v in fuera.items():
+        d.setdefault("borradas", []).append({"fecha": ahora_, "regla": ls[k - 1]["regla"],
+                                             "motivo": "la reemplaza una más nueva: %s" % ls[v["por"] - 1]["regla"][:200]})
+    d["ordenado"] = {"huella": _huella(d["lecciones"]), "fecha": ahora_, "modelo": modelo}
+    guardar_json(ARCH, d)
+    res = "%d lecciones → %d reglas en limpio (%d reemplazadas por una más nueva)" % (len(ls), len(nuevas), len(fuera))
+    log("🧹 Lecciones ordenadas: " + res)
+    return res
+
 
 def leer_de_avisos(est):
     """Busca en los avisos de reels y placas de los últimos días las respuestas del dueño que empiezan con
-    'aprender:' / 'regla:' / 'corregir:' y las registra. Cada comentario se lee una sola vez. También aplica la
-    respuesta a la revisión semanal."""
+    'aprender:' / 'regla:' / 'corregir:' y las registra. Cada comentario se lee una sola vez."""
     from . import github
     from .comun import ahora, desde_iso
     if not github.activo():
         return 0
-    try:
-        leer_revision(est)
-    except Exception as e:
-        log("Revisión semanal no leída:", str(e)[:150])
     leidos = set(est.setdefault("lecciones_leidas", []))
     n = 0
     items = list(est.get("reels", {}).values()) + list(est.get("placas", {}).values())
@@ -147,3 +226,8 @@ def leer_de_avisos(est):
                     n += 1
     est["lecciones_leidas"] = sorted(leidos)[-500:]
     return n
+
+
+if __name__ == "__main__":
+    import sys
+    print(ordenar(forzar="forzar" in sys.argv) or "No hizo falta ordenar (o no se pudo: mirá el registro).")
