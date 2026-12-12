@@ -422,11 +422,13 @@ def _recorte_listo(k, cat, destino, alto_min=380):
     if fade > 0:
         al[h - fade:] *= np.linspace(1, 0, fade)[:, None] ** 1.4
     W0 = a.shape[1]
-    lado = max(8, int(al.shape[1] * 0.07))
+    lado = max(8, int(al.shape[1] * 0.14))              # fundido ancho y suave: el borde de luz no dibuja una línea recta
     if x0 <= 2 or corte_izq:                            # corte recto (borde de la foto o recorte nuestro) → fundido
-        al[:, :lado] *= np.linspace(0, 1, lado)[None, :]
+        al[:, :lado] *= (np.linspace(0, 1, lado) ** 2.2)[None, :]
+        al[:, :max(2, lado // 6)] = 0
     if x1 >= W0 - 3 or corte_der:
-        al[:, -lado:] *= np.linspace(1, 0, lado)[None, :]
+        al[:, -lado:] *= (np.linspace(1, 0, lado) ** 2.2)[None, :]
+        al[:, -max(2, lado // 6):] = 0
     rgba[..., 3] = al.clip(0, 255).astype(np.uint8)
     Image.fromarray(rgba).save(destino)
     return destino
