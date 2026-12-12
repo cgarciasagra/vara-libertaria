@@ -8065,7 +8065,7 @@
    "publicado": "2026-12-12T12:58:42-03:00",
    "borrar_video": "2026-12-15T12:58:45-03:00",
    "respuestas_red": {
-    "fb": 1,
+    "fb": 2,
     "ig": 2
    },
    "vivo": {
@@ -8100,14 +8100,15 @@
     }
    },
    "publico_comentarios": {
-    "opositor": 2,
+    "opositor": 3,
     "aliado": 1
    },
    "molestias": [
     "la apertura de importación de neumáticos",
-    "que se diga que las cubiertas bajaron de precio"
+    "que se diga que las cubiertas bajaron de precio",
+    "los precios altos de los neumáticos"
    ],
-   "respuestas": 3
+   "respuestas": 4
   }
  },
  "brazos": {
@@ -10505,9 +10506,9 @@
  ],
  "respuestas_dia": {
   "fecha": "2026-12-12",
-  "n": 98,
+  "n": 99,
   "red": {
-   "fb": 50,
+   "fb": 51,
    "yt": 3,
    "ig": 15
   }
@@ -10715,7 +10716,9 @@
   "fb:122135226404847642_1429718355629577",
   "fb:122135226404847642_1872922554049297",
   "fb:122135226404847642_1159879810012212",
-  "fb:122135249996847642_1112760308459014"
+  "fb:122135249996847642_1112760308459014",
+  "ig:17999965818098931",
+  "fb:122135249996847642_4526483990927289"
  ],
  "placas": {
   "placa-20261206-193920-la-cgt-defendio-el-paro-": {
@@ -13704,10 +13707,15 @@
    "reel": "20261212-111734-la-oposicion-defiende-arancele",
    "ultima": "Con las importaciones la idea es que se acerquen a los 100 dólares de afuera. ¿Tuviste que averiguar precios estos días?",
    "t": "2026-12-12T14:50:02-03:00"
+  },
+  "fb:122135249996847642_4526483990927289": {
+   "n": 1,
+   "reel": "20261212-111734-la-oposicion-defiende-arancele",
+   "ultima": "La idea de abrir la importación es justo para que empiecen a bajar. ¿Averiguaste precios de cubiertas últimamente?",
+   "t": "2026-12-12T15:48:07-03:00"
   }
  },
  "ultimas_respuestas": [
-  "¡De una, che! ¿Vos decís que mostrar las notas de cada escuela ayuda a mejorar?",
   "¡Qué grande! Se valora un montón el aguante 🙌",
   "Coincido totalmente, la justicia tiene que ser igual para todos. ¿Pensás que van a ir a la cárcel esta vez?",
   "Es tremendo hasta dónde son capaces de llegar con la plata de la gente. ¿Te sorprendió esta denuncia?",
@@ -13766,7 +13774,8 @@
   "¡Abrazo grande por la reacción!",
   "¡De diez que pases a dejar tu apoyo!",
   "¡Buenísimo verte presente por acá!",
-  "Con las importaciones la idea es que se acerquen a los 100 dólares de afuera. ¿Tuviste que averiguar precios estos días?"
+  "Con las importaciones la idea es que se acerquen a los 100 dólares de afuera. ¿Tuviste que averiguar precios estos días?",
+  "La idea de abrir la importación es justo para que empiecen a bajar. ¿Averiguaste precios de cubiertas últimamente?"
  ],
  "comentarios_reintentos": {
   "fb:122134981952847642_2417797002320856": 1,
@@ -13781,19 +13790,20 @@
  "vistos_v3": true,
  "comentarios_ultimo": {
   "publicaciones": 2,
-  "nuevos": 8,
-  "respondidos": 0,
+  "nuevos": 17,
+  "respondidos": 1,
   "errores_lectura": 0,
-  "sin_cupo": 8,
+  "sin_cupo": 16,
   "ocultos_por_la_api": 4,
-  "t": "2026-12-12T14:58:04-03:00"
+  "t": "2026-12-12T15:48:32-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-12",
   "verificador: repetida": 4,
   "verificador: se parece a una respuesta anterior": 10,
   "verificador: largo": 9,
-  "verificador: número que no está en la noticia": 1
+  "verificador: número que no está en la noticia": 1,
+  "spam, amenaza o insulto a la página": 1
  },
  "vistos_v4": true,
  "vistos_v5": true,
