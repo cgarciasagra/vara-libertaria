@@ -261,11 +261,11 @@ OBJETIVO_ES = """
 OBJETIVO DEL CANAL (lo fijó el dueño el 12/12; TODA decisión se toma en función de esto):
 Máximas visualizaciones para la mejor monetización. Cada idea y cada frase se juzgan con una sola pregunta: ¿esto lo van a
 mirar entero, comentar y compartir más que el reel anterior?
-1. PARTIDARIO, NO INFORMATIVO: tomamos partido por el gobierno y las ideas de la libertad. Cero tono de agencia. Cada reel
-   tiene una tesis, una chicana y un remate.
+1. PARTIDARIO, NO INFORMATIVO: tomamos partido por el gobierno y las ideas de la libertad. Cada reel tiene una tesis, una
+   chicana y un remate. Prohibido el tono de agencia ("según Infobae", "repudió", "afirmó que no tolerará"): si el rival
+   dice algo, se lo da vuelta con ironía o con un dato que lo contradice.
 2. QUE EL RIVAL SALTE: tocá una fibra sensible del opositor (lo que lo indigna según los comentarios de sus canales) para que
-   sienta que TIENE que contestar, y dale a los nuestros algo que quieran mandar. La reacción la provoca el contenido; nunca
-   se pide comentar ni compartir.
+   sienta que TIENE que contestar, y dale a los nuestros algo que quieran mandar.
 3. ACTUALIDAD: el tema sale de lo que se está diciendo HOY en radio, TV y YouTube. Lo de ayer, solo si sigue en el aire.
 4. A LA CHICANA DEL RIVAL SE LE CONTESTA CON DATOS: la respuesta sale de las RESPUESTAS VERIFICADAS y de los datos del
    material (en qué quedó la causa, qué dice el INDEC), con ironía. Un dato que lo da vuelta vale más que diez adjetivos.
@@ -273,9 +273,8 @@ mirar entero, comentar y compartir más que el reel anterior?
    hace comentar. Se copia la mecánica, nunca las palabras.
 6. RETENCIÓN ANTE TODO: el primer segundo frena el dedo (cara + conflicto + nombre propio), cada bloque sube la apuesta y el
    final engancha con el principio para que lo vuelvan a ver.
-7. LOS LÍMITES CUIDAN EL ALCANCE, NO SON TIBIEZA: datos 100 %% verdaderos y verificables, sin insultos ni palabras que
-   deshumanicen, sin pedir "comentá/compartí". Romperlos baja el alcance, corta la monetización y expone a denuncias.
-   Dentro de esos límites, lo más filoso posible: entre una versión segura y una con más filo, elegí la de más filo.
+7. LAS REGLAS DE ARRIBA CUIDAN EL ALCANCE, NO SON TIBIEZA: romperlas baja el alcance, corta la monetización y expone a
+   denuncias. Dentro de ellas, lo más filoso posible: entre una versión segura y una con más filo, elegí la de más filo.
 8. LAS LECCIONES DEL DUEÑO mandan sobre cualquier otra pista.
 """
 
@@ -300,10 +299,7 @@ def _sistema(p, c):
             "3. Se ataca lo que dicen y hacen, nunca rasgos de las personas (origen, religión, sexo, discapacidad, aspecto). "
             "Sin insultos, sin palabras que deshumanicen, sin llamar a la violencia ni al acoso.\n"
             "4. Nunca pidas comentarios, me gusta, compartir, seguir ni etiquetar (las redes lo castigan). La reacción la provoca el contenido.\n"
-            "5. Todo en castellano rioplatense, con voseo. Ni una palabra en inglés.\n"
-            "6. NO somos un canal informativo: somos un canal PARTIDARIO (dueño, 11/12). Cada reel toma partido, tiene chicana y "
-            "dice algo que haga reaccionar al opositor. Prohibido el tono de agencia ('según Infobae', 'repudió', 'afirmó que no "
-            "tolerará'): si el rival dice algo, se lo da vuelta con ironía o con un dato que lo contradice.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]} \
+            "5. Todo en castellano rioplatense, con voseo. Ni una palabra en inglés.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]} \
         + OBJETIVO_ES.replace("%%", "%") + _lecciones()
 
 
@@ -1122,7 +1118,8 @@ def revision_legal(c, p, g, mats):
         # los datos oficiales, los hechos verificados y las trampas van PRIMERO y completos: antes el material se recortaba
         # a 14.000 caracteres y se perdían justo los hechos históricos (la revisión frenaba datos verdaderos)
         base = "\n".join(["DATOS OFICIALES:"] + list(mats.get("datos") or []) + ["HECHOS VERIFICADOS:"] + list(mats.get("hechos") or []) +
-                         ["TRAMPAS CONOCIDAS:"] + list(mats.get("trampas") or []))
+                         ["TRAMPAS CONOCIDAS:"] + list(mats.get("trampas") or []) +
+                         ["RESPUESTAS VERIFICADAS (hechos con fuente que contestan al rival):"] + list(mats.get("datos_respuesta") or []))
         resto = _bloque_material(dict(mats, datos=[], hechos=[], trampas=[]), p["idioma"])
         r, _ = ia.json_(c, REVISION["en" if en else "es"] % (base + "\n\n" + resto[:16000], plano), tipo="rapido", temperatura=0.1)
     except Exception as e:
