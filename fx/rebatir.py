@@ -221,6 +221,30 @@ def para_el_guion(tema="", tope=5):
             L.append("    cuidado: " + d["cuidado"])
     return "\n".join(L), corpus
 
+def fuentes_de(g, minimo=0.6):
+    """Qué respuestas verificadas usó un guion, con su respaldo (para que el dueño lo revise en el aviso en 5 segundos).
+    Un hecho cuenta como usado si sus cifras aparecen en el guion, o si el guion repite la mayoría de sus palabras clave."""
+    texto = norm(" ".join([str(b.get(k) or "") for b in (g.get("beats") or []) for k in ("voz", "pantalla")] +
+                          [str(x) for x in (g.get("datos_usados") or [])]))
+    if not texto:
+        return []
+    cifras_guion = set(re.findall(r"\d+(?:[.,]\d+)?", texto))
+    out = []
+    for d in todas():
+        if d.get("veredicto") not in ("rebatible", "discutido"):
+            continue
+        for h in d.get("hechos") or []:
+            nh = norm(h.get("hecho", ""))
+            cifras = {c for c in re.findall(r"\d+(?:[.,]\d+)?", nh) if not re.match(r"^(19|20)\d\d$", c) and len(c) > 1}
+            claves = set(re.findall(r"[a-z]{6,}", nh))
+            usado = (cifras and cifras <= cifras_guion) or (claves and len([w for w in claves if w in texto]) >= minimo * len(claves))
+            if usado:
+                out.append({"rival": d["rival"].get("texto", "")[:160], "autor": d["rival"].get("autor", ""), "hecho": h.get("hecho", ""),
+                            "fuente": h.get("fuente", ""), "titular": h.get("titular", ""), "url": h.get("url", ""),
+                            "veredicto": d.get("veredicto")})
+    return out
+
+
 
 def estado():
     t = todas(dias=3650)
