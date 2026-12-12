@@ -344,7 +344,17 @@ def main():
     hoy = ahora().date().isoformat()
     cont = est.setdefault("respuestas_dia", {})
     if cont.get("fecha") != hoy:
-        cont.update({"fecha": hoy, "n": 0})
+        cont.update({"fecha": hoy, "n": 0, "red": {}})
+    cont.setdefault("red", {})
+    # 12/12 (dueño: "no aumentes en Facebook pero no dejes sin responder YouTube"): cada red tiene su propio cupo.
+    # Antes había un solo tope de 60 por día para las tres: Facebook (con muchos más comentarios) lo gastaba entero
+    # y el bucle cortaba antes de leer YouTube. Facebook sigue igual (max_por_dia / max_por_reel); Instagram y
+    # YouTube tienen el suyo (config.json → respuestas.por_red), que Facebook ya no puede usar.
+    CUPO = {"fb": {"dia": R["max_por_dia"], "publicacion": R["max_por_reel"]},
+            "ig": {"dia": 30, "publicacion": 20}, "yt": {"dia": 30, "publicacion": 20}}
+    for red_, v_ in (R.get("por_red") or {}).items():
+        CUPO.setdefault(red_, {}).update(v_)
+    libre = lambda red: CUPO[red]["dia"] - cont["red"].get(red, 0)
     tok = meta.token_pagina()
     yo_ig = c.get("usuario_instagram", "").lstrip("@").lower()
     yo_fb = c["meta"].get("pagina_id", "")
@@ -365,8 +375,10 @@ def main():
              and (ahora() - desde_iso(r["publicado"])).total_seconds() < R["horas"] * 3600]
     largos = _episodios_largos(R)
     resp_largos = est.setdefault("respuestas_largos", {})
+    resp_largos_red = est.setdefault("respuestas_largos_red", {})
     for x in largos:
         x["respuestas"] = resp_largos.get(x["id"], 0)
+        x["respuestas_red"] = dict(resp_largos_red.get(x["id"]) or {})
     reels += largos
     # las placas también reciben comentarios: se responden igual (su "guion" es el texto de la placa)
     for x in est.get("placas", {}).values():
@@ -406,21 +418,27 @@ def main():
             _cerrar(cm)
     ensayo, informe = R["ensayo"], []
     resumen = {"publicaciones": len(reels), "nuevos": 0, "respondidos": 0, "errores_lectura": 0, "sin_cupo": 0}
+    redes = ("ig", "fb") + (("yt",) if con_yt else ())
     for r in sorted(reels, key=lambda x: x["publicado"], reverse=True):
-        if cont["n"] >= R["max_por_dia"]:
+        if all(libre(red) <= 0 for red in redes):
             break
         cands = []
-        for red in ("ig", "fb") + (("yt",) if con_yt else ()):
+        por_red = r.setdefault("respuestas_red", {})
+        if "fb" not in por_red:   # publicaciones de antes del 12/12: lo respondido era casi todo de Facebook
+            por_red["fb"] = max(0, r.get("respuestas", 0) - sum(v for k, v in por_red.items() if k != "fb"))
+        for red in redes:
+            if libre(red) <= 0:
+                continue          # esa red ya usó su cupo de hoy: las otras siguen
             try:
-                cands += _recolectar(r, red, tok, c, est, propio)
+                lst = _recolectar(r, red, tok, c, est, propio)
             except Exception as e:
                 log("No pude leer comentarios %s de %s: %s" % (red, r["id"], str(e)[:200]))
                 resumen["errores_lectura"] += 1
-        resumen["nuevos"] += len(cands)
-        hechos = r.setdefault("respuestas", 0)
-        lugar = max(0, min(R["max_por_reel"] - hechos, R["max_por_dia"] - cont["n"]))
-        resumen["sin_cupo"] += max(0, len(cands) - lugar)   # 11/12: antes se contaban como "nuevos" y parecía que no respondía
-        cands = sorted(cands, key=lambda x: -(x.get("likes") or 0))[:lugar]
+                continue
+            resumen["nuevos"] += len(lst)
+            lugar = max(0, min(CUPO[red]["publicacion"] - por_red.get(red, 0), libre(red)))
+            resumen["sin_cupo"] += max(0, len(lst) - lugar)   # 11/12: antes se contaban como "nuevos" y parecía que no respondía
+            cands += sorted(lst, key=lambda x: -(x.get("likes") or 0))[:lugar]
         if not cands:
             continue
         ultimas = est.setdefault("ultimas_respuestas", [])
@@ -461,8 +479,11 @@ def main():
             h = est["hilos"].setdefault(cm["hilo"], {"n": 0, "reel": r["id"]})
             h.update({"n": h["n"] + 1, "ultima": resp, "t": iso()})
             r["respuestas"] = r.get("respuestas", 0) + 1
+            r.setdefault("respuestas_red", {})[cm["red"]] = r["respuestas_red"].get(cm["red"], 0) + 1
+            cont["red"][cm["red"]] = cont["red"].get(cm["red"], 0) + 1
             if r.get("_largo"):
                 resp_largos[r["id"]] = r["respuestas"]
+                resp_largos_red[r["id"]] = r["respuestas_red"]
             cont["n"] += 1
             _cerrar(cm); resueltos.add(i)
             resumen["respondidos"] += 1
@@ -473,9 +494,10 @@ def main():
             if j not in resueltos:
                 _fallo(cm)
     # siempre deja constancia de qué hizo (antes, si no había nada nuevo, no escribía nada y parecía que no andaba)
-    log("Comentarios: %d publicaciones revisadas (últimas %.0f h) · %d comentarios nuevos · %d respondidos ahora · %d hoy%s%s"
+    log("Comentarios: %d publicaciones revisadas (últimas %.0f h) · %d comentarios nuevos · %d respondidos ahora · %d hoy (%s)%s%s"
         % (resumen["publicaciones"], R["horas"], resumen["nuevos"], resumen["respondidos"], cont["n"],
-           " · %d sin responder porque esa publicación ya llegó al tope (max_por_reel) o al del día" % resumen["sin_cupo"] if resumen["sin_cupo"] else "",
+           " · ".join("%s %d/%d" % (red.upper(), cont["red"].get(red, 0), CUPO[red]["dia"]) for red in redes),
+           " · %d sin responder porque esa publicación o esa red ya llegó a su tope" % resumen["sin_cupo"] if resumen["sin_cupo"] else "",
            " · %d redes no se pudieron leer" % resumen["errores_lectura"] if resumen["errores_lectura"] else ""))
     faltan = est.pop("_faltan_ig", [])
     if faltan:
