@@ -16,7 +16,7 @@ persona si no está claro que es ella la que habla (si no, se dice "lo que se di
 import os, re, sys, json, glob, base64, subprocess, datetime
 import requests
 from .comun import RAIZ, cfg, log, norm, slug, ahora, iso, leer_estado, guardar_estado, duracion
-from .criterio import quien_es, bono_quien, ajuste_linea, bono_cruce, ajuste_variedad, recientes, LINEA_CAMPO as LINEA_PEDIDO   # 12/12: el criterio vive en vl/criterio.py
+from .criterio import quien_es, bono_quien, ajuste_linea, bono_cruce, ajuste_variedad, recientes, vigente, LINEA_CAMPO as LINEA_PEDIDO   # 12/12: el criterio vive en vl/criterio.py
 
 CARPETA = os.path.join(RAIZ, "clips")
 AUTO = os.path.join(CARPETA, "_auto")
@@ -241,7 +241,7 @@ def ranking(horas=None, reel=True):
     cat = catalogo()
     rec = recientes(cat, ref)            # variedad: quién y qué programa salieron hace poco
     out = [(k, v, puntaje(v, ref, rec)) for k, v in cat.items()
-           if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))
+           if not v.get("usado") and vigente(v, edad_horas(v, ref), ref, horas) and os.path.exists(os.path.join(RAIZ, v["archivo"]))
            and fuente_vigente(v, nombres) and not (reel and esperando_video(k, v, c))]
     return sorted(out, key=lambda x: (-x[2], -float(x[1].get("nota") or 7), edad_horas(x[1], ref)))   # empate: el más nuevo
 
@@ -615,6 +615,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
     fuentes = list(C.get("fuentes", []))
     import random
     random.shuffle(fuentes)
+    fuentes.sort(key=lambda f: 0 if f.get("prioridad") else 1)   # 12/12: La Cornisa se revisa primero (no la deja afuera el tiempo)
     for f in fuentes:
         # se revisa todo lo que entra en el tiempo y se guardan TODOS los buenos (hasta 3): el ranking elige después el mejor
         if nuevos >= tope or time.time() - t0 > presupuesto_seg:
@@ -639,8 +640,8 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                 fecha = meta.get("timestamp") or 0
                 if fecha and (time.time() - fecha) > C.get("horas", 48) * 3600:
                     continue
-                if es_tv(f) and not en_horario_tv(meta):
-                    continue      # de la TV solo los programas políticos de 19 a 23
+                if es_tv(f) and not f.get("sin_horario_tv") and not en_horario_tv(meta):
+                    continue      # de la TV solo los programas políticos de 19 a 23 (salvo un programa puntual, ej. La Cornisa)
                 if (meta.get("duration") or 0) > 7 * 3600:
                     continue
                 segs = _subtitulos(meta)

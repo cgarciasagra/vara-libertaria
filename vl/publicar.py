@@ -5,6 +5,7 @@ PUBLICAR · aprobaciones y publicación
 modo "subir":     sube el reel recién producido a GitHub y te abre un aviso (Issue) con el video, el guion y la fuente.
 modo "publicar":  lee tus respuestas y publica en Instagram, Facebook (y YouTube Shorts si está activo) los aprobados cuya hora llegó.
 Respuestas en el Issue:  publicar · ahora · descartar: motivo  (el motivo se le pasa a la IA para que no lo repita)
+                         aprender: regla  (aunque el reel ya haya salido: queda como lección del dueño, vl/lecciones.py)
 """
 import os, sys, re, datetime, traceback
 from .comun import SALIDA, cfg, leer_estado, guardar_estado, ahora, iso, desde_iso, log
@@ -54,7 +55,8 @@ def _cuerpo(r, url_video):
         ] + _por_que_fragmento(r) + [
         "", "**Guion:**", "```", guion, "```",
         "**Texto de la publicación:**", "```", r["caption"], "```", "---",
-        "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo`", "", "_%s_" % nota])
+        "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo` · "
+        "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)", "", "_%s_" % nota])
 
 
 def subir_pendientes():
@@ -85,6 +87,11 @@ def subir_pendientes():
 
 def leer_respuestas(est):
     c = cfg()
+    try:   # 12/12: "aprender: ..." / "regla: ..." respondido a un aviso queda como lección del dueño (vl/lecciones.py)
+        from . import lecciones
+        lecciones.leer_de_avisos(est)
+    except Exception as e:
+        log("Lecciones del dueño no leídas:", str(e)[:150])
     for r in est["reels"].values():
         if r["estado"] != "pendiente":
             continue

@@ -17,6 +17,8 @@ en dos lugares distintos (el puntaje y la imagen). Ahora vive acá y todo el sis
      salgan 2 seguidos, intercalados, porque si el reel es realmente bueno puede perder vigencia"): quien habló en el
      reel ANTERIOR no puede volver en el siguiente (−3); en el que sigue ya compite con todo su puntaje. El mismo
      programa del reel anterior −0,5. Milei (config.json → clips.sin_limite_seguidos) no tiene límite.
+  4b. FIN DE SEMANA: del sábado al lunes 10:00 los fragmentos del viernes con nota 9 o más siguen compitiendo
+      (las radios no salen el fin de semana). La Cornisa (domingo 20:30, LN+) se revisa primero.
   5. PUNTAJE (desglose): nota de la IA − antigüedad + rendimiento en YouTube + quién habla + línea del canal + cruce + variedad.
      Cada reel guarda el desglose de los fragmentos que tuvo para elegir (est["reels"][id]["ranking_clips"]).
 
@@ -84,9 +86,9 @@ def reconocidos():
 
 def quien_es(v):
     """(tipo, nombre_para_mostrar) de quien habla en un fragmento del catálogo:
-      'figura'    alguien reconocido ("el presidente Javier Milei" → Javier Milei; "el conductor" de Pan y circo → Jonatan Viale)
+      'figura'    alguien reconocido ("el presidente Javier Milei" → Javier Milei)
       'nombre'    tiene nombre pero no es conocido (Caro Cabrera)
-      'conductor' el conductor de un programa sin nombre cargado
+      'conductor' "el conductor": la IA no supo quién habla (puede ser un panelista): sin nombre ni cara
       'rol'       columnista, oyente, invitado… sin nombre
       ''          no se sabe."""
     crudo = re.sub(r"\s+", " ", (v.get("quien") or "").strip())
@@ -98,10 +100,9 @@ def quien_es(v):
         if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", q):
             return "figura", mostrar
     if re.search(r"\b(conductor|conductora|host)\b", q):
-        m = re.search(r"\(([^()]+)\)", (v.get("canal") or "").split(",")[0])
-        n = m.group(1).strip() if m and not re.search(r"\d|#", m.group(1)) else ""
-        if len(n.split()) >= 2:
-            return ("figura" if norm(n) in rec else "nombre"), n
+        # 12/12 (dueño): "pusiste la imagen de Eduardo Feinmann pero no es él quien habla sino uno de sus panelistas".
+        # "el conductor" lo escribe la IA cuando NO sabe quién habla: no se le pone el nombre ni la cara del conductor
+        # del programa. Solo cuenta un nombre que esté en el audio.
         return "conductor", ""
     if _ROL.search(q) or len(q.split()) < 2:
         return "rol", ""
@@ -163,6 +164,24 @@ def ajuste_variedad(v, rec):
     if norm((v.get("canal") or "").split(",")[0]) in programas:
         out -= 0.5
     return out
+
+
+def vigente(v, edad, ref, horas):
+    """¿El fragmento sigue compitiendo? Lo normal: hasta 'horas' (36). 12/12 (dueño): el fin de semana las radios no
+    salen y el domingo los reels se quedaban sin citas: del sábado al lunes 10:00, los mejores del viernes (nota 9 o
+    más) siguen compitiendo, con el descuento de antigüedad de siempre (un 10 del viernes le gana a un reel sin cita)."""
+    if edad <= horas:
+        return True
+    try:
+        nota = float(v.get("nota") or 0)
+    except (TypeError, ValueError):
+        nota = 0
+    finde = ref.weekday() in (5, 6) or (ref.weekday() == 0 and ref.hour < 10)
+    if not finde or nota < 9:
+        return False
+    dias_desde_viernes = (ref.weekday() - 4) % 7          # sábado 1, domingo 2, lunes 3
+    inicio_viernes = ref.replace(hour=0, minute=0, second=0, microsecond=0).timestamp() - dias_desde_viernes * 86400
+    return ref.timestamp() - edad * 3600 >= inicio_viernes
 
 
 def vigencia_horas(c=None):

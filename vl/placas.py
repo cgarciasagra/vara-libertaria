@@ -201,6 +201,13 @@ def escribir(est, cands, tipo, c):
         rech = rechazadas(est)
         if rech:
             partes += ["", "PLACAS QUE EL DUEÑO RECHAZÓ Y POR QUÉ (no repitas esos errores; es lo más importante de este pedido):"] + rech
+        try:   # 12/12: lo que el dueño corrigió en reels y placas publicados (vl/lecciones.py)
+            from . import lecciones
+            _lec = lecciones.para_pedido()
+            if _lec:
+                partes += ["", _lec.strip()]
+        except Exception:
+            pass
         ex = exitosas(est, c)
         if ex:
             partes += ["", "NUESTRAS PLACAS QUE MEJOR FUNCIONARON (copiá la MECÁNICA: tipo de título, postura, ironía, a quién le pega, "
