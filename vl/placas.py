@@ -407,8 +407,13 @@ def _recorte_listo(k, cat, destino, alto_min=380):
         grandes = [f for f in caras if f[2] >= 0.45 * max(x[2] for x in caras)] if caras else []
         if len(grandes) != 1:
             return None
+        fx_, fy_, fw_, fh_ = [int(v) for v in grandes[0]]
+        cxf, mitad = fx_ + fw_ // 2, int(fw_ * 1.9)     # centrado en la cara: hombros sí, atriles y micrófonos del costado no
+        corte_izq, corte_der = cxf - mitad > x0, cxf + mitad < x1
+        x0, x1 = max(x0, cxf - mitad), min(x1, cxf + mitad)
+        y0 = max(0, min(y0, fy_ - int(fh_ * 0.6)))
     except ImportError:
-        pass
+        corte_izq = corte_der = False
     y1 = y0 + int(alto * (0.82 if alto > 1.1 * (x1 - x0) else 0.95))   # cabeza y torso (lo de abajo suele ser atril o mesa)
     rgba = np.array(im)[y0:y1, x0:x1 + 1].copy()
     al = a[y0:y1, x0:x1 + 1]
@@ -418,9 +423,9 @@ def _recorte_listo(k, cat, destino, alto_min=380):
         al[h - fade:] *= np.linspace(1, 0, fade)[:, None] ** 1.4
     W0 = a.shape[1]
     lado = max(8, int(al.shape[1] * 0.07))
-    if x0 <= 2:                                         # tocaba el borde izquierdo de la foto: corte recto → fundido
+    if x0 <= 2 or corte_izq:                            # corte recto (borde de la foto o recorte nuestro) → fundido
         al[:, :lado] *= np.linspace(0, 1, lado)[None, :]
-    if x1 >= W0 - 3:
+    if x1 >= W0 - 3 or corte_der:
         al[:, -lado:] *= np.linspace(1, 0, lado)[None, :]
     rgba[..., 3] = al.clip(0, 255).astype(np.uint8)
     Image.fromarray(rgba).save(destino)
