@@ -6612,7 +6612,7 @@
   },
   "20261211-205348-kicillof-destaco-medidas-disci": {
    "id": "20261211-205348-kicillof-destaco-medidas-disci",
-   "estado": "pendiente",
+   "estado": "descartado",
    "creado": "2026-12-11T21:02:01-03:00",
    "programado": "2026-12-11T21:30:00-03:00",
    "hora": "21:30",
@@ -6854,7 +6854,8 @@
    ],
    "prueba": false,
    "portada": true,
-   "issue": 93
+   "issue": 93,
+   "motivo_descarte": "Le falta chicana, no es un canal informativo, es partidario, debe decir algo para que el opositor reaccione, es muy tibio, la bandera Argentina tiene franjas verticales es un error"
   }
  },
  "brazos": {
@@ -6873,7 +6874,7 @@
    },
    "largo": {
     "ok": 0.778,
-    "mal": 0.22199999999999998,
+    "mal": 0.722,
     "usos": 4,
     "sembrado": true
    },
@@ -7165,7 +7166,7 @@
   "formato": {
    "pausa_rebate": {
     "ok": 0.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 3
    },
    "refuerzo": {
@@ -7227,7 +7228,7 @@
   "motor": {
    "v2": {
     "ok": 0.1,
-    "mal": 0.1,
+    "mal": 0.6,
     "usos": 11
    }
   },
@@ -7342,7 +7343,7 @@
    },
    "ridiculizacion-delirio-rival": {
     "ok": 4.0,
-    "mal": 0.0,
+    "mal": 0.5,
     "usos": 1,
     "sembrado": true
    },
@@ -11445,12 +11446,12 @@
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 6,
+  "publicaciones": 0,
   "nuevos": 0,
   "respondidos": 0,
   "errores_lectura": 0,
   "sin_cupo": 0,
-  "t": "2026-12-11T21:05:20-03:00"
+  "t": "2026-12-11T21:52:00-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-11",
