@@ -16,6 +16,7 @@ persona si no está claro que es ella la que habla (si no, se dice "lo que se di
 import os, re, sys, json, glob, base64, subprocess, datetime
 import requests
 from .comun import RAIZ, cfg, log, norm, slug, ahora, iso, leer_estado, guardar_estado, duracion
+from .criterio import quien_es, bono_quien, ajuste_linea, bono_cruce, ajuste_variedad, recientes, LINEA_CAMPO as LINEA_PEDIDO   # 12/12: el criterio vive en vl/criterio.py
 
 CARPETA = os.path.join(RAIZ, "clips")
 AUTO = os.path.join(CARPETA, "_auto")
@@ -39,7 +40,7 @@ def _guardar(ind):
 # RANKING DE FRAGMENTOS: siempre se usa el MEJOR material disponible, de cualquier programa y de hoy o ayer.
 # Puntaje = nota de la IA (1-10) con un descuento chico por antigüedad: lo de hoy vale entero, lo de ayer pierde un poco.
 # Así un 9 de ayer le gana a un 7 de hoy, pero un 8 de hoy le gana a un 8 de ayer. Pasadas las horas de vigencia
-# (config.json → clips.vigencia_horas, 48 por defecto) el fragmento ya es viejo y no se ofrece.
+# (config.json → clips.vigencia_horas, 36 por defecto, la misma para todo el sistema) el fragmento ya es viejo y no se ofrece.
 # ---------------------------------------------------------------------------
 DESCUENTO = [(12, 0.0), (24, 0.5), (36, 1.0), (10 ** 6, 1.5)]   # (hasta N horas, puntos que se descuentan)
 
@@ -52,13 +53,74 @@ def edad_horas(v, ref=None):
         return 24.0
 
 
-def puntaje(v, ref=None):
+def desglose(v, ref=None, rec=None):
+    """De dónde sale el puntaje de un fragmento (vl/criterio.py): nota de la IA − antigüedad + rendimiento en YouTube
+    + quién habla + línea del canal + cruce + variedad. Se guarda en cada reel para saber por qué ganó el que ganó.
+    rec = recientes(...) para la variedad (lo calcula ranking() una vez)."""
     try:
         n = float(v.get("nota") or 7)        # los clips de YouTube o propios no traen nota: valen un 7
     except Exception:
         n = 7.0
     h = edad_horas(v, ref)
-    return round(n - next(d for lim, d in DESCUENTO if h < lim) + bono_rinde(v), 2)
+    tipo, nombre = quien_es(v)
+    return {"nota": n, "antiguedad": -next(d for lim, d in DESCUENTO if h < lim), "rinde": bono_rinde(v),
+            "quien": bono_quien(v), "linea": ajuste_linea(v), "cruce": bono_cruce(v), "variedad": ajuste_variedad(v, rec),
+            "quien_tipo": tipo, "quien_nombre": nombre,
+            "linea_ia": v.get("linea"), "horas": round(h, 1)}
+
+
+def puntaje(v, ref=None, rec=None):
+    d = desglose(v, ref, rec)
+    return round(d["nota"] + d["antiguedad"] + d["rinde"] + d["quien"] + d["linea"] + d["cruce"] + d["variedad"], 2)
+
+
+_linea_hecha = False
+
+
+def evaluar_linea(c=None, tope=120):
+    """A los fragmentos vigentes que todavía no tienen 'linea' (los de antes del 12/12) se la pone la IA, de a 40 por
+    consulta. Corre en GitHub antes de armar cada reel; si no hay IA, no cambia nada."""
+    global _linea_hecha
+    c = c or cfg()
+    if not os.environ.get("GEMINI_API_KEY") or _linea_hecha:
+        return 0
+    _linea_hecha = True          # una vez por corrida
+    faltan = [(k, v) for k, v, _ in ranking(reel=False) if v.get("linea") is None][:tope]
+    if not faltan:
+        return 0
+    from fx import ia
+    hechos = {}
+    for i in range(0, len(faltan), 40):
+        tanda = faltan[i:i + 40]
+        lista = "\n".join('%s | medio: %s (%s) | habla: %s | "%s"' % (
+            k, (v.get("canal") or "")[:60], v.get("bando", ""), v.get("quien") or "?", (v.get("texto") or "")[:400].replace("\n", " "))
+            for k, v in tanda)
+        prompt = ("Sos editor de VARA LIBERTARIA, canal argentino a favor de Milei. Para cada fragmento de radio o TV, poné "
+                  + LINEA_PEDIDO + ".\nDevolvé SOLO JSON: {\"<id>\": {\"linea\": <número>, \"cruce\": true|false}, ...}"
+                  "\n\nFRAGMENTOS:\n" + lista)
+        try:
+            r = ia.json_(c, prompt)
+        except Exception as e:
+            log("Línea de los fragmentos: la IA no respondió (%s)" % str(e)[:120]); break
+        for k, _ in tanda:
+            x = (r or {}).get(k)
+            x = x if isinstance(x, dict) else {"linea": x}
+            try:
+                hechos[k] = (max(1, min(10, int(round(float(x.get("linea")))))), x.get("cruce") is True)
+            except (TypeError, ValueError):
+                pass
+    if hechos:
+        ind = catalogo()
+        for k, (l, cruce) in hechos.items():
+            if k in ind:
+                ind[k]["linea"] = l
+                if ind[k].get("cruce") is None:
+                    ind[k]["cruce"] = cruce
+        _guardar(ind)
+        bajos = sum(1 for l, _ in hechos.values() if l <= 3)
+        log("🎯 Línea del canal: %d fragmentos evaluados (%d no tienen que ver con el canal y bajan; %d son cruces y suben)" % (
+            len(hechos), bajos, sum(1 for _, x in hechos.values() if x)))
+    return len(hechos)
 
 
 def bono_rinde(v):
@@ -146,9 +208,19 @@ def esperando_video(k, v, c=None):
     """11/12 (dueño): una radio que transmite CON CÁMARA (Pan y circo en Rivadavia, etc.) va con el video real del
     conductor hablando, no con una foto fija. Mientras el ayudante todavía busca ese video, el fragmento no se ofrece
     a los reels; si el video no aparece nunca, ese fragmento no se usa. La foto fija queda para la TV (solo audio por
-    ahora) y para las radios sin cámara."""
-    if v.get("video"):
+    ahora) y para las radios sin cámara.
+    12/12 (dueño: "si no se puede, debería haber la imagen de quien habla"): la PC graba el directo y el video suele
+    aparecer en la pasada siguiente. Se espera como máximo clips.espera_video_horas (3 h por defecto); si no apareció,
+    o la búsqueda ya se dio por vencida, el fragmento sale igual con la imagen de quien habla (o la escena de radio).
+    Así un 9 o un 10 nunca se pierde por esperar un video que no llega."""
+    if v.get("video") or v.get("video_estado") == "sin_video":
         return False
+    try:
+        espera = float(((c or cfg()).get("clips") or {}).get("espera_video_horas", 3))
+        if edad_horas(v) > espera:
+            return False
+    except Exception:
+        pass
     try:
         from . import radio_video
         if not radio_video._rid_de_id(k):
@@ -162,10 +234,13 @@ def ranking(horas=None, reel=True):
     """[(id, ficha, puntaje)] de los fragmentos sin usar y vigentes, del mejor al peor.
     reel=True (lo que se ofrece a los reels): sin los de radio con cámara que todavía esperan su video."""
     c = cfg()
-    horas = horas or float((c.get("clips") or {}).get("vigencia_horas", 48))
+    from .criterio import vigencia_horas
+    horas = horas or vigencia_horas(c)
     ref = ahora()
     nombres = {norm(f.get("nombre", "")) for f in ((c.get("clips") or {}).get("fuentes") or [])}
-    out = [(k, v, puntaje(v, ref)) for k, v in catalogo().items()
+    cat = catalogo()
+    rec = recientes(cat, ref)            # variedad: quién y qué programa salieron hace poco
+    out = [(k, v, puntaje(v, ref, rec)) for k, v in cat.items()
            if not v.get("usado") and edad_horas(v, ref) <= horas and os.path.exists(os.path.join(RAIZ, v["archivo"]))
            and fuente_vigente(v, nombres) and not (reel and esperando_video(k, v, c))]
     return sorted(out, key=lambda x: (-x[2], -float(x[1].get("nota") or 7), edad_horas(x[1], ref)))   # empate: el más nuevo
@@ -334,15 +409,18 @@ alrededor de lo que dure. Si pasa de 60 s es más de una idea: elegí la más fu
 Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
 Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
+{{FIN_CANAL}}
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si el título o la propia frase lo dejan clarísimo; si no, vacío>",
 "entrevistador": "<quien hace las preguntas, SOLO si queda clarísimo; si no, vacío>",
 "programa": "<nombre del programa SOLO si el título lo dice (ej. 'Odisea Argentina'); si no, vacío>",
-"tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>"}
+"tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>",
+{{LINEA}}}
 
 TRANSCRIPCIÓN:
 %s""" % (meta.get("title", ""), fuente["nombre"], fuente.get("bando", "afin"), parte, partes, "\n".join(lineas))
-    return _gemini_json(prompt, c)
+    from .criterio import en_pedido
+    return _gemini_json(en_pedido(prompt), c)
 
 
 # ---------------------------------------------------------------------------
@@ -605,7 +683,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                             "canal": (("%s, %s" % (elec["programa"].strip(), f["nombre"])) if (elec.get("programa") or "").strip() else f["nombre"]),
                             "fuente": f["nombre"], "tipo_fuente": f.get("tipo", ""), "capturas": caps, "yt_id": vid,
                             "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
-                            "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
+                            "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"), "linea": elec.get("linea"), "cruce": elec.get("cruce"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
                             "video": os.path.relpath(video, RAIZ) if video else "",
                             "emitido": iso(datetime.datetime.fromtimestamp(fecha, ahora().tzinfo)) if fecha else iso()}

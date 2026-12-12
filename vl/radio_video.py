@@ -327,6 +327,42 @@ def armar(video_crudo, desde, mp3, destino, crf=28):
     return destino, round(t, 3), r
 
 
+def por_grabacion(cid, cl, c, desde, hasta, dur, mp3):
+    """12/12: la notebook graba el directo de cada radio mientras está al aire (vl/vivo.py). Se busca la voz del clip
+    en TODO ese tramo de la grabación (±15 min, o el bloque entero si el clip es viejo) y se corta video y audio juntos.
+    None si no hay grabación de ese momento o si la voz no coincide de verdad (nunca se pega otro momento)."""
+    from . import vivo
+    carpeta = vivo.carpeta_por_defecto()
+    rid = cl.get("radio_id") or _rid_de_id(cid)
+    if not carpeta or not rid:
+        return None
+    partes = vivo.tramos(carpeta, rid, desde - 900, hasta + 900)
+    if not partes:
+        return None
+    C = c.get("clips") or {}
+    tmp = os.path.join(clips.AUTO, "_vivo_%d_%s.ts" % (os.getpid(), cid))
+    try:
+        vivo.unir(partes, tmp)
+        t, r, ok = ubicar(mp3, tmp, 0.0)
+        if not ok:
+            log("  %s: en la grabación de la PC (%d pedazos) la voz no coincide (%.2f)" % (cid, len(partes), r))
+            return None
+        log("  %s: encontrado en la grabación en vivo de la PC → segundo %.1f, coincidencia %.2f" % (cid, t, r))
+        final = os.path.join(clips.AUTO, cid + ".mp4")
+        _, corrido, rc = armar(tmp, t, mp3, final, C.get("video_crf", 28))
+        log("  %s: audio y video cortados juntos de la grabación; control de sincronía %+.3f s (r=%.2f)" % (cid, corrido, rc))
+        return "listo", "", {"video": os.path.relpath(final, RAIZ).replace("\\", "/"), "falta_video": False,
+                             "audio_de": "grabacion_pc", "video_r": rc}
+    except Exception as ex:
+        log("  %s: no pude usar la grabación de la PC (%s)" % (cid, str(ex)[:150]))
+        return None
+    finally:
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+
+
 def buscar_video(cid, cl, c):
     """Intenta ponerle video a UN clip de radio. Devuelve (estado, motivo, campos_extra)."""
     C = c.get("clips") or {}
@@ -338,6 +374,9 @@ def buscar_video(cid, cl, c):
     if desde is None:
         return "sin_video", "no se sabe a qué hora salió al aire", {}
     dur = duracion(mp3)
+    hecho = por_grabacion(cid, cl, c, desde, hasta, dur, mp3)     # 12/12: primero, lo que grabó la PC en vivo
+    if hecho:
+        return hecho
     cands, en_vivo = [], False
     for vid, ini, fin, m in directos(canal):
         if ini - 180 > hasta:
@@ -451,7 +490,8 @@ def buscar_video(cid, cl, c):
 # ---------------------------------------------------------------------------
 def pendientes(c=None):
     c = c or cfg()
-    horas = float((c.get("clips") or {}).get("vigencia_horas", 48))
+    from .criterio import vigencia_horas
+    horas = vigencia_horas(c)
     out = []
     for k, v, p in clips.ranking(horas, reel=False):
         if v.get("video") or v.get("url") or v.get("video_estado") in ("listo", "sin_video"):

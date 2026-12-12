@@ -89,7 +89,9 @@ def main():
 
 
 TITULOS = (("tema", "Temas de noticia"), ("tono", "Tono"), ("gancho_tipo", "Tipo de gancho"), ("cierre", "Cierre"),
-           ("duracion", "Duración"), ("hora", "Horarios"), ("voz", "Voz"), ("tema_visual", "Estilo visual"))
+           ("duracion", "Duración"), ("hora", "Horarios"), ("voz", "Voz"), ("tema_visual", "Estilo visual"),
+           ("hablante", "Quién habla en el fragmento (figura reconocida / nombre desconocido / panelista)"),
+           ("pos_clip", "Dónde va el fragmento en el reel"))
 
 
 def resumen(est):

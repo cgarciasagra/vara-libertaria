@@ -185,6 +185,7 @@ LO QUE MÁS RINDE (medido en los canales de referencia de los dos bandos, 09/12)
 "explota al aire" o suelta algo fuerte (3 veces más vistas), y los CRUCES entre dos personas (uno le responde o le
 contesta al otro: casi 4 veces más). Si en el audio hay uno de esos momentos, ese va primero.
 Poné una nota del 1 al 10 de qué tan bueno es para el reel (7 o más = vale la pena; sé exigente).
+{{FIN_CANAL}}
 Si no hay nada que llegue a 7, devolvé {"nada": true, "temas_del_tramo": [...]}.
 SIEMPRE agregá "temas_del_tramo": de 2 a 6 temas políticos o económicos de los que se habló en esta media hora
 (3 a 8 palabras cada uno, con nombres propios; ej: "veto de Milei al presupuesto universitario"). Sirve para saber de qué habla hoy la radio.
@@ -193,7 +194,7 @@ tal cual se dijeron). Sirve para aprender qué hace reír. Si no hubo, lista vac
 Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "texto": "<lo que se dice, textual>",
 "quien": "<nombre de quien habla SOLO si en el propio audio queda clarísimo (se presenta, lo nombran justo antes); si no, vacío>",
 "entrevistador": "<si es una entrevista: nombre de quien pregunta, SOLO si queda clarísimo en el audio; si no, vacío>",
-"tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>", "temas_del_tramo": ["...", "..."]}
+"tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>", {{LINEA}}, "temas_del_tramo": ["...", "..."]}
 
 TRANSCRIPCIÓN:
 %s""" % (prog, r["radio"], cuando, r.get("bando", "afin"), texto)
@@ -215,9 +216,10 @@ TRANSCRIPCIÓN:
     except Exception:
         pass
     k = prompt.rfind("\n\nTRANSCRIP")
-    multi = '\n\nIMPORTANTE: si en este tramo hay MÁS de un fragmento bueno (nota 7 o más), NO elijas uno solo: devolvé {"fragmentos": [{...}, {...}], "temas_del_tramo": [...]} con hasta 3, del mejor al peor, que no se superpongan, cada uno con todos los campos (inicio, fin, nota, texto, quien, entrevistador, tema, por_que). Así no se pierde uno casi igual de bueno.'
+    multi = '\n\nIMPORTANTE: si en este tramo hay MÁS de un fragmento bueno (nota 7 o más), NO elijas uno solo: devolvé {"fragmentos": [{...}, {...}], "temas_del_tramo": [...]} con hasta 3, del mejor al peor, que no se superpongan, cada uno con todos los campos (inicio, fin, nota, texto, quien, entrevistador, tema, por_que, linea, cruce). Así no se pierde uno casi igual de bueno.'
     prompt = prompt[:k] + multi + prompt[k:] if k > 0 else prompt + multi
-    return clips._gemini_json(prompt, c), prog
+    from .criterio import en_pedido      # 12/12: el criterio del canal sale de vl/criterio.py
+    return clips._gemini_json(en_pedido(prompt), c), prog
 
 
 MAX_POR_TRAMO = 3
@@ -314,7 +316,7 @@ def procesar_tramo(r, ruta, n_tramo, c):
                 ind = clips.catalogo()
                 ind[cid] = {"archivo": os.path.relpath(mp3, RAIZ), "quien": quien, "entrevistador": entrev, "palabras": [list(x) for x in pal],
                             "canal": canal, "bando": r.get("bando", "afin"), "titulo": "%s, en vivo %s" % (canal, cuando),
-                            "url": "", "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"),
+                            "url": "", "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"), "linea": elec.get("linea"), "cruce": elec.get("cruce"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": "radio en vivo · fragmento con comentario",
                             # la charla alrededor del fragmento: el guion entiende la discusión y sale más rico
                             "contexto_antes": " ".join(t for s, f, t in segs if s >= a - 480 and f <= a + 0.5)[-4500:],

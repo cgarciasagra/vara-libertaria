@@ -14,6 +14,29 @@ APROBAR = re.compile(r"^\s*(publicar|publicalo|ok|okey|si|sí|dale|aprobado|apro
 DESCARTAR = re.compile(r"^\s*(descartar|descartalo|no|rechazar|borrar)\b", re.I)
 
 
+def _por_que_fragmento(r):
+    """12/12 (dueño): por qué el reel usó ESE fragmento: su desglose (vl/criterio.py) y los mejores que tenía al lado."""
+    rk = r.get("ranking_clips") or []
+    if not rk:
+        return []
+
+    def linea(x):
+        q = {"figura": x.get("quien_nombre") or "figura", "nombre": (x.get("quien_nombre") or "") + " (poco conocido)",
+             "conductor": "conductor", "rol": "panelista/oyente", "": "sin dato"}.get(x.get("quien_tipo") or "", "")
+        extra = "".join(" · %s %+g" % (t, x[k]) for k, t in (("cruce", "cruce"), ("variedad", "variedad"), ("rinde", "rinde en YouTube"))
+                        if x.get(k))
+        return "%.1f = nota %g · quién habla %+g (%s) · línea del canal %+g%s · antigüedad %+g%s" % (
+            x["puntaje"], x["nota"], x["quien"], q, x["linea"], (" [%s/10]" % x["linea_ia"]) if x.get("linea_ia") is not None else "",
+            x["antiguedad"], extra)
+    out = ["", "**🎯 Fragmento:**"]
+    for x in [x for x in rk if x.get("elegido")][:2]:
+        out.append("- ✅ usado: " + linea(x))
+    otros = [x for x in rk if not x.get("elegido")][:3]
+    if otros:
+        out.append("- los mejores que había al lado: " + " | ".join("%.1f (%s)" % (x["puntaje"], x.get("quien_nombre") or x.get("quien_tipo") or "—") for x in otros))
+    return out
+
+
 def _cuerpo(r, url_video):
     c = cfg()
     dt = desde_iso(r["programado"])
@@ -28,6 +51,7 @@ def _cuerpo(r, url_video):
             dt.strftime("%d/%m"), dt.strftime("%H:%M"), r["duracion"], r.get("motor_guion"), (r.get("estilo") or {}).get("tono") or (r.get("estilo") or {}).get("formato") or "-",
             (r["voz"].split(":", 1)[1] + " (Google)") if r["voz"].startswith("gemini:") else r["voz"].split("-")[-1].replace("Neural", ""), " · **Trial reel**" if r.get("trial") else ""),
         "", "**📰 Noticia:** [%s](%s) — %s (%d diarios)" % (n["titulo"], n.get("link") or "#", n["fuente"], len(n.get("fuentes") or [1])),
+        ] + _por_que_fragmento(r) + [
         "", "**Guion:**", "```", guion, "```",
         "**Texto de la publicación:**", "```", r["caption"], "```", "---",
         "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo`", "", "_%s_" % nota])

@@ -557,6 +557,10 @@ def _prompt(cands, elec, est, problemas=None, previo=None):
                 partes += ["No hay nota de diario sobre esto: lo único que se sabe es lo que se dijo al aire (está en el texto del clip). "
                            "No inventes datos que no estén ahí ni en los HECHOS/DATOS de abajo, y NO uses el bloque 'titular' (no hay diario que mostrar)."]
         else:
+            try:
+                clips.evaluar_linea()
+            except Exception:
+                pass
             partes += ["", clips.para_el_guion(clips.disponibles())]
     partes += ["", "CALENDARIO (no hagas cuentas de años por tu cuenta; usá esto): " + calendario()]
     _dh, _dg = datos_frescos(est)
