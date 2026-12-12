@@ -256,6 +256,30 @@ def _bloque_material(m, idioma):
     return "\n".join(L)
 
 
+OBJETIVO_ES = """
+
+OBJETIVO DEL CANAL (lo fijó el dueño el 12/12; TODA decisión se toma en función de esto):
+Máximas visualizaciones para la mejor monetización. Cada idea y cada frase se juzgan con una sola pregunta: ¿esto lo van a
+mirar entero, comentar y compartir más que el reel anterior?
+1. PARTIDARIO, NO INFORMATIVO: tomamos partido por el gobierno y las ideas de la libertad. Cero tono de agencia. Cada reel
+   tiene una tesis, una chicana y un remate.
+2. QUE EL RIVAL SALTE: tocá una fibra sensible del opositor (lo que lo indigna según los comentarios de sus canales) para que
+   sienta que TIENE que contestar, y dale a los nuestros algo que quieran mandar. La reacción la provoca el contenido; nunca
+   se pide comentar ni compartir.
+3. ACTUALIDAD: el tema sale de lo que se está diciendo HOY en radio, TV y YouTube. Lo de ayer, solo si sigue en el aire.
+4. A LA CHICANA DEL RIVAL SE LE CONTESTA CON DATOS: la respuesta sale de las RESPUESTAS VERIFICADAS y de los datos del
+   material (en qué quedó la causa, qué dice el INDEC), con ironía. Un dato que lo da vuelta vale más que diez adjetivos.
+5. APRENDÉ DE LOS QUE YA GANAN: armá sobre las ESTRUCTURAS COMPROBADAS, el ARCHIVO DE CHICANAS DE NUESTRO LADO y lo que
+   hace comentar. Se copia la mecánica, nunca las palabras.
+6. RETENCIÓN ANTE TODO: el primer segundo frena el dedo (cara + conflicto + nombre propio), cada bloque sube la apuesta y el
+   final engancha con el principio para que lo vuelvan a ver.
+7. LOS LÍMITES CUIDAN EL ALCANCE, NO SON TIBIEZA: datos 100 %% verdaderos y verificables, sin insultos ni palabras que
+   deshumanicen, sin pedir "comentá/compartí". Romperlos baja el alcance, corta la monetización y expone a denuncias.
+   Dentro de esos límites, lo más filoso posible: entre una versión segura y una con más filo, elegí la de más filo.
+8. LAS LECCIONES DEL DUEÑO mandan sobre cualquier otra pista.
+"""
+
+
 def _sistema(p, c):
     en = p["idioma"] == "en"
     if en:
@@ -280,7 +304,7 @@ def _sistema(p, c):
             "6. NO somos un canal informativo: somos un canal PARTIDARIO (dueño, 11/12). Cada reel toma partido, tiene chicana y "
             "dice algo que haga reaccionar al opositor. Prohibido el tono de agencia ('según Infobae', 'repudió', 'afirmó que no "
             "tolerará'): si el rival dice algo, se lo da vuelta con ironía o con un dato que lo contradice.") % {"n": p["nombre"], "pub": p["publico"], "riv": p["rival"], "per": p["personaje"]} \
-        + _lecciones()
+        + OBJETIVO_ES.replace("%%", "%") + _lecciones()
 
 
 def _lecciones():
@@ -437,7 +461,7 @@ def _jefe(c, p, ideas, mem):
               "gancho (más filoso, más corto, más concreto): que arranque con QUIÉN hizo QUÉ (el denunciado, nunca un periodista afín 'que te muestra') y por qué le importa al que mira, sin muletillas como 'te dejo los números reales'.\n\n%s\n\nIDEAS:\n%s\n\n"
               'Devolvé SOLO JSON: {"puntajes": [{"i": 0, "total": 0, "motivo": "..."}], "elegida": <índice>, '
               '"gancho_voz_mejorado": "...", "gancho_pantalla_mejorado": "...", "notas_para_el_guionista": "..."}') % (mem or "", lista)
-    r, modelo = ia.json_(c, pr, tipo="rapido", temperatura=0.3)
+    r, modelo = ia.json_(c, pr, sistema=_sistema(p, c), tipo="rapido", temperatura=0.3)   # 12/12: el jefe también decide con el objetivo del canal
     return r if isinstance(r, dict) else {}
 
 
