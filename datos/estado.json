@@ -6856,6 +6856,261 @@
    "portada": true,
    "issue": 93,
    "motivo_descarte": "Le falta chicana, no es un canal informativo, es partidario, debe decir algo para que el opositor reaccione, es muy tibio, la bandera Argentina tiene franjas verticales es un error"
+  },
+  "20261211-230402-caro-cabrera-expuso-en-el-obse": {
+   "id": "20261211-230402-caro-cabrera-expuso-en-el-obse",
+   "estado": "muestra",
+   "creado": "2026-12-11T23:16:32-03:00",
+   "programado": "2026-12-11T23:08:10-03:00",
+   "hora": "23:03",
+   "noticia": {
+    "id": "fx-caro-cabrera-expuso-en-el-observador-com",
+    "titulo": "Alberto dejó el dólar en 990 y hoy la brecha cayó al 0,9%",
+    "fuente": "#Majul1079 (Luis Majul), El Observador 107.9",
+    "fuentes": [
+     "#Majul1079 (Luis Majul), El Observador 107.9"
+    ],
+    "link": "",
+    "tema": "La herencia y seguros de vida"
+   },
+   "guion": {
+    "formato": "ironia",
+    "estructura": "clip-firme-reaccion-streamer",
+    "fuente_id": "M0",
+    "noticia": null,
+    "tesis": "Caro Cabrera expuso en El Observador cómo la educación financiera desarma el modelo de empobrecimiento K.",
+    "argumentos": [
+     "Caro Cabrera explicó al aire que conviene construir patrimonio propio, derivar el riesgo a un seguro de vida y disfrutar el capital.",
+     "Alberto Fernández entregó el gobierno con el dólar blue en 990 pesos y una brecha del 147%.",
+     "La brecha cambiaria cayó al 0,9% actual mientras el cepo se desarma."
+    ],
+    "datos_usados": [
+     "Caro Cabrera en #Majul1079 (Luis Majul), El Observador 107.9 (11/12/2026): yo soy de las que piensan que cada uno se tiene que construir su patrimonio... en tal caso si querés dejarles algo a tus hijos un seguro de vida es algo piola porque vos lo que le derivás el riesgo es a la aseguradora y el capital lo disfrutás vos",
+     "Dólar blue al irse Alberto Fernández (9/12/2023): 990 pesos",
+     "Brecha cambiaria al irse Alberto Fernández (9/12/2023): 147%",
+     "Brecha cambiaria hoy: 0,9%"
+    ],
+    "personas": [
+     "alberto-fernandez"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "Alberto Fernández dejó el dólar a 990. Hoy la brecha es 0,9%.",
+      "pantalla": "ALBERTO TE DEJÓ EL DÓLAR A 990",
+      "acentos": [
+       "990"
+      ],
+      "etiqueta": "HERENCIA K",
+      "actuacion": "directo, canchero, marcando el contraste",
+      "imagen": {
+       "persona": "alberto-fernandez",
+       "escena": "disappointed politician looking confused in formal suit",
+       "persona2": "",
+       "lugar": "presidential office"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Militaron el cepo y la mampostería durante años. Pero en El Observador, Caro Cabrera te explica cómo funciona la economía real cuando dejás de regalarle el esfuerzo a la política.",
+      "pantalla": "LA ECONOMÍA REAL AL AIRE",
+      "acentos": [
+       "ECONOMÍA"
+      ],
+      "etiqueta": "ESCUCHÁ ESTO",
+      "actuacion": "sobrador, seguro, dando entrada al audio",
+      "imagen": {
+       "persona": "",
+       "escena": "radio studio microphone close up with studio lights",
+       "lugar": "radio station studio"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-observador-20261211-1545-1",
+      "tramo": "1-3",
+      "pantalla": "DISFRUTÁ TU CAPITAL EN VIDA",
+      "texto_parte": "yo soy de las que piensan que cada uno se tiene que construir su patrimonio... en tal caso si querés dejarles algo a tus hijos un seguro de vida es algo piola porque vos lo que le derivás el riesgo es a la aseguradora y el capital lo disfrutás vos",
+      "_corte": [
+       0.0,
+       20.5
+      ],
+      "_nombrados": [],
+      "voz": "«DISFRUTÁ TU CAPITAL EN VIDA»"
+     },
+     {
+      "visual": "frase",
+      "voz": "Te enseñaron a juntar ladrillos y a festejar la emisión descontrolada mientras ellos se quedaban con la tuya. Cuando alguien les habla de seguros de inversión privada, entran en cortocircuito.",
+      "pantalla": "ENTRAN EN CORTOCIRCUITO",
+      "acentos": [
+       "CORTOCIRCUITO"
+      ],
+      "etiqueta": "SE LES TERMINÓ",
+      "actuacion": "ironico, riendose del rival",
+      "imagen": {
+       "persona": "alberto-fernandez",
+       "escena": "confused politician looking worried",
+       "persona2": ""
+      }
+     },
+     {
+      "visual": "dato",
+      "voz": "En diciembre nos ahogaban con una brecha cambiaria del 147%. Hoy el cepo se desarma y los relatos inflacionarios se caen a pedazos.",
+      "dato": {
+       "valor": "147%",
+       "label": "Brecha cambiaria en 2023",
+       "fuente": "INDEC"
+      },
+      "actuacion": "firme, subiendo la voz en el dato",
+      "imagen": {
+       "persona": "",
+       "escena": "financial growth chart on modern smartphone screen",
+       "lugar": "financial office"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Se acabó el verso del Estado presente que te empobrece. A laburar y a invertir, carajo.",
+      "pantalla": "A LABURAR Y A INVERTIR",
+      "sello": "FIN DEL VERSO",
+      "actuacion": "tajante, contundente, remate bajo",
+      "imagen": {
+       "persona": "",
+       "escena": "modern glass desk with leather notebook and gold pen",
+       "lugar": "modern office"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "Decinos si a tu cuñado K ya le dio la cabeza para entender esto.",
+      "pantalla": "¿TU CUÑADO YA LO ENTENDIÓ?",
+      "actuacion": "mirada directa, pura complicidad",
+      "imagen": {
+       "persona": "",
+       "escena": "radio studio neon lights blurred in background",
+       "lugar": "radio studio"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "SE LES TERMINÓ LA TIMBA K",
+     "acento": "TIMBA",
+     "arriba": "a modern illuminated radio station mixing console in close view",
+     "tachado": "bundle of old depreciated banknotes"
+    },
+    "caption": "En El Observador desarmaron la mentalidad estatista con educacion financiera real. La brecha cayo del 147% al 0,9%.",
+    "hashtags": [
+     "#VaraLibertaria",
+     "#EconomiaReal",
+     "#ElObservador",
+     "#Milei",
+     "#Finanzas"
+    ],
+    "titulo_youtube": "Alberto dejó el dólar en 990 y hoy la brecha cayó al 0,9%",
+    "pos_clip": "medio",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "ironia",
+    "tono": "clip-firme-reaccion-streamer",
+    "motor": "v2",
+    "idea": {
+     "formato": "ironia",
+     "estructura": "clip-firme-reaccion-streamer",
+     "fuente": "M0",
+     "clip": "clip-observador-20261211-1545-1",
+     "gancho_voz": "¿Por qué lloran si Caro Cabrera les cantó la justa?",
+     "gancho_pantalla": "ELIMINÓ LA LADRILLOMANÍA",
+     "conflicto": "Caro Cabrera explicó en El Observador que en lugar de romperte el lomo comprando ladrillos para los hijos, podés usar un seguro de vida o invertir el capital, y los kirchneristas se atragantan porque no entienden de finanzas reales.",
+     "giro": "Te pasaste la vida militando la mampostería mientras el mundo avanza y vos seguís alquilando la bajada de línea.",
+     "remate": "A laburar y a invertir, carajo.",
+     "por_que_comentan_los_rivales": "Van a saltar diciendo que la clase media no puede ahorrar ni un peso gracias al modelo económico actual.",
+     "por_que_comparten_los_propios": "Porque es el tip financiero exacto para mandarle al cuñado que te habla de la propiedad privada y vive en lo de la vieja.",
+     "datos": [
+      "Caro Cabrera en #Majul1079 (Luis Majul), El Observador 107.9 (11/12/2026): en tal caso si querés dejarles algo a tus hijos un seguro de vida es algo piola porque vos lo que le derivás el riesgo es a la aseguradora y el capital lo disfrutás vos"
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 13,
+       "motivo": "Frena el dedo: 4, claridad: 7, novedad: 6, comentarios: 5, compartidos: 5, respaldo: 7. No arranca con quién hizo qué."
+      },
+      {
+       "i": 1,
+       "total": 12,
+       "motivo": "Frena el dedo: 3, claridad: 6, novedad: 5, comentarios: 4, compartidos: 5, respaldo: 7. Muy tibio para romperla."
+      },
+      {
+       "i": 2,
+       "total": 10,
+       "motivo": "Frena el dedo: 3, claridad: 5, novedad: 4, comentarios: 4, compartidos: 4, respaldo: 6. Respaldo flojo y poco interés general."
+      },
+      {
+       "i": 3,
+       "total": 13,
+       "motivo": "Frena el dedo: 4, claridad: 6, novedad: 3, comentarios: 6, compartidos: 5, respaldo: 8. Usa datos ya gastados prohibidos por la instrucción."
+      },
+      {
+       "i": 4,
+       "total": 24,
+       "motivo": "Frena el dedo: 8, claridad: 9, novedad: 9, comentarios: 7, compartidos: 8, respaldo: 9. Excelente contraste de datos duros sin usar los prohibidos, genera debate y es altamente compartible."
+      },
+      {
+       "i": 5,
+       "total": 15,
+       "motivo": "Frena el dedo: 4, claridad: 6, novedad: 6, comentarios: 6, compartidos: 5, respaldo: 7. El dato final no cierra con el núcleo del conflicto."
+      }
+     ],
+     "elegida": 4,
+     "gancho_voz_mejorado": "El kirchnerismo te dejó el dólar a 990 con cepo y hoy la brecha es del 0,9%.",
+     "gancho_pantalla_mejorado": "EL FIN DE LA TIMBA K",
+     "notas_para_el_guionista": "Arrancar directo con la catástrofe cambiaria que heredamos y cómo la destruimos hoy con datos duros. No usar palabras rebuscadas. Ritmo cortante."
+    }
+   },
+   "motor_guion": "gemini-3.5-flash",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 60.69,
+   "potencial": null,
+   "caption": "En El Observador desarmaron la mentalidad estatista con educacion financiera real. La brecha cayo del 147% al 0,9%.\n\n📰 Fuente: #Majul1079 (Luis Majul), El Observador 107.9\n🎧 Audio: #Majul1079 (Luis Majul), El Observador 107.9 · 11/12/2026\n\n#EconomiaReal #ElObservador #Milei #Argentina #VaraLibertaria",
+   "titulo_youtube": "Alberto dejó el dólar en 990 y hoy la brecha cayó al 0,9%",
+   "trial": false,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "ironia"
+    ],
+    [
+     "hora",
+     "23:03"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "estructura",
+     "clip-firme-reaccion-streamer"
+    ],
+    [
+     "pos_clip",
+     "medio"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "issue": 95
   }
  },
  "brazos": {
@@ -6875,7 +7130,7 @@
    "largo": {
     "ok": 0.778,
     "mal": 0.722,
-    "usos": 4,
+    "usos": 5,
     "sembrado": true
    },
    "extendido": {
@@ -7029,7 +7284,7 @@
    "21:30": {
     "ok": 0.4944,
     "mal": 0.9056,
-    "usos": 13
+    "usos": 14
    },
    "13:00": {
     "ok": 0.5807,
@@ -7051,7 +7306,7 @@
    "gemini:Fenrir": {
     "ok": 0.4096,
     "mal": 0.3904,
-    "usos": 14
+    "usos": 15
    },
    "gemini:Puck": {
     "ok": 2.1531000000000002,
@@ -7207,7 +7462,7 @@
    "ironia": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 0
+    "usos": 1
    },
    "pregunta_incomoda": {
     "ok": 0.0,
@@ -7229,7 +7484,7 @@
    "v2": {
     "ok": 0.1,
     "mal": 0.6,
-    "usos": 11
+    "usos": 12
    }
   },
   "estructura": {
@@ -7332,7 +7587,7 @@
    "clip-firme-reaccion-streamer": {
     "ok": 4.0,
     "mal": 0.0,
-    "usos": 0,
+    "usos": 1,
     "sembrado": true
    },
    "denuncia-fraude-complicidad": {
@@ -7370,6 +7625,23 @@
     "mal": 0.0,
     "usos": 0,
     "sembrado": true
+   }
+  },
+  "pos_clip": {
+   "arranque": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
+   },
+   "medio": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 1
+   },
+   "cierre": {
+    "ok": 0.0,
+    "mal": 0.0,
+    "usos": 0
    }
   }
  },
@@ -10757,6 +11029,96 @@
    ],
    "fondo": "foto",
    "issue": 92
+  },
+  "placa-20261211-230305-milei-en-mar-del-plata-i": {
+   "id": "placa-20261211-230305-milei-en-mar-del-plata-i",
+   "estado": "muestra",
+   "creado": "2026-12-11T23:03:07-03:00",
+   "programado": "2026-12-11T23:01:49-03:00",
+   "hora": "23:01",
+   "tipo": "frase",
+   "motor": "gemini-3.5-flash",
+   "placa": {
+    "elegida": 0,
+    "tipo": "frase",
+    "contexto": "El gobierno de Milei lanzó vouchers para aprender oficios en Mar del Plata",
+    "titulo": "Milei lanzó los *vouchers de formación*",
+    "opcion_a": "",
+    "opcion_b": "",
+    "valor": "",
+    "etiqueta": "",
+    "izq": {
+     "titulo": "",
+     "valor": ""
+    },
+    "der": {
+     "titulo": "",
+     "valor": ""
+    },
+    "titular": "",
+    "frase": "Se terminó el asistencialismo: Milei prefiere *enseñar a pescar*",
+    "pregunta": "¿Estás a favor de reemplazar los planes por vouchers de estudio?",
+    "dijo": "Milei",
+    "contra": "peronismo",
+    "choque": "critica",
+    "lugar": "Espacio Unzué Mar del Plata",
+    "disparador": "comentarios de los referentes: Que la casta prefería mantener gente dependiente de planes en vez de capacitarlos",
+    "buscar_imagen": "Javier Milei Mar del Plata",
+    "caption": "El presidente Javier Milei inauguró un centro de capacitación laboral y anunció vouchers para aprender oficios en todo el país. Se terminan los intermediarios de la pobreza y la dependencia de los planes. 🇦🇷🔥\n¿Estás a favor de reemplazar los planes por vouchers de estudio?"
+   },
+   "caption": "El presidente Javier Milei inauguró un centro de capacitación laboral y anunció vouchers para aprender oficios en todo el país. Se terminan los intermediarios de la pobreza y la dependencia de los planes. 🇦🇷🔥\n¿Estás a favor de reemplazar los planes por vouchers de estudio?\n\n📰 Fuente: Perfil, TN, La Derecha Diario\n\n#Milei #Argentina #politicaargentina #libertarios #VaraLibertaria",
+   "prueba": false,
+   "noticia": {
+    "id": "c3c9f70d86",
+    "titulo": "Milei en Mar del Plata: inauguró el Centro de Formación del Unzué y aseguró que el Gobierno “ganó la batalla cultural”",
+    "fuente": "Perfil",
+    "fuentes": [
+     "Perfil",
+     "TN",
+     "La Derecha Diario",
+     "Agencia Noticias Argentinas",
+     "Infocielo",
+     "Nueva Rioja",
+     "InfoRegión",
+     "Diario La Capital de Mar del Plata",
+     "La Noticia Web",
+     "Diario Época Corrientes",
+     "Radio Nacional Rock",
+     "puntal.com.ar",
+     "La Noticia 1",
+     "El País Diario",
+     "El Intransigente",
+     "Diario Río Negro",
+     "El retrato de Hoy",
+     "Diario Panorama"
+    ],
+    "link": "https://www.perfil.com/politica/la-batalla-por-el-40-afcFV6n750YA",
+    "tema": "politica"
+   },
+   "brazos": [
+    [
+     "placa_tipo",
+     "frase"
+    ],
+    [
+     "placa_fondo",
+     "protagonista"
+    ],
+    [
+     "placa_dia",
+     "semana"
+    ],
+    [
+     "tema",
+     "politica"
+    ],
+    [
+     "tema_visual",
+     "alerta"
+    ]
+   ],
+   "fondo": "protagonista",
+   "issue": 94
   }
  },
  "fotos_pedidas": {
