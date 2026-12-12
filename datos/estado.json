@@ -7607,7 +7607,7 @@
    "publicado": "2026-12-12T08:38:40-03:00",
    "borrar_video": "2026-12-15T08:38:41-03:00",
    "respuestas_red": {
-    "fb": 30,
+    "fb": 31,
     "yt": 3,
     "ig": 12
    },
@@ -7624,21 +7624,21 @@
     }
    ],
    "publico_comentarios": {
-    "aliado": 44,
+    "aliado": 46,
     "neutro": 8,
-    "opositor": 8
+    "opositor": 9
    },
    "molestias": [
-    "que se muestren auditorías del PAMI",
     "el impacto de los controles en los jubilados",
     "que se critique la corrupción en el PAMI",
     "que se exponga el fraude en el PAMI",
     "el contraste entre la denuncia y el ajuste presupuestario",
     "el ajuste a jubilados y quita de beneficios",
     "que se denuncie el fraude en el PAMI",
-    "que se responsabilice al gobierno anterior y no al actual"
+    "que se responsabilice al gobierno anterior y no al actual",
+    "que no se cuestionen decisiones del gobierno actual"
    ],
-   "respuestas": 45,
+   "respuestas": 46,
    "vivo": {
     "ig": {
      "reach": 1689,
@@ -8066,7 +8066,7 @@
    "borrar_video": "2026-12-15T12:58:45-03:00",
    "respuestas_red": {
     "fb": 0,
-    "ig": 1
+    "ig": 2
    },
    "vivo": {
     "ig": {
@@ -8100,12 +8100,13 @@
     }
    },
    "publico_comentarios": {
-    "opositor": 1
+    "opositor": 1,
+    "aliado": 1
    },
    "molestias": [
     "la apertura de importación de neumáticos"
    ],
-   "respuestas": 1
+   "respuestas": 2
   }
  },
  "brazos": {
@@ -8861,6 +8862,11 @@
    "fecha": "2026-12-11T01:21:01-03:00",
    "tipo": "comentarios_ocultos",
    "detalle": "Instagram muestra 11 comentario(s) que la API de Meta no deja leer: revisalos en la app"
+  },
+  {
+   "fecha": "2026-12-12T14:03:23-03:00",
+   "tipo": "comentarios_ocultos",
+   "detalle": "Instagram muestra 1 comentario(s) que la API de Meta no deja leer: revisalos en la app"
   }
  ],
  "usadas": [
@@ -10498,11 +10504,11 @@
  ],
  "respuestas_dia": {
   "fecha": "2026-12-12",
-  "n": 85,
+  "n": 87,
   "red": {
-   "fb": 39,
+   "fb": 40,
    "yt": 3,
-   "ig": 13
+   "ig": 14
   }
  },
  "comentarios_vistos": [
@@ -10693,7 +10699,11 @@
   "fb:122135226404847642_1181847081094556",
   "fb:122135226404847642_2241180990086238",
   "fb:122135226404847642_2182686559303343",
-  "fb:122135226404847642_2575356789621401"
+  "fb:122135226404847642_2575356789621401",
+  "ig:17922662517500424",
+  "fb:122135226404847642_2247848722812171",
+  "ig:18135986173689833",
+  "fb:122135226404847642_1187812090566449"
  ],
  "placas": {
   "placa-20261206-193920-la-cgt-defendio-el-paro-": {
@@ -13600,10 +13610,10 @@
    "t": "2026-12-12T13:53:38-03:00"
   },
   "fb:122135226404847642_2241180990086238": {
-   "n": 1,
+   "n": 2,
    "reel": "20261212-070855-una-denuncia-destapo-una-banda",
-   "ultima": "Según Feinmann en Radio Mitre, esto fue lo que detectaron en esta denuncia. ¿Creés que saldrán cifras más grandes?",
-   "t": "2026-12-12T13:53:54-03:00"
+   "ultima": "¿Considerás que se deberían auditar ambas cuestiones con el mismo rigor?",
+   "t": "2026-12-12T14:03:15-03:00"
   },
   "fb:122135226404847642_2182686559303343": {
    "n": 1,
@@ -13616,11 +13626,15 @@
    "reel": "20261212-070855-una-denuncia-destapo-una-banda",
    "ultima": "Conforme a lo revelado en Radio Mitre, existían fuertes trabas internas ante el fraude. ¿Pensás que faltan garantías para denunciantes?",
    "t": "2026-12-12T13:54:32-03:00"
+  },
+  "ig:17922662517500424": {
+   "n": 1,
+   "reel": "20261212-111734-la-oposicion-defiende-arancele",
+   "ultima": "¡De una! Mucho mejor pagar 100 dólares que 300, ¿no?",
+   "t": "2026-12-12T14:00:58-03:00"
   }
  },
  "ultimas_respuestas": [
-  "¡Qué bueno leerte por acá! ¿Viste cómo se mueve la defensa buscando aliados afuera?",
-  "¡Un gusto tenerte presente! ¿Creés que la ONU le va a frenar las causas?",
   "¡Impecable banca! ¿Qué te pareció la comparación con el caso de Correa?",
   "Hay opiniones muy distintas sobre las condenas y las penas. ¿Vos decís que la justicia argentina va a actuar rápido?",
   "El debate sobre los tiempos de la justicia está picante. ¿Pensás que la ONU se va a meter en esto?",
@@ -13678,7 +13692,9 @@
   "Da mucha indignación lo de las recetas. ¿Notás controles flojos?",
   "Según Feinmann en Radio Mitre, esto fue lo que detectaron en esta denuncia. ¿Creés que saldrán cifras más grandes?",
   "Muy importante el reporte de Eduardo Feinmann para destapar esto. ¿Seguís siempre su programa en la radio?",
-  "Conforme a lo revelado en Radio Mitre, existían fuertes trabas internas ante el fraude. ¿Pensás que faltan garantías para denunciantes?"
+  "Conforme a lo revelado en Radio Mitre, existían fuertes trabas internas ante el fraude. ¿Pensás que faltan garantías para denunciantes?",
+  "¡De una! Mucho mejor pagar 100 dólares que 300, ¿no?",
+  "¿Considerás que se deberían auditar ambas cuestiones con el mismo rigor?"
  ],
  "comentarios_reintentos": {
   "fb:122134981952847642_2417797002320856": 1,
@@ -13686,32 +13702,30 @@
   "fb:122134981952847642_2407170323453931": 1,
   "fb:122135021750847642_4349761265160630": 1,
   "fb:122135021750847642_1675305737465785": 1,
-  "fb:122135021750847642_1918930672619222": 1,
-  "ig:18135986173689833": 2,
-  "fb:122135226404847642_1187812090566449": 2,
-  "fb:122135226404847642_2247848722812171": 1
+  "fb:122135021750847642_1918930672619222": 1
  },
  "vistos_v2": true,
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 7,
-  "nuevos": 332,
-  "respondidos": 0,
-  "errores_lectura": 3,
-  "sin_cupo": 329,
-  "t": "2026-12-12T13:57:58-03:00"
+  "publicaciones": 2,
+  "nuevos": 4,
+  "respondidos": 2,
+  "errores_lectura": 0,
+  "sin_cupo": 0,
+  "ocultos_por_la_api": 1,
+  "t": "2026-12-12T14:03:23-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-12",
   "verificador: repetida": 4,
   "verificador: se parece a una respuesta anterior": 10,
-  "verificador: largo": 7,
+  "verificador: largo": 9,
   "verificador: número que no está en la noticia": 1
  },
  "vistos_v4": true,
  "vistos_v5": true,
- "seguir_cuenta": 3,
+ "seguir_cuenta": 4,
  "invitaciones_seguir": [
   "¡Seguinos para no perderte nada!",
   "¡Sumate para ver las próximas publicaciones!",
