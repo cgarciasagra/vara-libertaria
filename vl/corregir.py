@@ -114,6 +114,21 @@ def aplicar(rid):
 # ---------------------------------------------------------------------------
 # REHACER UNA PORTADA RECHAZADA EN EL AVISO DE APROBACIÓN (12/12, dueño: "¿se rehace y me la manda hasta que la apruebe?")
 # ---------------------------------------------------------------------------
+def recortar_sobre_caras(origen, destino, alto_rel=0.80):
+    """12/12 (dueño: "que se vean lo más completas posible las caras"): de un cuadro vertical, la franja apaisada para la
+    mitad de abajo de la portada, centrada en las caras (con margen para frente y mentón)."""
+    from PIL import Image
+    from fx.render import foco_caras
+    im = Image.open(origen)
+    w, h = im.size
+    alto = int(w * alto_rel)
+    f = foco_caras(origen)
+    cy = (f[1] * h) if f else h * 0.45
+    y0 = int(max(0, min(h - alto, cy - alto * 0.48)))
+    im.crop((0, y0, w, y0 + alto)).save(destino, quality=93)
+    return destino
+
+
 def componer_abajo(el, persona, persona2, rid):
     """La mitad de abajo: con dos personas, la composición del motor (la segunda atrás, cara grande) recortada sin texto
     ni logo; con una sola, su foto real. None si no hay foto de esa persona."""
@@ -131,8 +146,10 @@ def componer_abajo(el, persona, persona2, rid):
         mp4, jpg = os.path.join(salida, "abajo.mp4"), os.path.join(salida, rid + "-abajo.jpg")
         render.render("abajo", spec, None, mp4, fps=10)
         import subprocess
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", mp4, "-frames:v", "1", "-vf",
-                        "crop=iw:iw*0.70:0:ih*0.25", "-q:v", "2", jpg], check=True, timeout=120)
+        cuadro = jpg.replace(".jpg", "-cuadro.jpg")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", mp4, "-frames:v", "1", "-q:v", "2", cuadro],
+                       check=True, timeout=120)
+        recortar_sobre_caras(cuadro, jpg)
         return _medio(jpg)
     if persona:
         return el.foto(persona) or el.foto(persona, recorte=True)
