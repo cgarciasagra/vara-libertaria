@@ -268,8 +268,62 @@ function fondoMarca() {
   cx.fillStyle = g; cx.fillRect(0, 0, W, H);
 }
 
+/* 11/12 (dueño): grieta en video. Cada uno en su mitad (con su propio tono), la grieta irregular en el medio con
+   relieve, ramitas y el brillo amarillo de la marca. La forma de la grieta es fija en todo el bloque (no "baila"). */
+function grietaDuo(a, b, crece, figura) {
+  if (!a._grieta) {
+    let z = (a.src || 'v').split('').reduce((q, c) => q * 31 + c.charCodeAt(0) >>> 0, 7);
+    const r = () => ((z = (z * 1103515245 + 12345) >>> 0) / 4294967296);
+    const pts = []; let x = W / 2 + (r() - .5) * 40;
+    for (let y = -30; y <= H + 40; y += 34 + r() * 40) { x += (r() - .5) * 56; x = Math.max(W * .44, Math.min(W * .56, x)); pts.push([x, y]); }
+    const ramas = [];
+    for (let i = 2; i < pts.length - 2; i += 2 + Math.floor(r() * 3)) {
+      let [bx, by] = pts[i]; const q = [[bx, by]], dir = r() < .5 ? -1 : 1, n = 2 + Math.floor(r() * 3);
+      for (let j = 0; j < n; j++) { bx += dir * (18 + r() * 44); by += (r() - .35) * 44; q.push([bx, by]); }
+      ramas.push(q);
+    }
+    a._grieta = {pts, ramas};
+  }
+  const {pts, ramas} = a._grieta;
+  const lado = (fig, izq, tono) => {
+    cx.save(); cx.beginPath();
+    if (izq) { cx.moveTo(0, -40); pts.forEach(([x, y]) => cx.lineTo(x - 6, y)); cx.lineTo(0, H + 40); }
+    else { cx.moveTo(W, -40); pts.forEach(([x, y]) => cx.lineTo(x + 6, y)); cx.lineTo(W, H + 40); }
+    cx.closePath(); cx.clip();
+    cx.fillStyle = tono; cx.fillRect(0, 0, W, H);
+    figura(fig, 1250 * crece, izq ? W * .27 : W * .73, izq ? null : 'saturate(.85)', true);
+    cx.restore();
+  };
+  lado(a, true, T.bg2 || '#2a2100'); lado(b, false, '#141820');
+  const camino = (q, dx) => { cx.beginPath(); q.forEach(([x, y], i) => i ? cx.lineTo(x + dx, y) : cx.moveTo(x + dx, y)); };
+  cx.save(); cx.lineJoin = 'round'; cx.lineCap = 'round';
+  cx.filter = 'blur(10px)'; cx.strokeStyle = 'rgba(0,0,0,.9)'; cx.lineWidth = 64; camino(pts, 0); cx.stroke(); cx.filter = 'none';
+  cx.strokeStyle = '#050505'; cx.lineWidth = 22; camino(pts, 0); cx.stroke();
+  cx.strokeStyle = 'rgba(255,255,255,.8)'; cx.lineWidth = 3; camino(pts, -14); cx.stroke();
+  cx.strokeStyle = 'rgba(255,255,255,.25)'; cx.lineWidth = 2; camino(pts, 14); cx.stroke();
+  cx.shadowColor = T.ac || '#ffd400'; cx.shadowBlur = 24; cx.strokeStyle = T.ac || '#ffd400'; cx.lineWidth = 3; camino(pts, 0); cx.stroke();
+  cx.shadowBlur = 0; ramas.forEach((q, i) => { cx.strokeStyle = '#000'; cx.lineWidth = 6 - .8 * q.length; camino(q, 0); cx.stroke();
+    cx.strokeStyle = 'rgba(255,255,255,.35)'; cx.lineWidth = 1.2; camino(q, 1.6); cx.stroke(); });
+  cx.restore();
+}
+
+/* 11/12 (dueño): el OBJETO que cuenta la idea (máquina de contar billetes, bolso con dólares…) dentro de la escena:
+   abajo a un costado, con sombra y un leve flotar. Nunca tapa caras: va del lado contrario a la persona y debajo del rostro. */
+function dibujarObjeto(m, k) {
+  const o = m && m.objeto; if (!o || !o.el || o.err) return;
+  const ancho = Math.min(560, 560 * Math.min(1.6, o.w / o.h)), alto = ancho * o.h / o.w;
+  const izq = (m.lado || 0) > 0 || (m.b && m.b.el);
+  const x = izq ? 40 : W - ancho - 40, y = H - alto - 330 + Math.sin(k * Math.PI) * -18;
+  cx.save(); cx.shadowColor = 'rgba(0,0,0,.75)'; cx.shadowBlur = 45; cx.shadowOffsetY = 24;
+  cx.drawImage(o.el, x, y, ancho, alto); cx.restore();
+}
+
 /* un medio en pantalla completa: decide solo el encuadre según la resolución */
 function dibujarMedio(m, seg, k, golpe, mov) {
+  dibujarMedio0(m, seg, k, golpe, mov);
+  dibujarObjeto(m, k);
+}
+function dibujarMedio0(m, seg, k, golpe, mov) {
   // movimiento de cámara: cada escena con uno distinto (acercar, alejar, paneo a la izquierda o a la derecha)
   mov = mov || 0;
   let z = 1.06 + 0.10 * k + golpe;                 // zoom lento (Ken Burns) + golpe de corte
@@ -281,11 +335,34 @@ function dibujarMedio(m, seg, k, golpe, mov) {
   if (m && m.sin_bucle) z = 1.02 + 0.04 * k + golpe;   // la cita en video casi no se mueve: lo importante es la persona
   if (!m || m.err || !m.el) { fondoVivo(seg, ''); return; }
   if (m.tipo === 'recorte') {                      // figura recortada grande, apoyada abajo
-    if (m.fondo && m.fondo.el) pintar(m.fondo, seg, [0, 0, W, H], 1.15 + .05 * k, null, 'blur(26px) brightness(.55) saturate(1.2)');
-    else fondoMarca();
-    const alto = 1500 * (1 + .04 * k + golpe * .6), ancho = alto * m.w / m.h;
-    const x = W / 2 - ancho / 2 + (m.lado || 0) * 120, y = H - alto + 40;
-    cx.save(); cx.shadowColor = 'rgba(0,0,0,.6)'; cx.shadowBlur = 50; cx.drawImage(m.el, x, y, ancho, alto); cx.restore();
+    // 11/12 (dueño): misma técnica que las placas. Fondo = el lugar, oscuro, desenfocado y con el tono de la marca
+    // (se ve como diseño, nunca como una foto real con la persona puesta adentro); la figura con borde de luz.
+    if (m.fondo && m.fondo.el) {
+      pintar(m.fondo, seg, [0, 0, W, H], 1.15 + .05 * k, null, 'blur(14px) brightness(.5) saturate(.85)');
+      cx.save(); cx.globalCompositeOperation = 'multiply'; cx.globalAlpha = .5;
+      const tg = cx.createLinearGradient(0, 0, W, H); tg.addColorStop(0, T.bg2 || '#2a2100'); tg.addColorStop(1, T.bg1 || '#0b0b0b');
+      cx.fillStyle = tg; cx.fillRect(0, 0, W, H); cx.restore();
+    } else fondoMarca();
+    const figura = (fig, alto, cxm, filtro, luz, sube) => {
+      const ancho = alto * fig.w / fig.h, x = cxm - ancho / 2, y = H - alto + 40 + (sube || 0);
+      cx.save(); if (filtro) cx.filter = filtro;
+      if (luz) { cx.shadowColor = 'rgba(255,255,255,.85)'; cx.shadowBlur = 7; cx.drawImage(fig.el, x, y, ancho, alto);
+                 cx.shadowColor = 'rgba(255,212,0,.25)'; cx.shadowBlur = 40; }
+      else { cx.shadowColor = 'rgba(0,0,0,.6)'; cx.shadowBlur = 50; }
+      cx.drawImage(fig.el, x, y, ancho, alto); cx.restore();
+    };
+    const crece = 1 + .04 * k + golpe * .6;
+    if (m.es_objeto) {                                 // el objeto solo, protagonista del bloque
+      const an = Math.min(860, 860 * Math.min(1.5, m.w / m.h)) * crece, al = an * m.h / m.w;
+      cx.save(); cx.shadowColor = 'rgba(0,0,0,.8)'; cx.shadowBlur = 60; cx.shadowOffsetY = 30;
+      cx.drawImage(m.el, W / 2 - an / 2, H * .5 - al / 2 + Math.sin(k * Math.PI) * -24, an, al); cx.restore();
+      return;
+    }
+    if (m.b && m.b.el && m.duo === 'grieta') {         // los dos chocan de igual a igual: pantalla partida por una grieta
+      grietaDuo(m, m.b, crece, figura); return;
+    }
+    if (m.b && m.b.el) figura(m.b, 1120 * crece, W * .76, 'saturate(.55) brightness(.72) blur(1px)', false, -230);   // el criticado, atrás y más arriba
+    figura(m, (m.b && m.b.el ? 1300 : 1320) * crece, W / 2 + (m.b && m.b.el ? -W * .17 : (m.lado || 0) * 120), null, true);
     return;
   }
   const escala = H / m.h;                           // cuánto hay que agrandar para llenar el alto
@@ -515,7 +592,7 @@ async function render(t) {
   const golpe = i > 0 ? .10 * (1 - ease(prog(t, t0, .28))) : 0;
   const m = await escena(i, t, golpe);
   await transicion(i, t);
-  $('cred').textContent = m && m.credito ? m.credito : (b.credito || '');
+  $('cred').textContent = m && m.credito ? [m.credito, m.b && m.b.credito, m.fondo && m.fondo.credito, m.objeto && m.objeto.credito].filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).join(' · ') : (b.credito || '');
   // capas de texto
   beats.forEach((x, j) => { x.lay.style.opacity = j === i ? 1 : 0; });
   const ent = ease(prog(t, b.t0 < 0 ? -1 : t0, .22));
@@ -632,7 +709,7 @@ async function portadaDoble(P, m, m2) {
 (async () => {
   await document.fonts.ready;
   const todos = [];
-  S.beats.forEach(b => { (b.media || []).forEach(m => { todos.push(cargar(m)); if (m.fondo) todos.push(cargar(m.fondo)); });
+  S.beats.forEach(b => { (b.media || []).forEach(m => { todos.push(cargar(m)); if (m.fondo) todos.push(cargar(m.fondo)); if (m.b) todos.push(cargar(m.b)); if (m.objeto) todos.push(cargar(m.objeto)); });
     if (b.clip && b.clip.cara) todos.push(cargar(b.clip.cara));
     (b.clip && b.clip.caras || []).forEach(m => { if (m !== b.clip.cara) todos.push(cargar(m)); }); });
   if (S.portada && S.portada.imagen) todos.push(cargar(S.portada.imagen));
