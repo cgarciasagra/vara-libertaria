@@ -107,10 +107,11 @@ def _cuerpo(r, url_video):
         ] + _seccion_portada(r) + ["---",
         "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo` · "
         "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)",
-        "💡 **Cómo enseñarle bien:** `descartar:` y `aprender:` quedan los dos como reglas para siempre, pero rinden si sirven para "
-        "TODOS los reels, no solo para este. Escribí reglas, no comentarios: ❌ _\"no aparece Duggan\"_ (sirve solo acá) · ✅ _\"siempre que el gancho "
-        "nombra a alguien, esa persona se ve en el primer segundo\"_. Usá **siempre…** o **nunca…**. Si sirve igual, respondé `publicar` y en la "
-        "línea de abajo `aprender: …` (sale y aprende).",
+        "💡 **Cómo enseñarle:** `descartar: motivo` y `aprender: …` quedan los dos como reglas para siempre. Escribilo como te salga "
+        "(_\"no aparece Duggan\"_ alcanza): el sistema lo convierte solo en regla general (_\"siempre que se nombra a alguien, se ve su "
+        "cara\"_), une las repetidas y, si alguna vez te contradecís, gana lo último que dijiste. Si el reel sirve igual, respondé "
+        "`publicar` y en la línea de abajo `aprender: …` (sale y aprende). No hay nada que aprobar los domingos: lo que aprende de los "
+        "números se aplica solo y nunca pisa lo tuyo.",
         "**La portada se aprueba aparte:** `portada no: qué cambiar` → la rehago con eso y te la mando acá (hasta 3 veces); "
         "`portada ok` → la aprobás. El reel no se frena: si llega su hora sin portada aprobada, sale sin portada diseñada.", "", "_%s_" % nota])
 
@@ -271,6 +272,11 @@ def leer_respuestas(est):
                 _r["leccion_guardada"] = True
     except Exception as e:
         log("Descartes no guardados como lección:", str(e)[:150])
+    try:   # 12/12 (dueño): la lista se reescribe en limpio apenas entra algo nuevo (si no cambió, no hace nada ni gasta IA)
+        from . import lecciones
+        lecciones.ordenar(c)
+    except Exception as e:
+        log("Lecciones no ordenadas:", str(e)[:150])
 
 
 def _con_portada(video, jpg, seg=0.1):
