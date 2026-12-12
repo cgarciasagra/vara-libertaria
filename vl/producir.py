@@ -972,13 +972,13 @@ def producir_uno(c, est, hora, programado, prueba=False, muestra=False, forzar_c
         brazos = [["angulo", elec["angulo"]]]
     for gr, k in brazos:
         aprender.marcar_uso(est, gr, k)
-    trial = c["trial_reels"]["activo"] and random.random() < c["trial_reels"]["proporcion"]
+    trial = c["trial_reels"]["activo"] and random.SystemRandom().random() < c["trial_reels"]["proporcion"]
     modo = c["aprobacion"]["modo"]
     est["reels"][rid] = {
         "id": rid, "estado": "muestra" if muestra else ("aprobado" if modo == "automatico" else "pendiente"), "creado": iso(), "programado": iso(programado),
         "hora": hora, "noticia": {k: n.get(k) for k in ("id", "titulo", "fuente", "fuentes", "link", "tema")},
         "guion": g, "estilo": elec, "motor_guion": info.get("motor"), "voz": voz_id, "tema_visual": tema, "duracion": fin,
-        "potencial": n.get("puntaje"), "caption": caption(g, n, c), "titulo_youtube": (g.get("titulo_youtube") or n["titulo"])[:95], "trial": trial,
+        "potencial": n.get("puntaje"), "caption": caption(g, n, c), "titulo_youtube": (g.get("titulo_youtube") or n["titulo"])[:95], "trial": trial, "plan_b": True,
         "musica": musica, "brazos": brazos, "prueba": prueba, "portada": bool(portada_ok),
     }
     if ep:
