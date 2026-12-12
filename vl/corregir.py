@@ -29,12 +29,11 @@ def _medio(ruta):
     return {"src": ab, "tipo": "foto", "foco": [0.5, 0.45], "credito": ""}
 
 
-def armar_portada(rid, pedido, c):
+def armar_portada(rid, pedido, c, arriba=None, abajo=None):
     from fx import visual, render, canal
     p = canal.persona(c)
     el = visual.Elector(c)
-    arriba = None
-    if pedido.get("arriba"):
+    if not arriba and pedido.get("arriba"):
         arriba = next(iter(el.escena(pedido["arriba"], n=1)), None)
         if not arriba:
             log("Corregir: la IA no armó la escena de arriba (%s)" % pedido["arriba"][:80])
@@ -42,7 +41,7 @@ def armar_portada(rid, pedido, c):
         arriba = _medio(pedido["arriba_archivo"])
     if not arriba:
         raise RuntimeError("No hay imagen para la parte de arriba de la portada")
-    abajo = _medio(pedido["abajo_archivo"])
+    abajo = abajo or _medio(pedido["abajo_archivo"])
     salida = os.path.join(RAIZ, "salida")
     os.makedirs(salida, exist_ok=True)
     jpg = os.path.join(salida, rid + ".jpg")
@@ -112,7 +111,109 @@ def aplicar(rid):
     return not fallas
 
 
+# ---------------------------------------------------------------------------
+# REHACER UNA PORTADA RECHAZADA EN EL AVISO DE APROBACIÓN (12/12, dueño: "¿se rehace y me la manda hasta que la apruebe?")
+# ---------------------------------------------------------------------------
+def componer_abajo(el, persona, persona2, rid):
+    """La mitad de abajo: con dos personas, la composición del motor (la segunda atrás, cara grande) recortada sin texto
+    ni logo; con una sola, su foto real. None si no hay foto de esa persona."""
+    from fx import render, canal
+    if persona and persona2:
+        ms = el.para({"persona": persona, "persona2": persona2, "choque": ""}, "gancho", 1)
+        if not ms:
+            return None
+        p = canal.persona(el.c)
+        spec = {"id": "abajo", "dur": 2.0, "words": [{"w": " ", "a": 0.0, "b": 0.5}],
+                "canal": {"marca": p["marca"], "mayus": True, "tema": p["tema"], "idioma": p["idioma"]},
+                "beats": [{"tipo": "frase", "t0": 0, "t1": 2.0, "pantalla": "", "media": ms}]}
+        salida = os.path.join(RAIZ, "salida")
+        os.makedirs(salida, exist_ok=True)
+        mp4, jpg = os.path.join(salida, "abajo.mp4"), os.path.join(salida, rid + "-abajo.jpg")
+        render.render("abajo", spec, None, mp4, fps=10)
+        import subprocess
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", mp4, "-frames:v", "1", "-vf",
+                        "crop=iw:iw*0.70:0:ih*0.25", "-q:v", "2", jpg], check=True, timeout=120)
+        return _medio(jpg)
+    if persona:
+        return el.foto(persona) or el.foto(persona, recorte=True)
+    return None
+
+
+def _nueva_version(r, c):
+    """La IA convierte lo que pidió el dueño en una portada nueva (mismo diseño: arriba una escena, abajo personas)."""
+    from fx import ia
+    from vl import lecciones
+    g = r.get("guion") or {}
+    previa = r.get("portada_spec") or g.get("portada") or {}
+    guion = " ".join(b.get("voz", "") for b in g.get("beats", []))[:1500]
+    prompt = ("Sos el editor de portadas de VARA LIBERTARIA (canal a favor de Milei). El dueño RECHAZÓ la portada de un reel "
+              "y hay que rehacerla haciendo EXACTAMENTE lo que pidió.\n\nGUION DEL REEL: %s\n\nPORTADA ANTERIOR: %s\n\n"
+              "LO QUE PIDIÓ EL DUEÑO (en orden, lo último manda): %s\n%s\n\n"
+              "Devolvé SOLO JSON: {\"texto\": \"<2 a 5 palabras, en mayúsculas>\", \"acento\": \"<una palabra del texto>\", "
+              "\"arriba\": \"<EN INGLÉS, 8 a 20 palabras: la escena de la mitad de arriba, hiperrealista, NUNCA una persona real "
+              "identificable (sí una persona anónima, ej. un jubilado preocupado)>\", \"persona\": \"<nombre-apellido en minúsculas "
+              "con guiones de la persona real de abajo, o vacío>\", \"persona2\": \"<la segunda persona, atrás, o vacío>\"}\n"
+              "Reglas: nunca la cara de alguien en algo que no le corresponde (un periodista no va al lado de un curro que "
+              "denuncia); si se habla de un gobierno anterior, abajo van quienes gobernaban." % (
+                  guion, json.dumps(previa, ensure_ascii=False), " | ".join(r.get("portada_pedidos") or []), lecciones.para_pedido()))
+    nuevo = ia.json_(c, prompt) or {}
+    if not (nuevo.get("texto") and nuevo.get("arriba")):
+        raise RuntimeError("la IA no devolvió una portada válida")
+    return nuevo
+
+
+def rehacer(r, c):
+    from fx import visual
+    from vl.comun import slug
+    from . import github
+    spec = _nueva_version(r, c)
+    el = visual.Elector(c)
+    arriba = next(iter(el.escena(spec["arriba"], n=1)), None)
+    persona, persona2 = slug(spec.get("persona") or "", 40), slug(spec.get("persona2") or "", 40)
+    abajo = componer_abajo(el, persona, persona2, r["id"]) if persona else None
+    if not abajo:            # sin persona (o sin foto): abajo otra escena del tema, distinta de la de arriba
+        abajo = next(iter(el.escena(spec["arriba"] + ", different angle, wide shot", n=1)), None)
+    if not (arriba and abajo):
+        raise RuntimeError("no pude armar las imágenes de la portada nueva")
+    jpg = armar_portada(r["id"], {"texto": spec["texto"], "acento": spec.get("acento", "")}, c, arriba=arriba, abajo=abajo)
+    github.borrar_asset(r["id"] + ".jpg")
+    github.subir_asset(jpg)
+    r["portada_version"] = int(r.get("portada_version") or 1) + 1
+    r["portada_spec"] = spec
+    r["portada_estado"] = "esperando"
+    url = (github.url_asset(r["id"] + ".jpg") or "") + "?v=%d" % r["portada_version"]
+    if r.get("issue"):
+        github.comentar(r["issue"], "🖼️ **Portada nueva (versión %d)**, hecha con lo que pediste: _%s_\n\n![portada](%s)\n\n"
+                                    "[Verla en grande](%s)\n\nRespondé `portada ok` para aprobarla o `portada no: qué cambiar` "
+                                    "para rehacerla otra vez." % (r["portada_version"], (r.get("portada_pedidos") or [""])[-1], url, url))
+    log("Portada rehecha (versión %d) para %s" % (r["portada_version"], r["id"]))
+
+
+def rehacer_pendientes():
+    from . import publicar
+    c = cfg()
+    est = leer_estado()
+    hechas = 0
+    for r in publicar.portadas_por_rehacer(est):
+        try:
+            rehacer(r, c)
+            hechas += 1
+        except Exception as e:
+            log("No pude rehacer la portada de %s: %s" % (r["id"], str(e)[:200]))
+            r["portada_fallos"] = int(r.get("portada_fallos") or 0) + 1
+            if r["portada_fallos"] >= 2:
+                r["portada_estado"] = "sin"
+                if r.get("issue"):
+                    from . import github
+                    github.comentar(r["issue"], "🖼️ No pude rehacer la portada (%s): el reel sale sin portada diseñada." % str(e)[:150])
+        guardar_estado(est)
+    return hechas
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "portadas":
+        rehacer_pendientes()
+        sys.exit(0)
     rid = (sys.argv[1] if len(sys.argv) > 1 else "") or os.environ.get("VL_OBJETIVO", "")
     if not rid:
         print("Uso: python -m vl.corregir <id del reel>")

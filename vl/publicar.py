@@ -13,7 +13,7 @@ from . import github, aprender, meta, youtube
 
 APROBAR = re.compile(r"^\s*(publicar|publicalo|ok|okey|si|sí|dale|aprobado|aprobar|ahora)\b", re.I)
 DESCARTAR = re.compile(r"^\s*(descartar|descartalo|no|rechazar|borrar)\b", re.I)
-PORTADA_NO = re.compile(r"^\s*portada\s*(no\b|mal\b|fea\b|cambiar\b|cambiala\b|sin\b|:)", re.I)   # 12/12: se aprueba aparte
+PORTADA_NO = re.compile(r"^\s*portada\s*(no\b|mal\b|fea\b|cambiar\b|cambiala\b|sin\b|:\s*(?!ok\b|si\b|sí\b|dale\b))", re.I)   # 12/12: se aprueba aparte
 
 
 def _por_que_fragmento(r):
@@ -39,23 +39,52 @@ def _por_que_fragmento(r):
     return out
 
 
-def _rechazar_portada(r, txt):
-    """El reel sigue su curso (lo decide 'publicar' o 'descartar'); la portada diseñada no se usa: las redes toman el
-    primer cuadro del video. El motivo queda como lección para las próximas portadas (vl/lecciones.py)."""
-    if r.get("portada_rechazada"):
+PORTADA_OK = re.compile(r"^\s*portada\s*(ok|okey|si|sí|dale|bien|aprobada|aprobar|va)\b", re.I)
+PORTADA_INTENTOS = 3
+
+
+def _rechazar_portada(r, txt, cid):
+    """12/12 (dueño): la portada rechazada SE REHACE con lo que dijo el dueño y se vuelve a mandar en el mismo aviso,
+    hasta que la apruebe (hasta 3 versiones). El reel sigue su curso aparte: si llega su hora y la portada nueva todavía
+    no está aprobada, sale sin portada diseñada (nunca con una rechazada). El motivo queda como lección."""
+    if cid in (r.get("portada_respuestas") or []):
         return
+    r.setdefault("portada_respuestas", []).append(cid)
     motivo = re.sub(r"^\s*portada\s*(no|mal|fea|cambiar|cambiala|sin)?\s*:?\s*", "", github.motivo(txt) or txt, flags=re.I).strip()
-    r["portada"] = False
-    r["portada_rechazada"] = motivo or "sin motivo"
+    r.setdefault("portada_pedidos", []).append(motivo or "otra versión")
     try:
         from . import lecciones
         if motivo:
             lecciones.agregar("Portada: " + motivo, "portada rechazada en el aviso de %s" % r["id"])
     except Exception:
         pass
-    github.comentar(r["issue"], "🖼️ Portada rechazada: el reel sale sin esa portada%s." % (
-        " y el motivo queda como regla para las próximas" if motivo else ""))
+    if len(r["portada_pedidos"]) >= PORTADA_INTENTOS + 1:
+        r["portada_estado"] = "sin"
+        github.comentar(r["issue"], "🖼️ Portada rechazada %d veces: el reel sale sin portada diseñada. El motivo queda como regla." % len(r["portada_pedidos"]))
+    else:
+        r["portada_estado"] = "rehacer"
+        github.comentar(r["issue"], "🖼️ Entendido. Rehago la portada con eso y te la mando acá en unos minutos para que la apruebes. "
+                                    "El reel no se frena: si llega su hora sin portada aprobada, sale sin portada diseñada.")
     log("Portada rechazada", r["id"], motivo[:120])
+
+
+def _aprobar_portada(r, cid):
+    if cid in (r.get("portada_respuestas") or []):
+        return
+    r.setdefault("portada_respuestas", []).append(cid)
+    r["portada_estado"] = "ok"
+    log("Portada aprobada", r["id"])
+
+
+def usar_portada(r):
+    """¿Esta publicación lleva la portada diseñada? Solo si existe y no está rechazada ni esperando aprobación."""
+    return bool(r.get("portada")) and r.get("portada_estado") in (None, "ok")
+
+
+def portadas_por_rehacer(est=None):
+    est = est or leer_estado()
+    return [r for r in est.get("reels", {}).values()
+            if r.get("portada_estado") == "rehacer" and r["estado"] in ("pendiente", "aprobado")]
 
 
 def _cuerpo(r, url_video):
@@ -78,8 +107,8 @@ def _cuerpo(r, url_video):
         ] + _seccion_portada(r) + ["---",
         "Revisá que el dato sea correcto antes de que salga. Respondé: `publicar` · `ahora` · `descartar: motivo` · "
         "y si algo está mal aunque lo publiques: `aprender: lo que hay que corregir` (queda como regla para siempre)",
-        "**La portada se aprueba aparte:** si el reel está bien pero la portada no, respondé `portada no: motivo` "
-        "(el reel sale igual, sin esa portada, y el motivo queda como regla para las próximas).", "", "_%s_" % nota])
+        "**La portada se aprueba aparte:** `portada no: qué cambiar` → la rehago con eso y te la mando acá (hasta 3 veces); "
+        "`portada ok` → la aprobás. El reel no se frena: si llega su hora sin portada aprobada, sale sin portada diseñada.", "", "_%s_" % nota])
 
 
 def _seccion_portada(r):
@@ -130,6 +159,17 @@ def leer_respuestas(est):
     except Exception as e:
         log("Lecciones del dueño no leídas:", str(e)[:150])
     for r in est["reels"].values():
+        # la portada se sigue leyendo aunque el reel ya esté aprobado (hasta que sale): "portada ok" llega después
+        if r["estado"] == "aprobado" and r.get("issue") and r.get("portada_estado") in ("rehacer", "esperando"):
+            for com in github.comentarios(r["issue"]):
+                if com.get("author_association") not in ("OWNER", "MEMBER", "COLLABORATOR"):
+                    continue
+                for linea in com.get("body", "").splitlines():
+                    if PORTADA_OK.search(linea):
+                        _aprobar_portada(r, str(com.get("id"))); break
+                    if PORTADA_NO.search(linea):
+                        _rechazar_portada(r, linea, str(com.get("id"))); break
+            continue
         if r["estado"] != "pendiente":
             continue
         decision = None
@@ -140,8 +180,11 @@ def leer_respuestas(est):
                 txt = com.get("body", "")
                 lineas = txt.splitlines()
                 for k, linea in enumerate(lineas):           # la portada se decide aparte, en su propia línea
-                    if PORTADA_NO.search(linea):
-                        _rechazar_portada(r, linea)
+                    if PORTADA_OK.search(linea) or PORTADA_NO.search(linea):
+                        if PORTADA_OK.search(linea):
+                            _aprobar_portada(r, str(com.get("id")))
+                        else:
+                            _rechazar_portada(r, linea, str(com.get("id")))
                         txt = "\n".join(lineas[:k] + lineas[k + 1:]).strip()
                         break
                 if not txt:
@@ -262,6 +305,11 @@ def publicar_listos():
                       "Depurador de token y pegalo en GitHub → Settings → Secrets and variables → Actions → `META_USER_TOKEN`." % e)
         raise
     r = listos[0]   # uno por pasada
+    if r.get("portada") and not usar_portada(r):
+        log("La portada de %s no está aprobada (%s): sale sin portada diseñada" % (r["id"], r.get("portada_estado")))
+        if r.get("issue") and github.activo() and r.get("portada_estado") != "sin":
+            github.comentar(r["issue"], "🖼️ Llegó la hora y la portada nueva no estaba aprobada: el reel sale sin portada diseñada.")
+        r["portada"] = False
     local = os.path.join(SALIDA, r["id"] + ".mp4")
     if not os.path.exists(local):
         os.makedirs(SALIDA, exist_ok=True)
@@ -422,6 +470,8 @@ if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "publicar"
     if modo == "subir":
         subir_pendientes()
+    elif modo == "portadas":        # sale con 0 si hay portadas para rehacer (el flujo instala el motor solo entonces)
+        sys.exit(0 if portadas_por_rehacer() else 1)
     else:
         try:
             publicar_listos()
