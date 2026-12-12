@@ -136,6 +136,8 @@ class Elector:
 
     def _tomar(self, m):
         self.usados.add(m["src"])
+        if m.get("_libre"):
+            self.usados.add(m.pop("_libre"))       # recorte preparado: cuenta como usada la foto original
         return m
 
     def video_hd(self, persona=None, escena=None):
@@ -171,6 +173,26 @@ class Elector:
                 return None
         if not claves:
             return None
+        if recorte:
+            # 11/12 (dueño): misma técnica que las placas. El recorte se limpia (sin restos del fondo viejo), se queda con
+            # cabeza y torso y se funde abajo; si no tiene calidad (fantasmas, dos personas, chico) no se usa y el bloque
+            # va con la foto o el video de la persona. Se prueban hasta 4 recortes.
+            from vl import placas
+            dest_dir = os.path.join(RAIZ, "salida", "_recortes_reel")
+            os.makedirs(dest_dir, exist_ok=True)
+            resto = list(claves)
+            for _ in range(min(15, len(resto))):       # muchos recortes viejos no pasan el control: se prueban varios
+                k = self.im.menos_usada(resto); resto.remove(k)
+                dest = os.path.join(dest_dir, re.sub(r"[^\w-]", "_", k)[:80] + ".png")
+                try:
+                    if placas._recorte_listo(k, self.cat, dest):
+                        v = self.cat[k]
+                        return self._tomar({"src": dest, "tipo": "recorte", "credito": v.get("credito", ""), "_k": k,
+                                            "_libre": os.path.join(RAIZ, v["archivo"])})
+                except Exception as e:
+                    log("Recorte no disponible (%s): %s" % (k, str(e)[:100]))
+                self.usados.add(os.path.join(RAIZ, self.cat[k]["archivo"]))
+            return None
         k = self.im.menos_usada(claves)
         v = self.cat[k]
         ruta = os.path.join(RAIZ, v["archivo"])
@@ -183,6 +205,70 @@ class Elector:
             except Exception:
                 pass
         return self._tomar(m)
+
+    def objeto(self, desc):
+        """11/12 (dueño): un OBJETO que cuenta la idea (una máquina de contar billetes, un bolso con dólares, una tijera
+        gigante), dibujado por Cloudflare, sin fondo, para ponerlo DENTRO de la escena. Se guarda y se reutiliza: el mismo
+        objeto no se vuelve a dibujar. Nunca en la mano de una persona real."""
+        desc = re.sub(r"\s+", " ", (desc or "").strip().lower())
+        if not desc or getattr(self, "_sin_objetos", False):
+            return None
+        carpeta = os.path.join(RAIZ, "fotos", "_objetos")
+        os.makedirs(carpeta, exist_ok=True)
+        dest = os.path.join(carpeta, slug(desc, 50) + ".png")
+        if not os.path.exists(dest):
+            try:
+                from vl import dibujos, bancos, imagenes
+                if not dibujos.activo() or os.environ.get("VL_SIN_RED"):
+                    self._sin_objetos = True; return None
+                # hiperrealista y limpio (no foto vieja): fotografía publicitaria de producto, todo en positivo (Flux)
+                k = dibujos.dibujar(desc + ", one single object, centered and complete in frame, high-end commercial product "
+                                    "photography, ultra detailed crisp textures, sharp focus, softbox studio lighting, modern and new, "
+                                    "vivid true-to-life colors, isolated on a seamless plain light grey studio backdrop")
+                if not k:
+                    self._sin_objetos = True; return None
+                cat = bancos.catalogo()
+                if os.environ.get("GEMINI_API_KEY") and self.im and self.im.verificada(
+                        k, cat, None, "Tiene que verse SOLO este objeto, como una foto real actual y nítida (no un dibujo, no una "
+                        "foto vieja o gastada): %s. Si hay personas, manos, banderas o letras, NO sirve." % desc, self.c) is not True:
+                    log("🧰 Objeto IA descartado por la verificación: %s" % desc); return None
+                quitar = imagenes._rembg()
+                if not quitar:
+                    return None
+                from PIL import Image
+                im = Image.open(os.path.join(RAIZ, cat[k]["archivo"])).convert("RGBA")
+                rec = quitar(im)
+                bb = rec.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
+                if not bb or (bb[2] - bb[0]) * (bb[3] - bb[1]) < 0.06 * im.size[0] * im.size[1]:
+                    log("🧰 El objeto no se pudo recortar bien: %s" % desc); return None
+                rec.crop(bb).save(dest)
+                log("🧰 Objeto nuevo armado con IA y sin fondo: %s" % desc)
+            except Exception as e:
+                log("🧰 Objeto no disponible (%s): %s" % (desc, str(e)[:120]))
+                return None
+        from vl import dibujos
+        return {"src": dest, "tipo": "recorte", "credito": dibujos.CREDITO, "_k": "obj:" + os.path.basename(dest)}
+
+    def _recorte_gesto(self, persona, patrones):
+        """Un recorte limpio de la persona, priorizando los gestos pedidos (ej. distraído para el que está atrás)."""
+        if not self.im:
+            return None
+        claves = [k for k, v in self.cat.items() if (self.im.persona_de(k, self.cat) or "") == persona and v.get("tipo") == "recorte"
+                  and self._libre(os.path.join(RAIZ, v["archivo"]))]
+        orden = [k for pt in patrones for k in claves if re.search(pt, k)]
+        orden += [k for k in claves if k not in orden]
+        from vl import placas
+        dest_dir = os.path.join(RAIZ, "salida", "_recortes_reel")
+        os.makedirs(dest_dir, exist_ok=True)
+        for k in orden[:15]:
+            dest = os.path.join(dest_dir, re.sub(r"[^\w-]", "_", k)[:80] + ".png")
+            try:
+                if placas._recorte_listo(k, self.cat, dest):
+                    self.usados.add(os.path.join(RAIZ, self.cat[k]["archivo"]))
+                    return {"src": dest, "tipo": "recorte", "credito": self.cat[k].get("credito", ""), "_k": k}
+            except Exception as e:
+                log("Recorte no disponible (%s): %s" % (k, str(e)[:100]))
+        return None
 
     def vieja(self, persona=None, escena=None):
         tp, te = _persona_toks(persona or ""), _toks(escena or "")
@@ -332,11 +418,37 @@ class Elector:
                 if not m:
                     break
                 if m["tipo"] == "recorte":
-                    m["fondo"] = (self.escena(escena, n=1) or [None])[0] if escena else None
+                    # el LUGAR de fondo (escena del bloque o, si no hay, el lugar de la noticia que marcó el guionista)
+                    lugar = escena or imagen.get("lugar") or ""
+                    m["fondo"] = (self.escena(lugar, n=1) or [None])[0] if lugar else None
                     m["lado"] = random.choice([-1, 0, 1]) if tipo_bloque != "gancho" else 0
+                    # 11/12 (dueño): el criticado aparece ATRÁS, más chico y apagado, con cara de distraído; si los dos chocan
+                    # de igual a igual ("choque": "enfrentamiento"), la pantalla se parte con una grieta
+                    p2 = slug(imagen.get("persona2") or "", 40) if imagen.get("persona2") else ""
+                    if p2 and p2 != persona and j == 0:
+                        m2 = self._recorte_gesto(p2, ("pensativ|distra|mirando|costado|duda|preocup|aburr|serio|seria|decepcion",
+                                                      "sorprend|asombr|boca"))
+                        if m2:
+                            m["b"] = m2
+                            m["duo"] = "grieta" if str(imagen.get("choque") or "").lower().startswith("enfrent") else "escena"
+                            m["lado"] = 0
                 out.append(m)
         if len(out) < n and escena:
             out += self.escena(escena, n=n - len(out))
+        acusa = re.search(r"money|cash|dollar|bill|bag|briefcase|handcuff|prison|jail|bribe|plata|billete|bolso|esposas|carcel|coima",
+                          imagen.get("objeto") or "", re.I)
+        if out and imagen.get("objeto") and persona and acusa:
+            log("⚖️ Objeto que acusa (%s) en un bloque con %s: no se pone junto a una persona real" % (imagen["objeto"], persona))
+        elif out and imagen.get("objeto"):               # el objeto que cuenta la idea, dentro de la escena
+            ob = self.objeto(imagen["objeto"])
+            if ob:
+                out[0]["objeto"] = ob
+        elif not out and imagen.get("objeto") and not persona:
+            # sin una escena que sirva: en vez de una imagen cualquiera, el OBJETO solo, grande, sobre el fondo de la marca
+            ob = self.objeto(imagen["objeto"])
+            if ob:
+                ob["es_objeto"] = True
+                out.append(ob)
         return out
 
     # ------------------------------------------------------------------
@@ -421,15 +533,16 @@ class Elector:
     # dónde transcurre la escena: sin esto, "privilegios de la casta" salió con el Capitolio de EE. UU. (muestra #74)
     # Solo en POSITIVO: el modelo de imagen no entiende "never"/"no"; en la muestra #341 "never the United States
     # Capitol or US flags" dibujó justamente el Capitolio y la bandera de EE. UU. (nombrarlo lo invoca).
-    PAIS = {"es": "in Argentina, Argentine architecture and streets; any flag is the Argentine flag flying from a flagpole: "
-                  "three HORIZONTAL stripes stacked top to bottom, sky blue on top, white in the middle, sky blue at the bottom, "
-                  "with a golden Sun of May in the center of the white stripe",
-            "en": "in Washington D.C., United States, American flag"}
-    VERIFICAR = {"es": " Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
+    # 11/12 (dueño: "una bandera argentina con franja invertida"): la IA de imágenes dibuja MAL banderas, escudos, mapas y
+    # letras. Ya no se le piden: el país se nota por la arquitectura, la calle y los objetos. Y la verificación las rechaza.
+    # (Flux no entiende negaciones: "sin banderas" DIBUJA banderas. Todo en positivo; la verificación descarta lo que se cuele.)
+    PAIS = {"es": "in Argentina, Argentine architecture and streets, plain unmarked walls and surfaces",
+            "en": "in Washington D.C., United States, plain unmarked walls and surfaces"}
+    VERIFICAR = {"es": " Si aparece CUALQUIER bandera, escudo, mapa o letras/carteles legibles, NO sirve (la IA los dibuja mal). Tiene que verse Argentina: si aparece el Capitolio de EE. UU., una bandera de EE. UU. u otro país, "
                        "una bandera argentina SIN el sol dorado en el centro de la franja blanca, con azul oscuro en vez de "
                        "celeste, con las franjas en VERTICAL (11/12: salió una así colgada de un atril; la argentina tiene las "
                        "tres franjas HORIZONTALES: celeste arriba, blanca al medio, celeste abajo), o una cara reconocible, NO sirve.",
-                 "en": " It must look like the United States; if it shows another country's landmarks or flags, or a "
+                 "en": " If it shows ANY flag, emblem, map or readable letters/signs, it does NOT work. It must look like the United States; if it shows another country's landmarks or flags, or a "
                        "recognizable face, it does NOT work."}
 
     def _dibujos(self, desc, n):

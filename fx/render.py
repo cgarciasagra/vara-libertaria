@@ -42,6 +42,14 @@ def preparar_medios(rid, spec):
             copia(m)
             if m.get("fondo"):
                 copia(m["fondo"])
+            if m.get("objeto"):                         # 11/12: objeto armado con IA, sin fondo
+                copia(m["objeto"])
+                if not m["objeto"].get("src"):
+                    m.pop("objeto", None)
+            if m.get("b"):                              # 11/12: el criticado que aparece atrás (o del otro lado de la grieta)
+                copia(m["b"])
+                if not m["b"].get("src"):
+                    m.pop("b", None); m.pop("duo", None)
         b["media"] = [m for m in (b.get("media") or []) if m.get("src")]
     logo = spec.get("canal", {}).get("logo")
     if logo and os.path.exists(logo):

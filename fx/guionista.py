@@ -415,7 +415,7 @@ FORMATO_GUION_ES = """Escribí el guion COMPLETO de la idea elegida. Devolvé SO
  "beats": [
   {"visual": "gancho", "voz": "<máx 12 palabras>", "pantalla": "<máx 7 palabras, MAYÚSCULAS no hace falta>", "acentos": ["<1 o 2 palabras de pantalla a resaltar>"],
    "etiqueta": "<cartelito de 1-3 palabras: ESCUCHÁ ESTO / LO DIJERON AL AIRE / OJO>", "actuacion": "<cómo se dice: ej. 'incrédulo, sobrador, arranca fuerte'>",
-   "imagen": {"persona": "<slug de la persona que se tiene que ver, o vacío>", "escena": "<si no hay persona: qué se ve, en inglés para buscar en bancos de imágenes, ej. 'argentine pesos bills close up'>"}},
+   "imagen": {"persona": "<slug de la persona que se tiene que ver, o vacío>", "escena": "<si no hay persona: qué se ve, en inglés para buscar en bancos de imágenes, ej. 'argentine pesos bills close up'>", "persona2": "<opcional: si el bloque CRITICA a alguien, el criticado (aparece atrás, chico, con cara de distraído)>", "choque": "<opcional: 'enfrentamiento' si los dos chocan de igual a igual (pantalla partida con grieta)>", "lugar": "<opcional, en inglés: el LUGAR de la noticia para el fondo, ej. 'argentine congress chamber'>", "objeto": "<opcional, en inglés: UN objeto que cuenta la idea del bloque, se arma con IA y va dentro de la escena (ej. 'money counting machine full of dollar bills', 'duffel bag full of dollar bills', 'giant scissors', 'empty shopping cart')>"}},
   {"visual": "clip", "clip": "<el id que figura después de CLIP id= (solo momentos con audio)>", "tramo": "<un tramo (T2) o un rango seguido que suena de corrido (T1-T3)>", "pantalla": "<opcional: 3-6 palabras que resumen lo que dice>"},
   {"visual": "frase", "voz": "...", "pantalla": "<opcional, máx 6 palabras>", "acentos": [], "actuacion": "...", "imagen": {...}},
   {"visual": "dato", "voz": "...", "dato": {"valor": "<la cifra EXACTA, ej. 25,5%>", "label": "<qué es, máx 6 palabras>", "fuente": "<INDEC, BCRA...>"}, "actuacion": "...", "imagen": {...}},
@@ -438,6 +438,12 @@ LA CITA (bloques clip): la idea del otro va ENTERA y en su orden, nunca recortad
 - Tus palabras habladas: al menos {PPC} por cada segundo de cita. El largo del reel sale de la cita.
 IMAGEN: "persona" es SOLO quien protagoniza lo que se dice en ESE bloque. Nunca muestres a alguien al lado de una frase
 que no dijo ni de un hecho que no le corresponde (en un clip con voz anónima no va ninguna persona).
+"persona2" solo en 1 o 2 bloques fuertes (gancho, golpe) y solo si ese bloque habla del criticado; nunca en una situación que
+no pasó: el chiste lo hacen el gesto y la composición, nunca deformar ni ridiculizar el cuerpo.
+"objeto": cuando la escena sola no cuenta la idea, un objeto concreto la cuenta (la plata que se gasta, el recorte, el
+aumento). REGLA LEGAL: un objeto que acusa (plata, bolsos, esposas) NUNCA en un bloque con una persona real salvo que la
+noticia diga eso mismo de esa persona (causa judicial con su nombre); si no, va en un bloque del LUGAR (el Senado, el
+despacho), nunca junto a alguien. Nada de banderas, escudos ni mapas: la IA los dibuja mal.
 Bloques: entre 6 y 13 (con cita en varios tramos: 11 + 2 por tramo como máximo). Usá los tipos que sirvan (no hace falta usar todos). Escribí las cifras con números (25,5%), no en letras.
 En "voz" no pongas indicaciones entre paréntesis: eso va en "actuacion"."""
 
@@ -448,7 +454,7 @@ FORMATO_GUION_EN = """Write the FULL script for the chosen idea. Return ONLY JSO
  "beats": [
   {"visual": "gancho", "voz": "<max 12 words>", "pantalla": "<max 7 words>", "acentos": ["<1-2 on-screen words to highlight>"],
    "etiqueta": "<1-3 word tag: LISTEN TO THIS / THEY SAID IT LIVE / RECEIPTS>", "actuacion": "<delivery: e.g. 'deadpan, disbelief, strong start'>",
-   "imagen": {"persona": "<slug of the person to show, or empty>", "escena": "<if no person: what we see, stock search query, e.g. 'capitol building at night'>"}},
+   "imagen": {"persona": "<slug of the person to show, or empty>", "escena": "<if no person: what we see, stock search query, e.g. 'capitol building at night'>", "persona2": "<optional: if the block CRITICIZES someone, that person (shown behind, small, looking distracted)>", "choque": "<optional: 'enfrentamiento' if both clash as equals (split screen with a crack)>", "lugar": "<optional: the PLACE of the story for the background, e.g. 'us capitol rotunda'>", "objeto": "<optional: ONE object that tells the block's idea, AI-made and placed inside the scene (e.g. 'stack of hundred dollar bills', 'giant scissors')>"}},
   {"visual": "clip", "clip": "<the id after CLIP id= (only moments with audio)>", "tramo": "<one tramo (T2) or a consecutive range that plays straight through (T1-T3)>", "pantalla": "<optional 3-6 word summary>"},
   {"visual": "frase", "voz": "...", "pantalla": "<optional, max 6 words>", "acentos": [], "actuacion": "...", "imagen": {...}},
   {"visual": "dato", "voz": "...", "dato": {"valor": "<EXACT number>", "label": "<max 6 words>", "fuente": "<source>"}, "actuacion": "...", "imagen": {...}},
@@ -470,6 +476,11 @@ THE QUOTE (clip blocks): the other side's idea plays WHOLE and in order, never c
 - Your spoken words: at least {PPC} per second of quote. The reel's length follows the quote.
 IMAGE: "persona" is ONLY whoever is the subject of what is said in THAT block. Never show someone next to a line they did
 not say or a fact that is not theirs (an anonymous voice clip shows no person).
+"persona2" only in 1 or 2 strong blocks (hook, punch) and only if that block is about that person; never in a situation that
+did not happen: the joke is the expression and the composition, never distorting or mocking anyone's body.
+"objeto": when the scene alone doesn't tell the idea, a concrete object does. LEGAL RULE: an object that accuses (cash, bags,
+handcuffs) NEVER in a block with a real person unless the story says exactly that about that person; otherwise it goes in a
+block about the PLACE, never next to someone. No flags, emblems or maps: the AI draws them wrong.
 Between 6 and 13 blocks (with a multi-tramo quote: at most 11 + 2 per tramo). Use the types that help (no need to use all). Write numbers as digits. No stage directions in "voz": those go in "actuacion"."""
 
 
@@ -586,6 +597,35 @@ def _plan_cita(mats, idea, en=False):
             % (m["clip"], quien, "\n".join(filas)))
 
 
+# 11/12 (dueño): DÓNDE VA EL CLIP (la cita de radio/TV) rota de reel en reel y el sistema aprende cuál rinde más
+# (grupo "pos_clip" del aprendizaje: arranque / medio / cierre). Con las mediciones se saca la norma.
+POS_CLIP = {
+    "arranque": "DÓNDE VA LA CITA: ARRANQUE. El clip suena en el bloque 1 o 2: la voz del otro ES el gancho (lo primero que se "
+                "escucha); tu voz entra después para rebatir y rematar.",
+    "medio": "DÓNDE VA LA CITA: MEDIO. Primero tu gancho y el contexto (2 o 3 bloques), el clip suena en el medio del reel y "
+             "después viene tu golpe.",
+    "cierre": "DÓNDE VA LA CITA: CIERRE. Armá la tensión con tu voz (lo que vas a mostrar, por qué importa) y el clip suena en el "
+              "último tercio como prueba final; después de la cita, solo el remate corto.",
+}
+POS_CLIP_EN = {
+    "arranque": "WHERE THE QUOTE GOES: OPENING. The clip plays in block 1 or 2: the other side's voice IS the hook; your voice "
+                "comes after to rebut and finish.",
+    "medio": "WHERE THE QUOTE GOES: MIDDLE. Your hook and context first (2 or 3 blocks), the clip plays mid-reel, then your punch.",
+    "cierre": "WHERE THE QUOTE GOES: CLOSING. Build tension with your voice (what you'll show, why it matters) and the clip plays in "
+              "the last third as the final proof; after it, only a short closer.",
+}
+
+
+def pos_clip_real(g):
+    """Dónde quedó de verdad el clip en el guion aprobado (se aprende de lo que salió, no de lo que se pidió)."""
+    bs = g.get("beats") or []
+    i = next((n for n, b in enumerate(bs) if b.get("visual") == "clip"), None)
+    if i is None or len(bs) < 3:
+        return ""
+    f = i / float(len(bs) - 1)
+    return "arranque" if f <= 0.25 else ("medio" if f <= 0.62 else "cierre")
+
+
 def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None):
     en = p["idioma"] == "en"
     lo, hi = dur
@@ -609,6 +649,9 @@ def _escribir(c, p, mats, idea, jefe, adn, mem, dur, problemas=None, previo=None
     plan = _plan_cita(mats, idea, en)
     if plan:
         txt += ["", plan]
+        pos = mats.get("_pos_clip")
+        if pos in POS_CLIP:
+            txt += ["", (POS_CLIP_EN if en else POS_CLIP)[pos]]
     txt += ["",
             (FORMATO_GUION_EN if en else FORMATO_GUION_ES).replace("{PPC}", str(PALABRAS_POR_SEG_CITA))]
     if problemas:
@@ -1032,6 +1075,9 @@ def escribir(c, est, forzar_formato=None):
         otras = [i for i in otras if _ok(ideas[i])] or otras
     if aire and not forzar_formato:                 # la segunda opción también respeta "radio y TV primero"
         otras = [i for i in otras if str(ideas[i].get("clip") or "").strip()] or otras
+    if str(idea.get("clip") or "").strip():          # rota y aprende dónde rinde más la cita (arranque / medio / cierre)
+        mats["_pos_clip"] = os.environ.get("VL_POS_CLIP") or vl_aprender.elegir(est, "pos_clip", list(POS_CLIP), 0.34)
+        log("📍 Posición de la cita en este reel: %s" % mats["_pos_clip"])
     candidatas = [(idea, 4)] + ([(ideas[otras[0]], 2)] if otras else [])
     problemas, previo, modelo = None, None, m1
     for n_idea, (idea, intentos) in enumerate(candidatas):
@@ -1050,6 +1096,9 @@ def escribir(c, est, forzar_formato=None):
             if not problemas:
                 problemas = revision_legal(c, p, g, mats)
             if not problemas:
+                g["pos_clip"] = pos_clip_real(g)
+                if mats.get("_pos_clip") and g["pos_clip"] and g["pos_clip"] != mats["_pos_clip"]:
+                    log("📍 Se pidió la cita en %s y quedó en %s: se aprende de donde quedó" % (mats["_pos_clip"], g["pos_clip"]))
                 g["formato"] = g.get("formato") or idea.get("formato") or formato
                 g["estructura"] = g.get("estructura") or idea.get("estructura") or ""
                 if g["estructura"] not in (mats.get("estructuras") or []):

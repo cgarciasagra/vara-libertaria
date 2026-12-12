@@ -72,7 +72,8 @@ def producir_uno(c, est, hora, programado, muestra=False):
         except Exception:
             pass
     brazos = [["formato", g.get("formato", "")], ["hora", hora], ["voz", "gemini:" + voz_id]] + \
-             ([["estructura", g["estructura"]]] if g.get("estructura") else []) + [
+             ([["estructura", g["estructura"]]] if g.get("estructura") else []) + \
+             ([["pos_clip", g["pos_clip"]]] if g.get("pos_clip") else []) + [
               ["duracion", va.bucket_duracion(fin, c)], ["motor", "v2"]]
     for gr, k in brazos:
         va.marcar_uso(est, gr, k)
