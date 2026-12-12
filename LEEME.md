@@ -61,13 +61,14 @@ con la misma base que el sistema de NexSal (que ya sabés que funciona).
 
 ## Cómo aprende y mejora
 
-- Prueba distintos **tonos** (ironía seca, burla exagerada, dato frío, suspenso), **tipos de gancho** (pregunta incómoda, dato shock,
-  "mientras tanto", "¿te acordás?", spoiler), **cierres**, **duraciones**, **horarios**, **voces**, **estilos** y **temas**
-  (economía, kirchnerismo, gremios, Estado, seguridad, política) y usa cada vez más lo que funciona.
-- Puntaje de cada reel: comentarios 25 % · compartidos 20 % · tiempo visto 15 % · no lo pasaron de largo 15 % · alcance 10 % · me gusta 10 % · guardados 5 %.
-- **La IA lee su propio historial**: en cada guion recibe los 5 ganchos que mejor funcionaron, los 3 peores y **los motivos de tus descartes**.
-  Si respondés `descartar: muy largo` o `descartar: el chiste no se entiende`, lo tiene en cuenta en los siguientes.
-- Arranca con 3 reels por día (21:30, 13:00 y 18:30) y cada 14 días ajusta entre 2 y 5 según el alcance de cada reel. Si sube, suma las 16:00 y las 08:30. Todo lo aprendido queda en castellano en `datos/RESUMEN.md`.
+- Prueba distintos **formatos**, **estructuras**, **ganchos**, **duraciones**, **horarios** y **dónde va la cita**, y usa cada vez más lo que funciona (muestreo de Thompson, `vl/aprender.py`).
+- **Puntaje de cada reel** (comparado con los últimos 60): alcance 25 % · compartidos 18 % · no lo pasaron de largo 15 % · % del video visto 15 % · comentarios 15 % · segundos vistos 5 % · me gusta y guardados 7 %, más un extra cuando comentan opositores. **Facebook, la red que paga, cuenta 1,5 veces** lo de Instagram. El detalle está en `vl/aprender.py`.
+- **El jefe de contenido** elige entre 6 ideas con una fórmula que premia frenar el dedo y el **filo partidario** (×3 cada uno). Una idea tibia (filo menor a 6) se descarta.
+- **Tus correcciones son reglas para siempre** (`datos/lecciones.json`): `aprender: …` (aunque el reel salga igual) y el motivo de cada `descartar: …`. Escribí reglas ("siempre…", "nunca…"), no comentarios de un solo reel.
+- **Revisión semanal (domingo 20:00)**: la IA compara los mejores y los peores reels de la semana y te propone reglas nuevas y lecciones viejas para borrar. Respondés `sí 1, 3` · `todas` · `borrar B1` · `todo` · `ninguna` (`vl/revision.py`). Nada se guarda sin tu OK.
+- **Un descarte no deja el horario vacío**: si descartás con poco margen, la red de seguridad produce el reemplazo en el acto (`vl/agenda.py`).
+- **A la chicana del rival se le contesta con datos**: con cada radar se buscan en Google Noticias los hechos que la rebaten, y el aviso te muestra de dónde sale cada dato (`fx/rebatir.py`).
+- Arranca con 3 reels por día (21:30, 13:00 y 08:30, repartidos en el día) y cada 14 días ajusta entre 2 y 5 según el alcance. Todo lo aprendido queda en castellano en `datos/RESUMEN.md`.
 
 ## Fotos e imágenes
 
