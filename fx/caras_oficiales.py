@@ -35,8 +35,17 @@ CANALES = [
     {"nombre": "Axel Kicillof", "url": "https://www.youtube.com/@AxelKicillofok/videos", "personas": ["kicillof"]},
     {"nombre": "Gobierno de la Provincia de Buenos Aires", "url": "https://www.youtube.com/@BAProvincia/videos", "personas": ["kicillof"]},
     {"nombre": "Cristina Kirchner", "url": "https://www.youtube.com/@CFKArgentina/videos", "personas": ["cristina-kirchner"]},
+    # 11/12 (dueño: "una base de caras mayor"): canales oficiales del Congreso. Hay decenas de políticos por video; las
+    # personas que se buscan salen del TÍTULO del video ("SENADORA PATRICIA BULLRICH - …") o, si no nombra a nadie, de la
+    # lista de los que más aparecen en las noticias. Senado sube un video por senador: ideal para caras de frente.
+    {"nombre": "Senado de la Nación", "url": "https://www.youtube.com/@SenadoTVArgentina/videos", "personas": "titulo"},
+    {"nombre": "Cámara de Diputados", "url": "https://www.youtube.com/@diputados.argentina/videos", "personas": "titulo"},
 ]
+# los que más aparecen en las noticias (para los videos del Congreso que no nombran a nadie en el título)
+FRECUENTES = ["javier-milei", "karina-milei", "bullrich", "kicillof", "cristina-kirchner", "massa", "martin-menem", "villarruel",
+              "caputo", "adorni", "mayans", "german-martinez", "espert", "santilli", "maximo-kirchner", "bregman"]
 POR_GESTO = 2          # por persona, gesto y video (así un video no llena la carpeta de la misma cara)
+MIN_ANCHO, MIN_ALTO = 400, 500   # 11/12 (dueño): recortes de ~300 px se veían borrosos a pantalla completa
 CANDIDATAS = 24        # caras por video que mira la IA (en una sola consulta)
 
 PEDIDO = """Sos el control de identidad de un canal de noticias. Primero van las FOTOS DE REFERENCIA (con su nombre).
@@ -100,6 +109,7 @@ def _referencia(clave):
 # ---------------------------------------------------------------- buscar
 def _videos(canal, n=8):
     from vl.clips import _ytdlp
+    n = max(n, 8)
     out = _ytdlp(["--flat-playlist", "--playlist-end", str(n), "-J", canal["url"]], 120)
     j = json.loads(out or "{}")
     return [(e["id"], e.get("title", "")) for e in (j.get("entries") or []) if e.get("id")]
@@ -122,7 +132,7 @@ def _caras_del_video(ruta):
             continue
         H, W = fr.shape[:2]
         g = cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY)
-        fs = det.detectMultiScale(g, 1.1, 6, minSize=(int(0.09 * H), int(0.09 * H)))
+        fs = det.detectMultiScale(g, 1.1, 6, minSize=(int(0.11 * H), int(0.11 * H)))
         if not len(fs):
             continue
         x, y, w, h = max(fs, key=lambda f: f[2] * f[3])
@@ -134,7 +144,7 @@ def _caras_del_video(ruta):
         cx, cy = x + w // 2, y + h // 2
         x0 = max(0, min(W - ancho, cx - ancho // 2)); y0 = max(0, min(H - alto, cy - int(alto * 0.38)))
         rec = fr[y0:y0 + alto, x0:x0 + ancho]
-        if rec.shape[1] < 260 or rec.shape[0] < 320:
+        if rec.shape[1] < MIN_ANCHO or rec.shape[0] < MIN_ALTO:
             continue
         hsh = _dhash(fr[y:y + h, x:x + w])
         if any(bin(hsh ^ o).count("1") <= 6 for o in hashes):
@@ -205,7 +215,18 @@ def _opencv_sano():
         return False
 
 
-def buscar(destino, segundos=1200, por_canal=2):
+def _personas_de(canal, titulo):
+    """Las personas que se buscan en un video: las fijas del canal o, en los del Congreso, las que nombra el título."""
+    if canal.get("personas") != "titulo":
+        return canal["personas"]
+    from vl import imagenes
+    nombradas = imagenes.personas_en(titulo or "")
+    return (nombradas or FRECUENTES)[:8]
+
+
+def buscar(destino, segundos=1200, por_canal=2, lista=8, minutos=10):
+    """lista: cuántos videos recientes mira por canal (la tanda grande va más atrás) · minutos: cuánto de cada video baja.
+    Cada pasada arranca por un canal distinto (antes la primera se comía todo el tiempo y los últimos canales no se miraban)."""
     from vl.clips import _ytdlp, Bloqueado
     if not _opencv_sano():
         log("Caras oficiales: falta el detector de caras de OpenCV en esta PC (el ayudante lo reinstala); no bajo videos")
@@ -215,11 +236,15 @@ def buscar(destino, segundos=1200, por_canal=2):
     vistos = set(_leer(os.path.join(destino, "_vistos.json"), []))
     meta = _leer(os.path.join(destino, "_meta.json"), {})
     nuevas = 0
-    for canal in _canales():
+    canales = _canales()
+    ronda = _leer(os.path.join(destino, "_ronda.json"), {}).get("proximo", 0) % max(1, len(canales))
+    canales = canales[ronda:] + canales[:ronda]
+    _guardar(os.path.join(destino, "_ronda.json"), {"proximo": ronda + 1})
+    for canal in canales:
         if time.time() > fin:
             break
         try:
-            vids = [v for v in _videos(canal) if v[0] not in vistos][:por_canal]
+            vids = [v for v in _videos(canal, lista) if v[0] not in vistos][:por_canal]
         except Bloqueado:
             log("🛑 YouTube pidió verificación: no se esquiva; sigo en la próxima pasada"); raise
         except Exception as e:
@@ -231,10 +256,10 @@ def buscar(destino, segundos=1200, por_canal=2):
             hecho = False
             try:
                 ruta = os.path.join(tmp, "v.mp4")
-                _ytdlp(["-f", "bv*[height<=1080][ext=mp4]/b[height<=1080][ext=mp4]/b[height<=1080]", "--download-sections", "*0-600",
+                _ytdlp(["-f", "bv*[height<=1080][ext=mp4]/b[height<=1080][ext=mp4]/b[height<=1080]", "--download-sections", "*0-%d" % (60 * minutos),
                         "-o", ruta, "https://www.youtube.com/watch?v=" + vid], 600)
                 caras = _caras_del_video(ruta) if os.path.exists(ruta) else []
-                elegidas = _clasificar(canal, caras, c) if caras else {}
+                elegidas = _clasificar(dict(canal, personas=_personas_de(canal, titulo)), caras, c) if caras else {}
                 cuenta = {}
                 for i, (quien, gesto) in elegidas.items():
                     if cuenta.get((quien, gesto), 0) >= POR_GESTO:
@@ -332,7 +357,8 @@ def limpiar(origen):
 if __name__ == "__main__":
     accion, carpeta = sys.argv[1], sys.argv[2]
     if accion == "buscar":
-        buscar(carpeta, int(sys.argv[3]) if len(sys.argv) > 3 else 1200)
+        a = [int(x) for x in sys.argv[3:7]]          # segundos · videos por canal · videos recientes a mirar · minutos por video
+        buscar(carpeta, *(a or [1200]))
     elif accion == "aplicar":
         print("ARCHIVOS=" + json.dumps(aplicar(carpeta)))
     elif accion == "limpiar":
