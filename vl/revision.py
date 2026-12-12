@@ -1,15 +1,17 @@
 # -*- coding: utf-8 -*-
 """
-REVISIÓN SEMANAL DEL DUEÑO · la IA propone reglas, el dueño las aprueba con una palabra
-======================================================================================
-12/12 (dueño): "que aprenda y cada reel sea cada vez mejor".
+REVISIÓN SEMANAL DE LOS NÚMEROS · la IA saca reglas de lo que más rindió y se aplican solas
+==========================================================================================
+12/12 (dueño): "que aprenda y cada reel sea cada vez mejor" y "no quiero que nada dependa de mi revisión semanal: mi
+revisión es diaria, con cada reel".
 
-Cada domingo (con el resumen semanal) la IA compara los reels que MÁS rindieron de la semana con los que MENOS rindieron,
-mira los descartes del dueño y las lecciones vigentes, y abre un aviso con:
-  · 2 a 5 REGLAS NUEVAS propuestas ("Siempre…" / "Nunca…"), cada una con la evidencia que la respalda.
-  · las LECCIONES VIEJAS que conviene borrar o unir (repetidas, contradictorias o desmentidas por los números).
-El dueño responde el mail con una línea: `sí 1, 3` · `todas` · `ninguna` · `borrar B1, B2` · `todo` (nuevas + borrar)
-y vl/lecciones.py lo aplica en la próxima pasada de publicación. Nada se guarda sin su OK.
+Cada domingo (con el resumen semanal) la IA compara los reels que MÁS rindieron de la semana con los que MENOS rindieron
+(sin mezclar reels de prueba con normales), mira los descartes del dueño y las lecciones vigentes, y:
+  · guarda 0 a 5 REGLAS NUEVAS de los números ("Siempre…" / "Nunca…"), cada una con al menos 2 reels normales de evidencia.
+  · borra las reglas DE LOS NÚMEROS que la semana desmintió. Las lecciones del dueño no se tocan: los números nunca pisan
+    lo que él corrigió.
+  · después vl/lecciones.ordenar() reescribe toda la lista en limpio.
+Se aplica solo; el aviso es informativo (no hace falta responder).
 
 Uso:  python -m vl.revision           (corre con el resumen semanal del domingo)
       python -m vl.revision forzar    (la vuelve a hacer aunque ya se haya hecho esta semana)
@@ -50,12 +52,12 @@ y las LECCIONES VIGENTES (reglas que el guionista ya cumple).
    duración, tono, filo, dónde va la cita). Basate en los números, no en gustos.
    OJO: los reels con "prueba": true se mostraron SOLO a gente que no sigue la página (reels de prueba de Instagram):
    tienen menos vistas por eso, no por el contenido. Nunca saques una regla comparando un reel de prueba con uno normal.
-2. Proponé entre 2 y 5 REGLAS NUEVAS. Cada una: general (sirve para TODOS los reels que vienen, no para uno), accionable,
-   empezando con "Siempre…" o "Nunca…", y con la evidencia corta (ids o números) que la respalda. No repitas una lección
-   vigente. Si no hay evidencia suficiente para una regla, no la inventes: proponé menos.
-3. Revisá las LECCIONES VIGENTES y marcá las que conviene BORRAR: repetidas, que se contradicen con otra, que eran de un
-   solo reel y no sirven de regla, o que los números de la semana desmienten. Si conviene UNIR varias, poné la regla unida
-   en "nuevas" y las viejas en "borrar".
+2. Sacá entre 0 y 5 REGLAS NUEVAS (se aplican solas, sin que nadie las revise: sé exigente). Cada una: general (sirve
+   para TODOS los reels que vienen, no para uno), accionable, empezando con "Siempre…" o "Nunca…", y con la evidencia
+   corta que la respalda: AL MENOS 2 reels normales (no de prueba) que la muestren. No repitas una lección vigente y
+   nunca contradigas una lección del DUEÑO. Si no hay evidencia suficiente, no inventes: devolvé menos o ninguna.
+3. Revisá las lecciones vigentes de fuente NUMEROS y marcá para BORRAR las que los números de esta semana desmienten.
+   Las de fuente DUEÑO no se borran nunca (no las pongas en "borrar"). Repetidas no hace falta marcarlas: se unen solas.
 
 MEJORES:
 %(mejores)s
@@ -66,7 +68,7 @@ PEORES:
 DESCARTES DEL DUEÑO:
 %(descartes)s
 
-LECCIONES VIGENTES (numeradas):
+LECCIONES VIGENTES (número · fuente · texto):
 %(vigentes)s
 
 Devolvé SOLO JSON:
@@ -100,44 +102,59 @@ def proponer(c, est, forzar=False):
     vigentes = lecciones.todas()
     prompt = PEDIDO % {"mejores": _lista([_ficha(r) for r in mejores]), "peores": _lista([_ficha(r) for r in peores]),
                        "descartes": _lista(descartes),
-                       "vigentes": "\n".join("%d. %s" % (i + 1, x["regla"]) for i, x in enumerate(vigentes)) or "-"}
+                       "vigentes": "\n".join("%d · %s · %s" % (i + 1, lecciones.fuente_de(x), x["regla"])
+                                              for i, x in enumerate(vigentes)) or "-"}
     from fx import ia
     r, modelo = ia.json_(c, prompt, tipo="texto", temperatura=0.3)
     r = r if isinstance(r, dict) else {}
-    nuevas = [x for x in (r.get("nuevas") or []) if isinstance(x, dict) and len(str(x.get("regla") or "")) >= 15][:5]
+    nuevas = [x for x in (r.get("nuevas") or []) if isinstance(x, dict) and len(str(x.get("regla") or "")) >= 15
+              and str(x.get("por_que") or "").strip()][:5]
     borrar = []
     for x in (r.get("borrar") or [])[:8]:
         try:
             n = int(x.get("n"))
         except Exception:
             continue
-        if 1 <= n <= len(vigentes) and vigentes[n - 1]["regla"] not in [b["regla"] for b in borrar]:
+        if 1 <= n <= len(vigentes) and lecciones.fuente_de(vigentes[n - 1]) == "numeros" \
+                and vigentes[n - 1]["regla"] not in [b["regla"] for b in borrar]:
             borrar.append({"regla": vigentes[n - 1]["regla"], "por_que": str(x.get("por_que") or "")})
-    if not nuevas and not borrar:
-        log("Revisión semanal: la IA no encontró reglas con evidencia esta semana."); return None
+    etiqueta = "números de la semana %s" % semana
+    hechas = [x for x in nuevas if lecciones.agregar(x["regla"].strip(), etiqueta, fuente="numeros")]
+    quitadas = [x for x in borrar if lecciones.quitar(x["regla"], "%s: %s" % (etiqueta, x["por_que"]))]
+    ordenada = None
+    try:
+        ordenada = lecciones.ordenar(c)
+    except Exception as e:
+        log("No pude ordenar las lecciones:", str(e)[:150])
     linea = lambda r: "- %s vistas · %s · _«%s»_" % (format(_vistas(r), ",").replace(",", "."), ((r.get("noticia") or {}).get("titulo") or "")[:70],
                                                     _ficha(r)["gancho"][:90])
     cuerpo = ["### 📋 Revisión de la semana %s" % semana, "", str(r.get("resumen") or "").strip(), "",
               "**Lo que mejor anduvo:**"] + [linea(x) for x in mejores] + ["", "**Lo que peor anduvo:**"] + [linea(x) for x in peores]
-    cuerpo += ["", "---", "#### ✅ Reglas nuevas propuestas"]
-    cuerpo += ["**%d.** %s  \n   _por qué: %s_" % (i + 1, x["regla"].strip(), str(x.get("por_que") or "").strip()) for i, x in enumerate(nuevas)] or ["_ninguna_"]
-    cuerpo += ["", "#### 🗑️ Lecciones viejas para borrar o unir"]
-    cuerpo += ["**B%d.** ~~%s~~  \n   _por qué: %s_" % (i + 1, x["regla"], x["por_que"]) for i, x in enumerate(borrar)] or ["_ninguna_"]
-    cuerpo += ["", "---", "**Respondé este mail con una línea** (lo que no aprobás no se guarda):",
-               "- `sí 1, 3` → guarda las reglas 1 y 3", "- `todas` → guarda todas las reglas nuevas",
-               "- `borrar B1, B2` → borra esas lecciones viejas", "- `todo` → guarda las nuevas y borra las marcadas",
-               "- `ninguna` → no cambia nada", "", "Se puede combinar: `sí 1, 2 · borrar B1`."]
+    cuerpo += ["", "---", "#### ✅ Reglas nuevas que aprendió de los números (ya aplicadas)"]
+    cuerpo += ["- %s  \n   _por qué: %s_" % (x["regla"].strip(), str(x.get("por_que") or "").strip()) for x in hechas] or ["_ninguna: no hubo evidencia suficiente_"]
+    cuerpo += ["", "#### 🗑️ Reglas de los números que la semana desmintió (ya borradas)"]
+    cuerpo += ["- ~~%s~~  \n   _por qué: %s_" % (x["regla"], x["por_que"]) for x in quitadas] or ["_ninguna_"]
+    if ordenada:
+        cuerpo += ["", "🧹 Lista ordenada: %s." % ordenada]
+    cuerpo += ["", "---", "**Ya está aplicado: no hace falta que respondas.** Tus lecciones (descartes y `aprender:`) no se "
+               "tocan: los números nunca pisan lo que corregiste vos. Si una regla de acá no te gusta, respondé en el aviso "
+               "de cualquier reel `aprender: nunca …` y gana la tuya."]
     from . import github
-    titulo = "📋 Revisión semanal %s · reglas propuestas" % semana
+    titulo = "📋 Revisión semanal %s · lo que aprendió de los números" % semana
+    numero = None
     if github.activo():
         iss = github.crear_issue(titulo, "\n".join(cuerpo), ["aviso"])
         numero = iss.get("number")
+        try:
+            github.cerrar(numero, ["aviso"])
+        except Exception as e:
+            log("No pude cerrar el aviso informativo:", str(e)[:120])
     else:
-        log("\n".join(cuerpo)); numero = None
-    est["revision"] = {"semana": semana, "issue": numero, "creada": iso(), "modelo": modelo, "aplicada": None,
-                       "nuevas": [x["regla"].strip() for x in nuevas], "borrar": borrar}
+        log("\n".join(cuerpo))
+    est["revision"] = {"semana": semana, "issue": numero, "creada": iso(), "modelo": modelo, "aplicada": iso(),
+                       "nuevas": [x["regla"].strip() for x in hechas], "borradas": [x["regla"] for x in quitadas]}
     guardar_estado(est)
-    log("📋 Revisión semanal: %d reglas propuestas y %d para borrar (aviso #%s)" % (len(nuevas), len(borrar), numero))
+    log("📋 Revisión semanal aplicada: %d reglas nuevas y %d borradas (aviso #%s)" % (len(hechas), len(quitadas), numero))
     return numero
 
 
