@@ -35,6 +35,16 @@ def horarios_activos(c, est):
 
 
 def proximo_horario(c, est):
+    try:   # 12/12 (dueño): si un descarte de último momento dejó vacío un horario, el reemplazo va primero (vl/agenda.rescate)
+        from . import agenda
+        rs = agenda.rescate(c, est)
+        if rs:
+            slot, dt = rs
+            est.setdefault("rescates", {})[slot] = iso()
+            log("Rescate: el horario de las %s quedó vacío por un descarte; produzco el reemplazo ya" % dt.strftime("%H:%M"))
+            return dt.strftime("%H:%M"), max(dt, ahora() + datetime.timedelta(minutes=10))
+    except Exception as e:
+        log("Rescate no revisado:", str(e)[:120])
     ocupados = {r["programado"][:16] for r in est["reels"].values() if r["estado"] in ("pendiente", "aprobado", "publicado")}
     base = ahora() + datetime.timedelta(minutes=25)
     for dias in range(2):
