@@ -35218,12 +35218,12 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261211-152520",
   "radio_id": "observador",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-11T15:13:08-03:00",
   "video_intentos": 4,
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-11T21:25:16-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-11T22:24:42-03:00"
  },
  "clip-observador-20261211-1525-1": {
   "archivo": "clips/_auto/clip-observador-20261211-1525-1.mp3",
