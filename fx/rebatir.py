@@ -7,9 +7,10 @@ judicial y que la rebata".
 
 1. Toma lo más fuerte que dijo el rival en los últimos días: las chicanas de la biblioteca con bando "opositor" y los
    dichos de la hemeroteca (fx/biblioteca.py), de la radio, la tele y YouTube.
-2. Para cada una, la IA de Google BUSCA EN LA WEB (búsqueda de Google integrada en Gemini) en qué quedó de verdad:
-   causas judiciales (quién archivó, sobreseyó o imputó y cuándo), datos oficiales (INDEC, BCRA, Economía), lo que la
-   misma persona dijo antes. Solo se guardan hechos que vienen con al menos 2 fuentes web.
+2. Para cada una, la IA arma búsquedas y el sistema trae las notas de GOOGLE NOTICIAS (gratis, sin cupo) sobre en qué
+   quedó de verdad: causas judiciales (archivo, sobreseimiento, imputación, fallo), datos oficiales (INDEC, BCRA,
+   Economía), lo que dijo la Justicia. La IA saca los hechos SOLO de esas notas y cada hecho queda atado a su nota (medio,
+   fecha y enlace). Un hecho sin nota que lo respalde se tira.
 3. Si los hechos le dan la razón al rival, NO se fuerza nada: se marca "cierto" y no se usa para rebatir.
 4. El guionista recibe las respuestas como material (para_el_guion) y el verificador acepta esos hechos (corpus),
    porque vienen con fuente. Se guardan en datos/biblioteca/respuestas/.
@@ -61,63 +62,90 @@ def pendientes(tope=None):
     return out[:tope] if tope else out
 
 
-PROMPT = """Sos el chequeador de datos de un canal político argentino afín al gobierno de Javier Milei. Hoy es %(hoy)s.
+BUSQUEDAS = """Sos el chequeador de datos de un canal político argentino afín al gobierno de Javier Milei. Hoy es %(hoy)s.
 Un opositor dijo esto al aire:
 «%(texto)s»
 Quién: %(autor)s · Dónde: %(fuente)s · Cuándo: %(fecha)s · Contexto: %(contexto)s
 
-BUSCÁ EN LA WEB en qué quedó DE VERDAD lo que afirma o insinúa, a la fecha de hoy. Por ejemplo:
-- si habla de una causa judicial: en qué juzgado está, si se archivó, se sobreseyó, se imputó o se elevó a juicio, quién lo
-  decidió y cuándo;
-- si da o sugiere un número: el dato oficial más reciente (INDEC, BCRA, Ministerio de Economía, etc.) y el de antes;
-- si es una acusación: qué dijo la Justicia o el organismo de control, y qué dijo esa misma persona o su espacio antes.
-Solo hechos que encuentres con fuente concreta, con fecha y números exactos. No inventes nada. Si lo que encontrás le da
-la razón al opositor, decilo (veredicto "cierto"): no fuerces una respuesta.
+Escribí 3 búsquedas cortas para Google Noticias (de 2 a 6 palabras, en castellano) que traigan EN QUÉ QUEDÓ de verdad lo
+que afirma o insinúa: si es una causa judicial, cómo sigue o cómo terminó (archivo, sobreseimiento, imputación, fallo);
+si es un número, el dato oficial más reciente (INDEC, BCRA, Economía); si es una acusación, qué dijo la Justicia.
+Devolvé SOLO JSON: {"busquedas": ["...", "...", "..."]}"""
 
-Devolvé SOLO JSON, sin texto alrededor:
+PROMPT = """Sos el chequeador de datos de un canal político argentino afín al gobierno de Javier Milei. Hoy es %(hoy)s.
+Un opositor dijo esto al aire:
+«%(texto)s»
+Quién: %(autor)s · Dónde: %(fuente)s · Cuándo: %(fecha)s
+
+Estas son las NOTAS que encontramos en Google Noticias (numeradas). Usá SOLO lo que dicen estas notas: nada de memoria,
+nada inventado. Cada hecho tiene que decir de qué nota sale. Si las notas le dan la razón al opositor, decilo (veredicto
+"cierto"): no fuerces una respuesta. Si no alcanzan para contestar, veredicto "sin_datos".
+
+NOTAS:
+%(notas)s
+
+Devolvé SOLO JSON:
 {"tema": "<2 a 5 palabras>",
  "veredicto": "<rebatible | discutido | cierto | sin_datos>",
- "hechos": [{"hecho": "<una oración, con fecha y números exactos>", "fuente": "<medio u organismo>", "fecha": "AAAA-MM-DD"}],
+ "hechos": [{"hecho": "<una oración con fecha y números exactos, tal como lo dice la nota>", "nota": <número de la nota>}],
  "respuesta": "<cómo darlo vuelta en 1 o 2 frases cortas, con ironía, usando SOLO esos hechos>",
- "cuidado": "<lo que NO se puede afirmar con estos hechos (para no mentir ni exponerse a una denuncia)>"}"""
+ "cuidado": "<lo que NO se puede afirmar con estas notas (para no mentir ni exponerse a una denuncia)>"}"""
+
+
+def _noticias(q, n=6):
+    """Google Noticias (RSS público y gratis, el mismo que usa el radar)."""
+    import xml.etree.ElementTree as ET
+    r = requests.get("https://news.google.com/rss/search", params={"q": q, "hl": "es-419", "gl": "AR", "ceid": "AR:es-419"},
+                     headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    r.raise_for_status()
+    out = []
+    for it in ET.fromstring(r.content).iter("item"):
+        src = it.find("source")
+        titulo = it.findtext("title") or ""
+        medio = (src.text if src is not None else "") or (titulo.rsplit(" - ", 1)[-1] if " - " in titulo else "")
+        out.append({"titulo": titulo, "medio": medio.strip(), "fecha": (it.findtext("pubDate") or "")[:16],
+                    "link": it.findtext("link") or "",
+                    "resumen": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", it.findtext("description") or "")).strip()[:300]})
+        if len(out) >= n:
+            break
+    return out
+
+
+def _datos(x):
+    return {"hoy": ahora().strftime("%d/%m/%Y"), "texto": (x.get("texto") or "")[:500],
+            "autor": x.get("autor") or "no identificado", "fuente": x.get("fuente") or "-",
+            "fecha": x.get("fecha") or "-", "contexto": (x.get("contexto") or x.get("tema") or x.get("dato") or "-")[:200]}
 
 
 def _buscar(c, x):
-    """Gemini con la búsqueda de Google integrada. Devuelve (json, fuentes_web, modelo)."""
-    prompt = PROMPT % {"hoy": ahora().strftime("%d/%m/%Y"), "texto": (x.get("texto") or "")[:500],
-                       "autor": x.get("autor") or "no identificado", "fuente": x.get("fuente") or "-",
-                       "fecha": x.get("fecha") or "-", "contexto": (x.get("contexto") or x.get("tema") or x.get("dato") or "-")[:200]}
-    ks = list(dict.fromkeys(ia.claves_estudio() + ia.claves()))     # la del estudio suele estar gastada: se prueban todas
-    if not ks:
-        raise RuntimeError("falta GEMINI_API_KEY")
-    errores = []
-    for m in ia.modelos(c, "texto"):
-        for k in ks:
-            if (k, m) in ia._agotadas:
-                continue
-            body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                    "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.2}}
-            try:
-                r = requests.post(ia.URL % m, json=body, headers={"x-goog-api-key": k}, timeout=180)
-            except Exception as e:
-                errores.append("%s: %s" % (m, str(e)[:80])); continue
-            if r.status_code == 429:
-                ia._agotadas.add((k, m)); errores.append("%s: sin cupo" % m); continue
-            if r.status_code != 200:
-                errores.append("%s: %d %s" % (m, r.status_code, r.text[:100])); continue
-            cand = (r.json().get("candidates") or [{}])[0]
-            txt = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
-            try:
-                j = ia._a_json(txt)
-            except Exception:
-                errores.append("%s: JSON roto" % m); continue
-            fuentes = []
-            for ch in (cand.get("groundingMetadata") or {}).get("groundingChunks") or []:
-                w = ch.get("web") or {}
-                if w.get("uri") and w.get("title") not in [f["titulo"] for f in fuentes]:
-                    fuentes.append({"titulo": w.get("title", ""), "url": w["uri"]})
-            return j, fuentes, m
-    raise RuntimeError(" | ".join(e[:90] for e in errores[-10:]) or "Gemini no respondió")
+    """1) la IA arma las búsquedas · 2) Google Noticias trae las notas · 3) la IA saca los hechos SOLO de esas notas.
+    Devuelve (json, notas_citadas, modelo)."""
+    d = _datos(x)
+    q, _ = ia.llamar(c, [{"text": BUSQUEDAS % d}], tipo="rapido", temperatura=0.2)
+    notas, vistos = [], set()
+    for b in (q.get("busquedas") or [])[:3]:
+        try:
+            for n in _noticias(str(b)):
+                k = norm(n["titulo"])[:80]
+                if k not in vistos:
+                    vistos.add(k); notas.append(n)
+        except Exception as e:
+            log("Rebatir: Google Noticias falló con '%s': %s" % (b, str(e)[:80]))
+    if not notas:
+        return {"veredicto": "sin_datos", "hechos": []}, [], ""
+    notas = notas[:14]
+    d["notas"] = "\n".join("[%d] %s · %s · %s\n    %s" % (i, n["titulo"], n["medio"], n["fecha"], n["resumen"]) for i, n in enumerate(notas))
+    j, modelo = ia.llamar(c, [{"text": PROMPT % d}], tipo="texto", temperatura=0.2)
+    hechos = []
+    for h in j.get("hechos") or []:
+        try:
+            n = notas[int(h.get("nota"))]
+        except Exception:
+            continue                      # un hecho sin nota que lo respalde no entra
+        if len(str(h.get("hecho", ""))) > 15:
+            hechos.append({"hecho": h["hecho"], "fuente": n["medio"], "fecha": n["fecha"], "url": n["link"], "titular": n["titulo"]})
+    j["hechos"] = hechos
+    return j, [{"titulo": n["titulo"], "medio": n["medio"], "url": n["link"]} for n in notas], modelo
 
 
 def buscar_tanda(c=None, n=None):
@@ -126,20 +154,24 @@ def buscar_tanda(c=None, n=None):
     hechas = 0
     for x in pendientes(n or POR_CORRIDA):
         try:
-            j, fuentes, modelo = _buscar(c, x)
+            j, notas, modelo = _buscar(c, x)
         except RuntimeError as e:
-            log("Rebatir: sin respuesta de la IA (%s)" % str(e)[:900]); break
-        hechos = [h for h in (j.get("hechos") or []) if isinstance(h, dict) and len(str(h.get("hecho", ""))) > 15]
+            log("Rebatir: sin respuesta de la IA (%s)" % str(e)[:300]); break
+        hechos = j.get("hechos") or []
         ver = str(j.get("veredicto") or "sin_datos").lower()
-        if len(fuentes) < 2 or not hechos:
-            ver = "sin_datos"      # sin al menos 2 fuentes web, no se usa
+        if len({h["fuente"] for h in hechos if h.get("fuente")}) < 2 and ver in ("rebatible", "discutido"):
+            ver = "discutido" if hechos else "sin_datos"     # con un solo medio, se usa con más cuidado
+        if not hechos:
+            ver = "sin_datos"
         guardar_json(os.path.join(CARPETA, _clave(x) + ".json"), {
             "rival": {"texto": x.get("texto", ""), "autor": x.get("autor", ""), "fuente": x.get("fuente", ""),
                       "fecha": x.get("fecha", ""), "origen": x.get("_origen", "")},
             "tema": j.get("tema", ""), "veredicto": ver, "hechos": hechos[:5], "respuesta": j.get("respuesta", ""),
-            "cuidado": j.get("cuidado", ""), "fuentes_web": fuentes[:8], "modelo": modelo, "buscada": iso()})
+            "cuidado": j.get("cuidado", ""), "notas": notas, "modelo": modelo, "buscada": iso()})
         hechas += 1
         log("🔎 Rebatir [%s] %s — %s" % (ver, (x.get("autor") or "?")[:30], (x.get("texto") or "")[:90]))
+        for h in hechos[:3]:
+            log("     · %s (%s)" % (h["hecho"][:160], h["fuente"]))
     return hechas
 
 
