@@ -540,7 +540,7 @@ def _foto_mini(quien, cat, evitar=()):
                 return imagenes.menos_usada(fuerte or completas or fs)   # una emoción clara es lo que hace cliquear
     try:
         from . import bancos
-        n_b = bancos.foto_persona(str(quien)) or bancos.buscar(str(quien))
+        n_b = bancos.foto_persona(str(quien))        # 11/12: solo la foto real de esa persona, nunca una búsqueda suelta
         if n_b:
             cat[n_b] = bancos.catalogo().get(n_b, {"tipo": "fondo"})
             return n_b
@@ -722,7 +722,7 @@ def miniatura(rid, ep, cat, tema, c, destino):
             from . import escenas, bancos
             e_ = escenas.escena(" ".join([str(ep.get("titulo", "")), texto, sub]))
             if e_:
-                esc = bancos.buscar(e_["q"])
+                esc = bancos.escena_ia(e_["q"])             # 11/12: la escena la hace la IA (coherencia visual)
                 if esc:
                     cat[esc] = bancos.catalogo()[esc]
         except Exception as e:

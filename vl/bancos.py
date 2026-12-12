@@ -239,6 +239,38 @@ def buscar(q, evitar=(), variedad=3):
     return menos_usada(libres) if libres else (menos_usada(hechas) if hechas else None)
 
 
+def escena_ia(q, evitar=()):
+    """11/12 (dueño: "todo debe tener coherencia"): la imagen de una COSA o un LUGAR ya no se busca en la web: la hace
+    Cloudflare, hiperrealista, y la IA la revisa. Hasta 3 versiones por búsqueda (después rotan). None si no hay cupo."""
+    q = (q or "").strip()
+    if len(q) < 3 or os.environ.get("VL_SIN_RED"):
+        return None
+    try:
+        from . import dibujos
+        from .imagenes import menos_usada
+    except Exception:
+        return None
+    clave = slug(q, 40)
+    hechas = [k for k, v in catalogo().items() if v.get("dibujo") and v.get("escena_q") == clave and k not in evitar]
+    if len(hechas) >= 3 or not dibujos.activo():
+        return menos_usada(hechas) if hechas else None
+    k = dibujos.dibujar(q + ", in Argentina, Argentine architecture and streets, plain unmarked walls and surfaces")
+    if not k:
+        return menos_usada(hechas) if hechas else None
+    try:
+        from PIL import Image
+        ind = catalogo()
+        im = Image.open(os.path.join(RAIZ, ind[k]["archivo"])).convert("RGB")
+        if es_apta(im, q) is False:
+            log("📷 Imagen IA descartada por la revisión: %s" % q)
+            return menos_usada(hechas) if hechas else None
+        ind[k]["escena_q"] = clave
+        _guardar(ind)
+    except Exception as e:
+        log("No pude revisar la imagen IA (%s): %s" % (q, str(e)[:80]))
+    return k
+
+
 def foto_persona(nombre):
     """Foto de UNA persona con nombre y apellido (alguien que habla en un clip, o a quien nombra).
     Solo Wikipedia y Commons con el apellido en la foto, y la IA confirma la cara: nunca una foto genérica de stock

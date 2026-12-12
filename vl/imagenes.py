@@ -219,7 +219,7 @@ def _fotos_de(clave, cat):
 def _de_banco(q, cat):
     try:
         from . import bancos
-        n = bancos.buscar(q)
+        n = bancos.foto_persona(q)          # 11/12: de la web solo personas reales, con la cara confirmada
         if n:
             cat[n] = bancos.catalogo()[n]
         return n
@@ -254,7 +254,7 @@ def foto_en_gancho(g, cat, solo_si_nombra=False, preferir_rival=False):
             if any(re.search(norm(p), texto) for p in pats):
                 try:
                     from . import bancos
-                    n = bancos.buscar(nombre.split(" (")[0])
+                    n = bancos.foto_persona(nombre.split(" (")[0])
                 except Exception:
                     n = None
                 if n:
@@ -364,7 +364,9 @@ def mejorar(g, cat):
         if not persona:
             continue
         try:
-            alt = bancos.buscar(persona.split(" (")[0], evitar={x.get("imagen") for x in g.get("beats", [])})
+            alt = bancos.foto_persona(persona.split(" (")[0])
+            if alt in {x.get("imagen") for x in g.get("beats", [])}:
+                alt = None
         except Exception:
             alt = None
         if not alt:
@@ -517,7 +519,7 @@ def variar(g, cat, separacion=4):
                 nombre = next((n for n, (k, _) in PERSONAS.items() if k == clave), None)
                 try:
                     from . import bancos
-                    n = bancos.buscar(nombre.split(" (")[0], evitar=set(vistas)) if nombre else None
+                    n = bancos.foto_persona(nombre.split(" (")[0]) if nombre else None
                     if n and n not in vistas:
                         cat[n] = bancos.catalogo()[n]; nuevas = [n]; agotadas.discard(clave)
                 except Exception:
@@ -722,7 +724,7 @@ def sumar_extras(g, cat, cada=2.6, tope=3):
             if esc:
                 try:
                     from . import bancos
-                    k = bancos.buscar(esc["q"], evitar=usadas)
+                    k = bancos.escena_ia(esc["q"], evitar=usadas)
                     if k:
                         cat[k] = bancos.catalogo()[k]; b["imagen"] = k; usadas.add(k)
                 except Exception:
@@ -750,7 +752,7 @@ def sumar_extras(g, cat, cada=2.6, tope=3):
         if esc and not os.environ.get("VL_SIN_RED"):     # se habla de cárcel → una celda; de inflación → una góndola
             try:
                 from . import bancos
-                k = bancos.buscar(esc["q"], evitar=usadas | set(cands))
+                k = bancos.escena_ia(esc["q"], evitar=usadas | set(cands))
                 if k:
                     cat[k] = bancos.catalogo()[k]
                     cands.append(k)
@@ -1005,7 +1007,7 @@ def verificar_fotos(g, cat, c, contexto="", presupuesto=120):   # 2 revisiones p
             try:
                 from . import bancos
                 for _ in range(3):
-                    k = bancos.buscar(esc["q"], evitar=usadas | probadas)
+                    k = bancos.escena_ia(esc["q"], evitar=usadas | probadas)
                     if not k or k in probadas:
                         break
                     cat[k] = bancos.catalogo()[k]; probadas.add(k)

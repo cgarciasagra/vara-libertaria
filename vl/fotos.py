@@ -394,7 +394,7 @@ def publicar_informe(est):
     for f in faltan:
         try:
             from . import bancos
-            if bancos.buscar(f["nombre"].split(" (")[0]):
+            if bancos.foto_persona(f["nombre"].split(" (")[0]):
                 bajadas.append(f["nombre"])
                 f["libre"] = True
         except Exception as e:
