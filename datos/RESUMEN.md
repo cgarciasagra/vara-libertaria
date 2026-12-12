@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 11/12/2026 23:34_
+_Actualizado: 12/12/2026 01:26_
 
 **Reels publicados:** 9 · **Reels por día ahora:** 3
 
@@ -83,6 +83,14 @@ _Actualizado: 11/12/2026 23:34_
 | alerta | 4 | 49% |
 | leon | 6 | 48% |
 | pizarra | 2 | 47% |
+
+## Dónde va el fragmento en el reel
+
+| Opción | Usos | Tasa de éxito |
+|---|---|---|
+| arranque | 0 | 50% |
+| medio | 1 | 50% |
+| cierre | 0 | 50% |
 
 ## Los 5 mejores reels
 
