@@ -7600,8 +7600,9 @@
    "publicado": "2026-12-12T08:38:40-03:00",
    "borrar_video": "2026-12-15T08:38:41-03:00",
    "respuestas_red": {
-    "fb": 6,
-    "yt": 1
+    "fb": 8,
+    "yt": 1,
+    "ig": 2
    },
    "correcciones": [
     {
@@ -7616,15 +7617,17 @@
     }
    ],
    "publico_comentarios": {
-    "aliado": 7,
-    "neutro": 3,
-    "opositor": 2
+    "aliado": 9,
+    "neutro": 4,
+    "opositor": 4
    },
    "molestias": [
     "que se muestren auditorías del PAMI",
-    "el impacto de los controles en los jubilados"
+    "el impacto de los controles en los jubilados",
+    "que se critique la corrupción en el PAMI",
+    "que se exponga el fraude en el PAMI"
    ],
-   "respuestas": 7,
+   "respuestas": 11,
    "vivo": {
     "ig": {
      "reach": 1100,
@@ -7656,6 +7659,391 @@
      "_error": null
     }
    }
+  },
+  "20261212-111734-la-oposicion-defiende-arancele": {
+   "id": "20261212-111734-la-oposicion-defiende-arancele",
+   "estado": "pendiente",
+   "creado": "2026-12-12T11:38:57-03:00",
+   "programado": "2026-12-12T13:00:00-03:00",
+   "hora": "13:00",
+   "noticia": {
+    "id": "fx-la-oposicion-defiende-aranceles-altos-en",
+    "titulo": "Milei destruyó el curro de las cubiertas a 300 dólares en vivo",
+    "fuente": "la tarde de la AM 750, AM 750",
+    "fuentes": [
+     "la tarde de la AM 750, AM 750"
+    ],
+    "link": "",
+    "tema": "Reasignación de empleo y apertura económica"
+   },
+   "guion": {
+    "formato": "pausa_rebate",
+    "estructura": "pregunta-tabu-cifra",
+    "fuente_id": "M12",
+    "noticia": null,
+    "tesis": "La oposición defiende aranceles altos en neumáticos para proteger negocios prebendarios, mientras la apertura permite a la gente ahorrar 200 dólares por cubierta.",
+    "argumentos": [
+     "En AM 750 criticaron la baja de aranceles alegando que destruye puestos de trabajo protegidos.",
+     "Javier Milei explicó que pagar 100 dólares en vez de 300 genera un ahorro directo que reactiva sectores más productivos."
+    ],
+    "datos_usados": [
+     "Diferencia de 300 dólares a 100 dólares por neumático explicada por Javier Milei en AM 750"
+    ],
+    "personas": [
+     "javier-milei",
+     "alberto-fernandez",
+     "cristina-kirchner"
+    ],
+    "beats": [
+     {
+      "visual": "gancho",
+      "voz": "La AM 750 defiende cubiertas a 300 dólares para esquilmarte el sueldo.",
+      "pantalla": "MILEI: 300 DÓLARES POR UNA CUBIERTA",
+      "acentos": [
+       "300 DÓLARES"
+      ],
+      "etiqueta": "CAZADORES DE ZOOLÓGICO",
+      "actuacion": "sobrador, picante, arranca al choque",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": "modern radio studio microphone",
+       "lugar": "radio studio interior",
+       "objeto": "stacks of brand new car tires"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "En la radio kirchnerista salieron a llorar porque abren las importaciones, pero Javier Milei les desarmó el curro proteccionista en dos segundos con pura lógica de bolsillo.",
+      "pantalla": "MILEI LES APAGÓ EL RELATO",
+      "acentos": [
+       "CURRO"
+      ],
+      "actuacion": "canchero, rápido, metiendo el dedo en la llaga",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": "presidential press briefing setting"
+      }
+     },
+     {
+      "visual": "clip",
+      "clip": "clip-am750-20261211-1830-0",
+      "tramo": "1-3",
+      "pantalla": "100 DÓLARES EN VEZ DE 300",
+      "texto_parte": "había que chequear el tema de la eficiencia económica. Y cuando uno ve, cuando dice, no, estoy defendiendo puestos de trabajo, eso es falso. Porque en realidad, todos esos 300 dólares que se ahorraría la gente, digamos, comprando otro neumático, o el mismo, pero a 100 dólares,",
+      "_corte": [
+       3.44,
+       23.96
+      ],
+      "_nombrados": [],
+      "voz": "«100 DÓLARES EN VEZ DE 300»"
+     },
+     {
+      "visual": "dato",
+      "voz": "Con trescientos dólares te comprabas una sola cubierta nacional, cuando afuera el mismo neumático cuesta apenas cien dólares.",
+      "dato": {
+       "valor": "100 vs 300 USD",
+       "label": "costo por neumático",
+       "fuente": "Javier Milei en AM 750"
+      },
+      "actuacion": "seguro, remarcando la estafa del sobreprecio",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": "automotive parts warehouse"
+      }
+     },
+     {
+      "visual": "frase",
+      "voz": "Te militaban la industria nacional pero te obligaban a pagar el triple por una rueda para sostenerle el negocio a cuatro vivos amigos del poder.",
+      "pantalla": "PAGABAS EL TRIPLE POR TODO",
+      "acentos": [
+       "EL TRIPLE"
+      ],
+      "actuacion": "indignado, con ironía callejera",
+      "imagen": {
+       "persona": "alberto-fernandez",
+       "persona2": "cristina-kirchner",
+       "escena": "official government palace background"
+      }
+     },
+     {
+      "visual": "golpe",
+      "voz": "Defender puestos no era protegerte a vos, era saquearte el bolsillo sin que te des cuenta.",
+      "pantalla": "TE SAQUEABAN EL BOLSILLO",
+      "sello": "SE TERMINÓ",
+      "actuacion": "lapidario, bajando el tono para clavar la daga",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": "executive presidential desk"
+      }
+     },
+     {
+      "visual": "cierre",
+      "voz": "¿O preferís seguir pagando 300 dólares una rueda para bancarle la fiesta a los empresarios cazadores del zoológico?",
+      "pantalla": "¿PREFERÍS SEGUIR PAGANDO EL TRIPLE?",
+      "acentos": [
+       "PAGANDO"
+      ],
+      "actuacion": "desafiante, mirando a cámara con sonrisa sobradora",
+      "imagen": {
+       "persona": "javier-milei",
+       "escena": "bright presidential press room"
+      }
+     }
+    ],
+    "portada": {
+     "texto": "EL CURRO DEL NEUMÁTICO",
+     "acento": "CURRO",
+     "arriba": "a stack of brand new expensive car tires inside a sunny tire shop",
+     "tachado": "broken worn out retreaded tire"
+    },
+    "caption": "En AM 750 defienden pagar 300 dólares una rueda con la excusa de proteger a la industria. Milei les explicó cómo la apertura te devuelve la plata al bolsillo.",
+    "hashtags": [
+     "#Milei",
+     "#Economia",
+     "#AM750",
+     "#Neumaticos",
+     "#BastaDeCurros"
+    ],
+    "titulo_youtube": "Milei destruyó el curro de las cubiertas a 300 dólares en vivo",
+    "pos_clip": "medio",
+    "_v2": true
+   },
+   "estilo": {
+    "formato": "pausa_rebate",
+    "tono": "pregunta-tabu-cifra",
+    "motor": "v2",
+    "idea": {
+     "formato": "pausa_rebate",
+     "estructura": "pregunta-tabu-cifra",
+     "fuente": "M12",
+     "clip": "clip-am750-20261211-1830-0",
+     "gancho_voz": "La AM 750 llora por los neumáticas protegiendo curros. Mirá la respuesta.",
+     "gancho_pantalla": "¿DEFENDER LABURO O CURRO?",
+     "conflicto": "En la AM 750 defienden aranceles altos diciendo que protegen puestos de trabajo en sectores específicos.",
+     "giro": "Pará, pará. Pagar cubiertas carísimas no es defender laburo, es robarle 300 dólares del bolsillo a cada laburante.",
+     "remate": "Que la plata vuelva al que madruga, no al empresario prebendario.",
+     "por_que_comentan_los_rivales": "Porque defienden el modelo cerrado que destruía el salario del laburante con precios inflados.",
+     "por_que_comparten_los_propios": "Para explicar con lógica simple por qué la apertura y la baja de precios benefician al bolsillo.",
+     "datos": [
+      "El presidente explicó que un neumático más barato de 100 dólares en vez de 300 genera ahorro y empleo más productivo.",
+      "La AM 750 criticó la apertura comercial argumentando pérdida de puestos protegidos."
+     ]
+    },
+    "jefe": {
+     "puntajes": [
+      {
+       "i": 0,
+       "total": 13,
+       "motivo": "Falta respaldo sólido en los datos proporcionados sobre la muerte vinculada."
+      },
+      {
+       "i": 1,
+       "total": 17,
+       "motivo": "Buen nivel de conflicto y datos claros."
+      },
+      {
+       "i": 2,
+       "total": 20,
+       "motivo": "Excelente contraste entre la protección sindical y el costo real para el laburante. Respaldo sólido en los datos."
+      },
+      {
+       "i": 3,
+       "total": 14,
+       "motivo": "Falta precisión dura en el acuerdo político mencionado."
+      },
+      {
+       "i": 4,
+       "total": 12,
+       "motivo": "Demasiado abstracta, bajo puntaje en frena_el_dedo y claridad."
+      },
+      {
+       "i": 5,
+       "total": 11,
+       "motivo": "Bajo respaldo y argumento repetitivo sobre agresiones en radio."
+      }
+     ],
+     "elegida": 2,
+     "gancho_voz_mejorado": "La AM 750 defiende cubiertas a 300 dólares para robarle plata del bolsillo a cada laburante.",
+     "gancho_pantalla_mejorado": "300 DÓLARES POR UNA CUBIERTA",
+     "notas_para_el_guionista": "Arrancá directo con el dato de la radio oponiéndose a la apertura de importaciones de neumáticos. Explicá en 5 segundos cómo la protección a la industria local significaba pagar tres veces más el precio real. Cero muletillas, tono filoso y directo al hueso."
+    }
+   },
+   "motor_guion": "gemini-3.7-flash",
+   "voz": "gemini:Fenrir",
+   "tema_visual": "v2",
+   "duracion": 57.66,
+   "potencial": null,
+   "caption": "En AM 750 defienden pagar 300 dólares una rueda con la excusa de proteger a la industria. Milei les explicó cómo la apertura te devuelve la plata al bolsillo.\n\n📰 Fuente: la tarde de la AM 750, AM 750\n🎧 Audio: la tarde de la AM 750, AM 750 · 11/12/2026\n\n#Milei #Economia #AM750 #Argentina #VaraLibertaria",
+   "titulo_youtube": "Milei destruyó el curro de las cubiertas a 300 dólares en vivo",
+   "trial": true,
+   "musica": "downtown-day.mp3",
+   "brazos": [
+    [
+     "formato",
+     "pausa_rebate"
+    ],
+    [
+     "hora",
+     "13:00"
+    ],
+    [
+     "voz",
+     "gemini:Fenrir"
+    ],
+    [
+     "estructura",
+     "pregunta-tabu-cifra"
+    ],
+    [
+     "pos_clip",
+     "medio"
+    ],
+    [
+     "hablante",
+     "figura"
+    ],
+    [
+     "duracion",
+     "largo"
+    ],
+    [
+     "motor",
+     "v2"
+    ]
+   ],
+   "prueba": false,
+   "portada": true,
+   "ranking_clips": [
+    {
+     "id": "clip-rivadavia-mediodia-20261211-1336-0",
+     "puntaje": 11.0,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Javier Milei",
+     "linea_ia": null,
+     "horas": 21.7
+    },
+    {
+     "id": "clip-radio10-20261211-1111-0",
+     "puntaje": 9.0,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -1.0,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "conductor",
+     "quien_nombre": "",
+     "linea_ia": null,
+     "horas": 24.1
+    },
+    {
+     "id": "clip-am750-20261211-1830-0",
+     "puntaje": 9.0,
+     "elegido": true,
+     "nota": 8.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 1.5,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "figura",
+     "quien_nombre": "Javier Milei",
+     "linea_ia": null,
+     "horas": 16.8
+    },
+    {
+     "id": "clip-rivadavia-20261211-1634-0",
+     "puntaje": 8.5,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": -1.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "rol",
+     "quien_nombre": "",
+     "linea_ia": null,
+     "horas": 18.7
+    },
+    {
+     "id": "clip-mitre-20261211-0910-0",
+     "puntaje": 8.5,
+     "elegido": false,
+     "nota": 10.0,
+     "antiguedad": -1.0,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": -0.5,
+     "quien_tipo": "nombre",
+     "quien_nombre": "Pablo Ostapovich",
+     "linea_ia": null,
+     "horas": 26.1
+    },
+    {
+     "id": "clip-am750-20261211-1850-0",
+     "puntaje": 8.5,
+     "elegido": false,
+     "nota": 9.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "conductor",
+     "quien_nombre": "",
+     "linea_ia": null,
+     "horas": 16.5
+    },
+    {
+     "id": "clip-am750-20261211-1732-0",
+     "puntaje": 8.5,
+     "elegido": false,
+     "nota": 9.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "conductor",
+     "quien_nombre": "",
+     "linea_ia": null,
+     "horas": 17.8
+    },
+    {
+     "id": "clip-rivadavia-20261211-1654-1",
+     "puntaje": 8.5,
+     "elegido": false,
+     "nota": 9.0,
+     "antiguedad": -0.5,
+     "rinde": 0.0,
+     "quien": 0.0,
+     "linea": 0.0,
+     "cruce": 0.0,
+     "variedad": 0.0,
+     "quien_tipo": "nombre",
+     "quien_nombre": "Juan Sebastián Verón",
+     "linea_ia": null,
+     "horas": 18.4
+    }
+   ],
+   "issue": 99
   }
  },
  "brazos": {
@@ -7675,7 +8063,7 @@
    "largo": {
     "ok": 0.8065,
     "mal": 0.6935,
-    "usos": 6,
+    "usos": 7,
     "sembrado": true
    },
    "extendido": {
@@ -7834,7 +8222,7 @@
    "13:00": {
     "ok": 0.5843,
     "mal": 0.8157000000000001,
-    "usos": 8
+    "usos": 9
    },
    "08:30": {
     "ok": 0.0,
@@ -7851,7 +8239,7 @@
    "gemini:Fenrir": {
     "ok": 0.6092,
     "mal": 0.5908,
-    "usos": 16
+    "usos": 17
    },
    "gemini:Puck": {
     "ok": 2.4494000000000002,
@@ -7972,7 +8360,7 @@
    "pausa_rebate": {
     "ok": 0.0,
     "mal": 1.0,
-    "usos": 3
+    "usos": 4
    },
    "refuerzo": {
     "ok": 0.1,
@@ -8034,7 +8422,7 @@
    "v2": {
     "ok": 0.20140000000000002,
     "mal": 1.6986,
-    "usos": 13
+    "usos": 14
    }
   },
   "estructura": {
@@ -8259,6 +8647,78 @@
     "mal": 0.0,
     "usos": 0,
     "sembrado": true
+   },
+   "revelacion-curro-in-situ": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "domada-split-screen": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "dato-shock-grafico": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "anecdota-gestion-ceo": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "pregunta-tabu-cifra": {
+    "ok": 3.86,
+    "mal": 0.0,
+    "usos": 1,
+    "sembrado": true
+   },
+   "voxpop-domada-callejera": {
+    "ok": 2.566666666666667,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "operativo-orden-reaccion": {
+    "ok": 3.733333333333333,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "ridiculizacion-papelon-opositor": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "archivo-incoherencia-historica": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "falsa-alarma-remate-festivo": {
+    "ok": 3.94,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "alerta-geopolitica-derrumbe-socialista": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
+   },
+   "justicia-mano-propia-hartazgo": {
+    "ok": 4.0,
+    "mal": 0.0,
+    "usos": 0,
+    "sembrado": true
    }
   },
   "pos_clip": {
@@ -8270,7 +8730,7 @@
    "medio": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    },
    "cierre": {
     "ok": 0.0,
@@ -8282,7 +8742,7 @@
    "figura": {
     "ok": 0.0,
     "mal": 0.0,
-    "usos": 1
+    "usos": 2
    }
   }
  },
@@ -8364,7 +8824,8 @@
   "fx-en-radio-10-aseguran-que-el-gobierno-se-",
   "1402e405e8",
   "d30793c1d7",
-  "fx-una-denuncia-destapo-una-banda-que-hacke"
+  "fx-una-denuncia-destapo-una-banda-que-hacke",
+  "fx-la-oposicion-defiende-aranceles-altos-en"
  ],
  "fotos_demanda": {
   "Javier Milei": {
@@ -9928,10 +10389,11 @@
  ],
  "respuestas_dia": {
   "fecha": "2026-12-12",
-  "n": 46,
+  "n": 50,
   "red": {
-   "fb": 15,
-   "yt": 1
+   "fb": 17,
+   "yt": 1,
+   "ig": 2
   }
  },
  "comentarios_vistos": [
@@ -10083,7 +10545,11 @@
   "fb:122135226404847642_1527187112605183",
   "fb:122135226404847642_1203052908878349",
   "fb:122135226404847642_30046976261566304",
-  "yt:UgziTXUvF-8yiIo49VV4AaABAg"
+  "yt:UgziTXUvF-8yiIo49VV4AaABAg",
+  "ig:18661613950004904",
+  "ig:18100098053688228",
+  "fb:122135226404847642_1602252731937983",
+  "fb:122135226404847642_1690562759266188"
  ],
  "placas": {
   "placa-20261206-193920-la-cgt-defendio-el-paro-": {
@@ -12790,13 +13256,33 @@
    "reel": "20261212-070855-una-denuncia-destapo-una-banda",
    "ultima": "Tal cual, hay cosas de las que cuesta ver cobertura. ¿Habías escuchado algo de esto en otros programas?",
    "t": "2026-12-12T10:56:52-03:00"
+  },
+  "ig:18661613950004904": {
+   "n": 1,
+   "reel": "20261212-070855-una-denuncia-destapo-una-banda",
+   "ultima": "Tal cual, les encanta la caja pública. ¿Pensás que van a rendir cuentas algún día?",
+   "t": "2026-12-12T11:10:28-03:00"
+  },
+  "ig:18100098053688228": {
+   "n": 1,
+   "reel": "20261212-070855-una-denuncia-destapo-una-banda",
+   "ultima": "Entiendo tu punto, aunque acá la denuncia fue concreta sobre las recetas. ¿Vos decís que hay más casos sin auditar?",
+   "t": "2026-12-12T11:10:43-03:00"
+  },
+  "fb:122135226404847642_1602252731937983": {
+   "n": 1,
+   "reel": "20261212-070855-una-denuncia-destapo-una-banda",
+   "ultima": "Es un tema delicado lo que mencionás. ¿Te parece bien que la justicia investigue todas las denuncias a fondo?",
+   "t": "2026-12-12T11:10:56-03:00"
+  },
+  "fb:122135226404847642_1690562759266188": {
+   "n": 1,
+   "reel": "20261212-070855-una-denuncia-destapo-una-banda",
+   "ultima": "Qué bajón que la paguen los afiliados de verdad como vos. ¿A vos te complicaron el trámite de los remedios por todo esto?",
+   "t": "2026-12-12T11:11:19-03:00"
   }
  },
  "ultimas_respuestas": [
-  "Se siente el enojo de la gente con la política. ¿Vos creés que zafa en la ONU?",
-  "Tal cual, acá la justicia ya dio su veredicto. ¿Pensás que les funcionará la jugada afuera?",
-  "Muchos ven complicado que pueda volver a ser candidata. ¿Te parece que la justicia tiene que resolver ya?",
-  "El tema electoral para 2027 viene dando que hablar. ¿Vos creés que llega a estar en la boleta?",
   "Tranqui che, la calentura con este tema es tremenda. ¿Creés que le van a dar pelota afuera?",
   "Según el Gobierno, publicar los datos busca transparentar la educación, mientras los gremios afirman que estigmatiza. ¿Cómo ves las escuelas de tu zona?",
   "Entiendo que no te guste, pero dar la cara con los números es necesario. ¿A vos te parece que ocultar cómo le va a los pibes es cuidar la educación?",
@@ -12852,7 +13338,11 @@
   "¡Qué buena ironía! Seguro se traspapelaron 13 millones por casualidad. ¿Creés que van a devolver la plata?",
   "La bronca se entiende si nunca se ven condenas firmes. ¿Vos sentís que la justicia va a avanzar esta vez?",
   "Tranqui, entiendo el enojo con las cosas que se dijeron. ¿Te parece bien que la justicia audite las recetas?",
-  "Tal cual, hay cosas de las que cuesta ver cobertura. ¿Habías escuchado algo de esto en otros programas?"
+  "Tal cual, hay cosas de las que cuesta ver cobertura. ¿Habías escuchado algo de esto en otros programas?",
+  "Tal cual, les encanta la caja pública. ¿Pensás que van a rendir cuentas algún día?",
+  "Entiendo tu punto, aunque acá la denuncia fue concreta sobre las recetas. ¿Vos decís que hay más casos sin auditar?",
+  "Es un tema delicado lo que mencionás. ¿Te parece bien que la justicia investigue todas las denuncias a fondo?",
+  "Qué bajón que la paguen los afiliados de verdad como vos. ¿A vos te complicaron el trámite de los remedios por todo esto?"
  ],
  "comentarios_reintentos": {
   "fb:122134981952847642_2417797002320856": 1,
@@ -12861,30 +13351,29 @@
   "fb:122135021750847642_4349761265160630": 1,
   "fb:122135021750847642_1675305737465785": 1,
   "fb:122135021750847642_1918930672619222": 1,
-  "ig:18661613950004904": 1,
-  "fb:122135226404847642_1602252731937983": 1,
-  "fb:122135226404847642_1690562759266188": 1
+  "fb:122135226404847642_1716363743165636": 1
  },
  "vistos_v2": true,
  "respuestas_largos": {},
  "vistos_v3": true,
  "comentarios_ultimo": {
-  "publicaciones": 6,
-  "nuevos": 313,
-  "respondidos": 0,
-  "errores_lectura": 3,
-  "sin_cupo": 310,
-  "t": "2026-12-12T11:06:53-03:00"
+  "publicaciones": 1,
+  "nuevos": 5,
+  "respondidos": 4,
+  "errores_lectura": 0,
+  "sin_cupo": 0,
+  "t": "2026-12-12T11:11:36-03:00"
  },
  "comentarios_motivos": {
   "fecha": "2026-12-12",
   "verificador: repetida": 4,
   "verificador: se parece a una respuesta anterior": 2,
-  "verificador: largo": 6
+  "verificador: largo": 6,
+  "verificador: número que no está en la noticia": 1
  },
  "vistos_v4": true,
  "vistos_v5": true,
- "seguir_cuenta": 3,
+ "seguir_cuenta": 4,
  "invitaciones_seguir": [
   "¡Seguinos para no perderte nada!",
   "¡Sumate para ver las próximas publicaciones!",
