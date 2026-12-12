@@ -448,16 +448,20 @@ def _jefe(c, p, ideas, mem):
         pr = ("You are the head of content of a channel with millions of views. Be cold and demanding. Score each idea 1-10 on: "
               "stop_scroll (would the first frame stop a thumb?), clarity_3s (understood in 3 s without context), novelty (vs WHAT WE "
               "ALREADY SAID), rival_comments (will the other side feel compelled to reply?), shares (will our side send it?), "
-              "backed (100%% supported by the listed facts). Total = stop_scroll*3 + clarity_3s*2 + novelty*2 + rival_comments*2 + shares + backed*2. "
-              "An idea with backed < 7 is discarded. Then pick the best and improve its hook (sharper, shorter, more specific): it opens with WHO did WHAT (the accused, never a friendly host 'showing' it) and why it matters to the viewer, with no filler like 'here are the real numbers'.\n\n%s\n\nIDEAS:\n%s\n\n"
+              "edge (does it take a side, land a jab and leave the rival exposed with a fact? 1 = wire-service tone, 10 = the other side "
+              "is fuming and can't refute it), backed (100%% supported by the listed facts). Total = stop_scroll*3 + edge*3 + clarity_3s*2 + novelty*2 + rival_comments*2 + shares + backed*2. "
+              "An idea with backed < 7 is discarded, and so is one with edge < 6. Then pick the best and improve its hook (sharper, shorter, more specific): it opens with WHO did WHAT (the accused, never a friendly host 'showing' it) and why it matters to the viewer, with no filler like 'here are the real numbers'.\n\n%s\n\nIDEAS:\n%s\n\n"
               'Return ONLY JSON: {"puntajes": [{"i": 0, "total": 0, "motivo": "..."}], "elegida": <index>, '
               '"gancho_voz_mejorado": "...", "gancho_pantalla_mejorado": "...", "notas_para_el_guionista": "..."}') % (mem or "", lista)
     else:
         pr = ("Sos el jefe de contenido de un canal con millones de vistas. Sé frío y exigente. Puntuá cada idea del 1 al 10 en: "
               "frena_el_dedo (¿el primer cuadro frena el pulgar?), claridad_3s (se entiende en 3 s sin contexto), novedad (contra LO QUE "
               "YA DIJIMOS), comentarios_rival (¿el que piensa distinto va a sentir que tiene que contestar?), compartidos (¿los nuestros "
-              "lo van a mandar?), respaldo (100%% apoyado en los datos listados). Total = frena_el_dedo*3 + claridad_3s*2 + novedad*2 + "
-              "comentarios_rival*2 + compartidos + respaldo*2. Una idea con respaldo menor a 7 se descarta. Elegí la mejor y mejorale el "
+              "lo van a mandar?), filo (¿toma partido, tiene chicana y deja mal parado al rival con un dato? 1 = tono de agencia, 10 = al "
+              "opositor le hierve la sangre y no lo puede refutar), respaldo (100%% apoyado en los datos listados). "
+              "Total = frena_el_dedo*3 + filo*3 + claridad_3s*2 + novedad*2 + "
+              "comentarios_rival*2 + compartidos + respaldo*2. Una idea con respaldo menor a 7 se descarta; una con filo menor a 6 también "
+              "(somos un canal partidario, no informativo). Elegí la mejor y mejorale el "
               "gancho (más filoso, más corto, más concreto): que arranque con QUIÉN hizo QUÉ (el denunciado, nunca un periodista afín 'que te muestra') y por qué le importa al que mira, sin muletillas como 'te dejo los números reales'.\n\n%s\n\nIDEAS:\n%s\n\n"
               'Devolvé SOLO JSON: {"puntajes": [{"i": 0, "total": 0, "motivo": "..."}], "elegida": <índice>, '
               '"gancho_voz_mejorado": "...", "gancho_pantalla_mejorado": "...", "notas_para_el_guionista": "..."}') % (mem or "", lista)
