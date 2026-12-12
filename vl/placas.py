@@ -18,7 +18,7 @@ Pasa por el mismo verificador (números y citas solo de la noticia, sin insultos
 Uso:  python -m vl.placas producir   ·   python -m vl.placas publicar   ·   python -m vl.placas prueba
 """
 import os, sys, json, random, re, datetime
-from .comun import MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, ahora, iso, desde_iso, slug, log
+from .comun import MOTOR, SALIDA, NOTICIAS, cfg, leer_estado, guardar_estado, leer_json, guardar_json, ahora, iso, desde_iso, slug, log
 from . import guion, noticias, aprender, github, meta
 
 TIPOS = ["versus", "dato", "comparacion", "titular", "frase"]
@@ -59,6 +59,8 @@ FORMATO_P = """Devolvé SOLO un JSON:
  "pregunta": "<4 a 12 palabras, la pregunta que divide>",
  "dijo": "<APELLIDO de la persona que DIJO o HIZO lo que cuenta la placa (ej. 'Milei' en 'Milei apuntó contra Kicillof'), o '' si la noticia no es de alguien hablando de otro>",
  "contra": "<APELLIDO de a quién apunta esa persona (ej. 'Kicillof'), o ''>",
+ "choque": "<'critica' si UNO habla de OTRO (Milei apuntó contra Kicillof) · 'enfrentamiento' si los DOS chocan de igual a igual (una votación dividida, un cruce de ida y vuelta, un debate, un bando contra otro) · '' si no hay rival>",
+ "lugar": "<2 a 5 palabras del LUGAR o la ESCENA donde pasa la noticia, para el fondo de la imagen (ej. 'Congreso', 'supermercado', 'tribunales', 'Mar del Plata', 'Casa Rosada'); nunca una persona>",
  "disparador": "<qué indignación del MAPA usaste y de dónde salió (ej. 'comentarios: que la provincia gaste en pauta y no en seguridad'), 1 línea>",
  "buscar_imagen": "<2 a 6 palabras para buscar una foto libre de fondo que muestre el tema (persona, lugar o escena), ej. 'Lula da Silva', 'Congreso de la Nación Argentina'>",
  "caption": "<2 a 3 líneas con emojis; termina repitiendo la pregunta. Sin hashtags>"
@@ -360,6 +362,193 @@ def elegir_duelo(n, p):
     return {"a": lados[0], "b": lados[1], "etiqueta": "LO DIJO " + apellido.upper(), "credito": " · ".join(creditos)}
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# COMPOSICIONES (11/12, idea del dueño): la imagen cuenta el chiste.
+#   protagonista → la persona recortada adelante (sin el fondo de su foto) sobre el LUGAR de la noticia.
+#   escena       → "Milei critica a Kicillof": Milei adelante con gesto de ataque y Kicillof atrás, más chico y apagado,
+#                  con cara de distraído / descolocado. El que habla manda; el otro "aparece".
+#   grieta       → cuando los dos chocan de igual a igual: placa partida en dos por una grieta (ver duelo en placa.html).
+# NORMAS: solo fotos libres o propias (las de siempre); nunca a nadie en una situación que no pasó (esposas, rejas,
+# uniforme, armas, gestos obscenos), nunca deformado ni ridiculizado en el cuerpo: el chiste lo hacen el gesto y la
+# composición. El fondo siempre se ve como DISEÑO (oscuro, desenfocado y con el color de la marca), nunca como una foto
+# real del lugar con la persona puesta adentro. Ninguna cara bajo el texto ni bajo los créditos (los créditos, abajo).
+DISTRAIDO = (r"pensativ|distra|mirando|costado|duda|preocup|aburr|serio|seria|decepcion", r"sorprend|asombr|boca")
+
+
+def _recorte_listo(k, cat, destino, alto_min=380):
+    """Prepara un recorte para la placa: limpia los restos semitransparentes del fondo, se queda con cabeza y torso y
+    funde la parte de abajo (así no se ven atriles ni cortes). None si el recorte no tiene calidad (fantasmas, chico)."""
+    from PIL import Image
+    import numpy as np
+    ruta = os.path.join(os.path.dirname(MOTOR), cat[k].get("archivo", "-"))
+    if not os.path.exists(ruta):
+        return None
+    im = Image.open(ruta).convert("RGBA")
+    a = np.array(im.getchannel("A")).astype(np.float32)
+    opaco = (a > 230).sum()
+    medio = ((a > 25) & (a <= 230)).sum()
+    if opaco < 20000 or medio > 0.35 * opaco:          # recorte con "fantasmas" del fondo: se nota el montaje
+        return None
+    a[a < 40] = 0                                       # restos casi invisibles del fondo viejo
+    ys, xs = np.nonzero(a > 40)
+    y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+    alto, ancho = y1 - y0, x1 - x0
+    if alto < alto_min * 0.8 or ancho > 1.25 * alto:   # chico, o una escena ancha (no una persona sola)
+        return None
+    if (a[y0:y1, x0:x1] > 230).mean() > 0.82:           # casi sin transparencia: el fondo quedó pegado
+        return None
+    try:   # UNA sola cara: un recorte con dos o tres personas no sirve (11/12: salían grupos y escenas)
+        import cv2
+        bgr = cv2.cvtColor(np.array(im.convert("RGB")), cv2.COLOR_RGB2BGR)
+        g = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
+        mn = max(24, int(0.07 * min(g.shape)))
+        det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+        caras = [f for f in det.detectMultiScale(g, 1.1, 5, minSize=(mn, mn))]
+        grandes = [f for f in caras if f[2] >= 0.45 * max(x[2] for x in caras)] if caras else []
+        if len(grandes) != 1:
+            return None
+    except ImportError:
+        pass
+    y1 = y0 + int(alto * (0.82 if alto > 1.1 * (x1 - x0) else 0.95))   # cabeza y torso (lo de abajo suele ser atril o mesa)
+    rgba = np.array(im)[y0:y1, x0:x1 + 1].copy()
+    al = a[y0:y1, x0:x1 + 1]
+    h = al.shape[0]
+    fade = int(h * 0.22)
+    if fade > 0:
+        al[h - fade:] *= np.linspace(1, 0, fade)[:, None] ** 1.4
+    W0 = a.shape[1]
+    lado = max(8, int(al.shape[1] * 0.07))
+    if x0 <= 2:                                         # tocaba el borde izquierdo de la foto: corte recto → fundido
+        al[:, :lado] *= np.linspace(0, 1, lado)[None, :]
+    if x1 >= W0 - 3:
+        al[:, -lado:] *= np.linspace(1, 0, lado)[None, :]
+    rgba[..., 3] = al.clip(0, 255).astype(np.uint8)
+    Image.fromarray(rgba).save(destino)
+    return destino
+
+
+def _recorte_de(clave, cat, patrones, texto, destino, evitar=()):
+    from . import imagenes
+    ops = [k for k in imagenes._fotos_de(clave, cat) if cat[k].get("tipo") == "recorte" and k not in evitar]
+    orden = []
+    for grupo in [[k for k in ops if re.search(pt, k)] for pt in patrones] + [ops]:
+        resto = [k for k in grupo if k not in orden]
+        while resto:
+            k = imagenes.menos_usada(resto)
+            orden.append(k); resto.remove(k)
+    for k in orden[:8]:
+        if not (os.environ.get("VL_PRUEBA") or imagenes.verificada(k, cat, clave, texto[:300])):
+            continue
+        if _recorte_listo(k, cat, destino) and (os.environ.get("VL_PRUEBA") or _solo_y_limpio(k, destino)):
+            return k
+    return None
+
+
+_LIMPIOS = os.path.join(os.path.dirname(MOTOR), "datos", "recortes_placa.json")
+
+
+def _solo_y_limpio(k, ruta):
+    """La IA mira el recorte ya preparado: UNA sola persona reconocible, sin logos, carteles de partidos o eventos ni
+    textos grandes (11/12: se colaban atriles con logos y caras de otros). Se recuerda por recorte. Sin IA → no se usa."""
+    from .portadas import _gemini_vision
+    from .imagenes import _b64
+    memo = leer_json(_LIMPIOS, {})
+    if k in memo:
+        return memo[k]
+    pedido = ("Esta figura recortada va adelante en una placa de redes sociales. Respondé SOLO un JSON "
+              "{\"una_persona\": true|false, \"logos_o_texto\": true|false, \"bien_recortada\": true|false}: "
+              "una_persona = se ve UNA sola persona reconocible (otra de espaldas, borrosa o cortada en el borde cuenta como otra); "
+              "logos_o_texto = hay un logo, un cartel, una bandera de partido, el nombre de un evento o letras grandes; "
+              "bien_recortada = la silueta es limpia (sin pedazos del fondo viejo pegados, sin cortes raros en la cabeza o el pelo).")
+    try:
+        r = _gemini_vision([{"inlineData": {"mimeType": "image/jpeg", "data": _b64(ruta)}},
+                            {"text": pedido}], cfg())
+        j = json.loads(re.search(r"\{.*\}", r, re.S).group(0))
+        ok = bool(j.get("una_persona")) and not j.get("logos_o_texto") and bool(j.get("bien_recortada"))
+    except Exception as e:
+        log("No pude revisar el recorte %s: %s" % (k, str(e)[:100]))
+        return False
+    memo[k] = ok
+    guardar_json(_LIMPIOS, memo)
+    if not ok:
+        log("Recorte descartado (%s): %s" % (k, json.dumps(j, ensure_ascii=False)))
+    return ok
+
+
+def _fondo_lugar(p, n, cat):
+    """Foto del LUGAR de la noticia para el fondo (escenas aprobadas → fondo de cine con IA → banco libre). (ruta, crédito) o (None, '')."""
+    lugar = str(p.get("lugar") or "").strip()
+    try:
+        from fx import escenas
+        el = escenas.elegir(" ".join([lugar, n.get("titulo", ""), str(p.get("buscar_imagen") or "")]))
+        if el:
+            return el[0]["src"], el[0].get("credito", "")
+    except Exception as e:
+        log("Escenas no disponibles:", str(e)[:120])
+    if lugar and not re.search(r"\b(milei|kicillof|cristina|massa|macri|caputo|bullrich|karina)\b", lugar, re.I):
+        # 11/12 (dueño): si no hay escena aprobada del lugar, Cloudflare arma un fondo cinematográfico (gratis, cupo diario).
+        # Se reutiliza el del mismo lugar si ya existe. Sin personas ni letras; el crédito dice "Imagen generada con IA".
+        try:
+            from . import dibujos, bancos
+            clave_l = slug(lugar, 30)
+            previo = next((k for k, v in bancos.catalogo().items() if v.get("dibujo") and v.get("lugar_placa") == clave_l), None)
+            if not previo and dibujos.activo():
+                desc = dibujos.escena_en_ingles("Lugar: %s (Argentina). Noticia: %s" % (lugar, n.get("titulo", "")))
+                if desc:
+                    previo = dibujos.dibujar(desc + ", wide establishing shot, empty center for a portrait in the foreground")
+                    if previo:
+                        ind = bancos.catalogo(); ind[previo]["lugar_placa"] = clave_l; bancos._guardar(ind)
+            if previo:
+                v = bancos.catalogo().get(previo) or {}
+                ruta = os.path.join(os.path.dirname(MOTOR), v.get("archivo", "-"))
+                if os.path.exists(ruta):
+                    return ruta, v.get("credito", "")
+        except Exception as e:
+            log("Fondo con IA no disponible:", str(e)[:120])
+        try:
+            from . import bancos
+            k = bancos.buscar(lugar + " Argentina")
+            if k:
+                v = bancos.catalogo().get(k) or {}
+                ruta = os.path.join(os.path.dirname(MOTOR), v.get("archivo", "-"))
+                if os.path.exists(ruta):
+                    return ruta, v.get("credito", "")
+        except Exception as e:
+            log("Banco de imágenes no disponible:", str(e)[:120])
+    return None, ""
+
+
+def elegir_escena(n, p):
+    """Protagonista recortado (y, si critica a alguien, el criticado atrás con cara de distraído) sobre el lugar."""
+    from . import imagenes
+    from .imagenes import OFICIALISMO, GESTO_GANA, GESTO_PIERDE
+    textos = " ".join([n.get("titulo", "")] + [str(p.get(k, "")) for k in ("titulo", "titular", "frase", "contexto")])
+    a = (imagenes.personas_en(p.get("dijo") or "") or imagenes.personas_en(textos) or [None])[0]
+    if not a:
+        return None
+    b = (imagenes.personas_en(p.get("contra") or "") or [None])[0]
+    if b == a:
+        b = None
+    cat = imagenes.catalogo()
+    os.makedirs(os.path.join(MOTOR, "spec"), exist_ok=True)
+    pat_a = ATAQUE + (GESTO_GANA,) if (b and a in OFICIALISMO) else ((GESTO_GANA,) if a in OFICIALISMO else (GESTO_PIERDE,))
+    ka = _recorte_de(a, cat, pat_a, textos, os.path.join(MOTOR, "spec", "esc-a.png"))
+    if not ka:
+        log("Escena: no hay un recorte de calidad de %s" % a); return None
+    kb = _recorte_de(b, cat, DISTRAIDO, textos, os.path.join(MOTOR, "spec", "esc-b.png")) if b else None
+    fondo, cred_f = _fondo_lugar(p, n, cat)
+    if fondo:
+        import shutil
+        dest = os.path.join(MOTOR, "spec", "esc-fondo" + os.path.splitext(fondo)[1].lower())
+        shutil.copy(fondo, dest); fondo = "spec/" + os.path.basename(dest)
+    creditos = [cat[k].get("credito") for k in (ka, kb) if k] + [cred_f]
+    if not os.environ.get("VL_PRUEBA"):
+        imagenes.marcar_usadas({"beats": [{"imagen": k} for k in (ka, kb) if k]})
+    log("Placa en escena: %s (%s)%s · fondo: %s" % (a, ka, (" con %s atrás (%s)" % (b, kb)) if kb else "", fondo or "color de marca"))
+    return {"a": "spec/esc-a.png", "b": "spec/esc-b.png" if kb else None, "fondo": fondo,
+            "credito": " · ".join(dict.fromkeys(x for x in creditos if x))}
+
+
 def render(pid, spec, destino):
     from playwright.sync_api import sync_playwright
     import pathlib
@@ -441,24 +630,34 @@ def producir(prueba=False, muestra=False):
         p, motor = json.load(open(os.environ["VL_PLACA_JSON"], encoding="utf-8")), "ejemplo"
         log("Verificador:", verificar(p, n, c) or "OK")
     tema = os.environ.get("VL_TEMA") or aprender.elegir(est, "tema_visual", c["video"]["temas_visuales"])
-    duelo = None
+    duelo = escena = None
     if not tl and p.get("tipo") in ("frase", "titular", "dato"):
-        try:
-            duelo = elegir_duelo(n, p)
-        except Exception as e:
-            log("Duelo no disponible:", str(e)[:200])
-    foto, credito = (None, "") if (tl or duelo) else elegir_foto(est, n, p)
+        # 11/12 (dueño): la grieta solo cuando los dos chocan de igual a igual; si uno critica al otro, va en escena
+        if str(p.get("choque") or "").lower().startswith("enfrent"):
+            try:
+                duelo = elegir_duelo(n, p)
+            except Exception as e:
+                log("Duelo no disponible:", str(e)[:200])
+        if not duelo and (c.get("placas") or {}).get("escenas", True):
+            try:
+                escena = elegir_escena(n, p)
+            except Exception as e:
+                log("Escena no disponible:", str(e)[:200])
+    foto, credito = (None, "") if (tl or duelo or escena) else elegir_foto(est, n, p)
     fondo = "diseno"
     if foto:
         fondo = "foto"
     if duelo:
         fondo, credito = "duelo", duelo["credito"]
+    if escena:
+        fondo, credito = ("escena" if escena.get("b") else "protagonista"), escena["credito"]
     otros = len(n.get("fuentes", [])) - 1
-    spec = dict(p, tema=tema, foto=foto, duelo=duelo, credito=credito, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
+    spec = dict(p, tema=tema, foto=foto, duelo=duelo, escena=escena, credito=credito, marca=c["marca"], usuario=c.get("usuario_instagram", ""), tag=random.choice(TAGS), medio=n["fuente"],
                 fuente=n["fuente"] + (" y %d más" % otros if otros > 0 else ""))
     if tl:
         spec["fuente"] = n["fuente"]
     pid = "placa-" + ahora().strftime("%Y%m%d-%H%M%S") + "-" + slug(n["titulo"], 24)
+    spec.setdefault("id", pid)          # la grieta se dibuja distinta en cada placa (semilla = id)
     os.makedirs(SALIDA, exist_ok=True)
     img = os.path.join(SALIDA, pid + ".png")
     render(pid, spec, img)
