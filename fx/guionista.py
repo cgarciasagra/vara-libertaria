@@ -66,7 +66,11 @@ def material(c, est):
     p = canal.persona(c)
     mats = {"momentos": [], "argumentos": [], "noticias": [], "datos": [], "hechos": []}
     vistos = set()
-    disp = clips.disponibles(horas=float((c.get("fx") or {}).get("vigencia_clips_horas", 36)), tope=14)
+    try:   # 12/12 (dueño): los fragmentos viejos reciben su nota de "línea del canal" antes de competir
+        clips.evaluar_linea(c)
+    except Exception as e:
+        log("Línea de los fragmentos no evaluada:", str(e)[:120])
+    disp = clips.disponibles(tope=14)      # vigencia única: vl/criterio.py → config.json clips.vigencia_horas (36 h)
     usados = memoria.clips_usados(8)
     try:   # también los de los reels ya guardados (los de antes de este cambio no estaban en la memoria)
         for r in sorted((est.get("reels") or {}).values(), key=lambda r: r.get("creado", ""))[-8:]:

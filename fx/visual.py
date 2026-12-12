@@ -653,17 +653,13 @@ def _nombrada(persona, b):
 
 
 def _clip_quien(cl):
-    """Nombre y apellido de quien habla, o "". Si el catálogo dice "el conductor" y el programa lleva el nombre de su
-    conductor entre paréntesis ("Pan y circo (Jonatan Viale)"), es él (muestra #345: se vio un micrófono 7 s en vez de
-    la cara de Viale). Un columnista, oyente o invitado sin nombre sigue sin cara: nunca la de otro."""
-    q = (cl.get("quien") or "").strip()
-    if q and re.search(r"\b(conductor|conductora|host)\b", norm(q)):
-        m = re.search(r"\(([^()]+)\)", (cl.get("canal") or "").split(",")[0])
-        n = (m.group(1).strip() if m else "")
-        return n if len(n.split()) >= 2 and not re.search(r"\d|#", n) else ""
-    if not q or re.search(r"\b(columnista|oyente|guest|caller|panelist|un |una |the |a )\b", norm(q)):
-        return ""
-    return q
+    """Nombre y apellido de quien habla, o "". Sale de vl/criterio.py (lo mismo que usa el puntaje, así la imagen y el
+    ranking nunca se contradicen): "el conductor" de "Pan y circo (Jonatan Viale)" es Viale (muestra #345: se vio un
+    micrófono 7 s en vez de su cara); "el presidente Javier Milei" es Javier Milei. Un columnista, oyente o invitado
+    sin nombre sigue sin cara: nunca la de otro."""
+    from vl import criterio
+    tipo, nombre = criterio.quien_es(cl)
+    return nombre if tipo in ("figura", "nombre") else ""
 
 
 def _caras_de(el, quien, cat, c, n=4):
