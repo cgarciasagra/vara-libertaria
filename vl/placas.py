@@ -271,10 +271,11 @@ def elegir_foto(est, n, p=None):
     except Exception as e:
         log("Comparación de fotos no disponible:", e)
     elegida = g["beats"][0].get("imagen")
-    if not elegida and p.get("buscar_imagen"):
+    if not elegida and p.get("buscar_imagen") and imagenes.personas_en(p["buscar_imagen"]):
+        # 11/12 (dueño): de la web solo PERSONAS reales (Wikipedia/Commons, verificadas); cosas y lugares, no
         try:
             from . import bancos
-            elegida = bancos.buscar(p["buscar_imagen"])
+            elegida = bancos.foto_persona(p["buscar_imagen"])
         except Exception as e:
             log("Bancos de imágenes no disponibles:", e)
         if elegida:
@@ -483,7 +484,7 @@ def _solo_y_limpio(k, ruta):
 
 
 def _fondo_lugar(p, n, cat):
-    """Foto del LUGAR de la noticia para el fondo (escenas aprobadas → fondo de cine con IA → banco libre). (ruta, crédito) o (None, '')."""
+    """Foto del LUGAR de la noticia para el fondo (escenas aprobadas → fondo de cine con IA → color de la marca). (ruta, crédito) o (None, '')."""
     lugar = str(p.get("lugar") or "").strip()
     try:
         from fx import escenas
@@ -525,16 +526,7 @@ def _fondo_lugar(p, n, cat):
                     return ruta, v.get("credito", "")
         except Exception as e:
             log("Fondo con IA no disponible:", str(e)[:120])
-        try:
-            from . import bancos
-            k = bancos.buscar(lugar + " Argentina")
-            if k:
-                v = bancos.catalogo().get(k) or {}
-                ruta = os.path.join(os.path.dirname(MOTOR), v.get("archivo", "-"))
-                if os.path.exists(ruta):
-                    return ruta, v.get("credito", "")
-        except Exception as e:
-            log("Banco de imágenes no disponible:", str(e)[:120])
+        # 11/12 (dueño): sin foto al azar de la web; si no hay escena aprobada ni fondo de IA, va el color de la marca
     return None, ""
 
 
