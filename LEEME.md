@@ -1,5 +1,21 @@
 # Vara Libertaria · fábrica de reels autónoma
 
+## 🎯 Objetivo del canal (leer antes de tocar cualquier cosa)
+
+> Fijado por el dueño el 12/12/2026. Todo cambio al sistema se evalúa contra esto.
+
+**Máximas visualizaciones para la mejor monetización.**
+
+1. **Partidario, no informativo.** Cada reel toma partido, tiene chicana y un remate. Nada de tono de agencia.
+2. **Que el rival salte.** Tocar la fibra sensible del opositor (lo que lo indigna en los comentarios de sus canales) para que tenga que contestar, y darle a los nuestros algo para compartir. La reacción la provoca el contenido; nunca se pide "comentá/compartí".
+3. **Actualidad.** Los temas salen de lo que se dice hoy en radio, TV y YouTube (`fx/escucha.py`, `vl/termometro.py`).
+4. **A la chicana del rival se le contesta con datos verificados**: en qué quedó la causa, qué dice el INDEC (`fx/rebatir.py`).
+5. **Aprender de los referentes**: estructuras comprobadas, chicanas de nuestro lado como modelo de tono y lo que hace comentar (`fx/biblioteca.py`, `vl/estudio.py`, `vl/pulso.py`).
+6. **Las correcciones del dueño son reglas para siempre** (`aprender:` y los motivos de `descartar:` → `datos/lecciones.json`).
+7. **Límites que cuidan el alcance**: datos verdaderos, sin insultos, sin pedir interacción. Romperlos baja el alcance, corta la monetización y expone a denuncias.
+
+El texto que recibe la IA está en `fx/guionista.py` → `OBJETIVO_ES`.
+
 Cada día recorre los diarios, elige la noticia más caliente, escribe un guion irónico **con datos verificados**, le pone voz, lo anima,
 lo publica en Instagram, Facebook (y YouTube Shorts si lo activás), mide cómo le fue y **aprende**. Corre gratis en GitHub Actions,
 con la misma base que el sistema de NexSal (que ya sabés que funciona).
