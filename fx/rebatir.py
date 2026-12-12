@@ -87,7 +87,7 @@ def _buscar(c, x):
     prompt = PROMPT % {"hoy": ahora().strftime("%d/%m/%Y"), "texto": (x.get("texto") or "")[:500],
                        "autor": x.get("autor") or "no identificado", "fuente": x.get("fuente") or "-",
                        "fecha": x.get("fecha") or "-", "contexto": (x.get("contexto") or x.get("tema") or x.get("dato") or "-")[:200]}
-    ks = ia.claves_estudio() or ia.claves()
+    ks = list(dict.fromkeys(ia.claves_estudio() + ia.claves()))     # la del estudio suele estar gastada: se prueban todas
     if not ks:
         raise RuntimeError("falta GEMINI_API_KEY")
     errores = []
@@ -117,7 +117,7 @@ def _buscar(c, x):
                 if w.get("uri") and w.get("title") not in [f["titulo"] for f in fuentes]:
                     fuentes.append({"titulo": w.get("title", ""), "url": w["uri"]})
             return j, fuentes, m
-    raise RuntimeError(" | ".join(errores[-4:]) or "Gemini no respondió")
+    raise RuntimeError(" | ".join(e[:90] for e in errores[-10:]) or "Gemini no respondió")
 
 
 def buscar_tanda(c=None, n=None):
@@ -128,7 +128,7 @@ def buscar_tanda(c=None, n=None):
         try:
             j, fuentes, modelo = _buscar(c, x)
         except RuntimeError as e:
-            log("Rebatir: sin respuesta de la IA (%s)" % str(e)[:150]); break
+            log("Rebatir: sin respuesta de la IA (%s)" % str(e)[:900]); break
         hechos = [h for h in (j.get("hechos") or []) if isinstance(h, dict) and len(str(h.get("hecho", ""))) > 15]
         ver = str(j.get("veredicto") or "sin_datos").lower()
         if len(fuentes) < 2 or not hechos:
