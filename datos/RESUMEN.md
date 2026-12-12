@@ -1,8 +1,8 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 12/12/2026 11:07_
+_Actualizado: 12/12/2026 13:30_
 
-**Reels publicados:** 10 · **Reels por día ahora:** 3
+**Reels publicados:** 11 · **Reels por día ahora:** 3
 
 ## Temas de noticia
 
@@ -46,7 +46,7 @@ _Actualizado: 12/12/2026 11:07_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| largo | 6 | 52% |
+| largo | 7 | 52% |
 | extendido | 12 | 39% |
 | corto | 9 | 39% |
 | medio | 8 | 34% |
@@ -58,7 +58,7 @@ _Actualizado: 12/12/2026 11:07_
 | 18:30 | 4 | 59% |
 | 08:30 | 3 | 50% |
 | 16:00 | 6 | 50% |
-| 13:00 | 8 | 47% |
+| 13:00 | 9 | 47% |
 | 21:30 | 14 | 45% |
 
 ## Voz
@@ -66,7 +66,7 @@ _Actualizado: 12/12/2026 11:07_
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | gemini:Laomedeia | 4 | 51% |
-| gemini:Fenrir | 16 | 50% |
+| gemini:Fenrir | 17 | 50% |
 | es-AR-ElenaNeural | 1 | 50% |
 | gemini:Charon | 6 | 50% |
 | gemini:Orus | 0 | 50% |
@@ -88,14 +88,14 @@ _Actualizado: 12/12/2026 11:07_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| figura | 1 | 50% |
+| figura | 2 | 50% |
 
 ## Dónde va el fragmento en el reel
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
 | arranque | 0 | 50% |
-| medio | 1 | 50% |
+| medio | 2 | 50% |
 | cierre | 1 | 50% |
 
 ## Los 5 mejores reels
