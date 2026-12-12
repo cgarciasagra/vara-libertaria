@@ -53,6 +53,11 @@ def edad_horas(v, ref=None):
         return 24.0
 
 
+# 12/12 (dueño): la domada (alguien le tapa la boca al movilero o al conductor opositor) es la estructura que más rindió en
+# los referentes ("El Chad de la Calle", 11,7 veces su promedio): en el ranking de fragmentos suma esto sobre su nota.
+DOMADA_BONO = 1.5
+
+
 def desglose(v, ref=None, rec=None):
     """De dónde sale el puntaje de un fragmento (vl/criterio.py): nota de la IA − antigüedad + rendimiento en YouTube
     + quién habla + línea del canal + cruce + variedad. Se guarda en cada reel para saber por qué ganó el que ganó.
@@ -65,13 +70,14 @@ def desglose(v, ref=None, rec=None):
     tipo, nombre = quien_es(v)
     return {"nota": n, "antiguedad": -next(d for lim, d in DESCUENTO if h < lim), "rinde": bono_rinde(v),
             "quien": bono_quien(v), "linea": ajuste_linea(v), "cruce": bono_cruce(v), "variedad": ajuste_variedad(v, rec),
+            "domada": DOMADA_BONO if str(v.get("tipo") or "").startswith("domada") else 0.0,
             "quien_tipo": tipo, "quien_nombre": nombre,
             "linea_ia": v.get("linea"), "horas": round(h, 1)}
 
 
 def puntaje(v, ref=None, rec=None):
     d = desglose(v, ref, rec)
-    return round(d["nota"] + d["antiguedad"] + d["rinde"] + d["quien"] + d["linea"] + d["cruce"] + d["variedad"], 2)
+    return round(d["nota"] + d["antiguedad"] + d["rinde"] + d["quien"] + d["linea"] + d["cruce"] + d["variedad"] + d.get("domada", 0), 2)
 
 
 _linea_hecha = False
@@ -407,6 +413,11 @@ TERMINÓ de decirla (su argumento y su remate), nunca a mitad de frase. Tiene qu
 Duración: LO QUE DURE LA IDEA COMPLETA (de 6 a 60 segundos). No la recortes para que sea más corta: el guion se arma
 alrededor de lo que dure. Si pasa de 60 s es más de una idea: elegí la más fuerte, entera.
 Si el canal es opositor, buscá algo que se pueda rebatir; si es afín, algo que pegue.
+LO QUE MÁS RINDE ES LA DOMADA: si en el video alguien (un vecino, un laburante, un jubilado, un comerciante o un político
+afín) le da vuelta la pregunta al movilero o al conductor que buscaba la queja contra el gobierno, y lo deja sin respuesta,
+ESE es el fragmento aunque haya otros: desde la pregunta del periodista hasta que el otro termina de taparle la boca.
+Marcalo con "tipo": "domada" y en "entrevistador" poné el movilero o el canal. Si el que responde es un ciudadano común,
+en "quien" no pongas su nombre (se lo presenta como "un vecino", "un jubilado").
 Si no hay nada político que valga la pena, devolvé {"nada": true}.
 Poné una nota del 1 al 10 (7 o más = vale la pena; sé exigente).
 {{FIN_CANAL}}
@@ -414,7 +425,7 @@ Devolvé SOLO JSON: {"inicio": <segundo>, "fin": <segundo>, "nota": <1-10>, "tex
 "quien": "<nombre de quien habla SOLO si el título o la propia frase lo dejan clarísimo; si no, vacío>",
 "entrevistador": "<quien hace las preguntas, SOLO si queda clarísimo; si no, vacío>",
 "programa": "<nombre del programa SOLO si el título lo dice (ej. 'Odisea Argentina'); si no, vacío>",
-"tema": "<de qué habla, 3 a 8 palabras>", "por_que": "<por qué sirve, 1 línea>",
+"tema": "<de qué habla, 3 a 8 palabras>", "tipo": "<domada | dato | contradiccion | chicana | anuncio | otro>", "por_que": "<por qué sirve, 1 línea>",
 {{LINEA}}}
 
 TRANSCRIPCIÓN:
@@ -684,7 +695,7 @@ def buscar_nuevos(c=None, maximo=1, presupuesto_seg=300):
                             "canal": (("%s, %s" % (elec["programa"].strip(), f["nombre"])) if (elec.get("programa") or "").strip() else f["nombre"]),
                             "fuente": f["nombre"], "tipo_fuente": f.get("tipo", ""), "capturas": caps, "yt_id": vid,
                             "bando": f.get("bando", "afin"), "titulo": meta.get("title", ""),
-                            "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "nota": elec.get("nota"), "linea": elec.get("linea"), "cruce": elec.get("cruce"),
+                            "url": url + "&t=%d" % int(a), "texto": texto, "tema": elec.get("tema", ""), "tipo": (elec.get("tipo") or "").strip().lower(), "nota": elec.get("nota"), "linea": elec.get("linea"), "cruce": elec.get("cruce"),
                             "dur": round(duracion(mp3), 1), "fecha": iso(), "licencia": f.get("licencia", ""),
                             "video": os.path.relpath(video, RAIZ) if video else "",
                             "emitido": iso(datetime.datetime.fromtimestamp(fecha, ahora().tzinfo)) if fecha else iso()}
