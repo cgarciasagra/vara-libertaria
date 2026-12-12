@@ -27904,7 +27904,10 @@
   "fecha": "2026-12-11T08:12:57-03:00",
   "emitido": "2026-12-11T08:12:57-03:00",
   "licencia": "fragmento breve con comentario",
-  "mapa": "radio10-20261211-081252"
+  "mapa": "radio10-20261211-081252",
+  "video_estado": "buscando",
+  "video_motivo": "el directo sigue al aire pero ese momento ya salió de las 11 h que YouTube deja volver atrás; se espera el video grabado",
+  "video_revisado": "2026-12-12T15:26:00-03:00"
  },
  "clip-radio10-20261211-0812-1": {
   "archivo": "clips/_auto/clip-radio10-20261211-0812-1.mp3",
@@ -43464,11 +43467,11 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261211-185027",
   "radio_id": "am750",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-11T18:47:45-03:00",
-  "video_estado": "buscando",
-  "video_motivo": "todavía no aparece el video de ese horario (1 h)",
-  "video_revisado": "2026-12-11T19:24:10-03:00",
+  "video_estado": "sin_video",
+  "video_motivo": "la radio no subió video de ese horario",
+  "video_revisado": "2026-12-12T15:24:55-03:00",
   "tramos": [
    {
     "n": 1,
