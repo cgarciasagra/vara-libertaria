@@ -639,6 +639,7 @@ window.render = render;
 window.portada = async function () {
   const P = S.portada; if (!P || !P.texto) return false;
   beats.forEach(x => { x.lay.style.opacity = 0; });
+  $('marca').style.opacity = .95;   // 12/12 (dueño): toda portada lleva el logo (antes dependía del cuadro del video)
   $('subs').style.opacity = 0; $('fin').style.opacity = 0; $('cred').textContent = ''; $('prog').style.width = '0'; $('flash').style.opacity = 0;
   cx = cxMain; cx.clearRect(0, 0, W, H);
   const m = P.imagen, m2 = P.imagen2;
