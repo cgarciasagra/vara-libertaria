@@ -692,7 +692,6 @@
   }
  },
  "formato_informe": {
-  "_nota": "14/12 (dueño): lo aprendido con la prueba de Vanoli. Se pasa a la ficha del producto cuando el dueño la apruebe.",
   "formatos": [
    "16:9 para el largo de YouTube (y video de Facebook)",
    "9:16 para Reels/Shorts/TikTok, armado de nuevo (no recortado): nada se pisa ni sale del cuadro"
@@ -705,31 +704,14 @@
   "globos": "pauta (cuadro de diálogo) y pensamiento (nube) SALEN DE LA CABEZA del periodista u opositor: la colita o las burbujas tocan su cabeza, crecen desde ahí, nunca tapan la cara; toda aparición suena (pip / pop). Ver fx/apariciones.py",
   "pauta_variada": "la pauta no se muestra siempre igual ni siempre con plata: la mayoría de las veces SIN cifra (modo pauta activado, cargando pauta) y como mucho 1 de cada 3 con la cifra y su fuente (globo, etiqueta de precio, auspicio, caja registradora, ticket); nunca la misma que en los últimos 3 informes. Va justo antes o mientras dice la frase en contra del gobierno, sin colita de globo; 'contenido patrocinado' NO. Sonidos de aparición bajos",
   "dinamico": "14/12 (dueño, reemplaza lo de pausar): el video NUNCA se frena. Las apariciones (modo pauta, carga, etc.) pasan mientras el video sigue corriendo; por ejemplo el modo pauta se prende en el pecho del periodista mientras habla",
-  "gancho": {
-   "_es": "ejemplo de lo que funcionó en un caso concreto (G20), no estructura obligatoria",
-   "ejemplo": "14/12 (dueño, corregido tras el informe del G20): el gancho tiene que ENTENDERSE solo: primero el opositor con SU voz y SU imagen diciendo la frase (setup, 2-3 s, en gris), y de inmediato el golpe en color que lo deja en ridículo (la realidad, 1 s). Sin la frase del opositor, el gris no se entiende"
-  },
-  "logica_informe": {
-   "_es": "ejemplo de lo que funcionó en un caso concreto (G20), no estructura obligatoria",
-   "ejemplo": "14/12 (dueño): 1) el opositor EN VIDEO diciendo lo suyo, con el modo pauta prendiéndose MIENTRAS habla (nunca sobre una foto fija con voz en off); 2) MONTAJE CORAL: varios periodistas/canales seguidos contando lo contrario (que estuvo atrás de Trump), con rebobinado a su frase entre medio, para dejarlo en ridículo; 3) chicana con dato o antes/después; 4) remate con su propia frase. La voz en off, mínima: puentes de una línea; que cuenten los clips"
-  },
   "miniatura": "14/12 (dueño): fórmula: adelante el periodista militante ridiculizado (versión aprobada), atrás el entrevistado y a lo lejos Milei celebrando; todo muy profesional; titular corto y rimbombante que llame la atención (ej. 'EX PRESIDENTE DEL CENTRAL, DESENMASCARADO'), sin afirmar nada falso; fotos con licencia libre o caricaturas aprobadas. En títulos y miniaturas NO usar palabras que en Argentina remiten a otra cosa (ej. 'independiente' = el club de fútbol): el titular se tiene que entender de una sola manera",
   "lectura": "todo texto que aparece (globos, carteles, fichas) queda en pantalla el tiempo necesario para leerlo: ~3 palabras por segundo + 1,2 s (fx/apariciones.tiempo_lectura), mínimo 2,5 s",
   "apariciones": "aprobadas: zoom brusco, subtítulo irónico, círculo y flecha, hipocresímetro, contador, antes y después, lupa, último momento (más los globos de pauta y pensamiento). NO: el emoji/sticker que rebota. Siempre en el momento justo, del tamaño justo y medidas para que no saturen: máx. 2 por minuto, nunca dos a la vez, cada una una vez por informe (zoom brusco y pensamiento hasta 2) — fx/apariciones.DOSIS",
   "payaso": "la foto 'en comunicación' de quien le pega a Milei puede transformarse en su versión payaso (edición fotorrealista PERFECTAMENTE lograda, aprobada por el dueño antes de usarse): flash + bocina, como máximo 3 segundos y vuelve a la normal; solo figuras públicas, solo en la frase más ridícula, una vez por episodio",
   "cierre": "solo el logo animado de los reels, sin voz",
   "blanco": "siempre la oposición; la chicana alta, la información verdadera",
-  "sellos": {
-   "_es": "ejemplo de lo que funcionó en un caso concreto (G20), no estructura obligatoria",
-   "ejemplo": "Sellos y carteles chicos (máx. ~20% del ancho), en un costado o esquina; nunca tapan la foto, la cara o el dato que prueba lo que decimos."
-  },
   "aprobacion": "Nada se publica sin la aprobación del dueño. El sistema hace todo el trabajo (guion, edición, revisión) y le manda el video terminado listo para aprobar o rechazar; si rechaza con una frase, va a las lecciones.",
-  "noticias_positivas": "También se arman informes de logros de la gestión, siempre con una chicana a la oposición que tenga sentido con ese mismo logro (lo que ellos dijeron o hicieron sobre ese tema).",
   "no_repetir": "Criterio, no cupos: evitar lo que ya cansó (ej. inflación) y no repetir chicanas o ángulos recientes, salvo que haya algo nuevo que lo justifique.",
-  "criterio": "Las reglas son guía, no reglamento: se aplican con criterio. Solo es innegociable no mentir, la palabra legal exacta y no publicar sin aprobación del dueño.",
-  "oposicion_en_gris": "Oposición siempre en gris. Periodistas y medios: + 'MODO PAUTA ACTIVADO' en color (variantes rotando). Políticos: zócalo con nombre y cargo real, sin modo pauta.",
-  "simple_un_tema": "(Dueño, 15/12, regla general) Simple y concreto: se plantea UN tema (lo que dijo la oposición) y se le contesta con la realidad SOLO sobre ese mismo tema. Nada de clips que se van a otra cosa.",
-  "refutar_con_imagenes": "(Dueño, 15/12, regla general) Si no hay un video del oficialismo que lo refute, se refuta con un guion (voz en off) sobre imágenes profesionales que muestran de lo que habla el guion: fotos creadas con IA (Cloudflare) y recortadas, videos de Milei y de las cosas que se nombran; la imagen cambia cada ~3 segundos.",
   "_hoja_de_ruta": "datos/sala/hoja_de_ruta_v2.md es LA regla del formato (15/12): catálogo de 5 formatos (A coro, B prontuario, C archivo mata relato, D teléfono descompuesto, E logro con chicana), menú de 2-3 caminos que elige el dueño, reglas visuales, jerarquía de imágenes y flujo en 4 etapas. Si algo de acá contradice esa hoja, manda la hoja.",
   "duracion": "Horizontal 60-120 s; vertical 45-75 s rearmada, nunca recortada."
  },
