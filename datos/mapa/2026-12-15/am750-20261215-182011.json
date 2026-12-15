@@ -1,0 +1,83 @@
+{
+"id": "am750-20261215-182011",
+"fecha": "2026-12-15T18:20:11-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 18:19",
+"resumen": "En este tramo de Damos la Vuelta por AM 750, el conductor Diego García Sáez y su equipo critican duramente los datos de inflación de noviembre (1,5%) publicados por el INDEC, tildándolos de 'dibujo' y argumentando que no reflejan los aumentos de tarifas, servicios y alimentos reales. Hacia el final, matizan el tono con una sección humorística inventando 'deportes olímpicos' basados en las dificultades cotidianas y la crisis económica.",
+"hablantes": [
+"Diego García Sáez (conductor)",
+"Un columnista/panelista (el equipo del programa)",
+"Iván (oyente vía mensaje)",
+"Griselda (oyente vía mensaje)",
+"Cristian de Banfield (oyente vía mensaje)",
+"Tomás (oyente vía mensaje)"
+],
+"argumentos": [
+{
+"tesis": "El 1,5% de inflación de noviembre informado por el INDEC es un dibujo y no refleja la realidad de los aumentos.",
+"quien": "Diego García Sáez",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"1,5% de inflación de noviembre",
+"Aumentos de tarifas de 900%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:31",
+"fin": "14:52",
+"quien": "el conductor",
+"cita": "El tema es que después lo votan. Esa es la cagada. Que estamos nosotros en el medio. Ojalá no lo votaran, ojalá no le creyeran. Pero bueno, cada uno sabe para dónde va su bolsillo",
+"tipo": "indignacion",
+"tema": "frustración por el apoyo electoral a Milei",
+"por_que_explota": "Muestra la desesperación del conductor ante el hecho de que, a pesar de sus críticas, la sociedad sigue apoyando y votando al gobierno.",
+"respuesta_posible": "La gente votó el cambio porque ya probó la receta kirchnerista que nos dejó 211% de inflación anual.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 871.0,
+"fin_s": 892.0,
+"clip": "clip-am750-20261215-1820-0"
+},
+{
+"inicio": "12:41",
+"fin": "13:02",
+"quien": "el conductor",
+"cita": "lo que pasa que quizás la gente que mide el INDEC, no va al supermercado, no carga nafta, no toma bondi, no alquila, por ejemplo, todos los meses te desayunan con un 4 o 5",
+"tipo": "chicana",
+"tema": "cuestionamiento a la medición del INDEC",
+"por_que_explota": "El conductor desacredita el índice oficial alimentando la narrativa de que el gobierno dibuja los números y vive en una realidad paralela.",
+"respuesta_posible": "El INDEC mide una canasta general ponderada, no un caso particular, y la baja de la inflación es un logro indiscutible.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 761.0,
+"fin_s": 782.0,
+"clip": "clip-am750-20261215-1820-1"
+},
+{
+"inicio": "12:00",
+"fin": "12:19",
+"quien": "Cristian de Banfield",
+"cita": "Un chiste, un chiste este 1,5, todo mentira, como la gran mentira de estos libertarios. Lamentablemente nos van a seguir gobernando, administrando. vamos a seguir bajo el ala del aire del norte, saludos",
+"tipo": "indignacion",
+"tema": "crítica oyente a la inflación de Milei",
+"por_que_explota": "Genera indignación entre los oyentes opositores que validan el relato de que los datos económicos oficiales son falsos.",
+"respuesta_posible": "Los datos del INDEC se basan en metodologías técnicas transparentes, no en percepciones subjetivas.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 720.0,
+"fin_s": 739.0,
+"clip": "clip-am750-20261215-1820-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
