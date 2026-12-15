@@ -188,7 +188,7 @@ def test_movil(portada, destino=None):
     return destino
 
 
-def elegir_cuadro(video, descripcion, n=8):
+def elegir_cuadro(video, descripcion, n=8, retrato=False):
     """Gemini mira n cuadros del clip y elige el que mejor muestra 'descripcion' (la expresión propicia de alguien, o la
     prueba) y el recorte. Devuelve (segundo, (x, y, w, h)) o None."""
     import base64, json
@@ -218,8 +218,14 @@ def elegir_cuadro(video, descripcion, n=8):
         y0, x0, y1, x1 = [max(0.0, min(1000.0, float(v))) / 1000 for v in j["box_2d"]]
         if x1 - x0 < 0.03 or y1 - y0 < 0.03:
             return segs[k], None
-        # se agranda la caja para que entren hombros/contexto, con proporción 4:3 aprox., y se recorta al cuadro
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        if retrato:   # placa: foto vertical, la cara arriba al centro con los hombros (en proporciones de un cuadro 16:9)
+            bw = (x1 - x0)
+            w = min(1.0, max(0.12, bw * 2.0))
+            h = min(1.0, w * 16 / 9 * 1.3)
+            x = max(0.0, min(1 - w, cx - w / 2)); y = max(0.0, min(1 - h, y0 - (y1 - y0) * 0.45))
+            return segs[k], (x, y, w, h)
+        # se agranda la caja para que entren hombros/contexto, con proporción 4:3 aprox., y se recorta al cuadro
         w = max(0.30, min(1.0, (x1 - x0) * 1.8))
         h = max(0.40, min(1.0, w * 16 / 9 * 0.75))
         x = max(0.0, min(1 - w, cx - w / 2)); y = max(0.0, min(1 - h, cy - h * 0.42))
@@ -294,7 +300,7 @@ def _cuadro_de(parte, defecto, cat, cat_video):
     for r in rutas:
         if not r or not os.path.exists(r):
             continue
-        e = elegir_cuadro(r, desc)
+        e = elegir_cuadro(r, desc, retrato=bool(parte.get("retrato")))
         if e == "no_esta":
             print("portada: %s no aparece en %s, busco en otro video" % (parte.get("persona") or desc[:30], os.path.basename(r)))
             continue

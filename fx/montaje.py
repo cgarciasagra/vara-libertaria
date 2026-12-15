@@ -777,7 +777,7 @@ class Montaje:
             im = None
             try:   # dueño 15/12 ("la foto de Duggan no se ve bien"): Gemini elige el cuadro con la cara nítida y la encuadra
                 from fx import portadas as PO
-                im = PO._cuadro_de({"clip": cid, "persona": b.get("nombre") or self.quien(cid)[0],
+                im = PO._cuadro_de({"clip": cid, "persona": b.get("nombre") or self.quien(cid)[0], "retrato": True,
                                     "expresion": "la cara de frente o de tres cuartos, nítida, sin micrófono ni manos tapándola"},
                                    "cara nítida", self.cat, self.video)
             except Exception as ex:
