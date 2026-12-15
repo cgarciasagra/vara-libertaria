@@ -1,0 +1,88 @@
+{
+"id": "rivadavia-mediodia-20261215-140120",
+"fecha": "2026-12-15T14:01:20-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 15/12 a las 14:00",
+"resumen": "El programa analiza el dictamen del Procurador General contra la reelección de Gildo Insfrán en Formosa, la situación crítica de los evacuados por inundaciones en esa provincia y las reuniones económicas de Luis Caputo en Estados Unidos.",
+"hablantes": [
+"la conductora (Cristina Pérez)",
+"un columnista (Agustín Antonetti)"
+],
+"argumentos": [
+{
+"tesis": "La reelección indefinida de Gildo Insfrán en Formosa viola el sistema republicano y la Constitución.",
+"quien": "la conductora",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"dictamen de 28 páginas del Procurador Eduardo Casal",
+"violación del artículo quinto de la Constitución Nacional"
+]
+},
+{
+"tesis": "El gobierno de Formosa abandona a los inundados y los confina en condiciones inhumanas.",
+"quien": "la conductora",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"evacuados enviados a un sitio llamado El Chiquero",
+"negativa de abrir las escuelas para refugiar a los afectados"
+]
+}
+],
+"momentos": [
+{
+"inicio": "07:26",
+"fin": "07:34",
+"quien": "la conductora",
+"cita": "los mandaban a un sitio llamado El Chiquero. ¿Por qué lo llaman El Chiquero? Bueno, porque es un lugar que es un barrial.",
+"tipo": "indignacion",
+"tema": "Abandono e inundaciones en Formosa",
+"por_que_explota": "Genera furor y rechazo al mostrar la miseria y el trato inhumano del régimen formoseño hacia los inundados.",
+"respuesta_posible": "Tratan a los ciudadanos como animales mientras los gobernantes viven como reyes con fondos públicos.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 446.0,
+"fin_s": 454.0,
+"clip": "clip-rivadavia-mediodia-20261215-1401-0"
+},
+{
+"inicio": "02:11",
+"fin": "02:22",
+"quien": "la conductora",
+"cita": "Gildo Insfrán no puede ir por otra reelección en Formosa, porque viola el sistema republicano.",
+"tipo": "dato",
+"tema": "Procurador frena reelección de Gildo Insfrán",
+"por_que_explota": "Indigna a los opositores feudales y expone el fin de las reelecciones indefinidas en provincias manejadas como dictaduras.",
+"respuesta_posible": "Se terminó la impunidad feudal, la república y la alternancia se respetan en toda la Argentina.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 131.0,
+"fin_s": 142.0,
+"clip": "clip-rivadavia-mediodia-20261215-1401-1"
+},
+{
+"inicio": "08:15",
+"fin": "08:21",
+"quien": "la conductora",
+"cita": "Porque no quieren que entren a las escuelas. La gente decía son mezquinos.",
+"tipo": "indignacion",
+"tema": "Escuelas cerradas a evacuados en Formosa",
+"por_que_explota": "Muestra la crueldad absoluta de la gestión provincial negándose a asistir a familias afectadas por el clima.",
+"respuesta_posible": "Tienen miedo de que los ciudadanos usen las escuelas, pero para adoctrinar bien que las abren.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 495.0,
+"fin_s": 501.0,
+"clip": "clip-rivadavia-mediodia-20261215-1401-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
