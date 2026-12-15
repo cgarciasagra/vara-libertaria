@@ -157,20 +157,24 @@ def elegir_cuadro(video, descripcion, n=8):
         partes += [{"text": "Cuadro %d (segundo %.1f):" % (k, t)},
                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(tmp, "rb").read()).decode()}}]
         segs.append(t)
-    partes.append({"text": ("Elegí el cuadro que mejor muestra: %s. Para una portada: expresión fuerte y clara, cara grande, sin nada "
-                            "tapándola. Devolvé el recorte que deja SOLO eso (sin logos del canal ni otros recuadros), en proporciones "
-                            'del cuadro. JSON: {"cuadro": <n>, "recorte": [x, y, w, h]}') % descripcion})
+    partes.append({"text": ("Elegí el cuadro que mejor muestra: %s. Para una portada: expresión fuerte y clara, cara visible, sin "
+                            "nada tapándola. Marcá la caja de ESA persona (cabeza y hombros) o de la cosa que se ve, en el formato "
+                            "box_2d de siempre: [ymin, xmin, ymax, xmax] normalizado a 0-1000. "
+                            'JSON: {"cuadro": <n>, "box_2d": [ymin, xmin, ymax, xmax]}') % descripcion})
     try:
         j, _ = ia.llamar(cfg(), partes, tipo="texto", temperatura=0.2, timeout=120)
-        k = int(j["cuadro"]); r = [float(x) for x in j["recorte"]]
-        if max(r) > 1.5:                     # vino en píxeles del cuadro de muestra (480 de ancho): a proporciones
-            ah = 480 * 9 / 16
-            r = [r[0] / 480, r[1] / ah, r[2] / 480, r[3] / ah]
-        r = [max(0.0, min(1.0, x)) for x in r]
-        if r[2] < 0.1 or r[3] < 0.1:
-            r = [0, 0, 1, 1]
-        r[2], r[3] = min(r[2], 1 - r[0]), min(r[3], 1 - r[1])
-        return segs[k], tuple(r)
+        if isinstance(j, list):
+            j = j[0]
+        k = max(0, min(len(segs) - 1, int(j["cuadro"])))
+        y0, x0, y1, x1 = [max(0.0, min(1000.0, float(v))) / 1000 for v in j["box_2d"]]
+        if x1 - x0 < 0.03 or y1 - y0 < 0.03:
+            return segs[k], None
+        # se agranda la caja para que entren hombros/contexto, con proporción 4:3 aprox., y se recorta al cuadro
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        w = max(0.30, min(1.0, (x1 - x0) * 1.8))
+        h = max(0.40, min(1.0, w * 16 / 9 * 0.75))
+        x = max(0.0, min(1 - w, cx - w / 2)); y = max(0.0, min(1 - h, cy - h * 0.42))
+        return segs[k], (x, y, w, h)
     except Exception as e:
         print("elegir_cuadro: %s" % str(e)[:150])
         return None

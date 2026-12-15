@@ -215,6 +215,8 @@ class Montaje:
                                                    'la de quien parece estar hablando al micrófono). JSON en píxeles de este cuadro: '
                                                    '{"x": <centro x>, "y": <centro y>, "ancho": <ancho de la cara>}') % (W, H, q)}],
                                   tipo="texto", temperatura=0.1, timeout=60)
+                if isinstance(j, list):
+                    j = j[0]
                 x, y, a = float(j["x"]), float(j["y"]), float(j["ancho"])
                 if x <= 1.5 and y <= 1.5:          # vino en proporciones
                     x, y, a = x * W, y * H, a * W
