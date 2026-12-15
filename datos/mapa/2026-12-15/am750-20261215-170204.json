@@ -1,0 +1,73 @@
+{
+"id": "am750-20261215-170204",
+"fecha": "2026-12-15T17:02:04-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 17:01",
+"resumen": "En la tarde de AM 750, se discute el presupuesto universitario con críticas veladas a Patricia Bullrich, se leen mensajes de oyentes y se cierra el programa mencionando datos sobre cierre de empresas durante la gestión de Milei.",
+"hablantes": [
+"la conductora Nora Veiras",
+"el columnista David Cufré",
+"la cronista Laura Medina",
+"un columnista o panelista anónimo"
+],
+"argumentos": [
+{
+"tesis": "El acuerdo presupuestofinanciero de las universidades busca rédito político personal para Patricia Bullrich.",
+"quien": "Nora Veiras",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"9.3 billones"
+]
+},
+{
+"tesis": "Las políticas económicas del gobierno actual provocan una caída masiva y sostenida de empresas.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"433 empresas menos cerraron en el mes de septiembre",
+"32.862",
+"6,4%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:31",
+"fin": "14:52",
+"quien": "la conductora Nora Veiras",
+"cita": "Lo relevante es que Patricia Ulrich desde hace varias semanas quiere llevarse la foto de que fue ella quien destrabó este conflicto y que las universidades en principio tendrán un 2027 con un presupuesto acordado. Así que es por eso que organiza esta reunión, porque quiere esa foto y quiere de alguna manera llevarse esa cocarda de que fue ella quien finalmente logr un presupuesto acordado con las universidades nacionales y el gobierno nacional",
+"tipo": "chicana",
+"tema": "Presupuesto universitario y negociación política",
+"por_que_explota": "Indigna a los opositores porque intentan minimizar el logro político de Patricia Bullrich atribuyéndolo a una mera búsqueda de marketing y protagonismo personal.",
+"respuesta_posible": "Les molesta que Bullrich resuelva los conflictos que el kirchnerismo usaba políticamente para desgastar al gobierno.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 871.0,
+"fin_s": 892.0,
+"clip": "clip-am750-20261215-1702-0"
+},
+{
+"inicio": "18:15",
+"fin": "18:54",
+"quien": "un columnista",
+"cita": "Salió el dato este del cierre de empresas. Todos los meses cierran empresas, lamentablemente. Dato oficial del gobierno, 433 empresas menos cerraron en el mes de septiembre y ya van 32.862. El 6,4% de las empresas que había cuando llegó mi ley, bueno, cerraron.",
+"tipo": "dato",
+"tema": "Cierre de empresas bajo la gestión actual",
+"por_que_explota": "Genera alarma y alimenta el relato opositor sobre la supuesta destrucción del tejido productivo por las políticas económicas.",
+"respuesta_posible": "Es la purga lógica de empresas que vivían del Estado y la regulación kirchnerista, mientras se abren nuevas y sana la economía.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1095.0,
+"fin_s": 1134.0,
+"clip": "clip-am750-20261215-1702-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
