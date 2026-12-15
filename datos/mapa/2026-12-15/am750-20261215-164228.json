@@ -1,0 +1,82 @@
+{
+"id": "am750-20261215-164228",
+"fecha": "2026-12-15T16:42:28-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 16:42",
+"resumen": "En la AM 750 analizan el dato de inflación de noviembre (1,5%) anunciado por el INDEC. Los periodistas reconocen la baja de los alimentos y la inflación general, pero intentan restarle mérito argumentando que se logró 'a un costo enorme' y destruyendo el mercado interno.",
+"hablantes": [
+"el conductor",
+"David Cufré (columnista de economía)",
+"Nora Veiras (conductora)",
+"una columnista",
+"Gervasio Muñoz (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "La baja de la inflación se logró al costo de destruir la economía y el mercado interno.",
+"quien": "David Cufré",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"inflación de noviembre de 1,5%",
+"alimentos y bebidas 0,1%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:27",
+"fin": "10:13",
+"quien": "David Cufré",
+"cita": "Claro, en el gobierno de Cristina había 15-20 y después con el índice congreso quedamos 25... y Alberto, bueno, en los últimos dos años se le disparó 100 y 160%... Entonces frente a esa comparación estos niveles del 30 bueno efectivamente es menos que lo que dejó Alberto. Pero con un ajuste brutal habiendo recortado todo no haciendo mantenimiento habiendo destruido todo. Claro, a un costo enorme, destruís todo para tener una inflación del 30%, la verdad que no firmo ese plan.",
+"tipo": "contradiccion",
+"tema": "Inflación baja a costa de ajuste",
+"por_que_explota": "Los opositores reconocen que la inflación bajó respecto a Alberto Fernández, pero intentan instalar que fue mediante una supuesta destrucción del país para generar rechazo.",
+"respuesta_posible": "El kirchnerismo tuvo 160% de inflación con emisión y gastando lo que no había; ordenar la economía sin emitir es el verdadero éxito.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 567.0,
+"fin_s": 613.0,
+"clip": "clip-am750-20261215-1642-0"
+},
+{
+"inicio": "10:13",
+"fin": "10:53",
+"quien": "David Cufré",
+"cita": "Pero bueno, el gobierno evidentemente está atado y está abrazado a este plan, que es, tengo la inflación bajo control. Y me juego, el gobierno se está jugando a esa ficha nada más... al costo de lo que vos estás diciendo vos, destrozaste el mercado interno, la industria, la construcción, la inversión, la vida de la gente, pero bueno, el gobierno eligió políticamente este camino",
+"tipo": "indignacion",
+"tema": "Crítica al ancla antiinflacionaria",
+"por_que_explota": "Atacan el eje central del plan económico de Milei (orden fiscal y dólar/inflación anclados) intentando asustar con el impacto sectorial.",
+"respuesta_posible": "Destruyeron el país durante años y ahora critican que la inflación baje y se estabilice la macroeconomía.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 613.0,
+"fin_s": 653.0,
+"clip": "clip-am750-20261215-1642-1"
+},
+{
+"inicio": "12:23",
+"fin": "12:51",
+"quien": "Nora Veiras",
+"cita": "Viste esto de la inflación... No sé si es tan creí... No uno lo siente como verdadero... Es como una sensación rara... En serio me estás diciendo, en serio son esos números? Bueno, si David lo dice... Lo dice el INDEC... Bueno, pero vos nos contás la información. Sí, sí, sí. Mucho no lo creo.",
+"tipo": "chicana",
+"tema": "Dudar de las estadísticas oficiales del INDEC",
+"por_que_explota": "Muestran contradicción e incredulidad ante los datos positivos de la baja de la inflación, dudando abiertamente de las estadísticas públicas cuando no les convienen.",
+"respuesta_posible": "Cuando gobernaba el kirchnerismo intervenían el INDEC; ahora que hay estadísticas serias, las niegan.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 743.0,
+"fin_s": 771.0,
+"clip": "clip-am750-20261215-1642-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
