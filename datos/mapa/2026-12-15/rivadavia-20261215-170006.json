@@ -1,0 +1,46 @@
+{
+"id": "rivadavia-20261215-170006",
+"fecha": "2026-12-15T17:00:06-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 15/12 a las 16:59",
+"resumen": "En este tramo del programa se repasan temas de fútbol (River y Leonardo Ponzio), se debate de forma divertida sobre estadísticas de consumo en páginas para adultos según un estudio global, y se pasa por bloques de publicidad y actualidad.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El consumo en plataformas de contenido para adultos en Argentina tiene una particularidad demográfica muy alta en mujeres comparado con el resto del mundo.",
+"quien": "el conductor",
+"postura": "neutral",
+"datos_citados": [
+"58% mujeres",
+"42% audiencia masculina",
+"Segundo país del mundo"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:14",
+"fin": "07:03",
+"quien": "el conductor",
+"cita": "La audiencia femenina en Argentina, estamos hablando en el mundo, 58% mujeres, 42% audiencia masculina. Llama la atención. Sí. Ahora viene. Sí, sí, claro. Se están... Hoy más mujeres miran porno que los hombres en Argentina, según esta página web. Te voy a decir una cosa, solamente cuatro de los 20 países con mayor tráfico registraron una audiencia mayoritariamente femenina. Primero, Filipinas, 69-31. Segundo, Argentina, 58-42. Segundo, Argentina? Segundo, Argentina. ¿Somos el segundo país? Sí. Las mujeres. Las mujeres. El segundo país del mundo con más mujeres consumiendo porno. Exactamente.",
+"tipo": "dato",
+"tema": "Estadísticas de consumo en plataformas digitales",
+"por_que_explota": "Genera sorpresa y comentarios por el dato insólito de que Argentina sea el segundo país del mundo con mayor consumo femenino en una plataforma de este tipo.",
+"respuesta_posible": "Es el reflejo de una sociedad liberada o un dato insólito de la era digital que demuestra cómo cambian los hábitos de consumo.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 374.0,
+"fin_s": 423.0,
+"clip": "clip-rivadavia-20261215-1700-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
