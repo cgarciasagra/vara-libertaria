@@ -35,6 +35,15 @@ def main():
     print("CANDIDATOS", len(cand), [x["id"] for x in cand])
     ctx = {"tema": p["tema"], "hechos": p.get("hechos", []), "clips": cand, "prontuarios": [],
            "reglas_extra": {k: v for k, v in (c.get("formato_informe") or {}).items() if not k.startswith("_") and isinstance(v, str)}}
+    if p.get("formato"):
+        ctx["formato"] = p["formato"]
+    if p.get("etapa") == "menu":
+        # hoja de ruta v2, etapa 1: menú de 2-3 caminos; el dueño elige y recién ahí corre la sala
+        ctx = sala.filtrar_pertinentes(c, ctx, {"errores": []})
+        m = sala.menu_caminos(c, ctx)
+        json.dump(m, open(os.path.join(sala.CARP, p["nombre"] + "-menu.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("MENU", json.dumps(m, ensure_ascii=False)[:4000])
+        return
     final, log = sala.sesion(c, ctx, p["nombre"])
     print("FUERA DE TEMA", list((log.get("fuera_de_tema") or {}).keys()))
     print("EQUIPO", log["equipo"]); print("ERRORES", log["errores"][:6])
