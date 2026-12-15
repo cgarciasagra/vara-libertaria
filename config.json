@@ -727,9 +727,11 @@
   "noticias_positivas": "También se arman informes de logros de la gestión, siempre con una chicana a la oposición que tenga sentido con ese mismo logro (lo que ellos dijeron o hicieron sobre ese tema).",
   "no_repetir": "Criterio, no cupos: evitar lo que ya cansó (ej. inflación) y no repetir chicanas o ángulos recientes, salvo que haya algo nuevo que lo justifique.",
   "criterio": "Las reglas son guía, no reglamento: se aplican con criterio. Solo es innegociable no mentir, la palabra legal exacta y no publicar sin aprobación del dueño.",
-  "oposicion_en_gris": "(Dueño, 15/12, regla general) La oposición SIEMPRE se muestra en gris, con el 'MODO PAUTA ACTIVADO' en color mientras habla. Lo nuestro y la realidad van en color.",
+  "oposicion_en_gris": "Oposición siempre en gris. Periodistas y medios: + 'MODO PAUTA ACTIVADO' en color (variantes rotando). Políticos: zócalo con nombre y cargo real, sin modo pauta.",
   "simple_un_tema": "(Dueño, 15/12, regla general) Simple y concreto: se plantea UN tema (lo que dijo la oposición) y se le contesta con la realidad SOLO sobre ese mismo tema. Nada de clips que se van a otra cosa.",
-  "refutar_con_imagenes": "(Dueño, 15/12, regla general) Si no hay un video del oficialismo que lo refute, se refuta con un guion (voz en off) sobre imágenes profesionales que muestran de lo que habla el guion: fotos creadas con IA (Cloudflare) y recortadas, videos de Milei y de las cosas que se nombran; la imagen cambia cada ~3 segundos."
+  "refutar_con_imagenes": "(Dueño, 15/12, regla general) Si no hay un video del oficialismo que lo refute, se refuta con un guion (voz en off) sobre imágenes profesionales que muestran de lo que habla el guion: fotos creadas con IA (Cloudflare) y recortadas, videos de Milei y de las cosas que se nombran; la imagen cambia cada ~3 segundos.",
+  "_hoja_de_ruta": "datos/sala/hoja_de_ruta_v2.md es LA regla del formato (15/12): catálogo de 5 formatos (A coro, B prontuario, C archivo mata relato, D teléfono descompuesto, E logro con chicana), menú de 2-3 caminos que elige el dueño, reglas visuales, jerarquía de imágenes y flujo en 4 etapas. Si algo de acá contradice esa hoja, manda la hoja.",
+  "duracion": "Horizontal 60-120 s; vertical 45-75 s rearmada, nunca recortada."
  },
  "linea_editorial": {
   "_explicacion": "13/12 (dueño): de quién nos reímos. Lo usan el estudio de edición (fx/edicion.py) y la selección de la noche (vl/casting.py). Cada canal tiene la suya.",

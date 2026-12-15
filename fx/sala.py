@@ -384,6 +384,13 @@ def contexto_texto(ctx, corto=False):
         L.append("· %s | %s | %s | bando: %s | video: %s | dura %.0fs" % (cl["id"], cl["medio"], cl["quien"], cl["bando"],
                                                                         "SÍ" if cl["video"] else "NO", cl["dur"]))
         L.append("  " + cl["texto_con_tiempos"])
+    if not corto:   # 15/12: la hoja de ruta v2 del dueño es LA regla del formato
+        try:
+            L += ["", open(os.path.join(CARP, "hoja_de_ruta_v2.md"), encoding="utf-8").read()]
+        except Exception:
+            pass
+        if ctx.get("formato"):
+            L += ["", "FORMATO ELEGIDO POR EL DUEÑO PARA ESTE INFORME: %s. Seguí ESE flujo del catálogo." % ctx["formato"]]
     arch = [] if corto else archivo_para(ctx)
     if arch:
         L += ["", "ARCHIVO (lo que dijeron antes, con video y segundo exacto; usalo de la mejor forma: 'lo que dijo antes vs. lo que "
@@ -526,6 +533,17 @@ def filtrar_pertinentes(c, ctx, log):
     except Exception as e:
         log["errores"].append("filtro de tema: %s" % str(e)[:150])
     return ctx
+
+
+def menu_caminos(c, ctx):
+    """Etapa 1 de la hoja de ruta v2: diagnóstico y menú de 2-3 caminos del catálogo, con el material que pide cada uno
+    y qué falta conseguir. El dueño elige; después corre la sala con ese formato (ctx["formato"])."""
+    pedido = (contexto_texto(ctx) + "\n\nETAPA 1 (diagnóstico): proponé 2 o 3 CAMINOS del catálogo (formatos A-E o combinación) "
+              "para este tema. Para cada uno: formato, la historia en una línea, el gancho (frase exacta + clip), qué material de la "
+              "lista usa, qué material FALTA conseguir (y si sin eso no se puede), y por qué funcionaría. Ordenalos del mejor al peor. JSON: "
+              '{"caminos": [{"formato": "A|B|C|D|E|combinación", "titulo": "...", "historia": "...", "gancho": "...", '
+              '"usa": ["<clip id>"], "falta": ["..."], "se_puede_hoy": true|false, "por_que": "..."}]}')
+    return gemini(c, SISTEMA, pedido, 0.6)
 
 
 def sesion(c, ctx, nombre):

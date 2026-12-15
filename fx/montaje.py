@@ -263,6 +263,18 @@ class Montaje:
         self._camara[clave] = ok
         return ok
 
+    def politico(self, cid):
+        """¿El que habla es un político (no periodista)? Por la lista de personas del archivo (tipo 'politica')."""
+        try:
+            from vl.comun import cfg, norm
+            q = norm(self.cat[cid].get("quien") or "")
+            for pid, p in ((cfg().get("archivo") or {}).get("personas") or {}).items():
+                if isinstance(p, dict) and p.get("tipo") == "politica" and pid.split("-")[-1] in q:
+                    return True
+        except Exception:
+            pass
+        return False
+
     def opositor(self, cid):
         return (self.cat[cid].get("bando") or "").startswith("opos")
 
@@ -270,8 +282,8 @@ class Montaje:
         cid = b["clip"]; d, h = self.rango(cid, b.get("desde"), b.get("hasta"))
         ap = b.get("aparicion") if b.get("aparicion") not in (None, "null", "") else None
         gris = self.opositor(cid)
-        if gris and ap not in ("zoom_brusco",):
-            ap = "modo_pauta"      # 15/12 (dueño, regla general): la oposición en gris con el MODO PAUTA en color
+        if gris and ap not in ("zoom_brusco",) and not self.politico(cid):
+            ap = "modo_pauta"      # hoja de ruta v2: periodistas y medios opositores en gris + MODO PAUTA; políticos, solo gris y cargo
         en = max(d, min(h - 1.0, float(b.get("en_seg") if b.get("en_seg") is not None else d + 0.8)))
         t_ap = en - d
         texto = limpio(b.get("texto_aparicion"))
