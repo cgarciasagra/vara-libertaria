@@ -1,0 +1,649 @@
+{
+ "nombre": "foto-g20-v3",
+ "diag": [
+  "openrouter gratis: ['scaledown/toolcall-fast:free', 'meta/muse-ember-1.1:free', '~recursive/flint-latest:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3.5-super-vl:free', '~z-ai/glm-latest:free', 'z-ai/glm-5.3:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free']",
+  "groq 200: ['allam-2-7b', 'canopylabs/orpheus-arabic-saudi', 'canopylabs/orpheus-v1-english', 'meta-llama/llama-prompt-guard-2-22m', 'meta-llama/llama-prompt-guard-2-86m', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'openai/gpt-oss-safeguard-20b', 'qwen/qwen3.8-27b', 'whisper-large-v3', 'whisper-large-v3-turbo']"
+ ],
+ "equipo": [
+  "gemini",
+  "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "qwen/qwen3.8-27b",
+  "cloudflare-llama-3.3-70b"
+ ],
+ "propuestas": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "historia": "Radio 10 dijo que Milei iba 'desesperado por una foto con Trump' y que Argentina está 'aislada' y en 'uno de los peores momentos de la historia'. La foto oficial lo muestra atrás de Trump y entre Trump y Xi, Trump se da vuelta a hablarle, y Argentina firmó un pacto tecnológico que solo tienen 5 países en el mundo.",
+   "duracion_estimada_seg": 95,
+   "gancho": {
+    "planteo": {
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 9.2,
+     "hasta": 17.0,
+     "frase": "Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump."
+    },
+    "golpe": {
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 10.3,
+     "hasta": 19.5,
+     "texto_en_color": "FOTO CONSEGUIDA ✔"
+    },
+    "por_que": "Arranca con la frase textual del opositor en gris (MODO PAUTA) y corta duro a la realidad a color: la ubicación preferencial en la foto oficial. El sello chico certifica el golpe sin tapar la imagen."
+   },
+   "momento_clave": {
+    "clip": "clip-radio10-20261214-1006-2",
+    "frase": "Desesperado por buscar una foto con Trump.",
+    "ya_en_gancho": true
+   },
+   "bloques": [
+    {
+     "tipo": "clip",
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 0.0,
+     "hasta": 9.5,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 0.5,
+     "globo": {
+      "tipo": "pensamiento",
+      "texto": "MIRÁ LA FOTO 👇",
+      "en_seg": 5.0
+     },
+     "por_que": "Contexto del conductor: 'momento horrible', 'gato', 'ni una bilateral'. El modo pauta se prende mientras habla. Globo único en el momento clave de la frase 'horrible' para anticipar la realidad."
+    },
+    {
+     "tipo": "rebobinar",
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 13.1,
+     "hasta": 17.0,
+     "por_que": "Rebobinado con sonido de cassette a la frase central 'Desesperado por buscar una foto con Trump'. Zoom brusco a la cara en el editor."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 10.3,
+     "hasta": 26.6,
+     "aparicion": "sello",
+     "texto_aparicion": "ATRÁS DE TRUMP Y XI ✔",
+     "en_seg": 12.0,
+     "globo": null,
+     "por_que": "Primera voz del coro (medio afín distinto a Mitre). Cuenta la ubicación exacta: atrás de Trump, entre Trump y Xi, y el gesto de Trump dándose vuelta a hablarle. Sello chico en esquina."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-rivadavia-20261214-1621-2",
+     "desde": 0.0,
+     "hasta": 9.8,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "SUERTE O PROTOCOLO 🤷‍♂️",
+     "en_seg": 4.0,
+     "globo": null,
+     "por_que": "Segunda voz distinta (Viale en Rivadavia). Confirma la ubicación 'atrás de Trump y Xi' y la ironía: 'o tuvo suerte o lo ubicaron muy bien'. Subtítulo irónico refuerza la chicana."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-mitre-20261215-1002-1",
+     "desde": 7.4,
+     "hasta": 13.4,
+     "aparicion": "sello",
+     "texto_aparicion": "NO HACE FALTA LA FOTO ✔",
+     "en_seg": 10.0,
+     "globo": {
+      "tipo": "pensamiento",
+      "texto": "LA TIENEN ADENTRO 😎",
+      "en_seg": 11.0
+     },
+     "por_que": "Tercera voz (Canciller Quirno en Mitre). Remate del coro: 'no se necesita la foto formal ni una reunión formal'. Globo en el cierre de la frase para coronar la superioridad real vs. el relato 'desesperado'."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-mitre-20261215-1005-0",
+     "desde": 0.6,
+     "hasta": 9.5,
+     "aparicion": "sello",
+     "texto_aparicion": "7 VECES CON EE.UU. ✔",
+     "en_seg": 3.0,
+     "globo": null,
+     "por_que": "Cuarta voz (entrevistado Mitre). Dato duro histórico: ningún presidente argentino vio tanto al presidente de EE.UU. Cierra el eje 'aislamiento/relación personal'."
+    },
+    {
+     "tipo": "voz",
+     "texto": "Y mientras la oposición relataba aislamiento, Argentina firmaba el pacto tecnológico que solo tienen Japón, Corea, Suecia, Finlandia y EE.UU. Primer país del continente.",
+     "imagenes": [
+      "clip:clip-mitre-20261215-1001-0@0.0-16.5",
+      "clip:clip-mitre-20261215-0922-0@0.0-13.0",
+      "clip:clip-mitre-20261215-0724-0@22.2-26.8"
+     ],
+     "por_que": "Voz en off mínima (25 palabras) sobre imágenes reales del logro (Formato E): Quirno explicando el pacto exclusivo, el conductor anunciando 3500 millones para IA, y Caputo reuniéndose con Bessent. Cambio de imagen cada ~3s. Música sube."
+    },
+    {
+     "tipo": "cartel",
+     "aparicion": "ultimo_momento",
+     "texto_aparicion": "PACTO TECNOLÓGICO: ARGENTINA EN EL TOP 5 MUNDIAL ✔",
+     "fondo_clip": "clip-mitre-20261215-1001-0",
+     "por_que": "Franja roja 'ÚLTIMO MOMENTO' sobre Quirno firmando/contando el pacto. Certifica el logro de gestión como cierre contundente antes del remate final."
+    }
+   ],
+   "remate": {
+    "clip": "clip-radio10-20261215-1124-2",
+    "desde": 13.1,
+    "hasta": 22.0,
+    "texto_cartel": "LA RANURA DE LA SONRISA 😂",
+    "como": "Vuelve Puricheli (Radio 10) definiendo la política exterior como 'la ranura de la sonrisa que le dirige Trump'. Zoom brusco a su cara en 'sonrisa', cartel final irónico. Cierra con logo animado sin voz."
+   },
+   "chicanas": [
+    {
+     "texto": "Dijeron 'desesperado por una foto' y quedó atrás de Trump, entre Trump y Xi, con Trump hablándole al oído.",
+     "tema": "Ubicación real en foto G20 vs. relato Radio 10",
+     "fuente": "clip-observador-20261214-1557-0 @ 10.3-26.6"
+    },
+    {
+     "texto": "Decían 'aislado, peores relaciones de la historia' y firmó pacto tecnológico que solo 5 países tienen, con 3500 palos verdes para IA.",
+     "tema": "Aislamiento vs. Pacto tecnológico exclusivo + Inversión",
+     "fuente": "clip-mitre-20261215-1001-0 @ 0.0-16.5 & clip-mitre-20261215-0922-0 @ 0.0-13.0"
+    },
+    {
+     "texto": "El canciller lo dijo clarito: 'No se necesita la foto formal ni la reunión formal'. La tienen adentro.",
+     "tema": "Desesperación vs. Relación profunda",
+     "fuente": "clip-mitre-20261215-1002-1 @ 7.4-13.4"
+    }
+   ],
+   "miniatura": {
+    "titular": "DESESPERADO QUEDÓ ATRÁS DE TRUMP",
+    "composicion": "Adelante: Conductor Radio 10 (gris, cara de 'horrible') con cartel MODO PAUTA. Atrás: Foto oficial G20 a color (Milei entre Trump y Xi, Trump girado). A lo lejos: Milei sonriendo / firma pacto."
+   },
+   "falta_material": [
+    "Foto oficial G20 Miami (frame limpio sin zócalos) para el golpe de gancho y miniatura.",
+    "Confirmar fecha exacta del clip Mitre 15/12 (el clip dice 20261215 pero G20 fue 14/15 dic 2024; asumir typo en ID y usar contenido)."
+   ]
+  }
+ },
+ "criticas": {
+  "gemini→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 9,
+    "gracia": 8,
+    "gancho": 8,
+    "chicana_pertinente": 9,
+    "remate": 8,
+    "veracidad": 10,
+    "ritmo": 9,
+    "hilo": 9,
+    "refutacion": 10,
+    "variedad_de_voces": 9
+   },
+   "total": 8.9,
+   "no_funciona": [
+    "El gancho recorta la frase del opositor desde 9.2s y se pierde el arranque furibundo 'La Argentina está en un momento internacional horrible, gato', que instala de entrada el tono absurdo del relato.",
+    "El globo 'LA TIENEN ADENTRO 😎' en el clip de Quirno es genérico y chabacano; no chicana directamente el argumento opositor sobre el supuesto aislamiento.",
+    "La voz en off para el Formato E pasa rápido sobre tres fragmentos de Mitre sin explotar el clip directo de Quirno (clip-mitre-20261215-1001-0) donde enumera a Japón, Corea, Suecia y Finlandia, que tiene un valor testimonial mucho mayor."
+   ],
+   "arreglos": [
+    "Gancho: Arrancar `clip-radio10-20261214-1006-2` desde [0.0] a [5.6] ('momento horrible, gato'), empalmar a [13.1] ('Desesperado por buscar una foto') -> rebobinado -> corte a color de `clip-observador-20261214-1557-0` [15.5-19.1].",
+    "Bloque de coro: Reemplazar el texto del globo en `clip-mitre-20261215-1002-1` por 'AISLADOS... JUNTO A JAPÓN Y EE.UU. 🤝' para satirizar directo la palabra de Duggan.",
+    "Bloque de refutación (Pacto Tecnológico): Insertar `clip-radio10-20261215-1124-1` [12.1-18.0] (Duggan: 'peores relaciones internacionales de la historia') justo antes del clip a color de Quirno `clip-mitre-20261215-1001-0` [6.4-26.0] para que la desmentida sea un choque directo entre el relato K y el hecho oficial."
+   ],
+   "chistes_mejores": [
+    "Dijeron que no tenía ni una bilateral y se terminó metiendo al medio de las dos superpotencias: hasta Trump se dio vuelta para pedirle el contacto del sastre.",
+    "'Aislados del mundo': entramos al club exclusivo de 5 países con Japón y Finlandia. Si este es el peor momento de la historia, traeme la copita del mundo de la diplomacia.",
+    "Buscaban una foto desesperados y se llevaron el álbum completo con 3.500 millones de dólares para inteligencia artificial. Spoiler: la foto venía con pan bajo el brazo."
+   ],
+   "gancho_alternativo": "OPOSITOR EN GRIS: [0.0-5.6s] clip-radio10-20261214-1006-2 ('Argentina está en un momento internacional horrible, gato') + cartel 'MODO PAUTA ACTIVADO' -> REBOBINADO CON EFECTO CASSETTE -> [13.1-17.0s] ('Desesperado por buscar una foto con Trump') -> CORTE SECO A COLOR: [15.5-19.1s] clip-observador-20261214-1557-0 ('atrás de Donald Trump... entre el presidente de China y el presidente de EE.UU.') con cartel chico 'AL MEDIO DE LOS DOS GROSOS ✔'."
+  },
+  "cloudflare-llama-3.3-70b→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 8,
+    "gracia": 7,
+    "gancho": 9,
+    "chicana_pertinente": 6,
+    "remate": 8,
+    "veracidad": 10,
+    "ritmo": 8,
+    "hilo": 7,
+    "refutacion": 8,
+    "variedad_de_voces": 9,
+    "arranque": 9,
+    "voz": 8,
+    "subtitulos": 8,
+    "apariciones": 7,
+    "payaso": 6,
+    "cierre": 9,
+    "blanco": 8,
+    "aprobacion": 10,
+    "no_repetir": 7,
+    "duracion": 8
+   },
+   "total": 8,
+   "no_funciona": [
+    "La chicana sobre la ubicación en la foto oficial no es tan contundente como podría ser",
+    "El bloque de voz sobre el pacto tecnológico podría ser más impactante",
+    "La transición entre bloques podría ser más suave",
+    "El uso de globos y apariciones podría ser más estratégico"
+   ],
+   "arreglos": [
+    "Utilizar un clip más corto y directo para el gancho, como clip-radio10-20261214-1006-2 desde 13.1 hasta 17.0",
+    "Agregar un subtítulo irónico en el bloque de voz sobre el pacto tecnológico, como 'ARGENTINA EN EL TOP 5 MUNDIAL'",
+    "Utilizar un clip de un periodista opositor diciendo que Argentina está 'aislada' y luego mostrar la firma del pacto tecnológico como contraste",
+    "Agregar un globo de pensamiento en el momento en que se menciona la 'ranura de la sonrisa' para enfatizar la ironía"
+   ],
+   "chistes_mejores": [
+    "Mostrar a un opositor diciendo que Milei está 'desesperado' y luego cortar a una imagen de Milei sonriendo con Trump",
+    "Utilizar un clip de un periodista opositor hablando de la 'peor relación internacional' y luego mostrar un clip de Milei firmando el pacto tecnológico"
+   ],
+   "gancho_alternativo": "Utilizar un clip de un opositor diciendo que Argentina está 'aislada' y luego cortar a una imagen de la firma del pacto tecnológico, con un subtítulo irónico como 'ARGENTINA EN EL TOP 5 MUNDIAL'"
+  },
+  "final:cloudflare-llama-3.3-70b→gemini": {
+   "puntajes": {
+    "se_entiende_solo": 8,
+    "gracia": 7,
+    "gancho": 9,
+    "chicana_pertinente": 8,
+    "remate": 8,
+    "veracidad": 10,
+    "ritmo": 9,
+    "hilo": 9,
+    "refutacion": 8,
+    "variedad_de_voces": 9,
+    "arranque": 10,
+    "voz": 9,
+    "subtitulos": 8,
+    "prontuario": 10,
+    "globos": 8,
+    "payaso": 7,
+    "cierre": 10,
+    "blanco": 9,
+    "aprobacion": 10,
+    "no_repetir": 8,
+    "duracion": 9
+   },
+   "total": 8.5,
+   "no_funciona": [
+    "La transición entre el bloque de la foto oficial y el bloque del pacto tecnológico podría ser más suave.",
+    "El uso del modo pauta activado en el clip de Radio 10 podría ser más explícito.",
+    "La aparición del sello 'TOP 5 MUNDIAL' podría ser más destacada."
+   ],
+   "arreglos": [
+    "Agregar un breve comentario de transición entre el bloque de la foto oficial y el bloque del pacto tecnológico para mejorar la fluidez.",
+    "Aumentar el tamaño y la duración del modo pauta activado en el clip de Radio 10 para que sea más visible.",
+    "Agregar un efecto de zoom o destacar el sello 'TOP 5 MUNDIAL' para que sea más notorio."
+   ],
+   "chistes_mejores": [
+    "Agregar un comentario irónico sobre la 'desesperación' de Milei por la foto, destacando su ubicación entre Trump y Xi Jinping.",
+    "Incluir un clip de un opositor diciendo que Argentina está 'aislada' y luego mostrar la firma del pacto tecnológico con EE.UU. para contrastar.",
+    "Agregar un globo de pensamiento con un comentario sobre la 'sonrisa' de Trump y la ubicación de Milei en la foto oficial."
+   ],
+   "gancho_alternativo": "Comenzar con un clip de un opositor diciendo que Milei está 'desesperado' por una foto con Trump y luego cortar a la foto oficial del G20, destacando su ubicación entre Trump y Xi Jinping."
+  }
+ },
+ "errores": [
+  "qwen/qwen3.8-27b→nvidia/nemotron-3-ultra-550b-a55b:free: 413 Client Error: Payload Too Large for url: https://api.groq.com/openai/v1/chat/completions",
+  "final:qwen/qwen3.8-27b→gemini: 413 Client Error: Payload Too Large for url: https://api.groq.com/openai/v1/chat/completions"
+ ],
+ "fuera_de_tema": {
+  "clip-mitre-20261214-0806-0": "Trata sobre la independencia del Banco Central y emisión monetaria, tema ajeno a la cumbre del G20 y las relaciones exteriores.",
+  "clip-radio10-20261214-0846-0": "Es una parodia humorística que habla de copas intercontinentales de fútbol.",
+  "clip-rivadavia-20261214-1620-0": "Habla sobre el contenido ideológico del discurso de Milei sobre desregulación económica, no sobre la foto ni el aislamiento diplomático.",
+  "clip-rivadavia-20261214-1621-1": "Refiere a la declaración de organizaciones terroristas coordinada con Estados Unidos, no al tema de la foto del G20 ni los acuerdos tecnológicos.",
+  "clip-radio10-20261215-0806-0": "Trata sobre obras públicas en la provincia de Buenos Aires en contraposición con el gobierno nacional.",
+  "clip-radio10-20261215-0806-1": "Declaraciones del intendente Barrera sobre una eventual candidatura de Axel Kicillof, tema de política doméstica.",
+  "clip-radio10-20261215-0845-0": "Trata sobre un caso policial/judicial ajeno al tema internacional.",
+  "clip-radio10-20261215-1124-0": "Critica el contenido del discurso económico de Milei ante el foro, pero no aborda el debate sobre la foto ni la ubicación protocolar.",
+  "clip-rivadavia-mediodia-20261215-1420-0": "Analiza cuestiones institucionales del Congreso y Tesoro de EE.UU. sobre asistencia financiera y la disputa con China, sin tocar la foto del G20.",
+  "clip-rivadavia-mediodia-20261215-1420-1": "Aborda la política exterior de Lula da Silva respecto a Canadá y el Mercosur."
+ },
+ "votos": {
+  "gemini": [
+   8.71
+  ]
+ },
+ "ganador": "gemini",
+ "finales": {
+  "gemini": {
+   "escaleta": {
+    "historia": "La oposición militó que Argentina está 'aislada' y que Milei iba 'desesperado por una foto' al G20; en la foto oficial quedó ubicado justo entre Trump y Xi Jinping, y además Argentina cerró un pacto tecnológico que solo tienen 5 países en el mundo.",
+    "duracion_estimada_seg": 90,
+    "gancho": {
+     "planteo": {
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 0.0,
+      "hasta": 17.0,
+      "frase": "La Argentina está en un momento internacional horrible, gato... Desesperado por buscar una foto con Trump."
+     },
+     "golpe": {
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 15.5,
+      "hasta": 19.5,
+      "texto_en_color": "AL MEDIO DE LOS DOS GROSOS ✔"
+     },
+     "por_que": "Arranca directo con la furia del opositor en gris ('horrible, gato' y 'desesperado por la foto'), y corta seco al plano real en color: Milei ubicado justo entre EE.UU. y China."
+    },
+    "momento_clave": {
+     "clip": "clip-radio10-20261214-1006-2",
+     "frase": "Desesperado por buscar una foto con Trump.",
+     "ya_en_gancho": true
+    },
+    "bloques": [
+     {
+      "tipo": "clip",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 13.1,
+      "hasta": 17.0,
+      "aparicion": "modo_pauta",
+      "texto_aparicion": "MODO PAUTA ACTIVADO",
+      "en_seg": 13.5,
+      "globo": null,
+      "por_que": "Frase clave en gris con el cartel de modo pauta activado en pantalla mientras habla."
+     },
+     {
+      "tipo": "rebobinar",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 13.1,
+      "hasta": 17.0,
+      "por_que": "Rebobinado corto con sonido de cassette y zoom brusco a la cara del conductor para fijar el momento clave."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 10.3,
+      "hasta": 26.6,
+      "aparicion": null,
+      "globo": null,
+      "por_que": "Primera voz a color: desmiente el aislamiento mostrando la ubicación preferencial en la foto oficial y la charla de Trump al terminar."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-rivadavia-20261214-1621-2",
+      "desde": 0.0,
+      "hasta": 9.8,
+      "aparicion": "subtitulo_ironico",
+      "texto_aparicion": "SUERTE O PROTOCOLO 🤷‍♂️",
+      "en_seg": 4.0,
+      "globo": null,
+      "por_que": "Segunda voz coral (Viale) ratificando que quedó al lado de Trump y Xi Jinping."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-radio10-20261215-1124-1",
+      "desde": 9.5,
+      "hasta": 21.9,
+      "aparicion": null,
+      "globo": null,
+      "por_que": "Segunda mentira opositora en gris: Duggan diciendo que es 'uno de los peores momentos de relaciones internacionales'."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-mitre-20261215-1001-0",
+      "desde": 0.0,
+      "hasta": 26.0,
+      "aparicion": "sello",
+      "texto_aparicion": "TOP 5 MUNDIAL ✔",
+      "en_seg": 15.0,
+      "globo": {
+       "tipo": "pensamiento",
+       "texto": "AISLADOS CON JAPÓN Y FINLANDIA 🤝",
+       "en_seg": 12.0
+      },
+      "por_que": "Golpe de realidad con datos duros: Quirno confirma el pacto tecnológico que solo firmaron 5 potencias en el mundo."
+     },
+     {
+      "tipo": "voz",
+      "texto": "Aislamiento total: Argentina entra al club exclusivo de cinco potencias y cierra 3.500 millones de dólares para inteligencia artificial.",
+      "imagenes": [
+       "clip:clip-observador-20261214-1557-0@15.5-19.1",
+       "clip:clip-mitre-20261215-0724-0@4.4-22.2"
+      ],
+      "por_que": "Locución corta y picante sobre imágenes reales de la cumbre y del anuncio del acuerdo bilateral."
+     }
+    ],
+    "remate": {
+     "clip": "clip-radio10-20261215-1124-2",
+     "desde": 10.6,
+     "hasta": 22.0,
+     "texto_cartel": "LA RANURA DE LA SONRISA 😂",
+     "como": "El analista en gris queriendo minimizar el logro diciendo que miran el mundo 'por la ranura de la sonrisa que le dirige Trump'. Zoom brusco en 'sonrisa', cartel irónico y cierre seco con logo animado."
+    },
+    "chicanas": [
+     {
+      "texto": "Militaron que iba desesperado por una foto y terminó parado en el medio de las dos potencias del planeta.",
+      "tema": "Relato de desesperación vs. Ubicación real en la foto oficial G20",
+      "fuente": "clip-observador-20261214-1557-0 @ 15.5-19.1"
+     },
+     {
+      "texto": "Dijeron que era el 'peor momento de relaciones de la historia' y Argentina firmó un pacto tecnológico que en todo el continente solo tenemos nosotros.",
+      "tema": "Aislamiento internacional vs. Pacto tecnológico exclusivo",
+      "fuente": "clip-mitre-20261215-1001-0 @ 6.4-26.0"
+     }
+    ],
+    "miniatura": {
+     "titular": "DESESPERADO QUEDÓ ATRÁS DE TRUMP",
+     "composicion": "Adelante: Conductor de Radio 10 en escala de grises ridiculizado con zócalo MODO PAUTA. Atrás: Foto oficial del G20 a todo color con zoom a Milei entre Trump y Xi Jinping."
+    },
+    "falta_material": [
+     "Imagen oficial en alta resolución y limpia de zócalos de la foto del G20 para la gráfica de la miniatura."
+    ],
+    "decisiones": [
+     "Ajuste de repetidos: Se consolidó la aparición de clip-radio10-20261214-1006-2 en los bloques usando únicamente el tramo de 13.1 a 17.0 más su rebobinado, eliminando la duplicación en bloques anteriores.",
+     "Imágenes para la voz en off: Se reemplazó la imagen fija de estudio por clip-mitre-20261215-0724-0 (cobertura del anuncio del pacto) junto a la foto de la cumbre.",
+     "Dosis de efectos: Se ajustó el ritmo visual para no saturar con apariciones simultáneas y mantener fluidez."
+    ]
+   },
+   "control": [
+    "el clip del gancho (clip-radio10-20261214-1006-2) aparece 2 veces más en los bloques: ya está en el gancho, el momento clave y el remate; en los bloques va como mucho UNA vez más y con otro tramo"
+   ],
+   "observaciones": [
+    "bloque 7: la imagen clip-mitre-20261215-0724-0 es un estudio de radio/TV; para la voz en off van imágenes del HECHO (la foto, el acto) o personas nombradas, no un estudio"
+   ]
+  }
+ },
+ "control_final": [
+  "el clip del gancho (clip-radio10-20261214-1006-2) aparece 2 veces más en los bloques: ya está en el gancho, el momento clave y el remate; en los bloques va como mucho UNA vez más y con otro tramo"
+ ],
+ "final": {
+  "historia": "La oposición militó que Argentina está 'aislada' y que Milei iba 'desesperado por una foto' al G20; en la foto oficial quedó ubicado justo entre Trump y Xi Jinping, y además Argentina cerró un pacto tecnológico que solo tienen 5 países en el mundo.",
+  "duracion_estimada_seg": 90,
+  "gancho": {
+   "planteo": {
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 0.0,
+    "hasta": 17.0,
+    "frase": "La Argentina está en un momento internacional horrible, gato... Desesperado por buscar una foto con Trump."
+   },
+   "golpe": {
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 15.5,
+    "hasta": 19.5,
+    "texto_en_color": "AL MEDIO DE LOS DOS GROSOS ✔"
+   },
+   "por_que": "Arranca directo con la furia del opositor en gris ('horrible, gato' y 'desesperado por la foto'), y corta seco al plano real en color: Milei ubicado justo entre EE.UU. y China."
+  },
+  "momento_clave": {
+   "clip": "clip-radio10-20261214-1006-2",
+   "frase": "Desesperado por buscar una foto con Trump.",
+   "ya_en_gancho": true
+  },
+  "bloques": [
+   {
+    "tipo": "clip",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 13.1,
+    "hasta": 17.0,
+    "aparicion": "modo_pauta",
+    "texto_aparicion": "MODO PAUTA ACTIVADO",
+    "en_seg": 13.5,
+    "globo": null,
+    "por_que": "Frase clave en gris con el cartel de modo pauta activado en pantalla mientras habla."
+   },
+   {
+    "tipo": "rebobinar",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 13.1,
+    "hasta": 17.0,
+    "por_que": "Rebobinado corto con sonido de cassette y zoom brusco a la cara del conductor para fijar el momento clave."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 10.3,
+    "hasta": 26.6,
+    "aparicion": null,
+    "globo": null,
+    "por_que": "Primera voz a color: desmiente el aislamiento mostrando la ubicación preferencial en la foto oficial y la charla de Trump al terminar."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-rivadavia-20261214-1621-2",
+    "desde": 0.0,
+    "hasta": 9.8,
+    "aparicion": "subtitulo_ironico",
+    "texto_aparicion": "SUERTE O PROTOCOLO 🤷‍♂️",
+    "en_seg": 4.0,
+    "globo": null,
+    "por_que": "Segunda voz coral (Viale) ratificando que quedó al lado de Trump y Xi Jinping."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-radio10-20261215-1124-1",
+    "desde": 9.5,
+    "hasta": 21.9,
+    "aparicion": null,
+    "globo": null,
+    "por_que": "Segunda mentira opositora en gris: Duggan diciendo que es 'uno de los peores momentos de relaciones internacionales'."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-mitre-20261215-1001-0",
+    "desde": 0.0,
+    "hasta": 26.0,
+    "aparicion": "sello",
+    "texto_aparicion": "TOP 5 MUNDIAL ✔",
+    "en_seg": 15.0,
+    "globo": {
+     "tipo": "pensamiento",
+     "texto": "AISLADOS CON JAPÓN Y FINLANDIA 🤝",
+     "en_seg": 12.0
+    },
+    "por_que": "Golpe de realidad con datos duros: Quirno confirma el pacto tecnológico que solo firmaron 5 potencias en el mundo."
+   },
+   {
+    "tipo": "voz",
+    "texto": "Aislamiento total: Argentina entra al club exclusivo de cinco potencias y cierra 3.500 millones de dólares para inteligencia artificial.",
+    "imagenes": [
+     "clip:clip-observador-20261214-1557-0@15.5-19.1",
+     "clip:clip-mitre-20261215-0724-0@4.4-22.2"
+    ],
+    "por_que": "Locución corta y picante sobre imágenes reales de la cumbre y del anuncio del acuerdo bilateral."
+   }
+  ],
+  "remate": {
+   "clip": "clip-radio10-20261215-1124-2",
+   "desde": 10.6,
+   "hasta": 22.0,
+   "texto_cartel": "LA RANURA DE LA SONRISA 😂",
+   "como": "El analista en gris queriendo minimizar el logro diciendo que miran el mundo 'por la ranura de la sonrisa que le dirige Trump'. Zoom brusco en 'sonrisa', cartel irónico y cierre seco con logo animado."
+  },
+  "chicanas": [
+   {
+    "texto": "Militaron que iba desesperado por una foto y terminó parado en el medio de las dos potencias del planeta.",
+    "tema": "Relato de desesperación vs. Ubicación real en la foto oficial G20",
+    "fuente": "clip-observador-20261214-1557-0 @ 15.5-19.1"
+   },
+   {
+    "texto": "Dijeron que era el 'peor momento de relaciones de la historia' y Argentina firmó un pacto tecnológico que en todo el continente solo tenemos nosotros.",
+    "tema": "Aislamiento internacional vs. Pacto tecnológico exclusivo",
+    "fuente": "clip-mitre-20261215-1001-0 @ 6.4-26.0"
+   }
+  ],
+  "miniatura": {
+   "titular": "DESESPERADO QUEDÓ ATRÁS DE TRUMP",
+   "composicion": "Adelante: Conductor de Radio 10 en escala de grises ridiculizado con zócalo MODO PAUTA. Atrás: Foto oficial del G20 a todo color con zoom a Milei entre Trump y Xi Jinping."
+  },
+  "falta_material": [
+   "Imagen oficial en alta resolución y limpia de zócalos de la foto del G20 para la gráfica de la miniatura."
+  ],
+  "decisiones": [
+   "Ajuste de repetidos: Se consolidó la aparición de clip-radio10-20261214-1006-2 en los bloques usando únicamente el tramo de 13.1 a 17.0 más su rebobinado, eliminando la duplicación en bloques anteriores.",
+   "Imágenes para la voz en off: Se reemplazó la imagen fija de estudio por clip-mitre-20261215-0724-0 (cobertura del anuncio del pacto) junto a la foto de la cumbre.",
+   "Dosis de efectos: Se ajustó el ritmo visual para no saturar con apariciones simultáneas y mantener fluidez."
+  ]
+ },
+ "roles": {
+  "gemini": [
+   "critica",
+   "edita"
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b:free": [
+   "escribe"
+  ],
+  "qwen/qwen3.8-27b": [
+   "critica"
+  ],
+  "cloudflare-llama-3.3-70b": [
+   "critica"
+  ]
+ },
+ "juicio": {
+  "ias": {
+   "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "veredicto": "suma",
+    "aporto": [
+     "Estructura inicial del guion muy bien armada con gancho, chicanas y remate claros.",
+     "Buena identificación de la historia principal (relato de aislamiento vs. foto G20 y pacto tecnológico)."
+    ],
+    "resto": [
+     "El recorte del gancho inicial omitió el arranque furibundo opositor que le daba más fuerza a la ironía.",
+     "Algunas chicanas y globos quedaron algo genéricos o desaprovechados en su propuesta original."
+    ],
+    "rol": [
+     "escribe"
+    ],
+    "banco": false,
+    "por_que": "Cumple un excelente rol generando el primer borrador y la estructura base del video."
+   },
+   "gemini": {
+    "veredicto": "suma",
+    "aporto": [
+     "Críticas quirúrgicas detectando exactamente dónde fallaba el recorte de tiempos y qué clips rendían mejor.",
+     "Chicanas mucho más afiladas y rioplatenses ('si este es el peor momento de la historia, traeme la copita del mundo de la diplomacia').",
+     "Escaleta final ganadora, muy bien pulida, ordenando bloques, apariciones y correcciones."
+    ],
+    "resto": [
+     "Deslizó un detalle menor en el bloque 7 al incluir un clip de estudio de radio para la voz en off en lugar de imágenes puras del hecho."
+    ],
+    "rol": [
+     "critica",
+     "edita"
+    ],
+    "banco": false,
+    "por_que": "Es la IA clave para el control de calidad, el remate humorístico y la edición final de la escaleta."
+   },
+   "cloudflare-llama-3.3-70b": {
+    "veredicto": "neutral",
+    "aporto": [
+     "Sugerencias válidas sobre reforzar el contraste visual entre el relato opositor y la firma del pacto."
+    ],
+    "resto": [
+     "Críticas demasiado genéricas y abstractas ('la transición podría ser más suave', 'aparición más destacada') que no aportan valor concreto a la edición."
+    ],
+    "rol": [
+     "escribe"
+    ],
+    "banco": false,
+    "por_que": "Como revisora aporta poco porque no entra en el detalle fino de los fragmentos, pero puede servir para proponer variantes de borradores iniciales."
+   },
+   "qwen/qwen3.8-27b": {
+    "veredicto": "resta",
+    "aporto": [],
+    "resto": [
+     "Fallo técnico total (Error 413: Payload Too Large) en ambas intervenciones de la sesión."
+    ],
+    "rol": [],
+    "banco": true,
+    "por_que": "No pudo procesar las solicitudes por limitaciones de tamaño de contexto/payload y no generó ningún aporte."
+   }
+  },
+  "mejorar_sala": [
+   "Truncar o resumir el historial de la sesión enviado a las IAs secundarias para evitar fallos de Payload Too Large (413) como el de Qwen.",
+   "Exigir a las IAs en rol de crítica que citen timestamps concretos y frases específicas en lugar de emitir comentarios genéricos como 'transición más suave'.",
+   "Añadir una regla explícita en la edición final para verificar que las imágenes de locución (voz en off) correspondan a imágenes de cobertura del hecho y no a planos de conductores en estudio."
+  ]
+ }
+}
