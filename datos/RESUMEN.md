@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 15/12/2026 11:36_
+_Actualizado: 15/12/2026 14:06_
 
 **Reels publicados:** 15 · **Reels por día ahora:** 3
 
@@ -46,7 +46,7 @@ _Actualizado: 15/12/2026 11:36_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| largo | 7 | 60% |
+| largo | 7 | 62% |
 | corto | 9 | 47% |
 | extendido | 15 | 35% |
 | medio | 12 | 33% |
@@ -58,14 +58,14 @@ _Actualizado: 15/12/2026 11:36_
 | 08:30 | 3 | 65% |
 | 21:30 | 17 | 54% |
 | 18:30 | 8 | 52% |
+| 13:00 | 9 | 50% |
 | 16:00 | 7 | 48% |
-| 13:00 | 9 | 47% |
 
 ## Voz
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| gemini:Fenrir | 24 | 65% |
+| gemini:Fenrir | 24 | 66% |
 | gemini:Laomedeia | 5 | 50% |
 | es-AR-ElenaNeural | 1 | 50% |
 | gemini:Charon | 6 | 50% |
@@ -88,7 +88,7 @@ _Actualizado: 15/12/2026 11:36_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
-| figura | 3 | 60% |
+| figura | 3 | 61% |
 | rol | 1 | 47% |
 | nombre | 1 | 40% |
 | conductor | 3 | 35% |
@@ -97,8 +97,8 @@ _Actualizado: 15/12/2026 11:36_
 
 | Opción | Usos | Tasa de éxito |
 |---|---|---|
+| medio | 5 | 48% |
 | cierre | 3 | 48% |
-| medio | 5 | 46% |
 | arranque | 2 | 41% |
 
 ## Los 5 mejores reels
@@ -107,4 +107,4 @@ _Actualizado: 15/12/2026 11:36_
 - **0.96** · "Una afiliada denunció que desvalijaron al PAMI con 13 millones en recetas truchas." · alcance 7616 · comentarios 168 · compartidos 259 · [ver](https://www.instagram.com/reel/Dg2NliUPIxO/)
 - **0.84** · "Transformaron la ratonera de ñoquis kirchneristas del INJUVE en un centro de capacitación real." · alcance 2219 · comentarios 43 · compartidos 3 · [ver](https://www.instagram.com/reel/Dg3prF4hNTw/)
 - **0.82** · "El kirchnerismo busca desesperadamente cualquier salvavidas internacional para que la jefa no se quede afuera de las boletas en 2027." · alcance 337 · comentarios 0 · compartidos 1 · [ver](https://www.instagram.com/reel/DgvUoKXBrhi/)
-- **0.76** · "La AM 750 defiende cubiertas a 300 dólares para esquilmarte el sueldo." · alcance 1978 · comentarios 22 · compartidos 4 · [ver](https://www.instagram.com/reel/Dg2rVfVNaDj/)
+- **0.78** · "La AM 750 defiende cubiertas a 300 dólares para esquilmarte el sueldo." · alcance 2029 · comentarios 22 · compartidos 4 · [ver](https://www.instagram.com/reel/Dg2rVfVNaDj/)
