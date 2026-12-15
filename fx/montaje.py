@@ -767,7 +767,26 @@ class Montaje:
             except Exception as ex:
                 print("bloque %d (%s) no se pudo armar: %s" % (k + 1, b.get("tipo"), str(ex)[:300]))
         self.remate(e.get("remate") or {})
-        # cierre: solo el logo animado
+        # guía v5.1 §2.4: CTA en texto fijo (2,5 s) sobre el último cuadro, y después el logo animado
+        cta = limpio(e.get("cta"))
+        if cta:
+            P.sh(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.3", "-i", P.segs[-1], "-frames:v", "1", os.path.join(self.tmp, "fondo_cta.jpg")])
+            lineas = self._partir(cta.upper(), 26)
+
+            def dib(im, d, t):
+                k = back(t / 0.3)
+                d.rectangle((0, 0, W, H), fill=(0, 0, 0, 170))
+                y = H // 2 - len(lineas) * 40
+                for i, l in enumerate(lineas):
+                    sz = max(1, int(62 * min(1, k)))
+                    tw = d.textlength(l, font=fA(sz))
+                    d.text(((W - tw) / 2, y), l, font=fA(sz), fill=AMA if i == 0 else BLA, stroke_width=5, stroke_fill=NEG)
+                    y += 80
+            capa = self.capas("cta", 2.6, dib)
+            self.pieza("cta", ["-loop", "1", "-i", os.path.join(self.tmp, "fondo_cta.jpg"), "-f", "lavfi", "-t", "2.6", "-i",
+                               "anullsrc=r=%d:cl=stereo" % SR], "[0:v]scale=%d:%d,setsar=1,fps=%d,%s[b]" % (W, H, FPS, P.MARCA),
+                       capa, [("ding", 0.1)], audio="1:a", dur=2.6)
+        # cierre: el logo animado
         P.sh(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.5", "-i", P.segs[-1], "-frames:v", "1", os.path.join(self.tmp, "fondo_fin.jpg")])
         P.cierre_logo(os.path.join(self.tmp, "fin"), 2.4, os.path.join(self.tmp, "fondo_fin.jpg"))
         P.run("cierre", ["-framerate", str(FPS), "-i", os.path.join(self.tmp, "fin_f/%03d.jpg"), "-f", "lavfi", "-t", "2.4", "-i",
@@ -805,6 +824,10 @@ def main():
     ruta = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != "ultima" else ultima_sala()
     d = json.load(open(ruta, encoding="utf-8"))
     esc = d.get("final") or d
+    if d.get("control_final"):
+        # guía v5.1 §8: si algo no pasa el control, no se arma (y menos se manda)
+        print("NO SE ARMA: la escaleta no pasó el control: %s" % "; ".join(d["control_final"]))
+        return
     nombre = os.path.splitext(os.path.basename(ruta))[0]
     salida = sys.argv[2] if len(sys.argv) > 2 else os.path.join(RAIZ, "datos", "pruebas", "informe-%s.mp4" % nombre)
     out = Montaje(esc, nombre).armar(salida)

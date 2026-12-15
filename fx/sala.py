@@ -263,7 +263,7 @@ EJEMPLO DE TONO (otro tema, inventado, solo para mostrar el ritmo):
  coral: tres periodistas distintos diciendo "el dólar está planchado" / "no se movió" / "récord de calma"; entre cada uno, rebobinado
  a "en marzo explota". Remate: su frase una última vez, zoom brusco a su cara, cartel "ABRIL TAMBIÉN TE ESPERA"."""
 
-# 15/12: el editor (fx/montaje.py) arma el video SOLO con lo que está en esta escaleta: cada cosa tiene que poder hacerse.
+# 15/12: guía maestra v5.1 — el editor (fx/montaje.py) arma el video SOLO con lo que está en esta escaleta: cada cosa tiene que poder hacerse.
 APARICIONES = {
     "modo_pauta": "cartel chico 'MODO PAUTA ACTIVADO' que se prende sobre el que habla mientras dice algo contra el gobierno",
     "subtitulo_ironico": "texto nuestro corto y picante abajo, sobre el clip (en texto_aparicion)",
@@ -290,7 +290,11 @@ FORMATO_ESCALETA = """{
  ],
  "remate": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_cartel": "<cartel final corto, opcional>", "como": "..."},
  "chicanas": [{"texto": "...", "tema": "<de qué hecho del informe habla>", "fuente": "<clip id o fuente del hecho>"}],
- "miniatura": {"titular": "<3-5 palabras, sin doble sentido>", "composicion": "<quién adelante, quién atrás>"},
+ "ficha_de_prueba": {"afirmacion_central": "...", "clip_declaracion": "<clip id, medio, fecha, segundo>", "contraprueba": "<clip/dato + fuente>",
+                     "riesgo_legal": "BAJO|MEDIO|ALTO", "frase_textual_intocable": "...", "fuente_al_pie": "..."},
+ "cta": "<un CTA del banco §2.4 según formato, en texto fijo al final>",
+ "viralidad": {"gancho": <1-5>, "prueba": <1-5>, "compartibilidad": <1-5>},
+ "miniatura": {"titular": "<3 palabras de golpe (regla 3-2-1), sin doble sentido>", "composicion": "<16:9 y 9:16 según §4: caras reales (cuadro del clip con la expresión propicia) + dato/objeto + contraste>"},
  "falta_material": ["<lo que haría falta conseguir para que sea perfecto, si algo>"]
 }
 GLOBOS: con criterio, solo donde suman risa y sin cansar: 0 a 2 por video, nunca tapando la prueba.
@@ -389,9 +393,9 @@ def contexto_texto(ctx, corto=False):
         L.append("· %s | %s | %s | bando: %s | video: %s | dura %.0fs" % (cl["id"], cl["medio"], cl["quien"], cl["bando"],
                                                                         "SÍ" if cl["video"] else "NO", cl["dur"]))
         L.append("  " + cl["texto_con_tiempos"])
-    if not corto:   # 15/12: la hoja de ruta v2 del dueño es LA regla del formato
+    if not corto:   # 15/12: la GUÍA MAESTRA v5.1 del dueño es la ÚNICA regla del formato
         try:
-            L += ["", open(os.path.join(CARP, "hoja_de_ruta_v2.md"), encoding="utf-8").read()]
+            L += ["", open(os.path.join(CARP, "guia_maestra_v5_1.md"), encoding="utf-8").read()]
         except Exception:
             pass
         if ctx.get("formato"):
@@ -508,6 +512,20 @@ def control(esc, ctx):
     gol = (esc.get("gancho") or {}).get("golpe") or {}
     if gol.get("clip"):
         ver_clip(gol["clip"], gol.get("desde"), gol.get("hasta"), "gancho (golpe)")
+    # guía v5.1 §2.5 y §5: sin prueba no se produce; sin ficha de prueba no se aprueba
+    vir = esc.get("viralidad") or {}
+    try:
+        if float(vir.get("prueba", 3)) <= 2:
+            prob.append("[FALTA PRUEBA] la prueba vale %s: no se produce (guía §2.5)" % vir.get("prueba"))
+    except Exception:
+        pass
+    ficha = esc.get("ficha_de_prueba") or {}
+    faltan = [k for k in ("afirmacion_central", "clip_declaracion", "contraprueba", "riesgo_legal", "frase_textual_intocable", "fuente_al_pie")
+              if not str(ficha.get(k) or "").strip()]
+    if faltan:
+        prob.append("ficha de prueba incompleta (guía §5): falta %s" % ", ".join(faltan))
+    if not str(esc.get("cta") or "").strip():
+        obs.append("falta el CTA del cierre (guía §2.4)")
     # 15/12: el clip del gancho no se vuelve a pasar entero en los bloques (ya va en gancho, momento clave y remate)
     pl_id = (g.get("planteo") or {}).get("clip")
     usos = sum(1 for b in esc.get("bloques") or [] if b.get("clip") == pl_id and b.get("tipo") in ("clip", "rebobinar"))
@@ -567,8 +585,11 @@ def menu_caminos(c, ctx):
     pedido = (contexto_texto(ctx) + "\n\nETAPA 1 (diagnóstico): proponé 2 o 3 CAMINOS del catálogo (formatos A-E o combinación) "
               "para este tema. Para cada uno: formato, la historia en una línea, el gancho (frase exacta + clip), qué material de la "
               "lista usa, qué material FALTA conseguir (y si sin eso no se puede), y por qué funcionaría. Ordenalos del mejor al peor. JSON: "
-              '{"caminos": [{"formato": "A|B|C|D|E|combinación", "titulo": "...", "historia": "...", "gancho": "...", '
-              '"usa": ["<clip id>"], "falta": ["..."], "se_puede_hoy": true|false, "por_que": "..."}]}')
+              "Para cada camino además: escala de viralidad §2.5 (G/P/C de 1 a 5), riesgo legal, CTA, y la respuesta a "
+              "'¿por qué alguien compartiría esto?'. Si no hay respuesta concreta, ese camino no se propone. JSON: "
+              '{"caminos": [{"formato": "A|B|C|D|E|combinación (máx. 2)", "titulo": "...", "historia": "...", "gancho": "...", '
+              '"usa": ["<clip id>"], "falta": ["..."], "se_puede_hoy": true|false, "viralidad": {"G": 1, "P": 1, "C": 1}, '
+              '"riesgo_legal": "BAJO|MEDIO|ALTO", "cta": "...", "por_que_se_comparte": "...", "por_que": "..."}]}')
     return gemini(c, SISTEMA, pedido, 0.6)
 
 
