@@ -1,0 +1,82 @@
+{
+"id": "am750-20261215-172144",
+"fecha": "2026-12-15T17:21:44-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 17:21",
+"resumen": "El conductor Diego García Sáez abre su programa 'Damos la vuelta' cuestionando duramente los datos de inflación y canasta básica publicados por el INDEC, tildándolos de mentirosos. Critica el viaje de Javier Milei a Estados Unidos y su sintonía con Donald Trump, contraponiéndolo nostálgicamente con la cancelación de la deuda al FMI en la época kirchnerista.",
+"hablantes": [
+"Diego García Sáez (conductor)",
+"Balmiro Mainetti (columnista)",
+"Flor Alcorta (columnista)",
+"Chiqui de Mateo (columnista)"
+],
+"argumentos": [
+{
+"tesis": "Los datos de baja inflacionaria y mejora económica del INDEC son mentirosos y la situación social es desesperante.",
+"quien": "Diego García Sáez",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la canasta básica alimentaria bajó por primera vez en 11 meses",
+"canasta básica se contrajo 0,5% en noviembre",
+"familia tipo necesitó ingresos por casi 1.700.000 pesos para no ser pobre"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:05",
+"fin": "09:23",
+"quien": "Diego García Sáez",
+"cita": "Obviamente que muchos de ustedes, tal vez del otro lado, me dicen, pero lo está diciendo el INDEC. No es el mismo INDEC que hasta hace, no sé, 20 años, ¿se acuerdan? Había una inflación que hoy senadora Patricia Bullrich salía con un papelito y decía, el INDEC miente. ¿Se acuerdan, no?",
+"tipo": "chicana",
+"tema": "Desconfianza en los datos del INDEC",
+"por_que_explota": "Invalida las estadísticas oficiales del gobierno actual usando los antecedentes de la propia oposición, generando indignación en los oyentes oficialistas.",
+"respuesta_posible": "El INDEC actual recuperó total credibilidad técnica y metodológica, auditado por organismos internacionales, a diferencia del intervenido durante el kirchnerismo.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 545.0,
+"fin_s": 563.0,
+"clip": "clip-am750-20261215-1721-0"
+},
+{
+"inicio": "06:20",
+"fin": "06:42",
+"quien": "Diego García Sáez",
+"cita": "Qué increíble pensar que hace 20 años nos deshacíamos del Fondo Monetario Internacional, un 15 de diciembre. Recuerdo aquel día, Néstor Kirchner decía prieten el botón porque le vamos a pagar al Fondo Monetario Internacional. Y hoy estamos pasando la gorra, mendigando, a ver si el riesgo país baja y si nos prestan algún billete.",
+"tipo": "indignacion",
+"tema": "Comparación nostálgica con el pago al FMI",
+"por_que_explota": "Contrasta la gestión actual con el relato kirchnerista histórico para golpear sobre la deuda externa y el riesgo país.",
+"respuesta_posible": "Aquel pago se hizo vaciando las reservas del Banco Central y a costa de un festival de emisión que destruyó la moneda.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 380.0,
+"fin_s": 402.0,
+"clip": "clip-am750-20261215-1721-1"
+},
+{
+"inicio": "13:22",
+"fin": "14:05",
+"quien": "Diego García Sáez",
+"cita": "yo querría saber cuánto te gastaste en Mar al Agua ahí donde fuiste a mangar un saludo del presidente tenías que verlo a Lula pasaba Trump por adelante de todos y todos los olfas iban a extenderle la mano el presidente Lula siguió escribiendo no lo saludó se dio el gusto",
+"tipo": "exageracion",
+"tema": "Crítica al viaje de Milei y comparación con Lula",
+"por_que_explota": "Ataca directamente la investidura presidencial y la política exterior del gobierno, generando rechazo en la base libertaria.",
+"respuesta_posible": "El presidente representa a la Argentina en el mundo consiguiendo inversiones y aliados estratégicos clave para salir adelante.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 802.0,
+"fin_s": 845.0,
+"clip": "clip-am750-20261215-1722-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
