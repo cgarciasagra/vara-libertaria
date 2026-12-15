@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/sala_g20.py", "fx/sala.py"]
+    paths: ["datos/sala/pedido.json"]
 jobs:
   sala:
     runs-on: ubuntu-latest
@@ -32,7 +32,7 @@ jobs:
           git config user.email "sala@users.noreply.github.com"
       - name: Sala
         timeout-minutes: 50
-        run: python tools/sala_g20.py
+        run: python tools/sala_tema.py
       - name: Guardar
         if: always()
         run: |
