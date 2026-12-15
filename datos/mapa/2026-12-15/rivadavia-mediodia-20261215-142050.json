@@ -1,0 +1,71 @@
+{
+"id": "rivadavia-mediodia-20261215-142050",
+"fecha": "2026-12-15T14:20:50-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 15/12 a las 14:20",
+"resumen": "En el programa se analizan las fuertes expectativas económicas y los acuerdos bilaterales de la administración de Javier Milei con Estados Unidos, destacando el apoyo incondicional de la gestión de Trump a través de Scott Bessent y contrastándolo con la doble vara geopolítica de Lula da Silva en la región.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El apoyo financiero y político de Estados Unidos al gobierno de Milei no depende del Congreso norteamericano y está blindado.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Atribuciones del presidente Trump en política exterior",
+"Facultades del secretario del Tesoro Scott Bessent"
+]
+},
+{
+"tesis": "Lula da Silva mantiene un doble discurso proteccionista mientras realiza acuerdos bilaterales por conveniencia propia.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Defensa pública del Mercosur",
+"Alianza bilateral con Canadá"
+]
+}
+],
+"momentos": [
+{
+"inicio": "08:19",
+"fin": "08:46",
+"quien": "el conductor",
+"cita": "las atribuciones del presidente Trump en política exterior y las del secretario del Tesoro para apoyar a Argentina no necesitan aprobación del Congreso y los números de los congresistas que eventualmente pudieran oponerse no son suficientes para generar nada la alianza con Argentina en Estados Unidos incluso va más allá del partido republicano por el interés que tienen los Estados Unidos de cara al avance con China.",
+"tipo": "dato",
+"tema": "Apoyo de Estados Unidos sin aval del Congreso",
+"por_que_explota": "Valida con argumentos institucionales norteamericanos que el respaldo financiero y político a Milei es firme y blindado ante la oposición.",
+"respuesta_posible": "El alineamiento internacional rinde frutos reales: EE.UU. apuesta fuerte por Argentina contra el avance chinito.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 499.0,
+"fin_s": 526.0,
+"clip": "clip-rivadavia-mediodia-20261215-1420-0"
+},
+{
+"inicio": "14:21",
+"fin": "14:52",
+"quien": "el conductor",
+"cita": "Fíjense cómo Lula da Silva, político de años, con gran experiencia, el líder de más extenso poder en Latinoamérica sin dudas, cuatro periodos, está haciendo un doble juego. Muy vivo. Porque él hizo una defensa a los gritos del Mercosur, pero está haciendo lo mismo que Milley, haciendo una alianza bilateral con Canadá.",
+"tipo": "chicana",
+"tema": "La hipocresía y doble juego de Lula",
+"por_que_explota": "Muestra la contradicción del progresismo latinoamericano representado por Lula, criticando el libre mercado pero copiando las alianzas bilaterales.",
+"respuesta_posible": "Lula hace discursos para la tribuna pero por atrás hace exactamente lo mismo que cuestiona a Milei.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 861.0,
+"fin_s": 892.0,
+"clip": "clip-rivadavia-mediodia-20261215-1420-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
