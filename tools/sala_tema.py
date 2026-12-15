@@ -27,7 +27,7 @@ def tendencia_referentes(c, horas=48, n=15):
     rec = [v for v in todos if (v.get("fecha") or "") >= lim[:19]]
     rec.sort(key=lambda v: -(v.get("x_promedio") or 0))
     return [{"canal": v.get("canal"), "bando": v.get("bando"), "titulo": v.get("titulo"), "vistas": v.get("vistas"),
-             "x_promedio": v.get("x_promedio"), "formato": v.get("formato")} for v in rec[:n]]
+             "x_promedio": v.get("x_promedio"), "formato": v.get("formato"), "url": v.get("url")} for v in rec[:n]]
 
 
 def radar(c, p, referentes=None):
@@ -63,7 +63,7 @@ def radar(c, p, referentes=None):
               '{"temas": [{"nombre": "<slug corto>", "tema": "<el tema y el contraste en 2-3 frases>", "formato": "A|B|C|D|E|X+Y", '
               '"gancho": "<frase exacta + clip>", "clips": ["<id>"], "palabras": ["<palabras clave para buscar más clips>"], '
               '"viralidad": {"G": 1, "P": 1, "C": 1}, "riesgo_legal": "BAJO|MEDIO|ALTO", "por_que_se_comparte": "...", '
-              '"inspirado_en": "<qué video de referentes lo valida, o null>"}]}')
+              '"inspirado_en": "<el TÍTULO EXACTO de UNO de los videos de referentes de arriba con el que coincide el tema, o null si ninguno>"}]}')
     j = sala.gemini(c, sala.SISTEMA, pedido, 0.5)
     json.dump(j, open(os.path.join(sala.CARP, "radar.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("RADAR", json.dumps(j, ensure_ascii=False)[:5000])
@@ -80,6 +80,11 @@ def auto(c):
     except Exception as e:
         print("aprobación leer: %s" % e)
     refs = tendencia_referentes(c)
+    try:   # guía v5.2 §4: las portadas de Agarrá la Pala que hoy rinden, leídas para la miniatura
+        import portadas_referente
+        portadas_referente.main()
+    except Exception as e:
+        print("portadas_referente: %s" % str(e)[:150])
     print("REFERENTES HOY", json.dumps(refs, ensure_ascii=False)[:1500])
     j = radar(c, {"horas": 30}, refs) or {}
     usados = " ".join(norm(u.get("tema") or "") for u in sala.usados())
@@ -96,12 +101,24 @@ def auto(c):
     if not buenos:
         print("HOY NO HAY TEMA CON PRUEBA (P > 2) Y VIDEO: no se produce (guía §2.5)")
         return None
+    # dueño 15/12: el radar de referentes es para no trabajar a ciegas: primero los temas que coinciden con un video que
+    # HOY rinde en los referentes (título verificado contra la lista), después el resto
+    def ref_de(t):
+        ins = norm(t.get("inspirado_en") or "")[:60]
+        return next((r for r in refs if ins and ins[:40] in norm(r.get("titulo") or "")), None) if ins else None
+    for x in buenos:
+        x["_ref"] = ref_de(x)
+    buenos.sort(key=lambda x: 0 if x["_ref"] else 1)
     t = buenos[0]
     slug = _re.sub(r"[^a-z0-9]+", "-", norm(t.get("nombre") or "informe"))[:40].strip("-")
     p = {"nombre": "%s-%s" % (slug, dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).strftime("%d-%m-%Hh")),
          "tema": t.get("tema"), "palabras": t.get("palabras") or [], "incluir": t.get("clips") or [],
          "formato": t.get("formato"), "horas": 48, "alternativas": [x for x in (j.get("temas") or []) if x is not t][:2],
-         "inspiracion": t.get("inspirado_en") or ""}
+         "inspiracion": ("%s — %s (x%s sobre su promedio) %s" % (t["_ref"]["canal"], t["_ref"]["titulo"], t["_ref"]["x_promedio"],
+                                                                 t["_ref"].get("url") or "")) if t.get("_ref") else
+                        "NINGUNO: ningún tema con prueba coincidía con lo que hoy rinde en los referentes"}
+    for x in p["alternativas"]:
+        x.pop("_ref", None)
     json.dump(p, open(os.path.join(sala.CARP, "pedido.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("PEDIDO AUTOMÁTICO", json.dumps(p, ensure_ascii=False)[:1500])
     return p
@@ -110,6 +127,9 @@ def auto(c):
 def main():
     c = cfg()
     p = json.load(open(os.path.join(sala.CARP, "pedido.json"), encoding="utf-8"))
+    if p.get("etapa") == "portadas_referente":
+        import portadas_referente
+        return portadas_referente.main()
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" or "--auto" in sys.argv or p.get("etapa") == "auto":
         p = auto(c)
         if not p:

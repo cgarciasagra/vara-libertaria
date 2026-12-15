@@ -118,7 +118,7 @@ def enviar(nombre, d, salida):
             t.append("- %s (G%s/P%s/C%s) — %s" % (a.get("nombre"), vv.get("G"), vv.get("P"), vv.get("C"), (a.get("tema") or "")[:200]))
     if ped.get("inspiracion"):
         t.append("")
-        t.append("**Inspirado en lo que tracciona hoy en referentes:** " + ped["inspiracion"][:300])
+        t.append("**Video de referentes que lo inspiró:** " + ped["inspiracion"][:300])
     t.append("")
     t.append("---\nRespondé este mail (o en el Issue):\n- **ok** → aprobado\n- **descartar: motivo** → no sale y el motivo "
              "queda como antecedente de este caso\n- **portada: qué cambiar** → anotado para la portada (máx. 3 rehaceres)")

@@ -406,6 +406,14 @@ def contexto_texto(ctx, corto=False):
             pass
         if ctx.get("formato"):
             L += ["", "FORMATO ELEGIDO POR EL DUEÑO PARA ESTE INFORME: %s. Seguí ESE flujo del catálogo." % ctx["formato"]]
+        try:   # guía v5.2 §4: las portadas de Agarrá la Pala que mejor rindieron, leídas (tools/portadas_referente.py)
+            pr = json.load(open(os.path.join(RAIZ, "datos", "biblioteca", "portadas_referente.json"), encoding="utf-8"))["portadas"]
+            L += ["", "PORTADAS DE AGARRÁ LA PALA QUE MEJOR RINDIERON (x = veces sobre su promedio). Para la 'miniatura': elegí la "
+                      "fórmula del mismo tipo de conflicto que tu guion y escribí NUESTRO gancho con esa lógica (nunca copiar el texto):"]
+            L += ["· x%s | %s | fórmula: %s | texto: %s | armado: %s" % (x.get("x"), x.get("tipo_conflicto"), x.get("formula"),
+                                                                       x.get("texto_exacto"), x.get("armado")) for x in pr[:10]]
+        except Exception:
+            pass
     arch = [] if corto else archivo_para(ctx)
     if arch:
         L += ["", "ARCHIVO (lo que dijeron antes, con video y segundo exacto; usalo de la mejor forma: 'lo que dijo antes vs. lo que "
