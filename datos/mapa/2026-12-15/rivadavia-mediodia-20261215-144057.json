@@ -1,0 +1,61 @@
+{
+"id": "rivadavia-mediodia-20261215-144057",
+"fecha": "2026-12-15T14:40:57-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 15/12 a las 14:40",
+"resumen": "En este tramo de Cristina Sin Vueltas, el equipo analiza el aumento de la presión fiscal de Ingresos Brutos en las provincias en los últimos años a pesar de los pactos fiscales y las dificultades para una reforma impositiva, contrastando con el impulso del gobierno nacional de bajar impuestos.",
+"hablantes": [
+"la conductora Cristina Pérez",
+"un columnista Gustavo"
+],
+"argumentos": [
+{
+"tesis": "Las provincias aumentaron fuertemente la presión fiscal de Ingresos Brutos en contraposición al objetivo de bajar impuestos.",
+"quien": "un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"aumentó prácticamente un 50% en los últimos 15 años"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:12",
+"fin": "16:42",
+"quien": "un columnista",
+"cita": "Simplemente repetimos un poquito los datos de la presión de ingresos brutos sobre la producción. aumentó prácticamente un 50% en los últimos 15 años. Había un mapita para mostrar sobre cómo fueron variando las alícuotas.",
+"tipo": "dato",
+"tema": "Aumento desmedido de Ingresos Brutos provinciales",
+"por_que_explota": "Muestra con datos claros cómo las provincias reventaron a impuestos a la producción en la última década y media, indignando a los contribuyentes.",
+"respuesta_posible": "Las provincias te matan a impuestos mientras el gobierno nacional busca bajar la carga fiscal. Son una máquina de recaudar.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 972.0,
+"fin_s": 1002.0,
+"clip": "clip-rivadavia-mediodia-20261215-1440-0"
+},
+{
+"inicio": "18:00",
+"fin": "18:27",
+"quien": "la conductora Cristina Pérez",
+"cita": "O sea que tenemos el gobierno instando a bajar impuestos y las provincias yendo en sentido contrario.",
+"tipo": "contradiccion",
+"tema": "Nación baja impuestos, las provincias aumentan",
+"por_que_explota": "Pone en evidencia el anclaje provincial que frena cualquier baja de impuestos real para la gente, contrastando la gestión nacional con el festival de tasas locales.",
+"respuesta_posible": "El esfuerzo fiscal lo hace Nación mientras los gobernadores feudales siguen viviendo de cargar al sector privado.",
+"nota": 9,
+"linea": 10,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1080.0,
+"fin_s": 1107.0,
+"clip": "clip-rivadavia-mediodia-20261215-1441-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
