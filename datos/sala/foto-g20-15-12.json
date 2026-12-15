@@ -1,0 +1,525 @@
+{
+ "nombre": "foto-g20-15-12",
+ "diag": [
+  "openrouter gratis: ['meta/muse-ember-1.1:free', '~recursive/flint-latest:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3.5-super-vl:free', '~z-ai/glm-latest:free', 'z-ai/glm-5.3:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free']",
+  "groq 200: ['allam-2-7b', 'canopylabs/orpheus-arabic-saudi', 'canopylabs/orpheus-v1-english', 'meta-llama/llama-prompt-guard-2-22m', 'meta-llama/llama-prompt-guard-2-86m', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'openai/gpt-oss-safeguard-20b', 'qwen/qwen3.8-27b', 'whisper-large-v3', 'whisper-large-v3-turbo']"
+ ],
+ "equipo": [
+  "gemini",
+  "nvidia/nemotron-3-ultra-550b-a55b:free"
+ ],
+ "propuestas": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "historia": "La oposición gritó 'aislado', 'desesperado por una foto' y 'peores relaciones de la historia'; la foto oficial lo pone a Milei entre Trump y Xi, Trump se da vuelta a hablarle y Argentina firma un pacto tecnológico que solo tienen 5 países en el mundo.",
+   "duracion_estimada_seg": 95,
+   "gancho": {
+    "planteo": {
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 9.2,
+     "hasta": 13.1,
+     "frase": "Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump."
+    },
+    "golpe": {
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 10.3,
+     "hasta": 19.1,
+     "texto_en_color": "ENTRE TRUMP Y XI ✔"
+    },
+    "por_que": "Arranca con la frase textual del opositor ('desesperado por una foto', 'ni una bilateral') y el corte inmediato es la realidad en color: Milei ubicado atrás de Trump y entre los dos presidentes más poderosos. El sello chico certifica el ridículo sin tapar la imagen."
+   },
+   "bloques": [
+    {
+     "tipo": "clip",
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 0.0,
+     "hasta": 9.2,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 0.5,
+     "por_que": "El conductor de Radio 10 en gris arranca con 'momento internacional horrible, horrible, horrible' mientras se prende el modo pauta; la repetición 'horrible' tres veces queda expuesta como relato armado."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1659-1",
+     "desde": 0.0,
+     "hasta": 20.2,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 0.5,
+     "por_que": "Raimundi (AM 750) en gris: 'le debe la vida a Trump... entregar Argentina', la pauta cargando mientras suelta la teoría de conspiración sin prueba."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-radio10-20261215-1124-1",
+     "desde": 9.5,
+     "hasta": 18.0,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 0.5,
+     "por_que": "Dugan (Radio 10) en gris: 'uno de los momentos en donde la Argentina tiene peores relaciones internacionales en la historia', lista peleas inventadas; modo pauta activo durante toda la frase."
+    },
+    {
+     "tipo": "rebobinar",
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 11.2,
+     "hasta": 13.1,
+     "por_que": "Rebobina justo 'desesperado por buscar una foto con Trump' y lo repite con zoom brusco a su cara; el contraste con lo que viene después hace el chiste solo."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-rivadavia-20261214-1621-2",
+     "desde": 0.0,
+     "hasta": 9.8,
+     "aparicion": "zoom_brusco",
+     "texto_aparicion": "",
+     "en_seg": 2.4,
+     "por_que": "Viale (Rivadavia, color) dice 'la foto que consigue... justo queda atrás de Trump y de Xi Jinping, o tuvo mucha suerte o lo ubicaron muy bien'; zoom brusco en 'ubicaron muy bien' remata la ironía."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 19.1,
+     "hasta": 26.6,
+     "aparicion": "sello",
+     "texto_aparicion": "TRUMP LE HABLA ✔",
+     "en_seg": 19.5,
+     "por_que": "El Observador (color) confirma: 'Trump se da vuelta y le habla cuando termina la foto oficial'; sello chico en esquina valida el dato sin tapar la imagen."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-mitre-20261215-1001-0",
+     "desde": 0.0,
+     "hasta": 16.5,
+     "aparicion": "sello",
+     "texto_aparicion": "SOLO 5 PAÍSES ✔",
+     "en_seg": 6.4,
+     "por_que": "Quirno (Mitre, color) en off: 'pacto tecnológica... firmado por solamente cinco países... y ahora Argentina primer país del continente'; sello certifica el logro concreto que desarma 'aislado'."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-mitre-20261215-1002-1",
+     "desde": 7.4,
+     "hasta": 13.4,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "NO ERA DESESPERACIÓN, ERA NIVEL",
+     "en_seg": 8.0,
+     "por_que": "Quirno: 'profundidad de relaciones que no se necesita la foto formal ni una reunión formal'; subtítulo irónico contesta directo al 'desesperado por una foto' del gancho."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-mitre-20261215-1005-1",
+     "desde": 0.0,
+     "hasta": 7.1,
+     "aparicion": "sello",
+     "texto_aparicion": "GRANDES LIGAS ⚾",
+     "en_seg": 3.5,
+     "por_que": "Entrevistado (Mitre, color): 'Argentina está jugando el partido y está jugando en la Grande Liga'; sello cierra el bloque de realidad con la metáfora deportiva que entiende cualquiera."
+    },
+    {
+     "tipo": "voz",
+     "texto": "Firmaron 3.500 millones para IA, Caputo con Bessent, pacto que solo tienen Japón, Corea, Suecia, Finlandia y ahora Argentina.",
+     "imagenes": [
+      "Milei y Trump dialogando en la foto oficial del G20 Miami",
+      "Documento de firma del pacto tecnológico con banderas Argentina y EE.UU.",
+      "Luis Caputo estrechando la mano a Scott Bessent en Washington",
+      "Cartel 'GRANDES LIGAS' sobre fondo de la Casa Blanca"
+     ],
+     "por_que": "Voz en off rioplatense rápida (25 palabras) sobre 4 imágenes concretas que cambian cada 3 segundos: foto real, firma del pacto, reunión económica, cierre visual. Refuta 'ni una bilateral' y 'aislado' con hechos duros sin frenar el video."
+    }
+   ],
+   "remate": {
+    "clip": "clip-radio10-20261215-1124-1",
+    "desde": 12.1,
+    "hasta": 18.0,
+    "texto_cartel": "AHORA JUEGA EN GRANDES LIGAS ⚾",
+    "como": "Última frase de Dugan 'peores relaciones internacionales en la historia' en gris; zoom brusco a su cara en 'historia' y aparece el cartel final 'AHORA JUEGA EN GRANDES LIGAS ⚾' en color, rematando arriba con la ironía deportiva que ya instaló el oficialismo."
+   },
+   "chicanas": [
+    {
+     "texto": "'Desesperado por una foto' → quedó entre Trump y Xi y Trump se dio vuelta a hablarle",
+     "tema": "Ubicación en foto oficial G20",
+     "fuente": "clip-radio10-20261214-1006-2 vs clip-observador-20261214-1557-0"
+    },
+    {
+     "texto": "'Ni una bilateral' → firmó pacto tecnológico exclusivo (5 países) + 3.500 M IA + Caputo-Bessent",
+     "tema": "Agenda bilateral concreta",
+     "fuente": "clip-radio10-20261214-1006-2 vs clip-mitre-20261215-0724-0, clip-mitre-20261215-1001-0"
+    },
+    {
+     "texto": "'Peores relaciones de la historia' → 'Argentina está jugando en la Grande Liga'",
+     "tema": "Nivel de vínculo con EE.UU.",
+     "fuente": "clip-radio10-20261215-1124-1 vs clip-mitre-20261215-1005-1"
+    }
+   ],
+   "miniatura": {
+    "titular": "DESESPERADO QUEDÓ ENTRE TRUMP Y XI",
+    "composicion": "Adelante: conductor Radio 10 (versión gris, cara de 'horrible'); atrás a la izquierda: Raimundi (AM 750) gris; al centro y en color: Milei en la foto oficial G20 entre Trump y Xi Jinping; sello 'GRANDES LIGAS' abajo a la derecha."
+   },
+   "falta_material": [
+    "Imagen fija de la foto oficial G20 Miami (Milei-Trump-Xi) para usar en miniatura y en bloque 'voz' si no está en archivo propio.",
+    "Clip de Trump girando la cabeza hacia Milei (si existe en agencias) para reforzar 'Trump se da vuelta y le habla'."
+   ]
+  }
+ },
+ "criticas": {
+  "gemini→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 9,
+    "gracia": 8,
+    "gancho": 9,
+    "chicana_pertinente": 9,
+    "remate": 7,
+    "veracidad": 10,
+    "ritmo": 7,
+    "hilo": 9,
+    "refutacion": 8,
+    "variedad_de_voces": 8
+   },
+   "total": 8.4,
+   "no_funciona": [
+    "La duración total de 95 segundos es demasiado larga para el ritmo rabioso de Reels/Shorts; se estanca en el medio.",
+    "El clip de Raimundi (clip-am750-20261214-1659-1) dura 20 segundos enteros hablando de patentes y códigos fuente, lo que se desvía del eje principal que es la foto del G20 y el supuesto aislamiento.",
+    "El remate repite el mismo clip de Dugán (clip-radio10-20261215-1124-1) que ya se usó en el bloque 3. Repetir la misma declaración restale impacto al cierre.",
+    "El clip de Jony Viale (clip-rivadavia-20261214-1621-2) donde dice 'o tuvo mucha suerte o lo ubicaron muy bien' suena tibio como refutación en comparación con el informe de El Observador."
+   ],
+   "arreglos": [
+    "Recortar el clip de Raimundi a solo 6 segundos [0.0 - 6.0] ('Milei le debe la vida a Trump... eso se hace a cambio de entregar Argentina') para no perder la agilidad.",
+    "Eliminar el clip de Viale y pasar directo del rebobinado de Radio 10 al clip de El Observador (clip-observador-20261214-1557-0 [10.3 - 26.6]), que resume la ubicación entre Trump y Xi y el momento en que Trump le habla.",
+    "Para el remate, en lugar de repetir a Dugán en el bloque 3 y en el remate, usar en el cuerpo a Dugán hablando de la 'receta de crecimiento' (clip-radio10-20261215-1124-0 [25.2 - 28.6]) y guardar 'peores relaciones de la historia' (clip-radio10-20261215-1124-1 [9.5 - 18.0]) EXCLUSIVAMENTE para el remate final.",
+    "Acortar el bloque de voz en off a 12 segundos para mantener el dinamismo y pegar el remate justo tras la frase de Quirno sobre el pacto tecnológico."
+   ],
+   "chistes_mejores": [
+    "Usar cartel irónico 'SPOILER: QUEDÓ AL MEDIO' sobre la cara de Dugán justo antes de mostrar la foto del G20.",
+    "Corta a zoom brusco con efecto de corneta de circo en Dugán cuando dice 'peleados con el Mercosur', seguido del clip de Quirno aclarando que Argentina es el único país del continente en el pacto tecnológico exclusivo.",
+    "Subtítulo irónico en la cara del conductor de Radio 10 diciéndole 'BUSCÁ OTRA NARRATIVA' cuando se confirma que Trump se dio vuelta a hablarle a Milei."
+   ],
+   "gancho_alternativo": "PLANTEO: Conductor Radio 10 (clip-radio10-20261214-1006-2 [9.2 - 13.1], gris) 'Desesperado por buscar una foto con Trump'. GOLPE: El Observador (clip-observador-20261214-1557-0 [15.5 - 19.1], color) 'En la foto oficial se lo ve a Milei atrás de Donald Trump. Entre el presidente de China y el presidente de Estados Unidos' + Cartel chico 'FOTO CONSEGUIDA ✔' con sonido de cámara de fotos."
+  }
+ },
+ "errores": [],
+ "fuera_de_tema": {
+  "clip-mitre-20261214-0806-0": "Habla sobre emisión monetaria, la autonomía del Banco Central e inflación, sin relación con la cumbre del G20 ni las relaciones internacionales.",
+  "clip-radio10-20261214-0846-0": "Es un segmento de imitación y efemérides futbolísticas sobre River y Boca.",
+  "clip-radio10-20261215-0806-1": "Trata sobre política electoral interna de la provincia de Buenos Aires y la postulación de Axel Kicillof.",
+  "clip-radio10-20261215-0845-0": "Se refiere a una consulta sobre un caso judicial o policial policial (muerte de Maximiliano Kruger)."
+ },
+ "votos": {
+  "gemini": []
+ },
+ "ganador": "gemini",
+ "finales": {
+  "gemini": {
+   "escaleta": {
+    "decisiones": [
+     "Adopté el gancho alternativo propuesto por Gemini: planteo directo de Radio 10 ('Desesperado por buscar una foto con Trump') cortado al instante con El Observador ('Entre el presidente de China y el presidente de EE.UU.') y sello chico en color.",
+     "Acorté el clip de Raimundi (clip-am750-20261214-1659-1) a solo 6 segundos [0.0 - 6.0] para evitar el desvío hacia temas técnicos de patentes y mantener la velocidad del Reel.",
+     "Eliminé el clip de Jony Viale y unifiqué la refutación visual de la foto en el clip de El Observador (clip-observador-20261214-1557-0 [10.3 - 26.6]), que cubre la posición preferencial y el saludo de Trump.",
+     "Guardé el clip de Dugán sobre 'peores relaciones internacionales en la historia' (clip-radio10-20261215-1124-1 [9.5 - 18.0]) EXCLUSIVAMENTE para el remate final, evitando su repetición en el cuerpo del informe.",
+     "Mantuve la duración total en 78 segundos para garantizar máxima retención y ritmo rabioso sin silencios."
+    ],
+    "historia": "La oposición militó que Argentina está 'aislada', sin bilaterals y 'desesperada por una foto'; la realidad es que Milei quedó ubicado entre Trump y Xi Jinping en la foto oficial del G20, Trump se dio vuelta a hablarle y Argentina firmó un pacto tecnológico exclusivo con EE.UU. que solo poseen 5 países del mundo.",
+    "duracion_estimada_seg": 78,
+    "gancho": {
+     "planteo": {
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 9.2,
+      "hasta": 13.1,
+      "frase": "Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump."
+     },
+     "golpe": {
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 15.5,
+      "hasta": 19.1,
+      "texto_en_color": "ENTRE TRUMP Y XI ✔"
+     },
+     "por_que": "Ataque directo al relato: arranca con el opositor diciendo que Milei no tiene bilaterals y busca desesperado la foto, e interrumpe de inmediato con la realidad en color: ubicado exactamente entre los dos líderes más poderosos del planeta."
+    },
+    "bloques": [
+     {
+      "tipo": "clip",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 0.0,
+      "hasta": 9.2,
+      "aparicion": "modo_pauta",
+      "texto_aparicion": "MODO PAUTA ACTIVADO",
+      "en_seg": 0.5,
+      "por_que": "El conductor de Radio 10 en gris llora 'momento internacional horrible, horrible, horrible' mientras el cartel en color de Modo Pauta se activa en su pecho."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-am750-20261214-1659-1",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "aparicion": "modo_pauta",
+      "texto_aparicion": "MODO PAUTA ACTIVADO",
+      "en_seg": 0.5,
+      "por_que": "Raimundi (AM 750) en gris asegura que Milei le debe la vida a Trump a cambio de 'entregar Argentina'. Dinámico y acortado a 6s para no perder ritmo."
+     },
+     {
+      "tipo": "rebobinar",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 9.2,
+      "hasta": 13.1,
+      "por_que": "Rebobina el llanto inicial del conductor repitiendo 'Desesperado por buscar una foto con Trump' con zoom brusco a su cara para potenciar el ridículo antes de destruirlo con los datos."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 10.3,
+      "hasta": 26.6,
+      "aparicion": "sello",
+      "texto_aparicion": "TRUMP LE HABLA ✔",
+      "en_seg": 19.5,
+      "por_que": "El Observador (en color) expone la foto oficial: Milei ubicado entre Xi Jinping y Trump, y remata confirmando que Trump se dio vuelta para hablarle al terminar la foto."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-mitre-20261215-1001-0",
+      "desde": 0.0,
+      "hasta": 16.5,
+      "aparicion": "sello",
+      "texto_aparicion": "SOLO 5 PAÍSES ✔",
+      "en_seg": 6.4,
+      "por_que": "Pablo Quirno confirma el acuerdo histórico: Argentina es el primer país del continente en firmar el pacto tecnológico exclusivo que solo tienen Japón, Corea, Suecia y Finlandia."
+     },
+     {
+      "tipo": "voz",
+      "texto": "Además, acordaron 3.500 millones para inteligencia artificial y reunión directa de Caputo con el Secretario del Tesoro. El 'aislamiento' menos pensado.",
+      "imagenes": [
+       "Milei dialogando animadamente con Donald Trump en la foto oficial",
+       "Firma del pacto tecnológico entre la delegación argentina y estadounidense",
+       "Luis Caputo en reunión bilateral con Scott Bessent en Miami"
+      ],
+      "por_que": "Voz en off rioplatense picante (22 palabras) sobre 3 imágenes reales que cambian cada 3s, aplastando con hechos la mentira de la falta de bilaterales."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-mitre-20261215-1005-1",
+      "desde": 0.0,
+      "hasta": 7.1,
+      "aparicion": "subtitulo_ironico",
+      "texto_aparicion": "SE ACABÓ EL RELATO K ⚽",
+      "en_seg": 3.5,
+      "por_que": "Cierra la refutación con la frase clave: 'Eso se acabó, Argentina está jugando en las Grandes Ligas'."
+     }
+    ],
+    "remate": {
+     "clip": "clip-radio10-20261215-1124-1",
+     "desde": 9.5,
+     "hasta": 18.0,
+     "texto_cartel": "AHORA JUEGA EN GRANDES LIGAS ⚾",
+     "como": "Pablo Dugán en gris afirma que es 'uno de los momentos con peores relaciones internacionales de la historia'; zoom brusco a su cara en 'historia' (12.1) y entra cartel gigante en color 'AHORA JUEGA EN GRANDES LIGAS ⚾' sepultando el discurso opositor."
+    },
+    "chicanas": [
+     {
+      "texto": "'Desesperado por una foto' → Ubicado exactamente entre Trump y Xi Jinping, y Trump se da vuelta a hablarle.",
+      "tema": "Ubicación en foto oficial del G20",
+      "fuente": "clip-radio10-20261214-1006-2 vs clip-observador-20261214-1557-0"
+     },
+     {
+      "texto": "'Ni una bilateral' → Primer país del continente en entrar al pacto tecnológico exclusivo de 5 países + USD 3.500M para IA.",
+      "tema": "Acuerdos internacionales y bilaterales",
+      "fuente": "clip-radio10-20261214-1006-2 vs clip-mitre-20261215-1001-0"
+     },
+     {
+      "texto": "'Peores relaciones internacionales de la historia' → Argentina de vuelta en las Grandes Ligas.",
+      "tema": "Posicionamiento global de Argentina",
+      "fuente": "clip-radio10-20261215-1124-1 vs clip-mitre-20261215-1005-1"
+     }
+    ],
+    "miniatura": {
+     "titular": "DESESPERADO QUEDÓ ENTRE TRUMP Y XI",
+     "composicion": "Adelante: Pablo Dugán en versión gris con expresión desencajada; al fondo en color: foto de Javier Milei ubicado en el centro entre Donald Trump y Xi Jinping; sello 'GRANDES LIGAS ✔' abajo a la derecha."
+    },
+    "falta_material": [
+     "Fotografía oficial en alta resolución del G20 Doral Miami marcando la posición exacta de Milei entre Trump y Xi para uso en placa y miniatura."
+    ]
+   },
+   "control": [],
+   "observaciones": [
+    "dosis: 5 apariciones en 78 s (máx. 2 por minuto)"
+   ]
+  }
+ },
+ "control_final": [],
+ "final": {
+  "decisiones": [
+   "Adopté el gancho alternativo propuesto por Gemini: planteo directo de Radio 10 ('Desesperado por buscar una foto con Trump') cortado al instante con El Observador ('Entre el presidente de China y el presidente de EE.UU.') y sello chico en color.",
+   "Acorté el clip de Raimundi (clip-am750-20261214-1659-1) a solo 6 segundos [0.0 - 6.0] para evitar el desvío hacia temas técnicos de patentes y mantener la velocidad del Reel.",
+   "Eliminé el clip de Jony Viale y unifiqué la refutación visual de la foto en el clip de El Observador (clip-observador-20261214-1557-0 [10.3 - 26.6]), que cubre la posición preferencial y el saludo de Trump.",
+   "Guardé el clip de Dugán sobre 'peores relaciones internacionales en la historia' (clip-radio10-20261215-1124-1 [9.5 - 18.0]) EXCLUSIVAMENTE para el remate final, evitando su repetición en el cuerpo del informe.",
+   "Mantuve la duración total en 78 segundos para garantizar máxima retención y ritmo rabioso sin silencios."
+  ],
+  "historia": "La oposición militó que Argentina está 'aislada', sin bilaterals y 'desesperada por una foto'; la realidad es que Milei quedó ubicado entre Trump y Xi Jinping en la foto oficial del G20, Trump se dio vuelta a hablarle y Argentina firmó un pacto tecnológico exclusivo con EE.UU. que solo poseen 5 países del mundo.",
+  "duracion_estimada_seg": 78,
+  "gancho": {
+   "planteo": {
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 9.2,
+    "hasta": 13.1,
+    "frase": "Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump."
+   },
+   "golpe": {
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 15.5,
+    "hasta": 19.1,
+    "texto_en_color": "ENTRE TRUMP Y XI ✔"
+   },
+   "por_que": "Ataque directo al relato: arranca con el opositor diciendo que Milei no tiene bilaterals y busca desesperado la foto, e interrumpe de inmediato con la realidad en color: ubicado exactamente entre los dos líderes más poderosos del planeta."
+  },
+  "bloques": [
+   {
+    "tipo": "clip",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 0.0,
+    "hasta": 9.2,
+    "aparicion": "modo_pauta",
+    "texto_aparicion": "MODO PAUTA ACTIVADO",
+    "en_seg": 0.5,
+    "por_que": "El conductor de Radio 10 en gris llora 'momento internacional horrible, horrible, horrible' mientras el cartel en color de Modo Pauta se activa en su pecho."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-am750-20261214-1659-1",
+    "desde": 0.0,
+    "hasta": 6.0,
+    "aparicion": "modo_pauta",
+    "texto_aparicion": "MODO PAUTA ACTIVADO",
+    "en_seg": 0.5,
+    "por_que": "Raimundi (AM 750) en gris asegura que Milei le debe la vida a Trump a cambio de 'entregar Argentina'. Dinámico y acortado a 6s para no perder ritmo."
+   },
+   {
+    "tipo": "rebobinar",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 9.2,
+    "hasta": 13.1,
+    "por_que": "Rebobina el llanto inicial del conductor repitiendo 'Desesperado por buscar una foto con Trump' con zoom brusco a su cara para potenciar el ridículo antes de destruirlo con los datos."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 10.3,
+    "hasta": 26.6,
+    "aparicion": "sello",
+    "texto_aparicion": "TRUMP LE HABLA ✔",
+    "en_seg": 19.5,
+    "por_que": "El Observador (en color) expone la foto oficial: Milei ubicado entre Xi Jinping y Trump, y remata confirmando que Trump se dio vuelta para hablarle al terminar la foto."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-mitre-20261215-1001-0",
+    "desde": 0.0,
+    "hasta": 16.5,
+    "aparicion": "sello",
+    "texto_aparicion": "SOLO 5 PAÍSES ✔",
+    "en_seg": 6.4,
+    "por_que": "Pablo Quirno confirma el acuerdo histórico: Argentina es el primer país del continente en firmar el pacto tecnológico exclusivo que solo tienen Japón, Corea, Suecia y Finlandia."
+   },
+   {
+    "tipo": "voz",
+    "texto": "Además, acordaron 3.500 millones para inteligencia artificial y reunión directa de Caputo con el Secretario del Tesoro. El 'aislamiento' menos pensado.",
+    "imagenes": [
+     "Milei dialogando animadamente con Donald Trump en la foto oficial",
+     "Firma del pacto tecnológico entre la delegación argentina y estadounidense",
+     "Luis Caputo en reunión bilateral con Scott Bessent en Miami"
+    ],
+    "por_que": "Voz en off rioplatense picante (22 palabras) sobre 3 imágenes reales que cambian cada 3s, aplastando con hechos la mentira de la falta de bilaterales."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-mitre-20261215-1005-1",
+    "desde": 0.0,
+    "hasta": 7.1,
+    "aparicion": "subtitulo_ironico",
+    "texto_aparicion": "SE ACABÓ EL RELATO K ⚽",
+    "en_seg": 3.5,
+    "por_que": "Cierra la refutación con la frase clave: 'Eso se acabó, Argentina está jugando en las Grandes Ligas'."
+   }
+  ],
+  "remate": {
+   "clip": "clip-radio10-20261215-1124-1",
+   "desde": 9.5,
+   "hasta": 18.0,
+   "texto_cartel": "AHORA JUEGA EN GRANDES LIGAS ⚾",
+   "como": "Pablo Dugán en gris afirma que es 'uno de los momentos con peores relaciones internacionales de la historia'; zoom brusco a su cara en 'historia' (12.1) y entra cartel gigante en color 'AHORA JUEGA EN GRANDES LIGAS ⚾' sepultando el discurso opositor."
+  },
+  "chicanas": [
+   {
+    "texto": "'Desesperado por una foto' → Ubicado exactamente entre Trump y Xi Jinping, y Trump se da vuelta a hablarle.",
+    "tema": "Ubicación en foto oficial del G20",
+    "fuente": "clip-radio10-20261214-1006-2 vs clip-observador-20261214-1557-0"
+   },
+   {
+    "texto": "'Ni una bilateral' → Primer país del continente en entrar al pacto tecnológico exclusivo de 5 países + USD 3.500M para IA.",
+    "tema": "Acuerdos internacionales y bilaterales",
+    "fuente": "clip-radio10-20261214-1006-2 vs clip-mitre-20261215-1001-0"
+   },
+   {
+    "texto": "'Peores relaciones internacionales de la historia' → Argentina de vuelta en las Grandes Ligas.",
+    "tema": "Posicionamiento global de Argentina",
+    "fuente": "clip-radio10-20261215-1124-1 vs clip-mitre-20261215-1005-1"
+   }
+  ],
+  "miniatura": {
+   "titular": "DESESPERADO QUEDÓ ENTRE TRUMP Y XI",
+   "composicion": "Adelante: Pablo Dugán en versión gris con expresión desencajada; al fondo en color: foto de Javier Milei ubicado en el centro entre Donald Trump y Xi Jinping; sello 'GRANDES LIGAS ✔' abajo a la derecha."
+  },
+  "falta_material": [
+   "Fotografía oficial en alta resolución del G20 Doral Miami marcando la posición exacta de Milei entre Trump y Xi para uso en placa y miniatura."
+  ]
+ },
+ "roles": {
+  "gemini": [
+   "critica",
+   "edita"
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b:free": [
+   "escribe"
+  ]
+ },
+ "juicio": {
+  "ias": {
+   "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "veredicto": "suma",
+    "aporto": [
+     "Estructuró la narrativa base con solidez temática: contraste directo entre el discurso de aislamiento opositor y la foto oficial con acuerdos bilaterales.",
+     "Identificó las chicanas principales y los clips clave de contraposición (Radio 10 vs. El Observador y Mitre).",
+     "Definió un remate conceptualmente claro con el concepto de 'Grandes Ligas'."
+    ],
+    "resto": [
+     "Planteó una duración inicial excesiva (95s) para el formato corto de Reels.",
+     "Incluyó clips largos o secundarios (como Raimundi y patentes) que dispersaban el foco narrativo.",
+     "Repitió el clip de Dugán en el cuerpo y en el remate, quitándole sorpresa al cierre."
+    ],
+    "rol": [
+     "escribe"
+    ],
+    "banco": false,
+    "por_que": "Tiene buen instinto para encontrar el eje de confrontación y seleccionar material relevante, aunque requiere un editor riguroso que recorte el minutaje y limpie redundancias."
+   },
+   "gemini": {
+    "veredicto": "suma",
+    "aporto": [
+     "Crítica precisa sobre ritmo, exceso de duración y clips que desviaban el tema central.",
+     "Reducción efectiva de la duración a 78 segundos y eliminación de repeticiones innecesarias.",
+     "Optimización del remate guardando la declaración más fuerte de Dugán exclusivamente para el final.",
+     "Detalle técnico minucioso en la escaleta final (puntos de entrada/salida y justificaciones de edición)."
+    ],
+    "resto": [
+     "Sobrecargó la densidad de inserts gráficos (5 apariciones en 78 segundos, superando el límite de 2 por minuto señalado en observaciones)."
+    ],
+    "rol": [
+     "critica",
+     "edita"
+    ],
+    "banco": false,
+    "por_que": "Aportó correcciones estructurales pertinentes y dejó un producto final listo para producción, manteniendo el tono dinámico requerido."
+   }
+  },
+  "mejorar_sala": [
+   "Ajustar la restricción de frecuencia de elementos gráficos y sellos en la etapa de edición para no saturar la pantalla ni violar las pautas de densidad visual.",
+   "Fijar de antemano un tope estricto de duración (ej. 60-75s) en la etapa de propuesta inicial para evitar retrabajo de recorte en la edición.",
+   "Fomentar que la propuesta inicial ya incluya opciones alternativas de remate para no reciclar el mismo fragmento en distintas secciones."
+  ]
+ }
+}

@@ -57,6 +57,21 @@
       "Sobrecargó recursos visuales por minuto en el planteo inicial."
      ],
      "por_que": "Tiene buen instinto para estructurar el conflicto humorístico y seleccionar las citas con mayor contraste discursivo, aunque requiere supervisión en la disponibilidad real del material visual."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Estructuró la narrativa base con solidez temática: contraste directo entre el discurso de aislamiento opositor y la foto oficial con acuerdos bilaterales.",
+      "Identificó las chicanas principales y los clips clave de contraposición (Radio 10 vs. El Observador y Mitre).",
+      "Definió un remate conceptualmente claro con el concepto de 'Grandes Ligas'."
+     ],
+     "resto": [
+      "Planteó una duración inicial excesiva (95s) para el formato corto de Reels.",
+      "Incluyó clips largos o secundarios (como Raimundi y patentes) que dispersaban el foco narrativo.",
+      "Repitió el clip de Dugán en el cuerpo y en el remate, quitándole sorpresa al cierre."
+     ],
+     "por_que": "Tiene buen instinto para encontrar el eje de confrontación y seleccionar material relevante, aunque requiere un editor riguroso que recorte el minutaje y limpie redundancias."
     }
    ],
    "rol": [
@@ -121,6 +136,20 @@
       "Incorporó expresiones formales con estilo de noticiero ('el mandatario') en lugar de mantener un tono satírico uniforme."
      ],
      "por_que": "Aporta solvencia técnica para auditar la factibilidad de edición y pulir la escaleta, aunque debe aplicar de manera más rigurosa sus propios señalamientos en el borrador final."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Crítica precisa sobre ritmo, exceso de duración y clips que desviaban el tema central.",
+      "Reducción efectiva de la duración a 78 segundos y eliminación de repeticiones innecesarias.",
+      "Optimización del remate guardando la declaración más fuerte de Dugán exclusivamente para el final.",
+      "Detalle técnico minucioso en la escaleta final (puntos de entrada/salida y justificaciones de edición)."
+     ],
+     "resto": [
+      "Sobrecargó la densidad de inserts gráficos (5 apariciones en 78 segundos, superando el límite de 2 por minuto señalado en observaciones)."
+     ],
+     "por_que": "Aportó correcciones estructurales pertinentes y dejó un producto final listo para producción, manteniendo el tono dinámico requerido."
     }
    ],
    "rol": [
@@ -234,10 +263,10 @@
    "banco_desde": 2
   }
  },
- "sesiones": 4,
+ "sesiones": 5,
  "mejorar_sala": [
-  "Establecer una verificación previa de los tipos de clips disponibles (cámara en estudio versus cobertura de prensa) para evitar propuestas de edición que requieran material inexistente.",
-  "Automatizar el conteo de efectos visuales en el validador final de escaleta para no exceder la regla de dos apariciones por minuto.",
-  "Definir un filtro de vocabulario para reemplazar términos propios de noticiero tradicional por lenguaje coloquial rioplatense antes del cierre de guion."
+  "Ajustar la restricción de frecuencia de elementos gráficos y sellos en la etapa de edición para no saturar la pantalla ni violar las pautas de densidad visual.",
+  "Fijar de antemano un tope estricto de duración (ej. 60-75s) en la etapa de propuesta inicial para evitar retrabajo de recorte en la edición.",
+  "Fomentar que la propuesta inicial ya incluya opciones alternativas de remate para no reciclar el mismo fragmento en distintas secciones."
  ]
 }
