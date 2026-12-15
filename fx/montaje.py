@@ -194,6 +194,13 @@ class Montaje:
         pl, go = g.get("planteo") or {}, g.get("golpe") or {}
         if pl.get("clip") in self.cat:
             d, h = self.rango(pl["clip"], pl.get("desde"), pl.get("hasta"))
+            # el planteo del gancho es corto (2-4 s, regla del dueño): si viene largo, se queda con el final de la frase
+            if h - d > 4.5:
+                d = self.rango(pl["clip"], h - 4.0, h)[0]
+                for w_, a, b_ in self.palabras(pl["clip"]):   # que arranque en el comienzo de una palabra
+                    if a <= d < b_:
+                        d = a
+                        break
             self.pieza("gancho-planteo", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(pl["clip"])],
                        "[0:v]hue=s=0,eq=contrast=1.08,%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(pl["clip"]), d, h, size=56)))
         if go.get("clip") in self.cat:

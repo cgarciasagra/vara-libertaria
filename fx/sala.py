@@ -274,7 +274,7 @@ APARICIONES = {
 FORMATO_ESCALETA = """{
  "historia": "una línea: qué pasó y cuál es el chiste",
  "duracion_estimada_seg": <60-120>,
- "gancho": {"planteo": {"clip": "<id>", "desde": <s>, "hasta": <s>, "frase": "<lo que dice>"},
+ "gancho": {"planteo": {"clip": "<id>", "desde": <s>, "hasta": <s>, "frase": "<SU frase clave, 2 a 4 segundos>"},
             "golpe": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_en_color": "<lo nuestro, 1-4 palabras, va como sello chico>"},
             "por_que": "..."},
  "bloques": [
