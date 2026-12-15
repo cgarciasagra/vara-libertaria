@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-  (montaje)
 """
 EDITOR DESDE LA ESCALETA (15/12): arma el informe a partir de la escaleta final de la sala de guionistas (fx/sala.py),
 sin un programa hecho a mano para cada tema. Horizontal 1280x720 (YouTube / Facebook).
