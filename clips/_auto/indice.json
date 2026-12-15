@@ -36410,7 +36410,7 @@
   "radio_id": "observador",
   "falta_video": false,
   "aire": "2026-12-11T15:25:55-03:00",
-  "video": "clips/_auto/clip-observador-20261211-1545-0.mp4",
+  "video": "",
   "audio_de": "youtube",
   "video_url": "https://www.youtube.com/watch?v=NP7CTBSTvV0&t=9374",
   "video_seg": 9374.34,
@@ -36713,7 +36713,7 @@
   "radio_id": "observador",
   "falta_video": false,
   "aire": "2026-12-11T15:41:25-03:00",
-  "video": "clips/_auto/clip-observador-20261211-1545-1.mp4",
+  "video": "",
   "audio_de": "youtube",
   "video_url": "https://www.youtube.com/watch?v=NP7CTBSTvV0&t=10305",
   "video_seg": 10305.23,
@@ -77302,7 +77302,10 @@
   "mapa": "observador-20261215-154832",
   "radio_id": "observador",
   "falta_video": true,
-  "aire": "2026-12-15T15:45:01-03:00"
+  "aire": "2026-12-15T15:45:01-03:00",
+  "video_estado": "buscando",
+  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
+  "video_revisado": "2026-12-15T16:25:04-03:00"
  },
  "clip-observador-20261215-1602-0": {
   "archivo": "clips/_auto/clip-observador-20261215-1602-0.mp3",
@@ -77969,7 +77972,10 @@
   "mapa": "observador-20261215-160225",
   "radio_id": "observador",
   "falta_video": true,
-  "aire": "2026-12-15T15:45:28-03:00"
+  "aire": "2026-12-15T15:45:28-03:00",
+  "video_estado": "buscando",
+  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
+  "video_revisado": "2026-12-15T16:23:57-03:00"
  },
  "clip-am750-20261215-1623-0": {
   "archivo": "clips/_auto/clip-am750-20261215-1623-0.mp3",
