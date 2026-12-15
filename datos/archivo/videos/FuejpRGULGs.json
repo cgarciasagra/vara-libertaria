@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Programa Argenzuela en C5N, conducido por Jorge Rial, analizando el triunfo de Javier Milei en 2023.",
+ "dichos": [
+  {
+   "persona": "jorge-rial",
+   "t": 11,
+   "dur": 4,
+   "texto": "Cinco.. cincuenta y seis.. cincuenta y seis",
+   "tema": "Porcentaje electoral de Milei",
+   "tipo": "dato",
+   "dato": "56%",
+   "por_que_sirve": "Muestra el asombro del conductor ante el resultado de la segunda vuelta.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 30,
+   "dur": 4,
+   "texto": "El país no es una empresa que se cierra, no cierran las cortinas",
+   "tema": "El rol del Estado",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Refleja la postura opositora sobre las ideas de ajuste y cierre de organismos del nuevo gobierno.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 145,
+   "dur": 5,
+   "texto": "Yo quiero ver qué Milei va a asumir. Porque creo que tuvimos dos versiones de Milei",
+   "tema": "Las dos caras de Milei",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Plantea la duda sobre si gobernará el candidato radicalizado o el moderado.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 251,
+   "dur": 8,
+   "texto": "Personalmente les quiero decir, yo no le tengo miedo a Milei... Le tengo más miedo a quien está atrás de Milei que se llama Mauricio Macri",
+   "tema": "Miedo a Mauricio Macri",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Revela la lectura política de que Macri tutelaría el gobierno de La Libertad Avanza.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 409,
+   "dur": 3,
+   "texto": "Che, cuiden al que menos tiene",
+   "tema": "Pedido de cuidado social",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Apela a la sensibilidad social frente al ajuste proyectado.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "jorge-rial",
+   "t": 16,
+   "dur": 4,
+   "tipo": "tentada",
+   "que_pasa": "Jorge Rial se ríe tentado al aire mientras dice que se iba a dormir antes de que terminaran.",
+   "por_que_da_gracia": "Muestra un momento de distensión y risa genuina en medio de un análisis político serio.",
+   "fuerza": 4
+  }
+ ],
+ "id": "FuejpRGULGs",
+ "persona": "jorge-rial",
+ "titulo": "El ANÁLISI de JORGE RIAL tras el TRIUNFO de MILEI",
+ "canal": "C5N",
+ "fecha": "2023-11-20",
+ "vistas": 129981,
+ "dur": 368,
+ "url": "https://www.youtube.com/watch?v=FuejpRGULGs",
+ "analizado": "2026-12-15T16:00:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

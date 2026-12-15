@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Entrevista de Jorge Rial a Jey Mammón en C5N (31 de marzo de 2023), en medio del escándalo por denuncias públicas.",
+ "dichos": [
+  {
+   "persona": "jorge-rial",
+   "t": 4,
+   "dur": 3,
+   "texto": "Pero vos tenías una mirada muy naif entonces del medio.",
+   "tema": "mirada naif del medio",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "muestra a Rial cuestionando la ingenuidad del entrevistado",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 32,
+   "dur": 4,
+   "texto": "Con Telefe qué pasó?",
+   "tema": "relacion con Telefe",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "pone el foco en la desvinculacion del canal",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 107,
+   "dur": 4,
+   "texto": "Pero vos qué esperabas que el medio hubiese sido condescendiente con vos?",
+   "tema": "condescendencia del medio",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "desafia la postura de la victima",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 206,
+   "dur": 3,
+   "texto": "Tenés miedo que aparezca algo más?",
+   "tema": "miedo a nuevas denuncias",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "busca presionar al entrevistado con informacion futura",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 436,
+   "dur": 9,
+   "texto": "El descargo que hizo Jey si al club fue un descargo en realidad institucional, ¿cómo lo viviste vos?",
+   "tema": "descargo institucional",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "analiza el impacto de la comunicacion oficial",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 550,
+   "dur": 3,
+   "texto": "No hiciste ninguna película con Disney?",
+   "tema": "pelicula con Disney",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "contrasta rumores mediaticos con la realidad",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 732,
+   "dur": 5,
+   "texto": "¿Qué esperas que qué esperas que pase a partir de ahora?",
+   "tema": "expectativas a futuro",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "plantea la incertidumbre post entrevista",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 1103,
+   "dur": 4,
+   "texto": "Y lo último, ¿escuchaste a Jey? Me dijiste 'me escuché'.",
+   "tema": "escuchar el descargo",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "cierra la entrevista repasando declaraciones",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "jorge-rial",
+   "t": 441,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Rial se toca la barbilla pensativo y serio mientras escucha.",
+   "por_que_da_gracia": "expresa concentracion exagerada ante un tema absurdo.",
+   "fuerza": 3
+  }
+ ],
+ "id": "_cptqZg30uY",
+ "persona": "jorge-rial",
+ "titulo": "ENTREVISTA COMPLETA de JORGE RIAL a JEY MAMMON: PARTE 4",
+ "canal": "C5N",
+ "fecha": "2023-03-31",
+ "vistas": 172774,
+ "dur": 798,
+ "url": "https://www.youtube.com/watch?v=_cptqZg30uY",
+ "analizado": "2026-12-15T16:00:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

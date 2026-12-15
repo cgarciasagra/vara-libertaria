@@ -1,0 +1,96 @@
+{
+ "habla": true,
+ "contexto": "Jorge Rial entrevistado por un notero en la calle, tras entrevistar a Jey Mammón en América TV.",
+ "dichos": [
+  {
+   "persona": "jorge-rial",
+   "t": 6,
+   "dur": 5,
+   "texto": "No, te digo que las expectativas de una nota, la tipo más buscado en este momento",
+   "tema": "Expectativas de la nota",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra la autopercepción de exclusividad y la búsqueda de rating en medio de un escándalo mediático.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 53,
+   "dur": 10,
+   "texto": "Da vuelta la tele, no tiene corazón, no tiene nada, digo, hoy estamos arriba y mañana nos raja el portero.",
+   "tema": "La crueldad de la televisión",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Reflexión cínica y popular sobre la inestabilidad laboral en el medio televisivo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 125,
+   "dur": 6,
+   "texto": "Yo tengo una convicción personal sobre ciertas cosas y no voy a transar sobre eso.",
+   "tema": "Convicciones personales",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la exposición mediática y la negociación típica del espectáculo.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 220,
+   "dur": 5,
+   "texto": "A esta tele no vuelvo más",
+   "tema": "Renuncia a la televisión",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Frase contundente que luego suele ser contrastada cuando los personajes vuelven a aparecer en pantalla.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 395,
+   "dur": 6,
+   "texto": "No es una nota para ni a favor ni en contra, es una nota",
+   "tema": "Imparcialidad periodística",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Clásico argumento de los periodistas para justificar entrevistas a personajes cuestionados.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "jorge-rial",
+   "t": 53,
+   "dur": 5,
+   "tipo": "frase_absurda",
+   "que_pasa": "Rial dice con total seriedad que 'mañana nos raja el portero' haciendo referencia a la inestabilidad de la tele.",
+   "por_que_da_gracia": "Usa una exageración hiperbólica y muy pintoresca sobre el medio.",
+   "fuerza": 3
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 220,
+   "dur": 4,
+   "tipo": "enojo",
+   "que_pasa": "Cita una frase tajante de Jey Mammón sobre su relación con la televisión con gesto adusto.",
+   "por_que_da_gracia": "El tono categórico y dramático sobre el futuro laboral.",
+   "fuerza": 3
+  }
+ ],
+ "id": "a7WWPdRhOj0",
+ "persona": "jorge-rial",
+ "titulo": "🗣️ Rial habla tras la primera entrevista con Jey Mammon luego de la denuncia: \"Hubo momentos tensos\"",
+ "canal": "América TV",
+ "fecha": "2023-03-31",
+ "vistas": 116433,
+ "dur": 267,
+ "url": "https://www.youtube.com/watch?v=a7WWPdRhOj0",
+ "analizado": "2026-12-15T16:01:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Entrevista de Jorge Rial a Juan Román Riquelme en el programa Argenzuela por C5N (diciembre de 2023, antes de las elecciones en Boca Juniors)",
+ "dichos": [
+  {
+   "persona": "jorge-rial",
+   "t": 305,
+   "dur": 15,
+   "texto": "Nunca noté o vi tan politizada por lo nacional una elección en un equipo de fútbol como es Boca hoy.",
+   "tema": "Boca nacionalizado",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Plantea que la política partidaria nacional cruzó al club de la mano de la oposición.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 705,
+   "dur": 12,
+   "texto": "Mauricio Macri, presidente de la Nación, te había tentado, creo que hasta tuviste una reunión, en medio de un país que explotaba.",
+   "tema": "Reunión con Macri",
+   "tipo": "dato",
+   "dato": "Reunión con Macri presidente",
+   "por_que_sirve": "Recuerda las operaciones políticas del macrismo en el pasado del club.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 1431,
+   "dur": 8,
+   "texto": "Fue raro esa denuncia, porque creo que, no sé, eran siete u ocho, ¿no?, que teóricamente habían hecho ese pedido y creo que descubrieron que no eran siete u ocho.",
+   "tema": "Denuncia opositora",
+   "tipo": "acusacion",
+   "dato": "7 u 8 denunciantes",
+   "por_que_sirve": "Expone la fragilidad de las maniobras judiciales de la oposición.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 1603,
+   "dur": 12,
+   "texto": "¿No llamaron a declarar al denunciante? Digo... ¿Un tipo con esa llamada armó la denuncia?",
+   "tema": "Juez y denunciante",
+   "tipo": "acusacion",
+   "dato": "Denuncia por teléfono",
+   "por_que_sirve": "Cuestiona el accionar de la justicia ante denuncias anónimas.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 1910,
+   "dur": 10,
+   "texto": "Por lo que van ahora es esto de los socios. Ellos están diciendo que ahí aparecieron socios que no estaban y que aparecieron ahora.",
+   "tema": "Padrón de socios",
+   "tipo": "acusacion",
+   "dato": "Nuevos socios",
+   "por_que_sirve": "Expone los argumentos de la oposición para embarrar la cancha.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 2300,
+   "dur": 10,
+   "texto": "Pergolini ahora acaba de decir algo importante, está del otro lado, Pergolini está en la otra lista, en la otra lista...",
+   "tema": "Pergolini en la oposición",
+   "tipo": "dato",
+   "dato": "Pergolini cambió de bando",
+   "por_que_sirve": "Marca las contradicciones de los socios políticos de la oposición.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 2900,
+   "dur": 12,
+   "texto": "La última vez que hablamos vos estabas realmente enojado, le habían cruzado un auto a tu hermano... A no, me enojo nunca yo.",
+   "tema": "Auto cruzado",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Pequeño furcio donde arranca diciendo que estaba enojado y luego se corrige.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 4740,
+   "dur": 15,
+   "texto": "Te agradezco mucho de verdad... no, te agradezco porque no es común verte en un estudio de televisión. Conmigo siempre tenés esta deferencia.",
+   "tema": "Agradecimiento a Riquelme",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Cierra la entrevista destacando la exclusividad de la visita.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "jorge-rial",
+   "t": 1700,
+   "dur": 5,
+   "tipo": "tentada",
+   "que_pasa": "Riquelme se ríe de una jugada judicial y Rial se tienta con él.",
+   "por_que_gracia": "La complicidad en la risa ante la operatoria judicial.",
+   "fuerza": 3
+  }
+ ],
+ "id": "iX33T6nFbq0",
+ "persona": "jorge-rial",
+ "titulo": "RIQUELME, MANO a MANO con RIAL - MIRÁ la ENTREVISTA COMPLETA",
+ "canal": "C5N",
+ "fecha": "2023-11-27",
+ "vistas": 341510,
+ "dur": 2905,
+ "url": "https://www.youtube.com/watch?v=iX33T6nFbq0",
+ "analizado": "2026-12-15T15:58:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

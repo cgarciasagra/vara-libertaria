@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Jorge Rial en la calle a la salida de su programa de radio tras ser agredido, en un móvil periodístico.",
+ "dichos": [
+  {
+   "persona": "jorge-rial",
+   "t": 14,
+   "dur": 13,
+   "texto": "¿Qué carajo querés saber de mí? O sea, ¿sabés quién soy? Entonces, ¿qué carajo querés saber de mí?",
+   "tema": "Enojo con la agresora",
+   "tipo": "insulto",
+   "dato": "",
+   "por_que_sirve": "Muestra la reacción agresiva y prepotente de Rial ante una mujer en la calle.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 62,
+   "dur": 8,
+   "texto": "Muy bien, me reencontré. ¿Me puedes dejar de molestar? Te puedo dejar de molestar?",
+   "tema": "Reencuentro en Colombia",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Rial intenta desviar el tema de manera irónica.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 105,
+   "dur": 9,
+   "texto": "No me molestes más. No me molestes más. No agreda.",
+   "tema": "Pedido de que no lo agredan",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Él mismo pide que no lo agredan mientras la situación escala.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 204,
+   "dur": 10,
+   "texto": "Hasta acá era una joda, era una señora con problemas mentales y tengo todo, pero ya, ya está mal, chico.",
+   "tema": "Problemas mentales de la agresora",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Intenta rebajar la agresión diciendo que la mujer tiene problemas mentales.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-rial",
+   "t": 248,
+   "dur": 7,
+   "texto": "Claramente es alguien sí, sí, que no está. No, está mal psicológicamente, no le puedes contestar, boludo.",
+   "tema": "Estado psicológico de la agresora",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Justifica la situación desacreditando a la agresora por su salud mental.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "jorge-rial",
+   "t": 16,
+   "dur": 6,
+   "tipo": "enojo",
+   "que_pasa": "Jorge Rial le grita en la cara a una mujer preguntándole qué carajo quiere saber de él.",
+   "por_que_da_gracia": "La agresividad desmedida y directa de Rial en plena calle.",
+   "fuerza": 4
+  }
+ ],
+ "id": "2S13M4yVQXA",
+ "persona": "jorge-rial",
+ "titulo": "Una mujer le pegó a Jorge Rial a la salida de la radio mientras hablaba con Los Socios",
+ "canal": "eltrece",
+ "fecha": "2023-09-21",
+ "vistas": 621463,
+ "dur": 996,
+ "url": "https://www.youtube.com/watch?v=2S13M4yVQXA",
+ "analizado": "2026-12-15T15:57:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
