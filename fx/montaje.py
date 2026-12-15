@@ -464,11 +464,11 @@ class Montaje:
                 dtoma = self.largo(toma, "v") or 6.0
                 ini = (0.5 + 3.1 * i) % max(0.5, dtoma - seg - 0.2) if dtoma > seg + 0.7 else 0.0
                 P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % ini, "-i", toma, "-t", "%.2f" % seg, "-an", "-vf",
-                      "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1,fps=%d" % (W, H, W, H, FPS),
+                      "crop=iw:ih*0.80:0:0,scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1,fps=%d" % (W, H, W, H, FPS),
                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
                 if self.largo(out, "v") < seg - 0.3:      # toma corta: se repite
                     P.sh(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", toma, "-t", "%.2f" % seg, "-an", "-vf",
-                          "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1,fps=%d" % (W, H, W, H, FPS),
+                          "crop=iw:ih*0.80:0:0,scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1,fps=%d" % (W, H, W, H, FPS),
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
             elif img:
                 fr = int(seg * FPS) + 1
