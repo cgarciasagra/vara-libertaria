@@ -1,0 +1,85 @@
+{
+ "habla": true,
+ "contexto": "Mesa de debate político en el programa 'Duro de Domar' por C5N, abril de 2023.",
+ "dichos": [
+  {
+   "persona": "cynthia-garcia",
+   "t": 41,
+   "dur": 4,
+   "texto": "cinco concejales en la ciudad de Neuquén",
+   "tema": "Concejales en Neuquén",
+   "dato": "5 concejales",
+   "tipo": "dato",
+   "por_que_sirve": "Permite contrastar con los resultados reales de las elecciones provinciales.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 110,
+   "dur": 4,
+   "texto": "Cinco concejales en la ciudad de Río Negro",
+   "tema": "Concejales en Río Negro",
+   "dato": "5 concejales",
+   "tipo": "dato",
+   "por_que_sirve": "Muestra confusión entre provincia y ciudad al dar datos electorales.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 119,
+   "dur": 10,
+   "texto": "La Libertad Avanza sacó 8% en Neuquén y 9% en Río Negro. Se esperaba... se esperaba 15%. 15% se esperaba en Neuquén, fue la mitad.",
+   "tema": "Resultados de La Libertad Avanza",
+   "dato": "8% en Neuquén, 9% en Río Negro, se esperaba 15%",
+   "tipo": "dato",
+   "por_que_sirve": "Subestima los números de Javier Milei en el interior antes de la explosión electoral nacional.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 136,
+   "dur": 11,
+   "texto": "La democracia, el lugar más representativo, la democracia está en la división de poderes. Uno de ellos es la legislatura, hola.",
+   "tema": "Definición de democracia",
+   "tipo": "definicion",
+   "por_que_sirve": "Permite usar sus propias definiciones solemnes para contrastar con la realidad institucional.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "cynthia-garcia",
+   "t": 47,
+   "dur": 5,
+   "tipo": "tentada",
+   "que_pasa": "Cynthia García se ríe a carcajadas inclinándose hacia atrás en su silla durante la discusión.",
+   "por_que_da_gracia": "La risa descolocada y exagerada en medio de un debate tenso sirve perfectamente como reacción de burla.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 53,
+   "dur": 4,
+   "tipo": "tentada",
+   "que_pasa": "Vuelve a largar una risa incontenible mientras se acomoda los anteojos.",
+   "por_que_da_gracia": "Ideal para cortar un argumento serio con una risa socrona.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "id": "iq1GtZZO68k",
+ "persona": "cynthia-garcia",
+ "titulo": "Otro round electoral: el cruce de CYNTHIA GARCÍA vs CARLOS MASLATÓN",
+ "canal": "C5N",
+ "fecha": "2023-04-18",
+ "vistas": 8280,
+ "dur": 256,
+ "url": "https://www.youtube.com/watch?v=iq1GtZZO68k",
+ "analizado": "2026-12-15T17:54:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,113 @@
+{
+ "habla": true,
+ "contexto": "Cynthia García en 'Duro de Domar' (C5N), sobre la represión en Jujuy y la reforma constitucional de Gerardo Morales, junio de 2023.",
+ "dichos": [
+  {
+   "persona": "cynthia-garcia",
+   "t": 6,
+   "dur": 13,
+   "texto": "Lo que pasó hoy a la tarde en Jujuy es una muestra palmaria de lo que no puede ser Gerardo Morales. Él abiertamente, en una conferencia de prensa, dio de baja dos artículos de esta forma constitucional.",
+   "tema": "Reforma en Jujuy",
+   "tipo": "dato",
+   "dato": "Dos artículos dados de baja",
+   "por_que_sirve": "Muestra la postura de la opositora sobre la marcha atrás del gobernador.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 101,
+   "dur": 16,
+   "texto": "Nunca vi la movilización que hay en la provincia. Es realmente impresionante. Ustedes lo vieron en la cobertura del equipo de C5N, Mariela López Brown y Pablo Elissio.",
+   "tema": "Protestas en Jujuy",
+   "tipo": "dato",
+   "dato": "Movilización sin precedentes",
+   "por_que_sirve": "Enfatiza la magnitud de las protestas para validar el reclamo.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 140,
+   "dur": 18,
+   "texto": "Hay 22 cortes en la provincia. Hoy a la mañana estuve desde temprano en Purmamarca, cuesta llegar y cuesta volver, porque no hay solamente cortes en Purmamarca, hay 22 cortes activos en toda la provincia.",
+   "tema": "Cortes de ruta",
+   "tipo": "dato",
+   "dato": "22 cortes activos",
+   "por_que_sirve": "Aporta cifras sobre la extensión de los cortes en Jujuy.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 211,
+   "dur": 22,
+   "texto": "En la represión, los policías de la provincia de Gerardo Morales tiraban, como en Chile, al rostro. Todos los impactos, la mayoría de los impactos de balas de goma fueron en la cara, en la nuca, en la cabeza y en los ojos.",
+   "tema": "Represión policial",
+   "tipo": "acusacion",
+   "dato": "Balas de goma en la cara",
+   "por_que_sirve": "Acusa directamente a la policía de reprimir apuntando a la cabeza.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 340,
+   "dur": 12,
+   "texto": "No vamos a reprimir la protesta, si pretende que saquemos a la gente reprimiendo, no va a ocurrir, no va a haber ningún hecho de violencia institucional.",
+   "tema": "Postura nacional",
+   "tipo": "promesa",
+   "dato": "No represión nacional",
+   "por_que_sirve": "Atribuye promesas al gobierno nacional sobre el manejo de la protesta.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 534,
+   "dur": 15,
+   "texto": "Hoy había más de 1.500 personas en la quebrada de Humahuaca, en solo en Purmamarca. Insisto, hay 22 cortes, mantienen los cortes, quieren que no haya ninguna reforma constitucional.",
+   "tema": "Protestas en Purmamarca",
+   "tipo": "dato",
+   "dato": "1.500 personas en Purmamarca",
+   "por_que_sirve": "Detalla la cantidad de manifestantes en una de las localidades.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 615,
+   "dur": 10,
+   "texto": "Acuerdo político con Gerardo Morales creyendo pasando por arriba de los tres poderes es imposible.",
+   "tema": "Acuerdo político",
+   "tipo": "definicion",
+   "dato": "Imposibilidad de acuerdo",
+   "por_que_sirve": "Niega cualquier posibilidad de acuerdo con el gobernador jujeño.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 934,
+   "dur": 15,
+   "texto": "El PJ jujeño es cómplice. Lo dirige Rubén Rivarola, pero no es cómplice ahora, es cómplice desde que Morales asumió la gobernación.",
+   "tema": "Complicidad del PJ",
+   "tipo": "acusacion",
+   "dato": "PJ jujeño cómplice",
+   "por_que_sirve": "Critica duramente al Partido Justicialista local por avalar las leyes de Morales.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "Mev1OGrP1jw",
+ "persona": "cynthia-garcia",
+ "titulo": "JUJUY: habla CYNTHIA GARCIA en DURO de DOMAR",
+ "canal": "C5N",
+ "fecha": "2023-06-20",
+ "vistas": 20874,
+ "dur": 678,
+ "url": "https://www.youtube.com/watch?v=Mev1OGrP1jw",
+ "analizado": "2026-12-15T17:53:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Mesa de debate político en Duro de Domar (C5N), mayo de 2023, en medio de la suspensión de elecciones provinciales por la Corte Suprema.",
+ "dichos": [
+  {
+   "persona": "cynthia-garcia",
+   "t": 9,
+   "dur": 4,
+   "texto": "Lo que pasa que te voy a decir algo también: es muy grave lo que está diciendo la gente.",
+   "tema": "Gravedad institucional",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "La panelista califica de gravísimos fallos judiciales que luego el propio espacio político terminó acatando o cuestionando según conveniencia.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 31,
+   "dur": 3,
+   "texto": "Y ese lugar todavía lo están pagando carísimo.",
+   "tema": "Costo político",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Permite contrastar con los resultados electorales posteriores donde el oficialismo perdió la gobernación.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 216,
+   "dur": 3,
+   "texto": "Esto redobla la apuesta, Cristina va a redoblar la apuesta.",
+   "tema": "Estrategia de Cristina",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Suele usarse para mostrar cómo los analistas oficialistas pronosticaban una escalada confrontativa que no se tradujo en candidaturas.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 427,
+   "dur": 4,
+   "texto": "Yo quiero remarcar lo que dijo Macri, pero además, ¿quiénes son estos tipos?",
+   "tema": "Crítica a la oposición",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Muestra el tono descalificador hacia dirigentes opositores que luego asumieron funciones de gobierno.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 507,
+   "dur": 3,
+   "texto": "Yo creo que las provincias están en condiciones de este domingo de ir a elecciones.",
+   "tema": "Elecciones provinciales",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la suspensión efectiva de los comicios dictada por la Corte.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "bPIKHWIQOLk",
+ "persona": "cynthia-garcia",
+ "titulo": "DURO DE DOMAR | CYNTHIA GARCÍA : ¨CRISTINA va a REDOBLAR la APUESTA¨",
+ "canal": "C5N",
+ "fecha": "2023-05-10",
+ "vistas": 15253,
+ "dur": 463,
+ "url": "https://www.youtube.com/watch?v=bPIKHWIQOLk",
+ "analizado": "2026-12-15T17:54:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

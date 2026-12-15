@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "C5N, Duro de Domar, Cynthia García en móvil en vivo conversando con el piso, 2023",
+ "dichos": [
+  {
+   "persona": "cynthia-garcia",
+   "t": 45,
+   "dur": 4,
+   "texto": "Yo vengo de lo que yo les dije, yo les dije, vengo de Seizar",
+   "tema": "origen del móvil",
+   "tipo": "dato",
+   "dato": "Viene de Seizar",
+   "por_que_sirve": "Muestra que el móvil venía cubriendo un evento partidario",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 208,
+   "dur": 19,
+   "texto": "Se queja de posiciones antidemocráticas de Carlos porque lo milita o lo va a votar a Milei y critica que Javier tiene posturas antidemocráticas al mismo tiempo que cuando Carlos ayer dijo...",
+   "tema": "critica a milei",
+   "tipo": "acusacion",
+   "dato": "Candidatos antidemocráticos",
+   "por_que_sirve": "Cynthia cuestiona las posturas de Milei mientras defiende el debate interno",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "cynthia-garcia",
+   "t": 49,
+   "dur": 4,
+   "tipo": "trabada",
+   "que_pasa": "Cynthia se acomoda el auricular y se traba al hablar",
+   "por_que_da_gracia": "El gesto dubitativo en medio de una discusión seria",
+   "fuerza": 3
+  }
+ ],
+ "id": "X9k_SZpaCBk",
+ "persona": "cynthia-garcia",
+ "titulo": "DURO de DOMAR: CRUCE EN VIVO entre MARIQUITA Delvecchio y Cynthia GARCÍA",
+ "canal": "C5N",
+ "fecha": "2023-05-06",
+ "vistas": 17820,
+ "dur": 569,
+ "url": "https://www.youtube.com/watch?v=X9k_SZpaCBk",
+ "analizado": "2026-12-15T17:54:28-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
