@@ -656,6 +656,35 @@ class Montaje:
               "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", dst])
         return dst
 
+    def placa(self, b):
+        """Placas de la guía v5.1 (fx/placas.py): prontuario (formato B), salto de fecha (formato C) o dato/pronóstico."""
+        from fx import placas as PL
+        out = os.path.join(self.tmp, "placa_%02d.mp4" % len(P.segs))
+        tipo = b.get("placa")
+        if tipo == "prontuario":
+            cid = b.get("cara_clip")
+            if cid not in self.cat:
+                return
+            seg = float(b.get("cara_seg") or 1.0)
+            foto = PL.cara_de_cuadro(self.video(cid), seg, out + ".jpg")
+            cx, cy, cw = self.cara(cid, seg)
+            im = Image.open(foto)                       # recorte alrededor de la cara elegida
+            x0, y0 = max(0, cx - int(cw * 1.6)), max(0, cy - int(cw * 1.3))
+            im.crop((x0, y0, min(im.width, x0 + int(cw * 3.2)), min(im.height, y0 + int(cw * 4.0)))).save(foto)
+            PL.placa_prontuario(out, foto, b.get("nombre") or self.quien(cid)[0], b.get("cargo") or "",
+                                [(str(x[0]), str(x[1])) for x in (b.get("puntos") or []) if len(x) >= 2][:4], b.get("fuentes") or "")
+        elif tipo == "fecha":
+            fondo = None
+            if b.get("fondo_clip") in self.cat:
+                fondo = PL.cara_de_cuadro(self.video(b["fondo_clip"]), float(b.get("fondo_seg") or 1.0), out + ".jpg")
+            PL.placa_fecha(out, b.get("fecha") or "", b.get("subtitulo") or "", fondo=fondo)
+        else:
+            PL.placa_texto(out, b.get("titulo") or "", b.get("texto") or "", b.get("fuente") or "")
+        dst = os.path.join(self.tmp, "s%02d-placa.mp4" % len(P.segs))
+        P.sh(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "scale=%d:%d,setsar=1,fps=%d" % (W, H, FPS)] + P.ENC + [dst])
+        self.igualar(dst)
+        P.segs.append(dst)
+
     def cartel(self, b):
         ap = b.get("aparicion"); texto = limpio(b.get("texto_aparicion"))
         if not texto:
@@ -764,6 +793,8 @@ class Montaje:
                     self.voz(b, k)
                 elif t == "cartel":
                     self.cartel(b)
+                elif t == "placa":
+                    self.placa(b)
             except Exception as ex:
                 print("bloque %d (%s) no se pudo armar: %s" % (k + 1, b.get("tipo"), str(ex)[:300]))
         self.remate(e.get("remate") or {})

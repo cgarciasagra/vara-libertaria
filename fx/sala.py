@@ -286,6 +286,10 @@ FORMATO_ESCALETA = """{
     "por_que": "..."},
    {"tipo": "rebobinar", "clip": "<id>", "desde": <s>, "hasta": <s>, "por_que": "<efecto de rebobinado y se repite SU frase>"},
    {"tipo": "voz", "texto": "<voz en off que refuta con datos, máx 25 palabras>", "imagenes": ["<una cada 3 s. PRIMERO lo real del tema: 'clip:<id>@<desde>-<hasta>' (ej. el tramo donde se ve la foto oficial); después personas nombradas ('Milei hablando', 'Trump'), que salen de tomas reales; lugares u objetos sin gente al final>"], "por_que": "..."},
+   {"tipo": "placa", "placa": "prontuario", "cara_clip": "<id del clip donde se ve su cara>", "cara_seg": <segundo con la expresión propicia>,
+    "nombre": "...", "cargo": "<cargo/medio real>", "puntos": [["<año o fecha>", "<hecho con fuente, textual si es cita>"]], "fuentes": "<medio, fecha · medio, fecha>"},
+   {"tipo": "placa", "placa": "fecha", "fecha": "<OCTUBRE 2022>", "subtitulo": "<lo que decía antes>", "fondo_clip": "<id>", "fondo_seg": <s>},
+   {"tipo": "placa", "placa": "texto", "titulo": "<El pronóstico / El dato>", "texto": "...", "fuente": "..."},
    {"tipo": "cartel", "aparicion": "<ultimo_momento | antes_despues>", "texto_aparicion": "...", "fondo_clip": "<id o null>", "por_que": "..."}
  ],
  "remate": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_cartel": "<cartel final corto, opcional>", "como": "..."},
@@ -502,8 +506,10 @@ def control(esc, ctx):
             apar += 1
             if b["aparicion"] not in APARICIONES:
                 prob.append("bloque %d: la aparición '%s' no existe en el editor (usar una de: %s)" % (i + 1, b["aparicion"], ", ".join(APARICIONES)))
-        if b.get("tipo") not in ("clip", "rebobinar", "voz", "cartel"):
-            prob.append("bloque %d: tipo '%s' no existe (clip, rebobinar, voz, cartel)" % (i + 1, b.get("tipo")))
+        if b.get("tipo") not in ("clip", "rebobinar", "voz", "cartel", "placa"):
+            prob.append("bloque %d: tipo '%s' no existe (clip, rebobinar, voz, cartel, placa)" % (i + 1, b.get("tipo")))
+        if b.get("tipo") == "placa" and b.get("placa") == "prontuario" and not str(b.get("fuentes") or "").strip():
+            prob.append("bloque %d: placa de prontuario sin fuentes al pie (guía §2.1 B, riesgo ALTO)" % (i + 1))
         if b.get("tipo") in ("voz", "cartel") and b.get("fondo_clip") and b["fondo_clip"] not in clips:
             prob.append("bloque %d: fondo_clip %s no existe" % (i + 1, b["fondo_clip"]))
     rem = esc.get("remate") or {}
@@ -610,7 +616,7 @@ def reparar(esc, ctx):
                     continue
         if b.get("aparicion") and b["aparicion"] not in APARICIONES and b.get("tipo") == "clip":
             b = dict(b, aparicion=None)
-        if b.get("tipo") not in ("clip", "rebobinar", "voz", "cartel"):
+        if b.get("tipo") not in ("clip", "rebobinar", "voz", "cartel", "placa"):
             continue
         nuevos.append(b)
     return dict(esc, bloques=nuevos)
