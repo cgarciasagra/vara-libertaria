@@ -1,0 +1,102 @@
+{
+"id": "observador-20261215-142819",
+"fecha": "2026-12-15T14:28:19-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 15/12 a las 14:27",
+"resumen": "Entrevista económica sobre la baja de la inflación y el consumo. Se analiza y descarta la propuesta kirchnerista de Carlos Bianco de aumentar salarios por decreto para reactivar la economía.",
+"hablantes": [
+"el conductor",
+"María (entrevistada, economista)",
+"Carlos Bianco (entrevistado, político opositor)"
+],
+"argumentos": [
+{
+"tesis": "Aumentar los salarios por decreto reactiva el consumo y beneficia a las PyMEs.",
+"quien": "Carlos Bianco",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+},
+{
+"tesis": "El aumento por decreto no funciona, destruye el empleo y el kirchnerismo dejó los salarios por el piso tras 16 años.",
+"quien": "María",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"16 años de gobierno kirchnerista"
+]
+}
+],
+"momentos": [
+{
+"inicio": "05:18",
+"fin": "05:35",
+"quien": "María",
+"cita": "Bueno, estoy absolutamente en contra de todo lo que dijo, porque, digamos, si fuera así, lo hubiéramos, digamos, con el kirchnerismo que estuvo gobernando 16 años en el último tiempo, todos los trabajadores hubieran estado por arriba de la línea de pobreza, estarían fantásticos, cosa que no pasó, no.",
+"tipo": "domada",
+"tema": "Fracaso del modelo kirchnerista de salarios",
+"por_que_explota": "Deja en evidencia la contradicción histórica del kirchnerismo: gobernaron 16 años y dejaron salarios destruidos y pobreza alta.",
+"respuesta_posible": "Destruyeron el salario durante 16 años y ahora vienen a dar clases de economía.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 318.0,
+"fin_s": 335.0,
+"clip": "clip-observador-20261215-1428-0"
+},
+{
+"inicio": "04:20",
+"fin": "04:36",
+"quien": "Carlos Bianco",
+"cita": "Si efectivamente hay un aumento del salario mínimo y esto se destina a mayor consumo, a mayor demanda, las empresas no se van a ver perjudicadas por pagar un poquito más de salario. Se van a ver beneficiadas porque van a vender más. Hoy el problema de la PyME, el comercio, no es que paga mucho salario, el problema es que no vende.",
+"tipo": "exageracion",
+"tema": "Aumentar salarios por decreto para las PyMEs",
+"por_que_explota": "Indigna a los liberales porque propone la receta kirchnerista fracasada de intervenir precios y salarios por decreto ignorando la macroeconomía.",
+"respuesta_posible": "Aumentar salarios por decreto sin respaldo destruye a las PyMEs y genera más inflación, algo que ya fracasó 16 años.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 260.0,
+"fin_s": 276.0,
+"clip": "clip-observador-20261215-1428-1"
+},
+{
+"inicio": "09:51",
+"fin": "09:54",
+"quien": "María",
+"cita": "Hay deuda que no hay que pagar directamente. Hay deuda que no hay que pagar",
+"tipo": "contradiccion",
+"tema": "Propuestas irresponsables sobre la deuda externa",
+"por_que_explota": "Genera indignación porque muestra cómo la oposición busca defaultuar y romper contratos, destruyendo la credibilidad del país.",
+"respuesta_posible": "Quieren seguir defaultuando el país para condenarnos al aislamiento eterno.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 591.0,
+"fin_s": 594.0,
+"clip": "clip-observador-20261215-1428-2"
+},
+{
+"inicio": "09:12",
+"fin": "09:17",
+"quien": "el conductor",
+"cita": "No, por eso, la barbaridad de Bianco, ya está, ya dijiste, no se puede ni debatir.",
+"tipo": "chicana",
+"tema": "Descalificación de propuestas opositoras absurdas",
+"por_que_explota": "Muestra el hartazgo del periodismo y el espacio liberal ante las medidas económicas inviables del kirchnerismo.",
+"respuesta_posible": "Es tan absurdo que ni vale la pena debatir sus tonterías económicas.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 552.0,
+"fin_s": 557.0,
+"clip": "clip-observador-20261215-1428-3"
+}
+],
+"modelo": "gemini-flash-lite-latest"
+}
