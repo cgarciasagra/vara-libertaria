@@ -24,6 +24,20 @@ def f(z, nombre="anton.ttf"):
 Image.MAX_IMAGE_PIXELS = 60_000_000
 
 
+def logo_redondo(tam):
+    """El logo de Vara Libertaria redondo con aro amarillo (guía v5.2: siempre arriba a la izquierda)."""
+    lg = Image.open(LOGO).convert("RGBA").resize((tam - 8, tam - 8), Image.LANCZOS)
+    m = Image.new("L", lg.size, 0); ImageDraw.Draw(m).ellipse((0, 0, lg.width - 1, lg.height - 1), fill=255); lg.putalpha(m)
+    aro = Image.new("RGBA", (tam, tam), (0, 0, 0, 0)); ImageDraw.Draw(aro).ellipse((0, 0, tam - 1, tam - 1), fill=AMA + (255,))
+    aro.alpha_composite(lg, (4, 4))
+    return aro
+
+
+def _poner_logo(lienzo, tam, x=24, y=22):
+    lg = logo_redondo(tam)
+    lienzo.paste(lg, (x, y), lg)
+
+
 def cuadro(video, seg, recorte=None):
     """Un cuadro del clip (la expresión elegida); recorte = (x, y, w, h) en proporciones."""
     tmp = "/tmp/_cuadro_%d.jpg" % (abs(hash((video, seg))) % 10 ** 8)
@@ -103,6 +117,7 @@ def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None):
         dc.text((20, 10), sello.upper(), font=fs, fill=(40, 200, 90, 255))
         capa = capa.rotate(-6, expand=True, resample=Image.BICUBIC)
         lienzo.paste(capa, (W - capa.width - 30, 30), capa)
+    _poner_logo(lienzo, 96)
     lienzo.save(destino, quality=93)
     return destino
 
@@ -118,7 +133,7 @@ def portada_9x16(destino, opositor, realidad, gancho, frase=None):
     d = ImageDraw.Draw(lienzo)
     d.rectangle((0, 1182, W, 1198), fill=AMA)
     lineas = gancho if isinstance(gancho, list) else [gancho]
-    y = 90
+    y = 200          # arriba a la izquierda va el logo
     for i, l in enumerate(lineas[:2]):
         fz = _texto_ajustado(d, l.upper(), W - 80, 150)
         fz = f(min(fz.size, 150))
@@ -128,6 +143,7 @@ def portada_9x16(destino, opositor, realidad, gancho, frase=None):
     if frase:
         _frase(d, "“%s”" % frase.upper(), 50, 1090, W - 100, 52)
     # zona de abajo (1820-1920) despejada: ahí van los botones de la app
+    _poner_logo(lienzo, 150, 36, 36)
     lienzo.save(destino, quality=93)
     return destino
 
@@ -158,13 +174,15 @@ def elegir_cuadro(video, descripcion, n=8):
                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(tmp, "rb").read()).decode()}}]
         segs.append(t)
     partes.append({"text": ("Elegí el cuadro que mejor muestra: %s. Para una portada: expresión fuerte y clara, cara visible, sin "
-                            "nada tapándola. Marcá la caja de ESA persona (cabeza y hombros) o de la cosa que se ve, en el formato "
+                            "nada tapándola. Si la persona o la cosa pedida NO aparece en ningún cuadro, devolvé {\"cuadro\": -1}. Marcá la caja de ESA persona (cabeza y hombros) o de la cosa que se ve, en el formato "
                             "box_2d de siempre: [ymin, xmin, ymax, xmax] normalizado a 0-1000. "
                             'JSON: {"cuadro": <n>, "box_2d": [ymin, xmin, ymax, xmax]}') % descripcion})
     try:
         j, _ = ia.llamar(cfg(), partes, tipo="texto", temperatura=0.2, timeout=120)
         if isinstance(j, list):
             j = j[0]
+        if int(j.get("cuadro", 0)) < 0:
+            return "no_esta"
         k = max(0, min(len(segs) - 1, int(j["cuadro"])))
         y0, x0, y1, x1 = [max(0.0, min(1000.0, float(v))) / 1000 for v in j["box_2d"]]
         if x1 - x0 < 0.03 or y1 - y0 < 0.03:
@@ -180,16 +198,66 @@ def elegir_cuadro(video, descripcion, n=8):
         return None
 
 
-def portadas_del_video(carpeta, nombre, mini, cat_video):
-    """Arma las dos portadas desde la escaleta: mini = {"gancho": [l1, l2], "frase": "...", "opositor": {"clip", "expresion"},
-    "realidad": {"clip", "que_se_ve"}}. cat_video(cid) → ruta del video. Devuelve las rutas (y las de 25% para el test)."""
-    op, re_ = mini.get("opositor") or {}, mini.get("realidad") or {}
-    if not op.get("clip") or not re_.get("clip"):
+def _norm(t):
+    import unicodedata
+    return "".join(ch for ch in unicodedata.normalize("NFD", (t or "").lower()) if unicodedata.category(ch) != "Mn")
+
+
+def otros_clips_de(persona, cat, cat_video, excluir=()):
+    """Dueño 15/12: si el personaje no está en el clip, se lo busca en OTROS videos donde aparezca (más nuevos primero)."""
+    if not persona or not cat:
         return []
-    v1, v2 = cat_video(op["clip"]), cat_video(re_["clip"])
-    e1 = elegir_cuadro(v1, op.get("expresion") or "la cara del que habla con la expresión más fuerte") or (1.0, None)
-    e2 = elegir_cuadro(v2, re_.get("que_se_ve") or "la prueba de lo que se cuenta") or (1.0, None)
-    im1, im2 = cuadro(v1, e1[0], e1[1]), cuadro(v2, e2[0], e2[1])
+    claves = [w for w in _norm(persona).split() if len(w) > 3]
+    out = []
+    for cid, v in sorted(cat.items(), key=lambda kv: kv[1].get("fecha") or "", reverse=True):
+        if cid in excluir or not v.get("video"):
+            continue
+        q = _norm(" ".join(str(v.get(k) or "") for k in ("quien", "titulo")))
+        if claves and all(w in q for w in claves[-1:]):
+            try:
+                ruta = cat_video(cid)
+            except Exception:
+                continue
+            if ruta and os.path.exists(ruta):
+                out.append(ruta)
+    return out[:4]
+
+
+def _cuadro_de(parte, defecto, cat, cat_video):
+    """La imagen de 'parte' ({"clip", "persona", "expresion"/"que_se_ve"}): primero su clip; si ahí no está la persona
+    (o no hay clip), los otros videos donde aparece."""
+    desc = parte.get("expresion") or parte.get("que_se_ve") or defecto
+    if parte.get("persona"):
+        desc = "%s — %s" % (parte["persona"], desc)
+    rutas = []
+    if parte.get("clip"):
+        try:
+            rutas.append(cat_video(parte["clip"]))
+        except Exception:
+            pass
+    rutas += otros_clips_de(parte.get("persona"), cat, cat_video, excluir=(parte.get("clip"),))
+    for r in rutas:
+        if not r or not os.path.exists(r):
+            continue
+        e = elegir_cuadro(r, desc)
+        if e == "no_esta":
+            print("portada: %s no aparece en %s, busco en otro video" % (parte.get("persona") or desc[:30], os.path.basename(r)))
+            continue
+        e = e or (1.0, None)
+        return cuadro(r, e[0], e[1])
+    return None
+
+
+def portadas_del_video(carpeta, nombre, mini, cat_video, cat=None):
+    """Arma las dos portadas desde la escaleta: mini = {"gancho": [l1, l2], "frase": "...",
+    "opositor": {"clip", "persona", "expresion"}, "realidad": {"clip", "persona", "que_se_ve"}}. cat_video(cid) → ruta del video.
+    Devuelve las rutas (y las de 25% para el test)."""
+    op, re_ = mini.get("opositor") or {}, mini.get("realidad") or {}
+    im1 = _cuadro_de(op, "la cara del que habla con la expresión más fuerte", cat, cat_video)
+    im2 = _cuadro_de(re_, "la prueba de lo que se cuenta", cat, cat_video)
+    if im1 is None or im2 is None:
+        print("portadas: falta la imagen de %s" % ("el opositor" if im1 is None else "la realidad"))
+        return []
     g = mini.get("gancho") or [mini.get("titular") or ""]
     a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"))
     b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"))

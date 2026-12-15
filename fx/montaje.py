@@ -25,6 +25,8 @@ import prueba_informe as P
 from fx import apariciones as A
 
 W, H, FPS, SR, F = P.W, P.H, P.FPS, P.SR, P.F
+P.MARCA = "null"      # guía v5.2 §3: la marca ya no va abajo a la derecha; el logo va arriba a la izquierda (al final, en una pasada)
+LOGO_TAM, LOGO_X, LOGO_Y = 78, 22, 18
 AMA = (255, 212, 0, 255); ROJO = (215, 25, 35, 255); NEG = (0, 0, 0, 255); BLA = (255, 255, 255, 255); VERDE = (40, 200, 90, 255)
 CROP = "crop=iw:ih*0.84:0:0"          # sin la franja de abajo del canal de origen (sus letras chocan con nuestros subtítulos)
 ZOC_SEG = 3.2
@@ -280,9 +282,10 @@ class Montaje:
     def zocalo(self, cid):
         n, c = self.quien(cid)
         en = ":enable='lt(t,%.1f)'" % ZOC_SEG
-        return ("drawbox=x=0:y=36:w=%d:h=78:color=0xFFD400@1:t=fill%s,drawbox=x=0:y=114:w=%d:h=40:color=black@0.85:t=fill%s,"
-                "drawtext=fontfile=%s:textfile=%s:fontsize=50:fontcolor=black:x=24:y=46%s,"
-                "drawtext=fontfile=%s:textfile=%s:fontsize=24:fontcolor=white:x=24:y=122%s" % (
+        # el logo ocupa la esquina de arriba a la izquierda: el zócalo del nombre va debajo
+        return ("drawbox=x=0:y=110:w=%d:h=78:color=0xFFD400@1:t=fill%s,drawbox=x=0:y=188:w=%d:h=40:color=black@0.85:t=fill%s,"
+                "drawtext=fontfile=%s:textfile=%s:fontsize=50:fontcolor=black:x=24:y=120%s,"
+                "drawtext=fontfile=%s:textfile=%s:fontsize=24:fontcolor=white:x=24:y=196%s" % (
                     min(W, 60 + 30 * len(n)), en, min(W, 60 + 13 * len(c)), en, F, P.tf(n), en, P.FM, P.tf(c), en))
 
     # ------------------------------------------------------------------ piezas
@@ -886,7 +889,12 @@ class Montaje:
         for x in segs:
             inp += ["-i", x]
         n = len(segs)
-        fc = ("".join("[%d:v][%d:a]" % (i, i) for i in range(n)) + "concat=n=%d:v=1:a=1[v][a0];" % n +
+        from fx import portadas as PO
+        logo_png = os.path.join(self.tmp, "logo_esquina.png")
+        PO.logo_redondo(LOGO_TAM).save(logo_png)
+        hasta_logo = sum(P.dur(x) for x in segs[:-1])        # todo menos el cierre (que ya es el logo animado)
+        fc = ("".join("[%d:v][%d:a]" % (i, i) for i in range(n)) + "concat=n=%d:v=1:a=1[v0][a0];" % n +
+              "[v0][%d:v]overlay=%d:%d:enable='lt(t,%.2f)'[v];" % (n + 1, LOGO_X, LOGO_Y, hasta_logo) +
               "[a0]asplit=2[voz][llave];[%d:a]aresample=%d,volume=0.30[mus];"
               "[mus][llave]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[musd];"
               "[voz][musd]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" % (n, SR))
@@ -897,11 +905,12 @@ class Montaje:
             mini = e.get("miniatura") or {}
             if isinstance(mini, dict) and mini.get("opositor"):
                 print("PORTADAS", PO.portadas_del_video(os.path.dirname(salida), os.path.splitext(os.path.basename(salida))[0],
-                                                        mini, self.video))
+                                                        mini, self.video, self.cat))
         except Exception as ex:
             print("portadas: %s" % str(ex)[:200])
-        P.sh(["ffmpeg", "-v", "error", "-y"] + inp + ["-stream_loop", "-1", "-i", P.MUSICA, "-filter_complex", fc,
-                                                       "-map", "[v]", "-map", "[a]"] + P.ENC + ["-movflags", "+faststart", salida])
+        P.sh(["ffmpeg", "-v", "error", "-y"] + inp + ["-stream_loop", "-1", "-i", P.MUSICA, "-loop", "1", "-i", logo_png,
+                                                       "-filter_complex", fc, "-map", "[v]", "-map", "[a]"] + P.ENC +
+             ["-movflags", "+faststart", "-t", "%.2f" % sum(P.dur(x) for x in segs), salida])
         return salida
 
 
@@ -947,6 +956,9 @@ def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
     titulo = limpio(g[0] if g else "").upper()
     sub = limpio(g[1] if len(g) > 1 else "").upper()
     t1, t2 = P.tf(titulo or " "), P.tf(sub or " ")
+    from fx import portadas as PO
+    logo_v = os.path.join(m.tmp, "logo_v.png")
+    PO.logo_redondo(130).save(logo_v)
     vsegs = []
     for i, x in enumerate(segs):
         k = (meta.get(x) or {}).get("kar")
@@ -956,13 +968,17 @@ def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
         finally:
             P.W, P.H = W, H
         out = os.path.join(m.tmp, "v%02d.mp4" % i)
+        cierre = "cierre" in os.path.basename(x)
         fc = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:2,eq=brightness=-0.3[bg];"
               "[b]crop=960:720:160:0,scale=1080:810[fg];[bg][fg]overlay=0:520,"
               "drawbox=x=0:y=508:w=1080:h=12:color=0xFFD400:t=fill,drawbox=x=0:y=1330:w=1080:h=12:color=0xFFD400:t=fill,"
               "drawtext=fontfile=%s:textfile=%s:fontsize=118:fontcolor=0xFFD400:borderw=8:bordercolor=black:x=(w-text_w)/2:y=170,"
               "drawtext=fontfile=%s:textfile=%s:fontsize=56:fontcolor=white:borderw=5:bordercolor=black:x=(w-text_w)/2:y=330,"
-              "%s,setsar=1,fps=%d[v]" % (VW, VH, VW, VH, F, t1, F, t2, sub_f, FPS))
-        P.sh(["ffmpeg", "-v", "error", "-y", "-i", x, "-filter_complex", fc, "-map", "[v]", "-map", "0:a"] + P.ENC + [out])
+              "%s[v1];%s,setsar=1,fps=%d[v]" % (VW, VH, VW, VH, F, t1, F, t2, sub_f,
+                                                 "[v1]null" if cierre else "[v1][1:v]overlay=34:34", FPS))
+        extra = [] if cierre else ["-loop", "1", "-i", logo_v]      # guía v5.2: logo arriba a la izquierda (no en el cierre)
+        P.sh(["ffmpeg", "-v", "error", "-y", "-i", x] + extra + ["-filter_complex", fc, "-map", "[v]", "-map", "0:a",
+              "-t", "%.3f" % P.dur(x)] + P.ENC + [out])
         vsegs.append(out)
     if portada and os.path.exists(portada):
         pv = os.path.join(m.tmp, "v_portada.mp4")
@@ -1016,6 +1032,12 @@ def main():
     except Exception as ex:
         import traceback; traceback.print_exc()
         print("vertical: %s" % str(ex)[:300])
+    try:   # dueño 15/12: él aprueba por mail (un Issue de GitHub con los videos y las portadas; responde el mail)
+        from fx import aprobacion
+        aprobacion.enviar(nombre, d, salida)
+    except Exception as ex:
+        import traceback; traceback.print_exc()
+        print("aprobación: %s" % str(ex)[:300])
 
 
 if __name__ == "__main__":

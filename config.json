@@ -710,11 +710,14 @@
     "payaso": "la foto 'en comunicación' de quien le pega a Milei puede transformarse en su versión payaso (edición fotorrealista PERFECTAMENTE lograda, aprobada por el dueño antes de usarse): flash + bocina, como máximo 3 segundos y vuelve a la normal; solo figuras públicas, solo en la frase más ridícula, una vez por episodio",
     "cierre": "CTA del banco §2.4 en texto fijo (2-3 s) y después el logo animado (guía v5.2).",
     "blanco": "siempre la oposición; la chicana alta, la información verdadera",
-    "aprobacion": "Nada se publica sin la aprobación del dueño. El sistema hace todo el trabajo (guion, edición, revisión) y le manda el video terminado listo para aprobar o rechazar; si rechaza con una frase, va a las lecciones.",
+    "aprobacion": "Dueño 15/12: aprueba el video terminado por MAIL (Issue de GitHub, fx/aprobacion.py). Sin autopublicación por tiempo. 'descartar: motivo' = antecedente del caso.",
     "no_repetir": "Criterio, no cupos: evitar lo que ya cansó (ej. inflación) y no repetir chicanas o ángulos recientes, salvo que haya algo nuevo que lo justifique.",
-    "duracion": "Horizontal 60-120 s; vertical 45-75 s rearmada, nunca recortada (guía v5.2 §3).",
+    "duracion": "Dueño 15/12: horizontales LARGOS, lo óptimo según el material (tipo Agarra la Pala: 3-5 min si hay material; si no, más corto; nunca relleno). Vertical 45-75 s rearmado nativo.",
     "_guia": "datos/sala/guia_maestra.md (v5.2, 15/12) es LA ÚNICA regla del formato; reemplaza la v5.1. Si algo de acá la contradice, manda la guía.",
-    "_no_se_implementa": "§3 descarga de Google Imágenes/redes sin licencia: no se hace. Las caras e imágenes salen de cuadros de videos (clips propios u otros videos de los intervinientes)."
+    "_no_se_implementa": "§3 descarga de Google Imágenes/redes sin licencia: no se hace. Las caras e imágenes salen de cuadros de videos (clips propios u otros videos de los intervinientes).",
+    "cadencia": "Dueño 15/12: arrancar con 2 informes largos por día (sala.yml programada), cada uno con su vertical. El menú de caminos lo decide el radar; los otros caminos van en el mail.",
+    "logo": "Guía v5.2: logo redondo arriba a la izquierda en todo el video y en las portadas; cierre con el logo animado. El zócalo del nombre va debajo del logo.",
+    "imagenes": "Dueño 15/12: caras e imágenes SOLO de cuadros de videos. Si el personaje no está en el clip, se lo busca en otros clips del catálogo donde aparezca, con la expresión que pide el guion (fx/portadas.otros_clips_de)."
   },
   "linea_editorial": {
     "_explicacion": "13/12 (dueño): de quién nos reímos. Lo usan el estudio de edición (fx/edicion.py) y la selección de la noche (vl/casting.py). Cada canal tiene la suya.",

@@ -274,7 +274,7 @@ APARICIONES = {
 }
 FORMATO_ESCALETA = """{
  "historia": "una línea: qué pasó y cuál es el chiste",
- "duracion_estimada_seg": <60-120>,
+ "duracion_estimada_seg": <lo óptimo según el material: si hay material, 180-330 (3 a 5,5 min, tipo Agarra la Pala); si no, más corto. Nunca relleno>,
  "gancho": {"planteo": {"clip": "<id>", "desde": <s>, "hasta": <s>, "frase": "<SU frase clave, 2 a 4 segundos>"},
             "golpe": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_en_color": "<lo nuestro, 1-4 palabras, va como sello chico>"},
             "por_que": "..."},
@@ -299,8 +299,8 @@ FORMATO_ESCALETA = """{
  "cta": "<un CTA del banco §2.4 según formato, en texto fijo al final>",
  "viralidad": {"gancho": <1-5>, "prueba": <1-5>, "compartibilidad": <1-5>},
  "miniatura": {"gancho": ["<línea 1: hasta 3 palabras de golpe>", "<línea 2 opcional, corta>"], "frase": "<SU frase, 2-5 palabras, textual>",
-               "opositor": {"clip": "<id donde se le ve la cara>", "expresion": "<qué expresión buscar: desesperado, indignado, sobrador…>"},
-               "realidad": {"clip": "<id donde se ve la prueba>", "que_se_ve": "<lo que tiene que verse: Milei atrás de Trump en la foto oficial…>"}},
+               "opositor": {"persona": "<nombre y apellido>", "clip": "<id donde se le ve la cara (si no está en ningún clip del informe, igual poné la persona: se la busca en otros videos)>", "expresion": "<qué expresión buscar: desesperado, indignado, sobrador…>"},
+               "realidad": {"persona": "<si es una persona (Milei, un funcionario…), su nombre; si no, null>", "clip": "<id donde se ve la prueba>", "que_se_ve": "<lo que tiene que verse: Milei atrás de Trump en la foto oficial…>"}},
  "falta_material": ["<lo que haría falta conseguir para que sea perfecto, si algo>"]
 }
 GLOBOS: con criterio, solo donde suman risa y sin cansar: 0 a 2 por video, nunca tapando la prueba.
@@ -558,8 +558,8 @@ def control(esc, ctx):
             largo += float(b.get("hasta") or 0) - float(b.get("desde") or 0)
         except Exception:
             pass
-    if largo > 95:
-        obs.append("los bloques suman %.0f s (más gancho, momento clave y remate pasa los 120 s de la hoja de ruta): acortar" % largo)
+    if largo > 300:
+        obs.append("los bloques suman %.0f s (con gancho, momento clave y remate pasa los ~5,5 min): ¿todo suma o hay relleno?" % largo)
     if apar > max(2, round(2 * dur / 60)):
         obs.append("dosis: %d apariciones en %.0f s (máx. 2 por minuto)" % (apar, dur))
     if len(str((esc.get("miniatura") or {}).get("titular", "")).split()) > 6:

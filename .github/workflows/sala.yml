@@ -2,6 +2,9 @@ name: Sala de guionistas
 # Varias IAs escriben, se critican entre sí y un editor arma la escaleta final del informe. No publica nada.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "41 13 * * *"   # 10:41 Argentina: informe largo 1
+    - cron: "41 20 * * *"   # 17:41 Argentina: informe largo 2
   push:
     branches: [main]
     paths: ["datos/sala/pedido.json"]
@@ -11,7 +14,9 @@ jobs:
     timeout-minutes: 58
     permissions:
       contents: write
+      issues: write
     env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
