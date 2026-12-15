@@ -473,13 +473,6 @@
     "por_que": "Frase clave en gris con el cartel de modo pauta activado en pantalla mientras habla."
    },
    {
-    "tipo": "rebobinar",
-    "clip": "clip-radio10-20261214-1006-2",
-    "desde": 13.1,
-    "hasta": 17.0,
-    "por_que": "Rebobinado corto con sonido de cassette y zoom brusco a la cara del conductor para fijar el momento clave."
-   },
-   {
     "tipo": "clip",
     "clip": "clip-observador-20261214-1557-0",
     "desde": 10.3,
@@ -645,5 +638,6 @@
    "Exigir a las IAs en rol de crítica que citen timestamps concretos y frases específicas en lugar de emitir comentarios genéricos como 'transición más suave'.",
    "Añadir una regla explícita en la edición final para verificar que las imágenes de locución (voz en off) correspondan a imágenes de cobertura del hecho y no a planos de conductores en estudio."
   ]
- }
+ },
+ "reparada": true
 }

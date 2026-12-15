@@ -301,14 +301,20 @@ class Montaje:
             import base64
             from fx import ia
             from vl.comun import cfg
-            jpg = os.path.join(self.tmp, "cam_%s_%d.jpg" % (cid, int(seg)))
-            P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % seg, "-i", self.video(cid), "-frames:v", "1", "-vf", "scale=640:-2", jpg])
-            pedido = ('En esta imagen de un programa de radio/TV, ¿se ve a %s en cámara, grande, hablando? Si solo está en un '
-                      'recuadro chico, en una foto, o directamente no aparece (habla por teléfono) la respuesta es no. '
-                      'JSON: {"en_camara": true|false}' % q)
-            j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(jpg, "rb").read()).decode()}},
-                                     {"text": pedido}], tipo="texto", temperatura=0.1, timeout=60)
-            ok = bool((j or {}).get("en_camara", True))
+            d0, h0 = float(self.cat[cid].get("dur") or seg * 2), seg
+            votos = []
+            for k, t_ in enumerate((max(0.5, seg - 3), seg, min(d0 - 0.3, seg + 3))):
+                jpg = os.path.join(self.tmp, "cam_%s_%d_%d.jpg" % (cid, int(seg), k))
+                P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % t_, "-i", self.video(cid), "-frames:v", "1", "-vf", "scale=640:-2", jpg])
+                pedido = ('Cuadro de un programa de radio/TV en el que habla %s. ¿Esa persona se ve en cámara (aunque sea en una '
+                          'pantalla dividida con otros)? Respondé false SOLO si es claro que no está: se ve un estudio con otros '
+                          'conductores y él/ella habla por teléfono, o solo aparece en una foto chica. Ante la duda, true. '
+                          'JSON: {"en_camara": true|false, "seguro": true|false}' % q)
+                j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(jpg, "rb").read()).decode()}},
+                                         {"text": pedido}], tipo="texto", temperatura=0.1, timeout=60)
+                votos.append((bool((j or {}).get("en_camara", True)), bool((j or {}).get("seguro", False))))
+            # por teléfono solo si los tres cuadros dicen que no, y al menos dos con seguridad
+            ok = not (all(not v for v, _ in votos) and sum(1 for v, s_ in votos if not v and s_) >= 2)
         except Exception as e:
             print("en_camara: %s" % str(e)[:120])
         self._camara[clave] = ok
@@ -371,7 +377,8 @@ class Montaje:
             capa = self.capas("sello", h - d, lambda im, dd, t: dib0(im, dd, t - t_ap) if t >= t_ap else None)
             sonidos = [("golpe", t_ap + 0.1)]
         g = b.get("globo") if isinstance(b.get("globo"), dict) else None
-        if g and g.get("texto"):
+        tel = (not gris) and not self.en_camara(cid, (d + h) / 2)
+        if g and g.get("texto") and not tel:
             dib_g, son_g = self.globo(cid, g, d, h)
             if dib_g:
                 if capa is None:
@@ -382,7 +389,7 @@ class Montaje:
                     for i, fpng in enumerate(sorted(_g.glob(os.path.join(carpeta, "*.png")))):
                         im = Image.open(fpng).convert("RGBA"); dib_g(im, ImageDraw.Draw(im), i / FPS); im.save(fpng, compress_level=1)
                 sonidos = list(sonidos) + son_g
-        if not gris and not self.en_camara(cid, (d + h) / 2):
+        if tel:
             # el que habla no está en cámara: su voz sobre imágenes de lo que dice; el cartel aclara que es por teléfono
             n, c_ = self.quien(cid)
             # imágenes del HECHO: el tramo del golpe del gancho (la realidad) y tomas de los nombrados; nunca otro estudio

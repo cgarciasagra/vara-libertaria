@@ -526,6 +526,14 @@ def control(esc, ctx):
         if w in todo:
             obs.append("suena a noticiero ('%s'): ¿hay una forma más graciosa?" % w)
     dur = float(esc.get("duracion_estimada_seg") or 90)
+    largo = 0.0
+    for b in esc.get("bloques") or []:
+        try:
+            largo += float(b.get("hasta") or 0) - float(b.get("desde") or 0)
+        except Exception:
+            pass
+    if largo > 95:
+        obs.append("los bloques suman %.0f s (más gancho, momento clave y remate pasa los 120 s de la hoja de ruta): acortar" % largo)
     if apar > max(2, round(2 * dur / 60)):
         obs.append("dosis: %d apariciones en %.0f s (máx. 2 por minuto)" % (apar, dur))
     if len(str((esc.get("miniatura") or {}).get("titular", "")).split()) > 6:
@@ -562,6 +570,29 @@ def menu_caminos(c, ctx):
               '{"caminos": [{"formato": "A|B|C|D|E|combinación", "titulo": "...", "historia": "...", "gancho": "...", '
               '"usa": ["<clip id>"], "falta": ["..."], "se_puede_hoy": true|false, "por_que": "..."}]}')
     return gemini(c, SISTEMA, pedido, 0.6)
+
+
+def reparar(esc, ctx):
+    """Lo que el control bloquea y las IAs no corrigieron se arregla sacando lo que sobra (nunca se manda roto):
+    bloques con clips inexistentes o sin video, apariciones que no existen y repeticiones del clip del gancho."""
+    clips = {c["id"]: c for c in ctx["clips"]}
+    pl = ((esc.get("gancho") or {}).get("planteo") or {}).get("clip")
+    usado, nuevos = 0, []
+    for b in esc.get("bloques") or []:
+        if b.get("tipo") in ("clip", "rebobinar"):
+            cl = clips.get(b.get("clip"))
+            if not cl or not (cl.get("video") or cl.get("video_pendiente")):
+                continue
+            if b.get("clip") == pl:
+                usado += 1
+                if usado > 1:
+                    continue
+        if b.get("aparicion") and b["aparicion"] not in APARICIONES and b.get("tipo") == "clip":
+            b = dict(b, aparicion=None)
+        if b.get("tipo") not in ("clip", "rebobinar", "voz", "cartel"):
+            continue
+        nuevos.append(b)
+    return dict(esc, bloques=nuevos)
 
 
 def sesion(c, ctx, nombre):
@@ -645,6 +676,10 @@ def sesion(c, ctx, nombre):
     log["votos"] = votos
     log["ganador"] = gana
     final, probs = finales[gana]["escaleta"], finales[gana]["control"]
+    if probs:
+        final = reparar(final, ctx)
+        probs = control(final, ctx)
+        log["reparada"] = True
     log["finales"] = finales
     log["control_final"] = probs
     log["final"] = final
