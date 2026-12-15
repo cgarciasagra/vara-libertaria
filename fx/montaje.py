@@ -137,6 +137,34 @@ class Montaje:
                 break
         return d, h
 
+    # ---- dueño 15/12: "crítica corta, se refuta y no se repite varias veces" -------------------------------------
+    def _oido_ya(self, cid, d, h):
+        """Cuánto (0-1) de ese tramo de la oposición ya se escuchó en el video."""
+        tot = 0.0
+        for c, a, b in getattr(self, "_oido", []):
+            if c == cid:
+                tot += max(0.0, min(h, b) - max(d, a))
+        return tot / max(0.1, h - d)
+
+    def _oir(self, cid, d, h):
+        if not hasattr(self, "_oido"):
+            self._oido = []
+        self._oido.append((cid, d, h))
+
+    def corte_natural(self, cid, d, h, tope=10.0, minimo=3.0):
+        """Si el tramo pasa de 'tope' segundos, se corta en la última pausa (o punto) antes del tope: la crítica corta."""
+        if h - d <= tope:
+            return d, h
+        pal = [x for x in self.palabras(cid) if d <= x[1] < d + tope]
+        mejor = None
+        for i, (w, a, b) in enumerate(pal):
+            if b - d < minimo:
+                continue
+            sig = pal[i + 1][1] if i + 1 < len(pal) else b + 1
+            if w.rstrip().endswith((".", "?", "!", ",")) or sig - b >= 0.3:
+                mejor = b
+        return d, min(h, (mejor + 0.15) if mejor else d + tope)
+
     def frase_rango(self, cid, frase):
         """Si la frase viene en partes ('A... B'), va desde el comienzo de la primera hasta el final de la última
         (si entra en 12 s); si no, la última parte, que es la del remate."""
@@ -318,6 +346,7 @@ class Montaje:
                 px, py = self.lugar_pauta(cx, cy, cw)
                 capa = self.capas("pauta-g", h - d, lambda im, dd, t: self.caja_pauta(dd, t - 0.4, px, py))
                 son = [("pip", 0.4)]
+            self._oir(pl["clip"], d, h)
             self.pieza("gancho-planteo", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(pl["clip"])],
                        "[0:v]hue=s=0,eq=contrast=1.08,%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(pl["clip"]), d, h, size=56)), capa, son)
         if go.get("clip") in self.cat:
@@ -383,6 +412,13 @@ class Montaje:
         cid = b["clip"]; d, h = self.rango(cid, b.get("desde"), b.get("hasta"))
         ap = b.get("aparicion") if b.get("aparicion") not in (None, "null", "") else None
         gris = self.opositor(cid)
+        if gris:
+            # dueño 15/12: la crítica va corta (se corta en una pausa) y lo que ya se escuchó no se vuelve a pasar
+            if self._oido_ya(cid, d, h) > 0.5:
+                print("clip %s %.1f-%.1f: ya se escuchó, no se repite" % (cid, d, h))
+                return
+            d, h = self.corte_natural(cid, d, h, tope=10.0)
+            self._oir(cid, d, h)
         if not hasattr(self, "_pauta_vista"):
             self._pauta_vista = set()
         quien_p = (self.cat[cid].get("quien") or cid)
@@ -499,18 +535,25 @@ class Montaje:
         fr = self.frase_rango(cid, m.get("frase")) or self.rango(cid, m.get("desde"), m.get("hasta"))
         d, h = fr
         gris = "hue=s=0,eq=contrast=1.08," if self.opositor(cid) else ""
+        # dueño 15/12 ("dejaste que vuelva a repetir la frase y es muy larga"): entera UNA sola vez en todo el video;
+        # la repetición con zoom es solo el remate de la frase (máx. 4 s)
+        ya = m.get("ya_en_gancho") or self._oido_ya(cid, d, h) > 0.5
+        rep_d = max(d, h - 4.0)
+        if self.opositor(cid):
+            self._oir(cid, d, h)
         # 1) entera (si el gancho ya la mostró entera, se salta: queda el rebobinado y la repetición)
-        if not m.get("ya_en_gancho"):
+        if not ya:
             self.pieza("clave", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
                        "[0:v]%s%s,%s[b]" % (gris, P.MARCA, P.karaoke(self.palabras(cid), d, h, size=60)))
         # 2) rebobinado
-        rd = min(2.8, h - d)
-        self.pieza("clave-rebobina", ["-ss", "%.2f" % d, "-t", "%.2f" % rd, "-i", self.video(cid), "-f", "lavfi", "-t", "0.7", "-i",
+        rd = min(2.8, h - rep_d)
+        self.pieza("clave-rebobina", ["-ss", "%.2f" % rep_d, "-t", "%.2f" % rd, "-i", self.video(cid), "-f", "lavfi", "-t", "0.7", "-i",
                                       "anullsrc=r=%d:cl=stereo" % SR],
                    "[0:v]reverse,setpts=PTS/4,fps=%d,%seq=saturation=0.4:contrast=1.3,noise=alls=25:allf=t,"
                    "drawtext=fontfile=%s:text='◀◀':fontsize=90:fontcolor=white:borderw=6:bordercolor=black:x=60:y=60[b]" % (FPS, gris, F),
                    None, [("rebobina", 0.0)], audio="1:a", dur=0.7)
         # 3) zoom a la cara + la frase otra vez, subtítulo grande
+        d = rep_d
         cx, cy, cw = self.cara(cid, (d + h) / 2)
         z = 1.7
         wz, hz = int(W / z) // 2 * 2, int(H / z) // 2 * 2
@@ -731,7 +774,8 @@ class Montaje:
             x0, y0 = max(0, cx - int(cw * 1.6)), max(0, cy - int(cw * 1.3))
             im.crop((x0, y0, min(im.width, x0 + int(cw * 3.2)), min(im.height, y0 + int(cw * 4.0)))).save(foto)
             PL.placa_prontuario(out, foto, b.get("nombre") or self.quien(cid)[0], b.get("cargo") or "",
-                                [(str(x[0]), str(x[1])) for x in (b.get("puntos") or []) if len(x) >= 2][:4], b.get("fuentes") or "")
+                                [(str(x[0]), str(x[1])) for x in (b.get("puntos") or []) if len(x) >= 2][:2 if b.get("corta") else 4],
+                                b.get("fuentes") or "")
         elif tipo == "fecha":
             fondo = None
             if b.get("fondo_clip") in self.cat:

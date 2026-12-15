@@ -82,68 +82,99 @@ def _frase(d, texto, x, y, ancho, z=46):
     d.text((x, y), texto, font=fz, fill=NEG)
 
 
-def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None):
-    """opositor/realidad: imágenes PIL (cuadros de los clips). gancho: 1-2 líneas (máx. ~3 palabras de golpe)."""
+NAR = (255, 106, 0)
+
+
+def _explosion(lienzo, cx, cy, r, semilla=3):
+    """Explosión gráfica al centro del choque (estilo Agarrá la Pala). Dibujo propio, sin personas."""
+    import random, math
+    rng = random.Random(semilla)
+    capa = Image.new("RGBA", lienzo.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
+    for rr, col in ((r, NAR + (255,)), (r * 0.72, AMA + (255,)), (r * 0.38, (255, 255, 235, 255))):
+        pts = []
+        n = 18
+        for k in range(n * 2):
+            ang = math.pi * k / n + rng.uniform(-0.08, 0.08)
+            rad = rr * (1.0 if k % 2 == 0 else rng.uniform(0.45, 0.6))
+            pts.append((cx + rad * math.cos(ang), cy + rad * math.sin(ang)))
+        d.polygon(pts, fill=col)
+    capa = capa.filter(ImageFilter.GaussianBlur(1.2))
+    lienzo.paste(capa, (0, 0), capa)
+
+
+def _dato(lienzo, texto, x_der, y, z=150):
+    """El dato/prueba grande (ej. 1,5%) en una caja negra con borde amarillo."""
+    d = ImageDraw.Draw(lienzo)
+    fz = f(z)
+    tw = d.textlength(texto, font=fz)
+    x = x_der - tw - 40
+    d.rounded_rectangle((x - 22, y - 10, x + tw + 22, y + z + 26), 18, fill=(10, 10, 10), outline=AMA, width=8)
+    d.text((x, y), texto, font=fz, fill=AMA)
+
+
+def _lineas_choque(d, lineas, x0, y0, ancho, z0, centrado=False):
+    y = y0
+    for i, l in enumerate(lineas[:2]):
+        l = l.upper()
+        fz = _texto_ajustado(d, l, ancho, z0 if i == 0 else int(z0 * 0.78))
+        tw = d.textlength(l, font=fz)
+        x = x0 + ((ancho - tw) / 2 if centrado else 0)
+        d.text((x, y), l, font=fz, fill=AMA if i == 0 else BLA, stroke_width=8, stroke_fill=NEG)
+        y += fz.size + 6
+    return y
+
+
+def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None, dato=None):
+    """Estilo Agarrá la Pala sintetizado (dueño 15/12): dos paneles con caras reales (oposición gris | realidad color),
+    explosión al centro, franja naranja con el CHOQUE en pocas palabras, su frase corta entre comillas, el dato grande y
+    el logo arriba a la izquierda."""
     W, H = 1280, 720
     lienzo = Image.new("RGB", (W, H), (12, 12, 16))
-    izq = ImageOps.fit(_gris(opositor), (700, H), centering=(0.5, 0.1))
-    der = ImageOps.fit(_color(realidad), (720, H), centering=(0.5, 0.3))
-    lienzo.paste(der, (W - 720, 0))
-    # la izquierda corta en diagonal sobre la derecha, con una franja amarilla en el corte
-    masc = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(masc).polygon([(0, 0), (690, 0), (560, H), (0, H)], fill=255)
-    lienzo.paste(izq, (0, 0), masc.crop((0, 0, 700, H)))
+    izq = ImageOps.fit(_gris(opositor), (660, 560), centering=(0.5, 0.15))
+    der = ImageOps.fit(_color(realidad), (660, 560), centering=(0.5, 0.3))
+    lienzo.paste(der, (W - 660, 0))
+    masc = Image.new("L", (660, 560), 0)
+    ImageDraw.Draw(masc).polygon([(0, 0), (660, 0), (600, 560), (0, 560)], fill=255)
+    lienzo.paste(izq, (0, 0), masc)
     d = ImageDraw.Draw(lienzo)
-    d.polygon([(690, 0), (706, 0), (576, H), (560, H)], fill=AMA)
-    # base oscura abajo con el gancho (2 líneas máximo)
-    sombra = Image.new("L", (W, 260), 0)
-    for y in range(260):
-        ImageDraw.Draw(sombra).line((0, y, W, y), fill=int(235 * min(1, y / 120)))
-    lienzo.paste(Image.new("RGB", (W, 260), (8, 8, 10)), (0, H - 260), sombra)
+    d.polygon([(652, 0), (672, 0), (612, 560), (592, 560)], fill=NEG)
+    _explosion(lienzo, 612, 492, 86)       # en el corte, sobre la franja: nunca sobre una cara
+    if dato:
+        _dato(lienzo, str(dato).upper(), W - 20, 40, 120)
+    # franja naranja con el choque
     d = ImageDraw.Draw(lienzo)
+    d.rectangle((0, 530, W, H), fill=NAR)
+    d.rectangle((0, 522, W, 532), fill=NEG)
     lineas = gancho if isinstance(gancho, list) else [gancho]
-    y = H - 40 - len(lineas) * 108
-    for i, l in enumerate(lineas[:2]):
-        fz = _texto_ajustado(d, l.upper(), W - 80, 112)
-        d.text((40, y), l.upper(), font=fz, fill=AMA if i == 0 else BLA, stroke_width=6, stroke_fill=NEG)
-        y += fz.size + 8
-    if frase:   # sobre el pecho, nunca sobre la cara
-        _frase(d, "“%s”" % frase.upper(), 34, H - 40 - min(2, len(lineas)) * 108 - 86, 520, 40)
-    if sello:
-        fs = f(44)
-        tw = d.textlength(sello.upper(), font=fs)
-        capa = Image.new("RGBA", (int(tw) + 40, 80), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
-        dc.rounded_rectangle((3, 3, tw + 37, 77), 10, outline=(40, 200, 90, 255), width=6, fill=(0, 0, 0, 150))
-        dc.text((20, 10), sello.upper(), font=fs, fill=(40, 200, 90, 255))
-        capa = capa.rotate(-6, expand=True, resample=Image.BICUBIC)
-        lienzo.paste(capa, (W - capa.width - 30, 30), capa)
+    _lineas_choque(d, lineas, 30, 540 if len(lineas) > 1 else 575, W - 60, 86)
+    if frase:   # sobre el pecho del opositor, nunca sobre la cara
+        _frase(d, "“%s”" % frase.upper(), 34, 440, 520, 44)
     _poner_logo(lienzo, 96)
     lienzo.save(destino, quality=93)
     return destino
 
 
-def portada_9x16(destino, opositor, realidad, gancho, frase=None):
-    """Apilada: gancho arriba (zona segura), él en gris arriba del choque, la realidad en color abajo, zona inferior libre."""
+def portada_9x16(destino, opositor, realidad, gancho, frase=None, dato=None):
+    """Apilada nativa: logo arriba a la izquierda, franja naranja con el choque, él en gris, explosión en el corte, la
+    realidad en color con el dato; el tercio de abajo sin texto crítico (botones de la app)."""
     W, H = 1080, 1920
     lienzo = Image.new("RGB", (W, H), (12, 12, 16))
-    arriba = ImageOps.fit(_gris(opositor), (W, 720), centering=(0.5, 0.1))
-    abajo = ImageOps.fit(_color(realidad), (W, 720), centering=(0.5, 0.3))
-    lienzo.paste(arriba, (0, 470))
-    lienzo.paste(abajo, (0, 1190))
+    arriba = ImageOps.fit(_gris(opositor), (W, 660), centering=(0.5, 0.15))
+    abajo = ImageOps.fit(_color(realidad), (W, 660), centering=(0.5, 0.3))
+    lienzo.paste(arriba, (0, 500))
+    lienzo.paste(abajo, (0, 1170))
     d = ImageDraw.Draw(lienzo)
-    d.rectangle((0, 1182, W, 1198), fill=AMA)
+    d.rectangle((0, 1158, W, 1172), fill=NEG)
+    _explosion(lienzo, W // 2, 1165, 140)
+    d = ImageDraw.Draw(lienzo)
+    d.rectangle((0, 210, W, 500), fill=NAR)
     lineas = gancho if isinstance(gancho, list) else [gancho]
-    y = 200          # arriba a la izquierda va el logo
-    for i, l in enumerate(lineas[:2]):
-        fz = _texto_ajustado(d, l.upper(), W - 80, 150)
-        fz = f(min(fz.size, 150))
-        tw = d.textlength(l.upper(), font=fz)
-        d.text(((W - tw) / 2, y), l.upper(), font=fz, fill=AMA if i == 0 else BLA, stroke_width=7, stroke_fill=NEG)
-        y += fz.size + 10
+    _lineas_choque(d, lineas, 40, 240, W - 80, 130, centrado=True)
     if frase:
-        _frase(d, "“%s”" % frase.upper(), 50, 1090, W - 100, 52)
-    # zona de abajo (1820-1920) despejada: ahí van los botones de la app
-    _poner_logo(lienzo, 150, 36, 36)
+        _frase(d, "“%s”" % frase.upper(), 50, 1040, W - 100, 56)
+    if dato:
+        _dato(lienzo, str(dato).upper(), W - 30, 1220, 150)
+    _poner_logo(lienzo, 170, 30, 24)
     lienzo.save(destino, quality=93)
     return destino
 
@@ -259,6 +290,7 @@ def portadas_del_video(carpeta, nombre, mini, cat_video, cat=None):
         print("portadas: falta la imagen de %s" % ("el opositor" if im1 is None else "la realidad"))
         return []
     g = mini.get("gancho") or [mini.get("titular") or ""]
-    a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"))
-    b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"))
+    dato = mini.get("dato") if mini.get("dato") not in (None, "null", "") else None
+    a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato)
+    b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato)
     return [a, b, test_movil(a), test_movil(b)]

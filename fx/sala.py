@@ -288,6 +288,7 @@ FORMATO_ESCALETA = """{
    {"tipo": "voz", "texto": "<voz en off que refuta con datos, máx 25 palabras>", "imagenes": ["<una cada 3 s. PRIMERO lo real del tema: 'clip:<id>@<desde>-<hasta>' (ej. el tramo donde se ve la foto oficial); después personas nombradas ('Milei hablando', 'Trump'), que salen de tomas reales; lugares u objetos sin gente al final>"], "por_que": "..."},
    {"tipo": "placa", "placa": "prontuario", "cara_clip": "<id del clip donde se ve su cara>", "cara_seg": <segundo con la expresión propicia>,
     "nombre": "...", "cargo": "<cargo/medio real>", "puntos": [["<año o fecha>", "<hecho con fuente, textual si es cita>"]], "fuentes": "<medio, fecha · medio, fecha>"},
+   {"tipo": "placa", "placa": "prontuario", "corta": true, "...": "QUIÉN ES, en los primeros 15 s, 3-4 s: misma forma que arriba con 1-2 puntos VERIFICABLES del archivo (con quién milita/militó, dónde trabaja, pauta). Sin dato verificable no va: alcanza el zócalo con su medio y una chicana en la voz"},
    {"tipo": "placa", "placa": "fecha", "fecha": "<OCTUBRE 2022>", "subtitulo": "<lo que decía antes>", "fondo_clip": "<id>", "fondo_seg": <s>},
    {"tipo": "placa", "placa": "texto", "titulo": "<El pronóstico / El dato>", "texto": "...", "fuente": "..."},
    {"tipo": "cartel", "aparicion": "<ultimo_momento | antes_despues>", "texto_aparicion": "...", "fondo_clip": "<id o null>", "por_que": "..."}
@@ -298,7 +299,8 @@ FORMATO_ESCALETA = """{
                      "riesgo_legal": "BAJO|MEDIO|ALTO", "frase_textual_intocable": "...", "fuente_al_pie": "..."},
  "cta": "<un CTA del banco §2.4 según formato, en texto fijo al final>",
  "viralidad": {"gancho": <1-5>, "prueba": <1-5>, "compartibilidad": <1-5>},
- "miniatura": {"gancho": ["<línea 1: hasta 3 palabras de golpe>", "<línea 2 opcional, corta>"], "frase": "<SU frase, 2-5 palabras, textual>",
+ "miniatura": {"gancho": ["<línea 1 = EL CHOQUE al estilo Agarrá la Pala pero sintetizado: SUJETO + VERBO FUERTE (explotó, se le vino abajo, quedó en shock, lo desarmaron, se quedó sin argumentos) + objeto; máx. 5 palabras; NUNCA un insulto aunque lo haya dicho el del video>", "<línea 2 opcional: el dato o la consecuencia, máx. 4 palabras (ej. 'EL INDEC LO DESMINTIÓ', '1,5%: MÍNIMO DEL AÑO')>"], "frase": "<SU frase textual entre comillas, 2-4 palabras, sin insultos>",
+               "dato": "<opcional: un número o dato grande que es la prueba (1,5%), o null>",
                "opositor": {"persona": "<nombre y apellido>", "clip": "<id donde se le ve la cara (si no está en ningún clip del informe, igual poné la persona: se la busca en otros videos)>", "expresion": "<qué expresión buscar: desesperado, indignado, sobrador…>"},
                "realidad": {"persona": "<si es una persona (Milei, un funcionario…), su nombre; si no, null>", "clip": "<id donde se ve la prueba>", "que_se_ve": "<lo que tiene que verse: Milei atrás de Trump en la foto oficial…>"}},
  "falta_material": ["<lo que haría falta conseguir para que sea perfecto, si algo>"]
