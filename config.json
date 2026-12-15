@@ -1,900 +1,901 @@
 {
- "pausado": true,
- "_pausado": "13/12 22:20 (dueño): pausado hasta arrancar con el formato nuevo (episodio diario estilo Bendita). Se publicaron 2 reels del mismo tema en menos de 30 minutos y la calidad era mala. Para volver: false",
- "marca": "VARA LIBERTARIA",
- "usuario_instagram": "@varalibertaria",
- "aprobacion": {
-  "modo": "silencio",
-  "minutos_silencio": 50,
-  "_explicacion": "aprobar = nada sale sin tu OK · silencio = si no respondés en 'minutos_silencio', sale solo · automatico = sale sin preguntar"
- },
- "horarios": [
-  "21:30",
-  "13:00",
-  "08:30",
-  "18:30",
-  "16:00"
- ],
- "_horarios": "ordenados por prioridad: si el sistema decide publicar menos por día, saca primero los del final de la lista",
- "frecuencia": {
-  "inicial": 3,
-  "minimo": 2,
-  "maximo": 3,
-  "dias_para_evaluar": 14
- },
- "noticias": {
-  "busquedas_google_news": [
-   "Milei",
-   "gobierno nacional Milei",
-   "Caputo economía",
-   "Adorni",
-   "Bullrich",
-   "La Libertad Avanza",
-   "inflación INDEC",
-   "riesgo país",
-   "Kicillof",
-   "Cristina Kirchner",
-   "kirchnerismo",
-   "CGT paro",
-   "superávit fiscal",
-   "Sturzenegger desregulación",
-   "site:eldestapeweb.com Milei",
-   "site:c5n.com Milei",
-   "site:pagina12.com.ar Milei",
-   "site:tiempoar.com.ar Milei",
-   "Feinmann",
-   "Jonatan Viale",
-   "Pablo Rossi periodista",
-   "Fantino"
-  ],
-  "feeds_directos": {
-   "Infobae": "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",
-   "La Nación": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/politica/?outputType=xml",
-   "Clarín": "https://www.clarin.com/rss/politica/",
-   "Perfil": "https://www.perfil.com/feed/politica",
-   "Ámbito": "https://www.ambito.com/rss/pages/politica.xml",
-   "El Cronista": "https://www.cronista.com/files/rss/economia-politica.xml",
-   "La Gaceta": "https://www.lagaceta.com.ar/rss/",
-   "Página 12": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/",
-   "La Derecha Diario": "https://derechadiario.com.ar/rss"
-  },
-  "medios_partidarios": [
-   "La Derecha Diario",
-   "Página 12"
-  ],
-  "horas_maximas": 20,
-  "candidatas_para_la_ia": 10,
-  "medios_opositores": [
-   "Página 12",
-   "Página|12",
-   "El Destape",
-   "C5N",
-   "Tiempo Argentino",
-   "Radio 10",
-   "El Cohete a la Luna",
-   "AM750",
-   "Diario Registrado"
-  ],
-  "puntaje_minimo_noticia": 0.7
- },
- "temas": {
-  "economia": [
-   "inflación",
-   "inflacion",
-   "indec",
-   "dólar",
-   "dolar",
-   "riesgo país",
-   "riesgo pais",
-   "superávit",
-   "superavit",
-   "reservas",
-   "bcra",
-   "salarios",
-   "pobreza",
-   "caputo",
-   "tasas",
-   "bonos",
-   "fmi",
-   "privatiz"
-  ],
-  "kirchnerismo": [
-   "cristina",
-   "kirchner",
-   "kicillof",
-   "massa",
-   "peronismo",
-   "peronista",
-   "pj ",
-   "unión por la patria",
-   "union por la patria",
-   "la cámpora",
-   "la campora",
-   "grabois"
-  ],
-  "gremios": [
-   "cgt",
-   "paro",
-   "sindicato",
-   "gremio",
-   "moyano",
-   "ate ",
-   "huelga",
-   "marcha"
-  ],
-  "estado": [
-   "despidos",
-   "ministerio",
-   "organismo",
-   "motosierra",
-   "desregul",
-   "sturzenegger",
-   "empleados públicos",
-   "empleados publicos",
-   "decreto",
-   "dnu",
-   "ley "
-  ],
-  "seguridad": [
-   "bullrich",
-   "seguridad",
-   "piquete",
-   "protocolo",
-   "narco",
-   "delito"
-  ],
-  "politica": [
-   "gobierno",
-   "casa rosada",
-   "milei",
-   "adorni",
-   "karina",
-   "libertad avanza",
-   "lla",
-   "congreso",
-   "senado",
-   "diputados",
-   "elecciones",
-   "encuesta",
-   "gobernador"
-  ]
- },
- "termometro": {
-  "horas": 36,
-  "afines": {
-   "Agarrá la Pala": "UCnejI42HK6cKapzJRWZXCbQ",
-   "Carajo": "UC4mdhKZXjrKoq5aVG6juHEg",
-   "Neura": "UC-40U87JsevMIMn7PMw4jPw",
-   "La Derecha Diario TV": "UCicmqOz0mgEUY_NqgEbWy1A",
-   "La Derecha Diario": "UCONsn2mRB7JypSlCZ451gaA"
-  },
-  "opositores": {
-   "C5N": "UCFgk2Q2mVO1BklRQhSv6p0w",
-   "El Destape": "UC5wAqJ9NF0fpGH9dVf3h6HA",
-   "Revolución Popular": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
-   "Crónica TV": "UCT7KFGv6s2a-rh2Jq8ZdM1g"
-  },
-  "_explicacion": "canales de YouTube que se leen para saber de qué se habla hoy (gratis, sin clave). Podés poner el @usuario o el ID que empieza con UC. Si un @ está mal, el diagnóstico lo marca con ✗: buscá el canal en YouTube y copiá su @."
- },
- "ia": {
-  "modelos_gemini": [
-   "gemini-3.7-flash",
-   "gemini-3.5-flash",
-   "gemini-flash-latest",
-   "gemini-3.5-flash-lite",
-   "gemini-flash-lite-latest",
-   "gemini-2.5-flash"
-  ],
-  "temperatura": 0.95,
-  "palabras_prohibidas": [
-   "choriplanero",
-   "planero",
-   "negro",
-   "villero",
-   "matar",
-   "matarlos",
-   "maten",
-   "fusilar",
-   "colgar"
-  ],
-  "insultos_pip": [
-   "rata",
-   "basura",
-   "lacra",
-   "mugre",
-   "zurdo de mierda",
-   "mierda"
-  ],
-  "palabras_permitidas": [
-   "parásito",
-   "parasito",
-   "parasitario",
-   "parasitaria"
-  ],
-  "_insultos": "11/12: palabras_prohibidas = odio contra grupos y amenazas (rechazan el guion; se mira el contexto: caja negra o trabajo en negro pasan). insultos_pip = insultos a una persona: el video NO se descarta, suena un pip y en pantalla sale tachado (r**a). palabras_permitidas = se usan libres (parásitos, como dice el Presidente).",
-  "_explicacion": "Si no cargás GEMINI_API_KEY, el sistema usa plantillas fijas (funciona igual, pero los guiones son menos creativos).",
-  "hechos_historicos": [
-   "La inflación de 2023, el último año del gobierno de Alberto Fernández con Sergio Massa como ministro de Economía, fue de 211,4% anual según el INDEC.",
-   "La pobreza en el segundo semestre de 2023 fue de 41,7% según el INDEC.",
-   "Cristina Fernández de Kirchner fue condenada a 6 años de prisión e inhabilitación perpetua para ejercer cargos públicos en la causa Vialidad; la Corte Suprema confirmó la condena en junio de 2025 y cumple prisión domiciliaria en su departamento de San José 1111.",
-   "En junio de 2016 José López, secretario de Obras Públicas del kirchnerismo, fue detenido mientras revoleaba bolsos con casi 9 millones de dólares por encima del muro de un convento en General Rodríguez.",
-   "Amado Boudou, vicepresidente de Cristina Kirchner, fue condenado en la causa Ciccone por quedarse con la imprenta que fabricaba los billetes.",
-   "Julio De Vido, ministro de Planificación del kirchnerismo, fue condenado por la tragedia de Once.",
-   "Ricardo Jaime, secretario de Transporte del kirchnerismo, fue condenado en varias causas, entre ellas la tragedia de Once.",
-   "Lázaro Báez, empresario amigo de los Kirchner, fue condenado por lavado de dinero en la causa conocida como la ruta del dinero K.",
-   "En 2021 estalló el escándalo del vacunatorio VIP: amigos del poder se vacunaban contra el covid antes que el resto y el ministro de Salud Ginés González García tuvo que renunciar.",
-   "En julio de 2020, en plena cuarentena obligatoria, se festejó el cumpleaños de Fabiola Yáñez en la Quinta de Olivos (la fiesta de Olivos).",
-   "En 2019 el gobierno de Alberto Fernández volvió a poner el cepo cambiario y se multiplicaron los tipos de dólar (oficial, tarjeta, MEP, blue).",
-   "Durante los cuatro años del gobierno de Alberto Fernández (2019-2023) la CGT no le hizo ningún paro general; a Milei le hizo el primero a los 45 días de asumir, el 24 de enero de 2024."
-  ],
-  "nota_piso": 6,
-  "_nota_piso": "09/12: por debajo de esta nota (1 a 10) ningún reel se publica; se reintenta en la próxima pasada"
- },
- "voz": {
-  "voces": [
-   "es-AR-TomasNeural",
-   "es-AR-ElenaNeural"
-  ],
-  "velocidad": "+12%",
-  "tono": "+0Hz",
-  "gemini_tts": {
-   "activo": true,
-   "_voces_elegidas": "Voces actuadas de Google, todas con dirección rioplatense: Puck (varón, animado), Fenrir (varón, enérgico), Zephyr (mujer, luminosa), Laomedeia (mujer, entusiasta). Cada grabación la escuchan dos IA: si suena robótica, poco expresiva o sin acento rioplatense, se graba de nuevo; si no queda natural, el reel no sale. El aprendizaje se queda con la que más rinde. Si el comentarista es mujer, el titular lo lee un locutor varón.",
-   "voces": [
-    "Puck",
-    "Fenrir",
-    "Zephyr",
-    "Laomedeia"
-   ],
-   "modelos": [
-    "gemini-3.8-flash-tts",
-    "gemini-3.1-flash-tts-preview",
-    "gemini-2.5-flash-preview-tts"
-   ],
-   "_explicacion": "voz actuada de Google (gratis, ~10 grabaciones por día: alcanza porque cada reel se graba de una vez). Si se agota, usa la voz de Microsoft."
-  }
- },
- "video": {
-  "estilo": "serio",
-  "_estilo": "serio = sin rebotes ni bamboleos, zoom lento y cortes limpios, sonido solo en los datos (más creíble). Poné \"animado\" para volver al estilo anterior.",
-  "inicio": 0.15,
-  "pausa_entre_frases": 0.1,
-  "final": 0.8,
-  "musica": true,
-  "musica_lufs": -30,
-  "efectos": true,
-  "temas_visuales": [
-   "leon",
-   "diario",
-   "violeta",
-   "alerta"
-  ],
-  "duraciones": {
-   "corto": [
-    20,
-    32
-   ],
-   "medio": [
-    33,
-    45
-   ],
-   "largo": [
-    46,
-    60
-   ],
-   "extendido": [
-    61,
-    120
-   ]
-  },
-  "ventaja_inicial": {},
-  "_ventaja": "Sin ventaja de arranque desde el 11/12: con datos reales, los reels de menos de 1 minuto rindieron 4 a 20 veces más vistas. Decide el aprendizaje.",
-  "_duraciones": "segundos de cada tipo, sin huecos entre uno y otro (11/12: antes 49-60 s no tenía casillero y el mejor reel, de 56 s, se contaba como 'largo' de 61-80). El aprendizaje elige según cómo rinde cada uno.",
-  "radio_primero": false,
-  "clip_nota_urgente": 9,
-  "formato_por_horario": {
-   "08:30": "antes_ahora",
-   "13:00": "clip"
-  },
-  "_formato_por_horario": "09/12: mañana = golpe de datos (herencia contra hoy, el formato que más rindió), mediodía = fragmento de radio comentado; el resto de los horarios los elige el aprendizaje. Para sacarlo: borrar 'formato_por_horario'."
- },
- "largo": {
-  "activo": true,
-  "dias": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ],
-  "hora_publicacion": "20:30",
-  "lista": "Vara Libertaria · El episodio del día",
-  "lista_desc": "De lunes a viernes: las noticias que el periodismo militante te contó a medias, con los datos y con humor.",
-  "palabras": [
-   2150,
-   2700
-  ],
-  "historias": 5,
-  "facebook": true,
-  "youtube": false,
-  "_explicacion": "Episodio horizontal de 8 a 12 minutos (lunes a viernes), por ahora solo en Facebook (YouTube se suma cuando se conecte el canal). Se arma a las 16:45, después de escuchar toda la radio del día y con las noticias de la tarde, y queda programado para salir a hora_publicacion (hora Argentina). dias: 0 = lunes … 6 = domingo.",
-  "_palabras": "la voz lee ~215 palabras por minuto: 2150 palabras ≈ 10 minutos, así nunca queda por debajo de 8 (los anuncios en el medio arrancan a los 8 minutos)",
-  "mini_marco": "#FFD400",
-  "mini_acento": "#FFD400",
-  "_mini": "Portada estilo noticiero: marco del color del canal en todas (se reconoce en el feed) y gancho en amarillo"
- },
- "meta": {
-  "version": "v27.0",
-  "app_id": "1152450827385363",
-  "pagina_id": "1041857249014458",
-  "instagram_id": "17841439383572063",
-  "publicar_en_facebook": true,
-  "marcar_como_ia": true
- },
- "respuestas": {
-  "activo": true,
-  "ensayo": false,
-  "max_por_reel": 40,
-  "max_por_dia": 60,
-  "max_por_hilo": 2,
-  "horas": 72,
-  "pausa_segundos": [
-   8,
-   18
-  ],
-  "_explicacion": "ensayo=true: no publica, te muestra en GitHub lo que respondería. max_por_hilo: cuántas veces le seguimos la charla a una misma persona."
- },
- "placas": {
-  "activo": true,
-  "exitos": {
-   "placa-20261210-095629-javier-milei-en-el-banco": "más de 100 mil vistas y 97 comentarios (la mejor hasta ahora, según el dueño)"
+  "pausado": true,
+  "_pausado": "13/12 22:20 (dueño): pausado hasta arrancar con el formato nuevo (episodio diario estilo Bendita). Se publicaron 2 reels del mismo tema en menos de 30 minutos y la calidad era mala. Para volver: false",
+  "marca": "VARA LIBERTARIA",
+  "usuario_instagram": "@varalibertaria",
+  "aprobacion": {
+    "modo": "silencio",
+    "minutos_silencio": 50,
+    "_explicacion": "aprobar = nada sale sin tu OK · silencio = si no respondés en 'minutos_silencio', sale solo · automatico = sale sin preguntar"
   },
   "horarios": [
-   "10:30",
-   "20:00"
+    "21:30",
+    "13:00",
+    "08:30",
+    "18:30",
+    "16:00"
   ],
-  "_explicacion": "imágenes propias tipo encuesta (¿A o B?, dato, comparación, titular) que generan debate. Se aprueban igual que los reels.",
-  "tierlist": {
-   "activo": true,
-   "dia": 5,
-   "_explicacion": "sábados: la primera placa del día es LA TURRO LIST DE LA SEMANA (¿quién fue el más turro?): 4 rivales en cuadrícula 2x2, recortados, con número y el hecho de la semana; el orden sale de los comentarios y compartidos reales. Solo rivales y casta (lista en vl/tierlist.py → RIVALES; se puede reemplazar con \"rivales\": [...] acá). dia: 0=lunes … 5=sábado, 6=domingo"
-  }
- },
- "trial_reels": {
-  "activo": false,
-  "proporcion": 0.25
- },
- "youtube": {
-  "activo": true,
-  "privacidad": "public",
-  "categoria": "25",
-  "max_shorts_dia": 3,
-  "horas_entre": 2.5,
-  "_cadencia": "como máximo 3 reels por día en YouTube, separados 2,5 h. Necesita los secrets YT_CLIENT_ID y YT_CLIENT_SECRET y autorizar el canal (tarea autorizar-youtube): hasta entonces no sube nada.",
-  "canal_id": "UC0H9CVJ8AjLQ1AiAsl4iXSA"
- },
- "hashtags": [
-  "#Milei",
-  "#Argentina",
-  "#politicaargentina",
-  "#libertarios",
-  "#noticias",
-  "#economia",
-  "#kirchnerismo",
-  "#peronismo",
-  "#humorpolitico",
-  "#VaraLibertaria"
- ],
- "clips": {
-  "activo": true,
-  "horas": 48,
-  "youtube_auto": true,
-  "video": true,
-  "video_bloqueadas": [
-   "C5N",
-   "Argenzuela (Jorge Rial, C5N)"
-  ],
-  "_video": "La cita se ve y se escucha (video del mismo tramo). Un medio que reclama derechos va a video_bloqueadas: de ese medio solo se usa el audio.",
-  "_fuentes": "SOLO fuentes primarias: radios y programas de streaming completos (pestaña En vivo), y fuentes oficiales. Los creadores que editan contenido ajeno (Agarrá la Pala, Mate con Mote, Fran Fijap, Tipito Enojado, La Derecha Diario...) NO se citan: se estudian en fx.biblioteca para aprender el método.",
-  "fuentes": [
-   {
-    "nombre": "Radio 10",
-    "url": "https://www.youtube.com/@Radio10am/streams",
-    "bando": "opositor",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Radio Mitre",
-    "url": "https://www.youtube.com/@radiomitre/streams",
-    "bando": "afin",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "El Observador 107.9",
-    "url": "https://www.youtube.com/@ElObservador107.9/streams",
-    "bando": "afin",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Radio Rivadavia",
-    "url": "https://www.youtube.com/@RadioRivadaviaAM630/streams",
-    "bando": "afin",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "AM 750",
-    "url": "https://www.youtube.com/@Radio.750/streams",
-    "bando": "opositor",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Radio La Red",
-    "url": "https://www.youtube.com/@radiolared/streams",
-    "bando": "",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Radio Con Vos",
-    "url": "https://www.youtube.com/@RadioConVos89.9/streams",
-    "bando": "opositor",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Urbana Play",
-    "url": "https://www.youtube.com/@urbanaplayfm/streams",
-    "bando": "opositor",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Futurock",
-    "url": "https://www.youtube.com/@futurock/streams",
-    "bando": "opositor",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Carajo",
-    "url": "https://www.youtube.com/@CarajoStream/streams",
-    "bando": "afin",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "Neura",
-    "url": "https://www.youtube.com/@NeuraMedia/streams",
-    "bando": "afin",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "El Destape",
-    "url": "https://www.youtube.com/@ElDestapeTV/streams",
-    "bando": "opositor",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "Casa Rosada",
-    "url": "https://www.youtube.com/@casarosada/videos",
-    "bando": "afin",
-    "licencia": "CC BY 2.5 AR",
-    "tipo": "oficial"
-   },
-   {
-    "nombre": "Oficina del Presidente",
-    "url": "https://www.youtube.com/@OPRArg/videos",
-    "bando": "afin",
-    "licencia": "canal oficial de la Presidencia",
-    "tipo": "oficial"
-   },
-   {
-    "nombre": "C5N",
-    "url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/videos",
-    "bando": "opositor",
-    "tipo": "tv",
-    "video": false
-   },
-   {
-    "nombre": "Splendid AM 990",
-    "url": "https://www.youtube.com/@splendidam990/streams",
-    "bando": "",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Radio Continental",
-    "url": "https://www.youtube.com/@radiocontinental590/streams",
-    "bando": "",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Del Plata AM 1030",
-    "url": "https://www.youtube.com/@DelPlataAM1030/streams",
-    "bando": "opositor",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Radio Nacional",
-    "url": "https://www.youtube.com/@nacionalam870/streams",
-    "bando": "",
-    "tipo": "radio"
-   },
-   {
-    "nombre": "Bondi Live",
-    "url": "https://www.youtube.com/@Bondi_liveok/streams",
-    "bando": "afin",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "Derecha Diario TV",
-    "url": "https://www.youtube.com/@DerechaDiarioTV/streams",
-    "bando": "afin",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "Agustín Laje",
-    "url": "https://www.youtube.com/@AgustinLajeOk/streams",
-    "bando": "afin",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "Cenital",
-    "url": "https://www.youtube.com/@Cenitalcom/streams",
-    "bando": "opositor",
-    "tipo": "stream"
-   },
-   {
-    "nombre": "A24",
-    "url": "https://www.youtube.com/@A24com/videos",
-    "bando": "",
-    "tipo": "tv",
-    "video": false
-   },
-   {
-    "nombre": "TN",
-    "url": "https://www.youtube.com/@todonoticias/videos",
-    "bando": "",
-    "tipo": "tv",
-    "video": false
-   },
-   {
-    "nombre": "LN+",
-    "url": "https://www.youtube.com/@lanacion/videos",
-    "bando": "",
-    "tipo": "tv",
-    "video": false
-   },
-   {
-    "nombre": "La Cornisa (Luis Majul), LN+",
-    "url": "https://www.youtube.com/results?search_query=La+Cornisa+Luis+Majul&sp=EgIIAw%3D%3D",
-    "bando": "afin",
-    "tipo": "tv",
-    "video": false,
-    "solo_canales": [
-     "UCba3hpU7EFBSk817y9qZkiA"
-    ],
-    "sin_horario_tv": true,
-    "prioridad": true,
-    "_nota": "12/12 (dueño): lo más importante del fin de semana, domingo 20:30 por LN+. El editorial y el programa completo los sube el canal oficial de LA NACION (a veces el lunes): por eso no se filtra por horario."
-   },
-   {
-    "nombre": "Canal 26",
-    "url": "https://www.youtube.com/@canal26/videos",
-    "bando": "",
-    "tipo": "tv",
-    "video": false
-   },
-   {
-    "nombre": "Crónica TV",
-    "url": "https://www.youtube.com/@cronicatv/videos",
-    "bando": "",
-    "tipo": "tv",
-    "video": false
-   },
-   {
-    "nombre": "Crónica TV · móviles",
-    "url": "https://www.youtube.com/results?search_query=Cr%C3%B3nica+TV+m%C3%B3vil+Milei&sp=EgIIAw%3D%3D",
-    "bando": "",
-    "tipo": "tv",
-    "video": false,
-    "solo_canales": [
-     "UCT7KFGv6s2a-rh2Jq8ZdM1g"
-    ],
-    "sin_horario_tv": true,
-    "busca": "domada",
-    "_nota": "12/12 (dueño): domadas en la calle (alguien le da vuelta la nota al movilero). Solo el canal oficial de Crónica, a cualquier hora. C5N no se usa para esto: reclama derechos."
-   },
-   {
-    "nombre": "Crónica TV · móviles (jubilados y vecinos)",
-    "url": "https://www.youtube.com/results?search_query=Cr%C3%B3nica+TV+vecinos+opinan+Milei&sp=EgIIAw%3D%3D",
-    "bando": "",
-    "tipo": "tv",
-    "video": false,
-    "solo_canales": [
-     "UCT7KFGv6s2a-rh2Jq8ZdM1g"
-    ],
-    "sin_horario_tv": true,
-    "busca": "domada",
-    "_nota": "12/12 (dueño): domadas en la calle (alguien le da vuelta la nota al movilero). Solo el canal oficial de Crónica, a cualquier hora. C5N no se usa para esto: reclama derechos."
-   }
-  ]
- },
- "urgente": {
-  "activo": false,
-  "_nota": "13/12 (dueño): apagado hasta que los reels normales vuelvan a salir bien"
- },
- "ola": {
-  "x_min": 2.5,
-  "min_vistas": 10000,
-  "_explicacion": "un video de un referente que va 2,5 veces arriba de lo normal de su canal y ya tiene 10 mil vistas dispara un reel"
- },
- "serie": {
-  "activo": true,
-  "nombre": "El Parte",
-  "hora": "21:30",
-  "hora_dicha": "a las nueve y media de la noche",
-  "_explicacion": "serie diaria con nombre, número y horario fijos: el reel de esa hora sale con el sello 'EL PARTE · Nº N', el cierre hablado con la cita de mañana y el nombre en el texto y en YouTube. 'hora' tiene que ser uno de los horarios. Para apagarla: activo=false"
- },
- "fx": {
-  "biblioteca": {
-   "_explicacion": "Referentes que se ESTUDIAN para aprender el método (ganchos, estructura, ritmo, qué hace comentar). Nunca se citan ni se recortan: el trabajo de edición es de ellos.",
-   "extra": {
-    "Mate con Mote": {
-     "id": "@MateconMote",
-     "bando": "afin",
-     "tipo": "creador"
-    },
-    "Fran Fijap": {
-     "id": "@FranFijap",
-     "bando": "afin",
-     "tipo": "creador"
-    },
-    "Tipito Enojado": {
-     "id": "@TipitoEnojado",
-     "bando": "afin",
-     "tipo": "creador"
-    },
-    "Crónica TV": {
-     "id": "@cronicatv",
-     "bando": "opositor",
-     "tipo": "tv"
-    },
-    "Agustín Laje": {
-     "id": "@AgustinLajeOk",
-     "bando": "afin",
-     "tipo": "creador"
-    }
-   }
-  }
- },
- "estudio": {
-  "_explicacion": "13/12 (dueño): referentes que se estudian. Solo canales políticos, y de cada uno SOLO sus videos políticos (vl/estudio.py → es_politico). LN+ (Cristina Pérez, Trebucq, Majul) sube sus programas al canal de La Nación.",
-  "idioma": "es",
-  "cada_horas": 20,
-  "youtube": {
-   "afines": {
-    "LN+ (Cristina Pérez, Trebucq, Majul)": "@lanacion",
-    "Radio Mitre": "@radiomitre",
-    "Radio Rivadavia": "@RadioRivadaviaAM630",
-    "Agustín Laje": "@AgustinLajeOk"
-   },
-   "opositores": {
-    "Futurock": "@futurock",
-    "Radio 10": "@Radio10am",
-    "AM 750": "@Radio.750"
-   }
+  "_horarios": "ordenados por prioridad: si el sistema decide publicar menos por día, saca primero los del final de la lista",
+  "frecuencia": {
+    "inicial": 3,
+    "minimo": 2,
+    "maximo": 3,
+    "dias_para_evaluar": 14
   },
-  "instagram": {
-   "afines": [
-    "luis_majul",
-    "vialejonatan",
-    "lanacionmas"
-   ],
-   "opositores": [
-    "pedrorosemblat",
-    "c5n"
-   ]
-  }
- },
- "formato_informe": {
-  "formatos": [
-   "16:9 para el largo de YouTube (y video de Facebook)",
-   "9:16 para Reels/Shorts/TikTok, armado de nuevo (no recortado): nada se pisa ni sale del cuadro"
-  ],
-  "arranque": "directo con la voz; sin placa al principio. La placa es la MINIATURA, aparte: personas recortadas que cuentan la historia, pregunta irónica grande, sello",
-  "voz": "Fenrir, rioplatense. Si habla una mujer, también rioplatense, con el mismo control de naturalidad",
-  "ritmo": "sin silencios: se recortan las pausas largas y hay música por debajo de todo, que baja cuando alguien habla",
-  "subtitulos": "karaoke: la palabra que se dice, en amarillo; se recorta la franja de abajo del canal de origen para que sus letras no queden debajo",
-  "prontuario": "cargos, causas (la palabra exacta del expediente: 'procesado'; nunca 'condenado' ni 'sigue procesado' si no es así), fotos con políticos y pauta de su medio, siempre con fuente",
-  "globos": "Pensamiento (nube) o diálogo (cuadro), SALEN DE LA CABEZA, con pip y tiempo de lectura. Dueño 15/12: se incluyen siempre que sean adecuados, con criterio y sin que cansen: pocos por video (0 a 2), nunca tapando la prueba. Dónde van según formato: A en el momento clave o el remate; B al volver al clip, nunca sobre la placa; C en el ping-pong hoy/ayer; D de político a periodista; E sobre el opositor cuando aparece el logro.",
-  "pauta_variada": "la pauta no se muestra siempre igual ni siempre con plata: la mayoría de las veces SIN cifra (modo pauta activado, cargando pauta) y como mucho 1 de cada 3 con la cifra y su fuente (globo, etiqueta de precio, auspicio, caja registradora, ticket); nunca la misma que en los últimos 3 informes. Va justo antes o mientras dice la frase en contra del gobierno, sin colita de globo; 'contenido patrocinado' NO. Sonidos de aparición bajos",
-  "dinamico": "14/12 (dueño, reemplaza lo de pausar): el video NUNCA se frena. Las apariciones (modo pauta, carga, etc.) pasan mientras el video sigue corriendo; por ejemplo el modo pauta se prende en el pecho del periodista mientras habla",
-  "miniatura": "14/12 (dueño): fórmula: adelante el periodista militante ridiculizado (versión aprobada), atrás el entrevistado y a lo lejos Milei celebrando; todo muy profesional; titular corto y rimbombante que llame la atención (ej. 'EX PRESIDENTE DEL CENTRAL, DESENMASCARADO'), sin afirmar nada falso; fotos con licencia libre o caricaturas aprobadas. En títulos y miniaturas NO usar palabras que en Argentina remiten a otra cosa (ej. 'independiente' = el club de fútbol): el titular se tiene que entender de una sola manera",
-  "lectura": "todo texto que aparece (globos, carteles, fichas) queda en pantalla el tiempo necesario para leerlo: ~3 palabras por segundo + 1,2 s (fx/apariciones.tiempo_lectura), mínimo 2,5 s",
-  "apariciones": "aprobadas: zoom brusco, subtítulo irónico, círculo y flecha, hipocresímetro, contador, antes y después, lupa, último momento (más los globos de pauta y pensamiento). NO: el emoji/sticker que rebota. Siempre en el momento justo, del tamaño justo y medidas para que no saturen: máx. 2 por minuto, nunca dos a la vez, cada una una vez por informe (zoom brusco y pensamiento hasta 2) — fx/apariciones.DOSIS",
-  "payaso": "la foto 'en comunicación' de quien le pega a Milei puede transformarse en su versión payaso (edición fotorrealista PERFECTAMENTE lograda, aprobada por el dueño antes de usarse): flash + bocina, como máximo 3 segundos y vuelve a la normal; solo figuras públicas, solo en la frase más ridícula, una vez por episodio",
-  "cierre": "CTA del banco §2.4 en texto fijo (2-3 s) y después el logo animado (guía v5.1).",
-  "blanco": "siempre la oposición; la chicana alta, la información verdadera",
-  "aprobacion": "Nada se publica sin la aprobación del dueño. El sistema hace todo el trabajo (guion, edición, revisión) y le manda el video terminado listo para aprobar o rechazar; si rechaza con una frase, va a las lecciones.",
-  "no_repetir": "Criterio, no cupos: evitar lo que ya cansó (ej. inflación) y no repetir chicanas o ángulos recientes, salvo que haya algo nuevo que lo justifique.",
-  "duracion": "Horizontal 60-120 s; vertical 45-75 s rearmada, nunca recortada (guía v5.1 §3).",
-  "_guia": "datos/sala/guia_maestra_v5_1.md es LA ÚNICA regla del formato (15/12; reemplaza la v2). Si algo de acá la contradice, manda la guía."
- },
- "linea_editorial": {
-  "_explicacion": "13/12 (dueño): de quién nos reímos. Lo usan el estudio de edición (fx/edicion.py) y la selección de la noche (vl/casting.py). Cada canal tiene la suya.",
-  "a_favor": "del gobierno de Javier Milei",
-  "blanco": "kirchnerismo, peronismo opositor, izquierda, sindicalistas, y los periodistas y medios opositores",
-  "nunca": "el gobierno, Milei, sus funcionarios ni los periodistas afines"
- },
- "archivo": {
-  "_explicacion": "13/12 (dueño): archivo de lo que dijo cada opositor, año por año (entrevistas, discursos, sesiones), para el chiste 'lo que dijo antes vs. lo que dice hoy'. Todos son del bando opositor (los periodistas y artistas también: son de ellos). La IA mira los videos en YouTube, no se descarga nada (fx/archivo.py → datos/archivo/ y la hemeroteca). Para pausar a alguien: \"pausada\": true.",
-  "busquedas_por_tanda": 3,
-  "videos_por_tanda": 8,
-  "minutos_max": 60,
-  "personas": {
-   "javier-milei": {
-    "nombre": "Javier Milei",
-    "tipo": "politica",
-    "propio": true,
-    "busquedas": [
-     "promesas de campaña",
-     "entrevista",
-     "discurso",
-     "debate presidencial"
+  "noticias": {
+    "busquedas_google_news": [
+      "Milei",
+      "gobierno nacional Milei",
+      "Caputo economía",
+      "Adorni",
+      "Bullrich",
+      "La Libertad Avanza",
+      "inflación INDEC",
+      "riesgo país",
+      "Kicillof",
+      "Cristina Kirchner",
+      "kirchnerismo",
+      "CGT paro",
+      "superávit fiscal",
+      "Sturzenegger desregulación",
+      "site:eldestapeweb.com Milei",
+      "site:c5n.com Milei",
+      "site:pagina12.com.ar Milei",
+      "site:tiempoar.com.ar Milei",
+      "Feinmann",
+      "Jonatan Viale",
+      "Pablo Rossi periodista",
+      "Fantino"
     ],
-    "angulo": "Es NUESTRO lado (el presidente). Anotá SOLO sus PROMESAS, anuncios y predicciones (de campaña y de gestión), TEXTUALES y con el tema exacto: sirven para mostrar 'lo dijo y lo hizo' cuando se cumple. Nada de furcios, memes ni nada que lo ridiculice; en \"memes\" devolvé lista vacía."
-   },
-   "cristina-kirchner": {
-    "nombre": "Cristina Fernández de Kirchner",
-    "tipo": "politica"
-   },
-   "axel-kicillof": {
-    "nombre": "Axel Kicillof",
-    "tipo": "politica"
-   },
-   "veronica-magario": {
-    "nombre": "Verónica Magario",
-    "tipo": "politica"
-   },
-   "maximo-kirchner": {
-    "nombre": "Máximo Kirchner",
-    "tipo": "politica"
-   },
-   "sergio-massa": {
-    "nombre": "Sergio Massa",
-    "tipo": "politica"
-   },
-   "alberto-fernandez": {
-    "nombre": "Alberto Fernández",
-    "tipo": "politica"
-   },
-   "wado-de-pedro": {
-    "nombre": "Wado de Pedro",
-    "tipo": "politica"
-   },
-   "mayra-mendoza": {
-    "nombre": "Mayra Mendoza",
-    "tipo": "politica"
-   },
-   "andres-larroque": {
-    "nombre": "Andrés Larroque",
-    "tipo": "politica"
-   },
-   "juan-grabois": {
-    "nombre": "Juan Grabois",
-    "tipo": "politica"
-   },
-   "leandro-santoro": {
-    "nombre": "Leandro Santoro",
-    "tipo": "politica"
-   },
-   "agustin-rossi": {
-    "nombre": "Agustín Rossi",
-    "tipo": "politica"
-   },
-   "anibal-fernandez": {
-    "nombre": "Aníbal Fernández",
-    "tipo": "politica"
-   },
-   "guillermo-moreno": {
-    "nombre": "Guillermo Moreno",
-    "tipo": "politica"
-   },
-   "oscar-parrilli": {
-    "nombre": "Oscar Parrilli",
-    "tipo": "politica"
-   },
-   "victoria-tolosa-paz": {
-    "nombre": "Victoria Tolosa Paz",
-    "tipo": "politica"
-   },
-   "carlos-heller": {
-    "nombre": "Carlos Heller",
-    "tipo": "politica"
-   },
-   "juan-cabandie": {
-    "nombre": "Juan Cabandié",
-    "tipo": "politica"
-   },
-   "luis-delia": {
-    "nombre": "Luis D'Elía",
-    "tipo": "politica"
-   },
-   "gustavo-sylvestre": {
-    "nombre": "Gustavo Sylvestre",
-    "tipo": "periodista"
-   },
-   "victor-hugo-morales": {
-    "nombre": "Víctor Hugo Morales",
-    "tipo": "periodista"
-   },
-   "eduardo-aliverti": {
-    "nombre": "Eduardo Aliverti",
-    "tipo": "periodista"
-   },
-   "roberto-navarro": {
-    "nombre": "Roberto Navarro",
-    "tipo": "periodista"
-   },
-   "pablo-duggan": {
-    "nombre": "Pablo Duggan",
-    "tipo": "periodista"
-   },
-   "jorge-rial": {
-    "nombre": "Jorge Rial",
-    "tipo": "periodista"
-   },
-   "cynthia-garcia": {
-    "nombre": "Cynthia García",
-    "tipo": "periodista"
-   },
-   "julia-mengolini": {
-    "nombre": "Julia Mengolini",
-    "tipo": "periodista"
-   },
-   "viviana-canosa": {
-    "nombre": "Viviana Canosa",
-    "tipo": "periodista",
-    "angulo": "Su pasado ANTI-K: todo lo que dijo contra el kirchnerismo, Cristina, Alberto y Massa (sobre todo 2019 a 2023). El chiste es su pasado contra su presente opositor a Milei.",
-    "busquedas": [
-     "kirchnerismo",
-     "Cristina",
-     "entrevista"
+    "feeds_directos": {
+      "Infobae": "https://www.infobae.com/arc/outboundfeeds/rss/category/politica/",
+      "La Nación": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/politica/?outputType=xml",
+      "Clarín": "https://www.clarin.com/rss/politica/",
+      "Perfil": "https://www.perfil.com/feed/politica",
+      "Ámbito": "https://www.ambito.com/rss/pages/politica.xml",
+      "El Cronista": "https://www.cronista.com/files/rss/economia-politica.xml",
+      "La Gaceta": "https://www.lagaceta.com.ar/rss/",
+      "Página 12": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/",
+      "La Derecha Diario": "https://derechadiario.com.ar/rss"
+    },
+    "medios_partidarios": [
+      "La Derecha Diario",
+      "Página 12"
+    ],
+    "horas_maximas": 20,
+    "candidatas_para_la_ia": 10,
+    "medios_opositores": [
+      "Página 12",
+      "Página|12",
+      "El Destape",
+      "C5N",
+      "Tiempo Argentino",
+      "Radio 10",
+      "El Cohete a la Luna",
+      "AM750",
+      "Diario Registrado"
+    ],
+    "puntaje_minimo_noticia": 0.7
+  },
+  "temas": {
+    "economia": [
+      "inflación",
+      "inflacion",
+      "indec",
+      "dólar",
+      "dolar",
+      "riesgo país",
+      "riesgo pais",
+      "superávit",
+      "superavit",
+      "reservas",
+      "bcra",
+      "salarios",
+      "pobreza",
+      "caputo",
+      "tasas",
+      "bonos",
+      "fmi",
+      "privatiz"
+    ],
+    "kirchnerismo": [
+      "cristina",
+      "kirchner",
+      "kicillof",
+      "massa",
+      "peronismo",
+      "peronista",
+      "pj ",
+      "unión por la patria",
+      "union por la patria",
+      "la cámpora",
+      "la campora",
+      "grabois"
+    ],
+    "gremios": [
+      "cgt",
+      "paro",
+      "sindicato",
+      "gremio",
+      "moyano",
+      "ate ",
+      "huelga",
+      "marcha"
+    ],
+    "estado": [
+      "despidos",
+      "ministerio",
+      "organismo",
+      "motosierra",
+      "desregul",
+      "sturzenegger",
+      "empleados públicos",
+      "empleados publicos",
+      "decreto",
+      "dnu",
+      "ley "
+    ],
+    "seguridad": [
+      "bullrich",
+      "seguridad",
+      "piquete",
+      "protocolo",
+      "narco",
+      "delito"
+    ],
+    "politica": [
+      "gobierno",
+      "casa rosada",
+      "milei",
+      "adorni",
+      "karina",
+      "libertad avanza",
+      "lla",
+      "congreso",
+      "senado",
+      "diputados",
+      "elecciones",
+      "encuesta",
+      "gobernador"
     ]
-   },
-   "dady-brieva": {
-    "nombre": "Dady Brieva",
-    "tipo": "artista"
-   },
-   "pablo-echarri": {
-    "nombre": "Pablo Echarri",
-    "tipo": "artista"
-   },
-   "nancy-duplaa": {
-    "nombre": "Nancy Dupláa",
-    "tipo": "artista"
-   }
-  }
- },
- "estudio_edicion": {
-  "_explicacion": "13/12 (dueño): se desarman los informes de estos canales para aprender la EDICIÓN graciosa (rebobinar, zoom, congelar, cámara lenta, sonidos, carteles, timing). El tema no importa y su material nunca se usa: se aprende el método (fx/edicion.py, datos/edicion/).",
-  "canales": {
-   "Bendita": "@benditaTV"
   },
-  "meses": 24,
-  "dur_min": 90,
-  "excluir_titulos": [
-   "BenditoStream",
-   "Bendito Stream",
-   "EN VIVO",
-   "completo"
+  "termometro": {
+    "horas": 36,
+    "afines": {
+      "Agarrá la Pala": "UCnejI42HK6cKapzJRWZXCbQ",
+      "Carajo": "UC4mdhKZXjrKoq5aVG6juHEg",
+      "Neura": "UC-40U87JsevMIMn7PMw4jPw",
+      "La Derecha Diario TV": "UCicmqOz0mgEUY_NqgEbWy1A",
+      "La Derecha Diario": "UCONsn2mRB7JypSlCZ451gaA"
+    },
+    "opositores": {
+      "C5N": "UCFgk2Q2mVO1BklRQhSv6p0w",
+      "El Destape": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+      "Revolución Popular": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+      "Crónica TV": "UCT7KFGv6s2a-rh2Jq8ZdM1g"
+    },
+    "_explicacion": "canales de YouTube que se leen para saber de qué se habla hoy (gratis, sin clave). Podés poner el @usuario o el ID que empieza con UC. Si un @ está mal, el diagnóstico lo marca con ✗: buscá el canal en YouTube y copiá su @."
+  },
+  "ia": {
+    "modelos_gemini": [
+      "gemini-3.7-flash",
+      "gemini-3.5-flash",
+      "gemini-flash-latest",
+      "gemini-3.5-flash-lite",
+      "gemini-flash-lite-latest",
+      "gemini-2.5-flash"
+    ],
+    "temperatura": 0.95,
+    "palabras_prohibidas": [
+      "choriplanero",
+      "planero",
+      "negro",
+      "villero",
+      "matar",
+      "matarlos",
+      "maten",
+      "fusilar",
+      "colgar"
+    ],
+    "insultos_pip": [
+      "rata",
+      "basura",
+      "lacra",
+      "mugre",
+      "zurdo de mierda",
+      "mierda"
+    ],
+    "palabras_permitidas": [
+      "parásito",
+      "parasito",
+      "parasitario",
+      "parasitaria"
+    ],
+    "_insultos": "11/12: palabras_prohibidas = odio contra grupos y amenazas (rechazan el guion; se mira el contexto: caja negra o trabajo en negro pasan). insultos_pip = insultos a una persona: el video NO se descarta, suena un pip y en pantalla sale tachado (r**a). palabras_permitidas = se usan libres (parásitos, como dice el Presidente).",
+    "_explicacion": "Si no cargás GEMINI_API_KEY, el sistema usa plantillas fijas (funciona igual, pero los guiones son menos creativos).",
+    "hechos_historicos": [
+      "La inflación de 2023, el último año del gobierno de Alberto Fernández con Sergio Massa como ministro de Economía, fue de 211,4% anual según el INDEC.",
+      "La pobreza en el segundo semestre de 2023 fue de 41,7% según el INDEC.",
+      "Cristina Fernández de Kirchner fue condenada a 6 años de prisión e inhabilitación perpetua para ejercer cargos públicos en la causa Vialidad; la Corte Suprema confirmó la condena en junio de 2025 y cumple prisión domiciliaria en su departamento de San José 1111.",
+      "En junio de 2016 José López, secretario de Obras Públicas del kirchnerismo, fue detenido mientras revoleaba bolsos con casi 9 millones de dólares por encima del muro de un convento en General Rodríguez.",
+      "Amado Boudou, vicepresidente de Cristina Kirchner, fue condenado en la causa Ciccone por quedarse con la imprenta que fabricaba los billetes.",
+      "Julio De Vido, ministro de Planificación del kirchnerismo, fue condenado por la tragedia de Once.",
+      "Ricardo Jaime, secretario de Transporte del kirchnerismo, fue condenado en varias causas, entre ellas la tragedia de Once.",
+      "Lázaro Báez, empresario amigo de los Kirchner, fue condenado por lavado de dinero en la causa conocida como la ruta del dinero K.",
+      "En 2021 estalló el escándalo del vacunatorio VIP: amigos del poder se vacunaban contra el covid antes que el resto y el ministro de Salud Ginés González García tuvo que renunciar.",
+      "En julio de 2020, en plena cuarentena obligatoria, se festejó el cumpleaños de Fabiola Yáñez en la Quinta de Olivos (la fiesta de Olivos).",
+      "En 2019 el gobierno de Alberto Fernández volvió a poner el cepo cambiario y se multiplicaron los tipos de dólar (oficial, tarjeta, MEP, blue).",
+      "Durante los cuatro años del gobierno de Alberto Fernández (2019-2023) la CGT no le hizo ningún paro general; a Milei le hizo el primero a los 45 días de asumir, el 24 de enero de 2024."
+    ],
+    "nota_piso": 6,
+    "_nota_piso": "09/12: por debajo de esta nota (1 a 10) ningún reel se publica; se reintenta en la próxima pasada"
+  },
+  "voz": {
+    "voces": [
+      "es-AR-TomasNeural",
+      "es-AR-ElenaNeural"
+    ],
+    "velocidad": "+12%",
+    "tono": "+0Hz",
+    "gemini_tts": {
+      "activo": true,
+      "_voces_elegidas": "Voces actuadas de Google, todas con dirección rioplatense: Puck (varón, animado), Fenrir (varón, enérgico), Zephyr (mujer, luminosa), Laomedeia (mujer, entusiasta). Cada grabación la escuchan dos IA: si suena robótica, poco expresiva o sin acento rioplatense, se graba de nuevo; si no queda natural, el reel no sale. El aprendizaje se queda con la que más rinde. Si el comentarista es mujer, el titular lo lee un locutor varón.",
+      "voces": [
+        "Puck",
+        "Fenrir",
+        "Zephyr",
+        "Laomedeia"
+      ],
+      "modelos": [
+        "gemini-3.8-flash-tts",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-2.5-flash-preview-tts"
+      ],
+      "_explicacion": "voz actuada de Google (gratis, ~10 grabaciones por día: alcanza porque cada reel se graba de una vez). Si se agota, usa la voz de Microsoft."
+    }
+  },
+  "video": {
+    "estilo": "serio",
+    "_estilo": "serio = sin rebotes ni bamboleos, zoom lento y cortes limpios, sonido solo en los datos (más creíble). Poné \"animado\" para volver al estilo anterior.",
+    "inicio": 0.15,
+    "pausa_entre_frases": 0.1,
+    "final": 0.8,
+    "musica": true,
+    "musica_lufs": -30,
+    "efectos": true,
+    "temas_visuales": [
+      "leon",
+      "diario",
+      "violeta",
+      "alerta"
+    ],
+    "duraciones": {
+      "corto": [
+        20,
+        32
+      ],
+      "medio": [
+        33,
+        45
+      ],
+      "largo": [
+        46,
+        60
+      ],
+      "extendido": [
+        61,
+        120
+      ]
+    },
+    "ventaja_inicial": {},
+    "_ventaja": "Sin ventaja de arranque desde el 11/12: con datos reales, los reels de menos de 1 minuto rindieron 4 a 20 veces más vistas. Decide el aprendizaje.",
+    "_duraciones": "segundos de cada tipo, sin huecos entre uno y otro (11/12: antes 49-60 s no tenía casillero y el mejor reel, de 56 s, se contaba como 'largo' de 61-80). El aprendizaje elige según cómo rinde cada uno.",
+    "radio_primero": false,
+    "clip_nota_urgente": 9,
+    "formato_por_horario": {
+      "08:30": "antes_ahora",
+      "13:00": "clip"
+    },
+    "_formato_por_horario": "09/12: mañana = golpe de datos (herencia contra hoy, el formato que más rindió), mediodía = fragmento de radio comentado; el resto de los horarios los elige el aprendizaje. Para sacarlo: borrar 'formato_por_horario'."
+  },
+  "largo": {
+    "activo": true,
+    "dias": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hora_publicacion": "20:30",
+    "lista": "Vara Libertaria · El episodio del día",
+    "lista_desc": "De lunes a viernes: las noticias que el periodismo militante te contó a medias, con los datos y con humor.",
+    "palabras": [
+      2150,
+      2700
+    ],
+    "historias": 5,
+    "facebook": true,
+    "youtube": false,
+    "_explicacion": "Episodio horizontal de 8 a 12 minutos (lunes a viernes), por ahora solo en Facebook (YouTube se suma cuando se conecte el canal). Se arma a las 16:45, después de escuchar toda la radio del día y con las noticias de la tarde, y queda programado para salir a hora_publicacion (hora Argentina). dias: 0 = lunes … 6 = domingo.",
+    "_palabras": "la voz lee ~215 palabras por minuto: 2150 palabras ≈ 10 minutos, así nunca queda por debajo de 8 (los anuncios en el medio arrancan a los 8 minutos)",
+    "mini_marco": "#FFD400",
+    "mini_acento": "#FFD400",
+    "_mini": "Portada estilo noticiero: marco del color del canal en todas (se reconoce en el feed) y gancho en amarillo"
+  },
+  "meta": {
+    "version": "v27.0",
+    "app_id": "1152450827385363",
+    "pagina_id": "1041857249014458",
+    "instagram_id": "17841439383572063",
+    "publicar_en_facebook": true,
+    "marcar_como_ia": true
+  },
+  "respuestas": {
+    "activo": true,
+    "ensayo": false,
+    "max_por_reel": 40,
+    "max_por_dia": 60,
+    "max_por_hilo": 2,
+    "horas": 72,
+    "pausa_segundos": [
+      8,
+      18
+    ],
+    "_explicacion": "ensayo=true: no publica, te muestra en GitHub lo que respondería. max_por_hilo: cuántas veces le seguimos la charla a una misma persona."
+  },
+  "placas": {
+    "activo": true,
+    "exitos": {
+      "placa-20261210-095629-javier-milei-en-el-banco": "más de 100 mil vistas y 97 comentarios (la mejor hasta ahora, según el dueño)"
+    },
+    "horarios": [
+      "10:30",
+      "20:00"
+    ],
+    "_explicacion": "imágenes propias tipo encuesta (¿A o B?, dato, comparación, titular) que generan debate. Se aprueban igual que los reels.",
+    "tierlist": {
+      "activo": true,
+      "dia": 5,
+      "_explicacion": "sábados: la primera placa del día es LA TURRO LIST DE LA SEMANA (¿quién fue el más turro?): 4 rivales en cuadrícula 2x2, recortados, con número y el hecho de la semana; el orden sale de los comentarios y compartidos reales. Solo rivales y casta (lista en vl/tierlist.py → RIVALES; se puede reemplazar con \"rivales\": [...] acá). dia: 0=lunes … 5=sábado, 6=domingo"
+    }
+  },
+  "trial_reels": {
+    "activo": false,
+    "proporcion": 0.25
+  },
+  "youtube": {
+    "activo": true,
+    "privacidad": "public",
+    "categoria": "25",
+    "max_shorts_dia": 3,
+    "horas_entre": 2.5,
+    "_cadencia": "como máximo 3 reels por día en YouTube, separados 2,5 h. Necesita los secrets YT_CLIENT_ID y YT_CLIENT_SECRET y autorizar el canal (tarea autorizar-youtube): hasta entonces no sube nada.",
+    "canal_id": "UC0H9CVJ8AjLQ1AiAsl4iXSA"
+  },
+  "hashtags": [
+    "#Milei",
+    "#Argentina",
+    "#politicaargentina",
+    "#libertarios",
+    "#noticias",
+    "#economia",
+    "#kirchnerismo",
+    "#peronismo",
+    "#humorpolitico",
+    "#VaraLibertaria"
   ],
-  "dur_max": 1500,
-  "videos_por_tanda": 8
- },
- "casting": {
-  "_explicacion": "13/12 (dueño): a la noche la IA compara TODOS los fragmentos del día y elige los mejores para el episodio y los reels (vl/casting.py → datos/casting.json).",
-  "horas": 36,
-  "elegir": 8,
-  "max_candidatos": 70,
-  "mirar_finalistas": 4
- },
- "aprender_plataformas": {
-  "facebook_minimo": 300
- }
+  "clips": {
+    "activo": true,
+    "horas": 48,
+    "youtube_auto": true,
+    "video": true,
+    "video_bloqueadas": [
+      "C5N",
+      "Argenzuela (Jorge Rial, C5N)"
+    ],
+    "_video": "La cita se ve y se escucha (video del mismo tramo). Un medio que reclama derechos va a video_bloqueadas: de ese medio solo se usa el audio.",
+    "_fuentes": "SOLO fuentes primarias: radios y programas de streaming completos (pestaña En vivo), y fuentes oficiales. Los creadores que editan contenido ajeno (Agarrá la Pala, Mate con Mote, Fran Fijap, Tipito Enojado, La Derecha Diario...) NO se citan: se estudian en fx.biblioteca para aprender el método.",
+    "fuentes": [
+      {
+        "nombre": "Radio 10",
+        "url": "https://www.youtube.com/@Radio10am/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Mitre",
+        "url": "https://www.youtube.com/@radiomitre/streams",
+        "bando": "afin",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "El Observador 107.9",
+        "url": "https://www.youtube.com/@ElObservador107.9/streams",
+        "bando": "afin",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Rivadavia",
+        "url": "https://www.youtube.com/@RadioRivadaviaAM630/streams",
+        "bando": "afin",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "AM 750",
+        "url": "https://www.youtube.com/@Radio.750/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio La Red",
+        "url": "https://www.youtube.com/@radiolared/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Con Vos",
+        "url": "https://www.youtube.com/@RadioConVos89.9/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Urbana Play",
+        "url": "https://www.youtube.com/@urbanaplayfm/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Futurock",
+        "url": "https://www.youtube.com/@futurock/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Carajo",
+        "url": "https://www.youtube.com/@CarajoStream/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Neura",
+        "url": "https://www.youtube.com/@NeuraMedia/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "El Destape",
+        "url": "https://www.youtube.com/@ElDestapeTV/streams",
+        "bando": "opositor",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Casa Rosada",
+        "url": "https://www.youtube.com/@casarosada/videos",
+        "bando": "afin",
+        "licencia": "CC BY 2.5 AR",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Oficina del Presidente",
+        "url": "https://www.youtube.com/@OPRArg/videos",
+        "bando": "afin",
+        "licencia": "canal oficial de la Presidencia",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "C5N",
+        "url": "https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/videos",
+        "bando": "opositor",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "Splendid AM 990",
+        "url": "https://www.youtube.com/@splendidam990/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Continental",
+        "url": "https://www.youtube.com/@radiocontinental590/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Del Plata AM 1030",
+        "url": "https://www.youtube.com/@DelPlataAM1030/streams",
+        "bando": "opositor",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Radio Nacional",
+        "url": "https://www.youtube.com/@nacionalam870/streams",
+        "bando": "",
+        "tipo": "radio"
+      },
+      {
+        "nombre": "Bondi Live",
+        "url": "https://www.youtube.com/@Bondi_liveok/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Derecha Diario TV",
+        "url": "https://www.youtube.com/@DerechaDiarioTV/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Agustín Laje",
+        "url": "https://www.youtube.com/@AgustinLajeOk/streams",
+        "bando": "afin",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "Cenital",
+        "url": "https://www.youtube.com/@Cenitalcom/streams",
+        "bando": "opositor",
+        "tipo": "stream"
+      },
+      {
+        "nombre": "A24",
+        "url": "https://www.youtube.com/@A24com/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "TN",
+        "url": "https://www.youtube.com/@todonoticias/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "LN+",
+        "url": "https://www.youtube.com/@lanacion/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "La Cornisa (Luis Majul), LN+",
+        "url": "https://www.youtube.com/results?search_query=La+Cornisa+Luis+Majul&sp=EgIIAw%3D%3D",
+        "bando": "afin",
+        "tipo": "tv",
+        "video": false,
+        "solo_canales": [
+          "UCba3hpU7EFBSk817y9qZkiA"
+        ],
+        "sin_horario_tv": true,
+        "prioridad": true,
+        "_nota": "12/12 (dueño): lo más importante del fin de semana, domingo 20:30 por LN+. El editorial y el programa completo los sube el canal oficial de LA NACION (a veces el lunes): por eso no se filtra por horario."
+      },
+      {
+        "nombre": "Canal 26",
+        "url": "https://www.youtube.com/@canal26/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "Crónica TV",
+        "url": "https://www.youtube.com/@cronicatv/videos",
+        "bando": "",
+        "tipo": "tv",
+        "video": false
+      },
+      {
+        "nombre": "Crónica TV · móviles",
+        "url": "https://www.youtube.com/results?search_query=Cr%C3%B3nica+TV+m%C3%B3vil+Milei&sp=EgIIAw%3D%3D",
+        "bando": "",
+        "tipo": "tv",
+        "video": false,
+        "solo_canales": [
+          "UCT7KFGv6s2a-rh2Jq8ZdM1g"
+        ],
+        "sin_horario_tv": true,
+        "busca": "domada",
+        "_nota": "12/12 (dueño): domadas en la calle (alguien le da vuelta la nota al movilero). Solo el canal oficial de Crónica, a cualquier hora. C5N no se usa para esto: reclama derechos."
+      },
+      {
+        "nombre": "Crónica TV · móviles (jubilados y vecinos)",
+        "url": "https://www.youtube.com/results?search_query=Cr%C3%B3nica+TV+vecinos+opinan+Milei&sp=EgIIAw%3D%3D",
+        "bando": "",
+        "tipo": "tv",
+        "video": false,
+        "solo_canales": [
+          "UCT7KFGv6s2a-rh2Jq8ZdM1g"
+        ],
+        "sin_horario_tv": true,
+        "busca": "domada",
+        "_nota": "12/12 (dueño): domadas en la calle (alguien le da vuelta la nota al movilero). Solo el canal oficial de Crónica, a cualquier hora. C5N no se usa para esto: reclama derechos."
+      }
+    ]
+  },
+  "urgente": {
+    "activo": false,
+    "_nota": "13/12 (dueño): apagado hasta que los reels normales vuelvan a salir bien"
+  },
+  "ola": {
+    "x_min": 2.5,
+    "min_vistas": 10000,
+    "_explicacion": "un video de un referente que va 2,5 veces arriba de lo normal de su canal y ya tiene 10 mil vistas dispara un reel"
+  },
+  "serie": {
+    "activo": true,
+    "nombre": "El Parte",
+    "hora": "21:30",
+    "hora_dicha": "a las nueve y media de la noche",
+    "_explicacion": "serie diaria con nombre, número y horario fijos: el reel de esa hora sale con el sello 'EL PARTE · Nº N', el cierre hablado con la cita de mañana y el nombre en el texto y en YouTube. 'hora' tiene que ser uno de los horarios. Para apagarla: activo=false"
+  },
+  "fx": {
+    "biblioteca": {
+      "_explicacion": "Referentes que se ESTUDIAN para aprender el método (ganchos, estructura, ritmo, qué hace comentar). Nunca se citan ni se recortan: el trabajo de edición es de ellos.",
+      "extra": {
+        "Mate con Mote": {
+          "id": "@MateconMote",
+          "bando": "afin",
+          "tipo": "creador"
+        },
+        "Fran Fijap": {
+          "id": "@FranFijap",
+          "bando": "afin",
+          "tipo": "creador"
+        },
+        "Tipito Enojado": {
+          "id": "@TipitoEnojado",
+          "bando": "afin",
+          "tipo": "creador"
+        },
+        "Crónica TV": {
+          "id": "@cronicatv",
+          "bando": "opositor",
+          "tipo": "tv"
+        },
+        "Agustín Laje": {
+          "id": "@AgustinLajeOk",
+          "bando": "afin",
+          "tipo": "creador"
+        }
+      }
+    }
+  },
+  "estudio": {
+    "_explicacion": "13/12 (dueño): referentes que se estudian. Solo canales políticos, y de cada uno SOLO sus videos políticos (vl/estudio.py → es_politico). LN+ (Cristina Pérez, Trebucq, Majul) sube sus programas al canal de La Nación.",
+    "idioma": "es",
+    "cada_horas": 20,
+    "youtube": {
+      "afines": {
+        "LN+ (Cristina Pérez, Trebucq, Majul)": "@lanacion",
+        "Radio Mitre": "@radiomitre",
+        "Radio Rivadavia": "@RadioRivadaviaAM630",
+        "Agustín Laje": "@AgustinLajeOk"
+      },
+      "opositores": {
+        "Futurock": "@futurock",
+        "Radio 10": "@Radio10am",
+        "AM 750": "@Radio.750"
+      }
+    },
+    "instagram": {
+      "afines": [
+        "luis_majul",
+        "vialejonatan",
+        "lanacionmas"
+      ],
+      "opositores": [
+        "pedrorosemblat",
+        "c5n"
+      ]
+    }
+  },
+  "formato_informe": {
+    "formatos": [
+      "16:9 para el largo de YouTube (y video de Facebook)",
+      "9:16 para Reels/Shorts/TikTok, armado de nuevo (no recortado): nada se pisa ni sale del cuadro"
+    ],
+    "arranque": "directo con la voz; sin placa al principio. La placa es la MINIATURA, aparte: personas recortadas que cuentan la historia, pregunta irónica grande, sello",
+    "voz": "Fenrir, rioplatense. Si habla una mujer, también rioplatense, con el mismo control de naturalidad",
+    "ritmo": "sin silencios: se recortan las pausas largas y hay música por debajo de todo, que baja cuando alguien habla",
+    "subtitulos": "karaoke: la palabra que se dice, en amarillo; se recorta la franja de abajo del canal de origen para que sus letras no queden debajo",
+    "prontuario": "cargos, causas (la palabra exacta del expediente: 'procesado'; nunca 'condenado' ni 'sigue procesado' si no es así), fotos con políticos y pauta de su medio, siempre con fuente",
+    "globos": "Pensamiento (nube) o diálogo (cuadro), SALEN DE LA CABEZA, con pip y tiempo de lectura. Dueño 15/12: se incluyen siempre que sean adecuados, con criterio y sin que cansen: pocos por video (0 a 2), nunca tapando la prueba. Dónde van según formato: A en el momento clave o el remate; B al volver al clip, nunca sobre la placa; C en el ping-pong hoy/ayer; D de político a periodista; E sobre el opositor cuando aparece el logro.",
+    "pauta_variada": "la pauta no se muestra siempre igual ni siempre con plata: la mayoría de las veces SIN cifra (modo pauta activado, cargando pauta) y como mucho 1 de cada 3 con la cifra y su fuente (globo, etiqueta de precio, auspicio, caja registradora, ticket); nunca la misma que en los últimos 3 informes. Va justo antes o mientras dice la frase en contra del gobierno, sin colita de globo; 'contenido patrocinado' NO. Sonidos de aparición bajos",
+    "dinamico": "14/12 (dueño, reemplaza lo de pausar): el video NUNCA se frena. Las apariciones (modo pauta, carga, etc.) pasan mientras el video sigue corriendo; por ejemplo el modo pauta se prende en el pecho del periodista mientras habla",
+    "miniatura": "14/12 (dueño): fórmula: adelante el periodista militante ridiculizado (versión aprobada), atrás el entrevistado y a lo lejos Milei celebrando; todo muy profesional; titular corto y rimbombante que llame la atención (ej. 'EX PRESIDENTE DEL CENTRAL, DESENMASCARADO'), sin afirmar nada falso; fotos con licencia libre o caricaturas aprobadas. En títulos y miniaturas NO usar palabras que en Argentina remiten a otra cosa (ej. 'independiente' = el club de fútbol): el titular se tiene que entender de una sola manera",
+    "lectura": "todo texto que aparece (globos, carteles, fichas) queda en pantalla el tiempo necesario para leerlo: ~3 palabras por segundo + 1,2 s (fx/apariciones.tiempo_lectura), mínimo 2,5 s",
+    "apariciones": "aprobadas: zoom brusco, subtítulo irónico, círculo y flecha, hipocresímetro, contador, antes y después, lupa, último momento (más los globos de pauta y pensamiento). NO: el emoji/sticker que rebota. Siempre en el momento justo, del tamaño justo y medidas para que no saturen: máx. 2 por minuto, nunca dos a la vez, cada una una vez por informe (zoom brusco y pensamiento hasta 2) — fx/apariciones.DOSIS",
+    "payaso": "la foto 'en comunicación' de quien le pega a Milei puede transformarse en su versión payaso (edición fotorrealista PERFECTAMENTE lograda, aprobada por el dueño antes de usarse): flash + bocina, como máximo 3 segundos y vuelve a la normal; solo figuras públicas, solo en la frase más ridícula, una vez por episodio",
+    "cierre": "CTA del banco §2.4 en texto fijo (2-3 s) y después el logo animado (guía v5.2).",
+    "blanco": "siempre la oposición; la chicana alta, la información verdadera",
+    "aprobacion": "Nada se publica sin la aprobación del dueño. El sistema hace todo el trabajo (guion, edición, revisión) y le manda el video terminado listo para aprobar o rechazar; si rechaza con una frase, va a las lecciones.",
+    "no_repetir": "Criterio, no cupos: evitar lo que ya cansó (ej. inflación) y no repetir chicanas o ángulos recientes, salvo que haya algo nuevo que lo justifique.",
+    "duracion": "Horizontal 60-120 s; vertical 45-75 s rearmada, nunca recortada (guía v5.2 §3).",
+    "_guia": "datos/sala/guia_maestra.md (v5.2, 15/12) es LA ÚNICA regla del formato; reemplaza la v5.1. Si algo de acá la contradice, manda la guía.",
+    "_no_se_implementa": "§3 descarga de Google Imágenes/redes sin licencia: no se hace. Las caras e imágenes salen de cuadros de videos (clips propios u otros videos de los intervinientes)."
+  },
+  "linea_editorial": {
+    "_explicacion": "13/12 (dueño): de quién nos reímos. Lo usan el estudio de edición (fx/edicion.py) y la selección de la noche (vl/casting.py). Cada canal tiene la suya.",
+    "a_favor": "del gobierno de Javier Milei",
+    "blanco": "kirchnerismo, peronismo opositor, izquierda, sindicalistas, y los periodistas y medios opositores",
+    "nunca": "el gobierno, Milei, sus funcionarios ni los periodistas afines"
+  },
+  "archivo": {
+    "_explicacion": "13/12 (dueño): archivo de lo que dijo cada opositor, año por año (entrevistas, discursos, sesiones), para el chiste 'lo que dijo antes vs. lo que dice hoy'. Todos son del bando opositor (los periodistas y artistas también: son de ellos). La IA mira los videos en YouTube, no se descarga nada (fx/archivo.py → datos/archivo/ y la hemeroteca). Para pausar a alguien: \"pausada\": true.",
+    "busquedas_por_tanda": 3,
+    "videos_por_tanda": 8,
+    "minutos_max": 60,
+    "personas": {
+      "javier-milei": {
+        "nombre": "Javier Milei",
+        "tipo": "politica",
+        "propio": true,
+        "busquedas": [
+          "promesas de campaña",
+          "entrevista",
+          "discurso",
+          "debate presidencial"
+        ],
+        "angulo": "Es NUESTRO lado (el presidente). Anotá SOLO sus PROMESAS, anuncios y predicciones (de campaña y de gestión), TEXTUALES y con el tema exacto: sirven para mostrar 'lo dijo y lo hizo' cuando se cumple. Nada de furcios, memes ni nada que lo ridiculice; en \"memes\" devolvé lista vacía."
+      },
+      "cristina-kirchner": {
+        "nombre": "Cristina Fernández de Kirchner",
+        "tipo": "politica"
+      },
+      "axel-kicillof": {
+        "nombre": "Axel Kicillof",
+        "tipo": "politica"
+      },
+      "veronica-magario": {
+        "nombre": "Verónica Magario",
+        "tipo": "politica"
+      },
+      "maximo-kirchner": {
+        "nombre": "Máximo Kirchner",
+        "tipo": "politica"
+      },
+      "sergio-massa": {
+        "nombre": "Sergio Massa",
+        "tipo": "politica"
+      },
+      "alberto-fernandez": {
+        "nombre": "Alberto Fernández",
+        "tipo": "politica"
+      },
+      "wado-de-pedro": {
+        "nombre": "Wado de Pedro",
+        "tipo": "politica"
+      },
+      "mayra-mendoza": {
+        "nombre": "Mayra Mendoza",
+        "tipo": "politica"
+      },
+      "andres-larroque": {
+        "nombre": "Andrés Larroque",
+        "tipo": "politica"
+      },
+      "juan-grabois": {
+        "nombre": "Juan Grabois",
+        "tipo": "politica"
+      },
+      "leandro-santoro": {
+        "nombre": "Leandro Santoro",
+        "tipo": "politica"
+      },
+      "agustin-rossi": {
+        "nombre": "Agustín Rossi",
+        "tipo": "politica"
+      },
+      "anibal-fernandez": {
+        "nombre": "Aníbal Fernández",
+        "tipo": "politica"
+      },
+      "guillermo-moreno": {
+        "nombre": "Guillermo Moreno",
+        "tipo": "politica"
+      },
+      "oscar-parrilli": {
+        "nombre": "Oscar Parrilli",
+        "tipo": "politica"
+      },
+      "victoria-tolosa-paz": {
+        "nombre": "Victoria Tolosa Paz",
+        "tipo": "politica"
+      },
+      "carlos-heller": {
+        "nombre": "Carlos Heller",
+        "tipo": "politica"
+      },
+      "juan-cabandie": {
+        "nombre": "Juan Cabandié",
+        "tipo": "politica"
+      },
+      "luis-delia": {
+        "nombre": "Luis D'Elía",
+        "tipo": "politica"
+      },
+      "gustavo-sylvestre": {
+        "nombre": "Gustavo Sylvestre",
+        "tipo": "periodista"
+      },
+      "victor-hugo-morales": {
+        "nombre": "Víctor Hugo Morales",
+        "tipo": "periodista"
+      },
+      "eduardo-aliverti": {
+        "nombre": "Eduardo Aliverti",
+        "tipo": "periodista"
+      },
+      "roberto-navarro": {
+        "nombre": "Roberto Navarro",
+        "tipo": "periodista"
+      },
+      "pablo-duggan": {
+        "nombre": "Pablo Duggan",
+        "tipo": "periodista"
+      },
+      "jorge-rial": {
+        "nombre": "Jorge Rial",
+        "tipo": "periodista"
+      },
+      "cynthia-garcia": {
+        "nombre": "Cynthia García",
+        "tipo": "periodista"
+      },
+      "julia-mengolini": {
+        "nombre": "Julia Mengolini",
+        "tipo": "periodista"
+      },
+      "viviana-canosa": {
+        "nombre": "Viviana Canosa",
+        "tipo": "periodista",
+        "angulo": "Su pasado ANTI-K: todo lo que dijo contra el kirchnerismo, Cristina, Alberto y Massa (sobre todo 2019 a 2023). El chiste es su pasado contra su presente opositor a Milei.",
+        "busquedas": [
+          "kirchnerismo",
+          "Cristina",
+          "entrevista"
+        ]
+      },
+      "dady-brieva": {
+        "nombre": "Dady Brieva",
+        "tipo": "artista"
+      },
+      "pablo-echarri": {
+        "nombre": "Pablo Echarri",
+        "tipo": "artista"
+      },
+      "nancy-duplaa": {
+        "nombre": "Nancy Dupláa",
+        "tipo": "artista"
+      }
+    }
+  },
+  "estudio_edicion": {
+    "_explicacion": "13/12 (dueño): se desarman los informes de estos canales para aprender la EDICIÓN graciosa (rebobinar, zoom, congelar, cámara lenta, sonidos, carteles, timing). El tema no importa y su material nunca se usa: se aprende el método (fx/edicion.py, datos/edicion/).",
+    "canales": {
+      "Bendita": "@benditaTV"
+    },
+    "meses": 24,
+    "dur_min": 90,
+    "excluir_titulos": [
+      "BenditoStream",
+      "Bendito Stream",
+      "EN VIVO",
+      "completo"
+    ],
+    "dur_max": 1500,
+    "videos_por_tanda": 8
+  },
+  "casting": {
+    "_explicacion": "13/12 (dueño): a la noche la IA compara TODOS los fragmentos del día y elige los mejores para el episodio y los reels (vl/casting.py → datos/casting.json).",
+    "horas": 36,
+    "elegir": 8,
+    "max_candidatos": 70,
+    "mirar_finalistas": 4
+  },
+  "aprender_plataformas": {
+    "facebook_minimo": 300
+  }
 }

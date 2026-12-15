@@ -27,7 +27,7 @@ def radar(c, p):
                       "video": bool(vid), "tema": v.get("tema"), "dice": (v.get("texto") or "")[:350]})
     usados = sala.usados()
     pedido = ("GUÍA (extracto): radar §1, descarte rápido, escala de viralidad §2.5, formatos A-E.\n" +
-              open(os.path.join(sala.CARP, "guia_maestra_v5_1.md"), encoding="utf-8").read()[:9000] +
+              open(os.path.join(sala.CARP, "guia_maestra.md"), encoding="utf-8").read()[:9000] +
               "\n\nCLIPS DE LAS ÚLTIMAS HORAS:\n" + json.dumps(lista, ensure_ascii=False) +
               "\n\nYA USADO (no repetir sin novedad): " + json.dumps([u.get("tema") for u in usados], ensure_ascii=False) +
               "\n\nProponé los 3 MEJORES TEMAS para un informe hoy. Cada uno con UN eje, la frase opositora citable (o el logro), "

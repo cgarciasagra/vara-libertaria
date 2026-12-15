@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-PLACAS (guía maestra v5.1): pantallas propias del canal, animadas, con dato y fuente al pie.
+PLACAS (guía maestra v5.2): pantallas propias del canal, animadas, con dato y fuente al pie.
   placa_prontuario  → formato B "¿Desde dónde habla?": ficha tipo expediente con la cara (cuadro del propio clip, en gris),
                       puntos con fecha que se tipean de a uno y la fuente al pie. Única excepción a la foto fija de un
                       opositor: siempre con zoom lento y datos en pantalla.

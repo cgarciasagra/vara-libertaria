@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-PORTADAS (guía maestra v5.1 §4): una 16:9 y una 9:16 por video.
+PORTADAS (guía maestra v5.2 §4): una 16:9 y una 9:16 por video.
   16:9 → contraste panorámico: a la izquierda el opositor EN GRIS (cuadro del clip con la expresión propicia), a la
          derecha la realidad EN COLOR; el gancho en 2 líneas abajo sobre base oscura; la frase de él, corta, arriba.
   9:16 → apilada nativa: gancho amarillo arriba (zona segura), el choque al centro (él gris / la realidad color) y la

@@ -263,7 +263,7 @@ EJEMPLO DE TONO (otro tema, inventado, solo para mostrar el ritmo):
  coral: tres periodistas distintos diciendo "el dólar está planchado" / "no se movió" / "récord de calma"; entre cada uno, rebobinado
  a "en marzo explota". Remate: su frase una última vez, zoom brusco a su cara, cartel "ABRIL TAMBIÉN TE ESPERA"."""
 
-# 15/12: guía maestra v5.1 — el editor (fx/montaje.py) arma el video SOLO con lo que está en esta escaleta: cada cosa tiene que poder hacerse.
+# 15/12: guía maestra v5.2 — el editor (fx/montaje.py) arma el video SOLO con lo que está en esta escaleta: cada cosa tiene que poder hacerse.
 APARICIONES = {
     "modo_pauta": "cartel chico 'MODO PAUTA ACTIVADO' que se prende sobre el que habla mientras dice algo contra el gobierno",
     "subtitulo_ironico": "texto nuestro corto y picante abajo, sobre el clip (en texto_aparicion)",
@@ -399,9 +399,9 @@ def contexto_texto(ctx, corto=False):
         L.append("· %s | %s | %s | bando: %s | video: %s | dura %.0fs" % (cl["id"], cl["medio"], cl["quien"], cl["bando"],
                                                                         "SÍ" if cl["video"] else "NO", cl["dur"]))
         L.append("  " + cl["texto_con_tiempos"])
-    if not corto:   # 15/12: la GUÍA MAESTRA v5.1 del dueño es la ÚNICA regla del formato
+    if not corto:   # 15/12: la GUÍA MAESTRA v5.2 del dueño es la ÚNICA regla del formato
         try:
-            L += ["", open(os.path.join(CARP, "guia_maestra_v5_1.md"), encoding="utf-8").read()]
+            L += ["", open(os.path.join(CARP, "guia_maestra.md"), encoding="utf-8").read()]
         except Exception:
             pass
         if ctx.get("formato"):
@@ -520,7 +520,7 @@ def control(esc, ctx):
     gol = (esc.get("gancho") or {}).get("golpe") or {}
     if gol.get("clip"):
         ver_clip(gol["clip"], gol.get("desde"), gol.get("hasta"), "gancho (golpe)")
-    # guía v5.1 §2.5 y §5: sin prueba no se produce; sin ficha de prueba no se aprueba
+    # guía v5.2 §2.5 y §5: sin prueba no se produce; sin ficha de prueba no se aprueba
     vir = esc.get("viralidad") or {}
     try:
         if float(vir.get("prueba", 3)) <= 2:

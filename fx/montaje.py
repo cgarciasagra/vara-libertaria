@@ -713,7 +713,7 @@ class Montaje:
         return dst
 
     def placa(self, b):
-        """Placas de la guía v5.1 (fx/placas.py): prontuario (formato B), salto de fecha (formato C) o dato/pronóstico."""
+        """Placas de la guía v5.2 (fx/placas.py): prontuario (formato B), salto de fecha (formato C) o dato/pronóstico."""
         from fx import placas as PL
         out = os.path.join(self.tmp, "placa_%02d.mp4" % len(P.segs))
         tipo = b.get("placa")
@@ -856,7 +856,7 @@ class Montaje:
             except Exception as ex:
                 print("bloque %d (%s) no se pudo armar: %s" % (k + 1, b.get("tipo"), str(ex)[:300]))
         self.remate(e.get("remate") or {})
-        # guía v5.1 §2.4: CTA en texto fijo (2,5 s) sobre el último cuadro, y después el logo animado
+        # guía v5.2 §2.4: CTA en texto fijo (2,5 s) sobre el último cuadro, y después el logo animado
         cta = limpio(e.get("cta"))
         if cta:
             P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % max(0.0, P.dur(P.segs[-1]) * 0.3), "-i", P.segs[-1], "-frames:v", "1",
@@ -891,7 +891,7 @@ class Montaje:
               "[mus][llave]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[musd];"
               "[voz][musd]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" % (n, SR))
         os.makedirs(os.path.dirname(salida), exist_ok=True)
-        # guía v5.1 §4: portadas 16:9 y 9:16 con caras de cuadros de los clips (las elige Gemini por la expresión)
+        # guía v5.2 §4: portadas 16:9 y 9:16 con caras de cuadros de los clips (las elige Gemini por la expresión)
         try:
             from fx import portadas as PO
             mini = e.get("miniatura") or {}
@@ -1001,14 +1001,14 @@ def main():
     d = json.load(open(ruta, encoding="utf-8"))
     esc = d.get("final") or d
     if d.get("control_final"):
-        # guía v5.1 §8: si algo no pasa el control, no se arma (y menos se manda)
+        # guía v5.2 §8: si algo no pasa el control, no se arma (y menos se manda)
         print("NO SE ARMA: la escaleta no pasó el control: %s" % "; ".join(d["control_final"]))
         return
     nombre = os.path.splitext(os.path.basename(ruta))[0]
     salida = sys.argv[2] if len(sys.argv) > 2 else os.path.join(RAIZ, "datos", "pruebas", "informe-%s.mp4" % nombre)
     out = Montaje(esc, nombre).armar(salida)
     print("LISTO", out, "%.1f s" % P.dur(out))
-    try:   # guía v5.1: las dos versiones
+    try:   # guía v5.2: las dos versiones
         vert = salida.replace(".mp4", "-vertical.mp4")
         portada = os.path.join(os.path.dirname(salida), os.path.splitext(os.path.basename(salida))[0] + "-portada-9x16.jpg")
         armar_vertical(esc, nombre, vert, portada)
