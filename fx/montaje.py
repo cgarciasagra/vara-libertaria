@@ -871,9 +871,32 @@ class Montaje:
         pass
 
     # ------------------------------------------------------------------ todo
+    def recortar_critica(self, e, tope=0.40):
+        """Dueño 15/12: no dejar que critiquen largamente al gobierno. Si los clips de la oposición pasan el 40 % de lo
+        planeado, salen primero los bloques opositores más largos (nunca el gancho ni el momento clave)."""
+        bl = e.get("bloques") or []
+
+        def dur(b):
+            try:
+                return min(10.0, float(b.get("hasta") or 0) - float(b.get("desde") or 0))
+            except Exception:
+                return 0.0
+        def es_op(b):
+            return b.get("tipo") == "clip" and b.get("clip") in self.cat and self.opositor(b["clip"])
+        total = lambda: sum(dur(b) if b.get("tipo") in ("clip", "rebobinar") else 4.0 for b in bl) + 12.0
+        while True:
+            ops = [b for b in bl if es_op(b)]
+            if len(ops) <= 1 or sum(dur(b) for b in ops) <= tope * total():
+                break
+            sale = max(ops, key=dur)
+            print("crítica larga: sale el bloque %s %s-%s" % (sale.get("clip"), sale.get("desde"), sale.get("hasta")))
+            bl.remove(sale)
+        e["bloques"] = bl
+
     def armar(self, salida):
         P.recursos()
         e = self.esc
+        self.recortar_critica(e)
         self.ultimo = None
         vistos = set()
         self.esc_imagenes = [x for b in (e.get("bloques") or []) for x in (b.get("imagenes") or []) if isinstance(x, str)]
