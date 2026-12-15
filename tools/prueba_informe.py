@@ -428,6 +428,7 @@ def karaoke(palabras, desde=0.0, hasta=None, por=4, size=58, y=None):
             sz -= 4
         ancho = _ancho(linea, sz)
         x0 = (W - ancho) / 2
+        fin = max(ini + 0.05, fin - 0.03)      # 15/12: que dos líneas nunca se vean a la vez en el corte
         en = "enable='between(t,%.2f,%.2f)'" % (ini, fin)
         # franja oscura detrás (que se lea aunque abajo haya letras del canal de origen)
         f.append("drawbox=x=%d:y=%d:w=%d:h=%d:color=black@0.6:t=fill:%s" % (x0 - 16, y - 10, ancho + 32, sz * 1.3 + 14, en))

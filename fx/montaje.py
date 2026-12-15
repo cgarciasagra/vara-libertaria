@@ -233,6 +233,36 @@ class Montaje:
                        "[0:v]%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(go["clip"]), d, h, size=56)), capa,
                        [("golpe", 0.12)] if texto else [])
 
+    def en_camara(self, cid, seg):
+        """15/12 (dueño: 'muestra a Feinmann como tildado'): si el que habla NO está en cámara (por teléfono, en un
+        recuadro chico), no se muestra el estudio de otro: va su audio sobre imágenes del tema. Lo mira Gemini en un cuadro."""
+        cl = self.cat[cid]
+        q = (cl.get("quien") or "").strip()
+        if not q or q.lower().startswith(("el ", "la ", "un ", "una ")):
+            return True
+        clave = (cid, int(seg))
+        if not hasattr(self, "_camara"):
+            self._camara = {}
+        if clave in self._camara:
+            return self._camara[clave]
+        ok = True
+        try:
+            import base64
+            from fx import ia
+            from vl.comun import cfg
+            jpg = os.path.join(self.tmp, "cam_%s_%d.jpg" % (cid, int(seg)))
+            P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % seg, "-i", self.video(cid), "-frames:v", "1", "-vf", "scale=640:-2", jpg])
+            pedido = ('En esta imagen de un programa de radio/TV, ¿se ve a %s en cámara, grande, hablando? Si solo está en un '
+                      'recuadro chico, en una foto, o directamente no aparece (habla por teléfono) la respuesta es no. '
+                      'JSON: {"en_camara": true|false}' % q)
+            j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(jpg, "rb").read()).decode()}},
+                                     {"text": pedido}], tipo="texto", temperatura=0.1, timeout=60)
+            ok = bool((j or {}).get("en_camara", True))
+        except Exception as e:
+            print("en_camara: %s" % str(e)[:120])
+        self._camara[clave] = ok
+        return ok
+
     def opositor(self, cid):
         return (self.cat[cid].get("bando") or "").startswith("opos")
 
@@ -277,6 +307,18 @@ class Montaje:
             dib0 = self.sello_png(texto.upper()[:24], AMA)
             capa = self.capas("sello", h - d, lambda im, dd, t: dib0(im, dd, t - t_ap) if t >= t_ap else None)
             sonidos = [("golpe", t_ap + 0.1)]
+        if not gris and not self.en_camara(cid, (d + h) / 2):
+            # el que habla no está en cámara: su voz sobre imágenes de lo que dice; el cartel aclara que es por teléfono
+            n, c_ = self.quien(cid)
+            imgs = self.esc_imagenes or ["Milei en el G20"]
+            fondo_v = self.broll(imgs, h - d, "tel%02d" % len(P.segs))
+            nom = n + " (POR TELÉFONO)"
+            en_z = ":enable='lt(t,%.1f)'" % ZOC_SEG
+            zoc = ("drawbox=x=0:y=36:w=%d:h=78:color=0xFFD400@1:t=fill%s,drawtext=fontfile=%s:textfile=%s:fontsize=46:fontcolor=black:x=24:y=48%s"
+                   % (min(W, 60 + 26 * len(nom)), en_z, F, P.tf(nom), en_z))
+            self.pieza("clip-tel", ["-i", fondo_v, "-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
+                       "[0:v]%s,%s,%s[b]" % (zoc, P.MARCA, P.karaoke(self.palabras(cid), d, h)), capa, sonidos, audio="1:a", dur=h - d)
+            return
         self.pieza("clip", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)], filtro + "[b]", capa, sonidos)
 
     def caja_pauta(self, d, t, x0, y0):
@@ -535,6 +577,7 @@ class Montaje:
         e = self.esc
         self.ultimo = None
         vistos = set()
+        self.esc_imagenes = [x for b in (e.get("bloques") or []) for x in (b.get("imagenes") or []) if isinstance(x, str)]
         self.gancho(e.get("gancho") or {})
         g = (e.get("gancho") or {})
         self.ultimo = ((g.get("golpe") or {}).get("clip")) or ((g.get("planteo") or {}).get("clip"))
