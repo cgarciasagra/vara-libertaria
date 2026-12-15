@@ -31,7 +31,8 @@ def main():
                 continue
             cand.append({"id": cid, "medio": (v.get("canal") or "").split(",")[-1].strip(), "quien": v.get("quien") or "",
                          "bando": v.get("bando") or "", "video": bool(vid), "dur": pal[-1][2],
-                         "texto_con_tiempos": con_tiempos(pal), "fecha": (v.get("fecha") or "")[:16]})
+                         "texto_con_tiempos": con_tiempos(pal), "fecha": (v.get("fecha") or "")[:16],
+                         "muestra_hecho": cid in p.get("muestran_el_hecho", [])})
     print("CANDIDATOS", len(cand), [x["id"] for x in cand])
     ctx = {"tema": p["tema"], "hechos": p.get("hechos", []), "clips": cand, "prontuarios": [],
            "reglas_extra": {k: v for k, v in (c.get("formato_informe") or {}).items() if not k.startswith("_") and isinstance(v, str)}}

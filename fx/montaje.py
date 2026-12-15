@@ -385,7 +385,12 @@ class Montaje:
         if not gris and not self.en_camara(cid, (d + h) / 2):
             # el que habla no está en cámara: su voz sobre imágenes de lo que dice; el cartel aclara que es por teléfono
             n, c_ = self.quien(cid)
-            imgs = self.esc_imagenes or ["Milei en el G20"]
+            # imágenes del HECHO: el tramo del golpe del gancho (la realidad) y tomas de los nombrados; nunca otro estudio
+            gol = ((self.esc.get("gancho") or {}).get("golpe") or {})
+            imgs = []
+            if gol.get("clip") in self.cat:
+                imgs.append("clip:%s@%s-%s" % (gol["clip"], gol.get("desde") or 0, gol.get("hasta") or ""))
+            imgs += [x for x in self.esc_imagenes if not x.startswith("clip:")] or ["Milei hablando", "Trump"]
             fondo_v = self.broll(imgs, h - d, "tel%02d" % len(P.segs))
             nom = n + " (POR TELÉFONO)"
             en_z = ":enable='lt(t,%.1f)'" % ZOC_SEG

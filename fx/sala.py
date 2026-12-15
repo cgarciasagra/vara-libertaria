@@ -508,6 +508,19 @@ def control(esc, ctx):
     gol = (esc.get("gancho") or {}).get("golpe") or {}
     if gol.get("clip"):
         ver_clip(gol["clip"], gol.get("desde"), gol.get("hasta"), "gancho (golpe)")
+    # 15/12: el clip del gancho no se vuelve a pasar entero en los bloques (ya va en gancho, momento clave y remate)
+    pl_id = (g.get("planteo") or {}).get("clip")
+    usos = sum(1 for b in esc.get("bloques") or [] if b.get("clip") == pl_id and b.get("tipo") in ("clip", "rebobinar"))
+    if pl_id and usos > 1:
+        prob.append("el clip del gancho (%s) aparece %d veces más en los bloques: ya está en el gancho, el momento clave y el "
+                    "remate; en los bloques va como mucho UNA vez más y con otro tramo" % (pl_id, usos))
+    for i, b in enumerate(esc.get("bloques") or []):
+        for im_ in b.get("imagenes") or []:
+            if isinstance(im_, str) and im_.startswith("clip:"):
+                ref = im_[5:].split("@")[0].strip()
+                if ref in clips and not clips[ref].get("muestra_hecho"):
+                    obs.append("bloque %d: la imagen %s es un estudio de radio/TV; para la voz en off van imágenes del HECHO (la foto, "
+                               "el acto) o personas nombradas, no un estudio" % (i + 1, ref))
     todo = json.dumps(esc, ensure_ascii=False).lower()
     for w in ("según coberturas", "el mandatario", "balancead", "perspectiva", "momento internacional adverso"):
         if w in todo:
