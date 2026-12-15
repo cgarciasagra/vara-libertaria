@@ -43,11 +43,24 @@
       "A veces le cuesta sintetizar en la primera tirada de guion."
      ],
      "por_que": "Es la que mejor entiende la lógica editorial de Vara Libertaria, la chicana con datos y el arco cómico oficialista. Es clave en la escritura y en la crítica dura."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Planteó el eje narrativo central: el contraste entre la acusación de aislamiento de Radio 10 y el acuerdo de cooperación tecnológica reportado en Radio Mitre.",
+      "Aportó la idea del remate con 'Grande Ligas' a partir de los testimonios de Radio Mitre.",
+      "Definió las líneas de chicana sobre la bilateral con el Tesoro de EE.UU. y la comparación internacional."
+     ],
+     "resto": [
+      "Asumió la existencia de material visual directo del encuentro en clips que corresponden a transmisiones radiales en estudio.",
+      "Sobrecargó recursos visuales por minuto en el planteo inicial."
+     ],
+     "por_que": "Tiene buen instinto para estructurar el conflicto humorístico y seleccionar las citas con mayor contraste discursivo, aunque requiere supervisión en la disponibilidad real del material visual."
     }
    ],
    "rol": [
-    "escribe",
-    "critica"
+    "escribe"
    ],
    "banco": false
   },
@@ -94,11 +107,25 @@
       "Insistió con un emoji en el subtítulo irónico a pesar de que la estética de Vara Libertaria busca evitar stickers/emojis flojos."
      ],
      "por_que": "Tiene buen timing para estructurar el relato final y filtrar baches de ritmo, aunque hay que vigilarlo para que no abuse de recursos visuales."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Detectó inconsistencias entre los recursos audiovisuales solicitados y la disponibilidad efectiva en el metraje de estudio.",
+      "Ajustó el gancho inicial para optimizar el contraste narrativo.",
+      "Señaló adecuadamente los límites de saturación de efectos visuales por minuto en la etapa de crítica."
+     ],
+     "resto": [
+      "Mantuvo en la versión final una cantidad de efectos visuales que superaba el tope editorial que él mismo criticó.",
+      "Incorporó expresiones formales con estilo de noticiero ('el mandatario') en lugar de mantener un tono satírico uniforme."
+     ],
+     "por_que": "Aporta solvencia técnica para auditar la factibilidad de edición y pulir la escaleta, aunque debe aplicar de manera más rigurosa sus propios señalamientos en el borrador final."
     }
    ],
    "rol": [
-    "edita",
-    "critica"
+    "critica",
+    "edita"
    ],
    "banco": false
   },
@@ -207,10 +234,10 @@
    "banco_desde": 2
   }
  },
- "sesiones": 3,
+ "sesiones": 4,
  "mejorar_sala": [
-  "Fijar un tope estricto de 2 intervenciones gráficas por minuto en la etapa de edición para evitar que el video parezca un arbolito de navidad.",
-  "Prohibir el uso de emojis en carteles y subtítulos: el humor de Vara Libertaria se apoya en la ironía del texto, el archivo y los recortes precisos, no en stickers.",
-  "Limpiar a Ayerdi u opositores secundarios cuando el blanco principal (Sylvestre) ya da material de sobra para la humillación cómica."
+  "Establecer una verificación previa de los tipos de clips disponibles (cámara en estudio versus cobertura de prensa) para evitar propuestas de edición que requieran material inexistente.",
+  "Automatizar el conteo de efectos visuales en el validador final de escaleta para no exceder la regla de dos apariciones por minuto.",
+  "Definir un filtro de vocabulario para reemplazar términos propios de noticiero tradicional por lenguaje coloquial rioplatense antes del cierre de guion."
  ]
 }
