@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "Radio 10, Pablo Duggan hablando en su programa radial",
+ "dichos": [
+  {
+   "persona": "pablo-duggan",
+   "t": 14,
+   "dur": 24,
+   "texto": "Desde su lugar de millonario en dólares. ¿Entendés? Que tiene la plata acá en pesos. Nunca cobra un sueldo en pesos, hace cuántos 20 años.",
+   "tema": "sueldos en dólares",
+   "tipo": "acusacion",
+   "dato": "Cobra en dólares y es millonario",
+   "por_que_sirve": "Acusa a alguien de cobrar en dólares cuando gran parte de los críticos y funcionarios actuales defienden la dolarización o tienen ahorros en moneda extranjera.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 38,
+   "dur": 10,
+   "texto": "Se cagan en el peso. Pero él, ¿cuánto sabe de un agüero, muchachos?",
+   "tema": "el valor del peso",
+   "tipo": "acusacion",
+   "dato": "Se cagan en el peso",
+   "por_que_sirve": "Demuestra la bronca contra referentes que desprecian la moneda nacional mientras se discute la economía.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 100,
+   "dur": 10,
+   "texto": "Es un hijo de puta, es un hijo de puta, la verdad, las cosas que dice. Con todo cariño.",
+   "tema": "insulto al aire",
+   "tipo": "insulto",
+   "dato": "",
+   "por_que_sirve": "Insulto directo al aire a un colega o figura pública, ideal para mostrar la agresión de los medios opositores.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 133,
+   "dur": 12,
+   "texto": "Se un poco responsable de las boludeces que decís, de las boludeces que decís. Son hoy, por favor, es peligroso, peligroso",
+   "tema": "responsabilidad en los medios",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Acusa a otros de peligrosos por opinar sobre economía.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "pablo-duggan",
+   "t": 100,
+   "dur": 5,
+   "tipo": "frase_absurda",
+   "que_pasa": "Pablo Duggan insulta gravemente al aire diciendo 'es un hijo de puta' seguido de 'con todo cariño'.",
+   "por_que_sirve": "La contradicción inmediata entre el insulto y el 'con todo cariño' es perfecta para un meme de doble moral.",
+   "fuerza": 5
+  }
+ ],
+ "id": "SUTC1colU1I",
+ "persona": "pablo-duggan",
+ "titulo": "Viviana Canosa le pego flor de ubicada a Pablo Duggan por criticar al Kun Agüero",
+ "canal": "ESTO ESTA PASANDO!",
+ "fecha": "2023-04-21",
+ "vistas": 5588,
+ "dur": 197,
+ "url": "https://www.youtube.com/watch?v=SUTC1colU1I",
+ "analizado": "2026-12-15T14:17:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,41 @@
+{
+ "habla": true,
+ "contexto": "Radio 10, Pablo Duggan hablando en su programa radial en 2023.",
+ "dichos": [
+  {
+   "persona": "pablo-duggan",
+   "t": 4,
+   "dur": 10,
+   "texto": "e y vamos a hablar de varias cosas interesantes de que hay mucha gente atenta y corresponde eh hablar y decir las cosas como son",
+   "tema": "temas de actualidad",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Demuestra el tono declamatorio inicial habitual en su programa.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 224,
+   "dur": 18,
+   "texto": "muy buenas tardes, le quiero decir a todos eh me han enseñado en mi casa por sobre todo a las cosas a tener respeto por por todo por la gente que nos escucha",
+   "tema": "saludo y respeto",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Sirve para contrastar con los cruces agresivos posteriores.",
+   "fuerza": 2,
+   "se_ve": false
+  }
+ ],
+ "memes": [],
+ "id": "alrRSWAyK7Q",
+ "persona": "pablo-duggan",
+ "titulo": "Pablo Duggan habló cara cara con su denunciante y lo que pasó sorprendió a todos",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-05-05",
+ "vistas": 83337,
+ "dur": 297,
+ "url": "https://www.youtube.com/watch?v=alrRSWAyK7Q",
+ "analizado": "2026-12-15T14:11:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

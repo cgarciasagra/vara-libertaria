@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "C5N, programa C5N.com, con Pablo Duggan analizando el discurso de Sergio Massa en el Congreso del Frente Renovador en junio de 2023.",
+ "dichos": [
+  {
+   "persona": "pablo-duggan",
+   "t": 4,
+   "dur": 15,
+   "texto": "con toda claridad, no hay otro candidato a presidente en el Frente Renovador que Sergio Massa, para mí fue contundente, terminando con este debate",
+   "tema": "Candidatura única de Sergio Massa",
+   "tipo": "prediccion",
+   "dato": "Candidato unico del Frente Renovador",
+   "por_que_sirve": "Muestra cómo el panelista decretaba que Massa era el único candidato y descartaba internas, algo que luego cambió con las PASO.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 35,
+   "dur": 8,
+   "texto": "es un momento para estar muy atentos y estar muy concentrados en lo que pasa en la Argentina",
+   "tema": "Atencion a la crisis economica",
+   "tipo": "defensa",
+   "dato": "Momento dificil de la economia",
+   "por_que_sirve": "Justifica las medidas y la responsabilidad de gobernar en medio de la crisis.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 119,
+   "dur": 14,
+   "texto": "no estoy extorsionando, ni se hagan las víctimas, ni se hagan las víctimas",
+   "tema": "Negacion de extorsion politica",
+   "tipo": "defensa",
+   "dato": "Defensa de las palabras de Massa",
+   "por_que_sirve": "Evidencia los cruces internos en la coalición gobernante sobre supuestas presiones.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 251,
+   "dur": 10,
+   "texto": "los intendentes tampoco quieren las PASO, muchachos, son una complicación para cualquier intendente",
+   "tema": "Rechazo de intendentes a las PASO",
+   "tipo": "dato",
+   "dato": "Intendentes en contra de las PASO",
+   "por_que_sirve": "Ilustra la resistencia de los jefes comunales a las internas partidarias.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-duggan",
+   "t": 419,
+   "dur": 9,
+   "texto": "es una puja de vanidades, dijo Massa, refiriéndose a la propia interna, un poco para esta vereda también",
+   "tema": "Puja de vanidades en la coalicion",
+   "tipo": "acusacion",
+   "dato": "Critica a internas por vanidad",
+   "por_que_sirve": "Muestra las internas oficialistas expuestas por los propios dirigentes.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "C7I0BH4MdsQ",
+ "persona": "pablo-duggan",
+ "titulo": "PABLO DUGGAN analizó el DISCURSO de SERGIO MASSA",
+ "canal": "C5N",
+ "fecha": "2023-06-10",
+ "vistas": 12935,
+ "dur": 527,
+ "url": "https://www.youtube.com/watch?v=C7I0BH4MdsQ",
+ "analizado": "2026-12-15T14:15:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
