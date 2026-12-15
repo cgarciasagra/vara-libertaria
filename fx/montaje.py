@@ -284,8 +284,8 @@ class Montaje:
         en = ":enable='lt(t,%.1f)'" % ZOC_SEG
         # el logo ocupa la esquina de arriba a la izquierda: el zócalo del nombre va debajo
         return ("drawbox=x=0:y=110:w=%d:h=78:color=0xFFD400@1:t=fill%s,drawbox=x=0:y=188:w=%d:h=40:color=black@0.85:t=fill%s,"
-                "drawtext=fontfile=%s:textfile=%s:fontsize=50:fontcolor=black:x=24:y=120%s,"
-                "drawtext=fontfile=%s:textfile=%s:fontsize=24:fontcolor=white:x=24:y=196%s" % (
+                "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=50:fontcolor=black:x=24:y=120%s,"
+                "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=24:fontcolor=white:x=24:y=196%s" % (
                     min(W, 60 + 30 * len(n)), en, min(W, 60 + 13 * len(c)), en, F, P.tf(n), en, P.FM, P.tf(c), en))
 
     # ------------------------------------------------------------------ piezas
@@ -452,7 +452,7 @@ class Montaje:
             fondo_v = self.broll(imgs, h - d, "tel%02d" % len(P.segs))
             nom = n + " (POR TELÉFONO)"
             en_z = ":enable='lt(t,%.1f)'" % ZOC_SEG
-            zoc = ("drawbox=x=0:y=36:w=%d:h=78:color=0xFFD400@1:t=fill%s,drawtext=fontfile=%s:textfile=%s:fontsize=46:fontcolor=black:x=24:y=48%s"
+            zoc = ("drawbox=x=0:y=36:w=%d:h=78:color=0xFFD400@1:t=fill%s,drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=46:fontcolor=black:x=24:y=48%s"
                    % (min(W, 60 + 26 * len(nom)), en_z, F, P.tf(nom), en_z))
             self.pieza("clip-tel", ["-i", fondo_v, "-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
                        "[0:v]%s,%s,%s[b]" % (zoc, P.MARCA, P.karaoke(self.palabras(cid), d, h)), capa, sonidos, audio="1:a", dur=h - d)
@@ -972,8 +972,8 @@ def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
         fc = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:2,eq=brightness=-0.3[bg];"
               "[b]crop=960:720:160:0,scale=1080:810[fg];[bg][fg]overlay=0:520,"
               "drawbox=x=0:y=508:w=1080:h=12:color=0xFFD400:t=fill,drawbox=x=0:y=1330:w=1080:h=12:color=0xFFD400:t=fill,"
-              "drawtext=fontfile=%s:textfile=%s:fontsize=118:fontcolor=0xFFD400:borderw=8:bordercolor=black:x=(w-text_w)/2:y=170,"
-              "drawtext=fontfile=%s:textfile=%s:fontsize=56:fontcolor=white:borderw=5:bordercolor=black:x=(w-text_w)/2:y=330,"
+              "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=118:fontcolor=0xFFD400:borderw=8:bordercolor=black:x=(w-text_w)/2:y=170,"
+              "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=56:fontcolor=white:borderw=5:bordercolor=black:x=(w-text_w)/2:y=330,"
               "%s[v1];%s,setsar=1,fps=%d[v]" % (VW, VH, VW, VH, F, t1, F, t2, sub_f,
                                                  "[v1]null" if cierre else "[v1][1:v]overlay=34:34", FPS))
         extra = [] if cierre else ["-loop", "1", "-i", logo_v]      # guía v5.2: logo arriba a la izquierda (no en el cierre)
