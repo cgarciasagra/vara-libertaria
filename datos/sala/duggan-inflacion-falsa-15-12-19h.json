@@ -1,0 +1,527 @@
+{
+ "nombre": "duggan-inflacion-falsa-15-12-19h",
+ "diag": [
+  "openrouter gratis: ['scaledown/toolcall-fast:free', 'meta/muse-ember-1.1:free', '~recursive/flint-latest:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3.5-super-vl:free', '~z-ai/glm-latest:free', 'z-ai/glm-5.3:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free']",
+  "groq 200: ['allam-2-7b', 'canopylabs/orpheus-arabic-saudi', 'canopylabs/orpheus-v1-english', 'meta-llama/llama-prompt-guard-2-22m', 'meta-llama/llama-prompt-guard-2-86m', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'openai/gpt-oss-safeguard-20b', 'qwen/qwen3.8-27b', 'whisper-large-v3', 'whisper-large-v3-turbo']"
+ ],
+ "equipo": [
+  "gemini",
+  "nvidia/nemotron-3-ultra-550b-a55b:free"
+ ],
+ "propuestas": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "historia": "Duggan sale en Radio 10 a putear el 1,5% de inflación de noviembre ('falsa', 'mentirosa', 'canasta del 2005'), mientras el INDEC confirma la baja más grande en 18 meses y hasta en Rivadavia lo celebran; en la AM750 arman el coro del 'no lo siento', pero el dato los pasa por arriba.",
+   "duracion_estimada_seg": 240,
+   "gancho": {
+    "planteo": {
+     "clip": "clip-radio10-20261215-1112-0",
+     "desde": 7.0,
+     "hasta": 18.1,
+     "frase": "Inflación falsa. Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira."
+    },
+    "golpe": {
+     "clip": "clip-rivadavia-20261215-1624-0",
+     "desde": 0.0,
+     "hasta": 14.8,
+     "texto_en_color": "DATO OFICIAL ✔"
+    },
+    "por_que": "Arranca con el pataleo fuerte de Duggan en gris y el baldazo de agua fría del dato real en color: 1,5% = más baja en 18 meses. El sello 'DATO OFICIAL ✔' clava el contraste al segundo 3."
+   },
+   "momento_clave": {
+    "clip": "clip-radio10-20261215-1112-0",
+    "frase": "Bueno, hoy sale el dato de inflación. Que vamos a aclarar. Inflación falsa. Inflación falsa. Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+    "ya_en_gancho": true
+   },
+   "bloques": [
+    {
+     "tipo": "clip",
+     "clip": "clip-radio10-20261215-1112-0",
+     "desde": 0.0,
+     "hasta": 25.0,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 2.0,
+     "globo": null,
+     "por_que": "Duggan entra en gris largando la frase completa. El modo pauta se prende en el pecho mientras dice 'es la que da el gobierno, pero es mentirosa': periodista militando contra el dato propio del INDEC."
+    },
+    {
+     "tipo": "rebobinar",
+     "clip": "clip-radio10-20261215-1112-0",
+     "desde": 7.0,
+     "hasta": 10.4,
+     "por_que": "Rebobinado seco a 'Inflación falsa. Inflación falsa.' con zoom brusco a la cara y sonido de rebobinado. La repetición fija la mentira que va a caer."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261215-1642-2",
+     "desde": 7.1,
+     "hasta": 26.5,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "LA SENSACIÓN RARA 🤷‍♀️",
+     "en_seg": 10.0,
+     "globo": {
+      "tipo": "pensamiento",
+      "texto": "¿Y si el INDEC no miente?",
+      "en_seg": 14.7
+     },
+     "por_que": "Nora Veiras arma el coro opositor: 'No sé si es tan creíble', 'sensación rara', 'mucho no lo creo'. El subtítulo irónico y el globo de pensamiento rematan la incredulidad militante."
+    },
+    {
+     "tipo": "rebobinar",
+     "clip": "clip-radio10-20261215-1112-0",
+     "desde": 10.4,
+     "hasta": 18.1,
+     "por_que": "Otro rebobinado a 'Inflación basada en una canasta de los años del 2005... mentirosa' intercalado con la cara de Veiras dudando. Ping-pong: Duggan dice mentira / Veiras dice 'no lo siento'."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261215-1721-0",
+     "desde": 0.0,
+     "hasta": 19.0,
+     "aparicion": "zoom_brusco",
+     "texto_aparicion": "",
+     "en_seg": 10.5,
+     "globo": null,
+     "por_que": "Diego García Sáez trae el archivo K: 'No es el mismo INDEC de hace 20 años... Patricia Bullrich con el papelito INDEC miente'. Zoom brusco en la mención a Bullrich: el mismo argumento que usaban ellos, ahora en contra."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261215-1840-1",
+     "desde": 0.0,
+     "hasta": 27.0,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "LA EXCUSA DE LA CANASTA 🥩",
+     "en_seg": 0.0,
+     "globo": null,
+     "por_que": "Dovzkin (audio) explica el tecnicismo: 'promedio ponderado... canastas de hace 22 años... carne vaca'. Subtítulo irónico fijo: la excusa técnica para no reconocer el número. Se usa captura de video de Dovzkin de otro clip con cara de 'te lo explico'."
+    },
+    {
+     "tipo": "voz",
+     "texto": "Mientras en la AM750 arman el coro del 'no lo siento', el INDEC confirma: noviembre 1,5%. La más baja desde mayo 2025. Igual que el mejor mes de toda la gestión. 18 meses sin ver un número así.",
+     "imagenes": [
+      "clip:clip-rivadavia-20261215-1624-0@9.3-19.9",
+      "clip:clip-radio10-20261215-1112-0@0.0-7.0",
+      "Milei hablando en conferencia de prensa",
+      "Gráfica inflación interanual cayendo (fuente INDEC)",
+      "Logo INDEC oficial"
+     ],
+     "por_que": "Bloque 'Realidad en Color': voz en off rioplatense corta ('El dato los pasó por arriba') sobre imágenes que cambian cada 3s: Rivadavia confirmando el récord, Duggan escuchando el dato al aire, Milei tranquilo, gráfica oficial cayendo, logo INDEC. Sin silencios, música abajo."
+    },
+    {
+     "tipo": "placa",
+     "placa": "texto",
+     "titulo": "EL DATO QUE LOS QUEMA",
+     "texto": "Inflación noviembre 2026: 1,5% mensual. Mínimo en 18 meses (desde mayo 2025). Acumula 5 meses consecutivos abajo del 3%. Fuente: INDEC.",
+     "fuente": "INDEC - Índice de Precios al Consumidor Noviembre 2026"
+    },
+    {
+     "tipo": "cartel",
+     "aparicion": "antes_despues",
+     "texto_aparicion": "DUGGAN: 'INFLACIÓN MENTIROSA' | REALIDAD: 1,5% MÍNIMO 18 MESES",
+     "fondo_clip": "clip-radio10-20261215-1112-0",
+     "por_que": "Pantalla partida final: izquierda gris con Duggan diciendo 'mentirosa', derecha color con la placa del dato oficial. El contraste visual cierra la refutación."
+    }
+   ],
+   "remate": {
+    "clip": "clip-radio10-20261215-1112-0",
+    "desde": 18.1,
+    "hasta": 23.6,
+    "texto_cartel": "NOVIEMBRE 1,5% ✔ / DICIEMBRE TE ESPERAMOS 👋",
+    "como": "Último zoom brusco a la cara de Duggan en 'Es la que da el gobierno, pero es mentirosa'. Se congela la cara, aparece el cartel final con el dato y la chicana al próximo mes. Suena efecto 'ding' de logro desbloqueado. Cierre con animación del logo Vara Libertaria."
+   },
+   "chicanas": [
+    {
+     "texto": "Duggan dice que la canasta es del 2005; el INDEC le responde con el 1,5% más bajo en 18 meses.",
+     "tema": "Excusa técnica vs dato real",
+     "fuente": "clip-radio10-20261215-1112-0 + INDEC"
+    },
+    {
+     "texto": "En la AM750 arman el coro del 'no lo siento' mientras la inflación se les cae a pedazos.",
+     "tema": "Coro opositor vs realidad",
+     "fuente": "clip-am750-20261215-1642-2 + clip-am750-20261215-1721-0"
+    },
+    {
+     "texto": "García Sáez recuerda que Bullrich denunciaba al INDEC 'trucho'; hoy ese INDEC les da la razón a Milei y les duele.",
+     "tema": "Archivo K vs presente",
+     "fuente": "clip-am750-20261215-1721-0"
+    }
+   ],
+   "ficha_de_prueba": {
+    "afirmacion_central": "Pablo Duggan calificó de 'falsa y mentirosa' la inflación de noviembre (1,5%) difundida por el INDEC, argumentando que la canasta es de 2005.",
+    "clip_declaracion": "clip-radio10-20261215-1112-0, Radio 10, 15/12/2026, seg 7.0-23.6",
+    "contraprueba": "INDEC confirmó IPC noviembre 2026 en 1,5% mensual, mínima en 18 meses (igual a mayo 2025). Confirmado por Radio Rivadavia (clip-rivadavia-20261215-1624-0, seg 9.3-14.8) y boletín oficial INDEC.",
+    "riesgo_legal": "BAJO",
+    "frase_textual_intocable": "Inflación falsa. Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+    "fuente_al_pie": "Radio 10, 15/12/2026 · Radio Rivadavia, 15/12/2026 · INDEC Boletín IPC Noviembre 2026"
+   },
+   "cta": "¿Se acuerdan de esta frase? Etiquetá a quien la defendió.",
+   "viralidad": {
+    "gancho": 5,
+    "prueba": 5,
+    "compartibilidad": 4
+   },
+   "miniatura": {
+    "gancho": [
+     "INFLACIÓN 1,5%",
+     "DUGGAN: 'ES MENTIRA'"
+    ],
+    "frase": "INFLACIÓN FALSA / MENTIROSA",
+    "opositor": {
+     "persona": "Pablo Duggan",
+     "clip": "clip-radio10-20261215-1112-0",
+     "expresion": "indignado, sobrador, gesticulando 'mentira' con la mano"
+    },
+    "realidad": {
+     "persona": null,
+     "clip": "clip-rivadavia-20261215-1624-0",
+     "que_se_ve": "Gráfica de inflación cayendo en estudio Rivadavia / Placa 'MÍNIMO 18 MESES' / Conductor sonriendo"
+    }
+   },
+   "falta_material": [
+    "Captura de pantalla del boletín oficial INDEC noviembre 2026 con el 1,5% destacado (para placa de dato).",
+    "Video de archivo de Patricia Bullrich con el papelito 'INDEC miente' (para contraponer con García Sáez).",
+    "Cara de Nicolás Dovzkin en video (el clip disponible es solo audio) para ponerle imagen a la excusa de la canasta."
+   ]
+  }
+ },
+ "criticas": {
+  "gemini→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 9,
+    "gracia": 8,
+    "gancho": 9,
+    "chicana_pertinente": 8,
+    "remate": 9,
+    "veracidad": 10,
+    "ritmo": 8,
+    "hilo": 8,
+    "refutacion": 9,
+    "variedad_de_voces": 9
+   },
+   "total": 8.7,
+   "no_funciona": [
+    "El bloque de Diego García Sáez (AM 750) trayendo a Patricia Bullrich y el 'INDEC miente' de hace 20 años desvía el foco del 1,5% actual hacia una chicana vieja que puede confundir el hilo principal.",
+    "Mencionar a Nicolás Dovzkin sin video propio (solo audio) obliga a buscar fotos de archivo externas cuando el eje es el pataleo actual de Duggan y el coro de la AM750.",
+    "La escaleta mete demasiados clips distintos (Radio 10, dos de AM 750 con voces diferentes, Rivadavia) haciendo un recorrido un poco largo antes de llegar al remate."
+   ],
+   "arreglos": [
+    "Cortar el tramo de García Sáez con el archivo de Bullrich para mantener el hilo estrictamente centrado en la patajeada de la inflación de noviembre y el coro de dudas de Nora Veiras.",
+    "Usar únicamente el bloque coral entre Pablo Duggan (Radio 10) y Nora Veiras (AM 750) contrastado de inmediato con el conductor de Radio Rivadavia dando el 1,5% oficial.",
+    "Asegurar que el modo pauta sobre Duggan (clip-radio10-20261215-1112-0 a los 2.0s) se active fluidamente mientras sigue corriendo el video."
+   ],
+   "chistes_mejores": [
+    "Ponerle un subtítulo irónico a Duggan que diga: 'NO LO SIENTE EN EL BOLSILLO, LO SIENTE EN LA IDEOLOGÍA'.",
+    "Aparecer un contador al lado de Nora Veiras que diga: 'DÍAS SIN ACEPTAR LA REALIDAD: 540' con sonido de reloj avanzando rápido.",
+    "Cerrar con un zoom brusco a la cara de Duggan congelada con el texto: 'CUANDO EL DATITO TE ARRUINA EL RELATO'."
+   ],
+   "gancho_alternativo": "clip-radio10-20261215-1112-0 (7.0s a 10.4s): 'Inflación falsa. Inflación falsa.' con zoom brusco y corte seco inmediato a clip-rivadavia-20261215-1624-0 (9.3s a 14.8s): '1,5%, es la inflación más baja en 18 meses' con el sello 'DATO OFICIAL ✔'."
+  }
+ },
+ "errores": [],
+ "fuera_de_tema": {
+  "clip-radio10-20261214-1025-2": "Habla sobre la suba del riesgo país y un tuit de La Derecha Diario, lo cual no está relacionado directamente con el dato de inflación de noviembre."
+ },
+ "votos": {
+  "gemini": []
+ },
+ "ganador": "gemini",
+ "finales": {
+  "gemini": {
+   "escaleta": {
+    "historia": "Pablo Duggan patalea en Radio 10 diciendo que el 1,5% de inflación es 'falsa y mentirosa', pero el INDEC y los datos reales dejan a todo el coro opositor pataleando solo.",
+    "duracion_estimada_seg": 180,
+    "gancho": {
+     "planteo": {
+      "clip": "clip-radio10-20261215-1112-0",
+      "desde": 7.0,
+      "hasta": 10.4,
+      "frase": "Inflación falsa. Inflación falsa."
+     },
+     "golpe": {
+      "clip": "clip-rivadavia-20261215-1624-0",
+      "desde": 9.3,
+      "hasta": 14.8,
+      "texto_en_color": "1,5% MÍNIMO 18 MESES ✔"
+     },
+     "por_que": "Arranca con el pataleo repetido de Duggan en gris y el corte seco a Rivadavia clavando el número real en color al segundo 3."
+    },
+    "momento_clave": {
+     "clip": "clip-radio10-20261215-1112-0",
+     "frase": "Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+     "ya_en_gancho": false
+    },
+    "bloques": [
+     {
+      "tipo": "clip",
+      "clip": "clip-am750-20261215-1642-2",
+      "desde": 7.1,
+      "hasta": 26.5,
+      "aparicion": "subtitulo_ironico",
+      "texto_aparicion": "LA SENSACIÓN RARA 🤷‍♀️",
+      "en_seg": 2.0,
+      "globo": {
+       "tipo": "pensamiento",
+       "texto": "¿Y si el INDEC no miente?",
+       "en_seg": 6.0
+      },
+      "por_que": "Nora Veiras abre el coro de dudas en AM 750, acompañada de un subtítulo irónico y un globo de pensamiento."
+     },
+     {
+      "tipo": "rebobinar",
+      "clip": "clip-am750-20261215-1642-2",
+      "desde": 14.7,
+      "hasta": 18.0,
+      "por_que": "Rebobinado al 'En serio me estás diciendo' de Nora Veiras con zoom brusco a la cara para remarcar la incredulidad."
+     },
+     {
+      "tipo": "voz",
+      "texto": "Mientras en la AM 750 dudan hasta de su propia sombra, los datos oficiales confirman: noviembre 1,5%, la más baja en 18 meses.",
+      "imagenes": [
+       "Placa oficial de datos del INDEC",
+       "Gráfica de evolución mensual del IPC"
+      ],
+      "por_que": "Bloque de refutación con voz en off rioplatense y datos duros sobre placas oficiales."
+     },
+     {
+      "tipo": "placa",
+      "placa": "texto",
+      "titulo": "EL DATO OFICIAL",
+      "texto": "Inflación noviembre: 1,5% mensual. La menor suba en 18 meses (igualando mayo 2025).",
+      "fuente": "INDEC - IPC Noviembre 2026"
+     },
+     {
+      "tipo": "cartel",
+      "aparicion": "antes_despues",
+      "texto_aparicion": "DUGGAN: 'ES MENTIRA' | REALIDAD: 1,5% MÍNIMO 18 MESES",
+      "fondo_clip": "clip-rivadavia-20261215-1624-0",
+      "por_que": "Pantalla partida contrastando la queja opositora con la cifra confirmada en Radio Rivadavia."
+     }
+    ],
+    "remate": {
+     "clip": "clip-radio10-20261215-1112-0",
+     "desde": 21.4,
+     "hasta": 23.6,
+     "texto_cartel": "NOVIEMBRE 1,5% ✔",
+     "como": "Zoom brusco final a la cara de Duggan diciendo 'es la que da el gobierno', congelamiento con cartel y cierre con animación del logo Vara Libertaria."
+    },
+    "chicanas": [
+     {
+      "texto": "Duggan patalea contra la canasta y el INDEC le contesta con el 1,5% más bajo en 18 meses.",
+      "tema": "Inflación de noviembre",
+      "fuente": "clip-radio10-20261215-1112-0 + INDEC"
+     }
+    ],
+    "ficha_de_prueba": {
+     "afirmacion_central": "Pablo Duggan tildó de 'falsa y mentirosa' la inflación de noviembre de 1,5% difundida por el INDEC.",
+     "clip_declaracion": "clip-radio10-20261215-1112-0, Radio 10, 15/12/2026, seg 7.0-23.6",
+     "contraprueba": "INDEC y Radio Rivadavia confirmaron 1,5% de inflación en noviembre, la menor en 18 meses.",
+     "riesgo_legal": "BAJO",
+     "frase_textual_intocable": "Inflación falsa. Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+     "fuente_al_pie": "Radio 10 · Radio Rivadavia · INDEC Noviembre 2026"
+    },
+    "cta": "¿Se acuerdan de esta frase? Etiquetá a quien la defendió.",
+    "viralidad": {
+     "gancho": 5,
+     "prueba": 5,
+     "compartibilidad": 4
+    },
+    "miniatura": {
+     "gancho": [
+      "INFLACIÓN 1,5%",
+      "DUGGAN: 'ES MENTIRA'"
+     ],
+     "frase": "INFLACIÓN FALSA",
+     "opositor": {
+      "persona": "Pablo Duggan",
+      "clip": "clip-radio10-20261215-1112-0",
+      "expresion": "indignado, gesticulando"
+     },
+     "realidad": {
+      "persona": null,
+      "clip": "clip-rivadavia-20261215-1624-0",
+      "que_se_ve": "Gráfica de inflación mínima en estudio de radio"
+     }
+    },
+    "falta_material": [
+     "Captura de pantalla oficial del boletín del INDEC de noviembre de 2026."
+    ],
+    "decisiones": [
+     "Se eliminó la repetición excesiva de clip-radio10-20261215-1112-0 en los bloques intermedios, dejándolo solo para el gancho, el momento clave y el remate final.",
+     "Se reemplazó la imagen de estudio en el bloque de voz por placas de datos oficiales del INDEC."
+    ]
+   },
+   "control": [],
+   "observaciones": []
+  }
+ },
+ "control_final": [],
+ "final": {
+  "historia": "Pablo Duggan patalea en Radio 10 diciendo que el 1,5% de inflación es 'falsa y mentirosa', pero el INDEC y los datos reales dejan a todo el coro opositor pataleando solo.",
+  "duracion_estimada_seg": 180,
+  "gancho": {
+   "planteo": {
+    "clip": "clip-radio10-20261215-1112-0",
+    "desde": 7.0,
+    "hasta": 10.4,
+    "frase": "Inflación falsa. Inflación falsa."
+   },
+   "golpe": {
+    "clip": "clip-rivadavia-20261215-1624-0",
+    "desde": 9.3,
+    "hasta": 14.8,
+    "texto_en_color": "1,5% MÍNIMO 18 MESES ✔"
+   },
+   "por_que": "Arranca con el pataleo repetido de Duggan en gris y el corte seco a Rivadavia clavando el número real en color al segundo 3."
+  },
+  "momento_clave": {
+   "clip": "clip-radio10-20261215-1112-0",
+   "frase": "Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+   "ya_en_gancho": false
+  },
+  "bloques": [
+   {
+    "tipo": "clip",
+    "clip": "clip-am750-20261215-1642-2",
+    "desde": 7.1,
+    "hasta": 26.5,
+    "aparicion": "subtitulo_ironico",
+    "texto_aparicion": "LA SENSACIÓN RARA 🤷‍♀️",
+    "en_seg": 2.0,
+    "globo": {
+     "tipo": "pensamiento",
+     "texto": "¿Y si el INDEC no miente?",
+     "en_seg": 6.0
+    },
+    "por_que": "Nora Veiras abre el coro de dudas en AM 750, acompañada de un subtítulo irónico y un globo de pensamiento."
+   },
+   {
+    "tipo": "rebobinar",
+    "clip": "clip-am750-20261215-1642-2",
+    "desde": 14.7,
+    "hasta": 18.0,
+    "por_que": "Rebobinado al 'En serio me estás diciendo' de Nora Veiras con zoom brusco a la cara para remarcar la incredulidad."
+   },
+   {
+    "tipo": "voz",
+    "texto": "Mientras en la AM 750 dudan hasta de su propia sombra, los datos oficiales confirman: noviembre 1,5%, la más baja en 18 meses.",
+    "imagenes": [
+     "Placa oficial de datos del INDEC",
+     "Gráfica de evolución mensual del IPC"
+    ],
+    "por_que": "Bloque de refutación con voz en off rioplatense y datos duros sobre placas oficiales."
+   },
+   {
+    "tipo": "placa",
+    "placa": "texto",
+    "titulo": "EL DATO OFICIAL",
+    "texto": "Inflación noviembre: 1,5% mensual. La menor suba en 18 meses (igualando mayo 2025).",
+    "fuente": "INDEC - IPC Noviembre 2026"
+   },
+   {
+    "tipo": "cartel",
+    "aparicion": "antes_despues",
+    "texto_aparicion": "DUGGAN: 'ES MENTIRA' | REALIDAD: 1,5% MÍNIMO 18 MESES",
+    "fondo_clip": "clip-rivadavia-20261215-1624-0",
+    "por_que": "Pantalla partida contrastando la queja opositora con la cifra confirmada en Radio Rivadavia."
+   }
+  ],
+  "remate": {
+   "clip": "clip-radio10-20261215-1112-0",
+   "desde": 21.4,
+   "hasta": 23.6,
+   "texto_cartel": "NOVIEMBRE 1,5% ✔",
+   "como": "Zoom brusco final a la cara de Duggan diciendo 'es la que da el gobierno', congelamiento con cartel y cierre con animación del logo Vara Libertaria."
+  },
+  "chicanas": [
+   {
+    "texto": "Duggan patalea contra la canasta y el INDEC le contesta con el 1,5% más bajo en 18 meses.",
+    "tema": "Inflación de noviembre",
+    "fuente": "clip-radio10-20261215-1112-0 + INDEC"
+   }
+  ],
+  "ficha_de_prueba": {
+   "afirmacion_central": "Pablo Duggan tildó de 'falsa y mentirosa' la inflación de noviembre de 1,5% difundida por el INDEC.",
+   "clip_declaracion": "clip-radio10-20261215-1112-0, Radio 10, 15/12/2026, seg 7.0-23.6",
+   "contraprueba": "INDEC y Radio Rivadavia confirmaron 1,5% de inflación en noviembre, la menor en 18 meses.",
+   "riesgo_legal": "BAJO",
+   "frase_textual_intocable": "Inflación falsa. Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+   "fuente_al_pie": "Radio 10 · Radio Rivadavia · INDEC Noviembre 2026"
+  },
+  "cta": "¿Se acuerdan de esta frase? Etiquetá a quien la defendió.",
+  "viralidad": {
+   "gancho": 5,
+   "prueba": 5,
+   "compartibilidad": 4
+  },
+  "miniatura": {
+   "gancho": [
+    "INFLACIÓN 1,5%",
+    "DUGGAN: 'ES MENTIRA'"
+   ],
+   "frase": "INFLACIÓN FALSA",
+   "opositor": {
+    "persona": "Pablo Duggan",
+    "clip": "clip-radio10-20261215-1112-0",
+    "expresion": "indignado, gesticulando"
+   },
+   "realidad": {
+    "persona": null,
+    "clip": "clip-rivadavia-20261215-1624-0",
+    "que_se_ve": "Gráfica de inflación mínima en estudio de radio"
+   }
+  },
+  "falta_material": [
+   "Captura de pantalla oficial del boletín del INDEC de noviembre de 2026."
+  ],
+  "decisiones": [
+   "Se eliminó la repetición excesiva de clip-radio10-20261215-1112-0 en los bloques intermedios, dejándolo solo para el gancho, el momento clave y el remate final.",
+   "Se reemplazó la imagen de estudio en el bloque de voz por placas de datos oficiales del INDEC."
+  ]
+ },
+ "roles": {
+  "gemini": [
+   "critica",
+   "edita"
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b:free": [
+   "escribe"
+  ]
+ },
+ "juicio": {
+  "ias": {
+   "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "veredicto": "suma",
+    "aporto": [
+     "Propuso una estructura inicial sólida centrada en el contraste entre el pataleo de Duggan en Radio 10 y los datos oficiales.",
+     "Seleccionó correctamente los fragmentos clave de audio y video para el gancho y el remate."
+    ],
+    "resto": [
+     "Cargó demasiados clips y desvíos temáticos en la escaleta inicial que luego debieron ser corregidos por la edición final."
+    ],
+    "rol": [
+     "escribe"
+    ],
+    "banco": false,
+    "por_que": "Cumplió muy bien con la generación de la propuesta troncal, armando la columna vertebral del informe humorístico, aunque necesitó la corrección de ritmo."
+   },
+   "gemini": {
+    "veredicto": "suma",
+    "aporto": [
+     "Detectó con precisión quirúrgica que la mención a Patricia Bullrich y el archivo viejo en la AM 750 desviaban el foco del 1,5% de inflación actual.",
+     "Limpió la escaleta eliminando clips redundantes y mejoró el remate con la versión final."
+    ],
+    "resto": [],
+    "rol": [
+     "critica",
+     "edita"
+    ],
+    "banco": false,
+    "por_que": "Su rol de crítica y editora fue impecable: elevó la calidad del guion, ajustó los tiempos y sacó el ruido innecesario para que la chicana pegue directo y con gracia."
+   }
+  },
+  "mejorar_sala": [
+   "Establecer un límite estricto de clips por informe para evitar que la etapa de escritura sature la escaleta con demasiadas fuentes secundarias.",
+   "Agilizar el feedback cruzado exigiendo que la crítica de la IA editora se focalice primero en la economía narrativa antes de sugerir chistes adicionales."
+  ]
+ }
+}
