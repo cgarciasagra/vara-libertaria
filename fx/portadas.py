@@ -21,6 +21,9 @@ def f(z, nombre="anton.ttf"):
     return ImageFont.truetype(os.path.join(FUENTES, nombre), z)
 
 
+Image.MAX_IMAGE_PIXELS = 60_000_000
+
+
 def cuadro(video, seg, recorte=None):
     """Un cuadro del clip (la expresión elegida); recorte = (x, y, w, h) en proporciones."""
     tmp = "/tmp/_cuadro_%d.jpg" % (abs(hash((video, seg))) % 10 ** 8)
@@ -160,6 +163,13 @@ def elegir_cuadro(video, descripcion, n=8):
     try:
         j, _ = ia.llamar(cfg(), partes, tipo="texto", temperatura=0.2, timeout=120)
         k = int(j["cuadro"]); r = [float(x) for x in j["recorte"]]
+        if max(r) > 1.5:                     # vino en píxeles del cuadro de muestra (480 de ancho): a proporciones
+            ah = 480 * 9 / 16
+            r = [r[0] / 480, r[1] / ah, r[2] / 480, r[3] / ah]
+        r = [max(0.0, min(1.0, x)) for x in r]
+        if r[2] < 0.1 or r[3] < 0.1:
+            r = [0, 0, 1, 1]
+        r[2], r[3] = min(r[2], 1 - r[0]), min(r[3], 1 - r[1])
         return segs[k], tuple(r)
     except Exception as e:
         print("elegir_cuadro: %s" % str(e)[:150])

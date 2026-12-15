@@ -184,20 +184,47 @@ class Montaje:
         return ((canal if generico else q).upper(), ("%s · %s" % (canal, fecha)).upper() if not generico else fecha)
 
     def cara(self, cid, seg):
-        """Centro de la cara más grande en ese segundo (para el modo pauta y el zoom)."""
+        """Centro y ancho de la cara de QUIEN HABLA en ese segundo (para el modo pauta, el zoom y los globos).
+        Primero el detector de caras; en planos abiertos (estudios de radio con la cámara lejos) le pregunta a Gemini."""
+        if not hasattr(self, "_caras"):
+            self._caras = {}
+        clave = (cid, int(seg))
+        if clave in self._caras:
+            return self._caras[clave]
+        jpg = os.path.join(self.tmp, "cara_%s_%d.jpg" % (cid, int(seg * 10)))
+        res = None
         try:
-            import cv2
-            jpg = os.path.join(self.tmp, "cara_%s_%d.jpg" % (cid, int(seg * 10)))
             P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % seg, "-i", self.video(cid), "-frames:v", "1", jpg])
+            import cv2
             im = cv2.imread(jpg, cv2.IMREAD_GRAYSCALE)
             cc = cv2.CascadeClassifier(os.path.join(cv2.data.haarcascades, "haarcascade_frontalface_default.xml"))
-            caras = cc.detectMultiScale(im, 1.1, 5, minSize=(60, 60))
-            if len(caras):
-                x, y, w, h = max(caras, key=lambda r: r[2] * r[3])
-                return int(x + w / 2), int(y + h / 2), int(w)
+            caras = cc.detectMultiScale(im, 1.1, 5, minSize=(70, 70))
+            if len(caras) == 1:
+                x, y, w, h = caras[0]
+                res = (int(x + w / 2), int(y + h / 2), int(w))
         except Exception:
             pass
-        return W // 2, int(H * 0.38), 180
+        if res is None:
+            try:
+                import base64
+                from fx import ia
+                from vl.comun import cfg
+                q = (self.cat[cid].get("quien") or "la persona que está hablando")
+                j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(jpg, "rb").read()).decode()}},
+                                         {"text": ('Cuadro de %dx%d de un programa de radio/TV. Ubicá la CARA de %s (si no sabés quién es, '
+                                                   'la de quien parece estar hablando al micrófono). JSON en píxeles de este cuadro: '
+                                                   '{"x": <centro x>, "y": <centro y>, "ancho": <ancho de la cara>}') % (W, H, q)}],
+                                  tipo="texto", temperatura=0.1, timeout=60)
+                x, y, a = float(j["x"]), float(j["y"]), float(j["ancho"])
+                if x <= 1.5 and y <= 1.5:          # vino en proporciones
+                    x, y, a = x * W, y * H, a * W
+                if 0 < x < W and 0 < y < H and 15 < a < W:
+                    res = (int(x), int(y), int(a))
+            except Exception as e:
+                print("cara: %s" % str(e)[:120])
+        res = res or (W // 2, int(H * 0.38), 180)
+        self._caras[clave] = res
+        return res
 
     # ------------------------------------------------------------------ capas animadas
     def capas(self, nombre, dur, dibujar):
@@ -351,8 +378,15 @@ class Montaje:
         cid = b["clip"]; d, h = self.rango(cid, b.get("desde"), b.get("hasta"))
         ap = b.get("aparicion") if b.get("aparicion") not in (None, "null", "") else None
         gris = self.opositor(cid)
-        if gris and ap not in ("zoom_brusco",) and not self.politico(cid):
-            ap = "modo_pauta"      # hoja de ruta v2: periodistas y medios opositores en gris + MODO PAUTA; políticos, solo gris y cargo
+        if not hasattr(self, "_pauta_vista"):
+            self._pauta_vista = set()
+        quien_p = (self.cat[cid].get("quien") or cid)
+        if gris and ap not in ("zoom_brusco",) and not self.politico(cid) and quien_p not in self._pauta_vista:
+            ap = "modo_pauta"      # la primera vez que aparece cada periodista/medio (no en cada clip: cansa)
+        if ap == "modo_pauta":
+            if quien_p in self._pauta_vista:
+                ap = None
+            self._pauta_vista.add(quien_p)      # hoja de ruta v2: periodistas y medios opositores en gris + MODO PAUTA; políticos, solo gris y cargo
         en = max(d, min(h - 1.0, float(b.get("en_seg") if b.get("en_seg") is not None else d + 0.8)))
         t_ap = en - d
         texto = limpio(b.get("texto_aparicion"))
@@ -633,7 +667,17 @@ class Montaje:
                 except Exception as ex:
                     print("broll clip: %s" % str(ex)[:120])
             toma = self._toma(desc)
-            img = None if toma else (self._escena(desc) or self._generar(desc))
+            img = None if toma else self._escena(desc)
+            if not toma and not img:
+                # 15/12: lugares genéricos creados por IA no dicen nada; va una escena real del propio tema
+                tema = [c for c in (self.esc_clips_tema or []) if c in self.cat]
+                if tema:
+                    ref = tema[i % len(tema)]
+                    a_ = 1.0 + 3.0 * (i // len(tema))
+                    P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % a_, "-i", self.video(ref), "-t", "%.2f" % seg, "-an",
+                          "-vf", "hue=s=0" if self.opositor(ref) else "null", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+                    partes.append(out)
+                    continue
             if not toma and not img:
                 fs = sorted(glob.glob(os.path.join(RAIZ, "fotos", "_auto", "auto-javier-milei*.jpg")))
                 img = fs[i % len(fs)] if fs else None
@@ -784,6 +828,8 @@ class Montaje:
         self.ultimo = None
         vistos = set()
         self.esc_imagenes = [x for b in (e.get("bloques") or []) for x in (b.get("imagenes") or []) if isinstance(x, str)]
+        g0 = e.get("gancho") or {}
+        self.esc_clips_tema = [x for x in [(g0.get("golpe") or {}).get("clip")] + [b.get("clip") for b in (e.get("bloques") or [])] if x]
         self.gancho(e.get("gancho") or {})
         g = (e.get("gancho") or {})
         if isinstance(e.get("momento_clave"), dict):
@@ -811,7 +857,8 @@ class Montaje:
         # guía v5.1 §2.4: CTA en texto fijo (2,5 s) sobre el último cuadro, y después el logo animado
         cta = limpio(e.get("cta"))
         if cta:
-            P.sh(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.3", "-i", P.segs[-1], "-frames:v", "1", os.path.join(self.tmp, "fondo_cta.jpg")])
+            P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % max(0.0, P.dur(P.segs[-1]) * 0.3), "-i", P.segs[-1], "-frames:v", "1",
+                  os.path.join(self.tmp, "fondo_cta.jpg")])
             lineas = self._partir(cta.upper(), 26)
 
             def dib(im, d, t):

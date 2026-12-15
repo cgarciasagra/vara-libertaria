@@ -32,7 +32,9 @@ def radar(c, p):
               "\n\nYA USADO (no repetir sin novedad): " + json.dumps([u.get("tema") for u in usados], ensure_ascii=False) +
               "\n\nProponé los 3 MEJORES TEMAS para un informe hoy. Cada uno con UN eje, la frase opositora citable (o el logro), "
               "la prueba (clips con video), el formato, la viralidad y por qué se compartiría. Descartá lo que no tenga frase + "
-              "prueba + emoción. Ordenalos del mejor al peor. JSON: "
+              "prueba + emoción. La PRUEBA tiene que venir de OTRA fuente (un medio afín, un dato oficial, un video del hecho): "
+              "si solo la dice el mismo medio opositor, Prueba vale como mucho 3 (y no hay contraste en color). Ordenalos del mejor "
+              "al peor. JSON: "
               '{"temas": [{"nombre": "<slug corto>", "tema": "<el tema y el contraste en 2-3 frases>", "formato": "A|B|C|D|E|X+Y", '
               '"gancho": "<frase exacta + clip>", "clips": ["<id>"], "palabras": ["<palabras clave para buscar más clips>"], '
               '"viralidad": {"G": 1, "P": 1, "C": 1}, "riesgo_legal": "BAJO|MEDIO|ALTO", "por_que_se_comparte": "..."}]}')
