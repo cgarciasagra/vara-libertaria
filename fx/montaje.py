@@ -92,10 +92,30 @@ class Montaje:
                 "kiciloff": "Kicillof", "kicilof": "Kicillof", "caputto": "Caputo", "bulrrich": "Bullrich"}
 
     def palabras(self, cid):
-        """Los tiempos de cada palabra; con los nombres que la transcripción escribe mal, corregidos."""
+        """Los tiempos de cada palabra; con los nombres que la transcripción escribe mal, corregidos.
+        15/12 (hoja de ruta v2): si hay cupo, los tiempos se vuelven a medir con Whisper sobre el audio real del clip
+        (los del catálogo a veces ponen varias palabras en el mismo segundo y la frase clave salía cortada)."""
         import re
+        if not hasattr(self, "_exactas"):
+            self._exactas = {}
+        if cid not in self._exactas:
+            cache = os.path.join(RAIZ, "_montaje", "_palabras", cid + ".json")
+            pal = None
+            if os.path.exists(cache):
+                pal = json.load(open(cache, encoding="utf-8"))
+            else:
+                try:
+                    from vl import ia_aux
+                    pal = ia_aux.palabras_exactas(self.video(cid))
+                except Exception:
+                    pal = None
+                if pal:
+                    os.makedirs(os.path.dirname(cache), exist_ok=True)
+                    json.dump(pal, open(cache, "w", encoding="utf-8"), ensure_ascii=False)
+            self._exactas[cid] = pal
+        fuente = self._exactas[cid] or self.cat[cid].get("palabras") or []
         out = []
-        for p in self.cat[cid].get("palabras") or []:
+        for p in fuente:
             w = p[0]
             m = re.match(r"^([¿¡\"'(]*)(.*?)([.,;:!?\"')]*)$", w)
             if m and m.group(2).lower() in self.ARREGLOS:
@@ -114,6 +134,34 @@ class Montaje:
                 h = min(dur, b + 0.12)
                 break
         return d, h
+
+    def frase_rango(self, cid, frase):
+        """Dónde está la frase en el clip: la ventana de palabras que más coincide, estirada hasta la pausa anterior y la
+        siguiente (la oración entera, nunca cortada por segundos)."""
+        import re, unicodedata
+        def n(t):
+            t = unicodedata.normalize("NFD", t.lower())
+            return "".join(ch for ch in t if ch.isalnum() or ch == " ")
+        pal = self.palabras(cid)
+        objetivo = [w for w in n(frase or "").split() if w]
+        if not pal or not objetivo:
+            return None
+        ws = [n(w) for w, _, _ in pal]
+        k = len(objetivo)
+        mejor, imej = 0, 0
+        for i in range(max(1, len(ws) - k + 1)):
+            ventana = ws[i:i + k]
+            pts = sum(1 for w in ventana if w in objetivo)
+            if pts > mejor:
+                mejor, imej = pts, i
+        if mejor < max(2, k // 2):
+            return None
+        i0, i1 = imej, min(len(pal) - 1, imej + k - 1)
+        while i0 > 0 and pal[i0][1] - pal[i0 - 1][2] < 0.35 and imej - i0 < 6:
+            i0 -= 1
+        while i1 < len(pal) - 1 and pal[i1 + 1][1] - pal[i1][2] < 0.35 and i1 - (imej + k - 1) < 4:
+            i1 += 1
+        return max(0.0, pal[i0][1] - 0.15), pal[i1][2] + 0.25
 
     def quien(self, cid):
         cl = self.cat[cid]
@@ -216,15 +264,18 @@ class Montaje:
         pl, go = g.get("planteo") or {}, g.get("golpe") or {}
         if pl.get("clip") in self.cat:
             d, h = self.rango(pl["clip"], pl.get("desde"), pl.get("hasta"))
-            # el planteo del gancho es corto (2-4 s, regla del dueño): si viene largo, se queda con el final de la frase
-            if h - d > 4.5:
-                d = self.rango(pl["clip"], h - 4.0, h)[0]
-                for w_, a, b_ in self.palabras(pl["clip"]):   # que arranque en el comienzo de una palabra
-                    if a <= d < b_:
-                        d = a
-                        break
+            # hoja de ruta v2: la frase clave ENTERA (de pausa a pausa), nunca cortada por segundos
+            fr = self.frase_rango(pl["clip"], pl.get("frase"))
+            if fr:
+                d, h = fr
+            capa, son = None, []
+            if self.opositor(pl["clip"]) and not self.politico(pl["clip"]):
+                cx, cy, cw = self.cara(pl["clip"], d + 0.5)
+                px, py = min(W - 170, max(170, cx)), min(H - 120, cy + int(cw * 1.3))
+                capa = self.capas("pauta-g", h - d, lambda im, dd, t: self.caja_pauta(dd, t - 0.4, px, py))
+                son = [("pip", 0.4)]
             self.pieza("gancho-planteo", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(pl["clip"])],
-                       "[0:v]hue=s=0,eq=contrast=1.08,%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(pl["clip"]), d, h, size=56)))
+                       "[0:v]hue=s=0,eq=contrast=1.08,%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(pl["clip"]), d, h, size=56)), capa, son)
         if go.get("clip") in self.cat:
             d, h = self.rango(go["clip"], go.get("desde"), go.get("hasta"))
             texto = limpio(go.get("texto_en_color")).upper()[:28]
@@ -319,6 +370,18 @@ class Montaje:
             dib0 = self.sello_png(texto.upper()[:24], AMA)
             capa = self.capas("sello", h - d, lambda im, dd, t: dib0(im, dd, t - t_ap) if t >= t_ap else None)
             sonidos = [("golpe", t_ap + 0.1)]
+        g = b.get("globo") if isinstance(b.get("globo"), dict) else None
+        if g and g.get("texto"):
+            dib_g, son_g = self.globo(cid, g, d, h)
+            if dib_g:
+                if capa is None:
+                    capa = self.capas("globo", h - d, dib_g)
+                else:   # ya hay una aparición: se dibujan las dos en la misma capa
+                    import glob as _g
+                    carpeta = os.path.dirname(capa)
+                    for i, fpng in enumerate(sorted(_g.glob(os.path.join(carpeta, "*.png")))):
+                        im = Image.open(fpng).convert("RGBA"); dib_g(im, ImageDraw.Draw(im), i / FPS); im.save(fpng, compress_level=1)
+                sonidos = list(sonidos) + son_g
         if not gris and not self.en_camara(cid, (d + h) / 2):
             # el que habla no está en cámara: su voz sobre imágenes de lo que dice; el cartel aclara que es por teléfono
             n, c_ = self.quien(cid)
@@ -353,6 +416,61 @@ class Montaje:
         cx = sx + 20 + 52 * k
         d.ellipse((cx - 16, sy + 4, cx + 16, sy + 36), fill=BLA)
         d.text((sx + 106, sy - 2), "ACTIVADO" if on else "OFF", font=fA(36), fill=VERDE if on else (150, 150, 150, 255))
+
+    def momento_clave(self, m):
+        """Hoja de ruta v2 (tratamiento fijo): la frase central ENTERA → rebobinado corto con sonido → zoom a la cara →
+        la frase otra vez con subtítulo grande. Si es de la oposición, todo en gris."""
+        cid = m.get("clip")
+        if cid not in self.cat:
+            return
+        fr = self.frase_rango(cid, m.get("frase")) or self.rango(cid, m.get("desde"), m.get("hasta"))
+        d, h = fr
+        gris = "hue=s=0,eq=contrast=1.08," if self.opositor(cid) else ""
+        # 1) entera (si el gancho ya la mostró entera, se salta: queda el rebobinado y la repetición)
+        if not m.get("ya_en_gancho"):
+            self.pieza("clave", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
+                       "[0:v]%s%s,%s[b]" % (gris, P.MARCA, P.karaoke(self.palabras(cid), d, h, size=60)))
+        # 2) rebobinado
+        rd = min(2.8, h - d)
+        self.pieza("clave-rebobina", ["-ss", "%.2f" % d, "-t", "%.2f" % rd, "-i", self.video(cid), "-f", "lavfi", "-t", "0.7", "-i",
+                                      "anullsrc=r=%d:cl=stereo" % SR],
+                   "[0:v]reverse,setpts=PTS/4,fps=%d,%seq=saturation=0.4:contrast=1.3,noise=alls=25:allf=t,"
+                   "drawtext=fontfile=%s:text='◀◀':fontsize=90:fontcolor=white:borderw=6:bordercolor=black:x=60:y=60[b]" % (FPS, gris, F),
+                   None, [("rebobina", 0.0)], audio="1:a", dur=0.7)
+        # 3) zoom a la cara + la frase otra vez, subtítulo grande
+        cx, cy, cw = self.cara(cid, (d + h) / 2)
+        z = 1.7
+        wz, hz = int(W / z) // 2 * 2, int(H / z) // 2 * 2
+        x, y = max(0, min(W - wz, cx - wz // 2)), max(0, min(H - hz, cy - hz // 2))
+        self.pieza("clave-zoom", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
+                   "[0:v]%scrop=%d:%d:%d:%d,scale=%d:%d,setsar=1,%s,%s[b]" % (gris, wz, hz, x, y, W, H, P.MARCA,
+                                                                          P.karaoke(self.palabras(cid), d, h, size=78, y="h-190")),
+                   None, [("whoosh", 0.0)])
+
+    def globo(self, cid, g, d, h):
+        """Globo de pensamiento o de diálogo que sale de la cabeza (pip, tiempo de lectura, sin tapar la prueba)."""
+        texto = limpio(g.get("texto")).upper()
+        if not texto:
+            return None, []
+        t0 = max(0.3, min(h - d - 1.0, float(g.get("en_seg", d + 1.0)) - d))
+        lect = min(h - d - t0, A.tiempo_lectura(texto) + 0.3)
+        cx, cy, cw = self.cara(cid, d + t0)
+        cabeza = (cx + int(cw * 0.35), max(40, cy - int(cw * 0.55)))
+        lineas = [(l, 34, (20, 20, 20, 255)) for l in self._partir(texto, 18)]
+        png, punta = A.globo_en_cabeza(os.path.join(self.tmp, "globo_%d.png" % len(P.segs)), g.get("tipo") or "pensamiento",
+                                       lineas, cabeza, W, H)
+        gi = Image.open(png).convert("RGBA")
+        gw, gh = gi.size
+
+        def dib(im, dd, t):
+            if not (t0 <= t <= t0 + lect):
+                return
+            k = back((t - t0) / 0.25) if t < t0 + 0.25 else (max(0.05, (t0 + lect - t) / 0.18) if t > t0 + lect - 0.18 else 1.0)
+            k = max(0.05, min(1.15, k))
+            sw, sh = max(2, int(gw * k)), max(2, int(gh * k))
+            g2 = gi.resize((sw, sh))
+            im.alpha_composite(g2, (int(cabeza[0] - punta[0] * k), int(cabeza[1] - punta[1] * k)))
+        return dib, [("pip", t0)]
 
     def rebobinar(self, b):
         cid = b["clip"]; d, h = self.rango(cid, b.get("desde"), b.get("hasta"))
@@ -440,8 +558,9 @@ class Montaje:
         if not cuenta or not token:
             return None
         from fx.caricaturas import MODELO
-        prompt = (desc + ". Professional news photograph, photorealistic, natural light, sharp focus, 16:9, "
-                  "no text, no watermark, no logos")
+        # hoja de ruta v2: nunca personas inventadas: lo generado es solo el lugar o el objeto, sin gente
+        prompt = (desc + ". Professional news photograph of the place or object only, NO people, no faces, no hands, "
+                  "photorealistic, natural light, sharp focus, 16:9, no text, no watermark, no logos, no flags")
         try:
             r = requests.post("https://api.cloudflare.com/client/v4/accounts/%s/ai/run/%s" % (cuenta, MODELO),
                               headers={"Authorization": "Bearer " + token}, timeout=120,
@@ -467,6 +586,18 @@ class Montaje:
             desc = descs[i % len(descs)]
             seg = min(paso, dur - i * paso) + 0.04
             out = os.path.join(self.tmp, "br_%s_%02d.mp4" % (clave, i))
+            if desc.startswith("clip:"):
+                # imagen real del hecho (el propio material del tema): prioridad 1 de la hoja de ruta
+                try:
+                    ref, _, tramo = desc[5:].partition("@")
+                    a_, _, b_ = tramo.partition("-")
+                    a_ = float(a_ or 0) + (i // len(descs)) * paso
+                    P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % a_, "-i", self.video(ref.strip()), "-t", "%.2f" % seg, "-an",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+                    partes.append(out)
+                    continue
+                except Exception as ex:
+                    print("broll clip: %s" % str(ex)[:120])
             toma = self._toma(desc)
             img = None if toma else (self._escena(desc) or self._generar(desc))
             if not toma and not img:
@@ -592,6 +723,11 @@ class Montaje:
         self.esc_imagenes = [x for b in (e.get("bloques") or []) for x in (b.get("imagenes") or []) if isinstance(x, str)]
         self.gancho(e.get("gancho") or {})
         g = (e.get("gancho") or {})
+        if isinstance(e.get("momento_clave"), dict):
+            try:
+                self.momento_clave(e["momento_clave"])
+            except Exception as ex:
+                print("momento clave no se pudo armar: %s" % str(ex)[:300])
         self.ultimo = ((g.get("golpe") or {}).get("clip")) or ((g.get("planteo") or {}).get("clip"))
         for k, b in enumerate(e.get("bloques") or []):
             try:

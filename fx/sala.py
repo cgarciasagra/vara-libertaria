@@ -278,11 +278,14 @@ FORMATO_ESCALETA = """{
  "gancho": {"planteo": {"clip": "<id>", "desde": <s>, "hasta": <s>, "frase": "<SU frase clave, 2 a 4 segundos>"},
             "golpe": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_en_color": "<lo nuestro, 1-4 palabras, va como sello chico>"},
             "por_que": "..."},
+ "momento_clave": {"clip": "<id>", "frase": "<la frase central EXACTA, entera>", "ya_en_gancho": true|false},
  "bloques": [
    {"tipo": "clip", "clip": "<id>", "desde": <s>, "hasta": <s>, "aparicion": "<una de APARICIONES o null>",
-    "texto_aparicion": "<si la aparición lleva texto>", "en_seg": <segundo del clip en que aparece>, "por_que": "..."},
+    "texto_aparicion": "<si la aparición lleva texto>", "en_seg": <segundo del clip en que aparece>,
+    "globo": {"tipo": "pensamiento|dialogo", "texto": "<2-6 palabras, sale de la cabeza del que habla>", "en_seg": <s>} o null,
+    "por_que": "..."},
    {"tipo": "rebobinar", "clip": "<id>", "desde": <s>, "hasta": <s>, "por_que": "<efecto de rebobinado y se repite SU frase>"},
-   {"tipo": "voz", "texto": "<voz en off que refuta con datos, máx 25 palabras>", "imagenes": ["<qué se ve, concreto: una imagen cada 3 s; ej. 'Milei y Trump dándose la mano en Miami', 'firma de un acuerdo en una mesa con banderas de Argentina y EE.UU.'>"], "por_que": "..."},
+   {"tipo": "voz", "texto": "<voz en off que refuta con datos, máx 25 palabras>", "imagenes": ["<una cada 3 s. PRIMERO lo real del tema: 'clip:<id>@<desde>-<hasta>' (ej. el tramo donde se ve la foto oficial); después personas nombradas ('Milei hablando', 'Trump'), que salen de tomas reales; lugares u objetos sin gente al final>"], "por_que": "..."},
    {"tipo": "cartel", "aparicion": "<ultimo_momento | antes_despues>", "texto_aparicion": "...", "fondo_clip": "<id o null>", "por_que": "..."}
  ],
  "remate": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_cartel": "<cartel final corto, opcional>", "como": "..."},
@@ -290,6 +293,8 @@ FORMATO_ESCALETA = """{
  "miniatura": {"titular": "<3-5 palabras, sin doble sentido>", "composicion": "<quién adelante, quién atrás>"},
  "falta_material": ["<lo que haría falta conseguir para que sea perfecto, si algo>"]
 }
+GLOBOS: con criterio, solo donde suman risa y sin cansar: 0 a 2 por video, nunca tapando la prueba.
+MOMENTO CLAVE: la frase central del opositor ENTERA; el editor le hace siempre rebobinado + zoom a la cara + repetición.
 APARICIONES disponibles (no hay otras; nada de payaso ni efectos que no estén acá): """ + "; ".join("%s = %s" % kv for kv in APARICIONES.items())
 
 

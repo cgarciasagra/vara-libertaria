@@ -99,6 +99,13 @@ Antes de guionar, clasificá el material en uno (o una combinación) de estos 5 
 
 ---
 
+#### 3b. GLOBOS (dueño, 15/12)
+
+Globos de pensamiento o de diálogo que salen de la cabeza, con pip y tiempo de lectura. Se incluyen siempre que sean adecuados,
+con criterio y sin que cansen: pocos por video (0 a 2), nunca tapando la prueba. A: en el momento clave o el remate.
+B: al volver al clip, nunca sobre la placa. C: en el ping-pong hoy/ayer. D: de político a periodista. E: sobre el opositor cuando
+aparece el logro.
+
 #### 4. JERARQUÍA DE IMÁGENES Y PROHIBICIONES ABSOLUTAS
 
 **Orden de prioridad para visuales:**
