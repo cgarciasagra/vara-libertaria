@@ -110,8 +110,9 @@ class Montaje:
             h = min(dur, d + 3)
         # que no corte una palabra por la mitad
         for w_, a, b in self.palabras(cid):
-            if a < h < b:
+            if a < h < b and b - h < 1.0:
                 h = min(dur, b + 0.12)
+                break
         return d, h
 
     def quien(self, cid):
@@ -161,10 +162,31 @@ class Montaje:
             fc += A.mezcla_sonidos(audio, [(nk + j, s) for j, (_, s) in enumerate(sonidos)], nk)
         else:
             fc += ";[%s]aresample=%d[a]" % (audio, SR)
+        # 15/12 (dueño: "al final hay desfasaje"): si el audio de una pieza es más corto que su video, en el concat todo lo
+        # que viene después se corre; se rellena con silencio y se corta al largo del video
         P.sh(["ffmpeg", "-v", "error", "-y"] + args + ["-filter_complex", fc, "-map", "[v]", "-map", "[a]"] +
              (["-t", "%.2f" % dur] if dur else []) + P.ENC + [out])
+        self.igualar(out)
         P.segs.append(out)
         return out
+
+    @staticmethod
+    def largo(f, tipo):
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", tipo, "-show_entries", "stream=duration", "-of", "csv=p=0", f],
+                           capture_output=True, text=True).stdout.strip()
+        try:
+            return float(r.split()[0])
+        except Exception:
+            return 0.0
+
+    def igualar(self, f):
+        """Audio exactamente del largo del video (si no, en el concat todo lo de después se corre)."""
+        v, a = self.largo(f, "v"), self.largo(f, "a")
+        if v and abs(v - a) > 0.04:
+            tmp = f.replace(".mp4", "-ig.mp4")
+            P.sh(["ffmpeg", "-v", "error", "-y", "-i", f, "-af", "apad", "-t", "%.3f" % v, "-c:v", "copy", "-c:a", "aac",
+                  "-ar", str(SR), "-ac", "2", "-b:a", "160k", tmp])
+            os.replace(tmp, f)
 
     def zocalo(self, cid):
         n, c = self.quien(cid)
@@ -211,13 +233,20 @@ class Montaje:
                        "[0:v]%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(go["clip"]), d, h, size=56)), capa,
                        [("golpe", 0.12)] if texto else [])
 
+    def opositor(self, cid):
+        return (self.cat[cid].get("bando") or "").startswith("opos")
+
     def clip(self, b, primera_vez):
         cid = b["clip"]; d, h = self.rango(cid, b.get("desde"), b.get("hasta"))
         ap = b.get("aparicion") if b.get("aparicion") not in (None, "null", "") else None
+        gris = self.opositor(cid)
+        if gris and ap not in ("zoom_brusco",):
+            ap = "modo_pauta"      # 15/12 (dueño, regla general): la oposición en gris con el MODO PAUTA en color
         en = max(d, min(h - 1.0, float(b.get("en_seg") if b.get("en_seg") is not None else d + 0.8)))
         t_ap = en - d
         texto = limpio(b.get("texto_aparicion"))
-        filtro = "[0:v]%s%s,%s" % (self.zocalo(cid) + "," if primera_vez else "", P.MARCA, P.karaoke(self.palabras(cid), d, h))
+        filtro = "[0:v]%s%s%s,%s" % ("hue=s=0,eq=contrast=1.08," if gris else "", self.zocalo(cid) + "," if primera_vez else "",
+                                      P.MARCA, P.karaoke(self.palabras(cid), d, h))
         capa, sonidos = None, []
         if ap == "zoom_brusco":
             cx, cy, _ = self.cara(cid, en)
@@ -281,7 +310,8 @@ class Montaje:
                    "drawtext=fontfile=%s:text='◀◀':fontsize=90:fontcolor=white:borderw=6:bordercolor=black:x=60:y=60[b]" % (FPS, F),
                    None, [("rebobina", 0.0)], audio="1:a", dur=0.7)
         self.pieza("repite", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
-                   "[0:v]%s,%s[b]" % (P.MARCA, P.karaoke(self.palabras(cid), d, h, size=60)))
+                   "[0:v]%s%s,%s[b]" % ("hue=s=0,eq=contrast=1.08," if self.opositor(cid) else "", P.MARCA,
+                                        P.karaoke(self.palabras(cid), d, h, size=60)))
 
     def voz(self, b, k):
         texto = (b.get("texto") or "").strip()
@@ -291,6 +321,13 @@ class Montaje:
         P.LOCUCION = {clave: texto}
         vo, ti = P.voces()
         dv = P.dur(vo[clave])
+        imgs = [x for x in (b.get("imagenes") or []) if isinstance(x, str) and x.strip()]
+        if imgs:
+            # 15/12 (dueño): la refutación va sobre imágenes de lo que dice el guion, cambiando cada ~3 s
+            fondo_v = self.broll(imgs, dv, clave)
+            self.pieza("voz", ["-i", fondo_v, "-i", vo[clave]],
+                       "[0:v]%s,%s[b]" % (P.MARCA, P.karaoke(ti[clave], 0, dv + 1, size=54)), None, [], audio="1:a", dur=dv)
+            return
         fondo = b.get("fondo_clip") if b.get("fondo_clip") in self.cat else self.ultimo
         if fondo:
             seg = max(0.0, float(self.cat[fondo].get("dur") or 6) / 2 - dv / 2)
@@ -302,6 +339,113 @@ class Montaje:
             ins = ["-f", "lavfi", "-i", "color=c=0x101018:s=%dx%d:r=%d" % (W, H, FPS), "-i", vo[clave]]
             vf = "[0:v]%s,%s[b]" % (P.MARCA, P.karaoke(ti[clave], 0, dv + 1, size=54))
         self.pieza("voz", ins, vf, None, [], audio="1:a", dur=dv)
+
+    # ------------------------------------------------------------------ imágenes para la voz en off
+    PERSONAS_TOMAS = {"milei": "javier-milei", "trump": "donald-trump", "caputo": "luis-caputo", "bullrich": "patricia-bullrich",
+                      "kicillof": "axel-kicillof", "cristina": "cristina-kirchner", "massa": "sergio-massa"}
+
+    def _toma(self, desc):
+        """Video HD de la persona que se nombra (tomas_hd/, solo las aprobadas)."""
+        import glob, random
+        from vl.comun import norm
+        idx = {}
+        try:
+            idx = json.load(open(os.path.join(RAIZ, "tomas_hd", "indice.json"), encoding="utf-8"))
+        except Exception:
+            pass
+        n = norm(desc)
+        for clave, pid in self.PERSONAS_TOMAS.items():
+            if clave in n:
+                ops = [f for f in glob.glob(os.path.join(RAIZ, "tomas_hd", pid + "__*.mp4"))
+                       if not (idx.get(os.path.basename(f)[:-4]) or {}).get("bloqueada")]
+                if ops:
+                    return random.Random(desc).choice(ops)
+        return None
+
+    def _escena(self, desc):
+        """Foto aprobada de la biblioteca de escenas (escenas/aprobadas/<tema>/)."""
+        import glob, random
+        from vl.comun import norm
+        n = norm(desc)
+        for carp in sorted(glob.glob(os.path.join(RAIZ, "escenas", "aprobadas", "*"))):
+            tema = os.path.basename(carp).replace("_", " ")
+            if os.path.isdir(carp) and tema in n:
+                fs = glob.glob(os.path.join(carp, "*.jpg"))
+                if fs:
+                    return random.Random(desc).choice(fs)
+        return None
+
+    def _generar(self, desc):
+        """Foto creada con IA (Cloudflare FLUX), estilo foto periodística; queda guardada para no repetir el gasto."""
+        import base64, requests
+        carp = os.path.join(RAIZ, "_montaje", "_broll"); os.makedirs(carp, exist_ok=True)
+        dst = os.path.join(carp, hashlib.sha1(desc.encode()).hexdigest()[:16] + ".jpg")
+        if os.path.exists(dst):
+            return dst
+        cuenta, token = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip(), os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+        if not cuenta or not token:
+            return None
+        from fx.caricaturas import MODELO
+        prompt = (desc + ". Professional news photograph, photorealistic, natural light, sharp focus, 16:9, "
+                  "no text, no watermark, no logos")
+        try:
+            r = requests.post("https://api.cloudflare.com/client/v4/accounts/%s/ai/run/%s" % (cuenta, MODELO),
+                              headers={"Authorization": "Bearer " + token}, timeout=120,
+                              files={"prompt": (None, prompt), "width": (None, "1024"), "height": (None, "576")})
+            if r.status_code >= 400:
+                print("broll: Cloudflare %d %s" % (r.status_code, r.text[:120])); return None
+            if r.headers.get("content-type", "").startswith("image/"):
+                datos = r.content
+            else:
+                j = r.json(); datos = base64.b64decode((j.get("result") or {}).get("image") or j.get("image"))
+            open(dst, "wb").write(datos)
+            return dst
+        except Exception as e:
+            print("broll: %s" % str(e)[:150]); return None
+
+    def broll(self, descs, dur, clave, paso=3.0):
+        """Fondo de la voz en off: una imagen o toma por cada ~3 s (video de la persona si la hay; si no, escena aprobada;
+        si no, foto creada con IA; si no, una foto de Milei). Zoom lento en las fotos; cortes secos."""
+        import glob
+        n = max(1, int(math.ceil(dur / paso)))
+        partes = []
+        for i in range(n):
+            desc = descs[i % len(descs)]
+            seg = min(paso, dur - i * paso) + 0.04
+            out = os.path.join(self.tmp, "br_%s_%02d.mp4" % (clave, i))
+            toma = self._toma(desc)
+            img = None if toma else (self._escena(desc) or self._generar(desc))
+            if not toma and not img:
+                fs = sorted(glob.glob(os.path.join(RAIZ, "fotos", "_auto", "auto-javier-milei*.jpg")))
+                img = fs[i % len(fs)] if fs else None
+            if toma:
+                dtoma = self.largo(toma, "v") or 6.0
+                ini = (0.5 + 3.1 * i) % max(0.5, dtoma - seg - 0.2) if dtoma > seg + 0.7 else 0.0
+                P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % ini, "-i", toma, "-t", "%.2f" % seg, "-an", "-vf",
+                      "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1,fps=%d" % (W, H, W, H, FPS),
+                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+                if self.largo(out, "v") < seg - 0.3:      # toma corta: se repite
+                    P.sh(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", toma, "-t", "%.2f" % seg, "-an", "-vf",
+                          "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,setsar=1,fps=%d" % (W, H, W, H, FPS),
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+            elif img:
+                fr = int(seg * FPS) + 1
+                z0, z1 = (1.0, 1.12) if i % 2 == 0 else (1.12, 1.0)
+                P.sh(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", img, "-t", "%.2f" % seg, "-vf",
+                      "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,"
+                      "zoompan=z='%.3f+(%.3f)*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=%dx%d:fps=%d,setsar=1"
+                      % (W * 2, H * 2, W * 2, H * 2, z0, z1 - z0, fr, W, H, FPS),
+                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+            else:
+                P.sh(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x101018:s=%dx%d:r=%d" % (W, H, FPS),
+                      "-t", "%.2f" % seg, "-c:v", "libx264", out])
+            partes.append(out)
+        lista = os.path.join(self.tmp, "br_%s.txt" % clave)
+        open(lista, "w").write("".join("file '%s'\n" % x for x in partes))
+        dst = os.path.join(self.tmp, "br_%s.mp4" % clave)
+        P.sh(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-t", "%.2f" % dur,
+              "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", dst])
+        return dst
 
     def cartel(self, b):
         ap = b.get("aparicion"); texto = limpio(b.get("texto_aparicion"))
@@ -379,12 +523,11 @@ class Montaje:
                 dd.text(((W - tw) / 2, 190), texto, font=fA(sz), fill=AMA)
             capa = self.capas("remate", h - d + extra, dib)
         self.pieza("remate", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)],
-                   "[0:v]tpad=stop_mode=clone:stop_duration=%.2f,%s,%s[b]" % (extra, P.MARCA, P.karaoke(self.palabras(cid), d, h, size=60)),
+                   "[0:v]%stpad=stop_mode=clone:stop_duration=%.2f,%s,%s[b]" % ("hue=s=0," if self.opositor(cid) else "", extra, P.MARCA,
+                                                                    P.karaoke(self.palabras(cid), d, h, size=60)),
                    capa, [("ding", h - d + 0.1)] if texto else [], audio="0:a", dur=h - d + extra)
         # el audio del clip es más corto que el video (tpad): se rellena para el concat
-        ult = P.segs[-1]; fix = ult.replace(".mp4", "-a.mp4")
-        P.sh(["ffmpeg", "-v", "error", "-y", "-i", ult, "-af", "apad", "-shortest", "-c:v", "copy", "-c:a", "aac", "-ar", str(SR), fix])
-        P.segs[-1] = fix
+        pass
 
     # ------------------------------------------------------------------ todo
     def armar(self, salida):

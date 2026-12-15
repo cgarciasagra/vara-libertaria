@@ -28,7 +28,8 @@ RUBRICA = {
     "remate": "termina arriba, con la última risa",
     "veracidad": "nada inventado: todo sale de los clips o de hechos con fuente; palabra legal exacta",
     "ritmo": "no se hace largo, la voz en off no tapa a los protagonistas",
-    "hilo": "cada clip suma a LA MISMA historia; si un clip obliga a explicar de qué habla, sobra",
+    "hilo": "UN solo tema: se plantea lo que dijo la oposición y se le contesta con la realidad SOLO sobre ese tema; si un clip obliga a explicar de qué habla, sobra",
+    "refutacion": "si no hay un clip del oficialismo o de la realidad que lo desmienta, se refuta con un bloque 'voz' (datos) sobre imágenes concretas que cambian cada 3 s",
     "variedad_de_voces": "cuando varios cuentan lo mismo, mejor personas y medios distintos que repetir al mismo",
 }
 
@@ -281,7 +282,7 @@ FORMATO_ESCALETA = """{
    {"tipo": "clip", "clip": "<id>", "desde": <s>, "hasta": <s>, "aparicion": "<una de APARICIONES o null>",
     "texto_aparicion": "<si la aparición lleva texto>", "en_seg": <segundo del clip en que aparece>, "por_que": "..."},
    {"tipo": "rebobinar", "clip": "<id>", "desde": <s>, "hasta": <s>, "por_que": "<efecto de rebobinado y se repite SU frase>"},
-   {"tipo": "voz", "texto": "<voz en off, máx 20 palabras>", "fondo_clip": "<id cuyo video se ve detrás, o null>", "por_que": "..."},
+   {"tipo": "voz", "texto": "<voz en off que refuta con datos, máx 25 palabras>", "imagenes": ["<qué se ve, concreto: una imagen cada 3 s; ej. 'Milei y Trump dándose la mano en Miami', 'firma de un acuerdo en una mesa con banderas de Argentina y EE.UU.'>"], "por_que": "..."},
    {"tipo": "cartel", "aparicion": "<ultimo_momento | antes_despues>", "texto_aparicion": "...", "fondo_clip": "<id o null>", "por_que": "..."}
  ],
  "remate": {"clip": "<id>", "desde": <s>, "hasta": <s>, "texto_cartel": "<cartel final corto, opcional>", "como": "..."},

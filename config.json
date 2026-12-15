@@ -726,7 +726,10 @@
   "aprobacion": "Nada se publica sin la aprobación del dueño. El sistema hace todo el trabajo (guion, edición, revisión) y le manda el video terminado listo para aprobar o rechazar; si rechaza con una frase, va a las lecciones.",
   "noticias_positivas": "También se arman informes de logros de la gestión, siempre con una chicana a la oposición que tenga sentido con ese mismo logro (lo que ellos dijeron o hicieron sobre ese tema).",
   "no_repetir": "Criterio, no cupos: evitar lo que ya cansó (ej. inflación) y no repetir chicanas o ángulos recientes, salvo que haya algo nuevo que lo justifique.",
-  "criterio": "Las reglas son guía, no reglamento: se aplican con criterio. Solo es innegociable no mentir, la palabra legal exacta y no publicar sin aprobación del dueño."
+  "criterio": "Las reglas son guía, no reglamento: se aplican con criterio. Solo es innegociable no mentir, la palabra legal exacta y no publicar sin aprobación del dueño.",
+  "oposicion_en_gris": "(Dueño, 15/12, regla general) La oposición SIEMPRE se muestra en gris, con el 'MODO PAUTA ACTIVADO' en color mientras habla. Lo nuestro y la realidad van en color.",
+  "simple_un_tema": "(Dueño, 15/12, regla general) Simple y concreto: se plantea UN tema (lo que dijo la oposición) y se le contesta con la realidad SOLO sobre ese mismo tema. Nada de clips que se van a otra cosa.",
+  "refutar_con_imagenes": "(Dueño, 15/12, regla general) Si no hay un video del oficialismo que lo refute, se refuta con un guion (voz en off) sobre imágenes profesionales que muestran de lo que habla el guion: fotos creadas con IA (Cloudflare) y recortadas, videos de Milei y de las cosas que se nombran; la imagen cambia cada ~3 segundos."
  },
  "linea_editorial": {
   "_explicacion": "13/12 (dueño): de quién nos reímos. Lo usan el estudio de edición (fx/edicion.py) y la selección de la noche (vl/casting.py). Cada canal tiene la suya.",
