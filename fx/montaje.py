@@ -832,6 +832,15 @@ class Montaje:
               "[mus][llave]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[musd];"
               "[voz][musd]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" % (n, SR))
         os.makedirs(os.path.dirname(salida), exist_ok=True)
+        # guía v5.1 §4: portadas 16:9 y 9:16 con caras de cuadros de los clips (las elige Gemini por la expresión)
+        try:
+            from fx import portadas as PO
+            mini = e.get("miniatura") or {}
+            if isinstance(mini, dict) and mini.get("opositor"):
+                print("PORTADAS", PO.portadas_del_video(os.path.dirname(salida), os.path.splitext(os.path.basename(salida))[0],
+                                                        mini, self.video))
+        except Exception as ex:
+            print("portadas: %s" % str(ex)[:200])
         P.sh(["ffmpeg", "-v", "error", "-y"] + inp + ["-stream_loop", "-1", "-i", P.MUSICA, "-filter_complex", fc,
                                                        "-map", "[v]", "-map", "[a]"] + P.ENC + ["-movflags", "+faststart", salida])
         return salida

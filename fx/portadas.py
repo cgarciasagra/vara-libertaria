@@ -1,0 +1,182 @@
+# -*- coding: utf-8 -*-
+"""
+PORTADAS (guía maestra v5.1 §4): una 16:9 y una 9:16 por video.
+  16:9 → contraste panorámico: a la izquierda el opositor EN GRIS (cuadro del clip con la expresión propicia), a la
+         derecha la realidad EN COLOR; el gancho en 2 líneas abajo sobre base oscura; la frase de él, corta, arriba.
+  9:16 → apilada nativa: gancho amarillo arriba (zona segura), el choque al centro (él gris / la realidad color) y la
+         zona de abajo despejada (ahí van los botones de la app).
+Regla 3-2-1: hasta 3 palabras de golpe, 2 elementos (cara + prueba), 1 contraste fuerte. Las caras salen de cuadros de los
+clips (nunca inventadas). test_movil(): la achica al 25% para ver si el gancho se lee en el celular.
+"""
+import os, subprocess
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageFilter
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FUENTES = os.path.join(RAIZ, "motor", "fuentes")
+LOGO = os.path.join(RAIZ, "motor", "logo.png")
+AMA, BLA, NEG, ROJO = (255, 212, 0), (255, 255, 255), (0, 0, 0), (215, 25, 35)
+
+
+def f(z, nombre="anton.ttf"):
+    return ImageFont.truetype(os.path.join(FUENTES, nombre), z)
+
+
+def cuadro(video, seg, recorte=None):
+    """Un cuadro del clip (la expresión elegida); recorte = (x, y, w, h) en proporciones."""
+    tmp = "/tmp/_cuadro_%d.jpg" % (abs(hash((video, seg))) % 10 ** 8)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % seg, "-i", video, "-frames:v", "1", tmp], check=True)
+    im = Image.open(tmp).convert("RGB")
+    if recorte:
+        x, y, w, h = recorte
+        im = im.crop((int(x * im.width), int(y * im.height), int((x + w) * im.width), int((y + h) * im.height)))
+    return im
+
+
+def _gris(im):
+    g = ImageOps.grayscale(im).convert("RGB")
+    return ImageEnhance.Contrast(g).enhance(1.25)
+
+
+def _color(im):
+    return ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.12)).enhance(1.25)
+
+
+def _texto_ajustado(d, texto, ancho, z0, minimo=40):
+    z = z0
+    while d.textlength(texto, font=f(z)) > ancho and z > minimo:
+        z -= 4
+    return f(z)
+
+
+def _logo(lienzo, x, y, alto):
+    try:
+        lg = Image.open(LOGO).convert("RGBA")
+        lg = lg.resize((int(lg.width * alto / lg.height), alto))
+        lienzo.paste(lg, (x - (lg.width if x < 0 else 0) + (lienzo.width if x < 0 else 0), y), lg)
+    except Exception:
+        pass
+
+
+def _frase(d, texto, x, y, ancho, z=46):
+    """La frase de él, corta y entre comillas, sobre un cartel blanco (como un subtítulo pegado)."""
+    fz = _texto_ajustado(d, texto, ancho, z, 28)
+    tw = d.textlength(texto, font=fz)
+    d.rectangle((x - 14, y - 8, x + tw + 14, y + fz.size + 18), fill=BLA)
+    d.text((x, y), texto, font=fz, fill=NEG)
+
+
+def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None):
+    """opositor/realidad: imágenes PIL (cuadros de los clips). gancho: 1-2 líneas (máx. ~3 palabras de golpe)."""
+    W, H = 1280, 720
+    lienzo = Image.new("RGB", (W, H), (12, 12, 16))
+    izq = ImageOps.fit(_gris(opositor), (700, H), centering=(0.5, 0.1))
+    der = ImageOps.fit(_color(realidad), (720, H), centering=(0.5, 0.3))
+    lienzo.paste(der, (W - 720, 0))
+    # la izquierda corta en diagonal sobre la derecha, con una franja amarilla en el corte
+    masc = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(masc).polygon([(0, 0), (690, 0), (560, H), (0, H)], fill=255)
+    lienzo.paste(izq, (0, 0), masc.crop((0, 0, 700, H)))
+    d = ImageDraw.Draw(lienzo)
+    d.polygon([(690, 0), (706, 0), (576, H), (560, H)], fill=AMA)
+    # base oscura abajo con el gancho (2 líneas máximo)
+    sombra = Image.new("L", (W, 260), 0)
+    for y in range(260):
+        ImageDraw.Draw(sombra).line((0, y, W, y), fill=int(235 * min(1, y / 120)))
+    lienzo.paste(Image.new("RGB", (W, 260), (8, 8, 10)), (0, H - 260), sombra)
+    d = ImageDraw.Draw(lienzo)
+    lineas = gancho if isinstance(gancho, list) else [gancho]
+    y = H - 40 - len(lineas) * 108
+    for i, l in enumerate(lineas[:2]):
+        fz = _texto_ajustado(d, l.upper(), W - 80, 112)
+        d.text((40, y), l.upper(), font=fz, fill=AMA if i == 0 else BLA, stroke_width=6, stroke_fill=NEG)
+        y += fz.size + 8
+    if frase:   # sobre el pecho, nunca sobre la cara
+        _frase(d, "“%s”" % frase.upper(), 34, H - 40 - min(2, len(lineas)) * 108 - 86, 520, 40)
+    if sello:
+        fs = f(44)
+        tw = d.textlength(sello.upper(), font=fs)
+        capa = Image.new("RGBA", (int(tw) + 40, 80), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+        dc.rounded_rectangle((3, 3, tw + 37, 77), 10, outline=(40, 200, 90, 255), width=6, fill=(0, 0, 0, 150))
+        dc.text((20, 10), sello.upper(), font=fs, fill=(40, 200, 90, 255))
+        capa = capa.rotate(-6, expand=True, resample=Image.BICUBIC)
+        lienzo.paste(capa, (W - capa.width - 30, 30), capa)
+    lienzo.save(destino, quality=93)
+    return destino
+
+
+def portada_9x16(destino, opositor, realidad, gancho, frase=None):
+    """Apilada: gancho arriba (zona segura), él en gris arriba del choque, la realidad en color abajo, zona inferior libre."""
+    W, H = 1080, 1920
+    lienzo = Image.new("RGB", (W, H), (12, 12, 16))
+    arriba = ImageOps.fit(_gris(opositor), (W, 720), centering=(0.5, 0.1))
+    abajo = ImageOps.fit(_color(realidad), (W, 720), centering=(0.5, 0.3))
+    lienzo.paste(arriba, (0, 470))
+    lienzo.paste(abajo, (0, 1190))
+    d = ImageDraw.Draw(lienzo)
+    d.rectangle((0, 1182, W, 1198), fill=AMA)
+    lineas = gancho if isinstance(gancho, list) else [gancho]
+    y = 90
+    for i, l in enumerate(lineas[:2]):
+        fz = _texto_ajustado(d, l.upper(), W - 80, 150)
+        fz = f(min(fz.size, 150))
+        tw = d.textlength(l.upper(), font=fz)
+        d.text(((W - tw) / 2, y), l.upper(), font=fz, fill=AMA if i == 0 else BLA, stroke_width=7, stroke_fill=NEG)
+        y += fz.size + 10
+    if frase:
+        _frase(d, "“%s”" % frase.upper(), 50, 1090, W - 100, 52)
+    # zona de abajo (1820-1920) despejada: ahí van los botones de la app
+    lienzo.save(destino, quality=93)
+    return destino
+
+
+def test_movil(portada, destino=None):
+    """La guía §4: achicada al 25% tiene que leerse el gancho. Devuelve la ruta de la versión chica para mirarla."""
+    im = Image.open(portada)
+    chica = im.resize((im.width // 4, im.height // 4), Image.LANCZOS)
+    destino = destino or portada.replace(".jpg", "-25.jpg")
+    chica.save(destino, quality=90)
+    return destino
+
+
+def elegir_cuadro(video, descripcion, n=8):
+    """Gemini mira n cuadros del clip y elige el que mejor muestra 'descripcion' (la expresión propicia de alguien, o la
+    prueba) y el recorte. Devuelve (segundo, (x, y, w, h)) o None."""
+    import base64, json
+    from fx import ia
+    from vl.comun import cfg
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
+                               capture_output=True, text=True).stdout.strip() or 10)
+    partes, segs = [], []
+    for k in range(n):
+        t = 0.4 + (dur - 0.8) * k / max(1, n - 1)
+        tmp = "/tmp/_elige_%d.jpg" % k
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % t, "-i", video, "-frames:v", "1", "-vf", "scale=480:-2", tmp], check=True)
+        partes += [{"text": "Cuadro %d (segundo %.1f):" % (k, t)},
+                   {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(tmp, "rb").read()).decode()}}]
+        segs.append(t)
+    partes.append({"text": ("Elegí el cuadro que mejor muestra: %s. Para una portada: expresión fuerte y clara, cara grande, sin nada "
+                            "tapándola. Devolvé el recorte que deja SOLO eso (sin logos del canal ni otros recuadros), en proporciones "
+                            'del cuadro. JSON: {"cuadro": <n>, "recorte": [x, y, w, h]}') % descripcion})
+    try:
+        j, _ = ia.llamar(cfg(), partes, tipo="texto", temperatura=0.2, timeout=120)
+        k = int(j["cuadro"]); r = [float(x) for x in j["recorte"]]
+        return segs[k], tuple(r)
+    except Exception as e:
+        print("elegir_cuadro: %s" % str(e)[:150])
+        return None
+
+
+def portadas_del_video(carpeta, nombre, mini, cat_video):
+    """Arma las dos portadas desde la escaleta: mini = {"gancho": [l1, l2], "frase": "...", "opositor": {"clip", "expresion"},
+    "realidad": {"clip", "que_se_ve"}}. cat_video(cid) → ruta del video. Devuelve las rutas (y las de 25% para el test)."""
+    op, re_ = mini.get("opositor") or {}, mini.get("realidad") or {}
+    if not op.get("clip") or not re_.get("clip"):
+        return []
+    v1, v2 = cat_video(op["clip"]), cat_video(re_["clip"])
+    e1 = elegir_cuadro(v1, op.get("expresion") or "la cara del que habla con la expresión más fuerte") or (1.0, None)
+    e2 = elegir_cuadro(v2, re_.get("que_se_ve") or "la prueba de lo que se cuenta") or (1.0, None)
+    im1, im2 = cuadro(v1, e1[0], e1[1]), cuadro(v2, e2[0], e2[1])
+    g = mini.get("gancho") or [mini.get("titular") or ""]
+    a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"))
+    b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"))
+    return [a, b, test_movil(a), test_movil(b)]

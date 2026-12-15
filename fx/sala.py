@@ -298,7 +298,9 @@ FORMATO_ESCALETA = """{
                      "riesgo_legal": "BAJO|MEDIO|ALTO", "frase_textual_intocable": "...", "fuente_al_pie": "..."},
  "cta": "<un CTA del banco §2.4 según formato, en texto fijo al final>",
  "viralidad": {"gancho": <1-5>, "prueba": <1-5>, "compartibilidad": <1-5>},
- "miniatura": {"titular": "<3 palabras de golpe (regla 3-2-1), sin doble sentido>", "composicion": "<16:9 y 9:16 según §4: caras reales (cuadro del clip con la expresión propicia) + dato/objeto + contraste>"},
+ "miniatura": {"gancho": ["<línea 1: hasta 3 palabras de golpe>", "<línea 2 opcional, corta>"], "frase": "<SU frase, 2-5 palabras, textual>",
+               "opositor": {"clip": "<id donde se le ve la cara>", "expresion": "<qué expresión buscar: desesperado, indignado, sobrador…>"},
+               "realidad": {"clip": "<id donde se ve la prueba>", "que_se_ve": "<lo que tiene que verse: Milei atrás de Trump en la foto oficial…>"}},
  "falta_material": ["<lo que haría falta conseguir para que sea perfecto, si algo>"]
 }
 GLOBOS: con criterio, solo donde suman risa y sin cansar: 0 a 2 por video, nunca tapando la prueba.
