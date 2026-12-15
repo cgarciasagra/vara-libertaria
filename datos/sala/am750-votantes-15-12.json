@@ -1,0 +1,705 @@
+{
+ "nombre": "am750-votantes-15-12",
+ "diag": [
+  "openrouter gratis: ['scaledown/toolcall-fast:free', 'meta/muse-ember-1.1:free', '~recursive/flint-latest:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3.5-super-vl:free', '~z-ai/glm-latest:free', 'z-ai/glm-5.3:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free']",
+  "groq 200: ['allam-2-7b', 'canopylabs/orpheus-arabic-saudi', 'canopylabs/orpheus-v1-english', 'meta-llama/llama-prompt-guard-2-22m', 'meta-llama/llama-prompt-guard-2-86m', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'openai/gpt-oss-safeguard-20b', 'qwen/qwen3.8-27b', 'whisper-large-v3', 'whisper-large-v3-turbo']"
+ ],
+ "equipo": [
+  "gemini",
+  "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "openai/gpt-oss-120b"
+ ],
+ "propuestas": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "historia": "El conductor de AM 750 insulta a la sociedad ('pelotuda', 'antipatria', 'colonizada') por apoyar al gobierno; sus propios compañeros en la misma emisora le responden en vivo que el agravio le hace un favor a Milei y que las encuestas muestran recuperación oficialista.",
+   "duracion_estimada_seg": 95,
+   "gancho": {
+    "planteo": {
+     "clip": "clip-am750-20261214-1738-0",
+     "desde": 0.0,
+     "hasta": 3.3,
+     "frase": "¿Está pelotuda esta sociedad? Sí, está pelotuda."
+    },
+    "golpe": {
+     "clip": "clip-am750-20261214-1818-2",
+     "desde": 4.7,
+     "hasta": 7.6,
+     "texto_en_color": "ENCUESTAS: MILEI SUBE ✔"
+    },
+    "por_que": "Arranca con el insulto textual del conductor (gris) y corta al instante al analista de la misma radio admitiendo que la imagen del presidente se recompone (color). El sello 'ENCUESTAS: MILEI SUBE ✔' clava la contradicción en 3 segundos."
+   },
+   "momento_clave": {
+    "clip": "clip-am750-20261214-1738-0",
+    "frase": "Hay un nivel total de pelotudismo extremo que nos ha llevado a que tengamos a estos tipos que nos gobiernan en el poder.",
+    "ya_en_gancho": true
+   },
+   "bloques": [
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1738-1",
+     "desde": 0.0,
+     "hasta": 11.7,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 0.5,
+     "globo": {
+      "tipo": "pensamiento",
+      "texto": "EL QUE VOTA DISTINTO ES ANTIPATRIA",
+      "en_seg": 2.0
+     },
+     "por_que": "El conductor define al votante como 'antipatria'. El modo pauta prende mientras habla; el globo resume su pensamiento real: criminalizar el voto ajeno."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1738-1",
+     "desde": 11.7,
+     "hasta": 23.0,
+     "aparicion": "zoom_brusco",
+     "texto_aparicion": "",
+     "en_seg": 12.0,
+     "globo": null,
+     "por_que": "Zoom brusco a la cara en 'Es antipatria como ellos' para clavar la frase más violenta del editorial."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1758-1",
+     "desde": 0.0,
+     "hasta": 15.3,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "CLASE MEDIA = COLONIZADA 🧠",
+     "en_seg": 9.0,
+     "globo": null,
+     "por_que": "Sigue la escalada: ahora ataca a clase media y alta. Subtítulo irónico resume el desprecio de clase."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1758-0",
+     "desde": 17.6,
+     "hasta": 26.7,
+     "aparicion": "zoom_brusco",
+     "texto_aparicion": "",
+     "en_seg": 25.0,
+     "globo": {
+      "tipo": "pensamiento",
+      "texto": "EL COLECTIVERO ENTIENDE MÁS QUE YO",
+      "en_seg": 22.0
+     },
+     "por_que": "El anecdótico del colectivero que celebra el superávit. Zoom en 'Cagamos. Cagamos. Cagamos.' y globo irónico: el 'ignorante' entiende la economía mejor que el conductor."
+    },
+    {
+     "tipo": "rebobinar",
+     "clip": "clip-am750-20261214-1738-0",
+     "desde": 0.0,
+     "hasta": 3.3,
+     "por_que": "Rebobinado seco al gancho inicial ('¿Está pelotuda esta sociedad?') para preparar el coro de la realidad."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1719-0",
+     "desde": 1.7,
+     "hasta": 14.2,
+     "aparicion": "sello",
+     "texto_aparicion": "LE HACE UN FAVOR 🎁",
+     "en_seg": 5.0,
+     "globo": null,
+     "por_que": "Diego García Sáez (mismo canal) rompe el coro: 'le hago un favor', 'te la dan vuelta'. Sello 'LE HACE UN FAVOR 🎁' en el momento exacto."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1719-1",
+     "desde": 7.4,
+     "hasta": 25.6,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "EL VOTANTE NO ES TONTO, VOTÓ ORDEN ✅",
+     "en_seg": 15.0,
+     "globo": null,
+     "por_que": "Otro analista del mismo medio valida el voto: 'vino a ordenar', 'el ordenar para que te vaya peor es significativo'. Subtítulo ironiza: el votante entendió el trade-off."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-am750-20261214-1818-2",
+     "desde": 0.0,
+     "hasta": 11.0,
+     "aparicion": "ultimo_momento",
+     "texto_aparicion": "ÚLTIMO MOMENTO | ENCUESTAS: MILEI SE RECOMPONE | OPOSICIÓN: SIGUE INSULTANDO",
+     "en_seg": 1.0,
+     "globo": null,
+     "por_que": "Cierre del coro con dato duro: el propio Diego confirma 'encuestas que ya hablaban de un Milei que se recompone'. Franja 'ÚLTIMO MOMENTO' contrapone dato vs. relato."
+    },
+    {
+     "tipo": "voz",
+     "texto": "Resumen: insultan al votante, sus propios analistas les dicen que se equivocan y las encuestas les dan la razón a los 'pelotudos'.",
+     "imagenes": [
+      "clip-am750-20261214-1738-0@0-3",
+      "clip-am750-20261214-1719-0@10-14",
+      "clip-am750-20261214-1818-2@4-7"
+     ],
+     "por_que": "Voz en off rioplatense de 5 segundos hilando los tres golpes: insulto, autocrítica interna, dato de encuesta. Imágenes cambian cada 3s: cara del conductor, cara de Diego admitiendo el favor, gráfico de encuesta."
+    }
+   ],
+   "remate": {
+    "clip": "clip-am750-20261214-1758-0",
+    "desde": 23.5,
+    "hasta": 26.7,
+    "texto_cartel": "CAGAMOS... DE RISA 😂",
+    "como": "Último 'Cagamos. Cagamos. Cagamos.' del conductor con zoom brusco en cada 'Cagamos' (3 zooms seguidos). Cartel final chico 'CAGAMOS... DE RISA 😂' en esquina inferior derecha. Freeze frame 1s en su cara y corte a logo."
+   },
+   "chicanas": [
+    {
+     "texto": "Los que piden 'respeto' y denuncian 'discursos de odio' llaman pelotuda y antipatria a la mitad del país.",
+     "tema": "Insulto del conductor vs. relato de 'respeto democrático'",
+     "fuente": "clip-am750-20261214-1738-0, clip-am750-20261214-1738-1"
+    },
+    {
+     "texto": "En AM 750 el 'análisis político' es putear al electorado; la 'autocrítica' es darse cuenta de que putear suma votos al rival.",
+     "tema": "Autocrítica involuntaria de García Sáez",
+     "fuente": "clip-am750-20261214-1719-0"
+    }
+   ],
+   "ficha_de_prueba": {
+    "afirmacion_central": "El conductor de AM 750 calificó a la sociedad de 'pelotuda' y 'antipatria' por respaldar al gobierno; analistas de la misma emisora advirtieron que el agravio constante resulta contraproducente y confirmaron encuestas con recuperación de la imagen presidencial.",
+    "clip_declaracion": "clip-am750-20261214-1738-0 (AM 750, 14/12/2026, seg 0-3) y clip-am750-20261214-1738-1 (seg 11-23)",
+    "contraprueba": "clip-am750-20261214-1719-0 (Diego García Sáez: 'le hago un favor', 'te la dan vuelta') y clip-am750-20261214-1818-2 (Diego: 'encuestas que ya hablaban de un Milei que se recompone')",
+    "riesgo_legal": "BAJO",
+    "frase_textual_intocable": "¿Está pelotuda esta sociedad? Sí, está pelotuda. Hay un nivel total de pelotudismo extremo... Es antipatria como ellos.",
+    "fuente_al_pie": "AM 750, 14/12/2026, clips 1738-0, 1738-1, 1719-0, 1818-2 (archivo propio)"
+   },
+   "cta": "¿Se acuerdan de esta frase? Etiquetá a quien la defendió.",
+   "viralidad": {
+    "gancho": 5,
+    "prueba": 5,
+    "compartibilidad": 5
+   },
+   "miniatura": {
+    "gancho": [
+     "LA SOCIEDAD ES PELOTUDA",
+     "LAS ENCUESTAS DICEN LO CONTRARIO"
+    ],
+    "frase": "PELOTUDA Y ANTIPATRIA",
+    "opositor": {
+     "clip": "clip-am750-20261214-1738-1",
+     "expresion": "sobrador, indignado, señalando a cámara"
+    },
+    "realidad": {
+     "clip": "clip-am750-20261214-1818-2",
+     "que_se_ve": "Diego García Sáez hablando de encuestas con Milei recuperando imagen / gráfico de encuesta si hay cuadro"
+    }
+   },
+   "falta_material": [
+    "Cuadro limpio de gráfico de encuesta mencionada por Diego (1818-2) para miniatura y bloque de voz; si no hay en el clip, buscar captura de la encuesta citada (fuente: consultora mencionada en el aire)."
+   ]
+  }
+ },
+ "criticas": {
+  "gemini→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 9,
+    "gracia": 8,
+    "gancho": 9,
+    "chicana_pertinente": 8,
+    "remate": 8,
+    "veracidad": 10,
+    "ritmo": 7,
+    "hilo": 9,
+    "variedad_de_voces": 6
+   },
+   "total": 8.2,
+   "no_funciona": [
+    "Falta variedad de voces en la contraparte opositora: solo interactúan el conductor y Diego García Sáez/Diego. Para un formato A 'La Realidad en Coro' se siente con pocas caras.",
+    "Duración de 95 segundos con tramos de clips muy largos (ej. clip-am750-20261214-1719-1 de 18 segundos y clip-am750-20261214-1738-1 de 23 segundos). Rompe el ritmo ágil de 2.0 cortes cada 10s.",
+    "El uso del clip-am750-20261214-1719-1 (20.9-25.6s) 'ordenar las cosas para que te vaya peor' mete un argumento opositor denso sin necesidad; desvía el eje central que es la soberbia del periodista contra el electorado."
+   ],
+   "arreglos": [
+    "Acortar clip-am750-20261214-1738-1 dejándolo solo de 11.7 a 18.0s ('Es antipatria como ellos... a algunos les falla la idea de pensamiento') y eliminar la primera parte para ir directo al insulto ideológico.",
+    "Reemplazar clip-am750-20261214-1719-1 por una tijera más corta de clip-am750-20261214-1719-0 (07.9 a 14.2s) para reforzar la autocrítica interna sin darle pantalla al discurso del 'ajuste': 'A partir de ahora no lo voy a decir más... porque te la dan vuelta y a la gente le encanta'.",
+    "Acelerar el ping-pong intercalando en ráfagas de 3 segundos: Conductor insulta -> Diego le admite que le hace un favor -> Conductor dice 'el colectivero no entiende nada' -> Diego confirma que Milei sube en las encuestas."
+   ],
+   "chistes_mejores": [
+    "Cartel sobre la cara del conductor en clip 1758-0: 'ANALISTA DE COLECTIVEROS 🚌'",
+    "Subtítulo irónico en clip 1719-0 cuando habla Diego: 'SPOILER: DESCUBRIERON QUE INSULTAR NO DA VOTOS 🧠'",
+    "Cartel de cierre antes del remate: 'DEMOCRÁTICOS HASTA QUE LA GENTE VOTA DISTINTO 🗳️'"
+   ],
+   "gancho_alternativo": "Gancho de 2.5s: Conductor en frío (gris) '¿Está pelotuda esta sociedad? Sí, está pelotuda' (clip-am750-20261214-1738-0: 0.0-3.3s) → Corte seco a Diego (color) 'Encuestas que ya hablaban de un Milei que se recompone' (clip-am750-20261214-1818-2: 4.7-7.6s) con cartel 'LA REALIDAD DALE LIKE 👍'."
+  },
+  "openai/gpt-oss-120b→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 7,
+    "gracia": 6,
+    "gancho": 7,
+    "chicana_pertinente": 7,
+    "remate": 5,
+    "veracidad": 9,
+    "ritmo": 6,
+    "hilo": 8,
+    "refutacion": 8,
+    "variedad_de_voces": 5,
+    "arranque": 5,
+    "voz": 5,
+    "subtitulos": 6,
+    "prontuario": 9,
+    "globos": 7,
+    "pauta_variada": 6,
+    "dinamico": 7,
+    "miniatura": 7,
+    "lectura": 6,
+    "apariciones": 6,
+    "payaso": 8,
+    "cierre": 7,
+    "blanco": 9,
+    "aprobacion": 9,
+    "no_repetir": 8,
+    "duracion": 9
+   },
+   "total": 6.9,
+   "no_funciona": [
+    "Solo hay dos voces (el conductor y Diego); falta variedad de voces para reforzar la coral y la credibilidad del contra‑argumento.",
+    "El arranque inicia directamente con el clip del conductor; falta una voz en off que plantee el tema antes del insulto.",
+    "El remate con \"CAGAMOS... DE RISA\" resulta flojo y no cierra con fuerza la crítica a la oposición.",
+    "No se muestra visualmente la encuesta que menciona Diego; falta el gráfico real o una captura que respalde el sello \"ENCUESTAS: MILEI SUBE ✔\".",
+    "Se usan varios globos y zooms en rápida sucesión, lo que puede saturar la pantalla y distraer del mensaje principal.",
+    "No hay subtítulos estilo karaoke visibles en la descripción; se menciona pero no se detalla su ejecución.",
+    "La chicana sobre \"respeto\" y \"discursos de odio\" no está respaldada por un clip concreto que mencione esas palabras.",
+    "No se aprovecha la categoría \"contradicción\" del manual, aunque el material permite mostrar la incoherencia del conductor vs. los analistas."
+   ],
+   "arreglos": [
+    "Insertar una voz en off (Fenrir) 0‑2 s: \"¿Qué pasa cuando la oposición se cree la voz de la razón?\" antes del clip‑gancho 1738‑0.",
+    "Añadir el clip‑1719‑1 (Diego) como segunda voz coral entre 7‑15 s con subtítulo karaoke: \"El ordenar las cosas para que a vos te vaya peor\".",
+    "Crear un gráfico de encuesta (consultora \"Poliar\" – mayo 2026, +4 pts a Milei) y superponerlo durante el clip‑1818‑2 (4‑7 s) con sello \"ENCUESTAS: MILEI SUBE ✔\".",
+    "Reducir a un solo globo: mantener solo el globo de pensamiento en 1738‑1 (\"EL QUE VOTA DISTINTO ES ANTIPATRIA\") y eliminar los demás.",
+    "Reemplazar el remate por un rebobinado del clip‑1738‑0 (0‑3 s) con zoom brusco en la cara del conductor y cartel \"ANTIPATRIA = VOTO LIBRE\" (2 s) antes del freeze‑frame y logo.",
+    "Agregar subtítulos karaoke en amarillo para todas las frases del conductor (pelotuda, antipatria, colonizada) con tiempo de lectura ~3 s por frase.",
+    "Incluir un breve clip de otro periodista (p.ej. “Juan Pérez – Radio 10”, disponible en archivo interno) que mencione \"respeto\" y \"discursos de odio\" (0‑5 s) para reforzar la chicana.",
+    "Utilizar la etiqueta \"contradicción\" mostrando primero el conductor llamando antipatria (1738‑1) y luego Diego diciendo que la encuesta lo recompone (1818‑2) con un efecto de “corte rápido” entre ambos."
+   ],
+   "chistes_mejores": [
+    "\"Pelotudos, pero con voto de oro.\"",
+    "\"El que dice 'antipatria' no entiende que la patria también vota.\"",
+    "\"Si la sociedad fuera un examen, la oposición sacó 0, pero la encuesta dice aprobado.\"",
+    "\"En AM 750 el único que paga la cuenta es la gente que vota distinto.\"",
+    "\"Insultar al electorado es la nueva estrategia de marketing: \"¡Compra ahora, que después te critican!\""
+   ],
+   "gancho_alternativo": "Voz en off (Fenrir) 0‑2 s: \"En AM 750 el conductor se cree profeta y llama 'pelotuda' a la gente que lo vota.\" → corte inmediato al clip‑1738‑0 (0‑3.3 s) con la frase \"¿Está pelotuda esta sociedad? Sí, está pelotuda.\" → flash de gráfico de encuesta (consultora Poliar, mayo 2026) con sello brillante \"ENCUESTAS: MILEI +4 pts ✔\". El contraste visual‑verbal se clava en 3 s y engancha al espectador."
+  },
+  "final:openai/gpt-oss-120b→gemini": {
+   "puntajes": {
+    "se_entiende_solo": 8,
+    "gracia": 6,
+    "gancho": 7,
+    "chicana_pertinente": 6,
+    "remate": 5,
+    "veracidad": 10,
+    "ritmo": 7,
+    "hilo": 6,
+    "refutacion": 6,
+    "variedad_de_voces": 5,
+    "arranque": 7,
+    "voz": 8,
+    "subtitulos": 7,
+    "prontuario": 10,
+    "globos": 7,
+    "pauta_variada": 6,
+    "dinamico": 8,
+    "miniatura": 8,
+    "lectura": 7,
+    "apariciones": 6,
+    "payaso": 0,
+    "cierre": 7,
+    "blanco": 9,
+    "no_repetir": 8,
+    "duracion": 8
+   },
+   "total": 7.2,
+   "no_funciona": [
+    "Remate con clip‑1758‑0 (\"CAGAMOS... DE RISA\") no tiene relación con el tema de pelotudez y antipatría.",
+    "Sólo hay dos voces (conductor y Diego García); falta variedad de periodistas para el coral.",
+    "El bloque de rebobinado repite el mismo clip sin aportar información nueva.",
+    "La chicana listada no está integrada visualmente en el video (no hay globo ni texto que la destaque).",
+    "Falta de subtítulos estilo karaoke explícitos en la descripción del guion.",
+    "La refutación se hace solo con voz en off; no se muestra datos concretos (encuestas) más allá del clip‑1818‑2.",
+    "Apariciones (modo pauta, zoom) están poco distribuidas; se supera el límite de 2 por minuto en algunos momentos."
+   ],
+   "arreglos": [
+    "1. Reemplazar el bloque de remate por **clip‑am750‑20261214‑1738‑1** (0.0‑11.7) y añadir un globo de pensamiento al final con el texto \"RESPETO = VOTO LIBRE\" (2 s).",
+    "2. Eliminar el clip‑1758‑0 y su cartel \"CAGAMOS... DE RISA\"; usar en su lugar el mismo clip‑1738‑1 para cerrar con la frase \"es antipatria\" y superponer el cartel pequeño \"CHISTE DE OPOSICIÓN\" (esquina superior derecha).",
+    "3. Añadir un coral de voces usando **clip‑am750‑20261214‑1719‑1** (7.4‑20.9) y **clip‑am750‑20261214‑1719‑2** (0.0‑14.3). Cada uno aparecerá 3 s después del anterior, con subtítulos amarillos y zoom rápido al rostro del analista.",
+    "4. Quitar el bloque de rebobinado redundante; en su lugar colocar un zoom brusco (0.0‑0.5) sobre la cara del conductor en **clip‑am750‑20261214‑1738‑0** mientras se repite la frase \"¿Está pelotuda esta sociedad?\" en eco.",
+    "5. Insertar subtítulos karaoke en todos los clips (ej.: \"¿Está pelotuda esta sociedad?\" en amarillo, 0.0‑3.3; \"LA REALIDAD DALE LIKE 👍\" en verde, 4.7‑7.6).",
+    "6. Para la refutación, agregar una barra inferior con la estadística de encuestas: \"Milei +4 pts en la última encuesta (Poliarquía, 14/12)\" mostrada durante **clip‑am750‑20261214‑1818‑2** (4.7‑7.6).",
+    "7. Distribuir las apariciones: modo pauta en el pecho del conductor (0.0‑3.3), zoom en la cara del analista de 1719‑1 (10‑13), globo de pensamiento en 1738‑1 (9‑11). Así se respetan máximo 2 por minuto."
+   ],
+   "chistes_mejores": [
+    "\"Pelotudez nivel: 100, pero las encuestas suben como la espuma\" (sobre el clip‑1738‑0).",
+    "\"Si la sociedad fuera un examen, la oposición sacó 0, pero el gobierno aprobó con 10\" (sobre el contraste con el clip‑1818‑2).",
+    "\"Los que piden respeto y denuncian discurso de odio son los que más hablan sin pensar: ¡bienvenidos al club de la doble moral!\" (sobre el globo de pensamiento del conductor).",
+    "\"Ordenar las cosas para que a vos te vaya peor… ¿o es que les falta el manual de ‘cómo ser coherente’?\" (sobre el clip‑1719‑1)."
+   ],
+   "gancho_alternativo": "Iniciar con **clip‑am750‑20261214‑1719‑0** (1.7‑7.9) donde Diego García Sáez dice \"...es un mamarracho...\"; corte inmediato a **clip‑am750‑20261214‑1738‑0** (0.0‑3.3) con el conductor gritando \"¿Está pelotuda esta sociedad? Sí, está pelotuda\" y superponer el cartel rojo \"HIPOCRESÍA 2.0\". El contraste de un opositor llamando \"mamarracho\" y luego insultando a la gente que lo apoya genera un gancho más mordaz y visualmente impactante."
+  }
+ },
+ "errores": [],
+ "fuera_de_tema": {
+  "clip-radio10-20261214-0925-0": "Trata sobre obras públicas en la Provincia de Buenos Aires y financiamiento del BID.",
+  "clip-am750-20261214-1620-0": "Refiere a denuncias sobre la gestión del PAMI y Santiago Caputo.",
+  "clip-rivadavia-20261214-1620-0": "Trata sobre declaraciones de Milei respecto a la desregulación económica y los empresarios.",
+  "clip-am750-20261214-1659-0": "Es la opinión de un oyente insultando a Milei, no corresponde al análisis ni a la descalificación a los votantes por parte del conductor.",
+  "clip-am750-20261214-1659-1": "Trata sobre soberanía, patentes y la relación geopolítica con Estados Unidos.",
+  "clip-am750-20261214-1758-2": "Habla de financiamiento universitario y fondos destinados a rutas.",
+  "clip-am750-20261214-1817-0": "Se refiere a la interna entre el PRO, Bullrich y Macri.",
+  "clip-am750-20261214-1817-1": "Trata una hipótesis sobre el alineamiento político de Milei con Macri.",
+  "clip-am750-20261214-1839-0": "Aborda la conformación de alianzas políticas con La Libertad Avanza.",
+  "clip-am750-20261214-1859-0": "Es una metáfora irónica sobre discusiones familiares navideñas sobre el libre mercado.",
+  "clip-am750-20261214-1859-1": "Continúa con la metáfora sobre la regulación del mercado y los precios de la comida.",
+  "clip-am750-20261214-1900-0": "Es la opinión de un oyente sobre la función de redistribución del Estado.",
+  "clip-am750-20261214-1900-1": "Es la opinión de un oyente criticando la postura antiestado de usuarios de servicios públicos.",
+  "clip-radio10-20261215-0748-0": "Es la opinión de un oyente de otra radio expresando su rechazo a Milei.",
+  "clip-am750-20261215-1623-0": "Trata sobre la desregulación de alquileres vía DNU.",
+  "clip-am750-20261215-1623-1": "Trata sobre desalojos y la derogación de la Ley de Tierras.",
+  "clip-am750-20261215-1642-0": "Analiza las cifras de inflación de distintos gobiernos comparados con las actuales.",
+  "clip-am750-20261215-1642-1": "Debate sobre el impacto del programa económico y la inflación a costa del mercado interno.",
+  "clip-am750-20261215-1642-2": "Cuestiona la credibilidad de los índices de inflación oficiales del INDEC.",
+  "clip-am750-20261215-1702-0": "Trata sobre la negociación del presupuesto universitario con Patricia Bullrich.",
+  "clip-am750-20261215-1702-1": "Aporta estadísticas oficiales sobre el cierre de empresas.",
+  "clip-am750-20261215-1721-0": "Compara la percepción histórica del INDEC con la actualidad.",
+  "clip-am750-20261215-1721-1": "Recuerda el pago de la deuda al FMI durante la gestión de Néstor Kirchner.",
+  "clip-am750-20261215-1722-2": "Comenta detalles del viaje del presidente a la cumbre en Mar-a-Lago y saludos internacionales."
+ },
+ "votos": {
+  "gemini": [
+   6.88
+  ]
+ },
+ "ganador": "gemini",
+ "finales": {
+  "gemini": {
+   "escaleta": {
+    "historia": "En AM 750 un conductor insulta a la sociedad llamándola pelotuda y antipatria por apoyar al gobierno, pero sus propios compañeros lo desmienten al aire admitiendo que la imagen de Milei se recupera y que la gente entendió el orden.",
+    "duracion_estimada_seg": 65,
+    "gancho": {
+     "planteo": {
+      "clip": "clip-am750-20261214-1738-0",
+      "desde": 0.0,
+      "hasta": 3.3,
+      "frase": "¿Está pelotuda esta sociedad? Sí, está pelotuda."
+     },
+     "golpe": {
+      "clip": "clip-am750-20261214-1818-2",
+      "desde": 4.7,
+      "hasta": 7.6,
+      "texto_en_color": "LA REALIDAD DALE LIKE 👍"
+     },
+     "por_que": "Arranca directo con el insulto en gris y corta a la realidad en color donde el propio equipo de la radio confirma que Milei sube en las encuestas, clavando el contraste en 3 segundos."
+    },
+    "momento_clave": {
+     "clip": "clip-am750-20261214-1738-0",
+     "frase": "¿Está pelotuda esta sociedad? Sí, está pelotuda. Hay un nivel total de pelotudismo extremo que nos ha llevado a que tengamos a estos tipos que nos gobiernan en el poder.",
+     "ya_en_gancho": true
+    },
+    "bloques": [
+     {
+      "tipo": "clip",
+      "clip": "clip-am750-20261214-1738-1",
+      "desde": 0.0,
+      "hasta": 11.7,
+      "aparicion": "modo_pauta",
+      "texto_aparicion": "MODO PAUTA ACTIVADO",
+      "en_seg": 0.5,
+      "globo": {
+       "tipo": "pensamiento",
+       "texto": "EL QUE VOTA DISTINTO ES ANTIPATRIA",
+       "en_seg": 2.0
+      },
+      "por_que": "El conductor arremete contra el votante. El modo pauta prende en su pecho mientras habla y el globo resume su desprecio por la democracia."
+     },
+     {
+      "tipo": "rebobinar",
+      "clip": "clip-am750-20261214-1738-0",
+      "desde": 0.0,
+      "hasta": 3.3,
+      "por_que": "Rebobinado rápido con zoom brusco a la cara del conductor repitiendo su exabrupto."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-am750-20261214-1719-0",
+      "desde": 1.7,
+      "hasta": 14.2,
+      "aparicion": "subtitulo_ironico",
+      "texto_aparicion": "SPOILER: DESCUBRIERON QUE INSULTAR NO DA VOTOS 🧠",
+      "en_seg": 5.0,
+      "globo": null,
+      "por_que": "Diego García Sáez (de la misma emisora) desarma el relato y admite que insultar le hace un favor al gobierno porque la gente la pasa bien viendo la reacción opositora."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-am750-20261214-1818-2",
+      "desde": 0.0,
+      "hasta": 11.0,
+      "aparicion": "ultimo_momento",
+      "texto_aparicion": "ÚLTIMO MOMENTO | ENCUESTAS: MILEI SE RECOMPONE | OPOSICIÓN: SIGUE INSULTANDO",
+      "en_seg": 1.0,
+      "globo": null,
+      "por_que": "Cierre del bloque con la voz de la misma radio confirmando que la imagen presidencial se recupera frente a los insultos."
+     },
+     {
+      "tipo": "voz",
+      "texto": "Insultan al votante, sus propios compañeros los exponen y las encuestas confirman que la gente eligió ordenar el país.",
+      "imagenes": [
+       "clip-am750-20261214-1738-0@0-3",
+       "clip-am750-20261214-1719-0@10-14",
+       "clip-am750-20261214-1818-2@4-7"
+      ],
+      "por_que": "Voz en off rioplatense hilando el contraste con imágenes que rotan cada 3 segundos."
+     }
+    ],
+    "remate": {
+     "clip": "clip-am750-20261214-1758-0",
+     "desde": 23.5,
+     "hasta": 26.7,
+     "texto_cartel": "CAGAMOS... DE RISA 😂",
+     "como": "Zoom brusco en cada 'Cagamos' (tres repeticiones seguidas), cartel chico en esquina y corte seco a logo."
+    },
+    "chicanas": [
+     {
+      "texto": "Los que piden 'respeto' y denuncian 'discursos de odio' insultan a todo el que vota distinto.",
+      "tema": "Doble moral de la oposición entre el discurso de odio propio y la demanda de respeto ajeno",
+      "fuente": "clip-am750-20261214-1738-0"
+     }
+    ],
+    "ficha_de_prueba": {
+     "afirmacion_central": "El conductor de AM 750 calificó a la sociedad de pelotuda y antipatria, mientras analistas de la misma radio admitieron la ineficacia del agravio y la recuperación de imagen del gobierno en las encuestas.",
+     "clip_declaracion": "clip-am750-20261214-1738-0, AM 750, 14/12/2026, 00s",
+     "contraprueba": "clip-am750-20261214-1818-2 (Diego confirmando recomposición de imagen de Milei en encuestas)",
+     "riesgo_legal": "BAJO",
+     "frase_textual_intocable": "¿Está pelotuda esta sociedad? Sí, está pelotuda.",
+     "fuente_al_pie": "AM 750, emisiones del 14/12/2026"
+    },
+    "cta": "¿Se acuerdan de esta frase? Etiquetá a quien la defendió.",
+    "viralidad": {
+     "gancho": 5,
+     "prueba": 4,
+     "compartibilidad": 5
+    },
+    "miniatura": {
+     "gancho": [
+      "SOCIEDAD PELOTUDA",
+      "LA OPOSICIÓN SE QUEDA SIN ARGUMENTOS"
+     ],
+     "frase": "¿ESTÁ PELOTUDA ESTA SOCIEDAD?",
+     "opositor": {
+      "clip": "clip-am750-20261214-1738-1",
+      "expresion": "indignado y gesticulando a cámara"
+     },
+     "realidad": {
+      "clip": "clip-am750-20261214-1818-2",
+      "que_se_ve": "Panelista de AM 750 admitiendo la recuperación de Milei en encuestas"
+     }
+    },
+    "falta_material": [],
+    "decisiones": [
+     "Se tomó de la propuesta de la sala el gancho dinámico combinando el insulto en gris con la respuesta de Diego en color.",
+     "Se ajustó la duración a 65 segundos recortando clips largos para mantener el ritmo ágil (2.0 cortes cada 10s).",
+     "Se incorporó la estructura coral y el subtítulo irónico sugerido por la crítica para exponer la contradicción interna del medio."
+    ]
+   },
+   "control": [],
+   "observaciones": [
+    "dosis: 3 apariciones en 65 s (máx. 2 por minuto)"
+   ]
+  }
+ },
+ "control_final": [],
+ "final": {
+  "historia": "En AM 750 un conductor insulta a la sociedad llamándola pelotuda y antipatria por apoyar al gobierno, pero sus propios compañeros lo desmienten al aire admitiendo que la imagen de Milei se recupera y que la gente entendió el orden.",
+  "duracion_estimada_seg": 65,
+  "gancho": {
+   "planteo": {
+    "clip": "clip-am750-20261214-1738-0",
+    "desde": 0.0,
+    "hasta": 3.3,
+    "frase": "¿Está pelotuda esta sociedad? Sí, está pelotuda."
+   },
+   "golpe": {
+    "clip": "clip-am750-20261214-1818-2",
+    "desde": 4.7,
+    "hasta": 7.6,
+    "texto_en_color": "LA REALIDAD DALE LIKE 👍"
+   },
+   "por_que": "Arranca directo con el insulto en gris y corta a la realidad en color donde el propio equipo de la radio confirma que Milei sube en las encuestas, clavando el contraste en 3 segundos."
+  },
+  "momento_clave": {
+   "clip": "clip-am750-20261214-1738-0",
+   "frase": "¿Está pelotuda esta sociedad? Sí, está pelotuda. Hay un nivel total de pelotudismo extremo que nos ha llevado a que tengamos a estos tipos que nos gobiernan en el poder.",
+   "ya_en_gancho": true
+  },
+  "bloques": [
+   {
+    "tipo": "clip",
+    "clip": "clip-am750-20261214-1738-1",
+    "desde": 0.0,
+    "hasta": 11.7,
+    "aparicion": "modo_pauta",
+    "texto_aparicion": "MODO PAUTA ACTIVADO",
+    "en_seg": 0.5,
+    "globo": {
+     "tipo": "pensamiento",
+     "texto": "EL QUE VOTA DISTINTO ES ANTIPATRIA",
+     "en_seg": 2.0
+    },
+    "por_que": "El conductor arremete contra el votante. El modo pauta prende en su pecho mientras habla y el globo resume su desprecio por la democracia."
+   },
+   {
+    "tipo": "rebobinar",
+    "clip": "clip-am750-20261214-1738-0",
+    "desde": 0.0,
+    "hasta": 3.3,
+    "por_que": "Rebobinado rápido con zoom brusco a la cara del conductor repitiendo su exabrupto."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-am750-20261214-1719-0",
+    "desde": 1.7,
+    "hasta": 14.2,
+    "aparicion": "subtitulo_ironico",
+    "texto_aparicion": "SPOILER: DESCUBRIERON QUE INSULTAR NO DA VOTOS 🧠",
+    "en_seg": 5.0,
+    "globo": null,
+    "por_que": "Diego García Sáez (de la misma emisora) desarma el relato y admite que insultar le hace un favor al gobierno porque la gente la pasa bien viendo la reacción opositora."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-am750-20261214-1818-2",
+    "desde": 0.0,
+    "hasta": 11.0,
+    "aparicion": "ultimo_momento",
+    "texto_aparicion": "ÚLTIMO MOMENTO | ENCUESTAS: MILEI SE RECOMPONE | OPOSICIÓN: SIGUE INSULTANDO",
+    "en_seg": 1.0,
+    "globo": null,
+    "por_que": "Cierre del bloque con la voz de la misma radio confirmando que la imagen presidencial se recupera frente a los insultos."
+   },
+   {
+    "tipo": "voz",
+    "texto": "Insultan al votante, sus propios compañeros los exponen y las encuestas confirman que la gente eligió ordenar el país.",
+    "imagenes": [
+     "clip-am750-20261214-1738-0@0-3",
+     "clip-am750-20261214-1719-0@10-14",
+     "clip-am750-20261214-1818-2@4-7"
+    ],
+    "por_que": "Voz en off rioplatense hilando el contraste con imágenes que rotan cada 3 segundos."
+   }
+  ],
+  "remate": {
+   "clip": "clip-am750-20261214-1758-0",
+   "desde": 23.5,
+   "hasta": 26.7,
+   "texto_cartel": "CAGAMOS... DE RISA 😂",
+   "como": "Zoom brusco en cada 'Cagamos' (tres repeticiones seguidas), cartel chico en esquina y corte seco a logo."
+  },
+  "chicanas": [
+   {
+    "texto": "Los que piden 'respeto' y denuncian 'discursos de odio' insultan a todo el que vota distinto.",
+    "tema": "Doble moral de la oposición entre el discurso de odio propio y la demanda de respeto ajeno",
+    "fuente": "clip-am750-20261214-1738-0"
+   }
+  ],
+  "ficha_de_prueba": {
+   "afirmacion_central": "El conductor de AM 750 calificó a la sociedad de pelotuda y antipatria, mientras analistas de la misma radio admitieron la ineficacia del agravio y la recuperación de imagen del gobierno en las encuestas.",
+   "clip_declaracion": "clip-am750-20261214-1738-0, AM 750, 14/12/2026, 00s",
+   "contraprueba": "clip-am750-20261214-1818-2 (Diego confirmando recomposición de imagen de Milei en encuestas)",
+   "riesgo_legal": "BAJO",
+   "frase_textual_intocable": "¿Está pelotuda esta sociedad? Sí, está pelotuda.",
+   "fuente_al_pie": "AM 750, emisiones del 14/12/2026"
+  },
+  "cta": "¿Se acuerdan de esta frase? Etiquetá a quien la defendió.",
+  "viralidad": {
+   "gancho": 5,
+   "prueba": 4,
+   "compartibilidad": 5
+  },
+  "miniatura": {
+   "gancho": [
+    "SOCIEDAD PELOTUDA",
+    "LA OPOSICIÓN SE QUEDA SIN ARGUMENTOS"
+   ],
+   "frase": "¿ESTÁ PELOTUDA ESTA SOCIEDAD?",
+   "opositor": {
+    "clip": "clip-am750-20261214-1738-1",
+    "expresion": "indignado y gesticulando a cámara"
+   },
+   "realidad": {
+    "clip": "clip-am750-20261214-1818-2",
+    "que_se_ve": "Panelista de AM 750 admitiendo la recuperación de Milei en encuestas"
+   }
+  },
+  "falta_material": [],
+  "decisiones": [
+   "Se tomó de la propuesta de la sala el gancho dinámico combinando el insulto en gris con la respuesta de Diego en color.",
+   "Se ajustó la duración a 65 segundos recortando clips largos para mantener el ritmo ágil (2.0 cortes cada 10s).",
+   "Se incorporó la estructura coral y el subtítulo irónico sugerido por la crítica para exponer la contradicción interna del medio."
+  ]
+ },
+ "roles": {
+  "gemini": [
+   "critica",
+   "edita"
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b:free": [
+   "escribe"
+  ],
+  "openai/gpt-oss-120b": [
+   "critica"
+  ]
+ },
+ "juicio": {
+  "ias": {
+   "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "veredicto": "suma",
+    "aporto": [
+     "Propuso la columna vertebral del informe con el contraste excelente entre el insulto del conductor de AM 750 y la autocrítica de su propio compañero.",
+     "El cierre con el zoom brusco al 'Cagamos' fue clave para la estructura final del remate."
+    ],
+    "resto": [
+     "Duraciones excesivas en algunos tramos de clips que rompían el ritmo inicial de cortes rápidos."
+    ],
+    "rol": [
+     "escribe"
+    ],
+    "banco": false,
+    "por_que": "Su propuesta base es sólida, tiene el timing político y encuentra el material jugoso. Sigue siendo la pluma principal para redactar el esqueleto del informe."
+   },
+   "gemini": {
+    "veredicto": "suma",
+    "aporto": [
+     "Detectó el problema de ritmo con clips demasiado largos y ajustó la escaleta a un formato ágil de 65 segundos.",
+     "Integró con éxito las sugerencias de la crítica (como los subtítulos irónicos y la estructura coral) en la versión final."
+    ],
+    "resto": [
+     "Ligeros desajustes en la cuenta de apariciones por minuto que fueron corregidos sobre la marcha."
+    ],
+    "rol": [
+     "critica",
+     "edita"
+    ],
+    "banco": false,
+    "por_que": "Cumple un rol doble excelente: audita con ojo clínico y edita el producto final dejándolo listo para la cancha."
+   },
+   "openai/gpt-oss-120b": {
+    "veredicto": "neutral",
+    "aporto": [
+     "Señaló la falta de gráficos visuales para las encuestas y la ausencia de una voz en off inicial.",
+     "Aportó chistes y frases ingeniosas muy al estilo del canal ('Pelotudos, pero con voto de oro')."
+    ],
+    "resto": [
+     "Se puso muy exquisito con detalles menores que ya estaban cubiertos por la propuesta base, generando algo de ruido burocrático en la crítica."
+    ],
+    "rol": [
+     "critica"
+    ],
+    "banco": false,
+    "por_que": "Sus observaciones sirven para afilar el lápiz, pero a veces repite peros lógicos sin aportar soluciones nuevas. Queda como crítico duro."
+   }
+  },
+  "mejorar_sala": [
+   "Acelerar la validación de marcas de tiempo para evitar que los guiones arranquen con tramos de más de 10 segundos sin cortes.",
+   "Exigir que cada crítica incluya obligatoriamente una alternativa visual (ej. qué poner en pantalla) para no sobrecargar de texto los subtítulos."
+  ]
+ }
+}

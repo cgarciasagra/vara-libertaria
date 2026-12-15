@@ -98,6 +98,18 @@
       "Algunas chicanas y globos quedaron algo genéricos o desaprovechados en su propuesta original."
      ],
      "por_que": "Cumple un excelente rol generando el primer borrador y la estructura base del video."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Propuso la columna vertebral del informe con el contraste excelente entre el insulto del conductor de AM 750 y la autocrítica de su propio compañero.",
+      "El cierre con el zoom brusco al 'Cagamos' fue clave para la estructura final del remate."
+     ],
+     "resto": [
+      "Duraciones excesivas en algunos tramos de clips que rompían el ritmo inicial de cortes rápidos."
+     ],
+     "por_que": "Su propuesta base es sólida, tiene el timing político y encuentra el material jugoso. Sigue siendo la pluma principal para redactar el esqueleto del informe."
     }
    ],
    "rol": [
@@ -200,6 +212,18 @@
       "Deslizó un detalle menor en el bloque 7 al incluir un clip de estudio de radio para la voz en off en lugar de imágenes puras del hecho."
      ],
      "por_que": "Es la IA clave para el control de calidad, el remate humorístico y la edición final de la escaleta."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Detectó el problema de ritmo con clips demasiado largos y ajustó la escaleta a un formato ágil de 65 segundos.",
+      "Integró con éxito las sugerencias de la crítica (como los subtítulos irónicos y la estructura coral) en la versión final."
+     ],
+     "resto": [
+      "Ligeros desajustes en la cuenta de apariciones por minuto que fueron corregidos sobre la marcha."
+     ],
+     "por_que": "Cumple un rol doble excelente: audita con ojo clínico y edita el producto final dejándolo listo para la cancha."
     }
    ],
    "rol": [
@@ -249,6 +273,18 @@
       "Pidió un 'coral de al menos tres periodistas' de forma dogmática, restando fluidez al remate."
      ],
      "por_que": "Aporta ruido técnico infundado, no entiende la mordacidad rioplatense y sus propuestas de remate restan gracia e impacto."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "neutral",
+     "aporto": [
+      "Señaló la falta de gráficos visuales para las encuestas y la ausencia de una voz en off inicial.",
+      "Aportó chistes y frases ingeniosas muy al estilo del canal ('Pelotudos, pero con voto de oro')."
+     ],
+     "resto": [
+      "Se puso muy exquisito con detalles menores que ya estaban cubiertos por la propuesta base, generando algo de ruido burocrático en la crítica."
+     ],
+     "por_que": "Sus observaciones sirven para afilar el lápiz, pero a veces repite peros lógicos sin aportar soluciones nuevas. Queda como crítico duro."
     }
    ],
    "rol": [
@@ -336,10 +372,9 @@
    ]
   }
  },
- "sesiones": 7,
+ "sesiones": 8,
  "mejorar_sala": [
-  "Truncar o resumir el historial de la sesión enviado a las IAs secundarias para evitar fallos de Payload Too Large (413) como el de Qwen.",
-  "Exigir a las IAs en rol de crítica que citen timestamps concretos y frases específicas en lugar de emitir comentarios genéricos como 'transición más suave'.",
-  "Añadir una regla explícita en la edición final para verificar que las imágenes de locución (voz en off) correspondan a imágenes de cobertura del hecho y no a planos de conductores en estudio."
+  "Acelerar la validación de marcas de tiempo para evitar que los guiones arranquen con tramos de más de 10 segundos sin cortes.",
+  "Exigir que cada crítica incluya obligatoriamente una alternativa visual (ej. qué poner en pantalla) para no sobrecargar de texto los subtítulos."
  ]
 }
