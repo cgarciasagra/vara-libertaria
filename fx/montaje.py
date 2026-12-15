@@ -14,7 +14,7 @@ Piezas que sabe armar (las mismas que la sala puede pedir):
 Música abajo de todo (se baja sola cuando hay voz). El video nunca se frena.
 Uso: python -m fx.montaje datos/sala/<nombre>.json [salida.mp4]
 """
-import os, sys, json, math, hashlib, subprocess
+import os, re, sys, json, math, hashlib, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -136,6 +136,18 @@ class Montaje:
         return d, h
 
     def frase_rango(self, cid, frase):
+        """Si la frase viene en partes ('A... B'), va desde el comienzo de la primera hasta el final de la última
+        (si entra en 12 s); si no, la última parte, que es la del remate."""
+        partes = [x.strip() for x in re.split(r"\.\.\.|…", frase or "") if len(x.strip().split()) >= 2]
+        if len(partes) > 1:
+            rs = [self._frase_rango(cid, x) for x in partes]
+            rs = [r for r in rs if r]
+            if rs:
+                a, b = min(r[0] for r in rs), max(r[1] for r in rs)
+                return (a, b) if b - a <= 12 else rs[-1]
+        return self._frase_rango(cid, frase)
+
+    def _frase_rango(self, cid, frase):
         """Dónde está la frase en el clip: la ventana de palabras que más coincide, estirada hasta la pausa anterior y la
         siguiente (la oración entera, nunca cortada por segundos)."""
         import re, unicodedata
