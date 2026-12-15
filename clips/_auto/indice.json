@@ -84371,7 +84371,10 @@
   "mapa": "am750-20261215-182011",
   "radio_id": "am750",
   "falta_video": true,
-  "aire": "2026-12-15T18:12:37-03:00"
+  "aire": "2026-12-15T18:12:37-03:00",
+  "video_estado": "buscando",
+  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
+  "video_revisado": "2026-12-15T19:26:34-03:00"
  },
  "clip-am750-20261215-1820-2": {
   "archivo": "clips/_auto/clip-am750-20261215-1820-2.mp3",
@@ -84774,8 +84777,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261215-183954",
   "radio_id": "am750",
-  "falta_video": true,
-  "aire": "2026-12-15T18:38:37-03:00"
+  "falta_video": false,
+  "aire": "2026-12-15T18:38:37-03:00",
+  "video": "clips/_auto/clip-am750-20261215-1839-0.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.97,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-15T19:25:48-03:00"
  },
  "clip-am750-20261215-1840-1": {
   "archivo": "clips/_auto/clip-am750-20261215-1840-1.mp3",
@@ -85413,8 +85422,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261215-185915",
   "radio_id": "am750",
-  "falta_video": true,
-  "aire": "2026-12-15T18:55:42-03:00"
+  "falta_video": false,
+  "aire": "2026-12-15T18:55:42-03:00",
+  "video": "clips/_auto/clip-am750-20261215-1859-0.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.899,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-15T19:24:57-03:00"
  },
  "clip-am750-20261215-1859-1": {
   "archivo": "clips/_auto/clip-am750-20261215-1859-1.mp3",
@@ -85620,7 +85635,13 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261215-185915",
   "radio_id": "am750",
-  "falta_video": true,
-  "aire": "2026-12-15T18:57:30-03:00"
+  "falta_video": false,
+  "aire": "2026-12-15T18:57:30-03:00",
+  "video": "clips/_auto/clip-am750-20261215-1859-1.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.885,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-15T19:25:20-03:00"
  }
 }
