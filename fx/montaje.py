@@ -283,7 +283,7 @@ class Montaje:
             capa, son = None, []
             if self.opositor(pl["clip"]) and not self.politico(pl["clip"]):
                 cx, cy, cw = self.cara(pl["clip"], d + 0.5)
-                px, py = min(W - 170, max(170, cx)), min(H - 120, cy + int(cw * 1.3))
+                px, py = self.lugar_pauta(cx, cy, cw)
                 capa = self.capas("pauta-g", h - d, lambda im, dd, t: self.caja_pauta(dd, t - 0.4, px, py))
                 son = [("pip", 0.4)]
             self.pieza("gancho-planteo", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(pl["clip"])],
@@ -369,7 +369,7 @@ class Montaje:
             sonidos = [("whoosh", max(0, t_ap - 0.15))]
         elif ap == "modo_pauta":
             cx, cy, cw = self.cara(cid, en)
-            px, py = min(W - 170, max(170, cx)), min(H - 120, cy + int(cw * 1.3))     # en el pecho
+            px, py = self.lugar_pauta(cx, cy, cw)
             capa = self.capas("pauta", h - d, lambda im, dd, t: self.caja_pauta(dd, t - t_ap, px, py))
             sonidos = [("pip", t_ap)]
         elif ap == "subtitulo_ironico" and texto:
@@ -419,6 +419,16 @@ class Montaje:
                        "[0:v]%s,%s,%s[b]" % (zoc, P.MARCA, P.karaoke(self.palabras(cid), d, h)), capa, sonidos, audio="1:a", dur=h - d)
             return
         self.pieza("clip", ["-ss", "%.2f" % d, "-t", "%.2f" % (h - d), "-i", self.video(cid)], filtro + "[b]", capa, sonidos)
+
+    @staticmethod
+    def lugar_pauta(cx, cy, cw):
+        """15/12 (dueño): el MODO PAUTA centrado en la persona, a la altura del micrófono: debajo de la cara (sin taparla)
+        y arriba de los subtítulos (sin taparlos). La caja mide 290x112; los subtítulos arrancan en y≈560."""
+        bh = 112
+        x = min(W - 160, max(160, cx))
+        y_min = cy + int(cw * 0.62) + bh // 2 + 6        # el borde de arriba, debajo del mentón
+        y_max = 560 - 12 - bh // 2                        # el borde de abajo, arriba de los subtítulos
+        return x, int(min(y_max, max(y_min, cy + int(cw * 1.05))))
 
     def caja_pauta(self, d, t, x0, y0):
         """MODO PAUTA: chico, entra con rebote, el interruptor se prende. Sin cifra, sin globo (reglas del dueño)."""
@@ -846,6 +856,83 @@ class Montaje:
         return salida
 
 
+def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
+    """Guía v5.1 §3: vertical 9:16 de 45-75 s, armada para el celular (no el horizontal recortado):
+    las piezas se vuelven a armar SIN subtítulos y se componen en 1080x1920: título fijo arriba (el gancho de la portada),
+    ventana con la escena centrada en la cara de quien habla, subtítulo karaoke GRANDE debajo, franja de abajo libre
+    (botones de la app). Si pasa de 'tope', salen primero los clips más largos del medio (nunca gancho, momento clave,
+    placa, remate ni el cierre). Arranca con la portada 9:16 (0,9 s)."""
+    m = Montaje(esc, nombre + "-v")
+    kar = {"ult": None}
+    original = P.karaoke
+
+    def capturar(pal, desde=0.0, hasta=None, por=4, size=58, y=None):
+        kar["ult"] = (pal, desde, hasta)
+        return "null"
+    meta = {}
+    pieza_orig = m.pieza
+
+    def pieza(nombre_p, *a, **k):
+        # el karaoke se pide al armar el filtro, ANTES de llamar a pieza: se toma lo último capturado y se limpia después
+        out = pieza_orig(nombre_p, *a, **k)
+        meta[out] = {"kar": kar["ult"], "tipo": nombre_p}
+        kar["ult"] = None
+        return out
+    m.pieza = pieza
+    P.karaoke = capturar
+    try:
+        m.armar(os.path.join(m.tmp, "horizontal-sin-subtitulos.mp4"))
+    finally:
+        P.karaoke = original
+    segs = list(P.segs)
+    durs = {x: P.dur(x) for x in segs}
+    fijos = ("gancho", "clave", "placa", "remate", "cta", "cierre")
+    elegibles = [x for x in segs if not any(k in os.path.basename(x) for k in fijos)]
+    while sum(durs.values()) > tope and len(elegibles) > 2:
+        mayor = max(elegibles, key=lambda x: durs[x])
+        elegibles.remove(mayor); segs.remove(mayor); durs.pop(mayor)
+    # composición vertical de cada pieza
+    VW, VH = 1080, 1920
+    mini = esc.get("miniatura") or {}
+    g = mini.get("gancho") or [mini.get("titular") or ""]
+    titulo = limpio(g[0] if g else "").upper()
+    sub = limpio(g[1] if len(g) > 1 else "").upper()
+    t1, t2 = P.tf(titulo or " "), P.tf(sub or " ")
+    vsegs = []
+    for i, x in enumerate(segs):
+        k = (meta.get(x) or {}).get("kar")
+        P.W, P.H = VW, VH                      # el karaoke se centra en el ancho del celular
+        try:
+            sub_f = original(k[0], k[1], k[2], size=74, y=1440) if k else "null"
+        finally:
+            P.W, P.H = W, H
+        out = os.path.join(m.tmp, "v%02d.mp4" % i)
+        fc = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:2,eq=brightness=-0.3[bg];"
+              "[b]crop=960:720:160:0,scale=1080:810[fg];[bg][fg]overlay=0:520,"
+              "drawbox=x=0:y=508:w=1080:h=12:color=0xFFD400:t=fill,drawbox=x=0:y=1330:w=1080:h=12:color=0xFFD400:t=fill,"
+              "drawtext=fontfile=%s:textfile=%s:fontsize=118:fontcolor=0xFFD400:borderw=8:bordercolor=black:x=(w-text_w)/2:y=170,"
+              "drawtext=fontfile=%s:textfile=%s:fontsize=56:fontcolor=white:borderw=5:bordercolor=black:x=(w-text_w)/2:y=330,"
+              "%s,setsar=1,fps=%d[v]" % (VW, VH, VW, VH, F, t1, F, t2, sub_f, FPS))
+        P.sh(["ffmpeg", "-v", "error", "-y", "-i", x, "-filter_complex", fc, "-map", "[v]", "-map", "0:a"] + P.ENC + [out])
+        vsegs.append(out)
+    if portada and os.path.exists(portada):
+        pv = os.path.join(m.tmp, "v_portada.mp4")
+        P.sh(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", "0.9", "-i", portada, "-f", "lavfi", "-t", "0.9", "-i",
+              "anullsrc=r=%d:cl=stereo" % SR, "-vf", "scale=%d:%d,setsar=1,fps=%d" % (VW, VH, FPS), "-shortest"] + P.ENC + [pv])
+        vsegs.insert(0, pv)
+    inp = []
+    for x in vsegs:
+        inp += ["-i", x]
+    n = len(vsegs)
+    fc = ("".join("[%d:v][%d:a]" % (i, i) for i in range(n)) + "concat=n=%d:v=1:a=1[v][a0];" % n +
+          "[a0]asplit=2[voz][llave];[%d:a]aresample=%d,volume=0.30[mus];"
+          "[mus][llave]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[musd];"
+          "[voz][musd]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" % (n, SR))
+    P.sh(["ffmpeg", "-v", "error", "-y"] + inp + ["-stream_loop", "-1", "-i", P.MUSICA, "-filter_complex", fc,
+                                                   "-map", "[v]", "-map", "[a]"] + P.ENC + ["-movflags", "+faststart", salida])
+    return salida
+
+
 def ultima_sala():
     """La escaleta del último pedido a la sala (datos/sala/pedido.json); en un checkout de GitHub las fechas de los
     archivos son todas iguales, así que no sirve buscar 'el más nuevo'."""
@@ -872,6 +959,14 @@ def main():
     salida = sys.argv[2] if len(sys.argv) > 2 else os.path.join(RAIZ, "datos", "pruebas", "informe-%s.mp4" % nombre)
     out = Montaje(esc, nombre).armar(salida)
     print("LISTO", out, "%.1f s" % P.dur(out))
+    try:   # guía v5.1: las dos versiones
+        vert = salida.replace(".mp4", "-vertical.mp4")
+        portada = os.path.join(os.path.dirname(salida), os.path.splitext(os.path.basename(salida))[0] + "-portada-9x16.jpg")
+        armar_vertical(esc, nombre, vert, portada)
+        print("LISTO VERTICAL", vert, "%.1f s" % P.dur(vert))
+    except Exception as ex:
+        import traceback; traceback.print_exc()
+        print("vertical: %s" % str(ex)[:300])
 
 
 if __name__ == "__main__":
