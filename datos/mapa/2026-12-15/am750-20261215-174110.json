@@ -1,0 +1,55 @@
+{
+"id": "am750-20261215-174110",
+"fecha": "2026-12-15T17:41:10-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 17:40",
+"resumen": "En el programa 'Damos la vuelta' de la AM 750, el conductor Diego García Sáez critica duramente la gestión económica de Javier Milei y los datos de inflación, desestimando los índices oficiales y cargando contra los medios y el FMI. Incluye la reproducción de un audio donde una oyente defiende el libre mercado y los datos de inflación, lo que genera indignación en el estudio.",
+"hablantes": [
+"el conductor",
+"una oyente"
+],
+"argumentos": [
+{
+"tesis": "La inflación bajó y el modelo de libertad económica y apertura de importaciones beneficia a los ciudadanos.",
+"quien": "una oyente",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"bajó la inflación",
+"la baja de impuestos",
+"las importaciones"
+]
+},
+{
+"tesis": "Los datos de inflación son mentirosos y armados para sostener un relato que perjudica a la industria y al salario.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la inflación de 1.5",
+"pobreza del 43.4%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:14",
+"fin": "11:03",
+"quien": "una oyente",
+"cita": "¿Miley hace libre mercado? Sí, no tanto, por ahora. Tampoco es que se pueda hacer mucho con la oposición que se tenía en ese entonces. [...] ¿el libre mercado en qué te favorece a vos? las importaciones o sea, uno es libre también aparte de poder comprar en el extranjero la otra que te puedo decir también es la baja de impuestos [...] Sí, bajó la inflación. ¿Vos te bajó la inflación? Sí.",
+"tipo": "domada",
+"tema": "Defensa ciudadana del rumbo económico y baja de inflación",
+"por_que_explota": "Porque una oyente defiende con claridad la baja de la inflación y las importaciones frente a un conductor kirchnerista que buscaba acorralarla, dejándolo descolocado al aire.",
+"respuesta_posible": "Destacar cómo los ciudadanos comunes ya le contestan al relato del fracaso económico instalado por los medios opositores.",
+"nota": 10,
+"linea": 10,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 614.0,
+"fin_s": 663.0,
+"clip": "clip-am750-20261215-1741-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
