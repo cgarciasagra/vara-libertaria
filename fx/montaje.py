@@ -423,9 +423,16 @@ class Montaje:
 
 
 def ultima_sala():
+    """La escaleta del último pedido a la sala (datos/sala/pedido.json); en un checkout de GitHub las fechas de los
+    archivos son todas iguales, así que no sirve buscar 'el más nuevo'."""
     import glob
+    ped = os.path.join(RAIZ, "datos", "sala", "pedido.json")
+    if os.path.exists(ped):
+        f = os.path.join(RAIZ, "datos", "sala", json.load(open(ped, encoding="utf-8"))["nombre"] + ".json")
+        if os.path.exists(f):
+            return f
     fs = [f for f in glob.glob(os.path.join(RAIZ, "datos", "sala", "*.json"))
-          if os.path.basename(f) not in ("lecciones.json", "aportes.json", "usados.json")]
+          if os.path.basename(f) not in ("lecciones.json", "aportes.json", "usados.json", "pedido.json")]
     return max(fs, key=os.path.getmtime) if fs else None
 
 
