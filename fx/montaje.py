@@ -241,15 +241,14 @@ class Montaje:
                 from vl.comun import cfg
                 q = (self.cat[cid].get("quien") or "la persona que está hablando")
                 j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(jpg, "rb").read()).decode()}},
-                                         {"text": ('Cuadro de %dx%d de un programa de radio/TV. Ubicá la CARA de %s (si no sabés quién es, '
-                                                   'la de quien parece estar hablando al micrófono). JSON en píxeles de este cuadro: '
-                                                   '{"x": <centro x>, "y": <centro y>, "ancho": <ancho de la cara>}') % (W, H, q)}],
+                                         {"text": ('Cuadro de un programa de radio/TV. Marcá la CARA de %s (si no sabés quién es, '
+                                                   'la de quien parece estar hablando al micrófono) en el formato box_2d de siempre: '
+                                                   '[ymin, xmin, ymax, xmax] normalizado a 0-1000. JSON: {"box_2d": [ymin, xmin, ymax, xmax]}') % q}],
                                   tipo="texto", temperatura=0.1, timeout=60)
                 if isinstance(j, list):
                     j = j[0]
-                x, y, a = float(j["x"]), float(j["y"]), float(j["ancho"])
-                if x <= 1.5 and y <= 1.5:          # vino en proporciones
-                    x, y, a = x * W, y * H, a * W
+                y0_, x0_, y1_, x1_ = [float(v) / 1000 for v in j["box_2d"]]
+                x, y, a = (x0_ + x1_) / 2 * W, (y0_ + y1_) / 2 * H, (x1_ - x0_) * W
                 if 0 < x < W and 0 < y < H and 15 < a < W:
                     res = (int(x), int(y), int(a))
             except Exception as e:
@@ -613,8 +612,10 @@ class Montaje:
         if imgs:
             # 15/12 (dueño): la refutación va sobre imágenes de lo que dice el guion, cambiando cada ~3 s
             fondo_v = self.broll(imgs, dv, clave)
+            # dueño 15/12 ("se corta la voz en off"): si el fondo queda corto, se congela el último cuadro; la voz nunca se corta
             self.pieza("voz", ["-i", fondo_v, "-i", vo[clave]],
-                       "[0:v]%s,%s[b]" % (P.MARCA, P.karaoke(ti[clave], 0, dv + 1, size=54)), None, [], audio="1:a", dur=dv)
+                       "[0:v]tpad=stop_mode=clone:stop_duration=%.2f,%s,%s[b]" % (dv, P.MARCA, P.karaoke(ti[clave], 0, dv + 1, size=54)),
+                       None, [], audio="1:a", dur=dv + 0.25)
             return
         fondo = b.get("fondo_clip") if b.get("fondo_clip") in self.cat else self.ultimo
         if fondo:
@@ -700,6 +701,8 @@ class Montaje:
         partes = []
         for i in range(n):
             desc = descs[i % len(descs)]
+            if re.match(r"^clip-[\w-]+@", desc):          # a veces la sala lo escribe sin el "clip:"
+                desc = "clip:" + desc
             seg = min(paso, dur - i * paso) + 0.04
             out = os.path.join(self.tmp, "br_%s_%02d.mp4" % (clave, i))
             if desc.startswith("clip:"):
@@ -709,6 +712,7 @@ class Montaje:
                     a_, _, b_ = tramo.partition("-")
                     a_ = float(a_ or 0) + (i // len(descs)) * paso
                     P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % a_, "-i", self.video(ref.strip()), "-t", "%.2f" % seg, "-an",
+                          "-vf", "tpad=stop_mode=clone:stop_duration=%.2f,%s" % (seg, "hue=s=0" if self.opositor(ref.strip()) else "null"),
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
                     partes.append(out)
                     continue
@@ -718,12 +722,13 @@ class Montaje:
             img = None if toma else self._escena(desc)
             if not toma and not img:
                 # 15/12: lugares genéricos creados por IA no dicen nada; va una escena real del propio tema
-                tema = [c for c in (self.esc_clips_tema or []) if c in self.cat]
+                # dueño 15/12: la refutación nunca va sobre el estudio opositor: solo clips en color (afines/realidad)
+                tema = [c for c in (self.esc_clips_tema or []) if c in self.cat and not self.opositor(c)]
                 if tema:
                     ref = tema[i % len(tema)]
                     a_ = 1.0 + 3.0 * (i // len(tema))
                     P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % a_, "-i", self.video(ref), "-t", "%.2f" % seg, "-an",
-                          "-vf", "hue=s=0" if self.opositor(ref) else "null", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+                          "-vf", "tpad=stop_mode=clone:stop_duration=%.2f" % seg, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
                     partes.append(out)
                     continue
             if not toma and not img:
@@ -768,11 +773,23 @@ class Montaje:
             if cid not in self.cat:
                 return
             seg = float(b.get("cara_seg") or 1.0)
-            foto = PL.cara_de_cuadro(self.video(cid), seg, out + ".jpg")
-            cx, cy, cw = self.cara(cid, seg)
-            im = Image.open(foto)                       # recorte alrededor de la cara elegida
-            x0, y0 = max(0, cx - int(cw * 1.6)), max(0, cy - int(cw * 1.3))
-            im.crop((x0, y0, min(im.width, x0 + int(cw * 3.2)), min(im.height, y0 + int(cw * 4.0)))).save(foto)
+            foto = out + ".jpg"
+            im = None
+            try:   # dueño 15/12 ("la foto de Duggan no se ve bien"): Gemini elige el cuadro con la cara nítida y la encuadra
+                from fx import portadas as PO
+                im = PO._cuadro_de({"clip": cid, "persona": b.get("nombre") or self.quien(cid)[0],
+                                    "expresion": "la cara de frente o de tres cuartos, nítida, sin micrófono ni manos tapándola"},
+                                   "cara nítida", self.cat, self.video)
+            except Exception as ex:
+                print("placa cara: %s" % str(ex)[:120])
+            if im is not None:
+                im.save(foto)
+            else:
+                PL.cara_de_cuadro(self.video(cid), seg, foto)
+                cx, cy, cw = self.cara(cid, seg)
+                im = Image.open(foto)                       # recorte alrededor de la cara elegida
+                x0, y0 = max(0, cx - int(cw * 1.6)), max(0, cy - int(cw * 1.3))
+                im.crop((x0, y0, min(im.width, x0 + int(cw * 3.2)), min(im.height, y0 + int(cw * 4.0)))).save(foto)
             PL.placa_prontuario(out, foto, b.get("nombre") or self.quien(cid)[0], b.get("cargo") or "",
                                 [(str(x[0]), str(x[1])) for x in (b.get("puntos") or []) if len(x) >= 2][:2 if b.get("corta") else 4],
                                 b.get("fuentes") or "")
@@ -784,6 +801,19 @@ class Montaje:
         else:
             PL.placa_texto(out, b.get("titulo") or "", b.get("texto") or "", b.get("fuente") or "")
         dst = os.path.join(self.tmp, "s%02d-placa.mp4" % len(P.segs))
+        lectura = b.get("voz") or (("%s. %s" % (b.get("titulo") or "", b.get("texto") or "")).replace("\n", ". ") if tipo == "texto" else "")
+        if lectura.strip(" ."):
+            # dueño 15/12: la placa de texto (la última redacción) la lee la voz en off
+            clave = "pl%02d" % len(P.segs)
+            P.LOCUCION = {clave: limpio(lectura)}
+            vo, _ti = P.voces()
+            dv = P.dur(vo[clave]) + 0.4
+            P.sh(["ffmpeg", "-v", "error", "-y", "-i", out, "-i", vo[clave], "-filter_complex",
+                  "[0:v]scale=%d:%d,setsar=1,fps=%d,tpad=stop_mode=clone:stop_duration=%.2f[v];[1:a]apad[a]" % (W, H, FPS, dv),
+                  "-map", "[v]", "-map", "[a]", "-t", "%.2f" % max(dv, P.dur(out))] + P.ENC + [dst])
+            self.igualar(dst)
+            P.segs.append(dst)
+            return
         P.sh(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf", "scale=%d:%d,setsar=1,fps=%d" % (W, H, FPS)] + P.ENC + [dst])
         self.igualar(dst)
         P.segs.append(dst)

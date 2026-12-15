@@ -8,7 +8,7 @@ PORTADAS (guía maestra v5.2 §4): una 16:9 y una 9:16 por video.
 Regla 3-2-1: hasta 3 palabras de golpe, 2 elementos (cara + prueba), 1 contraste fuerte. Las caras salen de cuadros de los
 clips (nunca inventadas). test_movil(): la achica al 25% para ver si el gancho se lee en el celular.
 """
-import os, subprocess
+import os, json, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageFilter
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -124,13 +124,13 @@ def _lineas_choque(d, lineas, x0, y0, ancho, z0, centrado=False):
     return y
 
 
-def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None, dato=None):
+def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None, dato=None, opositor_color=False):
     """Estilo Agarrá la Pala sintetizado (dueño 15/12): dos paneles con caras reales (oposición gris | realidad color),
     explosión al centro, franja naranja con el CHOQUE en pocas palabras, su frase corta entre comillas, el dato grande y
     el logo arriba a la izquierda."""
     W, H = 1280, 720
     lienzo = Image.new("RGB", (W, H), (12, 12, 16))
-    izq = ImageOps.fit(_gris(opositor), (660, 560), centering=(0.5, 0.15))
+    izq = ImageOps.fit((_color if opositor_color else _gris)(opositor), (660, 560), centering=(0.5, 0.15))
     der = ImageOps.fit(_color(realidad), (660, 560), centering=(0.5, 0.3))
     lienzo.paste(der, (W - 660, 0))
     masc = Image.new("L", (660, 560), 0)
@@ -154,12 +154,12 @@ def portada_16x9(destino, opositor, realidad, gancho, frase=None, sello=None, da
     return destino
 
 
-def portada_9x16(destino, opositor, realidad, gancho, frase=None, dato=None):
+def portada_9x16(destino, opositor, realidad, gancho, frase=None, dato=None, opositor_color=False):
     """Apilada nativa: logo arriba a la izquierda, franja naranja con el choque, él en gris, explosión en el corte, la
     realidad en color con el dato; el tercio de abajo sin texto crítico (botones de la app)."""
     W, H = 1080, 1920
     lienzo = Image.new("RGB", (W, H), (12, 12, 16))
-    arriba = ImageOps.fit(_gris(opositor), (W, 660), centering=(0.5, 0.15))
+    arriba = ImageOps.fit((_color if opositor_color else _gris)(opositor), (W, 660), centering=(0.5, 0.15))
     abajo = ImageOps.fit(_color(realidad), (W, 660), centering=(0.5, 0.3))
     lienzo.paste(arriba, (0, 500))
     lienzo.paste(abajo, (0, 1170))
@@ -254,6 +254,27 @@ def otros_clips_de(persona, cat, cat_video, excluir=()):
     return out[:4]
 
 
+def tomas_de(persona, expresion=""):
+    """Tomas HD aprobadas de la persona (tomas_hd/<persona>__<gesto>.mp4), primero las del gesto pedido
+    (celebrando → riendo/sonriendo/gritando)."""
+    import glob
+    if not persona:
+        return []
+    slug = "-".join(_norm(persona).split())
+    try:
+        idx = json.load(open(os.path.join(RAIZ, "tomas_hd", "indice.json"), encoding="utf-8"))
+    except Exception:
+        idx = {}
+    fs = [f for f in glob.glob(os.path.join(RAIZ, "tomas_hd", "*.mp4"))
+          if os.path.basename(f).split("__")[0] in (slug, slug.split("-")[-1]) or os.path.basename(f).startswith(slug + "__")]
+    fs = [f for f in fs if not (idx.get(os.path.basename(f)[:-4]) or {}).get("bloqueada")]
+    e = _norm(expresion)
+    afines = {"celebr": ("riendo", "sonriendo", "gritando"), "fest": ("riendo", "sonriendo", "gritando"), "rie": ("riendo",),
+              "sonri": ("sonriendo",), "feliz": ("riendo", "sonriendo"), "enoj": ("gritando",), "grit": ("gritando",)}
+    quiero = [g for k, gs in afines.items() if k in e for g in gs]
+    return sorted(fs, key=lambda f: 0 if any(g in os.path.basename(f) for g in quiero) else 1)
+
+
 def _cuadro_de(parte, defecto, cat, cat_video):
     """La imagen de 'parte' ({"clip", "persona", "expresion"/"que_se_ve"}): primero su clip; si ahí no está la persona
     (o no hay clip), los otros videos donde aparece."""
@@ -266,7 +287,10 @@ def _cuadro_de(parte, defecto, cat, cat_video):
             rutas.append(cat_video(parte["clip"]))
         except Exception:
             pass
+    if parte.get("toma_primero"):
+        rutas = tomas_de(parte.get("persona"), desc)[:3] + rutas
     rutas += otros_clips_de(parte.get("persona"), cat, cat_video, excluir=(parte.get("clip"),))
+    rutas += tomas_de(parte.get("persona"), desc)[:3]
     for r in rutas:
         if not r or not os.path.exists(r):
             continue
@@ -291,6 +315,7 @@ def portadas_del_video(carpeta, nombre, mini, cat_video, cat=None):
         return []
     g = mini.get("gancho") or [mini.get("titular") or ""]
     dato = mini.get("dato") if mini.get("dato") not in (None, "null", "") else None
-    a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato)
-    b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato)
+    col = bool(op.get("color"))
+    a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato, opositor_color=col)
+    b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato, opositor_color=col)
     return [a, b, test_movil(a), test_movil(b)]
