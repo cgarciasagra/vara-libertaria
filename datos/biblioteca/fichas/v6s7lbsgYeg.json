@@ -1,0 +1,104 @@
+{
+ "tema": "Helicóptero choca contra cables de alta tensión y cae en una ruta",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Ahí está, la p... madre",
+  "visual": "Un helicóptero volando a baja altura sobre una ruta con autos detenidos y conos de tránsito",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una situación inusual y peligrosa en los primeros segundos que anticipa un desastre inminente."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se ve el helicóptero volando bajo cerca de cables de alta tensión sobre la ruta."
+  },
+  {
+   "seg": 5,
+   "funcion": "escalada",
+   "que_pasa": "El helicóptero continúa su marcha y choca contra los cables."
+  },
+  {
+   "seg": 12,
+   "funcion": "giro",
+   "que_pasa": "El helicóptero pierde el control y cae bruscamente al costado de la carretera."
+  },
+  {
+   "seg": 18,
+   "funcion": "cierre",
+   "que_pasa": "Gente baja de los autos mientras el helicóptero humea al costado del camino y se escuchan exclamaciones."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 32,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Voz en off de un testigo sorprendido y asustado, habla rápido y con gritos de desesperación."
+ },
+ "recursos": [
+  "plano secuencia real",
+  "audio ambiente con gritos",
+  "zoom natural de la cámara del celular"
+ ],
+ "tono": "impactante y dramático",
+ "remate": "¡Qué carajo!",
+ "que_comentan": "La gente discute si el piloto era ciego o si los cables no estaban bien señalizados, y se indignan porque los testigos se ponen a filmar en lugar de ir a socorrer a los ocupantes.",
+ "formula": "accidente imprevisto en vivo + reacción desesperada del testigo + impacto visual fuerte",
+ "por_que_funciono": [
+  "Captura un accidente real y trágico en tiempo real con total nitidez.",
+  "Genera una fuerte carga de adrenalina y sorpresa inmediata.",
+  "Provoca debate ético en los comentarios sobre la actitud de filmar en vez de ayudar."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Ah, ahí está, la p... madre. ¿Qué es lo que estos carajo están aputando acá, Dios mío? [0:10] ¡Viste! Cayó. [0:16] ¡Mirá, el helicóptero cayó! Ta porra, bicho. [0:23] ¡Qué carajo!",
+ "publico": {
+  "que_dispara": "El impacto del helicóptero con los cables y la reacción de la gente que filma en vez de ayudar.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los espectadores del video",
+    "que_los_enoja": "Que nadie corra a socorrer a los heridos y prefieran sacar el celular para grabar.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten si el piloto no vio los cables o si el sistema de señalización era malo.",
+  "pelea": "Si la culpa fue pura y exclusivamente del piloto o si hubo una falla mecánica o mala señalización de los cables.",
+  "palabras_del_publico": [
+   "Qué pelotudo el que filma",
+   "Cómo no vas a ver los cables",
+   "Se hicieron pelota",
+   "Pidan ayuda y luego filmen"
+  ],
+  "que_se_compartte": "El momento exacto del choque contra los cables de alta tensión.",
+  "humor": "Ironías sobre que el mantenimiento lo hacía La Cámpora o que era una filmación de Tom Cruise."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "ninguna",
+  "encuadre": "plano general",
+  "colores": "celeste, gris y negro",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra un helicóptero volando muy cerca de cables con un objeto cayendo, generando intriga sobre lo que va a pasar."
+ },
+ "id": "v6s7lbsgYeg",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "Un helicóptero se estrelló en San Pablo con tres personas a bordo",
+ "fecha": "2026-12-07T14:56:44Z",
+ "vistas": 49616,
+ "likes": 398,
+ "comentarios": 55,
+ "dur": 32,
+ "formato": "corto",
+ "x": 5.96,
+ "x_debate": 0.7,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 39,
+ "url": "https://www.youtube.com/watch?v=v6s7lbsgYeg",
+ "analizado": "2026-12-13T03:48:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

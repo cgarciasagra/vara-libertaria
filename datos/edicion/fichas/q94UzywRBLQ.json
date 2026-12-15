@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "Emmanuel Ortega y su comunicado de separación",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema sobre la ruptura y comunicado de Emmanuel Ortega."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas debaten sobre los comunicados y la forma en que se comunican las parejas"
+  },
+  {
+   "t": 39,
+   "tramo": "escalada",
+   "que_pasa": "Debate humoristico sobre como hablan los chetos y comparaciones."
+  },
+  {
+   "t": 108,
+   "tramo": "remate",
+   "que_pasa": "Gritos, insultos simulados y cierre caotico del panel"
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Reflexion final sobre contratos y parejas en tono de comedia"
+  }
+ ],
+ "apertura": "Arranca con una pregunta picante sobre Emmanuel Ortega, combinando placas de archivo y la reaccion inmediata del panel en estudio para captar la atencion.",
+ "cierre": "Termina con una discusion acelerada y caotica sobre contratos de pareja que explota en humor absurdo y risas generales.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "Hablan de un comunicado",
+   "preparacion": "Muestran la foto seria de Emmanuel Ortega",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "HIZO UN COMUNICADO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad de la foto con el tema banal.",
+   "intensidad": 3
+  },
+  {
+   "t": 10,
+   "dur": 8,
+   "disparador": "Critica a los comunicados largos",
+   "preparacion": "Panelista gesticula mientras lee el celular",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "murmullos",
+   "texto_pantalla": "MI VINCULO SE TERMINO",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Exagera la extension del texto con gestos teatrales.",
+   "intensidad": 4
+  },
+  {
+   "t": 39,
+   "dur": 15,
+   "disparador": "Por que todos los chetos hablan como sedados",
+   "preparacion": "Panelista imita una forma de hablar pausada",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "DE ALPLAX?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La imitacion descolocada y la referencia a pastillas genera complicidad.",
+   "intensidad": 5
+  },
+  {
+   "t": 110,
+   "dur": 5,
+   "disparador": "Insulto descolocado en vivo",
+   "preparacion": "Panelista mayor grita un insulto classico argentino de la nada",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "grito",
+   "texto_pantalla": "EL PUCHI LA CONCH4 DE TU MADRE",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El salto abrupto a la groseria inesparada rompe el clima de debate serio.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica pop televisiva de fondo con golpes de efecto y cortinas humoristicas segun el chiste.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos, acelerandose hacia el final caotico.",
+ "patrones": [
+  "Contraste entre archivo serio y comentario absurdo",
+  "Escalada de gritos en el panel",
+  "Uso de placas con texto exagerado"
+ ],
+ "lo_mejor": "El momento en que un panelista grita un insulto inesperado cortando el debate cultural sobre los chetos.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel ironico",
+   "en_nuestro_formato": "Hacer zoom brusco a un diputado opositor explicando un impuesto nuevo con subtitulo ironico gigante 'ROBO A MANO ARMADA'.",
+   "con_un_afin": "Usarlo con un legislador libertario para remarcar un logro economico con graficos festivos y musica epica."
+  }
+ ],
+ "id": "q94UzywRBLQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Rescindo contrato📄",
+ "fecha": "2026-10-24T00:08:38Z",
+ "vistas": 3266,
+ "likes": 71,
+ "comentarios": 7,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=q94UzywRBLQ",
+ "analizado": "2026-12-14T02:00:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

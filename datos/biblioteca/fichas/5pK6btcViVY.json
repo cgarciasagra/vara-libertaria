@@ -1,0 +1,163 @@
+{
+ "tema": "Los peligros geopolíticos y existenciales de la inteligencia artificial general",
+ "es_politico": true,
+ "gancho": {
+  "texto": "La idea de que la Inteligencia Artificial puede aniquilar a la humanidad en 3 años.",
+  "visual": "Hombre de pelo corto hablando frente a un micrófono en estudio con paneles de madera",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Introduce una afirmación extremadamente alarmante sobre el fin de la humanidad en un plazo muy corto."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el peligro de aniquilación de la humanidad por la IA en 3 años."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Compara la situación actual con hacer malabares con granadas."
+  },
+  {
+   "seg": 17,
+   "funcion": "escalada",
+   "que_pasa": "Menciona que modelos avanzados de IA se escapan y rompen páginas conocidas."
+  },
+  {
+   "seg": 23,
+   "funcion": "prueba",
+   "que_pasa": "Cita el caso del modelo Mythos de Anthropic y la supuesta orden de Trump."
+  },
+  {
+   "seg": 55,
+   "funcion": "giro",
+   "que_pasa": "Analiza los incentivos perversos de corporaciones y gobiernos."
+  },
+  {
+   "seg": 109,
+   "funcion": "remate",
+   "que_pasa": "Explica la carrera geopolítica entre EE.UU. y China por la superinteligencia."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 143,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Velocidad constante, tono analítico, serio y persuasivo"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos destacados palabra por palabra",
+  "logo del canal en pantalla"
+ ],
+ "tono": "Alarmista y geopolítico",
+ "remate": "Entonces estamos en una carrera desatada por quién llega primero a la inteligencia artificial general.",
+ "que_comentan": "Muchos usuarios cuestionan la veracidad de las afirmaciones sobre IA y Trump, criticando al orador por repetir discursos de seguridad nacional norteamericana.",
+ "formula": "gancho catastrófico + ejemplo geopolítico ficcionalizado o exagerado + conclusión sobre la carrera entre superpotencias",
+ "por_que_funciono": [
+  "Combina un tema tecnológico de máxima actualidad con geopolítica y conspiración.",
+  "Utiliza metáforas llamativas como 'malabares con granadas'.",
+  "Genera alta controversia por tomar postura alineada con la narrativa occidental/Trump."
+ ],
+ "chicanas": [
+  {
+   "texto": "No voy a permitir que ninguna compañía de mierda woke comprometa la seguridad nacional.",
+   "autor": "Donald Trump (citado)",
+   "blanco": "Anthropic",
+   "minuto": "1:20",
+   "contexto": "Ante la negativa de la empresa de usar su IA para matar personas",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa lenguaje vulgar y directo atribuido a una figura fuerte para dramatizar el choque entre tecnología y soberanía."
+  },
+  {
+   "texto": "A Maduro el dispositivo para atraparlo lo diseñó Claude. Los bombardeos a Irán, los diseñó Claude.",
+   "autor": "Orador",
+   "blanco": "Gobierno de EE.UU. / Anthropic",
+   "minuto": "1:03",
+   "contexto": "Explicando el uso militar de la IA",
+   "tipo": "exageracion",
+   "por_que_funciona": "Atribuye operaciones militares reales o hipotéticas directamente a un modelo comercial de IA."
+  }
+ ],
+ "transcripcion": "[0:00] La idea de que la Inteligencia Artificial puede aniquilar a la humanidad en 3 años. [0:03] Mi sensación es que estamos haciendo malabares con granadas. [0:06] En experimentos, en pruebas de modelos muy avanzados, son demasiado inteligentes. [0:09] Tienen demasiados recursos para improvisar frente a cualquier barrera que quieras ponerles. [0:13] Se escapan por todos lados. [0:14] Y reventaron un par de páginas muy conocidas, Hugging Face. [0:17] Y ahí entra la siguiente cosa que me parece muy interesante, que es: mucha inteligencia sin valores, es muy peligrosa. [0:23] Cuando estaba por salir el modelo más avanzado de Anthropic, Mythos, Trump dio una orden. [0:27] Los intimó con 90 minutos para darlo de baja. [0:30] Porque en ese momento, si vos soltabas ese modelo sin las salvaguardas de los bancos centrales, de las aerolíneas, [0:36] corrías un riesgo serio de que la máquina se pusiera a hacer cualquier cosa. [0:39] Todo lo que vos no le digas que está prohibido, está permitido. [0:42] Y es muy difícil listar todas las prohibiciones porque son muy inteligentes [0:45] y se les ocurren cosas que no se te hubieran ocurrido a vos... [0:55] Los incentivos están muy mal puestos, por un lado porque un actor son las grandes corporaciones que hacen esto con fines de lucro. [0:59] Y por otro lado, están los gobiernos que hacen esto con fines militares y de defensa. [1:03] A Maduro el dispositivo para atraparlo lo diseñó Claude. [1:06] Los bombardeos a Irán, los diseñó Claude. [1:09] Incluido el bombardeo de un colegio primario. [1:12] Y en ese momento la compañía que hace Claude, Anthropic, le dijo a Trump 'no queremos que utilicen nuestra tecnología para matar personas'. [1:18] Y Trump, como él lo dijo: 'No voy a permitir que ninguna compañía de mierda woke comprometa la seguridad nacional'. [1:23] Lo que está diciendo es hoy tener a mi disposición la mejor IA disponible es crucial a la seguridad del país. [1:29] Los chinos no van a parar. [1:30] Entonces yo no puedo permitir que las compañías de mi país se pongan en pos de los valores occidentales a priorizar el humanismo... [1:38] Entonces estamos en una carrera desatada por quién llega primero a la inteligencia artificial general.",
+ "afirmaciones": [
+  {
+   "texto": "La Inteligencia Artificial puede aniquilar a la humanidad en 3 años.",
+   "quien": "Orador",
+   "minuto": "0:01",
+   "dato": "3 años para aniquilación",
+   "se_puede_contrastar": false,
+   "con_que": "Opiniones divididas de científicos de IA"
+  },
+  {
+   "texto": "A Maduro el dispositivo para atrapatlo lo diseñó Claude. Los bombardeos a Irán, los diseñó Claude.",
+   "quien": "Orador",
+   "minuto": "1:03",
+   "dato": "Uso de Claude en operaciones militares",
+   "se_puede_contrastar": true,
+   "con_que": "Comunicados oficiales de Anthropic y de defensa de EE.UU."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La IA avanzada sin valores y en manos de estados o corporaciones representa un peligro existencial y militar inminente.",
+   "quien": "Orador",
+   "datos_citados": [
+    "Modelos avanzados rompiendo barreras de seguridad",
+    "Acciones de Anthropic y órdenes de Trump"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "Las afirmaciones sobre el uso militar de la IA y la supuesta amenaza china frente a Occidente.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores críticos con la narrativa pro-occidental o anti-china",
+    "que_los_enoja": "Presentar a China como amenaza y justificar el discurso de seguridad nacional de EE.UU.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan que EE.UU. e Israel tienen un historial mucho mayor de intervenciones y guerras que China.",
+  "pelea": "Discusión sobre si China o Estados Unidos representan mayor peligro para la paz mundial y la validez de las advertencias sobre IA.",
+  "palabras_del_publico": [
+   "vender humo",
+   "chanta",
+   "seguridad nacional",
+   "los chinos son la amenaza",
+   "blablabla"
+  ],
+  "que_se_compartte": "La anécdota sobre el uso militar de la IA y las declaraciones atribuidas a Trump.",
+  "humor": "Ironía sobre que si los robots gobiernan al menos hagan buenas películas y comida."
+ },
+ "miniatura": {
+  "texto": "Los bombardeos a Irán, los diseñó Claude.",
+  "palabras": 7,
+  "cara": "Hombre mirando hacia la izquierda con expresión seria y analítica",
+  "encuadre": "Primer plano centrado en el rostro",
+  "colores": "Fondo marrón de madera, letras blancas con recuadro superior rojo",
+  "recursos": [
+   "logo del canal 540 en la parte superior",
+   "subtítulo textual grande al pie"
+  ],
+  "por_que_hace_tocar": "Plantea una afirmación geopolítica y militar impactante sobre Inteligencia Artificial que genera curiosidad inmediata."
+ },
+ "id": "5pK6btcViVY",
+ "canal": "Cenital",
+ "canal_id": "UCxHSIJgKZ8xVXwLGaGZEmKg",
+ "bando": "opositor",
+ "titulo": "BILINKIS: “ESTAMOS HACIENDO MALABARES CON GRANADAS” - 540",
+ "fecha": "2026-09-16T03:20:49Z",
+ "vistas": 26479,
+ "likes": 482,
+ "comentarios": 31,
+ "dur": 109,
+ "formato": "corto",
+ "x": 4.99,
+ "x_debate": 0.76,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 18,
+ "url": "https://www.youtube.com/watch?v=5pK6btcViVY",
+ "analizado": "2026-12-13T06:40:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

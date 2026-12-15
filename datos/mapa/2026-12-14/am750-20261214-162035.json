@@ -1,0 +1,45 @@
+{
+"id": "am750-20261214-162035",
+"fecha": "2026-12-14T16:20:35-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 16:20",
+"resumen": "Entrevista a Sergio Macagno, abogado de una exempleada del PAMI Santa Cruz que denunció coimas y corrupción. El funcionario implicado, Velázquez Kruger, apareció muerto tras un allanamiento, y el abogado apunta contra el diputado Jairo Guzmán por presuntas amenazas y manejo político del organismo.",
+"hablantes": [
+"Nora Veiras (conductora)",
+"Sergio Macagno (entrevistado/abogado)"
+],
+"argumentos": [
+{
+"tesis": "Existe una red de corrupción y persecución en el PAMI Santa Cruz vinculada a funcionarios y diputados.",
+"quien": "Sergio Macagno",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Presentación de ampliación de denuncia el 4 de diciembre",
+"Allanamiento al PAMI de Río Gallegos con Gendarmería"
+]
+}
+],
+"momentos": [
+{
+"inicio": "11:46",
+"fin": "12:05",
+"quien": "la conductora",
+"cita": "¿Estás refiriéndote al diputado Jairo Guzmán, la anterior autoridad del PAMI, que ahora es diputado nacional y que denunció directamente a Santiago Caputo como responsable de la situación en el PAMI?",
+"tipo": "dato",
+"tema": "Interna libertaria y denuncia contra Santiago Caputo",
+"por_que_explota": "Expone las internas del oficialismo y vincula a un diputado libertario con graves denuncias de corrupción en el PAMI.",
+"respuesta_posible": "La justicia investiga hechos de corrupción heredados y opera con total independencia sin apañar a nadie.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 706.0,
+"fin_s": 725.0,
+"clip": "clip-am750-20261214-1620-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

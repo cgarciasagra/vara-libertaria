@@ -1,0 +1,123 @@
+{
+ "tema": "Informe económico sobre recesión en Argentina",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Hemos vuelto al blanco y negro porque oficialmente el país ha entrado en recesión",
+  "visual": "Conductor en blanco y negro con fondo gris y diseño de C5N en rojo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Usa un recurso estético llamativo (blanco y negro) ligado a una noticia negativa de alto impacto (recesión) para generar atención inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncia el regreso al blanco y negro por la recesión."
+  },
+  {
+   "seg": 5,
+   "funcion": "escalada",
+   "que_pasa": "Intervenciones rápidas y gestos de incredulidad en el estudio."
+  },
+  {
+   "seg": 14,
+   "funcion": "prueba",
+   "que_pasa": "Muestra un tuit oficial del INDEC con la caída económica."
+  },
+  {
+   "seg": 27,
+   "funcion": "cierre",
+   "que_pasa": "Cierre con logo de C5N y cortina final."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 29,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dramática, irónica y enfática"
+ },
+ "recursos": [
+  "filtro blanco y negro",
+  "captura de tuit del INDEC",
+  "zoom en la cara",
+  "zócalos destacados"
+ ],
+ "tono": "Crítico, alarmista e irónico",
+ "remate": "La actividad económica cayó 1,2% interanual en septiembre de 2026",
+ "que_comentan": "Los usuarios discuten sobre la situación económica, critican al gobierno actual y se cruzan partidariamente.",
+ "formula": "recurso estético llamativo + anuncio de crisis + dato oficial que lo respalda",
+ "por_que_funciono": "Combina una puesta en escena teatral (blanco y negro) con datos oficiales del INDEC que avalan la crítica económica.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Hemos vuelto al blanco y negro porque oficialmente el país ha entrado en recesión.\n[0:06] Nos vamos, no, no, boludo.\n[0:07] ¡Iba a recesión! No boludo, ¿cómo vamos?\n[0:10] Es malo, es malo.\n[0:14] El INDEC oficial, la actividad económica cayó 1,2% interanual en septiembre de 2026 y subió 1,1% respecto a agosto en la medición desestacionalizada.",
+ "afirmaciones": [
+  {
+   "texto": "Oficialmente el país ha entrado en recesión",
+   "quien": "Conductor",
+   "minuto": "0:02",
+   "dato": "Caída del 1,2% interanual en septiembre",
+   "se_puede_contrastar": true,
+   "con_que": "Informes mensuales del INDEC"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La economía está en recesión según datos oficiales",
+   "quien": "Conductor y panel",
+   "datos_citados": [
+    "Caída económica 1,2% interanual"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El anuncio de la recesión económica y la gestión del gobierno.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes opositores y críticos del gobierno",
+    "que_los_enoja": "Las medidas económicas y la situación de crisis",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden la gestión o señalan que la crisis viene de antes.",
+  "pelea": "Entre quienes culpan al gobierno actual y quienes defienden el rumbo económico.",
+  "palabras_del_publico": [
+   "Voten bien",
+   "Recesión",
+   "Libertad",
+   "Default",
+   "Caputo"
+  ],
+  "que_se_compartte": "El fragmento donde se anuncia la caída económica del INDEC.",
+  "humor": "Ironías sobre la libertad y chistes acerca de la situación financiera."
+ },
+ "miniatura": {
+  "texto": "Oficialmente, el país entró en recesión",
+  "palabras": 6,
+  "cara": "Conductor serio con barba",
+  "encuadre": "Primer plano en blanco y negro dentro de marco con bordes rosados",
+  "colores": "Blanco, negro y magenta/rosa",
+  "recursos": [
+   "texto en caja blanca",
+   "logo de C5N",
+   "filtro monocromático"
+  ],
+  "por_que_hace_tocar": "El título textual de gran impacto ('entró en recesión') genera curiosidad y alarma inmediata."
+ },
+ "id": "AbwjpDaelQA",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "\"Oficialmente, el país entró en recesión\"",
+ "fecha": "2026-11-24T20:41:00Z",
+ "vistas": 26972,
+ "likes": 826,
+ "comentarios": 58,
+ "dur": 30,
+ "formato": "corto",
+ "x": 4.14,
+ "x_debate": 1.11,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=AbwjpDaelQA",
+ "analizado": "2026-12-13T06:25:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

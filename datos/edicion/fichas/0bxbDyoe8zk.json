@@ -1,0 +1,130 @@
+{
+ "es_informe": true,
+ "tema": "Pergolini se agrandó y ve a todos feos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del informe con cortina y titulo en pantalla."
+  },
+  {
+   "t": 16,
+   "tramo": "desarrollo",
+   "que_pasa": "Pergolini habla sobre su perfil y el de los demas."
+  },
+  {
+   "t": 46,
+   "tramo": "escalada",
+   "que_pasa": "Montaje de archivo burlandose de la nariz y apariencia de otros."
+  },
+  {
+   "t": 121,
+   "tramo": "remate",
+   "que_pasa": "El panel del programa debate y reacciona al informe."
+  },
+  {
+   "t": 677,
+   "tramo": "cierre",
+   "que_pasa": "Ultimo chiste y cierre musical del informe."
+  }
+ ],
+ "apertura": "Arranca con la cortina clasica de Bendita y un zooms brusco al titulo, generando expectativa inmediata sobre la vanidad de Pergolini.",
+ "cierre": "Termina con una comparacion absurda con Playmobil y risas generales del panel.",
+ "chistes": [
+  {
+   "t": 47,
+   "dur": 15,
+   "disparador": "Pergolini diciendo que los demas no estan a la altura de su belleza",
+   "preparacion": "Se muestran recortes de archivo con musica epica de fondo y personajes disfrazados",
+   "recursos": [
+    "musica_contraste",
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Musica epica grandilocuente",
+   "texto_pantalla": "¡PERGOLINI SE AGRANDÓ Y VE A TODOS FEOS!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la falsa modestia con una puesta en escena ridicula.",
+   "intensidad": 4
+  },
+  {
+   "t": 125,
+   "dur": 10,
+   "disparador": "Comentarios sobre narices grandes en la television",
+   "preparacion": "Cortes rapidos entre el panelista y los archivos historicos",
+   "recursos": [
+    "subtitulo_ironico",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Efecto de risas",
+   "texto_pantalla": "UNO TIENE UNA NARIZ TREMENDA",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Insiste de manera infantil sobre un rasgo fisico.",
+   "intensidad": 3
+  },
+  {
+   "t": 352,
+   "dur": 8,
+   "disparador": "Advertencia sobre pasarla mal",
+   "preparacion": "Primer plano serio del invitado seguido de caras de desconcierto",
+   "recursos": [
+    "zoom_brusco",
+    "silencio"
+   ],
+   "otro": "",
+   "sonido": "Silencio abrupto",
+   "texto_pantalla": "LA NARIZ QUE TENES EN EL MEDIO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El corte de sonido potencia la incomodidad del momento.",
+   "intensidad": 4
+  },
+  {
+   "t": 551,
+   "dur": 6,
+   "disparador": "Comparacion final con un muñeco Playmobil",
+   "preparacion": "Se reemplaza la cara del conductor por un muñeco estetico",
+   "recursos": [
+    "otro",
+    "musica_contraste"
+   ],
+   "otro": "Uso de muñeco 3D con cara del conductor",
+   "sonido": "Cancion alegre de cierre",
+   "texto_pantalla": "#BENDITOSBTS",
+   "repeticiones": 1,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra el informe con una autocaricatura perfecta del protagonista.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica y pop ligera de fondo, cambiando a epica o depenso segun el gag del informe.",
+ "ritmo": "Cambios de plano y efectos cada 3 o 4 segundos; aceleracion notable hacia el bloque final.",
+ "patrones": [
+  "Regla de tres con repetición de fragmentos cortos",
+  "Contraste entre archivo serio y comentarios absurdos del panel",
+  "Uso constante de subtitulos ironicos"
+ ],
+ "lo_mejor": "El remate con el muñeco Playmobil personificando al conductor, sintetizando todo el informe en un gag visual.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + zoom_in",
+   "en_nuestro_formato": "Tomar un discurso de un dirigente opositor prometiendo austeridad y hacer zoom a su reloj de alta gama con subtitulo ironico 'Austeridad K'.",
+   "con_un_afin": "Usar un fragmento de un funcionario propio explicando datos de inflacion con graficos claros y musica alegre para darle la razon."
+  }
+ ],
+ "id": "0bxbDyoe8zk",
+ "canal": "Bendita",
+ "titulo": "¡Qué ego! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-22T13:00:37Z",
+ "vistas": 6897,
+ "likes": 30,
+ "comentarios": 3,
+ "dur": 378,
+ "url": "https://www.youtube.com/watch?v=0bxbDyoe8zk",
+ "analizado": "2026-12-13T22:36:23-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

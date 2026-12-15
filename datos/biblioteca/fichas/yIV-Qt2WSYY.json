@@ -1,0 +1,120 @@
+{
+ "tema": "Video satírico sobre la presunta corrupción y doble moral del gobierno de Javier Milei y su entorno",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿A nombre de quién?",
+  "visual": "Cartel de firma de autógrafos y Javier Milei sentado firmando libros con una fila de personas esperando",
+  "tipo": "conflicto",
+  "por_que_engancha": "Plantea una situación cotidiana de firma de libros que de inmediato da un giro satírico e inesperado hacia un contrato de criptomonedas y sobornos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Milei firma libros a simpatizantes en una fila."
+  },
+  {
+   "seg": 5,
+   "funcion": "giro",
+   "que_pasa": "La firma de libros se convierte en la firma de un contrato turbio de criptomonedas ('$LIBRA')."
+  },
+  {
+   "seg": 24,
+   "funcion": "prueba",
+   "que_pasa": "Llegan valijas llenas de dólares en un jet privado."
+  },
+  {
+   "seg": 33,
+   "funcion": "escalada",
+   "que_pasa": "Los allegados y funcionarios reciben bolsos con dinero, compran ropa de lujo y brindan."
+  },
+  {
+   "seg": 45,
+   "funcion": "remate",
+   "que_pasa": "Foto grupal oficial con el libro de Milei mientras de fondo se muestran protestas y represión policial."
+  },
+  {
+   "seg": 55,
+   "funcion": "cierre",
+   "que_pasa": "Un policía antidisturbios lee distraído el libro de Milei en medio de la calle."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 7,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Doblaje o voces ficcionadas con tono formal pero irónico"
+ },
+ "recursos": [
+  "deepfake/IA hiperrealista",
+  "cambio brusco de escena",
+  "contraste en blanco y negro para momentos de corrupción",
+  "cámara lenta",
+  "música de tensión humorística"
+ ],
+ "tono": "Satírico, opositor, indignado y humorístico",
+ "remate": "Un policía con casco antidisturbios leyendo con atención el libro de Milei en medio de las protestas",
+ "que_comentan": "Los usuarios se dividen entre burlarse de la supuesta ignorancia policial, criticar duramente la corrupción del gobierno y señalar la calidad de la producción con Inteligencia Artificial.",
+ "formula": "Firma de libros institucional + giro ficcionado a corrupción con IA + remate irónico en protesta",
+ "por_que_funciono": [
+  "Utiliza tecnología de IA para poner a figuras políticas en situaciones de corrupción ficcionada sumamente verosímiles pero humorísticas.",
+  "El ritmo dinámico combina momentos cotidianos con saltos visuales impactantes (valijas de dinero, aviones privados).",
+  "Conecta directamente con la narrativa opositora preexistente sobre la doble moral de la gestión actual."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:04] ¿A nombre de quién? [0:05] Para Hayden. [0:19] Siguiente. [0:22] Para Fred. [0:44] Presidente, una con todos. Que se vea bien el título.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El remate del policía leyendo el libro y la representación de los funcionarios recibiendo dinero.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes opositores y críticos del gobierno",
+    "que_los_enoja": "La supuesta corrupción, el cinismo y las políticas económicas que empobrecen a la población",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Se concentran en criticar la inmoralidad del gobierno y celebrar la creatividad del video opositor.",
+  "pelea": "Discusión sobre si el uso de Inteligencia Artificial es válido para hacer crítica política o si desvía la atención de los problemas reales.",
+  "palabras_del_publico": [
+   "El policía pensando: 'si tan solo supiera leer'",
+   "La moral como política de estado le puso al libro este desquiciado",
+   "Horror, horror, horror, horror!!! Vergüenza!!!",
+   "Todos chorros",
+   "Amoral como política de estado"
+  ],
+  "que_se_compartte": "La escena final del policía leyendo el libro y la estética general del montaje.",
+  "humor": "Burlas recurrentes sobre que los policías no saben leer o que el libro es una farsa."
+ },
+ "miniatura": {
+  "texto": "LAS DEDICATORIAS DE MILEI EN SU LIBRO",
+  "palabras": 7,
+  "cara": "Un policía con casco antidisturbios sosteniendo un libro",
+  "encuadre": "Primer plano americano",
+  "colores": "Azul marino, negro y blanco",
+  "recursos": [
+   "captura de libro",
+   "título resaltado en franja azul"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad e intriga al mezclar a una fuerza de seguridad con la lectura de un libro político en medio de un operativo."
+ },
+ "id": "yIV-Qt2WSYY",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "Las dedicatorias de Milei en su libro 👀",
+ "fecha": "2026-12-05T03:30:00Z",
+ "vistas": 76930,
+ "likes": 3822,
+ "comentarios": 378,
+ "dur": 61,
+ "formato": "corto",
+ "x": 4.89,
+ "x_debate": 1.6,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=yIV-Qt2WSYY",
+ "analizado": "2026-12-13T20:31:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

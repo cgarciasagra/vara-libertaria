@@ -1,0 +1,107 @@
+{
+ "tema": "Funcionario municipal se arrojó al mar en Comodoro Rivadavia para rescatar a un perro y el animal le arrancó media oreja.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Vamos a hablar de lo que pasó en Comodoro Rivadavia. Había un funcionario que trató de rescatar a un perro, el tema es que el animal le mordió la oreja.",
+  "visual": "Conductora en estudio frente a su laptop con placa de placa de placa roja de Crónica TV.",
+  "tipo": "shock",
+  "por_que_engancha": "Combina una acción heroica con un desenlace bizarro y doloroso (perder media oreja salvando a un perro)."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "La conductora introduce la noticia insólita del funcionario y el perro."
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Muestran las imágenes del video casero del rescate en el mar."
+  },
+  {
+   "seg": 38,
+   "funcion": "escalada",
+   "que_pasa": "Se ve el momento en que sacan al perro y este reacciona nervioso."
+  },
+  {
+   "seg": 46,
+   "funcion": "cierre",
+   "que_pasa": "Detalles institucionales, llamada del intendente y repercusiones médicas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 174,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución periodística formal de noticiero, tono serio y a la vez atónito por la situación."
+ },
+ "recursos": [
+  "placa roja clásica de Crónica TV",
+  "zócalo inferior permanente con texto en mayúsculas",
+  "video en loop del rescate",
+  "zoom al video de la costa"
+ ],
+ "tono": "Sensacionalista, bizarro y sorprendente.",
+ "remate": "Destacar la rápida respuesta y vocación de servicio del funcionario pese a la pérdida parcial de su oreja.",
+ "que_comentan": "Los usuarios debaten entre la admiración por el heroísmo del funcionario, la ironía sobre si el perro se llamaba Mike Tyson, críticas a los que dicen que el perro ya salía solo, y chistes políticos cruzados.",
+ "formula": "noticia insólita de rescate + detalle bizarro del daño sufrido + debate en comentarios sobre la actitud del animal y el humano",
+ "por_que_funciono": [
+  "Tiene el elemento 'tampoco te lo esperabas' de que el animal rescatado ataque a su salvador.",
+  "La clásica estética de placa roja de Crónica genera atención inmediata.",
+  "Genera fuerte empatía y división de opiniones en redes sociales."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Vamos a hablar de lo que pasó en Comodoro Rivadavia. Había un funcionario que trató de rescatar a un perro, el tema es que el animal le mordió la oreja. [0:09] Ahí está la imagen, se metió al agua para rescatar a este animal, el tema es que el animal, muy asustado, le terminó mordiendo la oreja. [0:23] Esto pasó en Comodoro... [1:08] Miguel Gómez, [1:40] el intendente Othar Macharashvili tomó contacto con Gómez... [1:51] valoraron la rápida respuesta...",
+ "publico": {
+  "que_dispara": "El contraste entre la buena acción del funcionario y la mordedura del perro que le arrancó parte de la oreja.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores escépticos",
+    "que_los_enoja": "Sienten que venden humo porque el perro supuestamente ya estaba saliendo solo o el agua no era tan profunda.",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "Destacan el valor del hombre y critican a quienes minimizan el acto heroico.",
+  "pelea": "Si el perro realmente necesitaba rescate o si el funcionario lo hizo solo para figurar y lavar imagen.",
+  "palabras_del_publico": [
+   "vender humo",
+   "Mike Tyson",
+   "héroe",
+   "por fin un funcionario",
+   "lavar imagen"
+  ],
+  "que_se_compartes": "El fragmento donde el funcionario sale del agua con el perro.",
+  "humor": "Comparar al perro con Mike Tyson por morderle la oreja."
+ },
+ "miniatura": {
+  "texto": "FUNCIONARIO PERDIÓ MEDIA OREJA SALVANDO A UN PERRO",
+  "palabras": 8,
+  "cara": "Hombre sin remera en el agua forcejeando con un perro y otra persona ayudando con un palo",
+  "encuadre": "Plano medio general",
+  "colores": "Rojo, blanco, gris y tonos de agua",
+  "recursos": [
+   "placa roja de Crónica TV",
+   "zócalo con tipografía bold"
+  ],
+  "por_que_hace_tocar": "La frase 'perdió media oreja salvando a un perro' junto a la imagen en pleno forcejeo genera máxima curiosidad morbosa y empatía."
+ },
+ "id": "HLO3SxoPUYE",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Funcionario pierde media oreja tras intentar rescatar a un perro. Mirá el video",
+ "fecha": "2026-12-07T09:21:47Z",
+ "vistas": 23669,
+ "likes": 193,
+ "comentarios": 69,
+ "dur": 175,
+ "formato": "corto",
+ "x": 4.87,
+ "x_debate": 2.85,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=HLO3SxoPUYE",
+ "analizado": "2026-12-13T20:32:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,104 @@
+{
+ "es_informe": false,
+ "tema": "Debates de panel sobre desayunos y declaraciones polémicas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Discusión en el panel sobre dietas y declaraciones absurdas."
+  },
+  {
+   "t": 30,
+   "tramo": "desarrollo",
+   "que_pasa": "Críticas a políticos por dichos desacertados."
+  },
+  {
+   "t": 60,
+   "tramo": "remate",
+   "que_pasa": "Opiniones cruzadas sobre la credibilidad de figuras públicas."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión del debate en el estudio."
+  }
+ ],
+ "apertura": "Arranca con un cruce directo entre panelistas que genera tensión y atención inmediata.",
+ "cierre": "Termina con una reflexión final de los panelistas cerrando el tema del debate.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "Comentario sobre la inutilidad de cierta información.",
+   "preparacion": "Tono de incredulidad y gestos exagerados.",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "¡QUÉ RIDÍCULA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La exageración en la expresión facial y verbal.",
+   "intensidad": 3
+  },
+  {
+   "t": 10,
+   "dur": 4,
+   "disparador": "Detalles absurdos sobre el desayuno de un político.",
+   "preparacion": "Conteo preciso de claras y yemas.",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "DIEZ CLARAS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lo minucioso e insólito del dato.",
+   "intensidad": 4
+  },
+  {
+   "t": 58,
+   "dur": 5,
+   "disparador": "Cita de una frase rimbombante.",
+   "preparacion": "Risas previas y anuncio de la frase célebre.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "¿QUÉ ACTOS ÉTICOS...",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la solemnidad de la frase y la burla del panel.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos de fondo.",
+ "ritmo": "Cambios cada 5-10 segundos con interrupciones del panel.",
+ "patrones": [
+  "Preguntas retóricas constantes",
+  "Zoom sobre los rostros para enfatizar reacciones"
+ ],
+ "lo_mejor": "El momento en que recuerdan la frase grandilocuente y el panel explota de risa.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con texto en pantalla",
+   "en_nuestro_formato": "Zoom sobre un dirigente opositor diciendo una incoherencia económica con un cartel irónico de fondo.",
+   "con_un_afin": "Se usa para destacar la claridad de un funcionario propio al explicar una medida de gobierno."
+  }
+ ],
+ "id": "9mWoK1GdYbw",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Diez claras, tres yemas y un misterio sin resolver 🍳",
+ "fecha": "2026-12-04T00:31:58Z",
+ "vistas": 1503,
+ "likes": 30,
+ "comentarios": 1,
+ "dur": 97,
+ "url": "https://www.youtube.com/watch?v=9mWoK1GdYbw",
+ "analizado": "2026-12-14T06:47:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

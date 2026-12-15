@@ -1,0 +1,107 @@
+{
+ "tema": "Análisis polémico arbitral de un partido de fútbol y quejas sobre arbitraje",
+ "es_politico": false,
+ "gancho": {
+  "texto": "A los dos minutos, sabés qué le dije? Va a tener que ganar por dos o tres goles Boca este partido si quiere pasar",
+  "visual": "Periodista con auriculares frente a micrófono en estudio (arriba) y jugadores en la cancha con árbitro (abajo)",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera intriga inmediata al anticipar un supuesto manejo arbitral oscuro desde el arranque del partido."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El periodista asegura que predijo el favorecimiento arbitral a los dos minutos de juego."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Explica que vio un manejo en el trámite que favoreció mucho a Central."
+  },
+  {
+   "seg": 13,
+   "funcion": "prueba",
+   "que_pasa": "Enumera jugadas concretas (patadas de Tello/Sández a Merentiel) con doble vara en las amonestaciones."
+  },
+  {
+   "seg": 26,
+   "funcion": "remate",
+   "que_pasa": "Suma otra jugada en el segundo tiempo donde amonestan a jugadores de Boca sin razón aparente."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 42,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Rápida, indignada, con tono de denuncia y queja constante"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "auriculares de radio",
+  "logo de emisora"
+ ],
+ "tono": "Quejoso, polémico y confrontativo",
+ "remate": "Sabes lo que me...",
+ "que_comentan": "Provoca cruces furiosos entre hinchas de Boca, neutrales y simpatizantes rivales que lo acusan de llorón y gallina.",
+ "formula": "predicción conspirativa temprana + listado de jugadas polémicas para argumentar robo",
+ "por_que_funciono": "Apela a la clásica polémica arbitral y el folclore del fútbol que polariza inmediatamente a las hinchadas, generando catarsis en unos e indignación en otros.",
+ "chicanas": [],
+ "transcripcion": "[0:00] A los dos minutos sabés qué le dije? [0:03] Va a tener que ganar por dos o tres goles Boca este partido si quiere pasar. [0:07] Vos sabés algo? Qué qué quisiste decir con eso? [0:09] Que yo vi un manejo en el trámite de Tello que favoreció mucho a Central. [0:13] Sabés lo que me sorprendió? A los dos minutos hubo dos jugadas amarillas que que con la excusa de que no te amonestan la patada que le pega Sández a Merentiel de espalda... [0:21] Sí. [0:22] Es amarilla clara, la de Coronel Villa también... [0:24] Y nada. [0:25] Después en el segundo tiempo, ya con Central 2 a 0... [0:29] [0:30] Le pegan a Valencia, que como mínimo a los 10 minutos debió llamar para que lo vaya a ver al árbitro, y termina amonestando a Valencia, Paredes y a Saralegui. [0:36] Le pegan sin pelota a Valencia a la mitad de la cancha y amonesta a dos jugadores de Boca y al técnico de Boca. [0:41] Sabés lo que me...",
+ "publico": {
+  "que_dispara": "Las quejas arbitrales y los dichos del periodista sobre supuestos favores al rival.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas rivales",
+    "que_los_enoja": "Que se queje del arbitraje y llore por ayudas inexistentes",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Lo tildan de llorón, gallina y panqueque, recordando pasado riverplatense.",
+  "pelea": "Discuten si el arbitraje favoreció o perjudicó, y si el periodista es hincha encubierto.",
+  "palabras_del_publico": [
+   "llorón",
+   "música para mis oídos",
+   "panqueque",
+   "ensobrado",
+   "secanuquismo"
+  ],
+  "que_se_compartte": "La queja completa como muestra de llanto futbolero.",
+  "humor": "Burlas constantes con emojis de risa y llanto ('llore bosta', 'llore llore')."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Hombre (el periodista) tocándose la cabeza con expresión de fastidio o incredulidad",
+  "encuadre": "Pantalla dividida con estudio arriba y cancha abajo",
+  "colores": [
+   "morado",
+   "blanco",
+   "amarillo"
+  ],
+  "recursos": [
+   "logo del medio",
+   "auriculares"
+  ],
+  "por_que_hace_tocar": "La expresión de frustración del protagonista combinada con una escena caliente de partido de fútbol genera curiosidad por saber de qué se enoja."
+ },
+ "id": "ovsMT0bBOf4",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "💥‼️ NASARALA: \"El manejo de TELLO favoreció a CENTRAL contra BOCA\".",
+ "fecha": "2026-12-07T17:46:11Z",
+ "vistas": 106636,
+ "likes": 1753,
+ "comentarios": 257,
+ "dur": 43,
+ "formato": "corto",
+ "x": 106.05,
+ "x_debate": 2.17,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=ovsMT0bBOf4",
+ "analizado": "2026-12-11T17:49:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

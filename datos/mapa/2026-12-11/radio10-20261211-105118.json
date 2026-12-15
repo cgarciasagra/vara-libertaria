@@ -1,0 +1,45 @@
+{
+"id": "radio10-20261211-105118",
+"fecha": "2026-12-11T10:51:18-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 10:51",
+"resumen": "En Radio 10 repasan la actualidad económica con críticas al modelo, protestas gremiales en Mar del Plata y debaten sobre el uso de inteligencia artificial y la clonación de imagen de famosos para publicidades.",
+"hablantes": [
+"el conductor",
+"una columnista (Rosalía Constantino)",
+"una columnista (Lola Cordero)",
+"una columnista (Anita Agudillo)"
+],
+"argumentos": [
+{
+"tesis": "La economía argentina se desacelera y los servicios públicos caen según datos del INDEC.",
+"quien": "la columnista económica",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la actividad de los servicios públicos bajó 0,3% en septiembre",
+"contracción interanual del 0,8%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:34",
+"fin": "13:42",
+"quien": "una columnista",
+"cita": "Cuando sigo escuchándolo, yo banco a este gobierno. Yo quiero que lo reelijan. Pero es un empresario, Colo.",
+"tipo": "confesion",
+"tema": "Empresario macrista apoyando al gobierno",
+"por_que_explota": "Genera contradicción en un medio opositor al admitir que apoya al gobierno actual a pesar de las críticas sectoriales.",
+"respuesta_posible": "Hasta los propios columnistas de Radio 10 reconocen que el rumbo económico tiene apoyo real.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 814.0,
+"fin_s": 822.0,
+"clip": "clip-radio10-20261211-1051-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

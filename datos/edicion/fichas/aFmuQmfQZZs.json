@@ -1,0 +1,96 @@
+{
+ "es_informe": true,
+ "tema": "Anécdota bizarra en barco de Roberto Moldavsky",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Moldavsky arranca con una anécdota en el Tigre con una lancha misteriosa."
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "El conductor del stream pregunta por fiestas de avería y Moldavsky retoma."
+  },
+  {
+   "t": 24,
+   "tramo": "escalada",
+   "que_pasa": "Detalla la situación surrealista en medio del agua de madrugada."
+  },
+  {
+   "t": 58,
+   "tramo": "remate",
+   "que_pasa": "Diálogo bizarro con el lanchero sobre el orden de las cosas."
+  },
+  {
+   "t": 144,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del relato con la reflexión sobre la lancha."
+  }
+ ],
+ "apertura": "Arranca con primer plano cerrado y subtitulado rápido para atrapar al espectador desde el segundo cero con un tono de suspenso y comedia.",
+ "cierre": "Termina con la bajada cómica sobre los invitados que querían volver con él, cerrando la anécdota con remate efectivo.",
+ "chistes": [
+  {
+   "t": 41,
+   "dur": 9,
+   "disparador": "Le pregunta al lanchero el orden de los crímenes.",
+   "preparacion": "Plano cerrado a Moldavsky gesticulando con dramatismo.",
+   "recursos": [
+    "zoom_in",
+    "filtro_color",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música leve de tensión de fondo",
+   "texto_pantalla": "me vas a matar primero o me vas a violar?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una situación de inseguridad típica a un absurdo total con total naturalidad.",
+   "intensidad": 5
+  },
+  {
+   "t": 139,
+   "dur": 6,
+   "disparador": "Quería cobrarle a cada uno el viaje en lancha.",
+   "preparacion": "Cambio a plano general de la mesa y vuelta al invitado.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio",
+   "texto_pantalla": "le quería sacar una moneda a cada uno",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Muestra la veta comercial del humorista incluso en una situación de peligro.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música misteriosa y de tensión que acompaña los tramos oscuros de la anécdota y cortes secos.",
+ "ritmo": "Cambios de plano cada 2 o 3 segundos, uso constante de subtitulados dinámicos destacados palabra por palabra.",
+ "patrones": [
+  "Uso de primer plano cerrado para momentos dramáticos",
+  "Subtitulado dinámico al ritmo de la voz",
+  "Contraste entre situación peligrosa y remate humorístico"
+ ],
+ "lo_mejor": "El momento en que Moldavsky le pregunta al lanchero el orden de los factores (matar o violar) editado con zoom y blanco y negro.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor contradice sus propias medidas económicas anteriores, acercando la cámara a su cara con subtítulos grandes resaltando la incoherencia.",
+   "con_un_afin": "Si habla un diputado de nuestro espacio defendiendo la ley bases, se usa el zoom y música épica para destacar la solidez de sus argumentos sin edición burlona."
+  }
+ ],
+ "id": "aFmuQmfQZZs",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | Anécdota de un show raro 🫣",
+ "fecha": "2025-08-13T00:00:00Z",
+ "vistas": 167528,
+ "likes": 1611,
+ "comentarios": 38,
+ "dur": 107,
+ "url": "https://www.youtube.com/watch?v=aFmuQmfQZZs",
+ "analizado": "2026-12-13T22:11:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

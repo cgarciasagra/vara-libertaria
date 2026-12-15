@@ -1,0 +1,94 @@
+{
+ "es_informe": false,
+ "tema": "debate de panelistas sobre la palabra outsider",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre quién es el outsider de la televisión."
+  },
+  {
+   "t": 18,
+   "tramo": "desarrollo",
+   "que_pasa": "Beto Casella y los panelistas debaten sobre el significado de outsider."
+  },
+  {
+   "t": 36,
+   "tramo": "escalada",
+   "que_pasa": "La discusión sube de tono entre el conductor y los panelistas."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Beto Casella bromea sobre la tía Ana y la gente en la calle."
+  },
+  {
+   "t": 125,
+   "tramo": "cierre",
+   "que_pasa": "Beto cierra la discusión con una apuesta humorística."
+  }
+ ],
+ "apertura": "Arranca con un paneo general del estudio y una intervención directa del panelista hablando de televisión, enganchando con una crítica picante.",
+ "cierre": "Termina con una apuesta en tono de broma de Beto Casella sobre salir a la calle a preguntar el significado de outsider.",
+ "chistes": [
+  {
+   "t": 19,
+   "dur": 4,
+   "disparador": "Un panelista pregunta qué quiere decir outsider.",
+   "preparacion": "Plano general de la mesa con los panelistas.",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "murmullo del estudio",
+   "texto_pantalla": "QUE QUIERE DECIR OUTSIDER?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Muestra la confusión ante un término básico.",
+   "intensidad": 2
+  },
+  {
+   "t": 60,
+   "dur": 3,
+   "disparador": "Beto dice que la gente se levanta a las 5 de la mañana y no usa esas palabras.",
+   "preparacion": "Beto gesticula enfáticamente frente a la mesa.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "HABLAME EN ESPAÑOL",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Contrasta el lenguaje técnico con el habla cotidiana.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de fondo suave de programa de televisión nocturno que se eleva en momentos de tensión.",
+ "ritmo": "Dinámico, con cambios de plano cada pocos segundos entre los panelistas.",
+ "patrones": [
+  "corte entre panelistas que discuten",
+  "uso de carteles con subtítulos en pantalla",
+  "interrupciones cruzadas"
+ ],
+ "lo_mejor": "El momento en que Beto Casella exige que le hablen en español y defiende al trabajador común.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con cartel de subtítulo y música de tensión",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor usa un término económico rebuscado para justificar el déficit, haciendo zoom a su cara con un cartel que dice '¿En qué bolsillo de la casta?'.",
+   "con_un_afin": "Cuando un funcionario de nuestro lado explica un indicador económico positivo, se usa el zoom limpio y sin carteles burlones para destacar su claridad y dar tranquilidad."
+  }
+ ],
+ "id": "EXqwqCl9m8g",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Orsai📣",
+ "fecha": "2026-10-10T00:18:54Z",
+ "vistas": 2851,
+ "likes": 75,
+ "comentarios": 3,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=EXqwqCl9m8g",
+ "analizado": "2026-12-14T02:01:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

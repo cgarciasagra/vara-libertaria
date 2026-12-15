@@ -1,0 +1,155 @@
+{
+ "es_informe": true,
+ "tema": "Edith Hermida en MasterChef y sus polémicas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre Edith Hermida en MasterChef."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Montaje de fragmentos donde Edith compite y opina de sus compañeros."
+  },
+  {
+   "t": 109,
+   "tramo": "escalada",
+   "que_pasa": "Críticas de Edith a la generación millennial y respuestas de otros famosos."
+  },
+  {
+   "t": 195,
+   "tramo": "remate",
+   "que_pasa": "Momento de tensión con Wanda Nara y los demás participantes."
+  },
+  {
+   "t": 539,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe con reflexiones del panel y vuelta al estudio."
+  }
+ ],
+ "apertura": "Arranca con la cortina musical clásica del programa y placas animadas de los muñecos de juguete, generando un clima lúdico e irónico que engancha al espectador desde el segundo uno.",
+ "cierre": "Termina con un resumen rápido de los mejores momentos y la devolución en el piso con el panel riéndose de las ocurrencias de Edith.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 4,
+   "disparador": "Edith gesticula exageradamente en el programa de cocina",
+   "preparacion": "Se muestra a Edith riéndose con una música épica de fondo",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Rayo y música dramática",
+   "texto_pantalla": "¡Echan a Edith del bodegón de Wanda!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la seriedad de un concurso con la actitud revoltosa de Edith.",
+   "intensidad": 4
+  },
+  {
+   "t": 46,
+   "dur": 5,
+   "disparador": "Wanda Nara le reclama a los participantes por las notas",
+   "preparacion": "Wanda señala con el dedo a cámara",
+   "recursos": [
+    "corte_a_archivo",
+    "rebobinar",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de rebobinado de cinta",
+   "texto_pantalla": "¿Eras el más uno?",
+   "repeticiones": 2,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Deja en evidencia la contradicción de los dichos de Wanda entre temporadas.",
+   "intensidad": 5
+  },
+  {
+   "t": 103,
+   "dur": 4,
+   "disparador": "Edith habla sobre la nocturnidad de los músicos",
+   "preparacion": "Edith le toca el hombro a un compañero explicando su teoría",
+   "recursos": [
+    "cartel",
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de percusión",
+   "texto_pantalla": "Se acostó como a las 10 de la mañana",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Pone un título gigante en pantalla exagerando una frase común.",
+   "intensidad": 4
+  },
+  {
+   "t": 257,
+   "dur": 3,
+   "disparador": "Edith responde a cámara en la calle",
+   "preparacion": "El cronista le pregunta si es la villana",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "SÍ, SOY CONCHUDITH",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La honestidad brutal de Edith subtitulada de forma irónica.",
+   "intensidad": 5
+  },
+  {
+   "t": 321,
+   "dur": 4,
+   "disparador": "Edith critica a los jóvenes participantes",
+   "preparacion": "Habla de la generación de cristal",
+   "recursos": [
+    "cartel",
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de campana",
+   "texto_pantalla": "SON LA GENERACIÓN FALLADA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa un tono categórico para chicanear a los más jóvenes.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música pop y electrónica alegre durante todo el informe, con cortes abruptos a efectos de sonido y música de suspenso en momentos clave.",
+ "ritmo": "Cambios de plano y recursos visuales cada 2 a 4 segundos, acelerándose notablemente hacia el final del informe para mantener la atención.",
+ "patrones": [
+  "Uso constante de rebobinados para remarcar furcios o gestos.",
+  "Carteles grandes en pantalla con frases textuales y tipografía llamativa.",
+  "Contraste entre declaraciones públicas y archivos anteriores."
+ ],
+ "lo_mejor": "El momento en que cruzan las declaraciones de Edith en la calle con las reacciones del panel en vivo, logrando un timing cómico perfecto.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + cartel",
+   "en_nuestro_formato": "Rebobinar una declaración de un dirigente opositor que hoy dice lo contrario de lo que votó el año pasado, agregando un cartel irónico en pantalla.",
+   "con_un_afin": "Tomar un discurso de un legislador afín y usarlo como contraste sólido para respaldar las medidas económicas del gobierno con datos claros."
+  },
+  {
+   "recurso": "zoom_brusco + efecto_sonido",
+   "en_nuestro_formato": "Hacer un zoom rápido sobre la cara de un panelista opositor indignado en televisión, acompañado de un sonido de golpe o 'boing'.",
+   "con_un_afin": "Mostrar la cara de satisfacción de un funcionario oficialista al anunciar superávit fiscal, destacando el logro sin burlas."
+  }
+ ],
+ "id": "kepkRDGJnzg",
+ "canal": "Bendita",
+ "titulo": "¿La rajan? | #Bendita Informe - El nueve",
+ "fecha": "2026-11-03T17:30:26Z",
+ "vistas": 8682,
+ "likes": 49,
+ "comentarios": 6,
+ "dur": 503,
+ "url": "https://www.youtube.com/watch?v=kepkRDGJnzg",
+ "analizado": "2026-12-13T22:33:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,96 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Juan Grabois en Radio Rivadavia por Cristina Pérez, 27/03/2023, en plena precandidatura presidencial.",
+ "dichos": [
+  {
+   "persona": "juan-grabois",
+   "t": 605,
+   "dur": 7,
+   "texto": "Yo no tenía ni ni un conocimiento muy remoto del proyecto, me relata un momento del proyecto.",
+   "tema": "proyecto agroecológico",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Demuestra contradicción sobre su grado de conocimiento e involucramiento en la toma de tierras.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1125,
+   "dur": 9,
+   "texto": "Lo que gano es por mi mérito, que son mis libros, mi trabajo en la universidad y no gano nada, no me quedo con nada de nadie.",
+   "tema": "mérito y ganancias personales",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Contrasta con las críticas sobre el uso de recursos del Estado y subsidios a organizaciones.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1335,
+   "dur": 7,
+   "texto": "Yo no le insulté en ningún momento. Metiroso, cenófobo, racista.",
+   "tema": "calificaciones e insultos al aire",
+   "tipo": "insulto",
+   "dato": "",
+   "por_que_sirve": "Evidencia el tono confrontativo y los insultos cruzados en vivo con la conductora.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1452,
+   "dur": 7,
+   "texto": "Yo no cobro ningún subsidio, perdóneme. No, señor, no cobro ningún subsidio.",
+   "tema": "cobro de subsidios estatales",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Útil para contrastar con informes sobre manejo de planes y fondos públicos por parte de movimientos sociales.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1836,
+   "dur": 7,
+   "texto": "Yo sí laburo desde los 18 años en blanco en el sector privado, querida.",
+   "tema": "experiencia laboral privada",
+   "tipo": "defensa",
+   "dato": "labura desde los 18 años en blanco",
+   "por_que_sirve": "Sirve para confrontar con su perfil de dirigente social y militante estatal.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "juan-grabois",
+   "t": 1406,
+   "dur": 6,
+   "tipo": "enojo",
+   "que_pasa": "Juan Grabois se enoja y califica de mala persona y basura a la interlocutora.",
+   "por_que_da_gracia": "El nivel de agresión verbal desmedida en plena entrevista radial.",
+   "fuerza": 5
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1798,
+   "dur": 5,
+   "tipo": "enojo",
+   "que_pasa": "Grabois hace gestos de fastidio total y dice que va a rezar por ella.",
+   "por_que_da_gracia": "La ironía extrema y el desprecio con el que cierra la discusión.",
+   "fuerza": 5
+  }
+ ],
+ "id": "8q7nFrlS81c",
+ "persona": "juan-grabois",
+ "titulo": "Se pudrió todo en Radio Rivadavia: Grabois se calentó y le dijo de todo al aire a Cristina Pérez",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-03-27",
+ "vistas": 1096932,
+ "dur": 1208,
+ "url": "https://www.youtube.com/watch?v=8q7nFrlS81c",
+ "analizado": "2026-12-14T07:05:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

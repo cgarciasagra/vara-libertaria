@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Oscar Parrilli en AM 530 (Somos Radio), 27/07/2023, en plena campaña electoral.",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 115,
+   "dur": 13,
+   "texto": "Hay un refrán que dice, no, confesión de parte, relevo de pruebas, cuando hace su spot publicitario Bullrich y dice si no es todo es nada.",
+   "tema": "Ataque a Patricia Bullrich",
+   "tipo": "acusacion",
+   "dato": "Cita el spot de Patricia Bullrich 'si no es todo es nada'",
+   "por_que_sirve": "Acusa a la oposición de justificar la violencia usando sus propios eslóganes fuera de contexto.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 134,
+   "dur": 15,
+   "texto": "Está de alguna manera convalidando, justificando o avalando el intento de homicidio que se perpetró el primero de septiembre del año pasado.",
+   "tema": "Atentado a Cristina Kirchner",
+   "tipo": "acusacion",
+   "dato": "Atentado a Cristina Kirchner el 1 de septiembre",
+   "por_que_sirve": "Vuelve a instalar la teoría de la conspiración culpando a la oposición del atentado.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 409,
+   "dur": 20,
+   "texto": "Y si encima de eso hoy no solamente en los spots publicitarios, sino además en todos sus dichos, está proponiendo para el futuro un futuro de violencia.",
+   "tema": "Violencia política",
+   "tipo": "prediccion",
+   "dato": "Afirma que la oposición propone violencia",
+   "por_que_sirve": "Apela al miedo afirmando que la oposición traerá represión y violencia.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 680,
+   "dur": 18,
+   "texto": "La plata va a estar en el aire, estaba cayendo en contra nuestro, pero me parece que hoy está rodando nuevamente.",
+   "tema": "Situación electoral y económica",
+   "tipo": "prediccion",
+   "dato": "La plata está en el aire en la campaña",
+   "por_que_sirve": "Intenta minimizar el humor social adverso diciendo que la campaña se da vuelta.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1410,
+   "dur": 18,
+   "texto": "Yo estoy convencido que la sociedad argentina no va a buscar algo peor de lo que ya vivimos como fue en el 2015 al 2019.",
+   "tema": "Comparación con gestión de Macri",
+   "tipo": "prediccion",
+   "dato": "Compara con el período 2015-2019",
+   "por_que_sirve": "Apela al trauma del gobierno anterior para pedir el voto oficialista.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "6bA8h9Cx5ew",
+ "persona": "oscar-parrilli",
+ "titulo": "🚨 \"Lo está confesando!\" PARRILLI SALE A CONTESTARLE A BULLRICH por lo de \"Una Argentina sin Cristina",
+ "canal": "Diario K",
+ "fecha": "2023-07-27",
+ "vistas": 4814,
+ "dur": 1113,
+ "url": "https://www.youtube.com/watch?v=6bA8h9Cx5ew",
+ "analizado": "2026-12-14T18:45:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

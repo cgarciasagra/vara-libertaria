@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Radio 10, AM 710, programa Mañana Sylvestre, 10/02/23",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 20,
+   "dur": 8,
+   "texto": "primero voy a repetir algo que vengo diciendo, no es novedad, es algo que ya han hecho",
+   "tema": "Defensa de medidas económicas",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Minimiza las críticas diciendo que sus medidas ya fueron aplicadas antes por otros.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 206,
+   "dur": 6,
+   "texto": "para que los 45.000 millones de dólares estos los tomaron ustedes",
+   "tema": "Deuda con el FMI",
+   "tipo": "acusacion",
+   "dato": "45000 millones de dólares tomados por el gobierno anterior",
+   "por_que_sirve": "El latiguillo permanente de culpar a la gestión anterior por la deuda.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 254,
+   "dur": 6,
+   "texto": "cuando se fue Cristina era 52,6 del PBI",
+   "tema": "Porcentaje de deuda sobre PBI",
+   "tipo": "dato",
+   "dato": "52,6% del PBI al terminar Cristina",
+   "por_que_sirve": "Compara porcentajes de deuda entre administraciones para defender al kirchnerismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 305,
+   "dur": 4,
+   "texto": "cuando se fue Macri era 89,8",
+   "tema": "Porcentaje de deuda con Macri",
+   "tipo": "dato",
+   "dato": "89,8% del PBI al terminar Macri",
+   "por_que_sirve": "Usa cifras del macrismo para contrastar y culpar a la oposición.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 312,
+   "dur": 15,
+   "texto": "a septiembre del año pasado, último dato que tenemos con información pública fehaciente, 79,8",
+   "tema": "Deuda pública reciente",
+   "tipo": "dato",
+   "dato": "79,8% del PBI a septiembre de 2022",
+   "por_que_sirve": "Muestra datos actualizados buscando mostrar mejoras o estabilidad.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "TIlZHU_d4YI",
+ "persona": "carlos-heller",
+ "titulo": "Bombazo económico de Carlos Heller que deja llorando al macrismo",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-02-10",
+ "vistas": 2970,
+ "dur": 261,
+ "url": "https://www.youtube.com/watch?v=TIlZHU_d4YI",
+ "analizado": "2026-12-14T21:57:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,66 @@
+{
+"id": "mitre-20261211-071317",
+"fecha": "2026-12-11T07:13:17-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 07:12",
+"resumen": "En este tramo de Alguien tiene que decirlo (Radio Mitre), conducido por Eduardo Feinmann, se repasan los títulos principales del día, incluyendo la publicación de resultados de las pruebas Aprender por decreto de necesidad y urgencia, el conflicto universitario destrabado, la situación económica y judicial, y la tensión institucional en torno a los informes de pobreza.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Un columnista (panelista)",
+"Agustín Salvia (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "La publicación de los resultados de las pruebas Aprender por escuela es un avance revolucionario en transparencia educativa.",
+"quien": "un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"una ley del 2003 que prohibía la publicación"
+]
+},
+{
+"tesis": "El Observatorio de la Deuda Social sufre un terrorismo psicológico por parte del poder para disciplinarlo.",
+"quien": "Agustín Salvia",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"las bases de datos se van a subir al CONICET en febrero"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:19",
+"fin": "13:34",
+"quien": "Agustín Salvia",
+"cita": "Lo he dicho, estoy afectado de un terrorismo psicológico del poder que busca disciplinar y cancelar y produce un efecto deterioro en lo psicológico, en lo personal y en lo emocional.",
+"tipo": "indignacion",
+"tema": "Denuncia de persecución y terrorismo psicológico",
+"por_que_explota": "Instala un fuerte cruce discursivo sobre presiones políticas a consultores y observatorios de pobreza.",
+"respuesta_posible": "Los datos duros no son persecución, son la realidad que querían esconder.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 799.0,
+"fin_s": 814.0,
+"clip": "clip-mitre-20261211-0713-0"
+},
+{
+"inicio": "01:56",
+"fin": "02:13",
+"quien": "un columnista",
+"cita": "que es revolucionario en materia educativa, que es el decreto de necesidad de urgencia que informó a través de la cuenta de la ministra Santa Petovelo de Capital Unido. ¿Por qué? Porque el gobierno habilita la publicación de los resultados de las pruebas Aprender por Escuela.",
+"tipo": "anuncio",
+"tema": "Publicación de pruebas Aprender por DNU",
+"por_que_explota": "Muestra una medida de transparencia educativa largamente esperada que choca con la prohibición anterior.",
+"respuesta_posible": "La libertad de información educativa llegó para terminar con el ocultamiento K.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 116.0,
+"fin_s": 133.0,
+"clip": "clip-mitre-20261211-0713-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,68 @@
+{
+ "es_informe": false,
+ "tema": "panelistas discutiendo sobre relaciones de pareja abiertas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "discusión en el panel sobre relaciones"
+  },
+  {
+   "t": 60,
+   "tramo": "desarrollo",
+   "que_pasa": "opinión de la panelista sobre las parejas abiertas"
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "debate sobre el significado de open mind"
+  }
+ ],
+ "apertura": "arranca con un panelista hablando gesticulando para generar atención rápida",
+ "cierre": "termina con risas del panel ante una confusión de conceptos",
+ "chistes": [
+  {
+   "t": 24,
+   "dur": 4,
+   "disparador": "dice corta la bocha",
+   "preparacion": "repite la frase con énfasis para generar reacción",
+   "recursos": [
+    "repetir",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de risas",
+   "texto_pantalla": "CORTA LA BOCHA",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "la repetición exagerada busca ridiculizar el tono autoritario",
+   "intensidad": 3
+  }
+ ],
+ "musica": "música de fondo leve de programa de espectáculos",
+ "ritmo": "cambios de plano cada 4 o 5 segundos con apoyo de subtitulado dinámico",
+ "patrones": [
+  "repetición de frases clave",
+  "primeros planos a reacciones de panelistas",
+  "contraste de opiniones"
+ ],
+ "lo_mejor": "el uso del zoom rápido en el momento de la frase para enfatizar el chiste",
+ "traslado": [
+  {
+   "recurso": "zoom_in con repetición",
+   "en_nuestro_formato": "repetir tres veces una frase confusa de un dirigente opositor sobre la economía para exponer su contradicción",
+   "con_un_afin": "mostrar a un funcionario de nuestro lado explicando con claridad un concepto económico, usando el zoom para remarcar el acierto"
+  }
+ ],
+ "id": "6wUwHGnGYsc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Una que te de paz🙏",
+ "fecha": "2026-11-18T16:00:00Z",
+ "vistas": 2541,
+ "likes": 63,
+ "comentarios": 5,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=6wUwHGnGYsc",
+ "analizado": "2026-12-14T02:03:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

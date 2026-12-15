@@ -1,0 +1,105 @@
+{
+ "tema": "Muerte del músico Walter Acevedo en un accidente vial en Córdoba",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Conmoción en Río Tercero tras el trágico accidente vial que terminó con la vida del músico Walter Acevedo.",
+  "visual": "Ambulancia de fondo con luces encendidas y texto en pantalla",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera impacto inmediato al mencionar una tragedia local y un fallecimiento con datos precisos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncio de la muerte del músico Walter Acevedo en Río Tercero."
+  },
+  {
+   "seg": 6,
+   "funcion": "contexto",
+   "que_pasa": "Detalles del accidente vial y la investigación judicial."
+  },
+  {
+   "seg": 19,
+   "funcion": "prueba",
+   "que_pasa": "Datos de distancia del cuerpo y pericias."
+  },
+  {
+   "seg": 42,
+   "funcion": "cierre",
+   "que_pasa": "Perfil de la víctima y despedida de la comunidad."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 63,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución sobria, pausada y formal, típica de noticiero."
+ },
+ "recursos": [
+  "texto resaltado en pantalla",
+  "números grandes destacados",
+  "música de tensión de fondo"
+ ],
+ "tono": "Trágico y solemne",
+ "remate": "La comunidad de Río Tercero despide a un artista muy querido.",
+ "que_comentan": "Lamentos, condolencias y especulaciones sobre el uso del cinturón de seguridad debido a la distancia en que salió despedida la víctima.",
+ "formula": "dato trágico local + investigación en curso + perfil emotivo de la víctima",
+ "por_que_funciono": [
+  "Tragedia cercana que genera empatía local",
+  "Claridad en la información con datos cuantitativos en pantalla",
+  "Edición dinámica con texto destacado palabra por palabra"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Conmoción en Río Tercero tras el trágico accidente vial que terminó con la vida del músico Walter Acevedo. [0:07] El reconocido artista de cuarenta y nueve años perdió la vida durante la madrugada del sábado. Según informaron las autoridades, su camioneta se despistó en la ruta provincial dos, provocando un vuelco múltiple sobre la banquina. [0:19] El cuerpo de la víctima fue hallado a cincuenta metros del vehículo tras el impacto. [0:30] Las pericias sobre el vehículo y el lugar del accidente serán fundamentales para determinar qué provocó la pérdida de control de la camioneta. [0:42] Acevedo era un músico muy querido en Río Tercero. [0:54] La justicia cordobesa avanza con las pericias sobre el vehículo y el lugar del siniestro.",
+ "publico": {
+  "que_dispara": "El dato de que el cuerpo fue hallado a 50 metros del vehículo",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores y lectores",
+    "que_los_enoja": "La presunta falta del cinturón de seguridad",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "No hay bandos políticos en disputa",
+  "pelea": "No hay peleas ideológicas, solo debate sobre seguridad vial",
+  "palabras_del_publico": [
+   "cinturón de seguridad",
+   "pobre familia",
+   "Q.E.P.D",
+   "tan buen hombre"
+  ],
+  "que_se_comparte": "La noticia del fallecimiento del músico local",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "QUÉ SE SABE DEL ACCIDENTE EN EL QUE MURIÓ EL QUERIDO MÚSICO DE RÍO TERCERO",
+  "palabras": 15,
+  "cara": "Hombre sonriente con lentes",
+  "encuadre": "Primer plano",
+  "colores": "Rojo dominante con letras blancas",
+  "recursos": [
+   "logo del medio",
+   "texto en recuadro"
+  ],
+  "por_que_hace_tocar": "Despierta curiosidad e intriga sobre los detalles de la muerte de un personaje conocido."
+ },
+ "id": "K5byK8E8roY",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Qué se sabe del accidente en el que murió el querido músico de Río Tercero",
+ "fecha": "2026-12-06T02:40:10Z",
+ "vistas": 17032,
+ "likes": 253,
+ "comentarios": 10,
+ "dur": 65,
+ "formato": "corto",
+ "x": 7.9,
+ "x_debate": 0.69,
+ "tipo_medio": "",
+ "comentarios_leidos": 6,
+ "url": "https://www.youtube.com/watch?v=K5byK8E8roY",
+ "analizado": "2026-12-13T00:23:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

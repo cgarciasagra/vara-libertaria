@@ -1,0 +1,99 @@
+{
+ "tema": "Broma o comentario irónico en navidad celebrando la libertad de Cristina Kirchner",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Libertad Cristina Kirchner",
+  "visual": "Una persona con sombrero, anteojos oscuros y abrigo a cuadros festejando efusivamente levantando el puño frente a un micrófono.",
+  "tipo": "humor",
+  "por_que_engancha": "Genera sorpresa y polarización inmediata al mezclar una consigna política polémica con un tono festivo y exagerado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Grita 'Libertad Cristina Kirchner' con festejo exagerado."
+  },
+  {
+   "seg": 3,
+   "funcion": "remate",
+   "que_pasa": "Hace la V de la victoria y dice 'así se hace'."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 4,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Exaltada, festiva, con tono de celebración irónica o militante."
+ },
+ "recursos": [
+  "texto superior en pantalla",
+  "micrófono de estudio",
+  "gesto de victoria con los dedos",
+  "sombrero y anteojos llamativos"
+ ],
+ "tono": "Irónico, militante, humorístico",
+ "remate": "Así se hace",
+ "que_comentan": "Los comentarios se dividen fuertemente entre partidarios que celebran con corazones y saludos peronistas ('Así se hace', 'Libertad a Cristina') y opositores indignados que piden que cumpla condena en cárcel común o la tildan de estafadora.",
+ "formula": "consigna política polémica + festejo exagerado y bizarro + remate de aprobación",
+ "por_que_funciono": [
+  "Genera bronca e indignación en el electorado opositor, lo que dispara comentarios y visualizaciones.",
+  "Utiliza un personaje llamativo y bizarro que capta la atención en los primeros segundos.",
+  "Toca un tema ultra polarizante (la situación judicial de Cristina Kirchner) condensado en pocos segundos."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Libertad Cristina Kirchner [0:01] ¡Sí! [0:03] Así se hace",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El festejo de la libertad de Cristina Kirchner en tono festivo.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Opositores y críticos del kirchnerismo",
+    "que_los_enoja": "Que se pida la libertad o se celebre a una figura condenada por corrupción, exigiendo cárcel común.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Repudian el video exigiendo que cumpla condena en una cárcel común y cuestionan la honradez y capacidad profesional de Cristina.",
+  "pelea": "Discusión sobre si Cristina Kirchner es una perseguida política o una delincuente condenada que debe ir a la cárcel.",
+  "palabras_del_publico": [
+   "Libertad a Cristina Kirchner",
+   "Así se hace",
+   "delincuente común",
+   "estafado",
+   "chorra"
+  ],
+  "que_se_compartte": "El fragmento que provoca la reacción airada de los opositores y la celebración de los afines.",
+  "humor": "Uso de risas y burlas sobre la situación judicial y la militancia kirchnerista."
+ },
+ "miniatura": {
+  "texto": "en navidad charlando con el tío gorila",
+  "palabras": 6,
+  "cara": "Una persona sonriente con anteojos oscuros, sombrero y haciendo la V de la victoria.",
+  "encuadre": "Plano medio frente a un micrófono de estudio.",
+  "colores": "Fondo blanco para el texto superior, tonos marrones y negros en la vestimenta y estudio.",
+  "recursos": [
+   "texto superior institucional",
+   "logo de Futurock"
+  ],
+  "por_que_hace_tocar": "Combina una frase familiar navideña con la figura excéntrica de un personaje político mediático, generando intriga sobre qué se va a decir."
+ },
+ "id": "X8hF-MXUiWM",
+ "canal": "Futurock",
+ "canal_id": "UCgn6r0aGRBnEQm02tE_jzbw",
+ "bando": "opositor",
+ "titulo": "EN NAVIDAD CHARLANDO CON EL TÍO GORILA #FURIABEBÉ",
+ "fecha": "2026-12-01T00:00:32Z",
+ "vistas": 10488,
+ "likes": 428,
+ "comentarios": 20,
+ "dur": 5,
+ "formato": "corto",
+ "x": 2.65,
+ "x_debate": 0.62,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 11,
+ "url": "https://www.youtube.com/watch?v=X8hF-MXUiWM",
+ "analizado": "2026-12-13T14:37:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

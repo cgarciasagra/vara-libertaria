@@ -1,0 +1,128 @@
+{
+ "tema": "Contraste entre el relato pesimista de los medios y la realidad del turismo récord en la Costa",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Te vieron la cantidad de malas noticias que hay todo el tiempo, que el gobierno, que la pobreza, que esto, que no levanta...",
+  "visual": "Conductor en estudio de radio, auriculares puestos, hablando directo a cámara con tono indignado",
+  "tipo": "pregunta",
+  "por_que_engancha": "Cuestiona de entrada una frustración cotidiana compartida por la audiencia (el bombardeo constante de malas noticias en los medios)"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta si notaron la cantidad constante de malas noticias de los medios."
+  },
+  {
+   "seg": 11,
+   "funcion": "contexto",
+   "que_pasa": "Explica que operan constantemente en contra del gobierno."
+  },
+  {
+   "seg": 27,
+   "funcion": "prueba",
+   "que_pasa": "Muestra nota de Clarín sobre récord turístico en la costa."
+  },
+  {
+   "seg": 53,
+   "funcion": "giro",
+   "que_pasa": "Contrasta el relato de crisis con los datos oficiales de ocupación."
+  },
+  {
+   "seg": 128,
+   "funcion": "remate",
+   "que_pasa": "Cierra diciendo que hay dos países y se ríe irónicamente."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 130,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Rápida, enérgica, indignada e irónica"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "pantalla dividida con captura de nota periodística",
+  "marcado de texto en pantalla",
+  "cambio de plano al conductor"
+ ],
+ "tono": "Indignado, crítico con los medios, irónico",
+ "remate": "Hay dos países.",
+ "que_comentan": "Divide aguas entre quienes defienden que la economía va bien (con ejemplos de laburo propio y rutas llenas) y quienes remarcan que hay pobreza, cierres de negocios y desigualdad.",
+ "formula": "Pregunta catarsis sobre los medios + captura de nota que contradice el relato + ironía sobre los dos países",
+ "por_que_funciono": [
+  "Conecta con la bronca de la gente hacia los medios tradicionales.",
+  "Usa datos duros y oficiales (Clarín/Turismo) para chocar contra el relato opositor.",
+  "El tono frontal y canchero del conductor genera identificación inmediata."
+ ],
+ "chicanas": [
+  {
+   "texto": "Y después también de los lumpenes operando en contra del gobierno",
+   "autor": "Conductor",
+   "blanco": "Medios opositores / Periodistas",
+   "minuto": "0:17",
+   "contexto": "Hablando de los medios que operan permanentemente en contra del gobierno",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa el término 'lumpenes' para descalificar a los comunicadores contrarios."
+  }
+ ],
+ "transcripcion": "[0:00] Te vieron la cantidad de malas noticias que hay todo el tiempo, que el gobierno, que la pobreza, que esto, que no levanta, que se, que no su, que nos eh, que no salimos adelante, que [0:10] pasan cosas en Argentina. Cosa que así haya un montón de medios operando en contra del gobierno, permanentemente, y después también de los lumpenes operando en contra del gobierno, [0:21] te das cuenta con la noticia, por ejemplo, como esta, que sale en Clarín, que las cosas no están como dicen que se están. [0:28] Se pregunta Mariano Roa: ¿Se reactiva el consumo? La costa tuvo su mejor fin de semana XXL de los últimos cuatro años. [0:35] Según datos oficiales, desde San Clemente a Mar del Plata se movilizaron cerca de medio millón de turistas. [0:41] Fue la mayor cantidad de visitantes desde 2022 para este fin de semana de diciembre. [0:48] En la feliz, la ocupación hotelera tuvo picos del 80%. [0:53] A esta altura del partido, por más militante que se autoperciba, a nadie con dos dedos de frente se le ocurriría extrapolar los datos [0:57] de una escapadita de cuatro días a la costa atlántica o las sierras de Córdoba o Mendoza como ejemplo de prosperidad o de una supuesta actividad económica robusta y en ascenso. [1:05] Pero, aun así, los registros informan. Dicen cosas y reflejan ciertas realidades. [1:11] Números que se interpretan. Para las autoridades que gobiernan la costa bonaerense, dos kirchneristas, uno del Pro y otro libertario, este fin de semana [1:20] fue de bastante bueno a muy bueno, quizás según afirman, el mejor de los últimos cuatro años. [1:25] Entonces, muchachos, honestamente, siempre lo pregunto y vengo para acá, hay dos países.",
+ "publico": {
+  "que_dispara": "El contraste entre el relato de crisis de los medios y la realidad del turismo en la costa y el consumo cotidiano.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Partidarios del gobierno y autogestionados",
+    "que_los_enoja": "El periodismo ensobrado que quiere derrocar al gobierno y miente con la crisis",
+    "nivel": 8
+   },
+   {
+    "quien_se_enoja": "Opositores",
+    "que_los_enoja": "Que se use un fin de semana largo para decir que la economía va bien cuando hay negocios cerrados y gente pasando hambre",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Sacan a relucir la cantidad de empresas cerradas, despidos, hospitales desfinanciados y la desigualdad social.",
+  "pelea": "Si la realidad económica es la del consumo en la costa (positivo) o la de los negocios cerrados y la pobreza (negativo).",
+  "palabras_del_publico": [
+   "periodismo ensobrado",
+   "los hechos matan el relato",
+   "dos países",
+   "salí a la calle",
+   "viva la libertad carajo"
+  ],
+  "que_se_compartte": "La lectura de la nota de Clarín y la frase 'hay dos países'.",
+  "humor": "Ironías sobre comprar churros y los trolls periodistas."
+ },
+ "miniatura": {
+  "texto": "¿Se reactiva el consumo? La costa tuvo su mejor fin de semana XXL de los últimos cuatro años",
+  "palabras": 17,
+  "cara": "Conductor con expresión seria/explicativa mirando a cámara",
+  "encuadre": "Pantalla dividida: arriba el conductor con auriculares y abajo la nota de Clarín con título destacado",
+  "colores": "Azul dominante en el estudio, rojo y negro en la captura de Clarín",
+  "recursos": [
+   "logo del medio (Neura)",
+   "captura de tuit/nota periodística",
+   "marcado de texto en amarillo"
+  ],
+  "por_que_hace_tocar": "Plantea una contradicción directa entre lo que dicen los medios y un dato oficial contundente sobre la economía real."
+ },
+ "id": "1718_N6y5h4",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "La Costa tuvo su mejor fin de semana largo en cuatro años 🌊",
+ "fecha": "2026-12-09T23:26:11Z",
+ "vistas": 28944,
+ "likes": 1394,
+ "comentarios": 103,
+ "dur": 91,
+ "formato": "corto",
+ "x": 14.37,
+ "x_debate": 2.23,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=1718_N6y5h4",
+ "analizado": "2026-12-13T11:50:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

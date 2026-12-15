@@ -1,0 +1,114 @@
+{
+ "es_informe": true,
+ "tema": "El mito del humor como herramienta de seducción",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Planteo del tema con negación categórica del protagonista."
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "Explicación de su experiencia en televisión y modelos."
+  },
+  {
+   "t": 27,
+   "tramo": "escalada",
+   "que_pasa": "Insistencia sobre el engaño de la comedia con repeticiones."
+  },
+  {
+   "t": 46,
+   "tramo": "remate",
+   "que_pasa": "Intervención de otro panelista agregando condiciones materiales."
+  },
+  {
+   "t": 51,
+   "tramo": "cierre",
+   "que_pasa": "El panelista resume la billetera y el poder social como clave real."
+  }
+ ],
+ "apertura": "Arranca en blanco y negro con gestos exagerados del invitado negando un mito, generando intriga cómica inmediata.",
+ "cierre": "Termina con la intervención cínica del panelista que arruina el romanticismo con el factor económico y social.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 4,
+   "disparador": "No me importa si la tiene así, no no no... que me haga reír",
+   "preparacion": "Filtro blanco y negro, subtitulado dinámico palabra por palabra enfatizando la negación.",
+   "recursos": [
+    "filtro_color",
+    "subtitulo_ironico",
+    "repetir"
+   ],
+   "otro": "ninguno",
+   "sonido": "silencio parcial",
+   "texto_pantalla": "no me importa si la tiene así no no no que me haga reír",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La gestualidad corporal desmedida acompañada de la repetición subrayada.",
+   "intensidad": 4
+  },
+  {
+   "t": 27,
+   "dur": 10,
+   "disparador": "Yo era el hombre más seductor del mundo porque hacía reír",
+   "preparacion": "Corte rápido a archivo anterior contradiciendo el discurso actual.",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "yo era el hombre más seductor del mundo",
+   "repeticiones": 1,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrasta la falsa humildad con la autopercepción delirante del invitado.",
+   "intensidad": 5
+  },
+  {
+   "t": 46,
+   "dur": 15,
+   "disparador": "O sea sí que me haga reír pero que tenga facha",
+   "preparacion": "Panelista interrumpe sumando requisitos materiales de manera estructurada.",
+   "recursos": [
+    "zoom_brusco",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "que tenga billetera, que sea poderoso",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Desmonta el romanticismo humorístico con cinismo puro y directo.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de fondo tipo talk-show que sube en los remates de los chistes.",
+ "ritmo": "Cambios visuales cada 3 a 5 segundos con subtitulado dinámico y cortes de cámara.",
+ "patrones": [
+  "Contraste entre discurso romántico y realidad material",
+  "Repetición de frases clave con zoom",
+  "Contraposición de opiniones en el panel"
+ ],
+ "lo_mejor": "El momento donde se repite la frase de la seducción mientras la cámara hace zoom in brusco sobre el invitado.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo + subtitulo_ironico",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo en 2019 'el ajuste nunca más' y cortar de inmediato a archivo de su gestión aplicando tarifazos.",
+   "con_un_afin": "Si es un diputado oficialista defendiendo la ley bases, usar el zoom in y gráficos de apoyo para destacar su solidez técnica sin editar burlonamente."
+  }
+ ],
+ "id": "4XTYKvUvCEk",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | El mito del humor 🗣️",
+ "fecha": "2025-07-30T22:15:01Z",
+ "vistas": 32695,
+ "likes": 490,
+ "comentarios": 11,
+ "dur": 60,
+ "url": "https://www.youtube.com/watch?v=4XTYKvUvCEk",
+ "analizado": "2026-12-13T22:12:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

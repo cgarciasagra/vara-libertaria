@@ -1,0 +1,152 @@
+{
+ "tema": "Entrevista a Marcelo Tinelli sobre su relación con el kirchnerismo y la presión política en su programa",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Y qué te pasa, Clarín? ¿Estás nervioso?",
+  "visual": "Primer plano del entrevistador hablando con énfasis y gestos de manos con una taza térmica negra en la mesa",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Revive una de las frases más icónicas y recordadas de la televisión argentina ligada a la tensión política, generando curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistador recuerda la frase histórica 'Clarín, ¿estás nervioso?' y la vincula con Freddy y el programa."
+  },
+  {
+   "seg": 16,
+   "funcion": "contexto",
+   "que_pasa": "Aparece Marcelo Tinelli respondiendo sobre si hubo presiones políticas en ese momento."
+  },
+  {
+   "seg": 36,
+   "funcion": "escalada",
+   "que_pasa": "Discuten sobre la posibilidad de que Néstor Kirchner fuera al programa y por qué no fue."
+  },
+  {
+   "seg": 102,
+   "funcion": "remate",
+   "que_pasa": "Cierre con la reflexión de Tinelli sobre cómo se dieron las cosas y su disposición a haber estado ahí."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 93,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, conversacional, con cambios de ritmo entre el entrevistador y el invitado"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos dinámicos palabra por palabra",
+  "corte directo entre entrevistador e invitado",
+  "logo superior izquierdo"
+ ],
+ "tono": "Entrevista periodística distendida pero con eje político y de archivo",
+ "remate": "Yo hubiera... hubiera ido, hubiera estado ahí.",
+ "que_comentan": "Muchos comentarios apuntan con ironía al parecido de Tinelli con Ricardo Fort, cuestionan su pasado político y le reprochan temas laborales y de empleados.",
+ "formula": "Cita histórica o frase polémica de archivo + testimonio del protagonista desmintiendo o matizando + revelación de internas",
+ "por_que_funciono": [
+  "Utiliza un archivo político y televisivo muy fuerte que moviliza la memoria colectiva.",
+  "Enfrenta al protagonista de época a contar internas que nunca se aclararon del todo.",
+  "El ritmo de edición intercalando preguntas incisivas y respuestas directas mantiene la atención alta."
+ ],
+ "chicanas": [
+  {
+   "texto": "¿Y qué te pasa, Clarín? ¿Estás nervioso?",
+   "autor": "Freddy (imitador en el programa de Tinelli)",
+   "blanco": "Grupo Clarín",
+   "minuto": "0:10",
+   "contexto": "Guerra entre el kirchnerismo y los medios",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa el humor televisivo para instalar una consigna política masiva."
+  },
+  {
+   "texto": "A Cristina no le gustaba la limitación que hacía Martín Bossi de ella",
+   "autor": "Marcelo Tinelli",
+   "blanco": "Cristina Fernández de Kirchner",
+   "minuto": "1:00",
+   "contexto": "Explicando por qué Néstor Kirchner no fue al programa",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Revela un motivo personal y directo de la figura política detrás de la tensión mediática."
+  }
+ ],
+ "transcripcion": "En medio de esa tensión, de esa disputa, de esa pelea entre el kirchnerismo y el Grupo Clarín, y uno prendía el programa más importante que había en los medios del Grupo Clarín, y '¿Qué te pasa, Clarín? ¿Estás nervioso?', fue una frase que se popularizó gracias a Freddy y a ese programa. [0:18] ¿Había presiones en ese momento sobre lo que podían hacer y lo que no podían hacer? Nunca, nunca, nada, nada, nunca hubo presión, por eso eso era un contexto de más leído desde la política, ¿entendés? Leído, es un análisis político ese que está muy bien, no digo que no, pero desde la construcción de nosotros, yo quería que viniera Néstor Kirchner ahí. [0:36] ¿Hubo posibilidades? ¿Es verdad que vos pudiste ir a Olivos y hacer el programa desde ahí? Yo no iba a ir a Olivos, sí, pero eso es lo que quería Cristina, claro. 'No, no, ya está Cristina, gracias, vení acá, dale, que venga Néstor, si el candidato era Néstor, ¿por qué no venía Néstor?' [0:51] Bueno, porque aparentemente, y acá no me gusta suponer, pero es lo que me contaron, seguramente debe haber algún error o en algo, pero a Cristina no le gustaba la limitación que hacía Martín Bossi de ella. [1:02] Todos como televidentes me acuerdo patente ese día, pensamos que iba a salir porque durante todo el programa estaba como ese amague. [1:09] Pero tenía que haber venido como todos los candidatos, no digo que hubiera ganado o hubiera perdido, no sé, ya no me pongo en eso, pero digo, el tipo no vino, salió por teléfono y no fue la salida más... no, no estuvo bueno. [1:19] Lo tenés a los empleados en negro. Sí, sí, los empleados están, no sé si era el momento y no fue lo mejor, ¿entendés? Más allá de que después no es que ganó, perdió, no digo por eso, pero no sé si se fue lo mejor. Yo hubiera ido, hubiera estado ahí.",
+ "afirmaciones": [
+  {
+   "texto": "Nunca hubo presión",
+   "quien": "Marcelo Tinelli",
+   "minuto": "0:24",
+   "dato": "Ausencia absoluta de presiones políticas sobre su producción",
+   "se_puede_contrastar": true,
+   "con_que": "Testimonios de productores o pauta oficial de la época"
+  },
+  {
+   "texto": "A Cristina no le gustaba la imitación que hacía Martín Bossi de ella",
+   "quien": "Marcelo Tinelli",
+   "minuto": "1:00",
+   "dato": "Incomodidad de la ex presidenta con las imitaciones del programa",
+   "se_puede_contrastar": false,
+   "con_que": "Archivos o biografías políticas"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La tensión con el kirchnerismo era un análisis político externo y no presiones directas sobre el programa.",
+   "quien": "Marcelo Tinelli",
+   "datos_citados": [
+    "Invitaciones a Néstor Kirchner",
+    "Salida telefónica en lugar de presencial"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El repaso de la época de oro de ShowMatch y su vínculo con la política kirchnerista.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores críticos",
+    "que_los_enoja": "La cercanía de Tinelli con el poder y cuestionamientos laborales a sus empresas.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Recuerdan el rol de Tinelli en los medios y su relación con distintos gobiernos.",
+  "pelea": "Discuten sobre si Tinelli operaba políticamente o si era solo entretenimiento.",
+  "palabras_del_publico": [
+   "empleados en negro",
+   "Mercenario",
+   "comandante Fort",
+   "peronizado"
+  ],
+  "que_se_comparten": "Las anécdotas sobre por qué Néstor Kirchner no fue al programa.",
+  "humor": "Comparaciones recurrentes con Ricardo Fort y Claudio María Domínguez."
+ },
+ "miniatura": {
+  "texto": "ERA NÉSTOR",
+  "palabras": 2,
+  "cara": "Marcelo Tinelli hablando con expresión seria y gesto medido",
+  "encuadre": "primer plano",
+  "colores": "Fondo azul oscuro, traje negro, letras blancas",
+  "recursos": [
+   "logo superior izquierdo"
+  ],
+  "por_que_hace_tocar": "Despierta curiosidad sobre la revelación vinculada a Néstor Kirchner y la política de los 2000."
+ },
+ "id": "C8ua9hYCuuw",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Néstor y el grupo Clarin.",
+ "fecha": "2026-11-15T16:00:29Z",
+ "vistas": 59113,
+ "likes": 986,
+ "comentarios": 56,
+ "dur": 94,
+ "formato": "corto",
+ "x": 7.32,
+ "x_debate": 0.84,
+ "tipo_medio": "",
+ "comentarios_leidos": 19,
+ "url": "https://www.youtube.com/watch?v=C8ua9hYCuuw",
+ "analizado": "2026-12-13T14:38:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

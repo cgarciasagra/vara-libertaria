@@ -1,0 +1,44 @@
+{
+"id": "am750-20261210-165805",
+"fecha": "2026-12-10T16:58:05-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 16:57",
+"resumen": "En este tramo se debate sobre el presupuesto universitario en el Senado, la denuncia por corrupción en el PAMI de Santa Cruz tras la muerte de un funcionario, y declaraciones de Madres de Plaza de Mayo y Mauricio Macri.",
+"hablantes": [
+"el conductor",
+"la conductora",
+"una columnista (Laura Medina)",
+"una oyente (Elena)",
+"otro oyente",
+"el conductor (Mauricio Macri, en audio grabado)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno busca perpetuarse en el poder inventando terrorismo.",
+"quien": "un oyente",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "17:16",
+"fin": "17:34",
+"quien": "un columnista",
+"cita": "fuera mi ley si es posible hoy mismo Cristina Inocente y Libre Axel Presidente de la Nación",
+"tipo": "anuncio",
+"tema": "Discurso político de Madres de Plaza",
+"por_que_explota": "Muestra la bajada de línea kirchnerista explícita pidiendo la destitución del presidente y la asunción de Kicillof.",
+"respuesta_posible": "Sueñan con volver al poder para seguir impunes, pero el rumbo económico no se negocia.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 1036.0,
+"fin_s": 1054.0,
+"clip": "clip-am750-20261210-1658-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

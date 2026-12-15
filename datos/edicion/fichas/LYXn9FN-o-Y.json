@@ -1,0 +1,117 @@
+{
+ "es_informe": true,
+ "tema": "Los Rolling Stones y el humor político",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del programa con estilo animado"
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "Introducción al informe sobre rockeros en la tele"
+  },
+  {
+   "t": 19,
+   "tramo": "desarrollo",
+   "que_pasa": "Compilation de apariciones de Ronnie Wood y parodias"
+  },
+  {
+   "t": 36,
+   "tramo": "escalada",
+   "que_pasa": "El informe mezcla músicos, políticos y humoristas"
+  },
+  {
+   "t": 350,
+   "tramo": "remate",
+   "que_pasa": "Cierre musical y agradecimiento al público"
+  },
+  {
+   "t": 380,
+   "tramo": "cierre",
+   "que_pasa": "Regreso al piso con devolución del panel"
+  }
+ ],
+ "apertura": "Arranca con cortina musical y animación rápida de la ciudad de Bendita para captar la atención de inmediato.",
+ "cierre": "Termina con aplausos en el estudio y chistes cruzados entre el conductor y los panelistas.",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 3,
+   "disparador": "Bailarín imitando pasos de rock",
+   "preparacion": "Se muestra al bailarín en el escenario",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música rock de fondo con aplausos",
+   "texto_pantalla": "¡LOS ROLINGAS COPARON LA TELE!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta un baile exagerado con una situación cotidiana.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 4,
+   "disparador": "Comentario del panelista sobre la lámpara mágica",
+   "preparacion": "Se ve un muñeco Playmobil de Ronnie Wood junto a objetos decorativos",
+   "recursos": [
+    "zoom_brusco",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Efecto de risa de fondo",
+   "texto_pantalla": "¡LOS ROLINGAS COPARON LA TELE!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Asocia un músico internacional con un mito urbano absurdo.",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 4,
+   "disparador": "Muñeco bailando en el sillón",
+   "preparacion": "Primer plano del muñeco con movimientos robóticos",
+   "recursos": [
+    "rebobinar",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "Grito exagerado",
+   "texto_pantalla": "¡UN STONE SUELTO EN LA TELE!",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La repetición insiste en un movimiento grotesco.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música rock clásica durante todo el informe, alternando con efectos de sonido cómicos y cortinas del programa.",
+ "ritmo": "Rápido, con cambios de plano y efectos cada 3 o 5 segundos para sostener el interés.",
+ "patrones": [
+  "Repetición de frases clave",
+  "Uso de zoom brusco para remarcar gestos",
+  "Contraste entre archivo y actualidad"
+ ],
+ "lo_mejor": "La sincronización de los zooms con los gritos y gestos de los personajes en los clips de archivo.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y repetir",
+   "en_nuestro_formato": "Se usa para mostrar contradicciones de dirigentes opositores cuando dicen una cosa y hacen otra.",
+   "con_un_afin": "Se utiliza para destacar una propuesta económica exitosa del gobierno de Milei sin ridiculizarla, sumando datos positivos."
+  }
+ ],
+ "id": "LYXn9FN-o-Y",
+ "canal": "Bendita",
+ "titulo": "¡Se armó la zapada! | #Bendita Informe - El nueve",
+ "fecha": "2026-11-06T13:00:39Z",
+ "vistas": 3887,
+ "likes": 19,
+ "comentarios": 2,
+ "dur": 483,
+ "url": "https://www.youtube.com/watch?v=LYXn9FN-o-Y",
+ "analizado": "2026-12-13T22:56:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

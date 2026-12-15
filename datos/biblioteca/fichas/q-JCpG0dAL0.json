@@ -1,0 +1,163 @@
+{
+ "tema": "El análisis político sobre la complementariedad y diferencias entre Axel Kicillof y Sergio Massa dentro del peronismo.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Kicillof y Massa son hoy un complemento cuando uno ve qué tiene y de qué adolece cada uno de ellos.",
+  "visual": "Primer plano del conductor hablando directamente al micrófono con subtítulos dinámicos de colores.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Plantea una tesis contraria a la polarización habitual entre dos figuras fuertes del espacio político, generando curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta a Kicillof y Massa como un complemento y expone las miradas del establishment."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Detalla las supuestas virtudes atribuidas a Massa frente a las críticas hacia Kicillof."
+  },
+  {
+   "seg": 39,
+   "funcion": "escalada",
+   "que_pasa": "Contrasta la mirada luminosa sobre Kicillof y la tóxica sobre Massa, repasando su historial político."
+  },
+  {
+   "seg": 140,
+   "funcion": "giro",
+   "que_pasa": "Introduce los pasivos de Sergio Massa y su responsabilidad en la inflación del Frente de Todos."
+  },
+  {
+   "seg": 198,
+   "funcion": "cierre",
+   "que_pasa": "Anticipa una cumbre inminente entre Kicillof y Cristina Fernández de Kirchner antes de fin de año."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 208,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Ágil, analítica, con tonos de editorial político e ironía sutil."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos dinámicos palabra por palabra",
+  "micrófono profesional en plano central",
+  "fondo rojo con cortinado"
+ ],
+ "tono": "Analítico, periodístico, crítico.",
+ "remate": "Que es la cumbre de Axel Kicillof y Cristina Fernández de Kirchner, que si usted me pregunta a mí, va a pasar antes de fin de año.",
+ "que_comentan": "Genera fuerte debate interno en el peronismo entre los que apoyan incondicionalmente a Axel Kicillof y los detractores de Sergio Massa, acusándolo de pactar con el establishment o ser responsable de la inflación.",
+ "formula": "Tesis contraintuitiva sobre dos figuras políticas + contraste de percepciones públicas + anticipación de un conflicto interno.",
+ "por_que_funciono": [
+  "Toca una interna sensible del peronismo que moviliza a la militancia y a los votantes.",
+  "Utiliza un formato de análisis cara a cara con edición limpia y dinámica.",
+  "Pone sobre la mesa nombres con alto nivel de polarización y debate actual."
+ ],
+ "chicanas": [
+  {
+   "texto": "Kicillof es una persona más cerrada sobre sí mismo y sobre su esquema, no genera, hay una cosa ahí más superficial, más estética",
+   "autor": "Conductor",
+   "blanco": "Axel Kicillof",
+   "minuto": "0:21",
+   "contexto": "Analizando la impugnación del establishment sobre Kicillof.",
+   "tipo": "ironia",
+   "por_que_funciona": "Recoge los prejuicios habituales de los sectores opositores para luego desarmarlos o ponerlos en contexto."
+  },
+  {
+   "texto": "Son un grupo de muchachos que no van a ganar así la provincia de Buenos Aires",
+   "autor": "Conductor",
+   "blanco": "El equipo de Kicillof",
+   "minuto": "0:11",
+   "contexto": "Refiriéndose a las burlas iniciales sobre el armado político del gobernador.",
+   "tipo": "otra",
+   "por_que_funciona": "Expone las subestimaciones históricas que sufrió el sector político de Kicillof."
+  }
+ ],
+ "transcripcion": "[0:00] Kicillof y Massa son hoy un complemento cuando uno ve qué tiene y de qué adolece cada uno de ellos. [0:05] Cuando uno escucha en las mesas del sistema, empresarios, periodistas, comunicadores, sindicalistas, jueces, etcétera, hay una mirada virtuosa para Massa y tóxica para Kicillof. [0:16] Massa es un profesional, Massa conoce los resortes del Estado, conoce a los actores del sistema. [0:20] ¿Cuál es la impugnación sobre Kicillof? Kicillof es una persona más cerrada sobre sí mismo y sobre su esquema, no genera... [0:39] ¿Y cuál es la mirada luminosa sobre Kicillof y tóxica sobre Massa? [0:42] Kicillof, todos estos factores que se vierten sobre él son los que se vienen sosteniendo y repitiendo sobre la figura del gobernador desde que fue Secretario de Política Económica al final de los últimos dos años del segundo gobierno de Cristina Fernández de Kirchner. [1:40] ¿Y cuáles son obviamente los pasivos de Sergio Massa? Que Massa, él puede explicarlo en privado cuál fue el proceso que llevó al Frente de Todos a los 211 puntos de inflación... [2:03] que es la cumbre de Axel Kicillof y Cristina Fernández de Kirchner, que si usted me pregunta a mí, va a pasar antes de fin de año.",
+ "afirmaciones": [
+  {
+   "texto": "Kicillof va a cumplir el año que viene ocho años gobernando la provincia de Buenos Aires.",
+   "quien": "Conductor",
+   "minuto": "1:20",
+   "dato": "8 años de mandato",
+   "se_puede_contrastar": true,
+   "con_que": "Registros oficiales de la gobernación de la Provincia de Buenos Aires."
+  },
+  {
+   "texto": "El Frente de Todos llegó a los 211 puntos de inflación.",
+   "quien": "Conductor",
+   "minuto": "1:47",
+   "dato": "211% de inflación acumulada",
+   "se_puede_contrastar": true,
+   "con_que": "Informes oficiales del INDEC sobre inflación anual."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Massa y Kicillof funcionan como complementos políticos con virtudes y pasivos diferentes ante la mirada del establishment.",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Años de gestión en la Provincia de Buenos Aires",
+    "Indicadores de inflación de la gestión anterior"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El debate sobre quién debe liderar el peronismo y el cuestionamiento a la figura de Sergio Massa frente a Axel Kicillof.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Militantes y simpatizantes peronistas",
+    "que_los_enoja": "La asociación de Massa con el peronismo o la subestimación de la gestión de Kicillof",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Rechazan cualquier alianza con Massa y piden liderazgo exclusivo de Axel Kicillof o un giro hacia propuestas más ortodoxas como las de Guillermo Moreno.",
+  "pelea": "Disputan si Massa representa al peronismo real o si es funcional al establishment y a Milei, contrastándolo con la figura de Kicillof.",
+  "palabras_del_publico": [
+   "Axel",
+   "Massa",
+   "inflación",
+   "peronismo",
+   "candidato",
+   "Stiglitz",
+   "Estado",
+   "traidor"
+  ],
+  "que_se_comparte": "La discusión sobre la responsabilidad económica del gobierno anterior y el rol futuro de Kicillof en 2027.",
+  "humor": "Ironías sobre los dirigentes políticos y la teoría del partido único."
+ },
+ "miniatura": {
+  "texto": "ESDLP",
+  "palabras": 1,
+  "cara": "Axel Kicillof, Sergio Massa y Cristina Fernández de Kirchner en segundo plano con expresiones serias, y el conductor en primer plano.",
+  "encuadre": "Pantalla dividida con tres figuras políticas al fondo y el conductor con micrófono en primer plano.",
+  "colores": "Azul, blanco, negro y tonos piel.",
+  "recursos": [
+   "logo del medio",
+   "fotografía de archivo de los tres dirigentes",
+   "estudio de grabación"
+  ],
+  "por_que_hace_tocar": "Reúne a las figuras más pesadas de la política actual argentina detrás de un analista, generando intriga sobre el contenido del debate."
+ },
+ "id": "q-JCpG0dAL0",
+ "canal": "Cenital",
+ "canal_id": "UCxHSIJgKZ8xVXwLGaGZEmKg",
+ "bando": "opositor",
+ "titulo": "MASSA vs. KICILLOF: LOS CAMINOS DEL PERONISMO PARA 2027 - IVÁN SCHARGRODSKY EN ESDLP",
+ "fecha": "2026-10-20T00:17:36Z",
+ "vistas": 25147,
+ "likes": 430,
+ "comentarios": 53,
+ "dur": 135,
+ "formato": "corto",
+ "x": 4.8,
+ "x_debate": 1.37,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 34,
+ "url": "https://www.youtube.com/watch?v=q-JCpG0dAL0",
+ "analizado": "2026-12-13T11:49:48-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

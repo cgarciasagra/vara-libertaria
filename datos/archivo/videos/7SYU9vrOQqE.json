@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Asunción del segundo mandato de Axel Kicillof y Verónica Magario como gobernador y vice de Buenos Aires en la Legislatura de La Plata, 2023.",
+ "dichos": [
+  {
+   "persona": "veronica-magario",
+   "t": 23,
+   "dur": 30,
+   "texto": "Yo, Verónica María Magario, juro por Dios y por la patria y ante estos santos evangelios y el pueblo de la provincia de Buenos Aires, observar y hacer observar la Constitución de la provincia de Buenos Aires, desempeñando con lealtad y honradez el cargo de vicegobernadora",
+   "tema": "Juramento de vicegobernadora",
+   "tipo": "promesa",
+   "dato": "Jura observar la Constitución provincial",
+   "por_que_sirve": "Promete lealtad a la Constitución en un contexto donde el kirchnerismo suele ser criticado por avasallamiento institucional.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 440,
+   "dur": 20,
+   "texto": "Yo, Axel Kicillof, juro por la patria y por el pueblo de la provincia de Buenos Aires, observar y hacer observar la Constitución de la provincia de Buenos Aires desempeñando con lealtad y honradez el cargo de gobernador.",
+   "tema": "Juramento de gobernador",
+   "tipo": "promesa",
+   "dato": "Jura como gobernador para el periodo 2023-2027",
+   "por_que_sirve": "El inicio de su segundo mandato provincial frente a las políticas de ajuste del gobierno nacional entrante.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "veronica-magario",
+   "t": 196,
+   "dur": 6,
+   "tipo": "gesto",
+   "que_pasa": "Verónica Magario se acomoda el pelo nerviosa y se le cae un papel mientras espera para tomar juramento.",
+   "por_que_da_gracia": "El momento de tensión y torpeza en vivo antes de hablar genera una incomodidad muy graciosa.",
+   "fuerza": 3
+  }
+ ],
+ "id": "7SYU9vrOQqE",
+ "persona": "veronica-magario",
+ "titulo": "🔵 La jura de Axel Kicillof y Verónica Magario: asumen su segundo mandato en la provincia de Bs. As.",
+ "canal": "A24com",
+ "fecha": "2023-12-11",
+ "vistas": 2677,
+ "dur": 553,
+ "url": "https://www.youtube.com/watch?v=7SYU9vrOQqE",
+ "analizado": "2026-12-14T11:45:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

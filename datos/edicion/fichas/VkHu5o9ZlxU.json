@@ -1,0 +1,120 @@
+{
+ "es_informe": true,
+ "tema": "Debate sobre teoría de fútbol y política",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista plantea una pregunta confusa sobre apretar a jugadores"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión cruzada entre panelistas sobre si los jugadores se dejan ganar"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Aumenta la tensión y las risas sobre el negocio del fútbol y la política"
+  }
+ ],
+ "apertura": "Arranca con un primer plano cerrado de la panelista gesticulando y haciendo una pregunta absurda, enganchando por la incomodidad.",
+ "cierre": "Termina con un cruce a los gritos sobre si se puede perder o no, dejando un remate humorístico abierto.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 4,
+   "disparador": "Pregunta de la panelista sobre cómo apretaron a los jugadores",
+   "preparacion": "Primer plano sostenido con gestos exagerados",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de comedia",
+   "texto_pantalla": "¿Con qué los apretaron?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una teoría futbolera a un plano conspirativo absurdo",
+   "intensidad": 3
+  },
+  {
+   "t": 11,
+   "dur": 5,
+   "disparador": "Gestos y dudas sobre si juegan normal o no",
+   "preparacion": "Corte rápido entre panelistas desconcertados",
+   "recursos": [
+    "corte_a_reaccion",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo del estudio",
+   "texto_pantalla": "LO PEOR QUE TE IMAGINES",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La seriedad con la que discuten algo inverosímil",
+   "intensidad": 4
+  },
+  {
+   "t": 25,
+   "dur": 5,
+   "disparador": "Panelista caminando por el estudio hablando de potrero y estrellas",
+   "preparacion": "Plano general mostrando la escenografía de auto antiguo",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Bocina de auto",
+   "texto_pantalla": "SON MEGA FIGURAS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contraste entre el tono solemne y el estudio bizarro",
+   "intensidad": 4
+  },
+  {
+   "t": 36,
+   "dur": 5,
+   "disparador": "Exclamación sobre dejar ganar dos copas seguidas",
+   "preparacion": "Primer plano gesticulando con indignación",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de asombro",
+   "texto_pantalla": "¿A nosotros?",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Pretende analizar una conspiración global de manera simplista",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y juguetona de fondo propia de programa de espectáculos, sube en los remates.",
+ "ritmo": "Cambios de plano cada 2 o 3 segundos, dinámico y acelerado.",
+ "patrones": [
+  "Pregunta absurda seguida de panelista indignado",
+  "Zoom in repentino para remarcar furcios o exageraciones",
+  "Carteles gigantes resaltando frases textuales"
+ ],
+ "lo_mejor": "El paso de comedia entre el panelista serio y la incredulidad generalizada sobre el negocio del fútbol.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + cartel con frase textual",
+   "en_nuestro_formato": "Se usa para mostrar a un dirigente opositor diciendo una contradicción económica, haciendo zoom a su cara mientras un cartel gigante expone su incoherencia.",
+   "con_un_afin": "Si es de un legislador de nuestro lado, se usa un plano más amplio y música épica para destacar una propuesta seria sin burlas."
+  }
+ ],
+ "id": "VkHu5o9ZlxU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Lo tengo lleno de preguntas🤔🍑",
+ "fecha": "2026-07-22T00:10:03Z",
+ "vistas": 35382,
+ "likes": 757,
+ "comentarios": 251,
+ "dur": 53,
+ "url": "https://www.youtube.com/watch?v=VkHu5o9ZlxU",
+ "analizado": "2026-12-13T22:12:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

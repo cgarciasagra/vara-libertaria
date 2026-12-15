@@ -1,0 +1,132 @@
+{
+ "tema": "Reacción a las declaraciones de la oposición salvadoreña contra el régimen de excepción de Bukele",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Guerra contra Bukele, miren lo que quiere hacer la oposición en el salvador, esto es increíble",
+  "visual": "Pantalla dividida con video de la oposición arriba y el creador abajo gesticulando con micrófono",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera conflicto inmediato al mostrar a un político opositor amenazando con eliminar una medida popular (el régimen de excepción)."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el conflicto de la oposición contra el régimen de Bukele."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el video del candidato opositor Rafael Aguirre."
+  },
+  {
+   "seg": 19,
+   "funcion": "escalada",
+   "que_pasa": "El creador interrumpe con ironía y crítica."
+  },
+  {
+   "seg": 29,
+   "funcion": "prueba",
+   "que_pasa": "Muestra la respuesta de Bukele con la analogía de la quimioterapia."
+  },
+  {
+   "seg": 115,
+   "funcion": "remate",
+   "que_pasa": "Cierre burlándose de la lógica opositora."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 97,
+  "cortes_por_10s": 7,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Rápida, enérgica, con tonos sarcásticos e irónicos."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom in en la cara",
+  "corte de video de archivo",
+  "pausas dramáticas",
+  "gesticulación expresiva"
+ ],
+ "tono": "Sarcástico, indignado y crítico",
+ "remate": "Es cortar el tratamiento antes de que esté listo",
+ "que_comentan": "Apoyo masivo a Bukele, repudio a la oposición tildándolos de defensores de criminales y pedidos de que el modelo se replique en otros países.",
+ "formula": "Cita textual del rival + interrupción con incredulidad + refutación con analogía del líder + remate sarcástico",
+ "por_que_funciono": [
+  "Toca un tema de altísimo interés regional sobre seguridad.",
+  "Usa un contraste claro entre un político que la gente rechaza y la defensa lógica del presidente.",
+  "Dinámica visual rápida con pantalla dividida y subtítulos atractivos."
+ ],
+ "chicanas": [
+  {
+   "texto": "O sea, ir a favor de los criminales y en contra de lo que ha salvado al salvador",
+   "autor": "Mate con Mote",
+   "blanco": "Rafael Aguirre y la oposición",
+   "minuto": "0:19",
+   "contexto": "Tras escuchar al candidato decir que eliminarían el régimen de excepción",
+   "tipo": "comparacion",
+   "por_que_funciona": "Traduce una medida técnica en una postura moral indefendible ante el público."
+  },
+  {
+   "texto": "No puede ser quimioterapia para siempre... pero si él se refiere a que suspendamos la quimioterapia antes de eliminar el cáncer, entonces es totalmente absurdo",
+   "autor": "Nayib Bukele",
+   "blanco": "Oposición",
+   "minuto": "1:03",
+   "contexto": "Respondiendo a las críticas sobre la duración del régimen",
+   "tipo": "comparacion",
+   "por_que_funciona": "Usa una analogía médica brillante y fácil de entender que desarma el argumento contrario."
+  }
+ ],
+ "transcripcion": "[0:00] Guerra contra Bukele, miren lo que quiere hacer la oposición en el Salvador, esto es increíble. [0:05] Última hora, se enciende el debate político en el Salvador. [0:09] Por lo tanto, yo lo digo, vamos a eliminar el régimen de excepción porque el régimen de excepción no es una herramienta para utilizarse en cualquier cuestión doméstica. [0:19] O sea, ir a favor de los criminales y en contra de lo que ha salvado a El Salvador. [0:24] Esto solamente es para cuestiones graves delictivas. [0:26] ¿Y no es grave lo que ha sucedido? [0:28] El régimen de excepción cuando dice que no es sostenible, no sé a qué se refiere, porque evidentemente el régimen de excepción es de excepción, no va a durar para siempre. [0:37] El candidato presidencial del FMLN, Rafael Aguirre, acaba de lanzar una declaración que está dando mucho de qué hablar. [0:43] Aseguró que si llega a ganar las elecciones presidenciales, una de sus primeras decisiones será eliminar el régimen de excepción. [0:50] Se ha perdido la brújula completamente de esta política de seguridad y de esta herramienta constitucional. [0:57] Recuerden que el FMLN en El Salvador es un partido de izquierda. [1:03] Que si él se refiere a que no puede quedar para siempre, estamos de acuerdo. No puede ser quimioterapia para siempre, pero si él se refiere a que suspendamos la quimioterapia antes de eliminar el cáncer, entonces es totalmente absurdo. [1:15] No, no. Excelente la explicación. Excelente la explicación. Es que eso es lo que no están entendiendo. [1:23] A ver, qué país, que me mencione un país en donde la mayoría de su gente no esté pidiendo un Bukele. Funcionar, funciona, al revés. Es exactamente lo que él dijo, es cortar el tratamiento antes de que esté listo.",
+ "publico": {
+  "que_dispara": "La propuesta de la oposición de eliminar el régimen de excepción.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores de Bukele",
+    "que_los_enoja": "Que la oposición quiera liberar a los criminales o acabar con la seguridad",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "No hay comentarios de la oposición visibles, solo condena generalizada.",
+  "pelea": "Entre el modelo de seguridad exitoso de Bukele y los políticos tradicionales que lo cuestionan.",
+  "palabras_del_publico": [
+   "cáncer",
+   "viva la libertad carajo",
+   "el mejor presidente del mundo",
+   "defensores de pandillas"
+  ],
+  "que_se_compartes": "La analogía de la quimioterapia y el fragmento donde el opositor habla.",
+  "humor": "Ironía sobre la 'brújula perdida' de la oposición y sus ganas de proteger delincuentes."
+ },
+ "miniatura": {
+  "texto": "¡EL FIN DEL RÉGIMEN DE EXCEPCIÓN! GUERRA VS BUKELE",
+  "palabras": 8,
+  "cara": "Político opositor con gesto preocupado y Bukele serio de uniforme",
+  "encuadre": "Pantalla dividida con texto grande central",
+  "colores": "Rojo, azul, blanco y negro",
+  "recursos": [
+   "flecha roja",
+   "icono de alarma o sirena",
+   "texto en mayúsculas con bordes"
+  ],
+  "por_que_hace_tocar": "Plantea una amenaza directa ('el fin del régimen') a una medida de seguridad muy valorada, generando indignación inmediata."
+ },
+ "id": "Wtrndg3AuHg",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Oposición a Bukele está a favor de los criminales y quieren cortar régimen excepción",
+ "fecha": "2026-12-05T13:30:06Z",
+ "vistas": 206070,
+ "likes": 9085,
+ "comentarios": 1009,
+ "dur": 97,
+ "formato": "corto",
+ "x": 9.94,
+ "x_debate": 1.22,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Wtrndg3AuHg",
+ "analizado": "2026-12-13T20:31:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

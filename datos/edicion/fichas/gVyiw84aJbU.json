@@ -1,0 +1,73 @@
+{
+ "es_informe": false,
+ "tema": "panelistas debaten sobre diferencia de edad en parejas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del tema y comienzo del debate"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "panelista debate sobre comparaciones con barassi"
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "discusion sube de tono con ejemplos familiares"
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "cierre humoristico sobre la edad y las parejas"
+  }
+ ],
+ "apertura": "arranca con la conductora hablando en el estudio y una imagen de fondo de un hombre mayor en la playa, generando contraste inmediato con el tema de debate sobre diferencias de edad.",
+ "cierre": "termina con risas generales en el estudio tras un remate sobre las contradicciones de los panelistas respecto a las relaciones.",
+ "chistes": [
+  {
+   "t": 58,
+   "dur": 3,
+   "disparador": "panelista dice algo que genera contradiccion sobre su propia logica",
+   "preparacion": "gestos exagerados y risas de todo el panel",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido"
+   ],
+   "otro": "rayón de disco",
+   "sonido": "rayón de disco y risas",
+   "texto_pantalla": "no",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "expone en vivo la contradiccion del propio panelista",
+   "intensidad": 4
+  }
+ ],
+ "musica": "musica de fondo tipo talk show que sube de volumen en momentos de discusion",
+ "ritmo": "cambios de plano rapidos cada 3 a 5 segundos acompañando el intercambio verbal",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de gritos",
+  "interrupciones cruzadas"
+ ],
+ "lo_mejor": "el momento en que el panelista se contradice con su propio ejemplo y la edicion corta y repite el audio con efecto de rayón de disco.",
+ "traslado": [
+  {
+   "recurso": "rebobinar y rayón de disco",
+   "en_nuestro_formato": "cuando un dirigente opositor dice que defiende el bolsillo de los trabajadores pero se filma votando en contra de bajar impuestos, se rebobina la contradiccion con efecto de sonido.",
+   "con_un_afin": "si un funcionario de nuestro lado explica un logro economico, se usa el fragmento completo sin cortes para destacar la solidez de sus datos y dejar en evidencia el relato opositor."
+  }
+ ],
+ "id": "gVyiw84aJbU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¡Viva la diferencia!🍾",
+ "fecha": "2026-09-10T00:40:41Z",
+ "vistas": 579,
+ "likes": 18,
+ "comentarios": 0,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=gVyiw84aJbU",
+ "analizado": "2026-12-14T09:01:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

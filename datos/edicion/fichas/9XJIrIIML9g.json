@@ -1,0 +1,89 @@
+{
+ "es_informe": true,
+ "tema": "Edith Hermida y panelistas debaten sobre Chiche Gelblung",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Edith Hermida arranca indignada con la producción de Chiche Gelblung."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Muestran imágenes de archivo del programa de Chiche con chicos carenciados."
+  },
+  {
+   "t": 21,
+   "tramo": "escalada",
+   "que_pasa": "El panel interviene opinando sobre los códigos de Chiche."
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "Edith se levanta y se va enojada en tono de comedia."
+  }
+ ],
+ "apertura": "Arranca con Edith Hermida gesticulando y diciendo que le pareció miserable algo de la televisión, engancha por la indignación exagerada.",
+ "cierre": "Termina con Edith caminando hacia atrás haciéndose la ofendida, cerrando el debate con humor absurdo.",
+ "chistes": [
+  {
+   "t": 31,
+   "dur": 4,
+   "disparador": "La panelista dice 'Chiche se tiró en contra de la producción'.",
+   "preparacion": "Primer plano de la panelista hablando seria sobre el conflicto.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "murmullos de estudio",
+   "texto_pantalla": "¿Me están j#diendo?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la seriedad del debate con una frase barrial inesperada.",
+   "intensidad": 3
+  },
+  {
+   "t": 53,
+   "dur": 4,
+   "disparador": "Edith se levanta y se va diciendo 'no te pongas así'.",
+   "preparacion": "Plano general de Edith caminando hacia el atril del estudio.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia / risas",
+   "texto_pantalla": "ULTIMO MOMENTO",
+   "repeticions": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El enojo fingido y teatralizado rompe con la seriedad televisiva.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión de noticiero al inicio y cortinas de zapping durante las interrupciones.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con apoyo de placas de color y zócalos dinámicos.",
+ "patrones": [
+  "Alternar entre plano del panelista hablando y archivo del programa analizado",
+  "Uso de zócalos con tipografía grande y colores llamativos"
+ ],
+ "lo_mejor": "El cierre con Edith levantándose del sillón y caminando hacia la pantalla con total impunidad.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "Usarlo cuando un dirigente kirchnerista dice que 'la economía va mal' mientras se muestran datos de inflación a la baja con música trágica.",
+   "con_un_afin": "Si habla un economista afín al gobierno, se usa plano limpio y música épica para destacar su explicación técnica."
+  }
+ ],
+ "id": "9XJIrIIML9g",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Edith tirando factos 😎",
+ "fecha": "2026-04-28T17:46:15Z",
+ "vistas": 32487,
+ "likes": 486,
+ "comentarios": 10,
+ "dur": 58,
+ "url": "https://www.youtube.com/watch?v=9XJIrIIML9g",
+ "analizado": "2026-12-13T22:13:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

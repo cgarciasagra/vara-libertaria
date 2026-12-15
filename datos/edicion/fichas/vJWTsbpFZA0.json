@@ -1,0 +1,103 @@
+{
+ "es_informe": true,
+ "tema": "discusion de panel sobre revisar celulares",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "planteo de la discusion sobre revisar el telefono ajeno"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "cruce intenso entre panelistas con posturas opuestas"
+  },
+  {
+   "t": 50,
+   "tramo": "remate",
+   "que_pasa": "intervencion exaltada de horacio pagani"
+  }
+ ],
+ "apertura": "arranca directo con la panelista gritando y gesticulando enfaticamente, generando conflicto instantaneo que engancha al espectador",
+ "cierre": "termina con el estallido comico de pagani y las risas del panel, cerrando con maximo nivel de absurdo",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 2,
+   "disparador": "exclamacion exagerada de perdon",
+   "preparacion": "gesto ampuloso y cambio repentino de tono",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de sorpresa",
+   "texto_pantalla": "¡PERDÓN?",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "amplifica la indignacion de la panelista con zoom y sonido",
+   "intensidad": 3
+  },
+  {
+   "t": 19,
+   "dur": 3,
+   "disparador": "pregunta desafiante sobre infidelidad",
+   "preparacion": "acercamiento a la cara con expresion incredula",
+   "recursos": [
+    "zoom_brusco",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "¿ESTÁ C4GANDO?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "el subtitulo ironico transforma una pregunta comun en algo escandaloso",
+   "intensidad": 4
+  },
+  {
+   "t": 50,
+   "dur": 10,
+   "disparador": "horacio pagani se enoja y grita",
+   "preparacion": "silencio previo y enfoque en sus anteojos coloridos",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "gritos y risas de fondo",
+   "texto_pantalla": "ES MÁS GRAVE",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "la intensidad desmedida de pagani por un tema menor genera comedia pura",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica de tension y comedia televisiva que sube en los momentos de pelea",
+ "ritmo": "cambios constantes de plano y recursos cada 3 a 5 segundos para mantener la atencion",
+ "patrones": [
+  "escalada de gritos",
+  "preguntas retoricas con zoom",
+  "remate de pagani"
+ ],
+ "lo_mejor": "la reaccion de pagani indignado defendiendo que revisar telefonos es peor que ser infiel",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "usarlo cuando un dirigente opositor niega la inflacion pasada, haciendole zoom a la cara con un texto que diga '¿EN SERIO?'",
+   "con_un_afin": "si es un economista afín, usar el zoom para remarcar con seriedad un dato clave y darle la razón"
+  }
+ ],
+ "id": "vJWTsbpFZA0",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Ojos de atorrante📲",
+ "fecha": "2026-10-14T00:14:42Z",
+ "vistas": 5172,
+ "likes": 117,
+ "comentarios": 10,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=vJWTsbpFZA0",
+ "analizado": "2026-12-13T22:53:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

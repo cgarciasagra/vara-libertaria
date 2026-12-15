@@ -1,0 +1,104 @@
+{
+ "tema": "Marcelo Tinelli cuenta anécdota sobre un traje en un casamiento y su imitación",
+ "es_politico": false,
+ "gancho": {
+  "texto": "A mí me encantó cómo estabas vestido en el casamiento",
+  "visual": "Marcelo Tinelli hablando con mate en mano en un estudio con fondo de cortina azul",
+  "tipo": "otro",
+  "por_que_engancha": "Genera intriga sobre una situación personal de famosos y el contraste de reacciones."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Tinelli elogia el traje del casamiento y dice que mandó a pedir uno igual."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Pedro reacciona incrédulo preguntando si es en serio."
+  },
+  {
+   "seg": 6,
+   "funcion": "giro",
+   "que_pasa": "Tinelli explica que al final no lo pudo usar porque el pedido no llegó a tiempo."
+  },
+  {
+   "seg": 30,
+   "funcion": "cierre",
+   "que_pasa": "Tinelli manda saludos a Lali, Mica y Cande cerrando la anécdota con afecto familiar."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 54,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, rápida, informal y divagante"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "subtitulos en pantalla",
+  "imagen de casamiento superpuesta"
+ ],
+ "tono": "Conversacional y anecdótico",
+ "remate": "si uno tiene ganas de hacer algo, lo hace.",
+ "que_comentan": "Los usuarios discuten sobre la superficialidad de la charla, la figura de Tinelli, deudas impagas, su parecido físico con Ricardo Fort y críticas al medio por invitarlo.",
+ "formula": "elogio a figura pública + anécdota insólita personal + desvío conversacional",
+ "por_que_funciono": "Involucra figuras conocidas del espectáculo, genera curiosidad por una anécdota bizarra y despierta comentarios divididos sobre la imagen de Tinelli.",
+ "chicanas": [],
+ "transcripcion": "[0:00] A mí me encantó cómo estabas vestido en el casamiento. [0:01] Vos decís ¿en serio? [0:03] Me encantó y mandé a pedir el traje al mismo lugar. [0:05] ¿Me estás jodiendo? [0:06] No, lo voy a usar esta noche. [0:07] ¿Es un chiste? [0:08] No, boludo, te estoy diciendo algo que es en serio. Y le dije a Mica... [0:13] pero me trajo uno que no era cruzado... [0:17] Lamentablemente no llegué porque no llegó Mica a tiempo... [0:29] Y le mando un beso por si están viendo Mica y Cande... [0:54] lo hace.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "La charla anecdótica sobre el traje de casamiento y la presencia de Tinelli en el programa.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios críticos del medio",
+    "que_los_enoja": "La presencia de Tinelli, acusándolo de deber sueldos, promocionar estafas y ser irrelevante.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden que Tinelli sigue siendo el número uno de la conducción.",
+  "pelea": "Discuten si Tinelli es un personaje nefasto con deudas o el máximo referente de la televisión.",
+  "palabras_del_publico": [
+   "Tinelli GARCA",
+   "Más pinchado que los teléfonos",
+   "parece a Ricardo Fort",
+   "falsedad pura",
+   "vampirizar"
+  ],
+  "que_se_compartte": "La comparación con Ricardo Fort y las críticas por las deudas.",
+  "humor": "Chistes sobre su parecido físico actual y su falta de relevancia."
+ },
+ "miniatura": {
+  "texto": "NO LLEGÓ Y PORQUE",
+  "palabras": 4,
+  "cara": "Pedro sonriendo con el dedo en la boca",
+  "encuadre": "primer plano",
+  "colores": "blanco y negro",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Genera intriga por una frase cortada y una expresión de picardía."
+ },
+ "id": "surQwgaofKk",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "El Chelo aprueba",
+ "fecha": "2026-11-12T22:50:18Z",
+ "vistas": 90518,
+ "likes": 988,
+ "comentarios": 71,
+ "dur": 55,
+ "formato": "corto",
+ "x": 10.99,
+ "x_debate": 0.7,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=surQwgaofKk",
+ "analizado": "2026-12-12T17:44:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

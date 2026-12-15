@@ -1,0 +1,112 @@
+{
+ "habla": true,
+ "contexto": "Discurso de Máximo Kirchner en un plenario en Avellaneda el 11 de marzo de 2023, en el marco de la campaña del kirchnerismo y la proclama 'Luche y Vuelve'.",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 310,
+   "dur": 11,
+   "texto": "Para dar por terminado un corto proceso pero inmensamente dañino para nuestro país por décadas",
+   "tema": "Gobierno de Macri",
+   "tipo": "acusacion",
+   "dato": "período de gobierno 2015-2019",
+   "por_que_sirve": "Permite contrastar la gestión de Juntos por el Cambio con el desastre económico posterior del Frente de Todos.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 681,
+   "dur": 24,
+   "texto": "El mismo hombre que con De la Rúa se llevó puesta la Argentina en el 2001 fue el mismo hombre que con Macri se volvió a llevar puesta la Argentina desde el mismo lugar, solo 15 años después de la tragedia del 19 y 20 de diciembre del 2001.",
+   "tema": "Domingo Cavallo y las crisis",
+   "tipo": "acusacion",
+   "dato": "2001 y 2015-2019",
+   "por_que_sirve": "Ataca a figuras económicas del pasado relacionándolas con los dos grandes colapsos de la democracia reciente.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 750,
+   "dur": 9,
+   "texto": "Aquella que con el blanqueo en 2012, que con el blanqueo en 2015, devolvió gran parte de los ahorros a los argentinos y argentinas",
+   "tema": "Blanqueo de capitales del kirchnerismo",
+   "tipo": "defensa",
+   "dato": "blanqueos 2012 y 2015",
+   "por_que_sirve": "Idealiza la política fiscal y de blanqueo de los gobiernos de Cristina Kirchner frente a otras administraciones.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 1650,
+   "dur": 24,
+   "texto": "el ministro de economía Sergio Massa y la titular de la Ancera [Anses] Fernanda Raverta peleando palmo a palmo con el Fondo Monetario para que la moratoria para 80.000 argentinos y argentinas salga adelante y todavía no ha sido promulgada por nuestro gobierno diez días después.",
+   "tema": "FMI y moratoria previsional",
+   "tipo": "acusacion",
+   "dato": "moratoria para 80.000 personas",
+   "por_que_sirve": "Evidencia tensiones y demoras dentro del propio gobierno de Alberto Fernández en la implementación de medidas sociales.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 2045,
+   "dur": 26,
+   "texto": "Y si bien Macri es el gran responsable, quizás si nuestro frente político hubiera tenido mayor decisión, mayor coraje, quizás nuestra realidad y la negociación se hubieran dado de otro modo.",
+   "tema": "Crítica autocrítica al Frente de Todos",
+   "tipo": "defensa",
+   "dato": "acuerdo con el FMI",
+   "por_que_sirve": "Muestra la interna y el pase de factura público a Alberto Fernández sobre la negociación con el Fondo.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 2400,
+   "dur": 18,
+   "texto": "Ninguno del partido judicial le ha preguntado a la anterior administración del Estado qué han hecho con los 45.000 millones de dólares que se le prestaron",
+   "tema": "Deuda externa y Justicia",
+   "tipo": "acusacion",
+   "dato": "45.000 millones de dólares del FMI",
+   "por_que_sirve": "Utiliza la cifra del préstamo para cuestionar a la justicia y al gobierno anterior de forma recurrente.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 3110,
+   "dur": 15,
+   "texto": "Ojalá al menos nuestro gobierno hubiera explicado por qué accedía a un acuerdo, no diciéndole que era el mejor acuerdo del mundo",
+   "tema": "Crítica al acuerdo con el FMI",
+   "tipo": "acusacion",
+   "dato": "acuerdo con el FMI",
+   "por_que_sirve": "Cuestiona directamente la comunicación y la justificación del acuerdo económico firmado por el propio oficialismo.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 3535,
+   "dur": 15,
+   "texto": "Si no se cambia flexibilización laboral, flexibilización impositiva y flexibilización de las normas ambientales para poder dañar y así acumular más grandes ganancias a costa de nuestro territorio",
+   "tema": "Modelo económico y flexibilización",
+   "tipo": "definicion",
+   "dato": "tres flexibilizaciones",
+   "por_que_sirve": "Define los ejes de ataque contra las políticas liberales y los intereses de las grandes empresas.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "id": "OPal06VGEKM",
+ "persona": "maximo-kirchner",
+ "titulo": "¡EXPLOSIVO DISCURSO de Máximo Kirchner!",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-03-12",
+ "vistas": 45927,
+ "dur": 2195,
+ "url": "https://www.youtube.com/watch?v=OPal06VGEKM",
+ "analizado": "2026-12-13T23:45:52-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

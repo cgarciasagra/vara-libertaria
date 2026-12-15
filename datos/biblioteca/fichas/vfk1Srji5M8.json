@@ -1,0 +1,121 @@
+{
+ "tema": "Exhibición militar y desarrollo de tecnología de defensa en China",
+ "es_politico": false,
+ "gancho": {
+  "texto": "No es lo que nos gusta este tipo de avances tecnológicos...",
+  "visual": "Avión de transporte militar pesado gris con motores de anillas rojas en tierra y multitud de personas alrededor.",
+  "tipo": "otro",
+  "por_que_engancha": "Introduce directamente el tema polémico de la tecnología militar china contrastando con la postura de la presentadora."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentadora introduce que no les gusta este tipo de avances pero es una realidad global."
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "Se muestran cazas furtivos, drones y aviones en exposición internacional de aviación."
+  },
+  {
+   "seg": 46,
+   "funcion": "prueba",
+   "que_pasa": "Imágenes de visitantes recorriendo y fotografiando los equipos militares gigantes."
+  },
+  {
+   "seg": 102,
+   "funcion": "escalada",
+   "que_pasa": "Comentarios en estudio debatiendo sobre si son robots o drones y su uso bélico."
+  },
+  {
+   "seg": 113,
+   "funcion": "cierre",
+   "que_pasa": "Muestra detallada de drones y tecnología de última generación sin tripulación."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 93,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "hablada formal y periodística con acento argentino"
+ },
+ "recursos": [
+  "tomas aéreas de 360 grados",
+  "placas informativas con títulos en pantalla",
+  "diálogo en vivo entre conductores"
+ ],
+ "tono": "informativo y analítico",
+ "remate": "",
+ "que_comentan": "Debate geopolítico sobre la calidad, copia o efectividad del armamento chino frente al estadounidense, y la inevitabilidad de la guerra.",
+ "formula": "exhibición de poderío militar + debate en estudio sobre tecnología + imágenes de drones de combate",
+ "por_que_funciono": [
+  "Toca un tema de interés geopolítico global y armamentismo.",
+  "Muestra imágenes impactantes de tecnología militar de última generación.",
+  "Genera debate polarizado entre los espectadores sobre la calidad y origen de los equipos."
+ ],
+ "chicanas": [
+  {
+   "texto": "Yo dije robot pero son drones",
+   "autor": "Conductor",
+   "blanco": "Propia confusión",
+   "minuto": "1:02",
+   "contexto": "Hablando de los vehículos no tripulados en exposición",
+   "tipo": "otra",
+   "por_que_funciona": "Humor espontáneo en vivo en medio de una nota seria"
+  }
+ ],
+ "transcripcion": "[0:00] No es lo que nos gusta este tipo de avances tecnológicos, pero bueno, es una realidad y la verdad es que los distintos países del mundo que tienen intereses en la guerra, bueno, están presentando últimamente los desarrollos o por lo menos cómo avanzan en la tecnología en distintos ámbitos [0:18] desde casas, por ejemplo, de quinta generación y aviones de transporte pesado hasta sistemas de combate no tripulados. [0:23] China exhibió esta amplia gama de tecnología de aviación militar en esta exposición internacional de aviación y aeroespacial de su país. [0:33] Las imágenes bueno nos muestran no los aviones de transporte militar, los casas, aeronaves no tripuladas y los famosos drones [0:41] junto con algunos vehículos blindados, tanques y también helicópteros. [0:46] Se observa a los visitantes que fueron abordando las distintas aeronaves, inspeccionan el equipo militar, incluso algunos se toman sus fotografías [0:57] para recordar estos momentos. [1:02] Yo dije robot, pero son drones. [1:03] Claro, son drones. [1:13] Fíjate que no están tripulados, nada de esto es tremendamente peligroso.",
+ "publico": {
+  "que_dispara": "La exhibición de tecnología militar china y la discusión sobre si es eficaz o copia.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "espectadores prooccidentales o críticos de China",
+    "que_los_enoja": "consideran que el armamento chino es copia barata o no sirve en combate real",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "destacan el crecimiento masivo de ingenieros y la capacidad industrial china",
+  "pelea": "discuten sobre la efectividad de las armas chinas y si es copia de Estados Unidos",
+  "palabras_del_publico": [
+   "copias",
+   "made in china",
+   "maquetas",
+   "potencia",
+   "dron militar estadounidense"
+  ],
+  "que_se_compartte": "las imágenes de los drones avanzados y los comentarios sobre la próxima guerra",
+  "humor": "bromas sobre joystick de PlayStation y maquetas de juguete"
+ },
+ "miniatura": {
+  "texto": "PODER MILITAR DE CHINA: EXHIBE NUEVOS DRONES DE COMBATE",
+  "palabras": 9,
+  "cara": "Un soldado con equipo táctico negro completo",
+  "encuadre": "plano medio con dron de combate futurista de fondo",
+  "colores": "gris, negro, rojo",
+  "recursos": [
+   "logo superior derecho canal 26",
+   "franja roja inferior con texto blanco"
+  ],
+  "por_que_hace_tocar": "Muestra un dron de diseño futurista intimidante junto a un operador con equipo de alta tecnología"
+ },
+ "id": "vfk1Srji5M8",
+ "canal": "Canal 26",
+ "canal_id": "UCrpMfcQNog595v5gAS-oUsQ",
+ "bando": "",
+ "titulo": "🇨🇳 PODER MILITAR | China exhibe sus nuevas aeronaves y sistemas de combate no tripulados",
+ "fecha": "2026-12-09T11:23:23Z",
+ "vistas": 77300,
+ "likes": 362,
+ "comentarios": 24,
+ "dur": 94,
+ "formato": "corto",
+ "x": 29.58,
+ "x_debate": 0.35,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 19,
+ "url": "https://www.youtube.com/watch?v=vfk1Srji5M8",
+ "analizado": "2026-12-13T11:50:00-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

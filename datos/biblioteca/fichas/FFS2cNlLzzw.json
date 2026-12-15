@@ -1,0 +1,100 @@
+{
+ "tema": "Casamiento del actor Esteban Lamothe y Débora Nishimoto en Recoleta",
+ "es_politico": false,
+ "gancho": {
+  "texto": "“Sí, quiero”. Esteban Lamothe y Débora Nishimoto se casaron en Recoleta",
+  "visual": "Foto de la pareja sonriendo con la libreta de casamiento en la mano y la gente aplaudiendo",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Genera curiosidad inmediata sobre una pareja de famosos y la reacción pública por el lugar de la boda."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra a la pareja recién casada sonriendo con la libreta roja de matrimonio."
+  },
+  {
+   "seg": 3,
+   "funcion": "remate",
+   "que_pasa": "Se dan un beso frente a los invitados y camarógrafos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 6,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Ambiente festivo con aplausos y música de celebración."
+ },
+ "recursos": [
+  "tapa de LN+",
+  "texto en placa superior",
+  "aplausos de fondo",
+  "beso final"
+ ],
+ "tono": "farándula / informal",
+ "remate": "Beso final de los novios ante el aplauso de los presentes.",
+ "que_comentan": "Debaten sobre la incongruencia ideológica de casarse en Recoleta siendo figuras populares/progres, cuestionan la falta de emoción o romance en el beso y ironizan sobre la comida (polenta y choripanes).",
+ "formula": "Famoso reconocido + lugar aspiracional o contradictorio con su discurso = debate sobre autenticidad e ideología.",
+ "por_que_funciono": [
+  "Involucra a una figura pública conocida con posturas políticas marcadas.",
+  "El contraste entre su discurso popular y el lugar de la boda (Recoleta) desató comentarios picantes.",
+  "El beso frío capturado en video generó opiniones divididas y burlas."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] “Sí, quiero”. Esteban Lamothe y Débora Nishimoto se casaron en Recoleta [0:05]",
+ "publico": {
+  "que_dispara": "El contraste de casarse en Recoleta y la frialdad del beso",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores críticos y opositores",
+    "que_los_enoja": "Que se consideren populares/progresistas pero se casen en un barrio cheto como Recoleta en lugar del conurbano.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden el amor, piden que dejen de envidiar y felicitan a la pareja.",
+  "pelea": "Discuten sobre la coherencia ideológica de los famosos y si el matrimonio es real o una actuación por publicidad.",
+  "palabras_del_publico": [
+   "Recoleta",
+   "conurbano",
+   "polenta",
+   "choripanes",
+   "zurdo progre",
+   "cero emoción",
+   "ficion",
+   "envidiar"
+  ],
+  "que_se_compartte": "El momento del beso y el contraste del lugar de la boda.",
+  "humor": "Burlas sobre la comida en la fiesta (polenta y choripán) y ironías sobre la falta de pasión en el beso."
+ },
+ "miniatura": {
+  "texto": "“Sí, quiero”. Esteban Lamothe y Débora Nishimoto se casaron en Recoleta",
+  "palabras": 10,
+  "cara": "Esteban Lamothe y Débora Nishimoto sonriendo con lentes de sol y libreta roja",
+  "encuadre": "Plano medio",
+  "colores": "Blanco, rojo y negro",
+  "recursos": [
+   "logo del medio LN+",
+   "gráfico de placa superior"
+  ],
+  "por_que_hace_tocar": "Muestra a famosos conocidos en un evento íntimo y formal generando intriga."
+ },
+ "id": "FFS2cNlLzzw",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "Esteban Lamothe y Débora Nishimoto dieron el sí en Recoleta",
+ "fecha": "2026-12-05T16:20:54Z",
+ "vistas": 282030,
+ "likes": 3079,
+ "comentarios": 236,
+ "dur": 7,
+ "formato": "corto",
+ "x": 33.87,
+ "x_debate": 0.53,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=FFS2cNlLzzw",
+ "analizado": "2026-12-11T20:39:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

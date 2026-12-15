@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Roberto Navarro en videollamada opinando sobre el plan económico de Javier Milei en el programa de El Destape, 26 de diciembre de 2023.",
+ "dichos": [
+  {
+   "persona": "roberto-navarro",
+   "t": 0,
+   "dur": 6,
+   "texto": "La inflación de diciembre se estima entre el 30 y el 32%. Es la más alta desde 1991 en un mes.",
+   "tema": "Inflación alta de diciembre",
+   "tipo": "prediccion",
+   "dato": "30 a 32% en diciembre",
+   "por_que_sirve": "Muestra las proyecciones catastrofistas iniciales del kirchnerismo sobre el impacto de las medidas de Milei.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 61,
+   "dur": 10,
+   "texto": "La inflación entre diciembre, enero y febrero va a superar el 100% y vamos a llegar a una situación como si no se hubiera devaluado.",
+   "tema": "Inflación acumulada primer trimestre",
+   "tipo": "prediccion",
+   "dato": "Más de 100% en tres meses",
+   "por_que_sirve": "Permite contrastar la evolución real de la economía con las predicciones apocalípticas de los analistas K.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 202,
+   "dur": 12,
+   "texto": "Muchos estiman que la pobreza para marzo va a estar entre el 65 y el 70%. Es decir, casi toda la clase media va a pasar a ser pobre.",
+   "tema": "Aumento exponencial de la pobreza",
+   "tipo": "prediccion",
+   "dato": "Pobreza de 65-70% en marzo",
+   "por_que_sirve": "Ejemplo típico de pronóstico exagerado para infundir temor sobre las políticas de ajuste.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 328,
+   "dur": 10,
+   "texto": "Las empresas de gas están pidiendo aumentos desde el 350% hasta el 700%. Es decir que lo que vos pagues hoy se multiplique por siete.",
+   "tema": "Aumentos tarifarios de gas",
+   "tipo": "dato",
+   "dato": "Aumentos de gas entre 350% y 700%",
+   "por_que_sirve": "Sirve para ilustrar el debate sobre la quita de subsidios y el impacto en las tarifas.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "cZHC11aNP6g",
+ "persona": "roberto-navarro",
+ "titulo": "🧨 BOMBAZO DE NAVARRO \"Hay discusiones en el Kirchnerismo sobre si hay que frenar a Milei ahora o...",
+ "canal": "Diario K",
+ "fecha": "2023-12-26",
+ "vistas": 90618,
+ "dur": 1300,
+ "url": "https://www.youtube.com/watch?v=cZHC11aNP6g",
+ "analizado": "2026-12-15T12:22:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

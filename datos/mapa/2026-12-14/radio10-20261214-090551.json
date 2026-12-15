@@ -1,0 +1,61 @@
+{
+"id": "radio10-20261214-090551",
+"fecha": "2026-12-14T09:05:51-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 09:05",
+"resumen": "En Radio 10, Gustavo Sylvestre entrevista a Sergio Torres, exjefe del PAMI en Caleta Olivia, quien denuncia supuestas coimas y corrupción dentro de La Libertad Avanza en Santa Cruz. El conductor aprovecha para apuntar contra las internas del oficialismo y menciona la muerte de un funcionario local.",
+"hablantes": [
+"el conductor (Gustavo Sylvestre)",
+"un columnista",
+"entrevistado (Sergio Torres, exjefe de la delegación PAMI en Caleta Olivia)"
+],
+"argumentos": [
+{
+"tesis": "Existen redes de corrupción y pedidos de coimas dentro de la estructura de La Libertad Avanza en el interior.",
+"quien": "Sergio Torres",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Pedido de un 10% de sueldo a médicos auditores",
+"Denuncia judicial radicada hace dos años en Santa Cruz"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:01",
+"fin": "06:50",
+"quien": "Sergio Torres",
+"cita": "Yo solicito médicos auditores para auditar las farmacias, las clínicas en las cuales yo tenía mi cargo en PAMI. Y termina en un cobro del 10% que me pedía una médica auditora que iba a ingresar. Y bueno, y la posterior denuncia hace dos años, como bien decís.",
+"tipo": "dato",
+"tema": "Denuncia de coimas en PAMI Santa Cruz",
+"por_que_explota": "Involucra a referentes de La Libertad Avanza en pedidos ilegales de dinero a empleados, alimentando el relato opositor de corrupción.",
+"respuesta_posible": "Es una causa vieja archivada por la justicia provincial y operada por punteros desplazados.",
+"nota": 6,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 361.0,
+"fin_s": 410.0
+},
+{
+"inicio": "08:48",
+"fin": "09:05",
+"quien": "Sergio Torres",
+"cita": "yo lo denuncié, yo fui despedido y él continuó, después fue diputado por la libertad avanza como te digo",
+"tipo": "dato",
+"tema": "Despido de denunciante y ascenso de acusado",
+"por_que_explota": "Genera bronca al sugerir que los denunciantes de corrupción son eyectados mientras los acusados ascienden políticamente.",
+"respuesta_posible": "El Estado se depura solo y se investiga caiga quien caiga, sin apelar a operaciones mediáticas.",
+"nota": 6,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 528.0,
+"fin_s": 545.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

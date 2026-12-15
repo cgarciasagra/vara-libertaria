@@ -1,0 +1,134 @@
+{
+ "es_informe": true,
+ "tema": "El abogado mediático Francisco Oneto y sus polémicas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina musical y presentación del informe con tono de comedia."
+  },
+  {
+   "t": 5,
+   "tramo": "presentacion",
+   "que_pasa": "Introducción del abogado Francisco Oneto y su salto a la fama televisiva."
+  },
+  {
+   "t": 13,
+   "tramo": "desarrollo",
+   "que_pasa": "Recopilación de sus apariciones en televisión discutiendo con panelistas."
+  },
+  {
+   "t": 33,
+   "tramo": "escalada",
+   "que_pasa": "Cruce de Oneto con otros invitados y referencias a la cultura pop."
+  },
+  {
+   "t": 48,
+   "tramo": "remate",
+   "que_pasa": "Uso de muñecos y animación para burlarse de las peleas mediáticas."
+  },
+  {
+   "t": 519,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical y humorístico del informe."
+  }
+ ],
+ "apertura": "Arranca con animación en 3D de una ciudad y la cortina clásica del programa para enganchar al espectador con un formato de parodia y humor.",
+ "cierre": "Termina con la cortina musical y una transición rápida que remata el informe con una animación juguetona.",
+ "chistes": [
+  {
+   "t": 19,
+   "dur": 3,
+   "disparador": "Imitación del abogado con la estatua de la libertad.",
+   "preparacion": "Se muestra un sketch absurdo comparando al abogado con la cultura pop.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de bocina y música de comedia",
+   "texto_pantalla": "BETTER CALL SAUL!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta un abogado mediático local con una serie famosa de manera absurda.",
+   "intensidad": 4
+  },
+  {
+   "t": 39,
+   "dur": 5,
+   "disparador": "El abogado dice 'no puedo mirar al frente'.",
+   "preparacion": "Corte rápido entre la entrevista en la calle y la reacción del panel en el estudio.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Silencio breve y risas de fondo",
+   "texto_pantalla": "MUCHACHOS NO PUEDO MIRAR AL FRENTE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Expone la incomodidad exagerada del entrevistado ante la prensa.",
+   "intensidad": 3
+  },
+  {
+   "t": 211,
+   "dur": 4,
+   "disparador": "Escena de la película 'El Resplandor' con Jack Nicholson rompiendo la puerta.",
+   "preparacion": "Se vincula la declaración de una pelea doméstica con la famosa escena de cine.",
+   "recursos": [
+    "corte_a_archivo",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Hachazo y gritos de terror",
+   "texto_pantalla": "¡ICARDI CONTRATO AL ABOGADO DEL DIABLO!",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una pelea mediática de farándula al extremo del cine de terror clásico.",
+   "intensidad": 5
+  },
+  {
+   "t": 454,
+   "dur": 3,
+   "disparador": "El abogado responde sobre su rol profesional.",
+   "preparacion": "Se muestra el móvil periodístico donde le consultan sobre las declaraciones.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de golpe seco",
+   "texto_pantalla": "SOY ABOGADO, PERO NO SOY PARAPSICÓLOGO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La frase literal y seca del abogado genera un remate humorístico perfecto.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música instrumental de tensión y comedia que cambia dinámicamente según el tono del informe, acelerando hacia el final.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos, acelerando notablemente en la segunda mitad del informe.",
+ "patrones": [
+  "Contraste entre declaraciones serias y ficción cinematográfica.",
+  "Uso recurrente de placas con carteles irónicos en pantalla.",
+  "Contraposición entre lo que dice el abogado y las reacciones de los panelistas."
+ ],
+ "lo_mejor": "La mezcla perfecta entre la entrevista real del abogado Oneto y la mítica escena de Jack Nicholson con el hacha en 'El Resplandor'.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo + subtitulo_ironico",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor actual diciendo que 'la economía va a explotar' cortando inmediatamente con archivo de su propio gobierno dejando el dólar por las nubes.",
+   "con_un_afin": "Usar un fragmento de un legislador de nuestro espacio explicando un proyecto económico complejo y apoyarlo con gráficos claros y música épica."
+  }
+ ],
+ "id": "bst0Vf_iWDk",
+ "canal": "Bendita",
+ "titulo": "Abogado del diablo | #Bendita Informe - El nueve",
+ "fecha": "2026-11-11T13:00:27Z",
+ "vistas": 6382,
+ "likes": 44,
+ "comentarios": 27,
+ "dur": 323,
+ "url": "https://www.youtube.com/watch?v=bst0Vf_iWDk",
+ "analizado": "2026-12-13T22:36:50-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

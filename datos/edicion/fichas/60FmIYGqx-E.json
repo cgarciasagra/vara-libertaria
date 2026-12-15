@@ -1,0 +1,108 @@
+{
+ "es_informe": true,
+ "tema": "Entrevista a invitado con comentarios humorísticos del panel",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Pregunta incómoda sobre amistad y reacción del entrevistado."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelista elogia al Bambino Pons y se arman risas."
+  },
+  {
+   "t": 36,
+   "tramo": "remate",
+   "que_pasa": "Chiste sobre oler trolos y risas descontroladas en el estudio."
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "Retoma la pregunta inicial sobre amistad con cierre humorístico."
+  }
+ ],
+ "apertura": "Arranca con un muñeco animado en 3D haciendo una pregunta directa sobre amistad, generando contraste visual inmediato con el estudio real en blanco y negro.",
+ "cierre": "Termina volviendo a la pregunta inicial con el muñeco animado repitiendo el interrogante y la respuesta seca del invitado.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 2,
+   "disparador": "No es persona de mi amistad",
+   "preparacion": "Plano cerrado serio del invitado respondiendo tajante.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de comedia",
+   "texto_pantalla": "NO ES PERSONA DE MI AMISTAD",
+   "repeticions": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La sequedad de la respuesta contrasta con el tono previo.",
+   "intensidad": 3
+  },
+  {
+   "t": 43,
+   "dur": 10,
+   "disparador": "Yo lo huelo a los trolos",
+   "preparacion": "El invitado hace un gesto cómplice y lanza la frase desafiante.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo y música cómica",
+   "texto_pantalla": "YO LO HUELO A LOS TROLOS",
+   "repeticions": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La incorrección política descoloca a todos en el piso.",
+   "intensidad": 5
+  },
+  {
+   "t": 130,
+   "dur": 10,
+   "disparador": "Horacio, ¿es persona de tu amistad?",
+   "preparacion": "Aparición del avatar animado preguntando lo mismo.",
+   "recursos": [
+    "corte_a_archivo",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de pregunta",
+   "texto_pantalla": "ES PERSONA DE TU AMISTAD?",
+   "repeticions": 0,
+   "funcion": "callback",
+   "por_que_da_gracia": "Cierra el ciclo del programa volviendo al gag inicial.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión al inicio que cambia a efectos de comedia y risas grabadas en los remates.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerando hacia los remates.",
+ "patrones": [
+  "Pregunta directa y corte abrupto",
+  "Uso de avatar animado para recapitular",
+  "Reacciones exageradas del panel"
+ ],
+ "lo_mejor": "El momento en que el invitado dice su frase descolocada y se suceden las risas en el estudio con zoom brusco.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico + efecto_sonido",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que 'la economía va repuntando' y hacer un zoom brusco con efecto de chicharra y subtítulo irónico 'CONFIA'",
+   "con_un_afin": "Usar el mismo zoom y subtítulo para remarcar una frase certera de un funcionario propio, validando su gestión sin ironía."
+  }
+ ],
+ "id": "60FmIYGqx-E",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Un poquito de música a tu vida, puchi🤪",
+ "fecha": "2026-09-23T18:00:19Z",
+ "vistas": 1395,
+ "likes": 36,
+ "comentarios": 2,
+ "dur": 103,
+ "url": "https://www.youtube.com/watch?v=60FmIYGqx-E",
+ "analizado": "2026-12-14T06:51:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

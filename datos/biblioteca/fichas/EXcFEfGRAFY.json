@@ -1,0 +1,108 @@
+{
+ "tema": "Valeria Archimó recuerda su mala experiencia trabajando con Sol Pérez y los rumores de infidelidad con Guillermo Marín",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Y con Sol Pérez? Se dijo mucho que era la amán de Guillermo, vos dabas notas...",
+  "visual": "Primer plano del entrevistador hablando con micrófono y subtítulos gigantes en pantalla",
+  "tipo": "conflicto",
+  "por_que_engancha": "Atrapa de inmediato al introducir un rumor de infidelidad y conflicto directo entre dos figuras conocidas."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la pregunta picante sobre Sol Pérez y los rumores."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Archimó responde sobre lo difícil que era laburar con ella."
+  },
+  {
+   "seg": 25,
+   "funcion": "escalada",
+   "que_pasa": "Detalla las actitudes de diva y la falta de comunicación."
+  },
+  {
+   "seg": 35,
+   "funcion": "giro",
+   "que_pasa": "Confirma que le quedó una rareza con Guillermo y que nunca más habló con Sol."
+  },
+  {
+   "seg": 112,
+   "funcion": "cierre",
+   "que_pasa": "Explica que hoy ya pasó todo y solo se relacionan por la nena."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 117,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, conversacional, con pausas dramáticas y tono de chisme de estudio"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos dinámicos palabra por palabra",
+  "cortes rápidos entre entrevistadores y entrevistada",
+  "marcas de agua del medio"
+ ],
+ "tono": "Confidencial, picante y de trastienda del espectáculo",
+ "remate": "Nos relacionamos por la nena y es eso nada más.",
+ "que_comentan": "Debaten sobre si Sol Pérez es soberbia, el rol de Guillermo Marín y elogian la sinceridad y profesionalismo de Archimó.",
+ "formula": "pregunta sobre chisme del pasado + confirmación picante del invitado + cierre restándole importancia",
+ "por_que_funciono": "Toca un tema de pasillo muy jugoso con una protagonista directa que da detalles sin cassette pero sin victimizarse de más.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Y con Sol Pérez? Se dijo mucho que era la amán de Guillermo, vos dabas notas y no sabías si la información era o no... [0:07] No sé, ahí a mí me quedó una espina, total. [0:12] Fue difícil laburar con ella en su momento, era muy estrellita. [0:18] Yo era la coreógrafa, no hablaba conmigo, hablaba directamente con Guillermo, se quejaba, llegaba a la función diez minutos antes, no había ensayado el musical. [0:35] ¿Vos creés que pasó algo? Y a mí me quedó una rareza ahí. [0:39] Pero Guillermo te lo negó? Obvio, pero ya está. Con Sol nunca más hablé. [0:43] ¿Y hablarías si salieras ahora de Mandarina? Ya está, está divina con su marido, está con su hijo, ¿de qué tiene sentido esto? Pasó un montón, yo estoy espléndida con mi novio... [1:12] Nosotros nos relacionamos por la nena y es eso nada más.",
+ "publico": {
+  "que_dispara": "El recuerdo de los rumores de infidelidad y la mala relación laboral.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores del ciclo y espectadores",
+    "que_los_enoja": "Las actitudes soberbias de Sol Pérez y la infidelidad en el pasado.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden el profesionalismo de Archimó frente a la figura de Sol Pérez.",
+  "pelea": "Si Sol Pérez era soberbia e infumable o si solo se trata de viejos rencores del medio.",
+  "palabras_del_publico": [
+   "excelente bailarina",
+   "infumable",
+   "soberbia",
+   "sincera",
+   "la re engaño"
+  ],
+  "que_se_compartte": "Los fragmentos donde Archimó expone las actitudes de diva de Sol Pérez.",
+  "humor": "Ironías sobre las actitudes pasadas y el run run del medio artístico."
+ },
+ "miniatura": {
+  "texto": "Y A MÍ ME QUEDÓ UNA RAREZA AHÍ",
+  "palabras": 7,
+  "cara": "Valeria Archimó con gesto reflexivo y de complicidad",
+  "encuadre": "Primer plano",
+  "colores": "Fondo rojo y letras amarillas",
+  "recursos": [
+   "logo del medio",
+   "texto en pantalla destacado"
+  ],
+  "por_que_hace_tocar": "Genera intriga directa sobre una frase picante y sin filtro acerca de un escándalo."
+ },
+ "id": "EXcFEfGRAFY",
+ "canal": "Bondi Live",
+ "canal_id": "UCnZidingmuqNkaT9Wm64Xxg",
+ "bando": "afin",
+ "titulo": "VALERIA ARCHIMÓ Y LOS RUMORES DE INFIDELIDAD DE SU EX MARIDO CON SOL PÉREZ",
+ "fecha": "2026-11-13T17:38:10Z",
+ "vistas": 43204,
+ "likes": 501,
+ "comentarios": 17,
+ "dur": 79,
+ "formato": "corto",
+ "x": 6.65,
+ "x_debate": 0.5,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 14,
+ "url": "https://www.youtube.com/watch?v=EXcFEfGRAFY",
+ "analizado": "2026-12-13T20:33:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

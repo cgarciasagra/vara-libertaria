@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Leandro Santoro es entrevistado en la calle por periodistas en la noche de las elecciones de octubre de 2023",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 21,
+   "dur": 12,
+   "texto": "para nosotros la elección más importante es el año de recuperación de la democracia, que la gente haya participado.",
+   "tema": "recuperacion de la democracia",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Habla de recuperar la democracia en un contexto de elecciones democráticas regulares, exagerando el riesgo institucional.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 39,
+   "dur": 8,
+   "texto": "estamos superando el 30% tenemos entendido.",
+   "tema": "porcentaje de votos",
+   "tipo": "dato",
+   "dato": "mas del 30 por ciento",
+   "por_que_sirve": "Muestra las expectativas y los números que manejaban en su búnker durante el escrutinio.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 56,
+   "dur": 3,
+   "texto": "¡Confirmado nada!",
+   "tema": "resultados no confirmados",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Contradice los festejos apresurados y la ansiedad por dar ganadores antes de tiempo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 104,
+   "dur": 13,
+   "texto": "yo de datos no quiero hablar porque es irresponsable. Lo más importante para la gente que está en casa es tranquilidad.",
+   "tema": "prudencia con los datos",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Pide prudencia pero a la vez da porcentajes y opina sobre los resultados en la misma nota.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 132,
+   "dur": 5,
+   "texto": "A la esperanza. La gente tiene esperanza y yo también tengo esperanza",
+   "tema": "la esperanza",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Apela al latiguillo abstracto de la esperanza frente a la crisis económica.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "OVSH26ihXKM",
+ "persona": "leandro-santoro",
+ "titulo": "🗣️ Habla LEANDRO SANTORO: \"Es una elección histórica para nosotros\"",
+ "canal": "A24com",
+ "fecha": "2023-10-23",
+ "vistas": 4361,
+ "dur": 388,
+ "url": "https://www.youtube.com/watch?v=OVSH26ihXKM",
+ "analizado": "2026-12-14T11:46:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,119 @@
+{
+ "tema": "Jorge Asís afirma que la única alternativa política es el peronismo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "La única alternativa, aunque pese, es otra vez el peronismo",
+  "visual": "Primer plano de Jorge Asís hablando serio con micrófono enfrente y título con su nombre",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Genera controversia inmediata al defender el peronismo como única opción frente a la audiencia opositora"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Jorge Asís afirma que la única alternativa es el peronismo."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Cuestiona qué candidato del peronismo podría ser."
+  },
+  {
+   "seg": 10,
+   "funcion": "remate",
+   "que_pasa": "Compara al candidato peronista con un director técnico de Boca que todos nombran a los cuatro días."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 22,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "calmada, reflexiva, con tono analítico e irónico"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto en pantalla",
+  "logo de canal en la esquina superior"
+ ],
+ "tono": "analítico e irónico",
+ "remate": "Ya a los cuatro días todos hablan de él.",
+ "que_comentan": "Los espectadores opositores critican duramente a Asís, tildándolo de gaga, pronosticador fallido y defensor del peronismo por conveniencia.",
+ "formula": "afirmación controversial sobre el peronismo + analogía futbolera + remate irónico",
+ "por_que_funciono": "Usa una figura reconocida con una frase provocadora para el público antiperonista, generando debate y visualizaciones por indignación.",
+ "chicanas": [],
+ "transcripcion": "[0:00] La única alternativa, aunque pese, es otra vez el peronismo. [0:05] Perfectamente me vas a decir: 'Sí, pero ¿quién? ¿Qué candidato del peronismo?'. [0:10] Hoy un amigo productor me comentó y dice: 'Que un candidato del peronismo es como un director técnico de Boca'. [0:17] Lo nombrás y a los cuatro días todos hablan de él.",
+ "afirmaciones": [
+  {
+   "texto": "La única alternativa, aunque pese, es otra vez el peronismo",
+   "quien": "Jorge Asís",
+   "minuto": "0:00",
+   "dato": "Ninguno",
+   "se_puede_contrastar": false,
+   "con_que": "Opinión subjetiva de análisis político"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El peronismo es la única alternativa política actual",
+   "quien": "Jorge Asís",
+   "datos_citados": []
+  }
+ ],
+ "publico": {
+  "que_dispara": "La afirmación de que el peronismo es la única alternativa política",
+  "indignacion": [
+   {
+    "quien_se_enoja": "votantes opositores y antiperonistas",
+    "que_los_enoja": "que defienda al peronismo y critique a la gestión actual o minimice otras alternativas",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Atacan al orador llamándolo gaga, recordando pronósticos fallidos y acusándolo de buscar sobres o estar borracho",
+  "pelea": "Discuten sobre la vigencia del peronismo, la gestión pasada y si Asís tiene autoridad moral para opinar",
+  "palabras_del_publico": [
+   "gaga",
+   "peronista",
+   "pifiador",
+   "viejo payaso",
+   "extraña el 25% de inflación",
+   "Tutankasis"
+  ],
+  "que_se_compartte": "La frase inicial de que el peronismo es la única alternativa",
+  "humor": "Apodos como 'Tutankasis', 'El Chapulín Colorado en pedo' y comparaciones con momias o navegantes del Nilo"
+ },
+ "miniatura": {
+  "texto": "Jorge Asís: \"La única alternativa es el peronismo\"",
+  "palabras": 7,
+  "cara": "Jorge Asís con expresión seria mirando hacia un lado",
+  "encuadre": "primer plano con corte lateral y recuadro duplicado",
+  "colores": [
+   "negro",
+   "blanco",
+   "rojo"
+  ],
+  "recursos": [
+   "logo del canal",
+   "texto destacado en recuadro"
+  ],
+  "por_que_hace_tocar": "La frase fuerte de una figura polémica asegura atención instantánea y curiosidad sobre su justificación"
+ },
+ "id": "MrOWSWlGNWo",
+ "canal": "Cenital",
+ "canal_id": "UCxHSIJgKZ8xVXwLGaGZEmKg",
+ "bando": "opositor",
+ "titulo": "JORGE ASÍS: “La única alternativa es el peronismo\" - 540º",
+ "fecha": "2026-08-26T02:07:07Z",
+ "vistas": 46005,
+ "likes": 621,
+ "comentarios": 76,
+ "dur": 24,
+ "formato": "corto",
+ "x": 8.67,
+ "x_debate": 1.07,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 36,
+ "url": "https://www.youtube.com/watch?v=MrOWSWlGNWo",
+ "analizado": "2026-12-12T06:05:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

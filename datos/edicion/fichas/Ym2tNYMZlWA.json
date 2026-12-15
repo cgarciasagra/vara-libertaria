@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "El video de la ex pareja de Facundo Arana bajo la lupa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del video a analizar con cambio a blanco y negro."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "El panel opina sobre el video y la pareja perfecta."
+  },
+  {
+   "t": 41,
+   "tramo": "escalada",
+   "que_pasa": "Se debate sobre si el video fue armado por una secta."
+  },
+  {
+   "t": 58,
+   "tramo": "remate",
+   "que_pasa": "Horacio Pagani opina sobre la foto acaramelada."
+  },
+  {
+   "t": 115,
+   "tramo": "cierre",
+   "que_pasa": "Discusión final sobre la posverdad y las opiniones del panel."
+  }
+ ],
+ "apertura": "Arranca con un clip en blanco y negro y efectos dramáticos, presentando el debate sobre el video viral con tono de misterio.",
+ "cierre": "Termina con risas cruzadas y el cruce entre Pagani y el panel sobre la veracidad de la imagen.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 4,
+   "disparador": "La conductora habla de vibras y una secta apocalíptica en EEUU.",
+   "preparacion": "Se pasa a blanco y negro con gestos exagerados.",
+   "recursos": [
+    "filtro_color",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de misterio",
+   "texto_pantalla": "TENÍA VIBRAS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la seriedad del tema y la dramatización.",
+   "intensidad": 3
+  },
+  {
+   "t": 41,
+   "dur": 10,
+   "disparador": "La teoría de la secta apocalíptica que te mete debajo de la tierra.",
+   "preparacion": "Gestos de terror de la panelista.",
+   "recursos": [
+    "zoom_brusco",
+    "filtro_color"
+   ],
+   "otro": "",
+   "sonido": "Efecto de tensión",
+   "texto_pantalla": "UNA SECTA APOCALÍPTICA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una teoría absurda al extremo con total seguridad.",
+   "intensidad": 4
+  },
+  {
+   "t": 57,
+   "dur": 15,
+   "disparador": "Horacio Pagani opina sobre la foto acaramelada.",
+   "preparacion": "Se acerca la cámara a Pagani ajustándose los anteojos.",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio",
+   "texto_pantalla": "LÁMPARA DE SEGURIDAD",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La confusión de Pagani arruina toda la teoría romántica.",
+   "intensidad": 5
+  },
+  {
+   "t": 115,
+   "dur": 15,
+   "disparador": "Discusión sobre la posverdad y quién salió con quién.",
+   "preparacion": "El panel gesticula y se contradice.",
+   "recursos": [
+    "zoom_brusco",
+    "rebobinar"
+   ],
+   "otro": "",
+   "sonido": "Efecto de confusión",
+   "texto_pantalla": "ES UNA POSVERDAD",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Debaten acaloradamente sobre algo totalmente banal.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de misterio y tensión al inicio, cortinas humorísticas en el estudio durante el debate.",
+ "ritmo": "Cambios visuales cada 3 a 5 segundos con zooms y carteles para mantener la atención.",
+ "patrones": [
+  "Uso de blanco y negro para exagerar teorías conspirativas",
+  "Zoom brusco en las caras de los panelistas",
+  "Remates inesperados de Horacio Pagani"
+ ],
+ "lo_mejor": "La intervención de Horacio Pagani confundiendo el concepto de foto acaramelada con una cámara de seguridad.",
+ "traslado": [
+  {
+   "recurso": "filtro_color y zoom_in dramático",
+   "en_nuestro_formato": "Usar blanco y negro y música de suspenso sobre un discurso de un dirigente opositor anunciando el 'fin del modelo' para ridiculizar su dramatismo apocalíptico.",
+   "con_un_afin": "Utilizar un fragmento de un funcionario oficialista explicando un logro económico con gráficos limpios y música inspiradora para darle total respaldo institucional."
+  }
+ ],
+ "id": "Ym2tNYMZlWA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El video de la ex de Arana, bajo la lupa del panel 🔍",
+ "fecha": "2026-12-01T00:43:33Z",
+ "vistas": 2741,
+ "likes": 73,
+ "comentarios": 1,
+ "dur": 114,
+ "url": "https://www.youtube.com/watch?v=Ym2tNYMZlWA",
+ "analizado": "2026-12-14T02:02:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

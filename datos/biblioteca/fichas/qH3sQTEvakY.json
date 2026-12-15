@@ -1,0 +1,95 @@
+{
+ "tema": "Declaraciones de Marco Rubio sobre negociaciones políticas en Venezuela y las elecciones del 1 de agosto",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Con una declaración de Marco Rubio deja absolutamente blanco sobre negro",
+  "visual": "Pantalla dividida con un hombre mayor gesticulando arriba y un joven serio abajo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una figura de peso internacional (Marco Rubio) afirmando una postura tajante sobre un tema de alto voltaje geopolítico."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se introduce la declaración de Marco Rubio sobre el 1 de agosto y las asambleas."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Se detalla la participación de Jorge Rodríguez y la designación de negociadores."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Se plantea la disyuntiva sobre María Corina Machado y las encuestas con el 70% de intención de voto."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 47,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Ágil, firme, tono analítico y periodístico con énfasis en datos políticos"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtítulos dinámicos con palabras destacadas en amarillo",
+  "zoom in en la cara del interlocutor superior"
+ ],
+ "tono": "Informativo y de análisis político internacional",
+ "remate": "Y las encuestas que nosotros tenemos es que Corina Machado tiene 70% de intención de voto.",
+ "que_comentan": "Dividido fuertemente entre partidarios fervorosos de María Corina Machado y detractores que cuestionan negociar con la dictadura o tildan la asamblea de ilegítima.",
+ "formula": "figura internacional + fecha clave + dilema político + encuesta de apoyo",
+ "por_que_funciono": "Combina una fuente de alto impacto (Marco Rubio), un tema de actualidad latinoamericana muy sensible y la polarización en torno a una figura clave como María Corina Machado.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Con una declaración de Marco Rubio deja absolutamente blanco sobre negro que el próximo primero de agosto diez miembros de la asamblea que acaba de decir Marco Rubio reconocemos como legítima la del 2015 [0:14] y la actual que preside Jorge Rodríguez van a designar entonces los negociadores ya hay dos por cada uno de los grupos que comienzan a preparar los papeles para ese primero de agosto y hoy hablé con una de esas personas que me dijo de mi pregunta [0:30] esto es con Corina Machado sin Corina Machado o contra Corina Machado y me dijo mire [0:37] estas son reglas de juego para que gane el que más votos tenga y las encuestas que nosotros tenemos [0:42] es que Corina Machado tiene 70% de intención de voto.",
+ "publico": {
+  "que_dispara": "La mención a María Corina Machado y las negociaciones con el régimen",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores opositores a la dictadura",
+    "que_los_enoja": "Negociar con los representantes criminales del régimen o considerar la asamblea como legítima",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan la legitimidad de las negociaciones y la validez de las encuestas",
+  "pelea": "Entre quienes confían en una transición negociada y quienes rechazan cualquier pacto con el régimen venezolano",
+  "palabras_del_publico": [
+   "María Corina Machado",
+   "presidenta de Venezuela",
+   "asamblea ilegítima",
+   "dictadura"
+  ],
+  "que_se_compartte": "La postura sobre las encuestas y el rol de María Corina Machado",
+  "humor": "Comentarios irónicos sobre la situación política y la figura de los negociadores"
+ },
+ "miniatura": {
+  "texto": "NEGOCIADORES",
+  "palabras": 1,
+  "cara": "Hombre mayor con expresión intensa y boca abierta",
+  "encuadre": "primer plano arriba y medio abajo en pantalla dividida",
+  "colores": "blanco, negro, amarillo y marrón de fondo",
+  "recursos": [
+   "texto grande en pantalla"
+  ],
+  "por_que_hace_tocar": "La expresión de urgencia y la palabra clave 'NEGOCIADORES' generan intriga sobre un acuerdo político importante."
+ },
+ "id": "qH3sQTEvakY",
+ "canal": "Fran Fijap",
+ "canal_id": "UC0sLSGnT5u_yChwKjBSJ8jw",
+ "bando": "afin",
+ "titulo": "MARCO RUBIO PREPARA EL TERRENO PARA QUE MARÍA CORINA MACHADO SEA PRESIDENTA DE VENEZUELA",
+ "fecha": "2026-07-24T09:00:10Z",
+ "vistas": 222834,
+ "likes": 3827,
+ "comentarios": 73,
+ "dur": 48,
+ "formato": "corto",
+ "x": 6.2,
+ "x_debate": 0.22,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=qH3sQTEvakY",
+ "analizado": "2026-12-12T06:03:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

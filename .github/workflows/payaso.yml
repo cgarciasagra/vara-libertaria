@@ -1,0 +1,58 @@
+name: Prueba payaso
+# 14/12 (dueño): versión payaso de la foto "en comunicación" (prueba; no publica nada).
+on:
+  schedule:
+    - cron: "10 0 15 12 *"     # 21:10 hora argentina del 14/12: recién ahí se renueva el cupo gratis de Cloudflare
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/payaso.py"]
+jobs:
+  payaso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_ESTUDIO: ${{ secrets.GEMINI_API_KEY_ESTUDIO }}
+      GEMINI_API_KEY_ESTUDIO_2: ${{ secrets.GEMINI_API_KEY_ESTUDIO_2 || secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_ESTUDIO_3: ${{ secrets.GEMINI_API_KEY_ESTUDIO_3 || secrets.GEMINI_API_KEY_5 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: |
+          pip install -q requests pillow numpy "opencv-python-headless<5"
+          git config user.name "prueba"
+          git config user.email "prueba@users.noreply.github.com"
+      - name: Generar
+        run: python tools/payaso.py
+      - name: Subir el video como artifact (no va al repositorio)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: payaso
+          path: |
+            datos/pruebas/*.mp4
+            datos/pruebas/*.jpg
+            datos/pruebas/payaso/
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Guardar
+        run: |
+          git add datos/pruebas/voces/ datos/sala/ 2>/dev/null || truevoces/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Prueba payaso $(date -u '+%F %H:%M')"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          exit 1

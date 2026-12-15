@@ -1,0 +1,70 @@
+{
+"id": "mitre-20261214-084501",
+"fecha": "2026-12-14T08:45:01-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 14/12 a las 08:44",
+"resumen": "Eduardo Feinmann entrevista a Eitan Gisbur, flamante ministro de salud de Israel, sobre la salud pública, la relación con Argentina y el gobierno de Milei, y rechaza las acusaciones de genocidio. Luego, en el programa, denuncia el cierre de servicios de pediatría y otras especialidades en hospitales de la Provincia de Buenos Aires bajo la gestión de Kicillof.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Eitan Gisbur (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "La salud pública en la provincia de Buenos Aires está colapsada y el gobernador Kicillof desatiende las necesidades básicas.",
+"quien": "Eduardo Feinmann",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"En el hospital Fiorito de Avellaneda está cerrado el servicio de pediatría",
+"En el hospital Levita de Lanús se cerró el servicio de oftalmología y neumonología"
+]
+},
+{
+"tesis": "Las relaciones entre Israel y la Argentina de Javier Milei son excelentes y continúan fortaleciéndose sin importar los cambios de gobierno.",
+"quien": "Eitan Gisbur",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Argentina es un país que los israelíes aman"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:11",
+"fin": "19:40",
+"quien": "el conductor",
+"cita": "En el hospital Fiorito de Avellaneda Está cerrado Cerrado, reitero El servicio de pediatría En el hospital Fiorito de Avellaneda Y en el hospital Levita de Lanús Se cerró el servicio de oftalmología, que era de excelencia, y el servicio de neumonología. Pregúntele a Kizof o a su ministro estrella con el Martín Fierro, ¿la gente no se enferma?",
+"tipo": "indignacion",
+"tema": "Cierre de servicios de salud en PBA",
+"por_que_explota": "Genera indignación contra la gestión de Axel Kicillof en la provincia de Buenos Aires por el recorte en hospitales públicos mientras se despilfarran recursos.",
+"respuesta_posible": "Kicillof prefiere gastar en plata para festivales y marketing en lugar de garantizar la salud de los bonaerenses.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1151.0,
+"fin_s": 1180.0,
+"clip": "clip-mitre-20261214-0845-0"
+},
+{
+"inicio": "05:11",
+"fin": "05:21",
+"quien": "Eitan Gisbur",
+"cita": "Porque aquí se había comentado que como perdió Netanyahu se había terminado la relación porque es amigo de Milley. Eso es falso. Nada que ver.",
+"tipo": "dato",
+"tema": "Relación entre Israel y el gobierno de Milei",
+"por_que_explota": "Desmiente el relato kirchnerista y de la oposición sobre un supuesto aislamiento internacional de Milei y el fin de los vínculos con potencias aliadas.",
+"respuesta_posible": "La diplomacia y los lazos estratégicos de Milei con el mundo libre están más firmes que nunca.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 311.0,
+"fin_s": 321.0,
+"clip": "clip-mitre-20261214-0845-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

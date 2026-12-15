@@ -1,0 +1,61 @@
+{
+"id": "radio10-20261211-085220",
+"fecha": "2026-12-11T08:52:20-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 08:52",
+"resumen": "En la mañana de Radio 10, el conductor y sus columnistas repasan temas económicos y políticos, incluyendo los derechos de TV del fútbol y el riesgo país. Ingresa un segmento paródico de tono libertario con canciones críticas hacia el gobierno y respuestas punzantes.",
+"hablantes": [
+"el conductor",
+"el columnista Gustavo",
+"el columnista Juan",
+"un columnista deportivo",
+"el columnista invitado (Vara Libertaria)"
+],
+"argumentos": [
+{
+"tesis": "El riesgo país sube y el mercado desconfía de los anuncios económicos del gobierno.",
+"quien": "el columnista Juan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"923 puntos básicos",
+"más de 1%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:21",
+"fin": "11:00",
+"quien": "el columnista invitado (Vara Libertaria)",
+"cita": "¿Qué pasa? ¿Ustedes van a meter la cuchara? ¿Van a meter la cuchara ahí? ¿Ya está, peronista? Sí, estoy, estoy, estoy libertario. Hola a todos. Llegó el León. León desplomado. ¿Qué cuentan los periodistas ensobrados de Radio Dame el 10?",
+"tipo": "chicana",
+"tema": "Entrada del personaje libertario con chicanas",
+"por_que_explota": "Genera tensión y humor al irrumpir en un medio opositor chicaneando directamente al equipo periodístico.",
+"respuesta_posible": "Marcar agenda propia y contrastar con el relato de los medios tradicionales.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 621.0,
+"fin_s": 660.0,
+"clip": "clip-radio10-20261211-0852-0"
+},
+{
+"inicio": "12:02",
+"fin": "12:58",
+"quien": "el columnista invitado (Vara Libertaria)",
+"cita": "¿Te acordás, gatito, de Village People, los que cantaban? Claro, viene muy bien ahí en el gabinete eso. Hicieron la rondita? Claro, porque o sea, digamos, la banda estaba formada por un policía, un militar, un indio, un motoquero, un cowboy, un obrero.",
+"tipo": "humor",
+"tema": "Parodia del gabinete nacional como Village People",
+"por_que_explota": "Usa la ironía pop para mofarse de los funcionarios del gobierno nacional en vivo.",
+"respuesta_posible": "Transformar la crítica opositora en un meme autorreferencial y divertido.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 722.0,
+"fin_s": 778.0,
+"clip": "clip-radio10-20261211-0852-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

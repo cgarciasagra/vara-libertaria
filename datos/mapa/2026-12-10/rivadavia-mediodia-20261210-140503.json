@@ -1,0 +1,43 @@
+{
+"id": "rivadavia-mediodia-20261210-140503",
+"fecha": "2026-12-10T14:05:03-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 10/12 a las 14:04",
+"resumen": "En este tramo del programa se discuten temas de actualidad, incluyendo la detención de jefes policiales por corrupción en operativos y viandas, junto con un debate sobre la cultura del despecho y los vestidos de revancha.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una columnista"
+],
+"argumentos": [
+{
+"tesis": "La movilización de efectivos para eventos privados y operativos es una fuente histórica de negociados.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"1.300 efectivos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:14",
+"fin": "10:50",
+"quien": "un columnista",
+"cita": "Hola amigo, gracias por todo. ¿Le dejaste alguna vianda o no llevaste? ¿O se llevaron todos ustedes? yo no tengo drama, como te digo querés dejarle, dejale, si no llévales a tu a tu sobrina, a tu cuñada a toda la familia, como vos quieras yo no tengo drama",
+"tipo": "dato",
+"tema": "Corrupción policial y robo de viandas",
+"por_que_explota": "Muestra la impunidad y la corrupción en la cúpula policial robando la comida destinada al personal subordinado.",
+"respuesta_posible": "La casta policial usando los recursos del Estado para beneficio propio mientras ajustan al laburante.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 614.0,
+"fin_s": 650.0,
+"clip": "clip-rivadavia-mediodia-20261210-1405-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

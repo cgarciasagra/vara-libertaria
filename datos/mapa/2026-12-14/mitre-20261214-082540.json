@@ -1,0 +1,46 @@
+{
+"id": "mitre-20261214-082540",
+"fecha": "2026-12-14T08:25:40-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 14/12 a las 08:25",
+"resumen": "En el programa se repasan noticias generales, se entrevista al ministro de movilidad porteño por el nuevo Trambús eléctrico y luego se charla con Eitan Ginsberg, un argentino nombrado ministro de salud en Israel.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Fino Martínez (columnista / movilero)",
+"Pablo Berchazua (entrevistado, ministro de movilidad)",
+"Eitan Ginsberg (entrevistado, ministro de salud de Israel)"
+],
+"argumentos": [
+{
+"tesis": "La implementación del Trambús pone a Buenos Aires a la altura de las ciudades más avanzadas del mundo.",
+"quien": "Pablo Berchazua",
+"postura": "neutral",
+"datos_citados": [
+"Conecta Nueva Pompeya con Aeroparque a lo largo de 20 kilómetros",
+"Capacidad para unos 90 pasajeros"
+]
+}
+],
+"momentos": [
+{
+"inicio": "11:36",
+"fin": "11:56",
+"quien": "un columnista",
+"cita": "esto es un cambio yo espero que lo empecemos a probar, estamos muy contentos la verdad que trabajó un gran equipo y siempre con el vecino en el centro de nuestras preocupaciones, lo que estamos buscando es que la ciudad se pueda comparar con las ciudades más avanzadas del mundo y muchas de ellas tienen trambuses, tienen movilidad eléctrica, la ciudad de Buenos Aires también lo tiene desde el día de hoy.",
+"tipo": "dato",
+"tema": "Inauguración del Trambús en CABA",
+"por_que_explota": "Muestra gestión y obras de transporte moderno en la Ciudad de Buenos Aires.",
+"respuesta_posible": "Gestión eficiente y moderna que mejora la movilidad urbana.",
+"nota": 6,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 696.0,
+"fin_s": 716.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,108 @@
+{
+ "tema": "Agresión a un menor registrada por cámaras de seguridad en un centro comercial",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¡GOLPEÓ Y LESIONÓ A UNA NIÑA DE UN AÑO!",
+  "visual": "Video de cámara de seguridad en blanco y negro donde un hombre ataca violentamente a un niño que pasa cerca.",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera impacto inmediato y repudio absoluto al ver una agresión física a un menor indefenso."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra el momento exacto en que el agresor ataca a la criatura."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Se replican las imágenes desde otro ángulo de la cámara de seguridad."
+  },
+  {
+   "seg": 5,
+   "funcion": "cierre",
+   "que_pasa": "El agresor se levanta y se retira con total impunidad mientras la niña se aleja."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 9,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sin voz en off, sólo sonido ambiente y efectos de repetición."
+ },
+ "recursos": [
+  "repetición del golpe",
+  "cámara de seguridad",
+  "texto superpuesto en pantalla",
+  "logo de canal y crime stoppers"
+ ],
+ "tono": "Denuncia y alarma social",
+ "remate": "Video NYPD via Storyful",
+ "que_comentan": "Indignación total contra el agresor, pedidos de que esté preso y debate sobre el cuidado de los niños.",
+ "formula": "video de cámara de seguridad de un delito indignante + texto grande en placa roja",
+ "por_que_funciono": [
+  "Captura un acto de violencia explícita contra un bebé indefenso",
+  "Genera máxima indignación y deseo de justicia",
+  "Provoca enorme cantidad de comentarios pidiendo castigo."
+ ],
+ "chicanas": [],
+ "transcripcion": "",
+ "publico": {
+  "que_dispara": "La agresión totalmente injustificada a una niña pequeña por parte de un adulto.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "La gran mayoría de los usuarios",
+    "que_los_enoja": "La maldad y la impunidad del agresor contra un ser indefenso",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay bandos políticos divididos, todos coinciden en el repudio al agresor, con mínimas menciones sobre la responsabilidad de los padres.",
+  "pelea": "Discusión sobre si la culpa es enteramente del agresor desquiciado o si los padres descuidaban a la criatura dejándola suelta.",
+  "palabras_del_publico": [
+   "Una persona así es un peligro en la sociedad",
+   "Hay que meterlo preso ya",
+   "Que porquería",
+   "monstruo",
+   "animal"
+  ],
+  "que_se_comparte": "El registro del violento ataque y la impunidad con la que actúa.",
+  "humor": "Ironías oscuras sobre desearle lo mismo dentro de la cárcel o dejarlo unos minutos con otros internos."
+ },
+ "miniatura": {
+  "texto": "¡GOLPEÓ Y LESIONÓ A UNA NIÑA DE UN AÑO!",
+  "palabras": 8,
+  "cara": "Hombre sentado de espaldas y a la izquierda la silueta del agresor",
+  "encuadre": "Plano general de cámara de seguridad con recuadro rojo vertical",
+  "colores": [
+   "rojo",
+   "blanco",
+   "negro",
+   "gris"
+  ],
+  "recursos": [
+   "logo de TN",
+   "gráfico de Crime Stoppers",
+   "recuadro rojo de alerta"
+  ],
+  "por_que_hace_tocar": "La combinación de una placa roja de alerta con un ataque a un bebé genera desesperación por saber qué pasó y quién es el agresor."
+ },
+ "id": "vbooEIIK68k",
+ "canal": "todonoticias",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "¡LE PEGÓ UNA PIÑA A UNA NIÑA DE UN AÑO! I La víctima sufrió lesiones en el labio y en la cabeza",
+ "fecha": "2026-12-08T13:58:18Z",
+ "vistas": 66611,
+ "likes": 626,
+ "comentarios": 187,
+ "dur": 11,
+ "formato": "corto",
+ "x": 14.48,
+ "x_debate": 1.74,
+ "tipo_medio": "",
+ "comentarios_leidos": 39,
+ "url": "https://www.youtube.com/watch?v=vbooEIIK68k",
+ "analizado": "2026-12-13T20:32:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

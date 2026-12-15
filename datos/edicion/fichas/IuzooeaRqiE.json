@@ -1,0 +1,101 @@
+{
+ "es_informe": false,
+ "tema": "Debate en piso sobre la personalidad de Cinthia Fernández",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista arranca exaltado criticando a Cinthia"
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas discuten y opinan sobre si Cinthia hace un personaje"
+  },
+  {
+   "t": 58,
+   "tramo": "cierre",
+   "que_pasa": "Opinión cruzada sobre su futuro y comparación con periodistas"
+  }
+ ],
+ "apertura": "Arranca directo con un grito y gestos exagerados del panelista principal para captar la atención de inmediato.",
+ "cierre": "Cierra con una reflexión humorística sobre el destino de los personajes mediáticos.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 2,
+   "disparador": "Panelista hace un gesto ampuloso con la mano y se da en la frente",
+   "preparacion": "Se queja con indignación exagerada",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco cómico",
+   "texto_pantalla": "ME MOLESTÓ DE TODO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El gesto teatral y la bronca desmedida por algo menor resultan absurdos.",
+   "intensidad": 3
+  },
+  {
+   "t": 20,
+   "dur": 3,
+   "disparador": "Panelista se ríe a carcajadas de forma forzada",
+   "preparacion": "Grita en vivo y se descoloca",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "¡VIVO!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La reacción desubicada y la risa exagerada rompen el clima de seriedad.",
+   "intensidad": 4
+  },
+  {
+   "t": 35,
+   "dur": 2,
+   "disparador": "Panelista femenina gesticula y se tapa la cara riendo",
+   "preparacion": "Discute acaloradamente y tira un remate inesperado",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de bocina leve",
+   "texto_pantalla": "¡QUE ABOGADO!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El giro cómico en medio de una discusión tensa.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música clásica de magazine televisivo de espectáculos, con subidas de tensión.",
+ "ritmo": "Dinámico, cortes cada 4 a 6 segundos acompañando las intervenciones cruzadas.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de gritos en el panel"
+ ],
+ "lo_mejor": "El momento en que el panelista grita '¡EN VIVO!' y todos se ríen descolocados.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + efecto_sonido + texto_pantalla",
+   "en_nuestro_formato": "Se usa para destacar la contradicción de un opositor (por ejemplo, un diputado kirchnerista diciendo que cuida el bolsillo mientras se filma en un restaurante caro).",
+   "con_un_afin": "Si es un diputado oficialista, se usa el zoom y subtítulo para resaltar un dato económico positivo o una frase firme, dándole entidad sin burlas."
+  }
+ ],
+ "id": "IuzooeaRqiE",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿No serás vos el problma?🤔",
+ "fecha": "2026-10-08T01:05:50Z",
+ "vistas": 17603,
+ "likes": 255,
+ "comentarios": 13,
+ "dur": 85,
+ "url": "https://www.youtube.com/watch?v=IuzooeaRqiE",
+ "analizado": "2026-12-13T22:18:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

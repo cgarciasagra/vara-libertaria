@@ -1,0 +1,67 @@
+{
+ "es_informe": false,
+ "tema": "Debate de panelistas de TV sobre declaraciones",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la ironía en la televisión."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Intercambio de opiniones con humor y cruces en el estudio."
+  },
+  {
+   "t": 102,
+   "tramo": "remate",
+   "que_pasa": "Broma final sobre los números y la edad."
+  }
+ ],
+ "apertura": "Arranca con un paneo general del estudio y una panelista hablando con vehemencia, lo que genera expectativa sobre el conflicto en debate.",
+ "cierre": "Termina con una risa generalizada y un remate humorístico sobre los papeles y la memoria del conductor.",
+ "chistes": [
+  {
+   "t": 22,
+   "dur": 4,
+   "disparador": "La panelista gesticula exageradamente.",
+   "preparacion": "Se muestra la reacción del panelista sorprendido.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "murmullo del estudio",
+   "texto_pantalla": "CLARAMENTE FUE IRÓNICO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración corporal contrasta con el tema serio.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Cortinas musicales típicas de programa de espectáculos al cambiar de plano o dar paso a notas.",
+ "ritmo": "Dinámico, con cortes rápidos entre los distintos panelistas cada 3 a 5 segundos.",
+ "patrones": [
+  "corte a reacción",
+  "zoom sobre gestos enfáticos"
+ ],
+ "lo_mejor": "El momento en que el conductor empieza a sacar papeles al azar fingiendo leer números complejos.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtitulo_ironico",
+   "en_nuestro_formato": "Se usa un zoom brusco sobre un dirigente opositor diciendo que 'la economía va a mejorar' con un subtítulo irónico que contradiga sus años de gestión.",
+   "con_un_afin": "Si es de nuestro lado, se usa para remarcar un acierto económico con música épica y gráfica de aprobación."
+  }
+ ],
+ "id": "ilZGKBLNzqs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Se lavó las manos y lo entregó😜",
+ "fecha": "2026-08-23T21:30:22Z",
+ "vistas": 1857,
+ "likes": 48,
+ "comentarios": 1,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=ilZGKBLNzqs",
+ "analizado": "2026-12-14T04:25:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

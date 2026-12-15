@@ -1,0 +1,143 @@
+{
+ "es_informe": true,
+ "tema": "Personas que se parecen a Barassi",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre dobles de Barassi"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Participante en concurso de dobles que resulta ser Barassi pobre"
+  },
+  {
+   "t": 107,
+   "tramo": "desarrollo",
+   "que_pasa": "Doble de la China Suárez y risas"
+  },
+  {
+   "t": 326,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión en el piso del programa"
+  }
+ ],
+ "apertura": "Arranca con cortina musical estridente y gráfica animada con logo gigante de Bendita y un carrito de feria, mostrando el tono humorístico del informe desde el segundo cero.",
+ "cierre": "Termina con los panelistas en el piso riéndose y rematando la idea del Barassi trucho y sus similitudes con otros famosos.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 4,
+   "disparador": "Participante se presenta como Sepi",
+   "preparacion": "Placa del programa de juegos con el conductor",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio",
+   "texto_pantalla": "SEPI",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El parecido físico exagerado con Barassi genera contraste inmediato.",
+   "intensidad": 4
+  },
+  {
+   "t": 31,
+   "dur": 5,
+   "disparador": "Participante grita andate Fernando",
+   "preparacion": "Se repite el grito en bucle con alteración",
+   "recursos": [
+    "repetir",
+    "rebobinar",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Gritos y risas en loop",
+   "texto_pantalla": "ANDATE FERNANDO",
+   "repeticiones": 3,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El loop constante vuelve absurda una situación cotidiana.",
+   "intensidad": 5
+  },
+  {
+   "t": 56,
+   "dur": 3,
+   "disparador": "El Barassi pobre del conurbano",
+   "preparacion": "Carteles descriptivos flotantes",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido cómico de bocina",
+   "texto_pantalla": "EL BARASSI DEL CONURBANO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Apodo burlón y preciso sobre el participante.",
+   "intensidad": 4
+  },
+  {
+   "t": 108,
+   "dur": 12,
+   "disparador": "Dos chicas compiten en parecidos de la China Suárez",
+   "preparacion": "Se miran fijamente sin reírse hasta que explotan",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas descontroladas",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre la seriedad fingida y la risa espontánea.",
+   "intensidad": 4
+  },
+  {
+   "t": 326,
+   "dur": 6,
+   "disparador": "Panelistas discuten parecidos en el estudio",
+   "preparacion": "Pantalla dividida con dos Barassis",
+   "resursos": [
+    "pantalla_dividida",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Aplausos y risas",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra el informe con autorreferencialidad humorística.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música pop alegre de fondo con cortes abruptos y efectos de sonido incidentales para marcar remates.",
+ "ritmo": "Dinámico, cambia de recurso cada 3 a 5 segundos, acelerando hacia los tramos finales de cada bloque.",
+ "patrones": [
+  "Repetición en loop de frases desafortunadas",
+  "Uso de carteles tipográficos con apodos exagerados",
+  "Contraste entre lo que dice el archivo y la reacción en piso"
+ ],
+ "lo_mejor": "El loop de '¡Andate Fernando!' con rebobinados y efectos superpuestos que transforman un momento televisivo común en un gag delirante.",
+ "traslado": [
+  {
+   "recurso": "repetir + cartel + rebobinar",
+   "en_nuestro_formato": "Repetir tres veces la misma promesa incumplida de un ministro opositor con un contador en pantalla que marque 'meses sin hacer nada' y un cartel irónico.",
+   "con_un_afin": "Mostrar un archivo de un funcionario oficialista explicando una medida con claridad, sumando música épica de fondo para destacar su acierto."
+  }
+ ],
+ "id": "UZ1o00fu6HU",
+ "canal": "Bendita",
+ "titulo": "¿Son gemelos? | #Bendita Informe - El nueve",
+ "fecha": "2026-10-02T13:00:07Z",
+ "vistas": 1760,
+ "likes": 11,
+ "comentarios": 1,
+ "dur": 319,
+ "url": "https://www.youtube.com/watch?v=UZ1o00fu6HU",
+ "analizado": "2026-12-14T00:18:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

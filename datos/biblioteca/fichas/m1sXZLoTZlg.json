@@ -1,0 +1,102 @@
+{
+ "tema": "Situación de guerra en Medio Oriente, ataques de Israel y ultimátum de Irán a Trump",
+ "es_politico": true,
+ "gancho": {
+  "texto": "En Medio Oriente la situación está en un momento gravísimo",
+  "visual": "Rostro de un experto hablando en plano medio con imágenes de explosiones nocturnas abajo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Combina una advertencia sobre un conflicto internacional grave con imágenes impactantes de explosiones en pantalla dividida desde el primer segundo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la gravedad del conflicto en Medio Oriente con imágenes de bombardeos."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Explica que Israel está atacando la Ribera Occidental y Cisjordania tras un ataque de Hezbollah."
+  },
+  {
+   "seg": 15,
+   "funcion": "escalada",
+   "que_pasa": "Menciona que Irán ataca cargueros en el Estrecho de Ormuz."
+  },
+  {
+   "seg": 22,
+   "funcion": "giro",
+   "que_pasa": "Revela el ultimátum de Irán a Donald Trump para negociar con condiciones intolerables."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 32,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Voz grave, pausada, de tono analítico y periodístico"
+ },
+ "recursos": [
+  "pantalla dividida (talking head arriba, archivo bélico abajo)",
+  "texto dinámico palabra por palabra resaltado en grande",
+  "zoom digital gradual en el entrevistado"
+ ],
+ "tono": "Alarma internacional y análisis geopolítico urgente",
+ "remate": "le pone condiciones absolutamente intolerables",
+ "que_comentan": "Dividido entre quienes piden mano dura y ataques definitivos contra Irán y quienes dudan de la veracidad o vigencia de las imágenes de archivo.",
+ "formula": "urgencia geopolítica + imágenes de bombardeos + ultimátum de una potencia",
+ "por_que_funciono": "Toca un tema de altísima tensión global actual, utiliza un formato visual dinámico con pantalla dividida y apela a figuras de peso como Trump e Israel.",
+ "chicanas": [],
+ "transcripcion": "[0:00] En Medio Oriente la situación está en un momento gravísimo. [0:04] Israel está en este momento atacando lo que se llama la Ribera Occidental, es decir, [0:09] todo lo que es Cisjordania, [0:11] la está atacando fuertemente luego de un ataque de Hezbollah. [0:15] Por el otro lado, Irán está atacando otra vez a los cargueros que [0:19] circulan por el estrecho de Ormuz, [0:22] le ha dado un ultimátum Irán a Trump, [0:25] diciéndole que está dispuesto a negociar la apertura de Ormuz, pero le pone condiciones [0:29] absolutamente intolerables.",
+ "publico": {
+  "que_dispara": "El análisis sobre Medio Oriente y el rol de Donald Trump frente a Irán",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores pro-israelíes",
+    "que_los_enoja": "La lentitud de Estados Unidos o que existan terroristas negociando",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten sobre la veracidad del material visual y la estrategia geopolítica de EE.UU.",
+  "pelea": "Si las imágenes son actuales o de conflictos pasados (como Irak 2003) y si se debe arrasar Irán o negociar",
+  "palabras_del_publico": [
+   "Irán, Tierra Arrasada",
+   "con terroristas no se negocia",
+   "edad de piedra",
+   "Shalom Israel"
+  ],
+  "que_se_comparte": "La postura crítica hacia Irán y el pedido de intervención de Trump",
+  "humor": "Comentarios irónicos sobre el tiempo transcurrido o la imprevisibilidad de los líderes"
+ },
+ "miniatura": {
+  "texto": "EL INFIERNO EN MEDIO ORIENTE",
+  "palabras": 5,
+  "cara": "Donald Trump con gesto serio y desafiante",
+  "encuadre": "Plano medio múltiple con explosiones gigantescas y bandera de Irán de fondo",
+  "colores": "Fuego naranja/rojo intenso, negro y detalles en blanco y azul",
+  "recursos": [
+   "explosiones masivas",
+   "bandera ondeando en el fuego",
+   "figura política recortada"
+  ],
+  "por_que_hace_tocar": "Genera alto impacto visual con una estética apocalíptica de guerra total y la presencia de una figura mundial clave como Trump."
+ },
+ "id": "m1sXZLoTZlg",
+ "canal": "Fran Fijap",
+ "canal_id": "UC0sLSGnT5u_yChwKjBSJ8jw",
+ "bando": "afin",
+ "titulo": "TRUMP E ISRAEL BOMBARDEAN IRÁN Y MEDIO ORIENTE",
+ "fecha": "2026-12-02T12:00:00Z",
+ "vistas": 83711,
+ "likes": 2401,
+ "comentarios": 86,
+ "dur": 33,
+ "formato": "corto",
+ "x": 2.29,
+ "x_debate": 0.69,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=m1sXZLoTZlg",
+ "analizado": "2026-12-13T20:31:55-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,62 @@
+{
+"id": "mitre-20261215-094051",
+"fecha": "2026-12-15T09:40:51-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 15/12 a las 09:37",
+"resumen": "Eduardo Feinmann y su equipo conducen su programa matutino alternando noticias de actualidad, reclamos de vecinos inundados en Formosa por desborde del río, y temas de color o espectáculos, como el cumpleaños de Mirtha Legrand y comentarios de moda.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Isabel (oyente de Clorinda)",
+"María (columnista)",
+"Un columnista / locutor"
+],
+"argumentos": [
+{
+"tesis": "El gobernador y los intendentes no dan respuesta a los inundados en Clorinda.",
+"quien": "una oyente",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Familias sin carpas ni asistencia en Clorinda",
+"El secretario de gobierno se negó a dar la cara"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:07",
+"fin": "01:40",
+"quien": "una oyente",
+"cita": "claro como como nosotros en pandemia no venían y nos llevaban pagaron pagaban hoteles muy caro te daban cama y hoy hoy ellos no pueden dar respuesta eso es lo lamentable y a mí me tristece muchísimo porque hay muchos niños",
+"tipo": "indignacion",
+"tema": "Inundación y desatención en Clorinda",
+"por_que_explota": "Contrasta la velocidad del Estado para la represión en pandemia con su inacción actual frente a la inundación.",
+"respuesta_posible": "El Estado presente solo para el control autoritario y ausente para las necesidades reales.",
+"nota": 6,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 67.0,
+"fin_s": 100.0
+},
+{
+"inicio": "03:10",
+"fin": "03:40",
+"quien": "una oyente",
+"cita": "le quiero ver porque la gente mucho otro lo vecino nos salvamos entre todo entre esto no porque está en que nosotros hoy para hacer una olla popular para llevar en los kilómetros salimos a pedir para matar el hambre de la gente",
+"tipo": "indignacion",
+"tema": "Ausencia de gobernantes en crisis",
+"por_que_explota": "Muestra el abandono político y cómo los vecinos deben organizarse solos ante la tragedia.",
+"respuesta_posible": "La solidaridad comunitaria frente al fracaso de la clase política tradicional.",
+"nota": 6,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 190.0,
+"fin_s": 220.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

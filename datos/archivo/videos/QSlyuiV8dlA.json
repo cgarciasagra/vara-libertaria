@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Sergio Massa reconoce su derrota en el búnker de Unión por la Patria tras el balotaje presidencial de 2023.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 37,
+   "dur": 11,
+   "texto": "Muy buenas noches a todos ustedes, a todas ustedes y a todos los argentinos. Quiero empezar por los agradecimientos...",
+   "tema": "Agradecimientos iniciales campaña",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra el tono inicial de despedida y reconocimiento anticipado antes de los datos oficiales.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 114,
+   "dur": 18,
+   "texto": "Ojalá que después de 40 años de democracia la Argentina abandone para siempre y la convivencia democrática y el valor del respeto por el que piensa distinto se instalen para siempre en la Argentina.",
+   "tema": "Convivencia democrática y respeto",
+   "tipo": "promesa",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Apela a la convivencia democrática tras una campaña polarizada.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 333,
+   "dur": 26,
+   "texto": "Obviamente los resultados no son los que esperábamos y me he comunicado con Javier Milei para felicitarlo y para desearle suerte porque es el presidente que la mayoría de los argentinos eligió para los próximos 4 años.",
+   "tema": "Reconocimiento de derrota y felicitación a Milei",
+   "tipo": "defensa",
+   "dato": "Próximos 4 años de mandato",
+   "por_que_sirve": "Es el núcleo del discurso: reconoce explícitamente el triunfo de Milei antes de los datos oficiales.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 601,
+   "dur": 33,
+   "texto": "Al presidente electo y al presidente de la nación la responsabilidad de mañana mismo poner en marcha mecanismos de enlace y transición de recambio democrático para que los argentinos en los próximos 19 días no tengan ni dudas ni incertidumbres respecto del normal funcionamiento económico, social, político e institucional.",
+   "tema": "Transición ordenada y certidumbre",
+   "tipo": "promesa",
+   "dato": "19 días de transición",
+   "por_que_sirve": "Plantea la necesidad de una transición ordenada que luego fue eje de debate político.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 847,
+   "dur": 45,
+   "texto": "Quiero contarles desde lo personal que hoy termina una etapa en mi vida política y que seguramente la vida me depare otras tareas y otras responsabilidades, pero sepan que siempre van a contar conmigo defendiendo los valores del trabajo, la educación pública, la industria nacional, el federalismo...",
+   "tema": "Fin de una etapa política personal",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Anuncio de retirada o cierre de ciclo político que contrasta con futuros posicionamientos.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "QSlyuiV8dlA",
+ "persona": "sergio-massa",
+ "titulo": "SERGIO MASSA RECONOCIÓ LA DERROTA: \"JAVIER MILEI ES EL PRESIDENTE QUE ELIGIERON LOS ARGENTINOS\"",
+ "canal": "eltrece",
+ "fecha": "2023-11-19",
+ "vistas": 109022,
+ "dur": 660,
+ "url": "https://www.youtube.com/watch?v=QSlyuiV8dlA",
+ "analizado": "2026-12-14T02:36:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

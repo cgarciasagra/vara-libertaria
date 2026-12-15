@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Cristian Castro se saca la camisa en concierto",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema y anticipo del show de Cristian Castro."
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "Comentarios de panelistas sobre la actitud de Cristian."
+  },
+  {
+   "t": 22,
+   "tramo": "escalada",
+   "que_pasa": "Se muestra el video de Cristian bailando y sacandose la camisa."
+  },
+  {
+   "t": 32,
+   "tramo": "remate",
+   "que_pasa": "Reaccion exagerada de las protagonistas de Friends ante el baile."
+  },
+  {
+   "t": 110,
+   "tramo": "cierre",
+   "que_pasa": "Conclusion del informe y debate final en el piso del programa."
+  }
+ ],
+ "apertura": "Arranca con un clip de presentacion de la conductora y un gag visual que anticipa el ridiculo del protagonista, generando intriga inmediata.",
+ "cierre": "Termina con un debate express en el piso y el remate de la conductora cerrando el informe con ironia.",
+ "chistes": [
+  {
+   "t": 22,
+   "dur": 6,
+   "disparador": "Cristian Castro empieza a bailar en el escenario.",
+   "preparacion": "Se muestra a Cristian cantando formal hasta que empieza a sacarse la ropa.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Musica de fiesta y gritos",
+   "texto_pantalla": "CRISTIAN CASTRO LO DIO TODO",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre el cantante romantico y su baile desaforado sin camisa.",
+   "intensidad": 4
+  },
+  {
+   "t": 32,
+   "dur": 10,
+   "disparador": "El publico y la orquesta reaccionan al baile.",
+   "preparacion": "Corte intercalado con escenas de Friends gritando asombradas.",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Gritos de terror y sorpresa",
+   "texto_pantalla": "¡CRISTIAN CASTRO EN SU MEJOR MOMENTO!",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Combina la reaccion de la serie con el baile bizarro del cantante.",
+   "intensidad": 5
+  },
+  {
+   "t": 110,
+   "dur": 8,
+   "disparador": "Panelistas opinan sobre la necesidad de quedarse sin camisa.",
+   "preparacion": "Imagen de archivo de otros famosos sin remera.",
+   "recursos": [
+    "pantalla_dividida",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Musica alegre de fondo",
+   "texto_pantalla": "PERO HABIA NECESIDAD",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Compara el ridiculo de Cristian con otros personajes mediaticos.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica pop alegre y festiva durante todo el informe, con efectos de sonido estridentes en cada remate.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerando el ritmo hacia el clímax.",
+ "patrones": [
+  "escalada de bizarren",
+  "contraste dicho/hecho",
+  "reaccion exagerada de archivo"
+ ],
+ "lo_mejor": "La combinacion del baile sin remera de Cristian Castro con los gritos de asombro de Phoebe y Rachel en Friends.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion con Friends o archivo absurdo",
+   "en_nuestro_formato": "Mostrar a un diputado kirchnerista diciendo que defiende a los trabajadores y cortar de inmediato a imagenes de yates o champagne en Monaco, con musica ironica.",
+   "con_un_afin": "Si habla un legislador oficialista explicando un logro economico, cortar a graficos limpios de inflacion a la baja y placas de respaldo tecnico."
+  }
+ ],
+ "id": "CrLQeW3qb0g",
+ "canal": "Bendita",
+ "titulo": "No dejó ni la camisa | #Bendita Informe - El nueve",
+ "fecha": "2026-12-01T13:00:39Z",
+ "vistas": 1901,
+ "likes": 7,
+ "comentarios": 1,
+ "dur": 132,
+ "url": "https://www.youtube.com/watch?v=CrLQeW3qb0g",
+ "analizado": "2026-12-14T00:18:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

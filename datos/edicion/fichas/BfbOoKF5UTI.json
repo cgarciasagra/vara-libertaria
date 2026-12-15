@@ -1,0 +1,142 @@
+{
+ "es_informe": true,
+ "tema": "critica y debate humoristico sobre panelistas televisivos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del tema con opinion fuerte sobre vicky"
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "reaccion de vicky y risas en el estudio"
+  },
+  {
+   "t": 32,
+   "tramo": "escalada",
+   "que_pasa": "analisis de los comentarios y actitudes del panel"
+  },
+  {
+   "t": 70,
+   "tramo": "remate",
+   "que_pasa": "reflexion final sobre la mala onda generalizada"
+  }
+ ],
+ "apertura": "arranca con un corte directo a una declaracion tajante sobre la forma de trabajar en equipo, enganchando con la polemica imediata.",
+ "cierre": "termina con una risa generalizada y un cierre ironico sobre la mala onda de los participantes.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "gestos y expresiones exageradas del panelista",
+   "preparacion": "primer plano con iluminacion dramaticay marca de agua",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de sonido comico y risas",
+   "texto_pantalla": "QUE ALGUN DIA LO VAYA A APRENDER",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "resalta la expresion facial del orador con texto grande y zoom",
+   "intensidad": 4
+  },
+  {
+   "t": 18,
+   "dur": 3,
+   "disparador": "vicky aparece riendose y tapandose la cara",
+   "preparacion": "corte abrupto al estudio con arbol de navidad",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "aplausos y risas de fondo",
+   "texto_pantalla": "RIDICULA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "contrasta la acusacion seria con la risa burlona de la implicada",
+   "intensidad": 5
+  },
+  {
+   "t": 28,
+   "dur": 3,
+   "disparador": "comentario sobre el negro bulo",
+   "preparacion": "toma al panelista riendose y opinando",
+   "recursos": [
+    "corte_a_reaccion",
+    "subtitulo_ironico"
+   ],
+   "otro": "ninguno",
+   "sonido": "risas del estudio",
+   "texto_pantalla": "EL NEGRO BULO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "genera desconcierto por el apodo y la reaccion espontanea",
+   "intensidad": 3
+  },
+  {
+   "t": 52,
+   "dur": 4,
+   "disparador": "comentario sobre bailando con las estrellas",
+   "preparacion": "toma a panelista con lentes naranjas",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "musica de fondo tipo programa de espectaculos",
+   "texto_pantalla": "BAILANDO CON LAS ESTRELLAS",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "suma un remate bizarro mezclando programas de tv",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 4,
+   "disparador": "explicacion sobre la culpa de los editores",
+   "preparacion": "primer plano de la panelista justificando el informe",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de sonido comico",
+   "texto_pantalla": "ME DA MUCHA CULPA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "admite entre risas que la culpa es de la edicion del programa",
+   "intensidad": 4
+  }
+ ],
+ "musica": "musica tipica de programa de espectaculos argentino, con golpes de efecto en los momentos clave",
+ "ritmo": "cambia cada 2 o 3 segundos con cortes rapidos, zooms y carteles en pantalla",
+ "patrones": [
+  "contraste dicho-hecho",
+  "escalada de criticas",
+  "uso constante de carteles con texto en pantalla"
+ ],
+ "lo_mejor": "el momento en que vicky reacciona riendose y el panel le grita 'ridicula'",
+ "traslado": [
+  {
+   "recurso": "zoom_in con cartel y efecto de sonido",
+   "en_nuestro_formato": "usarlo cuando un dirigente opositor dice una contradiccion evidente, haciendole zoom a su cara mientras un cartel titula 'AHORA DICE OTRA COSA'.",
+   "con_un_afin": "si es de nuestro lado, usar el zoom para remarcar un logro o una frase contundente respaldada por datos."
+  }
+ ],
+ "id": "BfbOoKF5UTI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | \"Respetá al conductor, ridícula\": el panel no le perdonó una a Vicky Xipolitakis🫨",
+ "fecha": "2026-12-10T01:10:00Z",
+ "vistas": 1667,
+ "likes": 34,
+ "comentarios": 2,
+ "dur": 98,
+ "url": "https://www.youtube.com/watch?v=BfbOoKF5UTI",
+ "analizado": "2026-12-14T04:26:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "La streamer detenida en Pinamar con camioneta rosa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina musical y presentación del tema de la Barbie Toretto"
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "Presentación del caso de la streamer que hizo trompos en la playa con su camioneta rosa"
+  },
+  {
+   "t": 100,
+   "tramo": "escalada",
+   "que_pasa": "Opiniones del panel y revelación de la falsa foto policial generada por IA"
+  },
+  {
+   "t": 320,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre la veracidad de la detención y cierre del informe con humor absurdo"
+  }
+ ],
+ "apertura": "Arranca con un túnel psicodélico y música rápida de introducción, pasando directo a la camioneta rosa y los títulos estridentes para captar la atención al instante.",
+ "cierre": "Termina con un resumen vertiginoso de los giros de la noticia y una broma final con efectos de sonido sobre la inteligencia artificial y las mentiras en redes.",
+ "chistes": [
+  {
+   "t": 4,
+   "dur": 3,
+   "disparador": "Imágenes de la camioneta rosa en la ruta",
+   "preparacion": "Placa con título irónico y música de acción",
+   "recursos": [
+    "cartel",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música acelerada y efectos de motor",
+   "texto_pantalla": "¡LA BARBIE TORETTO ES FUROR!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta una situación bizarra con la estética de películas de acción.",
+   "intensidad": 3
+  },
+  {
+   "t": 24,
+   "dur": 4,
+   "disparador": "Un disfraz de pantera rosa bailando",
+   "preparacion": "Corte abrupto a un clip bizarro insertado sin contexto",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito exagerado y música festiva",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Metaforiza la situación con un personaje absurdo bailando en medio del informe.",
+   "intensidad": 4
+  },
+  {
+   "t": 133,
+   "dur": 3,
+   "disparador": "Conductor del programa analizando el apodo",
+   "preparacion": "Zócalo con chiste sobre el nombre",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo y acordeón cómico",
+   "texto_pantalla": "ROSA MELTROZO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Utiliza un clásico juego de palabras infantil en televisión seria.",
+   "intensidad": 5
+  },
+  {
+   "t": 250,
+   "dur": 4,
+   "disparador": "Panelistas discutiendo si la foto era IA",
+   "preparacion": "Cámara rápida y confusión general",
+   "recursos": [
+    "acelerar",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Zumbido digital",
+   "texto_pantalla": "ERA INTELIGENCIA ARTIFICIAL",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Muestra el nivel de desinformación actual de los medios de forma irónica.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música de tensión al principio, pasando a ritmos tropicales y de acción rápida según la escena, terminando con cortina alegre.",
+ "ritmo": "Muy vertiginoso, cambia de imagen y recurso cada 3 a 5 segundos con inserciones constantes de placas y zócalos.",
+ "patrones": [
+  "Uso masivo de zócalos irónicos con nombres modificados",
+  "Inserción de clips de películas de acción como contraste",
+  "Rebotes constantes entre conductores y archivos bizarros"
+ ],
+ "lo_mejor": "La transición donde mezclan la persecución real en la arena con fragmentos de Rápido y Furioso musicalizados de forma épica.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico",
+   "en_nuestro_formato": "Ponerle subtítulos exagerados a un discurso de un dirigente opositor para mostrar que solo dice incoherencias económicas.",
+   "con_un_afin": "Usar el subtítulo para destacar un acierto técnico o una frase contundente de un ministro de nuestro gobierno respaldado por datos oficiales."
+  },
+  {
+   "recurso": "cartel",
+   "en_nuestro_formato": "Marcar con un cartel gigante en pantalla cada vez que un gobernador opositor contradice sus propias medidas fiscales.",
+   "con_un_afin": "Resaltar con un cartel limpio y claro una baja de la inflación o un logro de gestión sin burlas, apoyando el rumbo económico."
+  }
+ ],
+ "id": "E3sRP3-TwIc",
+ "canal": "Bendita",
+ "titulo": "La Barbie Toretto | #Bendita Informe - El nueve",
+ "fecha": "2026-11-25T13:00:04Z",
+ "vistas": 1781,
+ "likes": 7,
+ "comentarios": 3,
+ "dur": 344,
+ "url": "https://www.youtube.com/watch?v=E3sRP3-TwIc",
+ "analizado": "2026-12-14T00:18:48-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

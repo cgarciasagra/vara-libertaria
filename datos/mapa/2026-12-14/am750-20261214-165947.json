@@ -1,0 +1,63 @@
+{
+"id": "am750-20261214-165947",
+"fecha": "2026-12-14T16:59:47-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 16:59",
+"resumen": "En la AM 750, la conductora Nora Beiras entrevista al ex embajador Carlos Raimundi para criticar el discurso de Milei en el G20 y la política exterior del gobierno. Luego leen audios de oyentes que insultan al presidente llamándolo 'pichón de Mussolini' y pidiendo que termine preso.",
+"hablantes": [
+"Nora Beiras (conductora)",
+"Carlos Raimundi (entrevistado)",
+"Miguel de Caseros (oyente)",
+"Sergio (oyente)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Milei entrega la soberanía nacional a Estados Unidos y destruye los derechos sociales.",
+"quien": "Carlos Raimundi",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"acuerdo que va a tratar el Senado esta semana con Estados Unidos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:11",
+"fin": "17:47",
+"quien": "un oyente",
+"cita": "urgente hay que empezar a militar y a tratar de sacar a este pichón de Mussolini o de Calígula que lo único que atrae hay tres generaciones que lo están siguiendo y son idiotas que gritan porque él grita no porque tenga un contenido lo que dice así que es muy peligroso y tiene que terminar como dijo recién un compañero tiene que terminar pero para ir preso",
+"tipo": "indignacion",
+"tema": "Insultos y odio K contra Milei",
+"por_que_explota": "Muestra el nivel de violencia verbal, intolerancia y desprecio de los oyentes kirchneristas hacia los votantes de Milei, tratándolos de 'idiotas'.",
+"respuesta_posible": "Les duele la democracia y que la gente joven elija libertad en vez de su modelo decadente.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1031.0,
+"fin_s": 1067.0,
+"clip": "clip-am750-20261214-1659-0"
+},
+{
+"inicio": "14:52",
+"fin": "15:27",
+"quien": "Carlos Raimundi",
+"cita": "Miley le debe la vida a Trump Ahora eso no se hace gratis Eso se hace a cambio de qu Y a cambio de entregar Argentina no tiene m control sobre sus patentes y sus derechos de propiedad intelectual. Argentina no tiene más control de los estándares digitales que implican la impresión de pasaportes, los documentos públicos, la impresión de moneda, los códigos fuente de los algoritmos que van a manejar el sistema digital del Estado, todo eso está decidido en Estados Unidos.",
+"tipo": "exageracion",
+"tema": "Supuesta entrega de soberanía a EEUU",
+"por_que_explota": "Instala un relato alarmista y falso sobre una 'venta' de la soberanía nacional y los sistemas del Estado para generar miedo.",
+"respuesta_posible": "Inventan una entrega de soberanía porque no soportan que Argentina tenga aliados serios y credibilidad internacional.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 892.0,
+"fin_s": 927.0,
+"clip": "clip-am750-20261214-1659-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

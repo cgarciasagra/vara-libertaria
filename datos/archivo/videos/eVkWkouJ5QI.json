@@ -1,0 +1,105 @@
+{
+ "habla": true,
+ "contexto": "Programa diario de humor político en canal de streaming, analizando el discurso de Sergio Massa tras ganar las elecciones.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 39,
+   "dur": 8,
+   "texto": "en consolidar la idea de que ese gobierno de unidad nacional es posible",
+   "tema": "gobierno de unidad nacional",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Prometía un gobierno de unidad nacional que nunca se concretó tras perder el balotaje.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 152,
+   "dur": 9,
+   "texto": "vamos a parar y consolidar el sistema público de cuidado",
+   "tema": "sistema público de cuidado",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesas de continuidad y fortalecimiento del Estado en un contexto de cambio radical de gestión.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 201,
+   "dur": 11,
+   "texto": "que voy a ser el presidente del trabajo y de la seguridad por sobre todas las cosas y que ese es mi mayor compromiso",
+   "tema": "presidente del trabajo y seguridad",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Frase de cierre de campaña que quedó archivada tras su derrota en la segunda vuelta.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 399,
+   "dur": 11,
+   "texto": "con el Fondo Monetario como forma de recuperar soberanía de una patria que discute y construye un régimen de mejor distribución del ingreso",
+   "tema": "FMI y soberanía",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la posterior política económica y el acuerdo con el FMI implementado por la actual administración.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 625,
+   "dur": 13,
+   "texto": "el 19 de noviembre tenemos que definir si construimos un país que abraza a todos o el país del 'sálvese quien pueda'",
+   "tema": "definición de país balotaje",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Plantea la dicotomía del balotaje que finalmente perdió frente a la propuesta libertaria.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 16,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Massa se toca la nariz y hace una mueca seria mientras habla.",
+   "por_que_da_gracia": "El gesto adusto en medio de la euforia contrasta con la situación.",
+   "fuerza": 2
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 127,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Se acomoda el saco y mira fijo con expresión cansada.",
+   "por_que_da_gracia": "Muestra el desgaste de la campaña en plena celebración.",
+   "fuerza": 2
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 703,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Navarro aparece en el estudio con una bandera argentina envuelta en los hombros hablando muy serio.",
+   "por_que_da_gracia": "La puesta en escena exagerada con la bandera patria en un programa político resulta bizarra.",
+   "fuerza": 5
+  }
+ ],
+ "id": "eVkWkouJ5QI",
+ "persona": "roberto-navarro",
+ "titulo": "🔥 HABLÓ MASSA TRAS GANAR y Navarro analizó su \"excelente discurso\" \"La grieta se terminó!\"",
+ "canal": "Diario K",
+ "fecha": "2023-10-23",
+ "vistas": 42982,
+ "dur": 810,
+ "url": "https://www.youtube.com/watch?v=eVkWkouJ5QI",
+ "analizado": "2026-12-15T12:26:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

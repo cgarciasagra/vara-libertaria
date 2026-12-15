@@ -1,0 +1,83 @@
+{
+ "es_informe": false,
+ "tema": "Panel de debate sobre camisetas de futbol y declaraciones de famosos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre colecciones de camisetas de futbol y dichos sobre Messi."
+  },
+  {
+   "t": 19,
+   "tramo": "desarrollo",
+   "que_pasa": "Conductora explica la disputa entre Maradona y Claudia."
+  },
+  {
+   "t": 45,
+   "tramo": "remate",
+   "que_pasa": "Aparicion repentina de un perro y chistes de tijeras sobre el futbol."
+  }
+ ],
+ "apertura": "Arranca in media res con una panelista indignada defendiendo a Claudia y enseguida se cruza con otros panelistas.",
+ "cierre": "Termina con una discusion acelerada a los gritos sobre cortar camisetas y opiniones cruzadas.",
+ "chistes": [
+  {
+   "t": 45,
+   "dur": 3,
+   "disparador": "Aparece un perro con sueter mirando a la camara",
+   "preparacion": "Silencio breve tras un comentario serio",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "Ninguno",
+   "sonido": "Ninguno",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La aparicion aleatoria de un animal en medio de la discusion politica y futbolera",
+   "intensidad": 3
+  },
+  {
+   "t": 49,
+   "dur": 12,
+   "disparador": "Panelista gesticula y propone usar tijeras en el arco",
+   "preparacion": "Gesticulacion exagerada y tono sarcastico",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "Ninguno",
+   "sonido": "Musica alegre de fondo",
+   "texto_pantalla": "¡BASTA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una metafora futbolera a un absurdo teatral con apoyo musical",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica alegre y de variedades de TV abierta que sube de volumen en momentos clave.",
+ "ritmo": "Cambios visuales constantes cada 3 a 5 segundos con primeros planos y graficos.",
+ "patrones": [
+  "Contraste entre debate serio y comentarios absurdos",
+  "Cortes rapidos de reaccion entre panelistas"
+ ],
+ "lo_mejor": "La inclusion inesperada del perro con sueter que rompe el clima de discusion encendida.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "en_nuestro_formato": "Cortar a la cara de un dirigente opositor con cara de desconcierto mientras Milei anuncia superavit fiscal.",
+   "con_un_afin": "Mostrar la cara de satisfaccion de un funcionario oficialista ante un logro economico para resaltar el acierto."
+  }
+ ],
+ "id": "11yMuI3Pe_4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Brujitips🧙‍♀️",
+ "fecha": "2026-07-15T00:43:02Z",
+ "vistas": 1324,
+ "likes": 48,
+ "comentarios": 5,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=11yMuI3Pe_4",
+ "analizado": "2026-12-14T06:53:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

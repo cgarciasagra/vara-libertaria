@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita con humor y chistes",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con zocalos divertidos"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Nota sobre Facundo Arana y el falso cobro de un 15"
+  },
+  {
+   "t": 37,
+   "tramo": "escalada",
+   "que_pasa": "Juanita le escribe a Tini y no le contestan"
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "Debate sobre guantes para el tapping"
+  },
+  {
+   "t": 128,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa"
+  }
+ ],
+ "apertura": "Arranca con animacion tipo comic y zocalos satiricos que enganchan por el absurdo de las situaciones.",
+ "cierre": "Termina con saludos y la consigna aguante bendita para dejar al espectador arriba.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 4,
+   "disparador": "La conductora presenta el informe sobre Facundo Arana",
+   "preparacion": "Placa en pantalla con subtitulos ironicos",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido de golpe comico",
+   "texto_pantalla": "¡Nos cambiaron a Facundo Arana!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Exagera una situacion cotidiana de la television",
+   "intensidad": 3
+  },
+  {
+   "t": 37,
+   "dur": 10,
+   "disparador": "Juanita dice que le escribe a Tini muy seguido",
+   "preparacion": "Muestra el celular en vivo sin contestacion",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido de risas",
+   "texto_pantalla": "¡Te amo, Tini!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone la falsa cercania con un famoso",
+   "intensidad": 4
+  },
+  {
+   "t": 100,
+   "dur": 15,
+   "disparador": "Debate absurdo sobre si existen los guantes para el tapping",
+   "preparacion": "Panelistas discutiendo sobre pseudociencias",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido de grillos",
+   "texto_pantalla": "¿Guantes para el tapping?",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrasta una teoria ridicula con la seriedad del panel",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica alegre de fondo con cambios segun el tono de cada nota del programa.",
+ "ritmo": "Cambia cada 3 a 5 segundos con nuevos zocalos, placas y efectos de sonido.",
+ "patrones": [
+  "uso constante de placas con carteles de humor",
+  "zoom sobre caras sorprendidas",
+  "efectos de sonido para remarcar remates"
+ ],
+ "lo_mejor": "El momento en que Juanita muestra el celular y queda en evidencia que nadie le contesta.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel",
+   "en_nuestro_formato": "Zoom brusco a un opositor diciendo que la inflacion baja por suerte, con cartel: ¿Magia o incompetencia?",
+   "con_un_afin": "Usar el fragmento de un funcionario nuestro explicando con datos serios, apoyado con graficos limpios."
+  }
+ ],
+ "id": "anD59hsPkxc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del jueves 26 de noviembre: ¡Nos cambiaron a Facundo Arana!",
+ "fecha": "2026-11-27T02:34:40Z",
+ "vistas": 1105,
+ "likes": 16,
+ "comentarios": 0,
+ "dur": 105,
+ "url": "https://www.youtube.com/watch?v=anD59hsPkxc",
+ "analizado": "2026-12-14T06:55:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

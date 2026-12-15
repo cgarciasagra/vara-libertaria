@@ -1,0 +1,63 @@
+{
+"id": "mitre-20261214-074641",
+"fecha": "2026-12-14T07:46:41-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 14/12 a las 07:46",
+"resumen": "En este tramo del programa se discuten los inminentes cambios en la estructura de la SIDE bajo el gobierno actual, volviendo a la organización tradicional con la figura del 'señor 8' y la posible salida o reubicación de funcionarios actuales.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"un columnista (periodista de la mesa)"
+],
+"argumentos": [
+{
+"tesis": "Se implementarán cambios profundos en la cúpula y estructura de la SIDE, retornando al formato tradicional.",
+"quien": "el columnista",
+"postura": "neutral",
+"datos_citados": [
+"Salida o reubicación de Alejandro Secati y Alejandro Colombo",
+"Regreso de la figura del 'señor 8' en operaciones",
+"Eliminación de las agencias creadas por decreto"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:10",
+"fin": "10:45",
+"quien": "el conductor",
+"cita": "Porque Facundo, de Infobae y La Nación Más, él cuenta que hay cambios en la SIDE, que habría cambios. Él lo da como un hecho. Yo... A ver, ¿qué dice Facundo? Cambios en la SIDE, afuera Alejandro Secati, ya lo da como hecho, director de la Agencia Nacional de Contrainteligencia. Alejandro Colombo, afuera, director del Servicio de Inteligencia Argentino. Y dice que Chávez, cualquier cosa busquen a Chávez, la barrida alcanza a personal vinculado o cercano a este uso.",
+"tipo": "dato",
+"tema": "Cambios y despidos en la SIDE",
+"por_que_explota": "Expone internas y movimientos de alto nivel en los servicios de inteligencia del Estado, generando gran expectativa política.",
+"respuesta_posible": "El Gobierno reordena los servicios de inteligencia para garantizar eficacia y terminar con los sótanos de la política.",
+"nota": 9,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 610.0,
+"fin_s": 645.0,
+"clip": "clip-mitre-20261214-0746-0"
+},
+{
+"inicio": "10:55",
+"fin": "11:24",
+"quien": "un columnista",
+"cita": "a mi me cuentan que lo que volvería es la vieja estructura de la SIDE, desaparecerían las agencias fueron creadas agencias por decreto fue una ley cuando se crea la SIDE porque Agonate tuvo distintas denominaciones en una época el gobierno Quinerita había puesto AFI El histórico nombre fue SIDE, Secretaría de Inteligencia del Estado. Exacto. Volvió con este gobierno el nombre SIDE.",
+"tipo": "dato",
+"tema": "Reestructuración y regreso del nombre SIDE",
+"por_que_explota": "Muestra la marcha atrás con la estructura de agencias y el retorno al modelo tradicional de inteligencia.",
+"respuesta_posible": "Una estructura más eficiente y directa para limpiar la inteligencia nacional.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 655.0,
+"fin_s": 684.0,
+"clip": "clip-mitre-20261214-0746-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

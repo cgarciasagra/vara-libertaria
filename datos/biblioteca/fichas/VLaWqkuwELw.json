@@ -1,0 +1,114 @@
+{
+ "tema": "Escándalo financiero y político relacionado con un banco en Paraguay vinculado a figuras del poder",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Bueno, Gustavito, hermano, contame, contame qué pasó, loco",
+  "visual": "Dos personas en pantalla dividida; el de arriba con anteojos y el de abajo serio mirando a cámara",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera intriga inmediata al pedir que le cuenten un escándalo en formato de charla de amigos"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Fantino pide que le cuenten qué pasó con el caso del banco"
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "Gusto explica el contexto político de Santiago Peña en Paraguay"
+  },
+  {
+   "seg": 25,
+   "funcion": "prueba",
+   "que_pasa": "Detalla la vinculación del presidente con el banco y captación de fondos públicos"
+  },
+  {
+   "seg": 104,
+   "funcion": "escalada",
+   "que_pasa": "Explica cómo prestaban plata a empresas del mismo grupo y allegados al poder"
+  },
+  {
+   "seg": 129,
+   "funcion": "giro",
+   "que_pasa": "Muestra cómo la gente se enteró, entró en pánico y retiraba fondos"
+  },
+  {
+   "seg": 147,
+   "funcion": "remate",
+   "que_pasa": "Cierra con la cifra de cobertura real de los ahorristas"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 115,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Dinámica, explicativa, con tono de denuncia e indignación"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "gesticulación enfática",
+  "citas de cifras exorbitantes"
+ ],
+ "tono": "Denuncia periodística e indignada",
+ "remate": "El resto está es plata muerta.",
+ "que_comentan": "Acusaciones de estafa piramidal, críticas a Milei y comentarios sobre estafas bancarias",
+ "formula": "pregunta directa sobre escándalo + exposición de datos de corrupción + remate con cifra impactante",
+ "por_que_funciono": [
+  "Trata un tema de corrupción internacional con paralelismos locales",
+  "El ritmo de exposición de datos es continuo y genera asombro",
+  "Apela a la indignación general contra los bancos y la política"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Bueno, Gustavito, hermano, contame, contame qué pasó, loco. [0:02] Contámelo como si... como lo que tenés enfrente, un tipo que está en bolas de lo que pasó. [0:08] ¿Qué pasó? [0:09] Santiago Peña, hay que dividirlo en dos, ¿verdad? [0:12] En primer lugar, Santiago Peña es... para muchos es un presidente de primer nivel. [0:16] Viajó mucho, vendió bien la imagen de Paraguay, pero para dentro tenía muchos problemas para gobernar, tenía muchos problemas para cumplir su principal promesa de campaña. [0:25] Vamos a este tema puntual, que es de Buenovall. [0:27] Él estaba vinculado al banco, él fue accionista al grupo propietario del banco, eso se le cuestionó. [0:35] Se convirtió en el banco con la mayor cantidad de ahorristas, ayudó a bancarizar a cerca de 2 millones de paraguayos. [0:41] Capturaron muchos fondos públicos, Alejandro, los fondos de los jubilados, los fondos de las binacionales, los fondos del Ministerio de Economía. [0:50] La señora que vendía yuyos se bancarizó gracias a este banco, el señor de la gomería se bancarizó gracias a este banco. [0:56] O sea, el 97% de los ahorristas tiene poca plata allí, pero es plata que finalmente es mucha para esa gente, ¿verdad? [1:04] El banco comenzó a prestarle plata a otras empresas del mismo grupo. [1:09] Por ejemplo, la nuera del presidente de la República, una chica que se llama Serenel Yargania, abrió una boutique y le prestaron 8.000 millones de guaraníes, 1 millón y medio de dólares. [1:19] Otra empresa facturaba 10.000 dólares, le prestaron 40 millones de dólares, o sea, básicamente vaciaron el banco. [1:25] Le daban crédito a gente que no puede devolver el crédito, muy grande. [1:29] Cuando se comienza a denunciar, la gente se asusta, comienza a sacar su plata. [1:34] Este banco captó fondos hasta el día antes, el fin de semana te decían, voy a decirte en dólares, si transferís 7.000 dólares de tu otro banco a nosotros, te damos 50% de reintegro. [1:47] El fondo de garantía nos cubre hasta 75 salarios mínimos, que son aproximadamente 40.000 dólares. [1:53] Eso es lo que se puede recuperar, el resto está es plata muerta.",
+ "publico": {
+  "que_dispara": "La revelación de la estafa bancaria y las similitudes con casos locales",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "La estafa a los ahorristas y la vinculación con el poder",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan la figura de Fantino y comparan con el gobierno actual",
+  "pelea": "Discusión sobre si es un caso aislado o una práctica generalizada de los bancos",
+  "palabras_del_publico": [
+   "Le mintió a todos",
+   "El amigo de milei",
+   "Estafa piramidal",
+   "Fantino caradura total"
+  ],
+  "que_se_comparte": "La explicación detallada del vaciamiento del banco",
+  "humor": "Ironías sobre los amigos del poder y los bancos"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Fantino serio con anteojos y un entrevistado serio abajo",
+  "encuadre": "dos caras enfrentadas",
+  "colores": "gris y azul",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra rostros serios en formato dividido, generando curiosidad sobre una charla picante o grave"
+ },
+ "id": "VLaWqkuwELw",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "El colapso de Ueno Bank en Paraguay 💸",
+ "fecha": "2026-11-05T22:20:21Z",
+ "vistas": 12631,
+ "likes": 271,
+ "comentarios": 15,
+ "dur": 116,
+ "formato": "corto",
+ "x": 6.5,
+ "x_debate": 0.77,
+ "tipo_medio": "",
+ "comentarios_leidos": 11,
+ "url": "https://www.youtube.com/watch?v=VLaWqkuwELw",
+ "analizado": "2026-12-13T06:22:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,93 @@
+{
+ "tema": "Tormentas fuertes en Nueva York que obligan a suspender el desfile de Acción de Gracias",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Fuertes tormentas en Nueva York obligaron a suspender el tradicional desfile de Acción de Gracias",
+  "visual": "Times Square bajo la lluvia intensa con pantallas encendidas, viento y basura volando",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una catástrofe climática en un escenario icónico mundial (Times Square) con caos en vivo, generando impacto visual inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Times Square bajo lluvia y viento extremo con carteles y basura volando"
+  },
+  {
+   "seg": 1,
+   "funcion": "contexto",
+   "que_pasa": "Gente caminando con paraguas rotos y banderas agitándose violentamente por la tormenta"
+  },
+  {
+   "seg": 14,
+   "funcion": "prueba",
+   "que_pasa": "Un árbol grande derribado sobre la vereda cortando el paso en una calle nocturna"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 32,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "sin voz en off, solo música de tensión y sonidos ambientales de viento y lluvia"
+ },
+ "recursos": [
+  "tomas reales de archivo o calle",
+  "texto en pantalla fijo",
+  "logo del medio en esquina superior"
+ ],
+ "tono": "dramático e informativo",
+ "remate": "Cierre con logo institucional de Radio Nacional",
+ "que_comentan": "La gente expresa preocupación religiosa por los afectados y compara la intensidad con un huracán.",
+ "formula": "impacto visual de catástrofe en lugar famoso + texto explicativo breve + música tensa",
+ "por_que_funciono": "1. El atractivo visual de Times Square bajo condiciones meteorológicas extremas. 2. La brevedad y dinamismo de las imágenes de caos (paraguas rotos, árboles caídos).",
+ "chicanas": [],
+ "transcripcion": "[0:00] Fuertes tormentas en Nueva York obligaron a suspender el tradicional desfile de Acción de Gracias. [0:01] Nueva York: las fuertes tormentas obligaron a posponerlo el tradicional desfile de Acción de Gracias.",
+ "publico": {
+  "que_dispara": "La magnitud del desastre climático en una ciudad tan conocida.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "La gravedad del clima extremo y el peligro para la gente",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "",
+  "pelea": "",
+  "palabras_del_publico": [
+   "Dios protejelos por favor",
+   "Eso ya parece un huracán"
+  ],
+  "que_se_comparte": "Las imágenes impactantes de Times Square con viento y lluvia.",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "ninguna",
+  "encuadre": "plano general de Times Square bajo lluvia intensa",
+  "colores": "rojo, gris, verde",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra el caos en una esquina ultra famosa del mundo bajo un clima devastador."
+ },
+ "id": "Ziq7rpMmh7Q",
+ "canal": "Radio Nacional",
+ "canal_id": "UCgcUYL6ODQniPuwD4N-Tlvg",
+ "bando": "",
+ "titulo": "🇺🇸 ⛈️ Las tormentas en Nueva York obligaron a suspender el tradicional desfile de Acción de Gracias",
+ "fecha": "2026-11-27T11:38:08Z",
+ "vistas": 12765,
+ "likes": 24,
+ "comentarios": 2,
+ "dur": 33,
+ "formato": "corto",
+ "x": 2.71,
+ "x_debate": 0.96,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 2,
+ "url": "https://www.youtube.com/watch?v=Ziq7rpMmh7Q",
+ "analizado": "2026-12-11T17:49:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,101 @@
+{
+ "tema": "Policía baleó al amante de su pareja y a su esposa en Jujuy",
+ "es_politico": false,
+ "gancho": {
+  "texto": "HORROR EN JUJUY. POLICÍA SE ACERCÓ AL AUTO EN DONDE ESTABA SU PAREJA CON OTRO HOMBRE. LOS ATACÓ A TIROS. EL ACOMPAÑANTE MURIÓ Y SU ESPOSA ESTÁ HERIDA",
+  "visual": "Placa roja de Crónica con letras blancas gigantes",
+  "tipo": "conflicto",
+  "por_que_engancha": "Combina infidelidad, violencia extrema, un policía involucrado y un muerto, generando impacto inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Placas rojas con los títulos del caso policial."
+  },
+  {
+   "seg": 20,
+   "funcion": "contexto",
+   "que_pasa": "Presentadores en estudio introducen el hecho ocurrido en Jujuy."
+  },
+  {
+   "seg": 31,
+   "funcion": "prueba",
+   "que_pasa": "Muestran video de seguridad y panelista detalla cómo sucedió el ataque."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 144,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dramática, enfática y periodística clásica de Crónica TV"
+ },
+ "recursos": [
+  "placas rojas",
+  "pantalla dividida",
+  "cámara de seguridad",
+  "zócalos con información en vivo"
+ ],
+ "tono": "Sensacionalista y policial",
+ "remate": "Con el arma reglamentaria le disparó a ambos.",
+ "que_comentan": "Debate sobre la infidelidad, el rol de la mujer, críticas al periodista por mencionar el machismo del norte argentino, y chistes sobre cuernos y policía.",
+ "formula": "Placa roja impactante + relato cronista con video de seguridad + debate en piso con cruce de versiones",
+ "por_que_funciono": [
+  "Tiene todos los ingredientes de la nota policial de alto impacto (celos, infidelidad, policía, muerte).",
+  "El uso de cámaras de seguridad genera inmediatez y prueba visual."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Horror en Jujuy. Policía se acercó al auto en donde estaba su pareja con otro hombre. Los atacó a tiros. El acompañante murió y su esposa está herida. [0:20] Terrible pero real. Sigue pasando en el norte de la Argentina... [0:31] Un efectivo de la policía descubre que es engañado por su mujer...",
+ "publico": {
+  "que_dispara": "El comentario del periodista sobre que Jujuy es una 'sociedad muy machista' y la situación de infidelidad policial.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "Que el periodista culpe al machismo de la provincia por un caso de infidelidad y crimen pasional que pasa en todo el mundo.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Otros usuarios señalan que el policía no supo manejar sus emociones y que se arruinó la vida.",
+  "pelea": "Discuten si el hecho tiene que ver con el machismo, si la culpa es de la infidelidad o si el policía debió divorciarse en lugar de matar.",
+  "palabras_del_publico": [
+   "Pobre hombre",
+   "Se arruinó la vida",
+   "Qué tiene que ver el machismo",
+   "De la muerte y de los cuernos no te salvas",
+   "Policial corneta"
+  ],
+  "que_se_compartte": "La secuencia del ataque y el debate sobre los códigos de pareja.",
+  "humor": "Chistes sobre 'poli amor', 'cuernicidio' y que el amante 'acabó muerto'."
+ },
+ "miniatura": {
+  "texto": "POLICÍA SE ACERCÓ AL AUTO EN DONDE ESTABA SU PAREJA CON OTRO HOMBRE",
+  "palabras": 14,
+  "cara": "ninguna",
+  "encuadre": "primer plano de texto en placa roja",
+  "colores": "fondo rojo, letras blancas",
+  "recursos": [
+   "logo del medio",
+   "reloj en esquina superior"
+  ],
+  "por_que_hace_tocar": "Genera intriga y morbo sobre el desenlace de una infidelidad descubierta in fraganti."
+ },
+ "id": "JW8gzHQX5TI",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Policía encontró a su mujer con el amante los atacó a tiros y mató a uno de ellos",
+ "fecha": "2026-12-10T11:45:50Z",
+ "vistas": 44761,
+ "likes": 294,
+ "comentarios": 117,
+ "dur": 145,
+ "formato": "corto",
+ "x": 9.2,
+ "x_debate": 2.55,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 39,
+ "url": "https://www.youtube.com/watch?v=JW8gzHQX5TI",
+ "analizado": "2026-12-13T11:52:05-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

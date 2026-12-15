@@ -1,0 +1,153 @@
+{
+ "tema": "Entrevista a Pablo Grillo, fotógrafo herido, hablando sobre su recuperación y el ataque sufrido",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Yo ya estoy bien, ya.",
+  "visual": "Pablo Grillo sentado en un estudio de televisión sonriendo con los brazos cruzados",
+  "tipo": "emoción",
+  "por_que_engancha": "Genera alivio y empatía inmediata al ver a la víctima recuperada y sonriendo tras un hecho grave."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pablo Grillo dice que ya está bien y bromea."
+  },
+  {
+   "seg": 6,
+   "funcion": "contexto",
+   "que_pasa": "El conductor le pregunta cómo se salvó en el hospital público."
+  },
+  {
+   "seg": 12,
+   "funcion": "prueba",
+   "que_pasa": "Pablo destaca el rol de la salud pública y de sus compañeros."
+  },
+  {
+   "seg": 26,
+   "funcion": "giro",
+   "que_pasa": "Pablo relata con memoria detallada los momentos posteriores al ataque."
+  },
+  {
+   "seg": 51,
+   "funcion": "escalada",
+   "que_pasa": "Mencionan cómo Gendarmería seguía tirando a la ambulancia y las heridas de bala de goma."
+  },
+  {
+   "seg": 105,
+   "funcion": "cierre",
+   "que_pasa": "Cierre del video con el logo de C5N.com"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 65,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Cercana, emotiva, pausada y con optimismo por parte de Pablo"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtítulos dinámicos",
+  "zoom in en la cara",
+  "logo del medio"
+ ],
+ "tono": "Emotivo, testimonial y de denuncia",
+ "remate": "Pablo tenía balazos de goma en las piernas además de...",
+ "que_comentan": "Los comentarios muestran un fuerte apoyo emotivo hacia Pablo, agradecimientos a los médicos y pedidos de justicia y condena a los responsables políticos.",
+ "formula": "Víctima de represión recuperada + testimonio en primera persona sobre el ataque + llamado a valorar la salud pública",
+ "por_que_funciono": [
+  "El impacto emocional de ver al protagonista recuperado de una situación límite.",
+  "La narrativa en primera persona cargada de detalles crudos sobre el ataque a la ambulancia.",
+  "El contraste entre la violencia policial denunciada y la solidaridad del sistema de salud público."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo ya estoy bien ya. Puedo jugar a los cabecitas yo. [0:06] ¿Cómo te salvó el hospital público en el momento en que tanto se castiga la salud pública? [0:12] Yo creo que hay que ir por ahí, por ese camino de la salud pública, de los compañeros que estaban ahí. [0:18] Si no hubiera sido por ellos no contaba nada de lo que estoy contando ahora. [0:23] Todo un colectivo. [0:24] Una solidaridad sumado al hospital público. [0:26] ¿Y qué? ¿Te acordás algo o no de ese momento? [0:28] Me acuerdo de todo. [0:30] ¿Te acordás de todo? [0:30] De todo, desde que el momento que me caí hasta que me levanté diez segundos en la ambulancia que estaban mis dos amigos. [0:39] Y después ya ahí terminó. [0:41] Y después de ahí me volví al coma y estuve en el coma como por tres, cuatro semanas que están en discusión. [0:48] Yo digo que fueron dos, dos semanas. [0:49] Mi viejo dice fue un poco más. [0:51] Dicen la gente que iba a la ambulancia que le seguían tirando a la ambulancia mientras se iba. [0:58] Gendarmería le seguía tirando. [1:00] Pablo tenía balazos de goma en las piernas además de...",
+ "afirmaciones": [
+  {
+   "texto": "Si no hubiera sido por ellos no contaba nada de lo que estoy contando ahora.",
+   "quien": "Pablo Grillo",
+   "minuto": "0:18",
+   "dato": "Su supervivencia gracias a la salud pública y compañeros",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  },
+  {
+   "texto": "Dicen la gente que iba a la ambulancia que le seguían tirando a la ambulancia mientras se iba.",
+   "quien": "Panelista / Conductor",
+   "minuto": "0:51",
+   "dato": "Disparos a la ambulancia durante el traslado",
+   "se_puede_contrastar": true,
+   "con_que": "Pericias judiciales y testimonios de ambulancieros"
+  },
+  {
+   "texto": "Pablo tenía balazos de goma en las piernas además de...",
+   "quien": "Conductor",
+   "minuto": "1:01",
+   "dato": "Heridas de bala de goma",
+   "se_puede_contrastar": true,
+   "con_que": "Historia clínica y parte médico oficial"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La salud pública y la solidaridad colectiva salvaron la vida de Pablo Grillo frente a la represión.",
+   "quien": "Pablo Grillo",
+   "datos_citados": [
+    "Atención en hospital público",
+    "Asistencia de compañeros y personal de ambulancia"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La recuperación y testimonio de Pablo Grillo tras el grave episodio de violencia.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores y simpatizantes opositores al gobierno actual",
+    "que_los_enoja": "La represión sufrida por el fotógrafo y la falta de castigo a los responsables políticos.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "En los comentarios predomina un bando unificado de apoyo y pedidos de justicia.",
+  "pelea": "Justicia y castigo a los responsables políticos vs. desprecio por la represión oficial.",
+  "palabras_del_publico": [
+   "milagro",
+   "justicia",
+   "salud pública",
+   "valiente",
+   "fuerza compa"
+  ],
+  "que_se_compartte": "La entrevista completa como testimonio de resistencia y supervivencia.",
+  "humor": "No hay humor relevante, el tono de los comentarios es de profundo respeto y emoción."
+ },
+ "miniatura": {
+  "texto": "Me acuerdo de todo",
+  "palabras": 4,
+  "cara": "Pablo Grillo hablando con expresión seria y concentrada",
+  "encuadre": "Primer plano recortado dentro del reel",
+  "colores": "Fondo oscuro y rojo con letras blancas",
+  "recursos": [
+   "logo del medio",
+   "recuadro gráfico de política"
+  ],
+  "por_que_hace_tocar": "Genera intriga directa al afirmar que recuerda todo lo sucedido en el momento del ataque."
+ },
+ "id": "hektRUoJy5M",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "Pablo Grillo: \"Me acuerdo de todo\"",
+ "fecha": "2026-12-04T01:55:35Z",
+ "vistas": 25182,
+ "likes": 1200,
+ "comentarios": 79,
+ "dur": 68,
+ "formato": "corto",
+ "x": 3.83,
+ "x_debate": 1.53,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=hektRUoJy5M",
+ "analizado": "2026-12-13T20:31:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

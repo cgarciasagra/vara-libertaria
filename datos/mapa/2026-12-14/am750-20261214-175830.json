@@ -1,0 +1,79 @@
+{
+"id": "am750-20261214-175830",
+"fecha": "2026-12-14T17:58:30-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 17:58",
+"resumen": "En AM 750, el conductor critica fuertemente al gobierno de Javier Milei, se lamenta de que parte de la sociedad y la clase media apoyen el superávit fiscal y repasa junto a un especialista la situación de la obra pública y el impuesto a los combustibles.",
+"hablantes": [
+"el conductor",
+"Hernán Herrera, entrevistado"
+],
+"argumentos": [
+{
+"tesis": "El gobierno usa el impuesto a los combustibles y el superávit fiscal para ajustar y hacer negocios en lugar de hacer obras viales.",
+"quien": "el conductor y Hernán Herrera",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"el impuesto a los combustibles subió 1400% desde que llegó Milei",
+"la caída de la obra pública es del 85% contra 2023"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:23",
+"fin": "15:05",
+"quien": "el conductor",
+"cita": "Yo a veces me muestro como que un día, sí, ustedes dirán ah, este un día piensa que ganamos y otro día pero es que es la vida misma, hermano porque cuando vos te encontrás con gente y te obtenés respuestas como las que yo estuve contando, decís, che, pero todavía falta un montón. Acá hay un montón de gente. Si el colectivero agarra y te dice, suba, señor, ahí, bueno, pero el déficit fiscal viene bien. Es lo que importa. Pasa y la sube. Listo. Cagamos. Cagamos. Cagamos. Porque la gente no entiende un carajo",
+"tipo": "indignacion",
+"tema": "Frustración con el votante común",
+"por_que_explota": "Muestra la desesperación y el enojo del relato opositor al ver que el ciudadano de a pie valora el equilibrio fiscal por sobre el discurso K.",
+"respuesta_posible": "El colectivero y los laburantes prefieren la estabilidad antes que volver a financiar los curros de la política.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 863.0,
+"fin_s": 905.0,
+"clip": "clip-am750-20261214-1758-0"
+},
+{
+"inicio": "12:53",
+"fin": "13:11",
+"quien": "el conductor",
+"cita": "Che, mira, cuando alguien te dice que no tiene quizá muchas luces, te dice, pero no, pero lo que importa es el superado y fiscal, es porque listo, ya lo colonizaron. Cuando te lo dice alguien de clase media, cuando te lo dice alguien de clase alta, la verdad, ya te tienen cooptado.",
+"tipo": "indignacion",
+"tema": "Indignación por apoyo al superávit fiscal",
+"por_que_explota": "Desprecia abiertamente a la gente de clase media y alta que valora el orden fiscal del gobierno, tratándolos de ignorantes o 'colonizados'.",
+"respuesta_posible": "Les molesta que la gente entienda que ordenar las cuentas públicas y terminar con la inflación es lo único que nos saca adelante.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 773.0,
+"fin_s": 791.0,
+"clip": "clip-am750-20261214-1758-1"
+},
+{
+"inicio": "11:22",
+"fin": "12:02",
+"quien": "el conductor",
+"cita": "O sea, haciendo así un número de almacenero, como le gusta hacer a Toto Caputo, le esquilman a las universidades porque no tienen guita. Creo que ahora terminaron arreglando 9.7. La guita esa que está puesta a plazo con el curro este de lo que la gente garpa y se hacía para hacer rutas...",
+"tipo": "chicana",
+"tema": "Ataque a Caputo y fondos viales",
+"por_que_explota": "Usa descalificaciones directas contra el ministro de Economía y tergiversa el destino de los fondos para generar rechazo.",
+"respuesta_posible": "Inventan relatos sobre la plata de las rutas mientras ocultan que durante su gestión se robaron todo con la obra pública.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 682.0,
+"fin_s": 722.0,
+"clip": "clip-am750-20261214-1758-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

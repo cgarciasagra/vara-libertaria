@@ -1,0 +1,91 @@
+{
+ "tema": "Javier Milei hablando bajo la lluvia en un acto político",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Grande presidente",
+  "visual": "Javier Milei hablando en un atril bajo la lluvia, con aplausos de fondo y personas al lado",
+  "tipo": "otro",
+  "por_que_engancha": "Muestra a una figura pública en una situación climática extrema que genera empatía y épica."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Milei habla apasionadamente bajo la lluvia mientras lo aplauden."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Primer plano del atril con agua cayendo, demostrando la intensidad de la lluvia."
+  },
+  {
+   "seg": 14,
+   "funcion": "cierre",
+   "que_pasa": "Cierre con el logo de La Derecha Diario."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 17,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Entusiasta y enérgica, con gritos de apoyo de la multitud."
+ },
+ "recursos": [
+  "tapa de video con zócalo institucional",
+  "primer plano del agua cayendo sobre el atril",
+  "música épica de fondo"
+ ],
+ "tono": "Épico, elogioso y pasional",
+ "remate": "MILEI BAJO LA LLUVIA COMO UNO MÁS",
+ "que_comentan": "Los simpatizantes elogian la figura de Milei comparándolo con un león, destacando su humildad y liderazgo, mientras hay comentarios aislados de humor y apoyo incondicional para 2027.",
+ "formula": "figura pública en situación climática extrema + música épica + rotulación de cercanía con la gente",
+ "por_que_funciono": "La imagen de un presidente soportando la lluvia genera una narrativa de esfuerzo, cercanía y épica que conecta fuertemente con las bases.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Grande presidente, viva la libertad carajo.",
+ "publico": {
+  "que_dispara": "La imagen de Milei bajo la lluvia dando el discurso.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay presencia de comentarios rivales significativos en la muestra.",
+  "pelea": "Sin discusiones relevantes entre bandos.",
+  "palabras_del_publico": [
+   "Primer presidente león libertario",
+   "Viva la Libertad",
+   "MILEI 2027",
+   "Único e irrepetible",
+   "Épico la lluvia todo"
+  ],
+  "que_se_comparten": "La imagen del presidente empapado dando el discurso.",
+  "humor": "Se bromea con que se va a resfriar o con su parecido al personaje de ficción."
+ },
+ "miniatura": {
+  "texto": "MILEI BAJO LA LLUVIA COMO UNO MÁS",
+  "palabras": 6,
+  "cara": "Javier Milei con gesto serio y concentrado bajo la lluvia",
+  "encuadre": "Plano medio frontal",
+  "colores": "Azul oscuro y blanco",
+  "recursos": [
+   "logo del medio",
+   "franja inferior con texto"
+  ],
+  "por_que_hace_tocar": "La estética cinematográfica y dramática de la lluvia sobre el presidente genera curiosidad y asombro."
+ },
+ "id": "iYC6_h_UjmQ",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🦁🔥 ¡EL AURA DE JAVIER MILEI! Dio su discurso bajo la lluvia y terminó completamente mojado",
+ "fecha": "2026-12-10T02:30:06Z",
+ "vistas": 24558,
+ "likes": 1898,
+ "comentarios": 251,
+ "dur": 25,
+ "formato": "corto",
+ "x": 5.01,
+ "x_debate": 1.74,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=iYC6_h_UjmQ",
+ "analizado": "2026-12-13T11:50:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

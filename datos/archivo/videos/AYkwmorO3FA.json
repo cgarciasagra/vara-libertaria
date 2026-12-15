@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Leandro Santoro en un programa de televisión analizando medidas del gobierno de Javier Milei, diciembre de 2023.",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 0,
+   "dur": 9,
+   "texto": "Ustedes se dieron cuenta que mandaron un decreto para que no lo trate el Congreso y en la ley que piden que trate el Congreso hay un artículo que incluye ese decreto, ¿alguien me lo explica?",
+   "tema": "Decreto y ley omnibus",
+   "tipo": "acusacion",
+   "dato": "Un artículo de la ley incluye el decreto del Ejecutivo",
+   "por_que_sirve": "Criticaba la estrategia legislativa del oficialismo en el inicio de la gestión",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 32,
+   "dur": 20,
+   "texto": "Yo no termino de entender si esto es una trampa caza bobos para que la gente esté discutiendo esto mientras pasa el ajuste, o si efectivamente los tipos lograron el compromiso de algunos diputados o diputadas de votarles la delegación de facultades.",
+   "tema": "Estrategia de ajuste",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Cuestiona las intenciones reales del paquete de leyes del gobierno",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 55,
+   "dur": 22,
+   "texto": "O esta gente en realidad está tirando esta bomba de humo para que estemos dos meses discutiendo, para que ganen tiempo a que se siga licuando el salario, las deudas, los activos de la Argentina y llegar al punto de la dolarización a través de una enorme licuación.",
+   "tema": "Dolarización y licuación",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Plantea que la crisis buscaba la dolarización mediante licuación de ingresos",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 111,
+   "dur": 10,
+   "texto": "Me cuesta creer que el radicalismo, por ejemplo, vote semejante ley.",
+   "tema": "Posición del radicalismo",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Muestra la expectativa opositora sobre los bloques dialoguistas",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 209,
+   "dur": 11,
+   "texto": "Bueno, es como que va eligiendo enemigos, ¿no? Va creando enemigos, mejor dicho, Javier Milei.",
+   "tema": "Estrategia política de Milei",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Analiza el estilo de confrontación del presidente con distintos sectores",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 302,
+   "dur": 16,
+   "texto": "Ustedes se dieron cuenta que mandaron un decreto para que no lo trate el Congreso y en la ley que piden que trate el Congreso hay un artículo que incluye ese decreto, ¿alguien me lo explica?",
+   "tema": "Repetición sobre decreto",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Insiste en la contradicción formal de la normativa enviada al parlamento",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "AYkwmorO3FA",
+ "persona": "leandro-santoro",
+ "titulo": "Leandro Santoro dejó llorando a los liberchantas con un tremendo discurso político",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-12-27",
+ "vistas": 24631,
+ "dur": 282,
+ "url": "https://www.youtube.com/watch?v=AYkwmorO3FA",
+ "analizado": "2026-12-14T09:27:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

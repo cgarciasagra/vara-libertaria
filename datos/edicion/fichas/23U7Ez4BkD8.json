@@ -1,0 +1,72 @@
+{
+ "es_informe": false,
+ "tema": "Debate de panelistas sobre invitado y café",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Discusión inicial sobre el problema de invitar a tomar un café."
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "Intervención de Renzo y la postura de Edith sobre dar luz al tema."
+  },
+  {
+   "t": 34,
+   "tramo": "escalada",
+   "que_pasa": "Explicación de la invitada sobre la incomodidad del rechazo y el programa."
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "Gritos de defensa a Matías Martín y cierre del debate en el panel."
+  }
+ ],
+ "apertura": "Arranca directamente en medio de una discusión acalorada entre panelistas sobre situaciones cotidianas e invitados, lo que genera intriga inmediata sobre el tema.",
+ "cierre": "Termina con risas y comentarios cruzados del panel tras una defensa apasionada, cerrando el debate sin resolución pero con humor.",
+ "chistes": [
+  {
+   "t": 57,
+   "dur": 3,
+   "disparador": "Defensa exagerada a Matías Martín.",
+   "preparacion": "Gritos y aspavientos en el estudio.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas del público y música de fondo cómica",
+   "texto_pantalla": "SI MATIAS ES UN DIVINO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la seriedad del debate y la defensa casi infantil del panelista.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión y cortinas musicales típicas de programa de espectáculos.",
+ "ritmo": "Cambios rápidos de plano entre panelistas cada 2 o 3 segundos.",
+ "patrones": [
+  "corte a reacción",
+  "discusión coral"
+ ],
+ "lo_mejor": "El momento en que un panelista defiende a gritos a un invitado y genera la risa generalizada de todo el estudio.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco con texto en pantalla",
+   "en_nuestro_formato": "Zoom brusco a un opositor diciendo algo insólito sobre la economía, con un texto irónico en pantalla como 'expertos en déficit'.",
+   "con_un_afin": "Si es un economista o funcionario propio, se usa zoom para destacar una frase sólida y clara de gestión con música épica."
+  }
+ ],
+ "id": "23U7Ez4BkD8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Cafecitooo☕️",
+ "fecha": "2026-10-10T00:45:24Z",
+ "vistas": 3248,
+ "likes": 59,
+ "comentarios": 0,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=23U7Ez4BkD8",
+ "analizado": "2026-12-14T02:00:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

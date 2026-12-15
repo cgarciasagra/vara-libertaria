@@ -1,0 +1,73 @@
+{
+ "es_informe": false,
+ "tema": "panelistas opinando sobre talentos fallidos en television",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "panelistas debaten sobre talentos de baile y canto"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "panelistas opinan sobre inhibiciones artisticas"
+  },
+  {
+   "t": 41,
+   "tramo": "escalada",
+   "que_pasa": "invitado debate sobre autoestima y juventud"
+  },
+  {
+   "t": 120,
+   "tramo": "remate",
+   "que_pasa": "cierre con risas sobre malos cantantes"
+  }
+ ],
+ "apertura": "arranca con discusiones cruzadas del panel en tono comico sobre habilidades artisticas",
+ "cierre": "termina con risas y celebracion de los peores talentos",
+ "chistes": [
+  {
+   "t": 30,
+   "dur": 5,
+   "disparador": "imagen de archivo antigua de panelista",
+   "preparacion": "comparacion con actualidad",
+   "recursos": [
+    "corte_a_archivo",
+    "texto_pantalla"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "AY MIRA QUE BIEN QUE ESTOY",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "contrasta foto vieja con estado actual",
+   "intensidad": 3
+  }
+ ],
+ "musica": "musica alegre de television con golpes de efecto en momentos comicos",
+ "ritmo": "cambios rapidos de plano cada 3 a 5 segundos con enfasis en reacciones",
+ "patrones": [
+  "contraste dicho-hecho",
+  "reaccion exagerada del panel",
+  "archivo comico"
+ ],
+ "lo_mejor": "el corte a la foto de archivo con frase ironica",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "mostrar un video viejo de un opositor diciendo lo contrario de lo que afirma hoy, para exponer su contradiccion",
+   "con_un_afin": "si es de nuestro lado, mostrar un video viejo sosteniendo la misma postura firme para validarlo"
+  }
+ ],
+ "id": "2FF8HYgZ5dA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El panel más talentoso de los últimos 50 años🤩",
+ "fecha": "2026-08-26T00:32:00Z",
+ "vistas": 2678,
+ "likes": 70,
+ "comentarios": 2,
+ "dur": 94,
+ "url": "https://www.youtube.com/watch?v=2FF8HYgZ5dA",
+ "analizado": "2026-12-14T02:02:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

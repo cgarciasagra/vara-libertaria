@@ -1,0 +1,100 @@
+{
+ "tema": "Recuerdo de una mascota fallecida y homenaje mediante un anillo con su hocico.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "A ver... Este es el hocico de Mulata.",
+  "visual": "Primer plano de una mano mostrando un anillo con relieve de hocico de perro y subtítulos grandes.",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera curiosidad inmediata al mostrar un objeto extraño en primer plano sin contexto claro."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra un anillo extraño en primer plano y dice que es el hocico de su perra."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica que le sacó un molde a su perra antes de que falleciera."
+  },
+  {
+   "seg": 16,
+   "funcion": "cierre",
+   "que_pasa": "Reflexiona sobre los 16 años que vivió y el dolor de la pérdida."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 39,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Emotiva, nostálgica, pausada al principio y luego conversacional."
+ },
+ "recursos": [
+  "primer plano de objeto",
+  "foto personal del perro",
+  "subtitulos destacados",
+  "cambio de plano a entrevista"
+ ],
+ "tono": "Nostálgico y afectivo",
+ "remate": "Se cerró porque es la vida, 16 años, sí.",
+ "que_comentan": "Los comentarios debaten sobre el amor a los animales versus el afecto humano, y comparten experiencias de pérdida de mascotas.",
+ "formula": "Objeto llamativo en primer plano + historia emotiva personal + reflexión de cierre",
+ "por_que_funciono": "Apela a la empatía universal por las mascotas, genera curiosidad visual con el anillo y muestra vulnerabilidad genuina.",
+ "chicanas": [],
+ "transcripcion": "[0:00] A ver... [0:01] Este es el hocico de Mulata. [0:03] Este anillo lo tengo en plata y en oro. [0:06] Antes de que falleciera Muli, [0:07] le saqué un molde de su nariz. [0:10] Me lo hice en anillo. [0:12] A Mulata lo que me costó soltar, pobrecita Mulata. [0:16] Pero bueno, vivió 16 años, vuelvo a la vida. [0:18] Ojalá si yo reencarno en perro, tengo la vida de Mulata. [0:32] Y la despedí hace cuatro meses. [0:34] Con mucho amor. Ya está, ese sí se cerró. [0:37] Se cerró porque es la vida, 16 años, sí.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El recuerdo de la perra fallecida y el anillo con su hocico.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios críticos en comentarios",
+    "que_los_enoja": "Poner en un animal el afecto que no se le da a una persona o exagerar el duelo por perros",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "No aplica bando político.",
+  "pelea": "Discusión entre quienes priorizan el amor animal y quienes critican la humanización excesiva de las mascotas.",
+  "palabras_del_publico": [
+   "perros",
+   "amor",
+   "perder",
+   "alma",
+   "perritas",
+   "dolor"
+  ],
+  "que_se_compartte": "La historia del anillo con el molde de la nariz de la mascota.",
+  "humor": "Comentarios irónicos sobre si es un gato o un perro y sobre el exceso de accesorios."
+ },
+ "miniatura": {
+  "texto": "Pero bueno, vivió 16 años,",
+  "palabras": 5,
+  "cara": "Silvina Escudero sonriendo hablando a cámara",
+  "encuadre": "Plano medio",
+  "colores": "Fondo oscuro y letras blancas",
+  "recursos": [
+   "logo de blender"
+  ],
+  "por_que_hace_tocar": "Muestra a la invitada sonriendo pero hablando de algo personal y profundo que despierta interés."
+ },
+ "id": "DTmx01_ElIA",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Silvina Escudero y su apasionada relación con los animales #EnSubida",
+ "fecha": "2026-11-19T13:00:36Z",
+ "vistas": 57181,
+ "likes": 0,
+ "comentarios": 36,
+ "dur": 40,
+ "formato": "corto",
+ "x": 15.54,
+ "x_debate": 1.02,
+ "tipo_medio": "",
+ "comentarios_leidos": 23,
+ "url": "https://www.youtube.com/watch?v=DTmx01_ElIA",
+ "analizado": "2026-12-13T20:30:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

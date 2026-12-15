@@ -1,0 +1,47 @@
+{
+"id": "radio10-20261214-092544",
+"fecha": "2026-12-14T09:25:44-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 09:25",
+"resumen": "El conductor Gustavo Sylvestre y su equipo conversan con la audiencia y entrevistan al senador provincial Jorge Paredi, quien celebra la inauguración de obras viales en la Ruta 11 realizadas por la gestión de Axel Kicillof, contrastándola con la administración nacional y el gobierno de Mauricio Macri.",
+"hablantes": [
+"Gustavo Sylvestre (conductor)",
+"Valeria (locutora)",
+"Jorge Paredi (entrevistado, senador provincial)"
+],
+"argumentos": [
+{
+"tesis": "Las obras públicas de la provincia de Buenos Aires demuestran la eficacia de la gestión peronista frente a la inacción del gobierno nacional.",
+"quien": "Jorge Paredi",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"72 kilómetros de autopista 11 terminados",
+"Financiamiento del BID y de la provincia de Buenos Aires",
+"Más de 25 mil millones de pesos invertidos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:33",
+"fin": "17:34",
+"quien": "el conductor",
+"cita": "Lo que hay que agregar, Pitingo, también, es el gran desfinanciamiento que tiene la Nación con la provincia de Buenos Aires. Es doble esfuerzo. Por eso es para festejar y darle gracias a Dios, porque esto en estos tiempos es un milagro de Dios, primero conseguir el financiamiento del BID y segundo terminar una obra. Yo el año pasado que estuve, que fui a Mar del Plata y a Costa del Este, bueno, pasé todo ahí, la obra era impresionante, y estas cosas son las que hay que mostrarle a la sociedad cuando muchos de los contras dicen, ah Edón, ahí está, cuando dicen, se chorean todas, mira, que vayan ahí, como yo les digo, que vayan a ver la autopista mesopotámica, la autopista a San Antonio de Areco, que han hecho gobiernos peronistas, ahí está la guita, acá no han inaugurado una escuela en este gobierno, bueno, que vean los que van a la costa en el verano, cuando transite por la once, ahí está la plata de los impuestos también, ahí está la guita",
+"tipo": "indignacion",
+"tema": "Defensa de obra pública bonaerense contra Nación",
+"por_que_explota": "El medio opositor intenta despegarse del ajuste nacional victimizando a la provincia y sugiriendo que el gobierno de Milei no hace obra pública ni escuelas, buscando generar rechazo en los oyentes libertarios.",
+"respuesta_posible": "La provincia gasta plata en rutas mientras tiene los hospitales y la seguridad destruidas; el superávit nacional se logra no mandando fondos discrecionales a feudos K.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 993.0,
+"fin_s": 1054.0,
+"clip": "clip-radio10-20261214-0925-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,113 @@
+{
+ "es_informe": true,
+ "tema": "Analisis de casamiento y familia",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema del casamiento y los invitados"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre quien inicio la toma de decisiones y el patrimonio"
+  },
+  {
+   "t": 32,
+   "tramo": "escalada",
+   "que_pasa": "Discusion sobre los vinculos familiares y los padres"
+  },
+  {
+   "t": 68,
+   "tramo": "remate",
+   "que_pasa": "Detalles bizarros sobre el mundial y la transmision"
+  },
+  {
+   "t": 110,
+   "tramo": "cierre",
+   "que_pasa": "Conclusiones del panel sobre el conflicto familiar"
+  }
+ ],
+ "apertura": "Arranca con un paneo de los panelistas discutiendo sobre el avion privado, enganchando rapido con un tema de dinero y ostentacion.",
+ "cierre": "Termina con un comentario comico sobre el ventilador prendido y las contradicciones de los invitados al mundial.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 6,
+   "disparador": "Quiero que Tamara repita lo que estabamos diciendo off the record",
+   "preparacion": "Sonrisa complice de la panelista y zoom a su cara",
+   "recursos": [
+    "zoom_in",
+    "rebobinar",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de risas",
+   "texto_pantalla": "ESTABAMOS DICIENDO OFF THE RECORD",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Expone una charla privada en plena television abierta.",
+   "intensidad": 4
+  },
+  {
+   "t": 50,
+   "dur": 5,
+   "disparador": "Como yo tomo el 39, ella toma el avion privado",
+   "preparacion": "Comparacion absurda entre colectivo y avion privado",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de bocina",
+   "texto_pantalla": "TOMO EL 39",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La comparacion grotesca entre transporte publico y jet privado.",
+   "intensidad": 5
+  },
+  {
+   "t": 103,
+   "dur": 5,
+   "disparador": "El padre estuvo enfermo",
+   "preparacion": "Recordar un episodio polemico con musica tragica",
+   "recursos": [
+    "musica_contraste",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Musica dramatica",
+   "texto_pantalla": "EL PADRE ESTUVO ENFERMO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrasta un tema medico serio con un chisme de casamiento.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica de misterio y tension durante los debates, con golpes de efecto comico en los remates.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos, acelerandose en las discusiones cruzadas.",
+ "patrones": [
+  "Uso constante de carteles en pantalla con lo que dicen",
+  "Zoom sobre gestos exagerados",
+  "Comparaciones absurdas entre famosos y gente comun"
+ ],
+ "lo_mejor": "El momento en que cruzan datos de quien miro el partido en Miami y quien no, con graficos superpuestos.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y cartel",
+   "en_nuestro_formato": "Hacer zoom a un dirigente opositor diciendo que no hay inflacion mientras se ve la etiqueta de un producto caro.",
+   "con_un_afin": "Mostrar a un economista afín explicando la baja de la inflacion con placas claras y datos precisos."
+  }
+ ],
+ "id": "1lEeLAo3p6s",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Capaz no llegan con el precio del cubierto💸",
+ "fecha": "2026-08-13T01:05:15Z",
+ "vistas": 5504,
+ "likes": 120,
+ "comentarios": 6,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=1lEeLAo3p6s",
+ "analizado": "2026-12-13T22:37:28-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

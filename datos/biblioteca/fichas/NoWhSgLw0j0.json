@@ -1,0 +1,129 @@
+{
+ "tema": "Entrevista a Lucas, autor del video viral donde se parodia a Javier Milei golpeando a periodistas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Teníamos... Te putearon de todos lados Lucas, te cuento eh.",
+  "visual": "Pantalla dividida con una periodista gesticulando enfáticamente y el joven Lucas escuchando sonriente en el estudio de LN+.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera curiosidad inmediata al poner al creador de un video ultra polémico frente a las críticas directas de los periodistas en un estudio televisivo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentan al creador del video diciendo que lo putearon de todos lados."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Lucas explica que es parte de las reglas del juego y la libertad de expresión actual."
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Lucas defiende su rol argumentando que él mismo sufre insultos constantes en streaming."
+  },
+  {
+   "seg": 32,
+   "funcion": "giro",
+   "que_pasa": "Lucas aclara que no es un video oficial de Milei, sino una parodia basada en Capitán América para un evento juvenil."
+  },
+  {
+   "seg": 54,
+   "funcion": "escalada",
+   "que_pasa": "Los periodistas cuestionan por qué poner a periodistas en el lugar de los villanos que atacan al capitán."
+  },
+  {
+   "seg": 112,
+   "funcion": "remate",
+   "que_pasa": "Un panelista señala indignado que a algunos periodistas se les da un lugar de 'cuatro de copas' y se pregunta por qué los suben al mismo nivel que el presidente."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 130,
+  "cortes_por_10s": 1,
+  "texto_in_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tono calmo y desafiante por parte del invitado; tono indignado y punzante por parte de los periodistas."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zócalo informativo",
+  "zoom in a la cara del entrevistado",
+  "archivo de video polémico"
+ ],
+ "tono": "Tenso, confrontativo y debate político polarizado",
+ "remate": "Yo soy periodista kinerista y me gustaría estar en ese vídeo... Lo suben al mismo al mismo nivel que el presidente. O sea, no sé qué favor le... le terminan, para mí le terminan haciendo favor a varios periodistas que no son tan importantes.",
+ "que_comentan": "El público se divide fuertemente entre quienes defienden al pibe apelando a la libertad de expresión y los memes, y quienes lo tildan de violento, inmaduro y operador político.",
+ "formula": "invitado joven polémico + defensa de la libertad de expresión + choque directo con panelistas indignados",
+ "por_que_funciono": [
+  "Toca un tema de máxima actualidad y alta polarización sobre la relación entre el gobierno y el periodismo.",
+  "El contraste generacional entre los panelistas indignados y la tranquilidad casi irónica del joven creador.",
+  "Genera debate sobre los nuevos códigos de comunicación digital versus el periodismo tradicional."
+ ],
+ "chicanas": [
+  {
+   "texto": "Yo soy periodista kinerista y me gustaría estar en ese vídeo...",
+   "autor": "Panelista",
+   "blanco": "Lucas / El video",
+   "minuto": "1:17",
+   "contexto": "Discutiendo el protagonismo que se le da a los periodistas en la parodia.",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone con sarcasmo el absurdo de que ciertos periodistas aparezcan representados en un video del presidente."
+  }
+ ],
+ "transcripcion": "[0:00] Teníamos... Te putearon de todos lados Lucas, te cuento eh. [0:03] Sí, sí. No, no me preocupa. De hecho, yo coincido bastante con Pagnini, cuando vos sos una figura pública y te exponés a los medios, un poco son las reglas del juego de que la gente tiene libertad para expresar su desagrado hacia con vos. Y bueno, hay distintas formas para expresarlo, el formato de las redes es diverso, los jóvenes también introducen otra forma de de de comunicar. Y yo soy panelista inclusive en un streaming, digo, trabajo en un streaming de debate, a mí me putean de arriba a abajo. [0:25] ¿Qué edad tenés Lucas? [0:26] 22 años. Me putean muy seguido y la verdad que es, digo, algo a lo que me expongo y no es algo que tampoco me afecte en lo personal. Primero quiero empezar aclarando que esto no es un video de Milei, o sea, esto es un video que se me ocurrió a mí con un chico que sabía editar y que se nos ocurrió la idea simplemente viendo películas, queríamos parodiar películas que sean muy conocidas, escenas muy emblemáticas, para promocionar el evento de jóvenes, es simplemente jóvenes comunicando para jóvenes. Y bueno, dentro de esos videos parodiamos uno que era de La casa de papel y ahora este que fue el Capitán América. [0:54] Ah, ¿por qué la escena de Capitán América, no? [0:56] Claro, la escena es una escena digamos original de la de la película donde está el capitán con agentes que lo quieren atacar y el capitán se defiende. [1:04] Los diálogos son calcados porque el no es personal también lo tiene la película, yo escucho bastante a Manu Jove y bueno le dí ese lugar capaz un orificio de sede del contigente. [1:12] Pero la verdad que le dan un lugar a algunos que son un cuadro de copa, yo no lo puedo creer, o sea, te digo, y pero te digo la verdad, yo soy periodista quinerista y me gustaría estar en ese vídeo. Lo suben al mismo al mismo nivel que el presidente, o sea, no sé qué favor le... terminan para mí le terminan haciendo favor a varios periodistas que no son tan importantes.",
+ "publico": {
+  "que_dispara": "La defensa que hace el joven de su video paródico y la indignación de los periodistas en el piso.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Sector opositor y periodistas tradicionales",
+    "que_los_enoja": "Que se naturalice la violencia y la agresión hacia la prensa desde los sectores libertarios.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Acusan al joven de inmaduro, de hacer apología de la violencia y de tener el cerebro quemado por las redes.",
+  "pelea": "Discuten sobre si el video es una forma legítima de libertad de expresión y humor juvenil o un acto de violencia e incitación al odio.",
+  "palabras_del_publico": [
+   "libertad de expresión",
+   "violencia",
+   "kukas",
+   "pauta",
+   "operadores militantes",
+   "capitán américa"
+  ],
+  "que_se_compartte": "La actitud relajada e irónica del pibe frente a los panelistas enojados.",
+  "humor": "Las referencias a las películas de Marvel (Capitán América) y chistes sobre los periodistas sintiéndose ofendidos."
+ },
+ "miniatura": {
+  "texto": "Son las reglas del juego. Lucas, autor del video en el que Javier Milei golpea periodistas",
+  "palabras": 15,
+  "cara": "Lucas con expresión seria y una periodista gesticulando con el dedo alzada",
+  "encuadre": "Pantalla dividida con texto superior destacado",
+  "colores": "Azul oscuro, blanco y rojo",
+  "recursos": [
+   "logo del medio LN+",
+   "comillas tipográficas",
+   "fotograma de la entrevista"
+  ],
+  "por_que_hace_tocar": "Plantea el enfrentamiento directo entre el autor del video viral del momento y la postura periodística que lo cuestiona."
+ },
+ "id": "NoWhSgLw0j0",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "Habló el autor del video en el que Javier Milei golpea periodistas: “Son las reglas del juego”",
+ "fecha": "2026-12-05T03:19:12Z",
+ "vistas": 47370,
+ "likes": 777,
+ "comentarios": 322,
+ "dur": 90,
+ "formato": "corto",
+ "x": 5.69,
+ "x_debate": 4.28,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=NoWhSgLw0j0",
+ "analizado": "2026-12-13T00:24:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

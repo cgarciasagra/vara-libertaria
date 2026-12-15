@@ -1,0 +1,63 @@
+{
+ "habla": true,
+ "contexto": "Aníbal Fernández en la Cámara de Diputados, en la Comisión de Seguridad Interior, en medio de la crisis de inseguridad en Rosario y la interna oficialista (marzo de 2023).",
+ "dichos": [
+  {
+   "persona": "anibal-fernandez",
+   "t": 253,
+   "dur": 6,
+   "texto": "lo que encuentra Alberto cuando asume la presidencia de la nación con Cristina es una catástrofe.",
+   "tema": "Herencia y catástrofe política",
+   "tipo": "acusacion",
+   "dato": "Asunción de Alberto Fernández",
+   "por_que_sirve": "Un ministro del propio gobierno define a la gestión kirchnerista como una 'catástrofe'.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 300,
+   "dur": 13,
+   "texto": "Y esa catástrofe se termina exacerbando con una pandemia y con una guerra y con la campora y que son todas las calamidades que le tocó vivir al presidente.",
+   "tema": "Calamidades de la gestión",
+   "tipo": "acusacion",
+   "dato": "Pandemia, guerra y La Cámpora",
+   "por_que_sirve": "Mete a La Cámpora en el mismo nivel que una pandemia y una guerra, tratándolos literalmente de 'calamidad'.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 313,
+   "dur": 3,
+   "texto": "¿Pero la Cámpora es una calamidad? No, fue un... se me escapó.",
+   "tema": "Furcio sobre La Cámpora",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Intenta disimular un insulto brutal diciendo que 'se le escapó', lo que lo hace todavía más evidente y gracioso.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "anibal-fernandez",
+   "t": 313,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Aníbal responde si La Cámpora es una calamidad, dice que 'se le escapó' y pone cara de pícaro.",
+   "por_que_da_gracia": "Pretende que fue un accidente imperceptible cuando acababa de destrozar a sus aliados en plena cámara.",
+   "fuerza": 5
+  }
+ ],
+ "id": "tg6DGaHwrIk",
+ "persona": "anibal-fernandez",
+ "titulo": "FEROZ INTERNA EN EL FDT I Aníbal Fernández apuntó contra La Cámpora: “Es una calamidad”",
+ "canal": "Todo Noticias",
+ "fecha": "2023-03-15",
+ "vistas": 8177,
+ "dur": 390,
+ "url": "https://www.youtube.com/watch?v=tg6DGaHwrIk",
+ "analizado": "2026-12-14T15:09:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

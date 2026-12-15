@@ -1,0 +1,138 @@
+{
+ "tema": "Debate sobre el valor del dólar frente al peso y la teoría económica",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Por qué el dólar, en relación al peso, que en definitiva es un precio, por qué debería valer lo mismo en el tiempo?",
+  "visual": "Mujer con auriculares de estudio hablando con micrófono frente a fondo blanco y negro",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea una pregunta contraintuitiva sobre la economía cotidiana que desafía el sentido común del espectador."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "¿Por qué el dólar en relación al peso debería valer lo mismo en el tiempo?"
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Explicación de la escuela de economistas con modelo arcaico y el error de ajustar el dólar."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "Desarticulación de la devaluación y la creencia de que la variación del dólar da productividad."
+  },
+  {
+   "seg": 40,
+   "funcion": "giro",
+   "que_pasa": "Cuestionamiento sobre por qué el peso no podría valer más que el dólar y crítica al vector de precios de Milei."
+  },
+  {
+   "seg": 112,
+   "funcion": "remate",
+   "que_pasa": "Comentario sobre economía del comportamiento y conclusión de la invitada."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 116,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Fluida, rápida, tono de debate técnico con convicción"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "cambio de plano entre entrevistadas",
+  "micrófono de estudio"
+ ],
+ "tono": "Polémico, analítico, económico",
+ "remate": "Eso es como economía del comportamiento.",
+ "que_comentan": "Dividido entre defensores de la oferta y la demanda, críticos del modelo actual y acusaciones de repetir teorías abstractas.",
+ "formula": "pregunta desafiante sobre el dólar + contraste con modelos económicos + crítica al vector de precios",
+ "por_que_funciono": [
+  "Toca un tema de alta sensibilidad económica diaria en Argentina.",
+  "Genera debate técnico accesible pero confrontativo.",
+  "Cuestiona dogmas económicos instalados."
+ ],
+ "chicanas": [
+  {
+   "texto": "Hay mucha escuela, eso lo va a decir Yashi, pero mucha escuela de economistas que se quedaron con un modelo arcaico de la Argentina",
+   "autor": "La primera oradora",
+   "blanco": "Economistas ortodoxos / tradicionales",
+   "minuto": "0:05",
+   "contexto": "Hablando sobre los modelos económicos obsoletos",
+   "tipo": "otra",
+   "por_que_funciona": "Desacredita a la academia tradicional con un latiguillo directo."
+  },
+  {
+   "texto": "Es una burrada eso, Juli.",
+   "autor": "La segunda oradora",
+   "blanco": "La postura económica analizada",
+   "minuto": "0:19",
+   "contexto": "Reaccionando a la idea de ajustar por el dólar",
+   "tipo": "otra",
+   "por_que_funciona": "Descalifica de plano una idea económica con contundencia."
+  },
+  {
+   "texto": "Cuando Milei habla de el vector de precios y le dice a ver, que todos estos tipos que hablan de la tasa de cambio me traigan el vector de precios con el que están trabajando",
+   "autor": "La primera oradora",
+   "blanco": "El gobierno de Milei y sus asesores",
+   "minuto": "0:56",
+   "contexto": "Criticando la premisa del vector de precios",
+   "tipo": "ironia",
+   "por_que_funciona": "Desafía la viabilidad práctica de los postulados económicos oficiales."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Por qué el dólar en relación al peso, que en definitiva es un precio, por qué debería valer lo mismo en el tiempo? [0:05] Hay mucha escuela, eso lo va a decir Yashi, pero mucha escuela de economistas que se quedaron con un modelo arcaico de la Argentina, [0:11] o el modelo anterior, que era, bueno, miro la variable el dólar, ajusto el dólar y entonces eso es lo que me hace productivo o no productivo. [0:18] Y ese es el gran error. [0:19] Es una burrada eso, Juli. [0:21] Pero por dos vías es una burrada. [0:22] O sea, por un lado es la vía que vos le explicabas, que es creer que la variación del dólar es lo que te va a volver productivo. [0:28] Borrada número uno, que creo que es la más fácil de desarmar, a través de la devaluación no te volvés más productivo. [0:33] Pero después hay otra que a mí me preocupa más, [0:35] que porque aparte la veo en gente que la el punto uno lo entiende, [0:39] pero el punto dos no, que es por qué el dólar en relación al peso, que en definitiva es un precio, [0:44] o sea, es una moneda cuánto vale en relación a la otra, [0:47] ¿por qué debería valer lo mismo en el tiempo? [0:48] No. [0:49] Si el dólar está perdiendo, perdió el 10% de su valor contra el euro en el 2025, [0:52] ¿por qué el peso no podría empezar a valer más que el dólar? [0:55] Cuando Milei habla de el vector de precios [0:57] y le dice, a ver, que que todos estos tipos que hablan de la tasa o cambiario me traigan el vector de precios con el que están trabajando, [1:03] porque a su vez es asumir que vos conoces las preferencias de la totalidad de la población constantemente, [1:09] incluso aquellas que se están actualizando ahora mientras nosotros estamos haciendo el streaming. [1:12] Claro, me encanta, porque eso es como economía del comportamiento.",
+ "publico": {
+  "que_dispara": "La discusión sobre si el dólar debe ser la referencia de valor y el rol de la productividad.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Partidarios libertarios y críticos de la emisión",
+    "que_los_enoja": "Cuestionar la teoría austríaca y defender controles o negar que la emisión genera inflación.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que los precios se rigen por oferta y demanda y que la emisión destruye el peso.",
+  "pelea": "Si el valor de la moneda depende de la productividad o de la manipulación estatal y la emisión.",
+  "palabras_del_publico": [
+   "oferta y demanda",
+   "burrada",
+   "inflación en dólares",
+   "costos en dólares",
+   "economía peroncha"
+  ],
+  "que_se_comparte": "El debate sobre si el peso puede valer más que el dólar.",
+  "humor": "Ironías sobre si las panelistas fueron a la primaria o repiten discursos."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Mujer con auriculares hablando expresivamente",
+  "encuadre": "Primer plano",
+  "colores": "Azul, blanco y negro",
+  "recursos": [
+   "Logo de Neura"
+  ],
+  "por_que_hace_tocar": "Muestra a una de las protagonistas gesticulando con intensidad en medio de un debate picante."
+ },
+ "id": "He0Ejzo4-MQ",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "¿Quién define cuál es el precio correcto del dólar? 💸",
+ "fecha": "2026-10-24T22:24:25Z",
+ "vistas": 17916,
+ "likes": 394,
+ "comentarios": 40,
+ "dur": 75,
+ "formato": "corto",
+ "x": 9.22,
+ "x_debate": 1.45,
+ "tipo_medio": "",
+ "comentarios_leidos": 28,
+ "url": "https://www.youtube.com/watch?v=He0Ejzo4-MQ",
+ "analizado": "2026-12-12T08:42:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

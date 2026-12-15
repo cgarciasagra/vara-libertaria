@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en Canal E por Santiago Llull, en el marco de la campaña y la crisis económica de 2023.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 27,
+   "dur": 19,
+   "texto": "Mi primera nota en este nuevo medio, esperemos que pueda desarrollarse con mucho éxito y aporte en un tema tan complejo como es la economía para ayudar que la gente entienda más algunas cosas que a veces se explican de manera compleja.",
+   "tema": "debut en canal e",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra su rol mediático habitual.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 111,
+   "dur": 33,
+   "texto": "Habría que agregarle herencia porque es el tema de la deuda que había al inicio de esta gestión y no solo la deuda, sino el deterioro que tuvo el aparato productivo, el cierre de veintitantas mil empresas, alrededor de un millón de puestos de trabajo que se perdieron.",
+   "tema": "herencia recibida",
+   "tipo": "acusacion",
+   "dato": "veintitantas mil empresas cerradas",
+   "por_que_sirve": "Busca culpar a la gestión anterior de Macri por la crisis.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 142,
+   "dur": 13,
+   "texto": "Lo primero que tiene que salir es a negociar con los bonistas, con los acreedores privados, esa deuda de más de 100.000 millones de dólares.",
+   "tema": "negociacion de deuda",
+   "tipo": "defensa",
+   "dato": "100.000 millones de dólares",
+   "por_que_sirve": "Habla de la renegociación de la deuda externa al inicio del gobierno de Alberto Fernández.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 847,
+   "dur": 11,
+   "texto": "Yo vengo repitiendo hasta el cansancio que la inflación es a la economía lo que la fiebre a una persona.",
+   "tema": "definicion de inflacion",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Utiliza una metáfora médica muy repetida sobre la inflación.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 1303,
+   "dur": 47,
+   "texto": "Nosotros somos el resultado de algo que no queríamos ser, porque la Argentina había desarrollado una red de cajas de crédito y la dictadura militar en 1976 cuando aprueba la Ley de Entidades Financieras de Martínez de Hoz nos obliga a procesos de fusiones.",
+   "tema": "historia del credicoop",
+   "tipo": "defensa",
+   "dato": "44 cajas de crédito fusionadas",
+   "por_que_sirve": "Cuenta la historia de la creación del Credicoop tras la ley de la dictadura.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 1715,
+   "dur": 22,
+   "texto": "Yo soy frente de todista. Yo voy a trabajar por lo que resulte en nuestra candidatura porque insisto en la idea de que son dos proyectos y cualquiera de los candidatos que se nombran si es el resultado electoral...",
+   "tema": "apoyo electoral",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Muestra su pertenencia al Frente de Todos en plena definición de candidaturas de 2023.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "W6sTLlsLxOs",
+ "persona": "carlos-heller",
+ "titulo": "02-06-2023 - Carlos Heller en Canal E - Entrevista con Santiago Llul",
+ "canal": "Carlos Heller",
+ "fecha": "2023-06-03",
+ "vistas": 182,
+ "dur": 1112,
+ "url": "https://www.youtube.com/watch?v=W6sTLlsLxOs",
+ "analizado": "2026-12-14T22:06:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,139 @@
+{
+ "es_informe": true,
+ "tema": "marito baracus relata su lesion maxilar",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del invitado y la tematica insólita de la lesion"
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "explicacion del accidente en un partido de futbol de influencers"
+  },
+  {
+   "t": 53,
+   "tramo": "escalada",
+   "que_pasa": "revelacion del reemplazo secreto durante cuatro meses"
+  },
+  {
+   "t": 208,
+   "tramo": "cierre",
+   "que_pasa": "cierre musical del programa"
+  }
+ ],
+ "apertura": "arranca directo en el relato del invitado, usando zoom brusco en la cara para captar la atencion y marcar el tono humoristico inmediato.",
+ "cierre": "termina con el logo clasico de bendito stream y musica festiva, cerrando la anecdota con el remate del doble politico.",
+ "chistes": [
+  {
+   "t": 7,
+   "dur": 3,
+   "disparador": "marito gesticula contando su lesion",
+   "preparacion": "primer plano con zoom_in para destacar la expresion",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "voz en estudio",
+   "texto_pantalla": "GRABAR VIDEOS EN YOUTUBE",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "destaca visualmente el inicio del relato absurdo.",
+   "intensidad": 3
+  },
+  {
+   "t": 15,
+   "dur": 10,
+   "disparador": "relata la lesion en la mandibula",
+   "preparacion": "primer plano de la cara con gesto serio",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "voz en estudio",
+   "texto_pantalla": "LESION EN LA MANDIBULA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "contrasta la gravedad de la lesion con el tono informal del programa.",
+   "intensidad": 3
+  },
+  {
+   "t": 55,
+   "dur": 10,
+   "disparador": "explica como fue la jugada desafortunada",
+   "preparacion": "gesticulacion exagerada contando el partido de influencers",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "voz en estudio",
+   "texto_pantalla": "JUGADA CON NICO BIANCHI",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "ridiculiza los detalles menores del partido amateur.",
+   "intensidad": 4
+  },
+  {
+   "t": 126,
+   "dur": 8,
+   "disparador": "cuenta que estuvo cuatro meses parado y busco un doble",
+   "preparacion": "el conductor se sorprende y hace gesto de incredulidad",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "voz en estudio",
+   "texto_pantalla": "4 MESES PARADO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "la solucion bizarra de contratar un doble sorprende a todos.",
+   "intensidad": 5
+  },
+  {
+   "t": 177,
+   "dur": 10,
+   "disparador": "revela que nadie se dio cuenta del reemplazo",
+   "preparacion": "mirada picara a la camara confirmando la estafa a los seguidores",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "voz en estudio",
+   "texto_pantalla": "NUNCA CONTASTE NADA DE ESTO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "la confesion de haber engañado al publico durante meses con total impunidad.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica de cortina alegre y festiva al estilo bendita, con un jingle cantado al cierre.",
+ "ritmo": "dinamico, con cambios de plano cada pocos segundos y subtitulado constante en zócalos para mantener la atencion.",
+ "patrones": [
+  "zoom in para remarcar reacciones",
+  "subtitulos en zocalo con palabras clave resaltadas",
+  "interaccion constante entre conductor e invitado con sorpresa"
+ ],
+ "lo_mejor": "el momento en que confiesa que contrato a un doble político/famoso para reemplazarlo durante cuatro meses sin que nadie lo note.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + subtitulo_ironico",
+   "en_nuestro_formato": "usar zoom en la cara de un dirigente opositor cuando se contradice, agregando un zócalo irónico que diga 'claro, antes decías lo contrario'.",
+   "con_un_afin": "mostrar a un funcionario oficialista explicando una medida con claridad, usando el zoom para transmitir solidez y confianza sin burlas."
+  }
+ ],
+ "id": "bGdceQaNxic",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | El doble político de Marito Baracus 👀",
+ "fecha": "2025-07-23T14:59:51Z",
+ "vistas": 15185,
+ "likes": 725,
+ "comentarios": 49,
+ "dur": 135,
+ "url": "https://www.youtube.com/watch?v=bGdceQaNxic",
+ "analizado": "2026-12-13T22:20:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

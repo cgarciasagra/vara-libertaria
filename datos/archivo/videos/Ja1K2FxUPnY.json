@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Leandro Santoro en LN+ (Cobertura especial del debate presidencial Massa-Milei, noviembre de 2023).",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 13,
+   "dur": 12,
+   "texto": "Uy, muchísimo. Yo creo que debe ser el debate más importante de la historia democrática argentina, la de reciente, ¿no? de los últimos 40 años.",
+   "tema": "Importancia del debate presidencial",
+   "tipo": "prediccion",
+   "dato": "Últimos 40 años de democracia",
+   "por_que_sirve": "Magnifica un debate en el que participaba Sergio Massa como ministro de Economía en plena crisis inflacionaria.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 28,
+   "dur": 15,
+   "texto": "Porque hay un 10% de la población que todavía no formó opinión y son casi una hora y media de debate donde cada candidato va a tener más de 40 minutos para hablar.",
+   "tema": "Indecisos y duración del debate",
+   "tipo": "dato",
+   "dato": "10% de indecisos, 40 minutos para cada candidato",
+   "por_que_sirve": "Muestra la expectativa kirchnerista puesta en convencer al electorado flotante.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 118,
+   "dur": 14,
+   "texto": "Yo diría una ruptura al pacto democrático y digo además un discurso de intolerancia, de odio muy fuerte. Vos pensá, Paulino, que el próximo presidente no va a tener mayoría parlamentaria.",
+   "tema": "Crítica a Milei y falta de mayorías",
+   "tipo": "acusacion",
+   "dato": "Sin mayoría parlamentaria",
+   "por_que_sirve": "Ataca a Milei pronosticando gobernabilidad imposible, mientras el peronismo gobernaba sin consensos básicos.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 231,
+   "dur": 8,
+   "texto": "Y ha dicho inclusive que su ministro de economía no va a ser de su partido político.",
+   "tema": "Ministro de economía de otro partido",
+   "tipo": "defensa",
+   "dato": "Ministro de economía extrapartidario",
+   "por_que_sirve": "Intenta despegar a Massa del desastre económico adjudicando la idea de amplitud a un gobierno de unidad nacional.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 327,
+   "dur": 16,
+   "texto": "Primero, yo le he dicho en más de una oportunidad a usted, a todos e incluso a Cristina, que mi identidad política es la de la del alfonsinismo. Yo me sumé como aliado a este proyecto político.",
+   "tema": "Identidad política y alfonsinismo",
+   "tipo": "defensa",
+   "dato": "Identidad alfonsinista aliada al kirchnerismo",
+   "por_que_sirve": "Ejemplo clásico de radical cooptado por el kirchnerismo intentando justificar su pertenencia al espacio gobernante.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "Ja1K2FxUPnY",
+ "persona": "leandro-santoro",
+ "titulo": "Leandro Santoro: “Es el debate más importante de los últimos 40 años”",
+ "canal": "LA NACION",
+ "fecha": "2023-11-12",
+ "vistas": 2361,
+ "dur": 262,
+ "url": "https://www.youtube.com/watch?v=Ja1K2FxUPnY",
+ "analizado": "2026-12-14T11:48:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

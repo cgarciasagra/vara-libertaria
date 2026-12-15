@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Roberto Navarro en su programa en El Destape Radio, analizando el escenario político tras las elecciones de 2023.",
+ "dichos": [
+  {
+   "persona": "roberto-navarro",
+   "t": 6,
+   "dur": 13,
+   "texto": "esperar a Candombe el domingo, porque todo esto de las boletas lo hicieron para anunciar fraude",
+   "tema": "denuncia de fraude electoral",
+   "tipo": "prediccion",
+   "dato": "elecciones balotaje 2023",
+   "por_que_sirve": "muestra cómo anticipaban y sembraban la teoría del fraude antes de perder.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 204,
+   "dur": 8,
+   "texto": "uno que haga una locura frente a la incitación de que le están robando las boletas a Milei",
+   "tema": "incitación al caos",
+   "tipo": "prediccion",
+   "dato": "denuncias de faltante de boletas",
+   "por_que_sirve": "expone el temor a que la oposición genere caos con el tema boletas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 754,
+   "dur": 5,
+   "texto": "Indra, la empresa española tan amiga de Pedro Sánchez, es la que hará el recuento de votos",
+   "tema": "empresa Indra y escrutinio",
+   "tipo": "acusacion",
+   "dato": "Indra contratada para las elecciones",
+   "por_que_sirve": "utiliza datos sobre empresas extranjeras para sembrar dudas sobre el escrutinio.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 1134,
+   "dur": 5,
+   "texto": "¿cuánto subió la jubilación? Yo digo 12%. Salgo, cuando vuelvo me dice: 'No era 12, era 19'",
+   "tema": "anécdota sobre aumentos y la tele",
+   "tipo": "furcio",
+   "dato": "aumento de jubilaciones en los medios",
+   "por_que_sirve": "relata una contradicción graciosa entre lo que decían los medios y la realidad.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "VFnviS0fHKk",
+ "persona": "roberto-navarro",
+ "titulo": "🚨 ALARMA TOTAL DE NAVARRO por esto que le dijo alguien cercano a CFK \"Están preparando...\"",
+ "canal": "Diario K",
+ "fecha": "2023-11-15",
+ "vistas": 125863,
+ "dur": 1244,
+ "url": "https://www.youtube.com/watch?v=VFnviS0fHKk",
+ "analizado": "2026-12-15T12:21:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

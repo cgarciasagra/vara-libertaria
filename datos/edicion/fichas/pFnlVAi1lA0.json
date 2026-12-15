@@ -1,0 +1,107 @@
+{
+ "es_informe": true,
+ "tema": "debate sobre rada y pergotini en television",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del debate sobre perogolini y rada con zoom y rebobinado"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "opiniones cruzadas del panel sobre television y sueldos"
+  },
+  {
+   "t": 44,
+   "tramo": "escalada",
+   "que_pasa": "anuncios y chicanas entre los panelistas"
+  },
+  {
+   "t": 116,
+   "tramo": "remate",
+   "que_pasa": "comentarios sobre el mundial y despedida"
+  }
+ ],
+ "apertura": "arranca con un rebobinado rapido y zoom en la cara del invitado para enganchar al espectador de inmediato con el conflicto",
+ "cierre": "termina con chistes sobre el mundial y bromas cruzadas entre los panelistas generando un clima distendido",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "discusion sobre quien es mas funcional",
+   "preparacion": "primer plano del invitado gesticulando",
+   "recursos": [
+    "rebobinar",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de rebobinado",
+   "texto_pantalla": "rada le es mas funcional",
+   "repeticiones": 2,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "la repeticion acelerada potencia la exageracion del argumento",
+   "intensidad": 4
+  },
+  {
+   "t": 27,
+   "dur": 3,
+   "disparador": "no mario",
+   "preparacion": "panelista negando con enfasis",
+   "recursos": [
+    "rebobinar",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de rebobinado",
+   "texto_pantalla": "no mario",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "muestra la contradiccion inmediata de forma comica",
+   "intensidad": 4
+  },
+  {
+   "t": 124,
+   "dur": 2,
+   "disparador": "40 dias",
+   "preparacion": "cuenta regresiva y reaccion exagerada",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "golpe de efecto",
+   "texto_pantalla": "40 dias",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "el tiempo exagerado del viaje genera sorpresa y gracia",
+   "intensidad": 3
+  }
+ ],
+ "musica": "musica de fondo de programa de espectaculos que sube de volumen en los momentos de tension y cambios de tema",
+ "ritmo": "cambios cada 5 a 10 segundos, acelerandose en los tramos de discusion y chicanas",
+ "patrones": [
+  "rebobinado de frases polemicas",
+  "zoom brusco en caras",
+  "cortes rapidos a reacciones del panel"
+ ],
+ "lo_mejor": "el rebobinado multiple de la frase de pergolini con zoom en la cara de los panelistas",
+ "traslado": [
+  {
+   "recurso": "rebobinar y repetir frase polemica",
+   "en_nuestro_formato": "rebobinar tres veces cuando un dirigente opositor dice no hay plata para justificar un gasto millonario",
+   "con_un_afin": "usar el archivo de un funcionario propio diciendo lo mismo pero con coherencia para contrastar y dejar mal al rival"
+  }
+ ],
+ "id": "pFnlVAi1lA0",
+ "canal": "Bendita",
+ "titulo": "#Bendita | No hay plata🥖",
+ "fecha": "2026-05-30T00:58:10Z",
+ "vistas": 3622,
+ "likes": 91,
+ "comentarios": 4,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=pFnlVAi1lA0",
+ "analizado": "2026-12-14T01:59:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

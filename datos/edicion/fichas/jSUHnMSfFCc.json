@@ -1,0 +1,105 @@
+{
+ "es_informe": false,
+ "tema": "Panel de debate sobre patrimonio de Tini Stoessel",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista debate sobre declaraciones polémicas de la farándula."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión sobre el patrimonio millonario y el rol de los padres."
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "Cruce intenso sobre si los padres perjudican o no a sus hijos."
+  },
+  {
+   "t": 55,
+   "tramo": "remate",
+   "que_pasa": "Cierre del debate con comparaciones con el caso Britney Spears."
+  }
+ ],
+ "apertura": "Arranca con un panelista hablando gesticulando en primer plano, introduciendo el conflicto con un tono polémico que engancha al espectador inmediatamente.",
+ "cierre": "Termina con una acotación humorística sobre Britney Spears y Free Britney, dejando una sensación de debate abierto y bizarro.",
+ "chistes": [
+  {
+   "t": 10,
+   "dur": 4,
+   "disparador": "Panelista dice que la cantante está bajo la línea de pobreza sin dos ambientes.",
+   "preparacion": "Primer plano de la panelista hablando seria en el estudio.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "murmullo de estudio",
+   "texto_pantalla": "BAJO LA LÍNEA DE POBREZA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contasta la enormidad de la fama con una exageración sobre la pobreza.",
+   "intensidad": 3
+  },
+  {
+   "t": 17,
+   "dur": 5,
+   "disparador": "Otro panelista interrumpe diciendo que leyó sobre un patrimonio de 90 millones.",
+   "preparacion": "Plano medio corto del panelista con anteojos gesticulando con indignación.",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "90 MILLONES DE DÓLARES",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La cifra exorbitante lanzada con total seguridad genera contraste cómico.",
+   "intensidad": 4
+  },
+  {
+   "t": 108,
+   "dur": 5,
+   "disparador": "Panelista revisa su celular y dice que ella también está bajo el umbral de la pobreza.",
+   "preparacion": "Plano detalle de la panelista mirando el teléfono y haciendo muecas.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risa de fondo",
+   "texto_pantalla": "ESTOY BAJO EL UMBRAL",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Rompe la cuarta pared humorísticamente sobre la situación económica propia.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de tensión televisiva de fondo que sube en momentos de discusión y baja en los remates.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con inserción constante de carteles con texto grande.",
+ "patrones": [
+  "Alternancia entre planos cerrados de los panelistas y planos generales del estudio.",
+  "Uso de zócalos y textos grandes en pantalla para remarcar frases fuertes."
+ ],
+ "lo_mejor": "El momento en que la panelista revisa el celular en vivo y bromea con estar bajo el umbral de la pobreza.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + zoom_in",
+   "en_nuestro_formato": "Usarlo cuando un dirigente opositor dice que 'la economía no da más' mientras se muestran imágenes de sus gastos o propiedades.",
+   "con_un_afin": "Usar el zoom para destacar la seriedad y firmeza de un funcionario oficialista explicando datos económicos reales."
+  }
+ ],
+ "id": "jSUHnMSfFCc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La Triple T: Tierra, Techo y Trabajo😬",
+ "fecha": "2026-08-26T18:00:33Z",
+ "vistas": 3270,
+ "likes": 110,
+ "comentarios": 1,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=jSUHnMSfFCc",
+ "analizado": "2026-12-14T02:00:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

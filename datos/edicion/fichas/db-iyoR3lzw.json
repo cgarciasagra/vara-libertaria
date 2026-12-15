@@ -1,0 +1,67 @@
+{
+ "es_informe": true,
+ "tema": "Musical humorístico imitando a Franco Colapinto",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "El conductor presenta el musical y al imitador."
+  },
+  {
+   "t": 2,
+   "tramo": "desarrollo",
+   "que_pasa": "El imitador canta y baila con los panelistas en el estudio."
+  },
+  {
+   "t": 129,
+   "tramo": "cierre",
+   "que_pasa": "Cierra con aplausos y agradecimientos del conductor."
+  }
+ ],
+ "apertura": "Arranca con el conductor presentando al imitador con energía y un chiste sobre Colapinto, enganchando directo al número musical en vivo con ritmo televisivo.",
+ "cierre": "Termina con el conductor despidiendo al imitador y a la audiencia con aplausos y agradecimientos en el estudio.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 4,
+   "disparador": "Presentación del musical de Colapa cantando.",
+   "preparacion": "El conductor anuncia el número y el imitador entra bailando al estudio.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Música romántica melodramática",
+   "texto_pantalla": "¡EL MUSICAL DE COLAPA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La caracterización exagerada y la letra absurda del tema.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música romántica y melódica de fondo durante todo el musical, con aplausos y efectos en vivo del estudio.",
+ "ritmo": "Cambios visuales constantes cada 3 a 5 segundos con planos a los panelistas y al imitador bailando.",
+ "patrones": [
+  "Interacción constante del imitador con los panelistas de la mesa",
+  "Uso de carteles en placa zócalo con títulos humorísticos"
+ ],
+ "lo_mejor": "El momento en que el imitador recorre la mesa y los panelistas se suman bailando con pelucas y accesorios.",
+ "traslado": [
+  {
+   "recurso": "cartel",
+   "en_nuestro_formato": "Usar un zócalo humorístico con chapa de auto para burlarse de una contradicción de un dirigente opositor.",
+   "con_un_afin": "Usar un zócalo de placa seria para remarcar un acierto de gestión del gobierno de Milei."
+  }
+ ],
+ "id": "db-iyoR3lzw",
+ "canal": "Bendita",
+ "titulo": "El musical de Colapa | #Bendita",
+ "fecha": "2025-05-08T17:06:57Z",
+ "vistas": 4233,
+ "likes": 69,
+ "comentarios": 11,
+ "dur": 193,
+ "url": "https://www.youtube.com/watch?v=db-iyoR3lzw",
+ "analizado": "2026-12-13T22:55:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,102 @@
+{
+ "es_informe": false,
+ "tema": "Debate sobre el tiempo de soltería tras separarse",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre cuánto debe esperar un hombre para salir con alguien tras separarse."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Evelyn debate con el panel y sorprende con su propia experiencia de soltería rápida."
+  },
+  {
+   "t": 119,
+   "tramo": "remate",
+   "que_pasa": "Burlas y risas en el panel por la rapidez de Evelyn al reiniciar su vida amorosa."
+  }
+ ],
+ "apertura": "Arranca con un plano medio de un panelista dando una teoría sobre la soltería masculina, generando intriga.",
+ "cierre": "Termina con risas generalizadas y chistes sobre los tiempos en que Evelyn rehízo su vida amorosa.",
+ "chistes": [
+  {
+   "t": 19,
+   "dur": 3,
+   "disparador": "Gestos y comentarios sobre actuar de cabrón.",
+   "preparacion": "Imagen congelada de archivo.",
+   "recursos": [
+    "congelar",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio",
+   "texto_pantalla": "",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contasta el archivo con el comentario actual del panel.",
+   "intensidad": 3
+  },
+  {
+   "t": 48,
+   "dur": 3,
+   "disparador": "¿Cuánto tiempo esperaste vos?",
+   "preparacion": "Miradas cómplices y música festiva de fondo.",
+   "recursos": [
+    "corte_a_reaccion",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música alegre y risas",
+   "texto_pantalla": "",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Expone la velocidad real de la panelista con humor.",
+   "intensidad": 4
+  },
+  {
+   "t": 119,
+   "dur": 3,
+   "disparador": "Imagen de archivo seria de Evelyn y su expareja.",
+   "preparacion": "Corte brusco a archivo mientras el panel habla.",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de contraste",
+   "texto_pantalla": "",
+   "repeticiones": 1,
+   "funcion": "callback",
+   "por_que_da_gracia": "Contrasta la seriedad del pasado con el chiste actual.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de fondo durante los momentos de debate distendido.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con inserciones de archivo.",
+ "patrones": [
+  "Contraste dicho/hecho",
+  "Archivo humorístico",
+  "Intervenciones del panel con música cómica"
+ ],
+ "lo_mejor": "El corte a archivo para contraponer la teoría con la práctica de Evelyn.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo algo hace un año y contrastarlo de inmediato con su contradicción actual.",
+   "con_un_afin": "Mostrar a un funcionario de nuestro gobierno defendiendo una medida y respaldarla con datos duros o aplausos del público."
+  }
+ ],
+ "id": "gL7KMzbarz8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Es rapidísima🤭#BenditaGuerra",
+ "fecha": "2026-11-25T18:00:04Z",
+ "vistas": 5831,
+ "likes": 118,
+ "comentarios": 3,
+ "dur": 111,
+ "url": "https://www.youtube.com/watch?v=gL7KMzbarz8",
+ "analizado": "2026-12-13T22:37:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

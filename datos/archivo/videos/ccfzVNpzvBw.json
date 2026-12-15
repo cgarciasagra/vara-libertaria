@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Diputado Carlos Heller interviniendo en la sesión informativa de Jefatura de Gabinete (Agustín Rossi), Congreso de la Nación, 2023.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 32,
+   "dur": 4,
+   "texto": "No estoy de acuerdo que el discurso del odio empezó en el 2008.",
+   "tema": "discurso del odio",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Intenta minimizar o fechar el kirchnerismo negando la escalada de agresión política de su propio espacio.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 220,
+   "dur": 8,
+   "texto": "La emisión monetaria entre febrero de este año y febrero del año pasado fue 39,76, bastante menos que la mitad de la inflación.",
+   "tema": "emisión monetaria e inflación",
+   "tipo": "dato",
+   "dato": "39,76% de emisión",
+   "por_que_sirve": "Demuestra la negación sistemática del déficit fiscal y la emisión como causa de la inflación durante la gestión kirchnerista.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 737,
+   "dur": 12,
+   "texto": "La mayor sustentabilidad entonces que tiene el sistema previsional es que el país siga funcionando y que siga generando ingresos y siga generando impuestos.",
+   "tema": "sustentabilidad previsional",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Justifica la licuación jubilatoria a través de la inflación y la recaudación inflacionaria.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 822,
+   "dur": 10,
+   "texto": "No se puede bajar impuestos sin recortar gasto, y en la Argentina no se puede recortar gasto sin afectar el sistema previsional.",
+   "tema": "impuestos y gasto público",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Confiesa explícitamente que el gasto y las jubilaciones son la variable de ajuste fiscal.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "ccfzVNpzvBw",
+ "persona": "carlos-heller",
+ "titulo": "Sesión Informativa del Jefe de Gabinete - Intervención del diputado Carlos Heller - 29-03-2023",
+ "canal": "Carlos Heller",
+ "fecha": "2023-03-29",
+ "vistas": 318,
+ "dur": 609,
+ "url": "https://www.youtube.com/watch?v=ccfzVNpzvBw",
+ "analizado": "2026-12-14T22:04:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

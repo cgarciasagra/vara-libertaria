@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Radio Con Vos, entrevista a Oscar Parrilli por Ernesto Tenembaum en Yaqpa, 09/05/2023",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 136,
+   "dur": 11,
+   "texto": "estamos viviendo en estos 40 años de conmemoración de la democracia argentina lo que yo denomino una democracia mutilada",
+   "tema": "democracia mutilada",
+   "tipo": "definicion",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Permite contrastar la visión crítica del peronismo sobre la democracia en periodos no peronistas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 147,
+   "dur": 18,
+   "texto": "¿Por qué? Porque ese pacto democrático que asumimos todos los argentinos en el 83 con la expresión de los partidos mayoritarios, el radicalismo, el peronismo, en ese momento el PI y todos los demás partidos de izquierda decidimos que había dos elementos o dos, digamos, un pacto mínimo, no?, que era la no utilización de la violencia como instrumento de acción política",
+   "tema": "pacto democrático y no violencia",
+   "tipo": "definicion",
+   "dato": "Pacto democrático de 1983",
+   "por_que_sirve": "Ideal para contrastar con discursos violentos de su propio espacio político años después.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 226,
+   "dur": 15,
+   "texto": "lamentablemente esto se está rompiendo este pacto y hemos visto sobre todo el año pasado cómo el uso, la herramienta de la violencia, es una nueva, digamos, ha vuelto a ser utilizado como instrumento de la acción política.",
+   "tema": "violencia en la política",
+   "tipo": "acusacion",
+   "dato": "Violencia como herramienta política",
+   "por_que_sirve": "Sirve para cruzar declaraciones sobre quién promueve la violencia en la política actual.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 684,
+   "dur": 16,
+   "texto": "yo estoy convencido que hay un sector de Juntos por el Cambio, no todos obviamente, pero el sector encabezado por Patricia Bullrich, por Milman, por el mismo Macri, que son violentos y que están utilizando la violencia como un instrumento de acción política",
+   "tema": "violencia en Juntos por el Cambio",
+   "tipo": "acusacion",
+   "dato": "Señala a dirigentes opositores como violentos",
+   "por_que_sirve": "Útil para mostrar el tono confrontativo y acusatorio contra la oposición.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1399,
+   "dur": 9,
+   "texto": "Yo estoy convencido que el resultado electoral del 2023 no está definido",
+   "tema": "elecciones 2023",
+   "tipo": "prediccion",
+   "dato": "Elecciones 2023 abiertas",
+   "por_que_sirve": "Contrasta con el resultado final donde el oficialismo perdió la elección presidencial.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1464,
+   "dur": 10,
+   "texto": "el Fondo Monetario Internacional tiene que rendir cuentas de lo que hizo con la Argentina, como con la Argentina como con otros países del mundo",
+   "tema": "FMI y deuda",
+   "tipo": "acusacion",
+   "dato": "FMI debe rendir cuentas",
+   "por_que_sirve": "Muestra la postura clásica del kirchnerismo frente al organismo de crédito.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 125,
+   "dur": 4,
+   "tipo": "trabada",
+   "que_pasa": "Parrilli carraspea y tose ruidosamente al comenzar a responder el saludo.",
+   "por_que_da_gracia": "El arranque abrupto y desprolijo al aire genera incomodidad.",
+   "fuerza": 2
+  }
+ ],
+ "id": "bdpkfIlMMCk",
+ "persona": "oscar-parrilli",
+ "titulo": "TENEMBAUM SORPRENDE ASUMIENDO que coincide en casi todo con PARRILLI en un debate por ATENTAD0 a CFK",
+ "canal": "Diario K",
+ "fecha": "2023-05-09",
+ "vistas": 10266,
+ "dur": 1052,
+ "url": "https://www.youtube.com/watch?v=bdpkfIlMMCk",
+ "analizado": "2026-12-14T18:44:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

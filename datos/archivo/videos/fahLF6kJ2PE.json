@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Máximo Kirchner expone en la Cámara de Diputados durante el debate de la moratoria previsional (28/02/2023).",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 35,
+   "dur": 7,
+   "texto": "800.000 argentinas y argentinos que por diferentes razones que explicitó cada diputado y diputada hoy necesitan de esta ley.",
+   "tema": "Moratoria previsional",
+   "tipo": "dato",
+   "dato": "800.000 personas beneficiadas",
+   "por_que_sirve": "Muestra la dependencia de parches legislativos en lugar de reformas estructurales de empleo y aportes.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 44,
+   "dur": 5,
+   "texto": "Esta ley no es suficiente, pero hoy va a faltar menos que ayer para todas esas familias y para cada argentino y cada argentina.",
+   "tema": "Alcance de la ley",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Admite que la medida es insuficiente mientras defiende el parche previsional.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 100,
+   "dur": 10,
+   "texto": "La construcción de un estado y la construcción de una sociedad más justa es esto, no se soluciona con una ley un problema, ni martillándonos en los dedos ocasionalmente hablando de que mala que es la diligencia política.",
+   "tema": "Construcción del Estado",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Ironiza sobre la política mientras defiende la acumulación de leyes previsorias como solución mágica.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 128,
+   "dur": 6,
+   "texto": "En mi caso no di quórum para fondos buitres, y creo que la sociedad argentina este año tiene la oportunidad de definir qué diputados y diputadas va a querer que lo represente.",
+   "tema": "Quórum y fondos buitres",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Contrasta su negativa a dar quórum en temas complejos con la necesidad de aprobar moratorias sin consenso fiscal amplio.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 208,
+   "dur": 10,
+   "texto": "A esas 800.000 personas, argentinas y argentinos, le va a faltar menos hoy que ayer. Parte de eso es lo que cualquier espacio político, supongo, se propone cuando va a elecciones.",
+   "tema": "Promesas electorales",
+   "tipo": "promesa",
+   "dato": "800.000 personas",
+   "por_que_sirve": "Vincula la asistencia previsional con la especulación electoral del espacio político.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 336,
+   "dur": 11,
+   "texto": "Realmente 800.000 argentinas, 800.000 argentinos van a poder pelear mejor el día a día por la causa que fuere que los encontró en esta situación y necesitados de esta ley.",
+   "tema": "Lucha diaria de jubilados",
+   "tipo": "defensa",
+   "dato": "800.000",
+   "por_que_sirve": "Reconoce implícitamente que los jubilados necesitan pelear el día a día bajo su propia administración económica.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 504,
+   "dur": 10,
+   "texto": "Esta ley, ninguna jubilada ni ningún jubilado argentino origina el déficit fiscal.",
+   "tema": "Déficit fiscal y jubilados",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Desliga el gasto previsional del déficit en medio de acuerdos con organismos multilaterales de crédito.",
+   "fuerza": 4,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 513,
+   "dur": 10,
+   "texto": "El Estado invierte en sus habitantes, son argentinos y argentinas que necesitan la presencia del Estado argentino.",
+   "tema": "Inversión estatal",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Justifica el gasto público expansivo como única fuente de bienestar sin importar el equilibrio fiscal.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 298,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Máximo Kirchner levanta las manos sonriente mientras recibe algunos aplausos aislados en el recinto.",
+   "por_que_da_gracia": "La expresión de satisfacción ante un aplauso tibio contrasta con la gravedad del tema previsional.",
+   "fuerza": 3
+  }
+ ],
+ "id": "fahLF6kJ2PE",
+ "persona": "maximo-kirchner",
+ "titulo": "Explosivo discurso de Máximo Kirchner dejando completamente en la lona al macrismo",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-02-28",
+ "vistas": 25064,
+ "dur": 405,
+ "url": "https://www.youtube.com/watch?v=fahLF6kJ2PE",
+ "analizado": "2026-12-14T00:15:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

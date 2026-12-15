@@ -1,0 +1,192 @@
+{
+ "es_informe": true,
+ "tema": "Teorias conspirativas sobre la derrota de Argentina en el mundial",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema con tono epico y absurdo"
+  },
+  {
+   "t": 23,
+   "tramo": "desarrollo",
+   "que_pasa": "Compilacion de teorias conspirativas de redes y TV"
+  },
+  {
+   "t": 140,
+   "tramo": "escalada",
+   "que_pasa": "El panel y el locutor discuten si fue robo o complot"
+  },
+  {
+   "t": 229,
+   "tramo": "remate",
+   "que_pasa": "Conclusiones delirantes y cierre con humor"
+  }
+ ],
+ "apertura": "Arranca con musica epica de pelicula de suspenso y titulos alarmantes, engancha presentando un robo imaginario al futbol argentino con tono conspiranoico total.",
+ "cierre": "Termina con los panelistas debatiendo delirios mientras suena musica ironica y un perro en silla de director remata la escena.",
+ "chistes": [
+  {
+   "t": 23,
+   "dur": 6,
+   "disparador": "La campaña anti-argentina en redes",
+   "preparacion": "Se muestran juguetes y emojis de Playmobil con caras tristes",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "musica tétrica y golpes",
+   "texto_pantalla": "¡Y si nos afanaron la copa?!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta un juguete infantil con una conspiracion geopolitica mundial.",
+   "intensidad": 3
+  },
+  {
+   "t": 60,
+   "dur": 4,
+   "disparador": "Nacho, agarraos los pantalones",
+   "preparacion": "El conductor advierte sobre la teoria de la bandera de Malvinas",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "rayón de disco",
+   "texto_pantalla": "LAS MALVINAS SON ARGENTINAS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Pasa de un partido de futbol a un conflicto internacional por una bandera.",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 8,
+   "disparador": "Por haber mostrado esa bandera hubo enojo de la FIFA",
+   "preparacion": "Panelista explica con seriedad absoluta una conspiracion infantil",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "suspenso",
+   "texto_pantalla": "PUDO HABER UNA MANO NEGRA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "La seriedad con la que argumenta una teoria absurda.",
+   "intensidad": 4
+  },
+  {
+   "t": 145,
+   "dur": 10,
+   "disparador": "Fue un misil al orto de Margaret Thatcher",
+   "preparacion": "El conductor invitado habla con fervor patriotico desmedido",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "gritos y efectos",
+   "texto_pantalla": "FUE UN MISIL AL ORTO DE MARGARET THATCHER",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El vocabulario inesperado y grafico en TV abierta.",
+   "intensidad": 5
+  },
+  {
+   "t": 305,
+   "dur": 8,
+   "disparador": "Chucho le pidio a la inteligencia artificial los mundiales",
+   "preparacion": "Muestran la pantalla del celu con errores groseros de fechas",
+   "recursos": [
+    "pantalla_dividida",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "campanita",
+   "texto_pantalla": "Mundial 2026: Subcampeón (perdió 1-0 ante España)",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La IA pifia feo con las fechas futuras y lo presentan como prueba irrefutable.",
+   "intensidad": 4
+  },
+  {
+   "t": 405,
+   "dur": 12,
+   "disparador": "Tweet de Gordo Dan sobre data pesada en Conmebol",
+   "preparacion": "Captura de tweet leida con tono de misterio",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "suspenso",
+   "texto_pantalla": "Lo que decían los hinchas 'conspiranoicos' era poco",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Validar teorias delirantes usando un tuit como fuente periodistica seria.",
+   "intensidad": 4
+  },
+  {
+   "t": 533,
+   "dur": 9,
+   "disparador": "La teoria de que Mbappe descubrio el chip de la pelota",
+   "preparacion": "Video recortado de Mbappe mirando la pelota",
+   "recursos": [
+    "pantalla_dividida",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "musica de misterio",
+   "texto_pantalla": "La teoría falopa de que Mbappe se dio cuenta que la pelota tenía un chip",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Atribuir superpoderes deductivos a un jugador por mirar el esferico.",
+   "intensidad": 4
+  },
+  {
+   "t": 730,
+   "dur": 18,
+   "disparador": "No hubo un solo meme de Mirtha Legrand",
+   "preparacion": "Panelista indignado porque no hay memes de Mirtha en el mundial",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "grillos",
+   "texto_pantalla": "¡Ni uno solo meme de Mirtha contra la reina!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Considerar la falta de memes como prueba de una conspiracion internacional.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de misterio y espionaje al inicio, pasa a cumbia y musica alegre en el piso, y cierra con tono melodramatico.",
+ "ritmo": "Cambia de plano cada 3 a 5 segundos; se acelera con cortes rapidos de tweets y videos virales hacia el final.",
+ "patrones": [
+  "Contraste entre archivo solemne y lectura delirante en redes",
+  "Uso de zócalos con lenguaje coloquial extremo",
+  "Reacciones exageradas del panel en estudio ante pavadas"
+ ],
+ "lo_mejor": "El momento en que analizan el tuit de Gordo Dan como si fuera revelacion de WikiLeaks con musica de agente secreto.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_in",
+   "en_nuestro_formato": "Zócalo gigante con frase K: 'Kicillof descubrió que la inflación es culpa de los globitos de colores' con musica de circo.",
+   "con_un_afin": "Mostrar un tuit de un legislador nuestro aportando datos serios con musica epica y graficos limpios para destacar su gestion."
+  }
+ ],
+ "id": "rzpvYHqE6ao",
+ "canal": "Bendita",
+ "titulo": "¿Y si nos afanaron? | #Bendita Informe - El nueve",
+ "fecha": "2026-07-24T14:49:31Z",
+ "vistas": 2587,
+ "likes": 52,
+ "comentarios": 21,
+ "dur": 596,
+ "url": "https://www.youtube.com/watch?v=rzpvYHqE6ao",
+ "analizado": "2026-12-14T00:15:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

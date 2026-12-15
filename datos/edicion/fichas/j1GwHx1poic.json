@@ -1,0 +1,131 @@
+{
+ "es_informe": true,
+ "tema": "Rumores de romance de la China Suárez con Leandro Paredes",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina musical y presentación del tema con tono de misterio."
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "Recorrido por distintos programas de TV hablando de los rumores."
+  },
+  {
+   "t": 49,
+   "tramo": "escalada",
+   "que_pasa": "Cruces de declaraciones entre panelistas y la palabra de Wanda Nara."
+  },
+  {
+   "t": 354,
+   "tramo": "remate",
+   "que_pasa": "Golpe final de edición con compilado rápido y chiste absurdo."
+  },
+  {
+   "t": 412,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con música y reflexión humorística del panel."
+  }
+ ],
+ "apertura": "Arranca con un graph llamativo de 'Bomba' y música de misterio para enganchar al espectador con un chisme farandulero.",
+ "cierre": "Termina con un resumen veloz de los audios y dichos más picantes, cerrando con un remate musical y la risa general del estudio.",
+ "chistes": [
+  {
+   "t": 17,
+   "dur": 24,
+   "disparador": "Locutor introduciendo la leyenda urbana de la China Suárez y sus supuestos romances.",
+   "preparacion": "Uso de recortes de papel y muñequitos animados simulando una escenografía infantil.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "Animación stop-motion casera con recortes.",
+   "sonido": "Efectos de juguete y música misteriosa.",
+   "texto_pantalla": "BOMBA: ¡LA CHINA SE ESTÁ COMIENDO A PAREDES?!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta un chisme de farándula pesado con una puesta en escena digna de jardín de infantes.",
+   "intensidad": 4
+  },
+  {
+   "t": 112,
+   "dur": 5,
+   "disparador": "Panelista señalando un video.",
+   "preparacion": "Pregunta retórica apuntando a la pantalla.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de sorpresa o impacto.",
+   "texto_pantalla": "#ELPELADOENCRONICA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El paneo brusco y la reacción exagerada del panelista generan un gag visual simple y efectivo.",
+   "intensidad": 3
+  },
+  {
+   "t": 226,
+   "dur": 5,
+   "disparador": "Video de Leandro Paredes saltando a la pileta.",
+   "preparacion": "Imágenes de archivo de jugadores de fútbol en momentos distendidos.",
+   "recursos": [
+    "repetir",
+    "camara_lenta",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Chapuzón exagerado y risas.",
+   "texto_pantalla": "WANDA VS. LA \"CHINA\"",
+   "repeticiones": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Repetir el salto en cámara lenta exagera la situación para burlarse del protagonista.",
+   "intensidad": 4
+  },
+  {
+   "t": 354,
+   "dur": 10,
+   "disparador": "Micrófono golpeando la escenografía de juguete.",
+   "preparacion": "Movimiento frenético del camarógrafo en el estudio miniatura.",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de rebobinado de cinta.",
+   "texto_pantalla": "¿Qué pasa entre la China y Paredes?!",
+   "repeticiones": 1,
+   "funcion": "callback",
+   "por_que_da_gracia": "El recurso de rebobinar rompe el ritmo y parodia la propia producción del programa.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música de misterio y tensión al principio, cortinas fiesteras en los informes de farándula y temas pop melancólicos de fondo cuando habla Wanda.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos al inicio, acelerándose con efectos y zooms constantes hacia el clímax del informe.",
+ "patrones": [
+  "Uso constante de graph con tipografía catástrofe",
+  "Contraste entre testimonios serios y gráficos infantiles",
+  "Repetición de clips textuales en bucle para enfatizar contradicciones"
+ ],
+ "lo_mejor": "El uso del stop-motion con recortes de cartón para ilustrar el chisme de farándula con total desparpajo.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + subtitulo_ironico",
+   "en_nuestro_formato": "Rebobinar el discurso de un dirigente opositor prometiendo 'austeridad' mientras se cruza con imágenes de gastos superfluos, subtitulando irónicamente sus contradicciones.",
+   "con_un_afin": "Tomar un discurso de un funcionario propio defendiendo el equilibrio fiscal y repetirlo con aplausos y efectos de acierto."
+  }
+ ],
+ "id": "j1GwHx1poic",
+ "canal": "Bendita",
+ "titulo": "¿Noche prohibida? | #Bendita Informe - El nueve",
+ "fecha": "2026-11-18T13:00:36Z",
+ "vistas": 3123,
+ "likes": 18,
+ "comentarios": 9,
+ "dur": 305,
+ "url": "https://www.youtube.com/watch?v=j1GwHx1poic",
+ "analizado": "2026-12-14T00:15:01-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,168 @@
+{
+ "tema": "Análisis político pesimista sobre el futuro del país y el rol de Sergio Massa",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Sos optimista de lo que sería un gobierno peronista? Yo no soy optimista con nada. Todo termina irremediablemente mal en la Argentina.",
+  "visual": "Primer plano del entrevistador en blanco y negro, corte rápido al entrevistado con gesto adusto.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera contraste inmediato entre una pregunta directa y una respuesta categórica y pesimista que descoloca."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "¿Sos optimista de lo que sería un gobierno peronista? Yo no soy optimista con nada."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Todo termina irremediablemente mal en la Argentina."
+  },
+  {
+   "seg": 10,
+   "funcion": "escalada",
+   "que_pasa": "Milei no se va a volver loco, pero los temas se van a gravar."
+  },
+  {
+   "seg": 24,
+   "funcion": "giro",
+   "que_pasa": "La única alternativa real, aunque pese, es otra vez el peronismo."
+  },
+  {
+   "seg": 54,
+   "funcion": "prueba",
+   "que_pasa": "Sergio Massa está siempre, es de los más preparados para gobernar."
+  },
+  {
+   "seg": 115,
+   "funcion": "remate",
+   "que_pasa": "A Massa, que yo lo llamo Hitchcock, es porque es un maestro del suspenso."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 124,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Pausada, rasposa, tono de veterano de vuelta de todo, con ironía."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "pantalla dividida",
+  "apodo",
+  "escala de grises",
+  "corte directo entre interlocutores"
+ ],
+ "tono": "pesimista, analítico, provocador",
+ "remate": "A Massa, que yo lo llamo Hitchcock, es porque es un maestro del suspenso.",
+ "que_comentan": "Genera profundo rechazo y enojo en los votantes oficialistas/liberales, que tildan al entrevistado de viejo, operador y cómplice del desastre económico.",
+ "formula": "pregunta incómoda + respuesta nihilista + reivindicación inesperada de un figura resistida + remate con apodo",
+ "por_que_funciono": "Porque instala un pronóstico sombrío y rescata a una figura muy resistida (Massa) por el electorado actual, generando indignación masiva y debate en los comentarios.",
+ "chicanas": [
+  {
+   "texto": "A Massa, que yo lo llamo Hitchcock, es porque es un maestro del suspenso.",
+   "autor": "El entrevistado (Jorge Asís)",
+   "blanco": "Sergio Massa",
+   "minuto": "1:15",
+   "contexto": "Hablando de cómo estira las definiciones electorales hasta el último minuto.",
+   "tipo": "apodo",
+   "por_que_funciona": "Bautiza con una metáfora cinematográfica la especulación política del dirigente."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Sos optimista de lo que sería un gobierno peronista? Yo no soy optimista con nada. [0:04] Todo termina irremediablemente mal en la Argentina. [0:08] ¿Dónde ves este país en 6 meses? [0:10] Mirá, yo creo que va a estar peor. [0:12] Milei, no creo en un desalojo, no creo que se vuelva loco, no creo que le pase absolutamente nada terrible, personal, pero como vienen los temas, todos se van a gravar. [0:24] El problema son las alternativas acá y la única alternativa, aunque pese, la real, la más cercana, es otra vez el peronismo. [0:35] Sí, pero ¿quién? Un candidato del peronismo es como un director técnico de Boca, lo nombrás y a los 4 días todos hablan de él. [0:44] Pero hay otras alternativas que surgen y se fortalecen a partir de que el Círculo Rojo le picó el boleto a Milei. [0:54] Sergio Massa, Sergio está siempre. Yo lo conozco lo suficiente para decirte que me parece que es de los más preparados para gobernar este país. [1:03] Cristina no va a ser candidata por obvias razones, no tiene a quién poner, y a las 23:59 del día que se anota la lista va a negociar. [1:11] Y a las 23:59 ese día, Massa va a decidir qué es lo que va a hacer. [1:15] A Massa, que yo lo llamo Hitchcock, es porque es un maestro del suspenso.",
+ "afirmaciones": [
+  {
+   "texto": "Todo termina irremediablemente mal en la Argentina.",
+   "quien": "Jorge Asís",
+   "minuto": "0:04",
+   "dato": "Juicio de valor histórico sobre el país",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  },
+  {
+   "texto": "El Círculo Rojo le picó el boleto a Milei.",
+   "quien": "Jorge Asís",
+   "minuto": "0:51",
+   "dato": "Opinión sobre la élite económica",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  },
+  {
+   "texto": "Me parece que es de los más preparados para gobernar este país.",
+   "quien": "Jorge Asís",
+   "minuto": "0:59",
+   "dato": "Sobre Sergio Massa",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El país va a empeorar y la única alternativa real de poder es el peronismo, específicamente Sergio Massa.",
+   "quien": "Jorge Asís",
+   "datos_citados": [
+    "La falta de candidatos alternativos",
+    "El rol del Círculo Rojo",
+    "La capacidad de especulación de Massa"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El elogio a Sergio Massa y el pronóstico de que el peronismo es la única alternativa.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes liberales y opositores",
+    "que_los_enoja": "Que presenten a Massa como 'el más preparado' y se olviden de la inflación y la gestión anterior.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Recuerdan la inflación del 200%, tildan al entrevistado de viejo gagá y operador político, y aseguran que el peronismo no vuelve más.",
+  "pelea": "Discuten sobre la responsabilidad de la crisis actual y pasada, y si Massa es un estadista o un desastre.",
+  "palabras_del_publico": [
+   "pavadas",
+   "Hitchcock",
+   "Agatha Christie",
+   "inflación",
+   "corrupción",
+   "Massa",
+   "preparado"
+  ],
+  "que_se_compartte": "El fragmento donde menciona a Sergio Massa y la analogía con Hitchcock.",
+  "humor": "Comparaciones irónicas llamándolo Agatha Christie en vez de Hitchcock por el 'terror' de su gestión."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Jorge Asís con expresión seria y pensativa",
+  "encuadre": "Primer plano central con marco rojo corporativo",
+  "colores": [
+   "rojo",
+   "blanco",
+   "negro",
+   "gris"
+  ],
+  "recursos": [
+   "marco rojo",
+   "logo del medio en la esquina inferior"
+  ],
+  "por_que_hace_tocar": "El primer plano con gesto adusto y enigmático de una figura reconocida genera intriga sobre qué catástrofe o secreto va a revelar."
+ },
+ "id": "x5I9eUTML9Q",
+ "canal": "Cenital",
+ "canal_id": "UCxHSIJgKZ8xVXwLGaGZEmKg",
+ "bando": "opositor",
+ "titulo": "JORGE ASÍS sobre MILEI, el PERONISMO, CFK y MASSA",
+ "fecha": "2026-08-26T02:44:42Z",
+ "vistas": 115077,
+ "likes": 1696,
+ "comentarios": 288,
+ "dur": 85,
+ "formato": "corto",
+ "x": 21.68,
+ "x_debate": 1.63,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=x5I9eUTML9Q",
+ "analizado": "2026-12-11T17:50:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

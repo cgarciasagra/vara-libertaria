@@ -1,0 +1,178 @@
+{
+ "tema": "Crítica a la lógica discursiva del gobierno de Javier Milei sobre sus logros y culpas ajenas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "No encuentro fallas en su lógica: todo lo que salga bien es mérito de Milei, todo lo que salga mal es por los kukas",
+  "visual": "Dos panelistas en estudio con zócalo y título en placa sobreimpresa",
+  "tipo": "humor",
+  "por_que_engancha": "Usa ironía directa y refleja de inmediato el sesgo de confirmación que genera debate en redes"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación irónica de la lógica oficialista."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "El conductor introduce la duda sobre el crecimiento económico."
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Fragmento de video de Javier Milei hablando de los kirchneristas."
+  },
+  {
+   "seg": 144,
+   "funcion": "remate",
+   "que_pasa": "Conclusión crítica de los panelistas sobre la contradicción del discurso."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 166,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Ironica, calmada, reflexiva"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zócalo con título fijo",
+  "fragmento de video externo",
+  "logo del medio en esquina superior derecha"
+ ],
+ "tono": "Sarcástico y crítico con el gobierno",
+ "remate": "Ellos tienen tanto poder, ¿y por qué no gobiernan?",
+ "que_comentan": "Los usuarios se indignan, tildan al presidente de loco, delirante o mentiroso, y critican que nunca se hacen cargo de sus errores económicos.",
+ "formula": "ironía inicial + fragmento del rival + remate contrastando el poder real",
+ "por_que_funciono": [
+  "Apela al humor y al sarcasmo sobre temas de actualidad muy polarizantes",
+  "Utiliza un clip directo del protagonista fuerte de la discusión",
+  "Refuerza la postura de la audiencia opositora"
+ ],
+ "chicanas": [
+  {
+   "texto": "Todo lo que salga bien es mérito de Milei, todo lo que salga mal es por lo kukas",
+   "autor": "Conductor",
+   "blanco": "Javier Milei",
+   "minuto": "0:01",
+   "contexto": "Inicio del análisis del discurso oficial",
+   "tipo": "ironia",
+   "por_que_funciona": "Resume con sarcasmo la postura que se le atribuye al gobierno"
+  },
+  {
+   "texto": "Mandaron cuatro leyes tratando de romper el equilibrio fiscal, intentaron siete juicios políticos, llenaron de terroristas las calles",
+   "autor": "Javier Milei",
+   "blanco": "Kirchnerismo / Oposición",
+   "minuto": "0:37",
+   "contexto": "Explicación sobre el año electoral y la oposición",
+   "tipo": "exageracion",
+   "por_que_funciona": "Busca responsabilizar a los opositores de todos los obstáculos económicos"
+  },
+  {
+   "texto": "¿Usted cree que los ladrones de la izquierda con su mayor exponente que son los quirneristas, se van a quedar afuera del poder tranquilos?",
+   "autor": "Javier Milei",
+   "blanco": "Kirchnerismo",
+   "minuto": "1:08",
+   "contexto": "Defensa sobre las trabas al plan económico",
+   "tipo": "apodo",
+   "por_que_funciona": "Utiliza descalificativos directos hacia sus adversarios políticos"
+  }
+ ],
+ "transcripcion": "[0:00] En las últimas horas el presidente, ahora hablo del presidente Milei, retomó este debate y vos dirás, bueno, ese crecimiento invisible en algún momento va a ser visible... [0:13] Bueno, lo puso en duda, ¿por qué? Pues año electoral. Fíjate lo que dijo con Andrés Oppenheimer. [0:21] [0:23] Suponiendo todo lo que hemos hablado sobre la economía, ¿va a haber un repunte el año que viene? [0:26] A ver, Argentina el año que viene tiene de vuelta año electoral... [0:31] Y ya vimos todas las aberraciones que son capaces de hacer los kirneristas. El año pasado mandaron cuatro leyes tratando de romper el equilibrio fiscal, intentaron siete juicios políticos, llenaron de terroristas las calles. [0:47] Entonces, nosotros nos preparamos para enfrentar siempre lo peor... [1:44] Está bien, el argumento es fácil, ¿no? Es casi binario, es decir, si nos va bien es gracias a nosotros, si nos va mal es culpa de ellos.",
+ "afirmaciones": [
+  {
+   "texto": "El año pasado mandaron cuatro leyes tratando de romper el equilibrio fiscal",
+   "quien": "Javier Milei",
+   "minuto": "0:37",
+   "dato": "Cuatro leyes",
+   "se_puede_contrastar": true,
+   "con_que": "Registro de proyectos presentados en el Congreso"
+  },
+  {
+   "texto": "Intentaron siete juicios políticos",
+   "quien": "Javier Milei",
+   "minuto": "0:41",
+   "dato": "Siete juicios políticos",
+   "se_puede_contrastar": true,
+   "con_que": "Expedientes en la Cámara de Diputados"
+  },
+  {
+   "texto": "Llenaron de terroristas las calles",
+   "quien": "Javier Milei",
+   "minuto": "0:44",
+   "dato": "Terroristas en las calles",
+   "se_puede_contrastar": false,
+   "con_que": "Registros de manifestaciones públicas"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Los problemas económicos y políticos de Argentina son causados por las maniobras de la oposición kirchnerista.",
+   "quien": "Javier Milei",
+   "datos_citados": [
+    "Leyes presentadas",
+    "Juicios políticos",
+    "Protestas en la calle"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La negativa del gobierno a hacerse cargo de los problemas económicos y culpar siempre a la oposición.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los espectadores opositores",
+    "que_los_enoja": "La falta de autocrítica y el relato de culpar al kirchnerismo de todo",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan que gobiernan ellos y que la situación social y económica es responsabilidad de su gestión actual.",
+  "pelea": "Entre quienes defienden las medidas de ajuste de Milei y quienes sostienen que destruyen el país.",
+  "palabras_del_publico": [
+   "delirante",
+   "inútil",
+   "fraude",
+   "desastre",
+   "loco",
+   "mentiroso"
+  ],
+  "que_se_compartte": "El fragmento donde Milei acusa a la oposición de intentar romper el equilibrio y llenar de terroristas las calles.",
+  "humor": "Comparaciones con personajes cómicos (Moe, Larry y Curly) y burlas sobre frases como 'crecimiento invisible'."
+ },
+ "miniatura": {
+  "texto": "NO ENCUENTRO FALLAS EN SU LÓGICA: TODO LO QUE SALGA BIEN ES MÉRITO DE MILEI, TODO LO QUE SALGA MAL ES POR LO KUKAS",
+  "palabras": 22,
+  "cara": "Javier Milei con gesto serio y expresión exaltada",
+  "encuadre": "Plano medio corto",
+  "colores": [
+   "azul",
+   "blanco",
+   "negro"
+  ],
+  "recursos": [
+   "logo del medio",
+   "cartel inferior tipo placa de televisión",
+   "emoji de monigote pensativo"
+  ],
+  "por_que_hace_tocar": "Combina la imagen seria de una figura central con una frase sarcástica que despierta curiosidad sobre las declaraciones del mandatario"
+ },
+ "id": "Kh7vzoK4CNQ",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "NO ENCUENTRO FALLAS EN SU LÓGICA : TODO LO QUE SALGA BIEN ES MERITO DE MILEI, TODO LO QUE SALGA…",
+ "fecha": "2026-12-08T12:00:35Z",
+ "vistas": 50010,
+ "likes": 1206,
+ "comentarios": 199,
+ "dur": 128,
+ "formato": "corto",
+ "x": 6.53,
+ "x_debate": 1.43,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Kh7vzoK4CNQ",
+ "analizado": "2026-12-12T06:03:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

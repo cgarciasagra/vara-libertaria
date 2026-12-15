@@ -1,0 +1,152 @@
+{
+ "tema": "Crítica a las medidas económicas de Milei, la reforma de la Carta Orgánica del Banco Central y el envío de oro a Londres.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Todas las decisiones que toma Milei en materia económica conducen al país a que reviente",
+  "visual": "Ari Lijalad hablando frente al micrófono con auriculares y subtítulos dinámicos resaltados en amarillo.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Empieza con una afirmación contundente y extrema sobre la situación económica que capta la atención de inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Afirma que las decisiones económicas de Milei conducen al país a estrellarse."
+  },
+  {
+   "seg": 6,
+   "funcion": "prueba",
+   "que_pasa": "Enumera datos negativos: 32 mil empresas menos, caída de consumo, desempleo y recesión."
+  },
+  {
+   "seg": 27,
+   "funcion": "giro",
+   "que_pasa": "Introduce la reforma de la Carta Orgánica del Banco Central aprobada por el Congreso."
+  },
+  {
+   "seg": 55,
+   "funcion": "prueba",
+   "que_pasa": "Compara los objetivos anteriores del Banco Central con los nuevos tras la reforma."
+  },
+  {
+   "seg": 121,
+   "funcion": "escalada",
+   "que_pasa": "Señala que el Banco Central ahora puede tomar préstamos internacionales con reservas como garantía."
+  },
+  {
+   "seg": 136,
+   "funcion": "cierre",
+   "que_pasa": "Revela el informe de la AGN sobre el envío del oro argentino a Londres y cuestiona al gobierno."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 130,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Rápida, enérgica, con tono de denuncia e ironía constante."
+ },
+ "recursos": [
+  "subtitulos dinámicos palabra por palabra",
+  "capturas de textos legales en pantalla",
+  "captura de tuit de la Auditoría General de la Nación",
+  "zoom in sutil"
+ ],
+ "tono": "Denunciante, crítico e indignado",
+ "remate": "Ayer la Auditoría General de la Nación publicó un informe donde muestra que el oro está en Londres.",
+ "que_comentan": "Provoca una profunda indignación, rechazo al gobierno y críticas tanto a Milei como a los legisladores cómplices, con menciones a la soberanía y a las Malvinas.",
+ "formula": "Afirmación catastrofista + enumeración de datos duros + revelación de documento oficial como prueba del engaño",
+ "por_que_funciono": "Combina datos económicos verificados, documentos oficiales en pantalla y una narrativa de traición nacional que moviliza emocionalmente a la audiencia opositora.",
+ "chicanas": [
+  {
+   "texto": "el gobierno autopercibido malvinero le entregó nuestras reservas en oro a un país que tiene ocupado parte de nuestro territorio.",
+   "autor": "Ari Lijalad",
+   "blanco": "Gobierno de Javier Milei",
+   "minuto": "1:47",
+   "contexto": "Hablando del envío de oro argentino a Inglaterra",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa el término 'autopercibido malvinero' para contrastar el discurso patriótico del gobierno con sus acciones reales."
+  }
+ ],
+ "transcripcion": "[0:00] Todas las decisiones que toma Milei en materia económica conducen al país a que reviente. Bueno, 32 mil empresas menos, caída de consumo, aumento del desempleo, 400 mil puestos de trabajo menos, recesión... [0:25] Y eso ayer se discutía y finalmente ya estaba sancionada la ley de la reforma de la Carta Orgánica... [0:55] Decía que el Banco Central tenía como objetivo la estabilidad monetaria, la estabilidad financiera, cuidar el empleo y el desarrollo económico con equidad social. ¿Qué cambia ahora? Solamente va a decir preservar el valor de la moneda... [1:38] Este Banco Central, manejado por Santiago Bausili, socio del ministro de Economía Santiago Caputo, mandó el oro de los argentinos a Inglaterra... [2:07] Ayer la Auditoría General de la Nación publicó un informe donde muestra que el oro está en Londres.",
+ "afirmaciones": [
+  {
+   "texto": "32 mil empresas menos, caída de consumo, aumento del desempleo, 400 mil puestos de trabajo menos",
+   "quien": "Ari Lijalad",
+   "minuto": "0:06",
+   "dato": "32 mil empresas y 400 mil puestos de trabajo",
+   "se_puede_contrastar": true,
+   "con_que": "Informes de INDEC, SIPA y cámaras empresarias"
+  },
+  {
+   "texto": "El Banco Central mandó el oro de los argentinos a Inglaterra",
+   "quien": "Ari Lijalad",
+   "minuto": "1:44",
+   "dato": "Envío de reservas de oro al exterior",
+   "se_puede_contrastar": true,
+   "con_que": "Informe oficial de la Auditoría General de la Nación (AGN)"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Las reformas económicas y financieras de Milei destruyen la economía y entregan los recursos nacionales.",
+   "quien": "Ari Lijalad",
+   "datos_citados": [
+    "Caída de empleo y empresas",
+    "Modificación de la Carta Orgánica del BCRA",
+    "Informe de la AGN sobre el oro en Londres"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La revelación sobre el envío del oro argentino a Londres y la modificación de los objetivos del Banco Central.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Banco opositor y autoconvocados",
+    "que_los_enoja": "La entrega de recursos soberanos, la complicidad del Congreso y el ajuste a la población.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan que el Congreso es cómplice y cuestionan a los legisladores que votaron las leyes.",
+  "pelea": "Entre la responsabilidad exclusiva de Milei y la complicidad de los diputados y senadores que aprobaron las normas.",
+  "palabras_del_publico": [
+   "TRAIDORES",
+   "REMATE",
+   "OCUPACIÓN",
+   "CÓMPLICES",
+   "ESTRELLADOS"
+  ],
+  "que_se_comparten": "La información sobre el oro en Inglaterra y la crítica a la complicidad del Congreso.",
+  "humor": "Ironías sobre el patriotismo del gobierno y la actitud de los funcionarios."
+ },
+ "miniatura": {
+  "texto": "BAUSILI MINTIÓ: EL ORO ARGENTINO ESTÁ EN LONDRES",
+  "palabras": 8,
+  "cara": "Santiago Bausili hablando con expresión seria ante un micrófono",
+  "encuadre": "Plano medio",
+  "colores": "Azul oscuro, blanco y negro",
+  "recursos": [
+   "logo del medio arriba a la izquierda",
+   "cinta con texto en la parte inferior"
+  ],
+  "por_que_hace_tocar": "Apunta directamente a un funcionario clave y promete una revelación grave sobre el patrimonio nacional ('oro argentino en Londres')."
+ },
+ "id": "7yrwWyPax9w",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "Ari Lijalad: \"Bausili mintió, el oro argentino está en Londres\"",
+ "fecha": "2026-11-27T20:01:57Z",
+ "vistas": 84447,
+ "likes": 4251,
+ "comentarios": 317,
+ "dur": 132,
+ "formato": "corto",
+ "x": 5.37,
+ "x_debate": 1.22,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=7yrwWyPax9w",
+ "analizado": "2026-12-13T17:34:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

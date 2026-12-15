@@ -1,0 +1,119 @@
+{
+ "es_informe": false,
+ "tema": "homenaje musical en vivo a Horacio Pagani",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Beto Casella anticipa una sorpresa en el piso"
+  },
+  {
+   "t": 14,
+   "tramo": "presentacion",
+   "que_pasa": "Beto anuncia la presencia de Cucuzza Castiello para homenajear a Pagani"
+  },
+  {
+   "t": 52,
+   "tramo": "desarrollo",
+   "que_pasa": "Cucuzza entra al estudio con la letra del tango dedicada a Pagani"
+  },
+  {
+   "t": 118,
+   "tramo": "escalada",
+   "que_pasa": "Cucuzza canta el tango en vivo frente a Pagani y el panel"
+  },
+  {
+   "t": 401,
+   "tramo": "remate",
+   "que_pasa": "Aplausos, abrazos y emoción de Pagani en el cierre"
+  },
+  {
+   "t": 420,
+   "tramo": "cierre",
+   "que_pasa": "Comentarios del panel sobre el homenaje y los años del programa"
+  }
+ ],
+ "apertura": "Beto Casella genera misterio y juega con el panel amagando con la sorpresa, logrando la atención inmediata del público y del propio Pagani.",
+ "cierre": "El homenaje culmina con un abrazo emotivo entre Cucuzza, Pagani y Beto Casella, cerrando con aplausos y reflexiones distendidas del panel.",
+ "chistes": [
+  {
+   "t": 14,
+   "dur": 8,
+   "disparador": "Beto Casella dice que hay un cartel para Pagani de alguien que no sabe quién es",
+   "preparacion": "El camarógrafo ríe detrás de cámara y se muestra el papel enrollado",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio y música de tensión",
+   "texto_pantalla": "¡HOMENAJE EN VIDA A PAGANI!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El camarógrafo se ríe anticipando la broma y Pagani queda descolocado.",
+   "intensidad": 3
+  },
+  {
+   "t": 52,
+   "dur": 12,
+   "disparador": "Cucuzza despliega un rollo larguísimo de papel con la letra",
+   "preparacion": "Muestra las zapatillas y el papel que le llega al piso",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Rayón de disco y risas",
+   "texto_pantalla": "¡HOMENAJE EN VIDA A PAGANI!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El tamaño absurdo de la letra del tango en papel genera comedia visual inmediata.",
+   "intensidad": 4
+  },
+  {
+   "t": 118,
+   "dur": 12,
+   "disparador": "Cucuzza empieza a cantar el tango dedicado a Pagani",
+   "preparacion": "Pagani se acomoda en la silla mientras suena la música en vivo",
+   "recursos": [
+    "musica_contraste",
+    "corte_a_reaccion"
+   ],
+   "outro": "",
+   "sonido": "Música de tango en vivo",
+   "texto_pantalla": "@CUCUZATANGO LE CANTA A PAGANI",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La letra mezcla frases futboleras y tangueras con absoluta seriedad cómica.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de programa de TV y tango en vivo durante la interpretación de Cucuzza.",
+ "ritmo": "Ritmo sostenido de talk show con cambios según la interacción en vivo.",
+ "patrones": [
+  "falsa expectativa antes de la sorpresa",
+  "contraste entre la solemnidad del tango y la figura de Pagani",
+  "reacción del panel en vivo"
+ ],
+ "lo_mejor": "El despliegue del rollo kilométrico de papel con la letra del tango por parte de Cucuzza.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel + efecto_sonido",
+   "en_nuestro_formato": "Zoom brusco a la cara de un dirigente opositor cuando contradice un dato económico, con cartel irónico.",
+   "con_un_afin": "Usar el zoom para destacar la sonrisa de satisfacción de un funcionario propio al anunciar una baja de inflación."
+  }
+ ],
+ "id": "JvKU0YJx8B4",
+ "canal": "Bendita",
+ "titulo": "Homenaje a Pagani | #Bendita",
+ "fecha": "2025-02-07T18:43:12Z",
+ "vistas": 4031,
+ "likes": 64,
+ "comentarios": 8,
+ "dur": 356,
+ "url": "https://www.youtube.com/watch?v=JvKU0YJx8B4",
+ "analizado": "2026-12-13T22:55:55-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

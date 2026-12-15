@@ -1,0 +1,113 @@
+{
+ "tema": "Discusión radial sobre un fallo arbitral en un partido de Boca y la actuación del árbitro Tello",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Y por suerte lo dije antes, no lo dije antes de empezar el partido, para mí Tello es un árbitro antiboca.",
+  "visual": "Dos hombres con auriculares en estudio de radio, en pantalla dividida, uno bebiendo de un vaso de telgopor y gesticulando.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Ataca frontalmente a un árbitro muy discutido y genera un debate polarizado inmediato sobre si hay conspiración o no."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Panelista afirma que el árbitro Tello es antiboca desde antes del partido."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Discuten sobre si fue penal o fuera de área, contrastando las imágenes de televisión."
+  },
+  {
+   "seg": 45,
+   "funcion": "escalada",
+   "que_pasa": "Debaten sobre el nivel del arbitraje, el cansancio del equipo y si Boca merecía ganar."
+  },
+  {
+   "seg": 105,
+   "funcion": "remate",
+   "que_pasa": "Cierran reconociendo que el rival peleó hasta los últimos segundos del torneo y fue festejado."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 86,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, acelerado, con tono de discusión futbolera de radio."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "gesticulación con manos",
+  "uso de auriculares de radio",
+  "marca de agua de la emisora"
+ ],
+ "tono": "Apasionado, polémico y confrontativo",
+ "remate": "Lo festejaron",
+ "que_comentan": "Los usuarios discuten con furia sobre si Boca fue favorecido o perjudicado por los árbitros, cruzando acusaciones de llorones.",
+ "formula": "acusación a figura de autoridad (árbitro) + debate cruzado con pruebas de cámara + cierre con veredicto sobre rendimiento",
+ "por_que_funciono": "Toca un tema caliente del fútbol argentino (arbitrajes y Boca), genera desacuerdo inmediato y la edición en pantalla dividida mantiene la atención visual constante.",
+ "chicanas": [
+  {
+   "texto": "Para mí Tello es un árbitro antiboca, es un árbitro antiboca de ellos",
+   "autor": "Panelista 1",
+   "blanco": "Árbitro Tello",
+   "minuto": "0:04",
+   "contexto": "Analizando la jugada polémica del partido",
+   "tipo": "exageracion",
+   "por_que_funciona": "Instala la teoría de la persecución arbitral que moviliza a los hinchas."
+  }
+ ],
+ "transcripcion": "[0:00] Y por suerte lo dije antes, no lo dije antes de empezar el partido, para mí Tello es un árbitro antiboca. [0:08] Es un árbitro antiboca de ellos. [0:10] No, no perdió por el árbitro. [0:11] Bueno, vos pensás que fue penal y yo digo que no fue penal. [0:15] Para mí fue fuera del área. [0:18] Las imágenes muestran que fue fuera del área. [0:46] Para mí no fue penal y para mí Tello dirigió horrible como siempre antiboca, siempre antiboca. [0:53] De todas maneras, por supuesto, Boca no va a poner excusas. [1:06] Boca mereció ganar el partido, no lo mereció perder. [1:15] Uno nunca elige perder, pero si tenés que elegir perder, está bien perder contra Central Córdoba de visitante, es el equipo que peleó hasta el último segundo del torneo anual.",
+ "publico": {
+  "que_dispara": "La discusión sobre si el arbitraje perjudicó o benefició a Boca.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas rivales",
+    "que_los_enoja": "Que se quejen de los árbitros cuando según ellos los favorecieron todo el año",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Acuñan frases como 'cómo lloran' y recuerdan ayudas arbitrales previas.",
+  "pelea": "Si el penal fue afuera, si la ley de ventaja estuvo bien aplicada y si la televisión mostró o no las imágenes.",
+  "palabras_del_publico": [
+   "como llora",
+   "los favorecieron todo el año",
+   "fue afuera",
+   "un desastre",
+   "vergonzoso"
+  ],
+  "que_se_compartte": "El fragmento donde discuten si el árbitro condicionó el partido.",
+  "humor": "Burlas hacia las quejas de los panelistas tildándolos de llorones."
+ },
+ "miniatura": {
+  "texto": "EL SHOW DE BOCA DE SELECCIÓN",
+  "palabras": 5,
+  "cara": "Hombre con bigote y auriculares con expresión seria mirando hacia abajo",
+  "encuadre": "dos caras enfrentadas en pantalla dividida",
+  "colores": "violeta, blanco y negro",
+  "recursos": [
+   "logo del medio",
+   "texto superior destacado"
+  ],
+  "por_que_hace_tocar": "Muestra a los conductores en plena discusión acalorada dentro del estudio de radio."
+ },
+ "id": "y1DGYGB6934",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "PENAL DUDOSO Y BRONCA EN BOCA: las críticas al VAR y al arbitraje de TELLO",
+ "fecha": "2026-12-07T16:24:56Z",
+ "vistas": 2537,
+ "likes": 33,
+ "comentarios": 8,
+ "dur": 87,
+ "formato": "corto",
+ "x": 2.52,
+ "x_debate": 2.84,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 7,
+ "url": "https://www.youtube.com/watch?v=y1DGYGB6934",
+ "analizado": "2026-12-13T03:47:50-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Víctor Hugo Morales en su programa radial 'La Mañana' (AM 750), comentando la marcha a Tribunales contra la Corte Suprema en abril de 2023",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 4,
+   "dur": 37,
+   "texto": "que en este año se va a elegir de nuevo entre la derecha y los derechos, y con una corte como esta, con un partido judicial como este, nuestros derechos también están limitados.",
+   "tema": "elecciones y poder judicial",
+   "tipo": "prediccion",
+   "dato": "elecciones 2023",
+   "por_que_sirve": "La polarización entre 'derecha o derechos' previa a perder las elecciones en 2023.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "victor-hugo-morales",
+   "t": 44,
+   "dur": 47,
+   "texto": "Axel Kicillof fue a pleno en el discurso de ayer, directamente ninguneado por la mayoría de los medios. Estoy ciertamente asombrado porque era tan esperado.",
+   "tema": "cobertura de medios",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Quejarse del 'cerco mediático' mientras habla en un medio masivo y lo cubren.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 199,
+   "dur": 60,
+   "texto": "Sí, claro, estábamos, conducíamos arriba del escenario una radio abierta con Alejandro Apo y Jorge Elbaum, e íbamos desde temprano, viste la previa.",
+   "tema": "cobertura de radio abierta",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Demuestra la militancia explícita disfrazada de periodismo.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 325,
+   "dur": 30,
+   "texto": "Pero además, Cynthia, una respuesta política, de valor político muy fuerte, muy unánime de todos los referentes que pueden estar deseosos del operativo clamor.",
+   "tema": "operativo clamor cristina",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "El intento desesperado del kirchnerismo por instalar un operativo clamor que nunca cuajó.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "cynthia-garcia",
+   "t": 399,
+   "dur": 30,
+   "texto": "Quien crea que Cristina se va a ir a cuidar a sus nietos se equivoca, y hace un ratito Aníbal Fernández haciéndose lo vuelve a poner en eje.",
+   "tema": "futuro político de cristina",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Aseguraba que Cristina seguía en la pelea grande, cuando terminó bajándose de toda candidatura en 2023.",
+   "fuerza": 4,
+   "se_ve": false
+  },
+  {
+   "persona": "victor-hugo-morales",
+   "t": 642,
+   "dur": 30,
+   "texto": "El río subterráneo es la forma en que los medios ignoraron esta presentación de miles y miles de personas reclamando porque la Corte Suprema de Justicia de la Argentina es la corte posiblemente más corrupta del mundo.",
+   "tema": "critica a la corte suprema",
+   "tipo": "acusacion",
+   "dato": "Corte Suprema más corrupta del mundo",
+   "por_que_sirve": "La metáfora rebuscada de los 'ríos subterráneos' para justificar que poca gente fue a la marcha.",
+   "fuerza": 4,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 25,
+   "dur": 8,
+   "tipo": "gesto",
+   "que_pasa": "Kicillof gesticula descontrolado señalando con el dedo en un acto al aire libre.",
+   "por_que_da_gracia": "La intensidad exagerada para un acto político menor.",
+   "fuerza": 3
+  }
+ ],
+ "id": "R2qKoqdbY0w",
+ "persona": "victor-hugo-morales",
+ "titulo": "🔊Víctor Hugo Morales |La marcha a Tribunales  y  el silencio mediático   14-4-2023 AM 750",
+ "canal": "cpm-locuras 🇦🇷",
+ "fecha": "2023-04-17",
+ "vistas": 387,
+ "dur": 428,
+ "url": "https://www.youtube.com/watch?v=R2qKoqdbY0w",
+ "analizado": "2026-12-15T08:18:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

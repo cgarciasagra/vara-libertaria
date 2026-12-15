@@ -1,0 +1,113 @@
+{
+ "tema": "Hallazgo sin vida de Romina en El Calafate tras 8 días de búsqueda",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Lamentablemente hemos llegado con la peor noticia, ¿no?",
+  "visual": "Pantalla dividida con 4 recuadros: foto de la víctima, movilera en el lugar, operativo de búsqueda en el cerro y vista lejana",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Impacta de inmediato al dar el peor desenlace sobre una desaparición muy seguida por la opinión pública."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncio de la peor noticia sobre Romina."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Movilera reporta desde el pie del cerro y detalla los días de búsqueda."
+  },
+  {
+   "seg": 43,
+   "funcion": "prueba",
+   "que_pasa": "Imágenes del operativo de búsqueda y el lugar del hallazgo."
+  },
+  {
+   "seg": 54,
+   "funcion": "cierre",
+   "que_pasa": "Ubicación exacta del rescate y detalles de la caída por el precipicio."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 145,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tranquila, solemne, de corresponsal en cobertura trágica"
+ },
+ "recursos": [
+  "pantalla dividida en 4",
+  "zócalo rojo de alerta permanente",
+  "tomas aéreas del cerro",
+  "móvil en exteriores"
+ ],
+ "tono": "Trágico, solemne, periodístico",
+ "remate": "Ahora están trabajando...",
+ "que_comentan": "Debaten sobre la imprudencia de andar sola en la montaña, lamentan el hecho y critican o elogian la cobertura.",
+ "formula": "noticia de alto impacto + móvil en el lugar de los hechos + cronología del operativo",
+ "por_que_funciono": "Trata un caso policial/trágico de alto interés nacional, con cobertura en vivo y múltiples ángulos visuales.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Lamentablemente hemos llegado con la peor noticia, con aquello que nadie quería escuchar. [0:05] Lamentablemente el hallazgo del cuerpo sin vida de Romina. [0:10] Nosotros estamos a la vera del cerro, fíjense, estamos en el pie del cerro, para ser más precisa, el operativo de búsqueda estuvo centrado durante toda la jornada en este quinto día de búsqueda. [0:15] [...] [1:45] Ahora están trabajando...",
+ "afirmaciones": [
+  {
+   "texto": "Encontraron el cuerpo sin vida de Romina en El Calafate",
+   "quien": "Periodista C5N",
+   "minuto": "0:05",
+   "dato": "Hallazgo tras 8 días de búsqueda",
+   "se_puede_contrastar": true,
+   "con_que": "Comunicado oficial de la policía o fiscalía"
+  }
+ ],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El trágico desenlace de la búsqueda y la imprudencia de andar sola en la montaña.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Público general",
+    "que_los_enoja": "La irresponsabilidad de salir sola a caminar sin conocer la zona.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "No aplica",
+  "pelea": "Discuten sobre la responsabilidad individual en actividades de riesgo al aire libre.",
+  "palabras_del_publico": [
+   "irresponsable",
+   "se sienten todopoderosos",
+   "nunca hay que ir solo",
+   "previsible"
+  ],
+  "que_se_compartte": "La noticia del trágico hallazgo",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "EL PEOR FINAL EN EL CALAFATE",
+  "palabras": 6,
+  "cara": "Ninguna (equipo de rescate en la montaña)",
+  "encuadre": "Plano general",
+  "colores": "Gris, rojo y verde",
+  "recursos": [
+   "logo C5N",
+   "texto en placa roja"
+  ],
+  "por_que_hace_tocar": "Confirma el desenlace fatal de la desaparición que se venía siguiendo."
+ },
+ "id": "wW8mKLF-V3o",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "ASÍ ES EL CERRO en el que encontraron el CUERPO de ROMINA en el CALAFATE",
+ "fecha": "2026-12-08T19:32:55Z",
+ "vistas": 31342,
+ "likes": 123,
+ "comentarios": 27,
+ "dur": 146,
+ "formato": "corto",
+ "x": 4.77,
+ "x_debate": 0.42,
+ "tipo_medio": "",
+ "comentarios_leidos": 14,
+ "url": "https://www.youtube.com/watch?v=wW8mKLF-V3o",
+ "analizado": "2026-12-13T11:51:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

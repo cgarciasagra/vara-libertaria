@@ -1,0 +1,119 @@
+{
+ "tema": "Javier Milei descolgando el cartel de la entrada del BCRA junto a Caputo, Bausili y Sturzenegger",
+ "es_politico": true,
+ "gancho": {
+  "texto": "MILEI DESCOLGÓ EL CARTEL DE ENTRADA DEL BCRA Y FESTEJÓ CON CAPUTO, BAUSILI Y STURZENEGGER",
+  "visual": "Javier Milei sonriente abrazando a funcionarios en la entrada del Banco Central",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra un hecho político disruptivo y simbólico protagonizado por figuras principales del gobierno en un edificio clave."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Milei y su gabinete sonrientes se disponen a descolgar el cartel institucional."
+  },
+  {
+   "seg": 6,
+   "funcion": "prueba",
+   "que_pasa": "Retiran el cartel de la entrada del Banco Central y festejan con abrazos."
+  },
+  {
+   "seg": 14,
+   "funcion": "cierre",
+   "que_pasa": "Abrazos efusivos entre Milei, Caputo y el resto de los funcionarios celebrando el hecho."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 43,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución institucional de radio, seria y formal."
+ },
+ "recursos": [
+  "tapa de texto permanente abajo",
+  "zoom en abrazos",
+  "cámara en mano de eventos"
+ ],
+ "tono": "crítico y descriptivo",
+ "remate": "El presidente de la nación junto a integrantes de su gabinete desmantelaron las letras del Banco Central.",
+ "que_comentan": "Los usuarios expresan indignación, miedo, vergüenza y acusan de ladrones o bizarros a los funcionarios.",
+ "formula": "hecho politico disruptivo + primer plano de festejo + locución formal de fondo",
+ "por_que_funciono": "El fuerte simbolismo de descolgar carteles oficiales genera rechazo inmediato en la audiencia opositora y curiosidad morbosa.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ... [0:16] El señor presidente de la nación junto a integrantes de su gabinete, ministros nacionales y funcionarios del Ministerio de Economía desmantelaron las letras, el cartel correspondiente al artículo 3 de la carta orgánica del Banco Central de la República Argentina. Invitamos seguidamente al señor presidente de la nación junto a las autoridades que lo acompañan...",
+ "afirmaciones": [
+  {
+   "texto": "Desmantelaron las letras, el cartel correspondiente al artículo 3 de la carta orgánica del Banco Central de la República Argentina",
+   "quien": "Locutor",
+   "minuto": "0:16",
+   "dato": "Artículo 3 de la carta orgánica del BCRA",
+   "se_puede_contrastar": true,
+   "con_que": "Resoluciones oficiales y actas del BCRA"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno actual destruye y desmantela las instituciones y símbolos monetarios del país.",
+   "quien": "Medio opositor (Del Plata)",
+   "datos_citados": [
+    "Artículo 3 de la carta orgánica del BCRA"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El acto simbólico de retirar el cartel institucional con guantes blancos y la presencia de Caputo",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Bando opositor / votantes críticos",
+    "que_los_enoja": "La destrucción de instituciones, la actitud festiva y la presencia de figuras cuestionadas",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Repudio total a las medidas económicas y gestos simbólicos del gobierno.",
+  "pelea": "Entre la indignación por el rumbo económico y la complicidad de los votantes.",
+  "palabras_del_publico": [
+   "guante blanco",
+   "oro",
+   "bizarro",
+   "vergonzoso",
+   "miedo",
+   "trastornados",
+   "delirio",
+   "chorros",
+   "delincuentes"
+  ],
+  "que_se_compartte": "El momento exacto en el que retiran el cartel y se abrazan.",
+  "humor": "Ironías sobre portar guantes blancos y robar el oro de la nación."
+ },
+ "miniatura": {
+  "texto": "MILEI DESCOLGÓ EL CARTEL DE ENTRADA DEL BCRA Y FESTEJÓ CON CAPUTO, BAUSILI Y STURZENEGGER",
+  "palabras": 14,
+  "cara": "Luis Caputo y Javier Milei sonrientes abrazándose",
+  "encuadre": "plano medio",
+  "colores": "azul y rojo con letras blancas",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra un abrazo polémico entre el presidente y su ministro en un acto institucional provocativo."
+ },
+ "id": "fl1LgTyAaeI",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "🚨 Milei descolgó la placa de entrada del Banco Central acompañado por Caputo, Bausili y Sturzenegger",
+ "fecha": "2026-12-10T00:06:14Z",
+ "vistas": 3177,
+ "likes": 35,
+ "comentarios": 14,
+ "dur": 43,
+ "formato": "corto",
+ "x": 10.96,
+ "x_debate": 4406.67,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 10,
+ "url": "https://www.youtube.com/watch?v=fl1LgTyAaeI",
+ "analizado": "2026-12-13T14:37:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

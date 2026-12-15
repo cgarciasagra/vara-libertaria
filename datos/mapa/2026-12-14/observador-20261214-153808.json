@@ -1,0 +1,46 @@
+{
+"id": "observador-20261214-153808",
+"fecha": "2026-12-14T15:38:08-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 14/12 a las 15:37",
+"resumen": "El programa discute el caos del tránsito en la Ciudad de Buenos Aires, el uso de autos, bicisendas y la falta de cocheras, entrevistando a un funcionario y debatiendo sobre movilidad urbana.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Pablo Bersetua (ministro de movilidad)",
+"Ale Casar (columnista deportivo)"
+],
+"argumentos": [
+{
+"tesis": "Hay que desalentar el uso del auto privado mediante bicisendas y la prohibición de cocheras en edificios.",
+"quien": "Urbanistas / Estado",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"20 kilómetros de carriles exclusivos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:26",
+"fin": "06:29",
+"quien": "el conductor",
+"cita": "Para desalentar el uso de autos hacemos edificios sin cochera. Me estás cargando, ¿no?",
+"tipo": "indignacion",
+"tema": "Edificios sin cocheras en CABA",
+"por_que_explota": "Genera indignación en los automovilistas que sufren la falta de estacionamiento por políticas urbanísticas absurdas.",
+"respuesta_posible": "Es el colectivismo urbano: regular la vida de la gente a fuerza de prohibiciones en lugar de dejar construir.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 386.0,
+"fin_s": 389.0,
+"clip": "clip-observador-20261214-1538-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

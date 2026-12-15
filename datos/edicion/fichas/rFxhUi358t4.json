@@ -1,0 +1,68 @@
+{
+ "es_informe": false,
+ "tema": "Panelistas discuten sobre la relacion del piloto Colapinto",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Edith Hermida introduce el tema de Franco Colapinto y sus fans"
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate en la mesa sobre las diferencias culturales en las relaciones"
+  },
+  {
+   "t": 113,
+   "tramo": "remate",
+   "que_pasa": "Beto Casella hace una imitacion humoristica en ingles y cierra el segmento"
+  }
+ ],
+ "apertura": "Arranca con Edith Hermida gesticulando y hablando directo a cámara sobre una noticia de actualidad del espectáculo, generando intriga con un tono picante.",
+ "cierre": "Termina con una carcajada general del panel ante la ocurrencia humorística de Beto Casella imitando expresiones en inglés.",
+ "chistes": [
+  {
+   "t": 114,
+   "dur": 15,
+   "disparador": "Beto Casella da su opinion seria sobre el tema pero se despacha imitando frases en ingles de manera exagerada.",
+   "preparacion": "Beto se pone serio, toma aire y arranca a gesticular imitando a un extranjero indignado.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "voz_modificada"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y sonido de bocina graciosa",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Contasta la seriedad del debate anterior con una humorada descontracturada y absurda del conductor.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica de cortina del programa de fondo que sube en los momentos de transicion y silencio durante las bromas.",
+ "ritmo": "Dinámico basado en el intercambio de palabras entre panelistas, sin cortes de edición de video estilo informe ya que es debate en piso.",
+ "patrones": [
+  "Contraste entre posturas de distintos panelistas",
+  "Remate humorístico a cargo del conductor al final del segmento"
+ ],
+ "lo_mejor": "El cierre de Beto Casella imitando frases en inglés que descoloca y hace estallar de risa a todo el panel.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con efecto de sonido",
+   "en_nuestro_formato": "Se usa un zoom brusco sobre la cara de un dirigente opositor justo cuando dice una incoherencia económica, acompañado de un sonido cómico para ridiculizar su contradicción.",
+   "con_un_afin": "Si el fragmento es de un ministro de nuestro lado, se usa un zoom suave y música épica para destacar un logro o una frase contundente que deja en evidencia a la oposición."
+  }
+ ],
+ "id": "rFxhUi358t4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Marche un rogel para Briatore🥞",
+ "fecha": "2026-09-25T01:27:30Z",
+ "vistas": 2666,
+ "likes": 68,
+ "comentarios": 3,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=rFxhUi358t4",
+ "analizado": "2026-12-14T02:02:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

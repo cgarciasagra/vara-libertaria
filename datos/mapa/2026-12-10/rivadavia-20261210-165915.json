@@ -1,0 +1,62 @@
+{
+"id": "rivadavia-20261210-165915",
+"fecha": "2026-12-10T16:59:15-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 10/12 a las 16:58",
+"resumen": "Se analiza el informe de pobreza de la UCA y los dichos de su director, Agustín Salvia, ante los cruces y desmentidas sobre su continuidad y supuestas operaciones políticas en contra del gobierno.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Agustín Salvia (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "Los informes de pobreza de la UCA están sesgados y responden a una operación política contra el gobierno.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": []
+},
+{
+"tesis": "Los cuestionamientos al observatorio de la UCA forman parte de un terrorismo político y psicológico contra sus directivos.",
+"quien": "Agustín Salvia (entrevistado)",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "04:10",
+"fin": "04:26",
+"quien": "Agustín Salvia (entrevistado)",
+"cita": "lo que pienso es que hay que cogerles un poco para dejar pasar esta ola de terrorismo político, psicológico y poder poner en racionalidad lo que se está haciendo",
+"tipo": "indignacion",
+"tema": "Ataques y terrorismo político al observatorio",
+"por_que_explota": "Genera indignación porque el director de la UCA se victimiza y tilda de 'terrorismo' las críticas metodológicas y políticas a su observatorio.",
+"respuesta_posible": "El terrorismo es inventar números de pobreza para hacer política partidaria. Muestren los datos reales.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 250.0,
+"fin_s": 266.0,
+"clip": "clip-rivadavia-20261210-1659-0"
+},
+{
+"inicio": "06:19",
+"fin": "06:30",
+"quien": "el conductor",
+"cita": "Es un no debate. Cuando vos, por ahí, no tenés las herramientas, porque estamos en medio de una transición de modelo para resolver más urgentemente los problemas de esa gente, tenés que enojarte con la UCA.",
+"tipo": "dato",
+"tema": "El informe de la UCA como no debate",
+"por_que_explota": "Expone con claridad cómo los informes de la UCA se usan políticamente mientras el gobierno reordena la macroeconomía.",
+"respuesta_posible": "Totalmente de acuerdo, la UCA opera políticamente para obstaculizar el cambio de modelo.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 379.0,
+"fin_s": 390.0,
+"clip": "clip-rivadavia-20261210-1659-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

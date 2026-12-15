@@ -1,0 +1,117 @@
+{
+ "tema": "Gadi Eisenkot busca apoyos en Israel para formar gobierno y desplazar a Benjamin Netanyahu",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Israel se dirige hacia un gobierno en minoría. Gadi Eisenkot, el líder del partido liberal Yesh Atid...",
+  "visual": "Conductora en estudio frente a un mapa con gráficos de conexiones políticas",
+  "tipo": "conflicto",
+  "por_que_engancha": "Plantea de entrada una crisis institucional inminente y un desafío político de alto voltaje."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el conflicto de Eisenkot buscando apoyos contra Netanyahu."
+  },
+  {
+   "seg": 17,
+   "funcion": "contexto",
+   "que_pasa": "Muestra imágenes de archivo de Eisenkot y la situación parlamentaria."
+  },
+  {
+   "seg": 42,
+   "funcion": "prueba",
+   "que_pasa": "Declara el presidente Isaac Herzog pidiendo consenso y gobierno estable."
+  },
+  {
+   "seg": 139,
+   "funcion": "giro",
+   "que_pasa": "Analiza si un gobierno en minoría sería viable y entrevista a la periodista Maya Siminovich."
+  },
+  {
+   "seg": 200,
+   "funcion": "remate",
+   "que_pasa": "Conclusión de la periodista sobre la imposibilidad de estabilidad y los intereses cruzados."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 160,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución periodística firme, institucional y expositiva"
+ },
+ "recursos": [
+  "tapas con zócalos de noticias",
+  "archivos de video de actos políticos",
+  "entrevista a corresponsal en videollamada",
+  "mapas y gráficos de fondo"
+ ],
+ "tono": "Informativo, analítico y tenso",
+ "remate": "No, no puede ser estable de ninguna de las maneras.",
+ "que_comentan": "Apoyos fervorosos a Eisenkot por parte de algunos usuarios y rechazo visceral calificándolo de traidor o militarista.",
+ "formula": "Crisis política de alto impacto + testimonios de líderes + análisis de corresponsal sobre la inviabilidad del gobierno",
+ "por_que_funciono": "Aborda un tema de máxima actualidad internacional con alta tensión de poder, combinando declaraciones oficiales y análisis de calle.",
+ "chicanas": [
+  {
+   "texto": "Retirar a Netanyahu tampoco significa él como algo perverso y él solo... él es como representante de una política fallida, corrupta y todo tipo de otros calificativos.",
+   "autor": "Maya Siminovich (Periodista)",
+   "blanco": "Benjamin Netanyahu",
+   "minuto": "2:15",
+   "contexto": "Analizando si la caída de Netanyahu resolvería la inestabilidad israelí",
+   "tipo": "comparacion",
+   "por_que_funciona": "Resume en pocos adjetivos duros el juicio político acumulado sobre el líder israelí."
+  }
+ ],
+ "transcripcion": "[0:00] Israel se dirige hacia un gobierno en minoría. Gadi Eisenkot, el líder del partido liberal Yesh Atid, anunció en la noche del domingo... [0:43] Y con el pedido de Eisenkot se activó el proceso constitucional... [1:05] El pueblo de Israel ha soportado demasiado en los últimos años... [2:00] No, no puede ser estable de ninguna de las maneras.",
+ "publico": {
+  "que_dispara": "El futuro político de Israel y el rol de los líderes enfrentados",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Cibernautas críticos",
+    "que_los_enoja": "Consideran que Eisenkot y Herzog son traidores que no negocian con terroristas",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden la presidencia y el gobierno de Eisenkot como cambio necesario",
+  "pelea": "Discusión sobre si un militar sustituye a otro o si representan una traición al Estado",
+  "palabras_del_publico": [
+   "VISCA EISENKOT",
+   "TRAITORS",
+   "ISRAEL DON'T NEGOTIATE WITH TERRORIST"
+  ],
+  "que_se_compartte": "La posibilidad real de caída de Netanyahu",
+  "humor": "Sin humor relevante en los comentarios"
+ },
+ "miniatura": {
+  "texto": "EISENKOT BUSCA APOYOS PARA SACAR A NETANYAHU",
+  "palabras": 7,
+  "cara": "Gadi Eisenkot hablando con expresión seria frente al atril",
+  "encuadre": "Plano medio con banderas de Israel de fondo y logo de Canal 26",
+  "colores": "Azul marino, blanco, rojo y letras blancas sobre franja roja",
+  "recursos": [
+   "bandera de Israel",
+   "franja inferior roja con texto en blanco",
+   "logo del canal en la esquina superior derecha"
+  ],
+  "por_que_hace_tocar": "Muestra al protagonista de la noticia en una disputa de poder directa y titula con un objetivo explosivo: sacar al líder actual."
+ },
+ "id": "2pUUi-E4aCg",
+ "canal": "Canal 26",
+ "canal_id": "UCrpMfcQNog595v5gAS-oUsQ",
+ "bando": "",
+ "titulo": "🇮🇱 ISRAEL | Eisenkot busca apoyos para desplazar a Netanyahu del poder",
+ "fecha": "2026-12-08T19:00:31Z",
+ "vistas": 36101,
+ "likes": 56,
+ "comentarios": 21,
+ "dur": 176,
+ "formato": "corto",
+ "x": 13.82,
+ "x_debate": 0.66,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 4,
+ "url": "https://www.youtube.com/watch?v=2pUUi-E4aCg",
+ "analizado": "2026-12-13T17:37:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

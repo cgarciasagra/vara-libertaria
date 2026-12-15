@@ -1,0 +1,118 @@
+{
+ "es_informe": true,
+ "tema": "critica con humor a una cancion politica",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del tema con comentarios picantes"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "debate en la mesa sobre el hit y los gestos"
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "momento bizarro con intervencion en vivo"
+  }
+ ],
+ "apertura": "arranca con la panelista cantando con energia y un cartel superior para capturar la atencion inmediata",
+ "cierre": "termina con el panelista mayor cantando la cancion ironicamente mientras se mueve por el estudio",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 6,
+   "disparador": "quiero salir primero quiero que ponga huevos hoy tenes que ganar",
+   "preparacion": "primer plano con expresiones exageradas y cantando con fuerza",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "musica pop de fondo y voz cantando",
+   "texto_pantalla": "QUIERO SALIR PRIMERO PONGA HUEVOS HOY TENES QUE GANAR",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "la intensidad con la que canta un tema futbolero en un programa de espectaculos",
+   "intensidad": 4
+  },
+  {
+   "t": 7,
+   "dur": 5,
+   "disparador": "no esta bueno el ritmo segundo",
+   "preparacion": "corte al panelista respondiendo y otro panelista opinando",
+   "recursos": [
+    "cartel",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "¿NO? ESTA BUENO EL RITMO SEGUNDO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "el contraste entre la opinion seria y el ritmo absurdo",
+   "intensidad": 3
+  },
+  {
+   "t": 24,
+   "dur": 4,
+   "disparador": "un manto de piedad que estamos hablando de cristo ahora",
+   "preparacion": "la panelista se levanta y camina por la mesa gesticulando",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "UN MANTO DE PIEDAD QUE ESTAMOS HABLANDO DE CRISTO AHORA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "mete un tema religioso de la nada en medio de una discusion bizarra",
+   "intensidad": 4
+  },
+  {
+   "t": 54,
+   "dur": 8,
+   "disparador": "voy a buscar la camperita porque hace mucho frio",
+   "preparacion": "el panelista mayor se levanta simulando buscar abrigo con 25 grados",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "musica festiva",
+   "texto_pantalla": "VOY A BUSCAR LA CAMPERITA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "la actuacion exagerada del frio para no escuchar el tema",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica alegre de television que sube y baja segun el remate del panel",
+ "ritmo": "rapido, cambia de plano y de recurso cada 3 a 5 segundos para mantener el dinamismo",
+ "patrones": [
+  "carteles de texto en pantalla sincronizados con las palabras clave",
+  "zooms para remarcar reacciones exageradas"
+ ],
+ "lo_mejor": "cuando el panelista mayor se levanta a buscar la camperita simulando frio en pleno estudio para bardear la cancion",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_in",
+   "en_nuestro_formato": "mostrar a un dirigente opositor diciendo que 'la economia esta repuntando' y meterle un zoom brusco con cartel de 'FANTASIA K' y sonido de grillos.",
+   "con_un_afin": "usar un fragmento de un diputado nuestro explicando datos claros, sumandole graficos limpios y aplausos de fondo para darle autoridad."
+  }
+ ],
+ "id": "BXfmDMp5ljk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El hit del verano😎",
+ "fecha": "2026-11-14T01:18:11Z",
+ "vistas": 3999,
+ "likes": 100,
+ "comentarios": 2,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=BXfmDMp5ljk",
+ "analizado": "2026-12-13T22:56:01-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

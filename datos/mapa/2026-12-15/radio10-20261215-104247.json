@@ -1,0 +1,44 @@
+{
+"id": "radio10-20261215-104247",
+"fecha": "2026-12-15T10:42:47-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 10:39",
+"resumen": "En el programa Todo es posible de Radio 10, Pablo Dugan entrevista a Sandra Yala, ex jefa del departamento médico del PAMI Santa Cruz, quien denuncia supuestos hechos de corrupción, pedidos de coimas y irregularidades en contrataciones vinculadas a funcionarios de La Libertad Avanza.",
+"hablantes": [
+"el conductor",
+"la entrevistada"
+],
+"argumentos": [
+{
+"tesis": "Hay un esquema de corrupción y encubrimiento en el PAMI Santa Cruz vinculado a La Libertad Avanza.",
+"quien": "la entrevistada",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"6.800.000"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:21",
+"fin": "06:45",
+"quien": "Sandra Yala",
+"cita": "Y, mira, sinceramente, si hace veros eso es muy complicado, muy complicado, pero es una palabra compleja, no la puedo, yo no puedo determinar eso, están cuestionamientos de investigación, y sería muy poco complicado. Pero, pero, ¿cómo sensación tuya? Y tengo mis dudas, tengo mis dudas, no te puedo acelerar, tengo mis dudas.",
+"tipo": "indignacion",
+"tema": "Dudas sobre la muerte en PAMI",
+"por_que_explota": "El conductor y la entrevistada intentan instalar sospechas oscuras sobre un suicidio, comparándolo tendenciosamente con el caso Nisman para golpear al oficialismo.",
+"respuesta_posible": "Buscan politizar una tragedia personal y estirar operaciones berretas porque la gestión les molesta.",
+"nota": 7,
+"linea": 9,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 381.0,
+"fin_s": 405.0,
+"clip": "clip-radio10-20261215-1042-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

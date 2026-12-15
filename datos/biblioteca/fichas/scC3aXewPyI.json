@@ -1,0 +1,209 @@
+{
+ "tema": "Entrevista polémica donde un exfuncionario oficialista discute con un periodista sobre recesión, economía y datos de pobreza",
+ "es_politico": true,
+ "gancho": {
+  "texto": "No le creo un carajo a la encuesta de la UCA, si me la mandás, la imprimo y la pongo en el baño de papel higiénico.",
+  "visual": "Pantalla dividida con el entrevistado arriba y el entrevistador abajo con auriculares.",
+  "tipo": "indignacion",
+  "por_que_engancha": "Usa una frase sumamente descalificadora y escatológica contra un estudio de referencia sobre pobreza, generando rechazo y curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El entrevistador arremete contra la encuesta de la UCA con una frase fuerte."
+  },
+  {
+   "seg": 8,
+   "funcion": "contexto",
+   "que_pasa": "El economista invitado explica su visión técnica sobre la recesión y el crecimiento en los últimos meses."
+  },
+  {
+   "seg": 30,
+   "funcion": "escalada",
+   "que_pasa": "Comienzan a comparar administraciones pasadas (Cristina, Alberto, Macri) con la actual."
+  },
+  {
+   "seg": 55,
+   "funcion": "giro",
+   "que_pasa": "El entrevistador frena al invitado, lo acusa de hacer 'cherry picking' con los datos y de defender un relato."
+  },
+  {
+   "seg": 118,
+   "funcion": "remate",
+   "que_pasa": "El invitado responde furioso desacreditando las preguntas y defendiendo que al gobierno le va bien."
+  },
+  {
+   "seg": 135,
+   "funcion": "cierre",
+   "que_pasa": "El conductor sentencia que Argentina es 'la fábrica de pobres'."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 130,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Agresiva, cortante, con tono de confrontación permanente y cierta altanería."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtítulos dinámicos resaltados en amarillo",
+  "zooms y cortes en la conversación cruzada",
+  "zócalos con nombres y cargos"
+ ],
+ "tono": "Agresivo y confrontativo",
+ "remate": "No le creo un carajo a la encuesta de la UCA, si me la mandás, la imprimo y la pongo en el baño de papel higiénico.",
+ "que_comentan": "El público opositor y general se indigna fuertemente con la soberbia, las formas y las respuestas del entrevistado, acusándolo de estar borracho, negador y desconectado de la realidad.",
+ "formula": "Insulto o descalificación a un estudio oficial/social + choque de datos entre gestiones + discusión sobre si al gobierno le va bien mientras al pueblo le va mal.",
+ "por_que_funciono": [
+  "Generó alto nivel de indignación por la soberbia y las formas del invitado.",
+  "Toca un tema ultra sensible (pobreza y recesión) contrastando la visión oficial con el sufrimiento diario.",
+  "El intercambio cruzado de insultos y chicanas mantuvo la tensión de principio a fin."
+ ],
+ "chicanas": [
+  {
+   "texto": "No le creo un carajo a la encuesta de la UCA, si me la mandás, la imprimo y la pongo en el baño de papel higiénico.",
+   "autor": "Conductor",
+   "blanco": "Encuesta de la UCA",
+   "minuto": "0:00",
+   "contexto": "Inicio de la charla sobre pobreza",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa una metáfora vulgar y directa para invalidar un indicador social."
+  },
+  {
+   "texto": "¿Vos sabés cuántos meses de recesión tuvo Cristina Fernández de Kirchner? Se pasó más de la mitad del gobierno en recesión.",
+   "autor": "Sebastián Galiani",
+   "blanco": "Cristina Fernández de Kirchner",
+   "minuto": "0:30",
+   "contexto": "Discusión sobre recesión económica",
+   "tipo": "comparacion",
+   "por_que_funciona": "Recurre al 'Ah, pero Cristina' para justificar o minimizar la situación actual."
+  },
+  {
+   "texto": "Usted toma los datos... cherry picking creo que le dicen, ¿no?, a tomar el dato de los diez que está mal, toma el único que le parece que está bien.",
+   "autor": "Conductor",
+   "blanco": "Sebastián Galiani",
+   "minuto": "1:00",
+   "contexto": "Sobre las proyecciones del presupuesto",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone con un término técnico que el invitado manipula los datos convenientes."
+  },
+  {
+   "texto": "Me llamaste para dar tus datos de que el gobierno está mal o para escucharme a mí? Al gobierno le va bien.",
+   "autor": "Sebastián Galiani",
+   "blanco": "Conductor",
+   "minuto": "1:25",
+   "contexto": "Discusión sobre la marcha de la economía",
+   "tipo": "otra",
+   "por_que_funciona": "Refleja la intolerancia a la repregunta y la defensa cerrada del relato oficial."
+  },
+  {
+   "texto": "La Argentina es... se llama, no se debería llamar Argentina, se debería llamar 'La fábrica de pobres'.",
+   "autor": "Conductor",
+   "blanco": "Argentina / Modelo económico",
+   "minuto": "1:35",
+   "contexto": "Cierre del debate económico",
+   "tipo": "exageracion",
+   "por_que_funciona": "Crea un apodo contundente y desolador para sintetizar el fracaso estructural del país."
+  }
+ ],
+ "transcripcion": "[0:00] No le creo un carajo a la encuesta de la UCA, si me la mandás, la imprimo y la pongo en el baño de papel higiénico. [0:08] Se dice que hay una recesión técnica cuando dos trimestres desestacionalizados dan caída, y eso ocurrió, [0:15] pero lo que sí es cierto también es que en los últimos dos meses de este trimestre, agosto y septiembre dieron crecimiento, y septiembre dio crecimiento alto, [0:26] y ya estamos afuera de la recesión, ¿me entendés lo que estoy diciendo? [0:30] Acá cuando hablan de recesión, ¿vos sabés cuántos meses de recesión tuvo Cristina Fernández de Kirchner? [0:35] Tuvo tres recesiones en su último gobierno, se pasó más de la mitad del gobierno en recesión. [0:41] ¿Sabés cuánta recesión tuvo Alberto Fernández? El presidente Macri también se pasó dos años en recesión. [0:48] El presidente Milei, si las cosas siguen más o menos bien, van a haber estado solo dos trimestres en recesión. [0:55] Por ejemplo, Cristina... Cristina Fernández, déjame terminar... [1:00] Usted dice que no tenemos perspectiva, pero usted toma los datos, cherry picking creo que le dicen, ¿no?, a tomar el dato de los diez que está mal, toma el único que le parece que está bien. [1:10] El proyecto de presupuesto 2026 tiene una estimación de crecimiento del 5% y una inflación del 10,1%. [1:18] ¿Pero qué carajo importa? ¿Cómo que qué carajo importa? [1:21] El presupuesto no es un dato de la economía. ¿Me llamaste para dar tus datos de que el gobierno está mal o para escucharme a mí? [1:29] Al gobierno le va bien, y lo que yo te quiero decir es que no sabés economía y que al gobierno no le va tan mal. [1:35] La Argentina es... se llama, no se debería llamar Argentina, se debería llamar 'La fábrica de pobres'. [1:42] La democracia argentina es una fábrica de pobres, y la única forma de terminar con eso es cambiar el modelo, como lo está cambiando este gobierno, [1:51] y eso no se va a lograr en dos años ni en cuatro, va a tardar 12 años. [1:55] ¿Qué hacemos con los datos de la UCA que hablan de una pobreza solapada que, bien medida, debería estar en el 45% en estos momentos? [2:03] No le creo un carajo a la encuesta de la UCA, si me la mandás, la imprimo y la pongo en el baño de papel higiénico.",
+ "afirmaciones": [
+  {
+   "texto": "Agosto y septiembre dieron crecimiento, y septiembre dio crecimiento alto, y ya estamos afuera de la recesión.",
+   "quien": "Sebastián Galiani",
+   "minuto": "0:21",
+   "dato": "Crecimiento en agosto y septiembre",
+   "se_puede_contrastar": true,
+   "con_que": "Datos oficiales del EMAE del INDEC"
+  },
+  {
+   "texto": "Cristina Fernández de Kirchner tuvo tres recesiones en su último gobierno, se pasó más de la mitad del gobierno en recesión.",
+   "quien": "Sebastián Galiani",
+   "minuto": "0:35",
+   "dato": "Tres recesiones / mitad del mandato",
+   "se_puede_contrastar": true,
+   "con_que": "Series históricas del PBI del INDEC"
+  },
+  {
+   "texto": "El proyecto de presupuesto 2026 tiene una estimación de crecimiento del 5% y una inflación del 10,1%.",
+   "quien": "Conductor",
+   "minuto": "1:10",
+   "dato": "5% crecimiento y 10,1% inflación",
+   "se_puede_contrastar": true,
+   "con_que": "Mensaje de Ley de Presupuesto oficial"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La economía ya salió de la recesión y las caídas pasadas fueron peores en otros gobiernos.",
+   "quien": "Sebastián Galiani",
+   "datos_citados": [
+    "Meses de recesión en gobiernos de Cristina Kirchner, Macri y Alberto Fernández"
+   ]
+  },
+  {
+   "tesis": "El gobierno actual profundiza la pobreza y los datos oficiales o proyecciones oficiales son cuestionables o dibujados.",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Encuesta de la UCA",
+    "Estimaciones del presupuesto 2026"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La frase prepotente del invitado, la defensa incondicional de que 'al gobierno le va bien' y la desestimación de la pobreza.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Público opositor y general en comentarios",
+    "que_los_enoja": "Que nieguen la realidad de la calle, la indigencia, la suba del desempleo y la falta de empatía diciendo que 'al gobierno le va bien'.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan de su estado, sugiriendo que está alcoholizado o drogado ('mercado', 'vodka', 'en pedo'), y contrastan su teoría con la realidad de la calle y los comercios cerrados.",
+  "pelea": "Discuten sobre si la recesión terminó o si es un ajuste cruel que destruye a la sociedad, y sobre la validez de los datos oficiales frente a la experiencia cotidiana.",
+  "palabras_del_publico": [
+   "al gobierno le va bien",
+   "al pueblo le va mal",
+   "borracho",
+   "en pedo",
+   "soberbio",
+   "fábrica de pobres",
+   "ah pero Cristina",
+   "desconectado"
+  ],
+  "que_se_compartte": "El fragmento donde niega la encuesta de la UCA y el momento en que afirma que 'al gobierno le va bien'.",
+  "humor": "Ironizan diciendo que el invitado está bajo los efectos del alcohol o drogas ('mercado', 'vodka en sangre') y bromean con las proyecciones a 12 años."
+ },
+ "miniatura": {
+  "texto": "USTEDES NO SABEN NADA DE ECONOMÍA, AL GOBIERNO LE VA BIEN",
+  "palabras": 11,
+  "cara": "Sebastián Galiani sonriendo ampliamente",
+  "encuadre": "Primer plano",
+  "colores": "Fondo gris/marrón con letras blancas y recuadros en rojo y negro",
+  "recursos": [
+   "Zócalo de identificación",
+   "Texto grande en placa central"
+  ],
+  "por_que_hace_tocar": "Genera bronca inmediata ver a un funcionario sonriendo y afirmando que 'al gobierno le va bien' en medio de una crisis percibida como grave."
+ },
+ "id": "scC3aXewPyI",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "INSÓLITO | Negó la recesión de Milei e insultó a El Destape: \"No saben nada de economía\"",
+ "fecha": "2026-11-25T08:30:38Z",
+ "vistas": 100763,
+ "likes": 1964,
+ "comentarios": 530,
+ "dur": 131,
+ "formato": "corto",
+ "x": 6.31,
+ "x_debate": 1.78,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=scC3aXewPyI",
+ "analizado": "2026-12-13T03:45:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

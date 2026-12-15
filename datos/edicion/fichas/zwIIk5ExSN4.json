@@ -1,0 +1,146 @@
+{
+ "es_informe": true,
+ "tema": "Resumen humorístico de Bendita del 4 de diciembre",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del programa con estilo de revista gráfica y música alegre."
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre el padre que se quedó dormido y faltó al acto escolar."
+  },
+  {
+   "t": 55,
+   "tramo": "escalada",
+   "que_pasa": "Informe sobre Ruggeri contando el embarazo de su hija antes que ella."
+  },
+  {
+   "t": 111,
+   "tramo": "remate",
+   "que_pasa": "Página de humor sobre Pagani y el número 414."
+  },
+  {
+   "t": 135,
+   "tramo": "cierre",
+   "que_pasa": "Despedida de la conductora y cierre del resumen."
+  }
+ ],
+ "apertura": "Arranca con gráficos de revista y música rápida, presentando los títulos de la edición para atrapar al espectador de inmediato.",
+ "cierre": "Termina con la conductora despidiendo el programa en vivo, invitando a ver la próxima emisión y cerrando con el logo clásico.",
+ "chistes": [
+  {
+   "t": 15,
+   "dur": 3,
+   "disparador": "La panelista acusa al padre de vivir en Narnia.",
+   "preparacion": "Se pausa la imagen sobre la panelista hablando con seriedad.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de estallido",
+   "texto_pantalla": "¡VIVE EN NARNIA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Combina una frase exagerada con un cartel burbuja que aparece de golpe.",
+   "intensidad": 3
+  },
+  {
+   "t": 39,
+   "dur": 3,
+   "disparador": "El panelista defiende al padre y discute con sus compañeros.",
+   "preparacion": "Se enfoca al panelista gesticulando exaltado en defensa del padre.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de sonido cómico",
+   "texto_pantalla": "¡EL DEFENSOR!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Bautiza al panelista con un título irónico en medio de su discurso.",
+   "intensidad": 3
+  },
+  {
+   "t": 50,
+   "dur": 4,
+   "disparador": "Horacio Pagani niega haber ido a actos escolares y se toca la nariz.",
+   "preparacion": "La conductora lo acusa de mentiroso mientras él se defiende.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de bocina",
+   "texto_pantalla": "¡LA NARIZ!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Se burla de sus gestos corporales sugiriendo que miente.",
+   "intensidad": 4
+  },
+  {
+   "t": 109,
+   "dur": 3,
+   "disparador": "Ruggeri cuenta que él blanqueó el embarazo antes que su hija.",
+   "preparacion": "El panelista justifica al abuelo buchón frente a todos.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de sorpresa",
+   "texto_pantalla": "¡ABUELO BUCHÓN!",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Pone un título directo que resume la actitud mandada al frente de Ruggeri.",
+   "intensidad": 4
+  },
+  {
+   "t": 120,
+   "dur": 5,
+   "disparador": "Pagani se confunde y dice que jugaba al 414 toda la vida.",
+   "preparacion": "Pagani discute sobre la quiniela y la repetición del número.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "¡SE LO PERDIÓ!",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Exhibe la confusión numérica del panelista con subtítulos y primer plano.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop alegre y de ritmo acelerado constante de fondo, con efectos de sonido puntuales en cada chiste.",
+ "ritmo": "Muy dinámico, cambia de elemento visual cada 3 o 4 segundos mediante carteles, zooms y placas.",
+ "patrones": [
+  "Uso constante de carteles en forma de burbuja de cómic",
+  "Zoom brusco sobre las caras de los panelistas en momentos clave",
+  "Títulos paródicos para cada bloque o segmento"
+ ],
+ "lo_mejor": "El momento en que Pagani se confunde con el número de quiniela y discute enojado, realzado con carteles y primer plano.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_brusco",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que la economía está destruida, aplicar zoom brusco y un cartel que diga 'DATO FALSO' con sonido de error.",
+   "con_un_afin": "Si habla un diputado de nuestro lado, mostrarlo con un cartel que valide su propuesta con datos oficiales en pantalla, sin burlas."
+  }
+ ],
+ "id": "zwIIk5ExSN4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del viernes 4 de diciembre: ¡el padre que se quedó dormido!",
+ "fecha": "2026-12-05T02:25:57Z",
+ "vistas": 672,
+ "likes": 13,
+ "comentarios": 0,
+ "dur": 111,
+ "url": "https://www.youtube.com/watch?v=zwIIk5ExSN4",
+ "analizado": "2026-12-14T06:58:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

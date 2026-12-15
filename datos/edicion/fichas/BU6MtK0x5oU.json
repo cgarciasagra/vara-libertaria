@@ -1,0 +1,76 @@
+{
+ "es_informe": false,
+ "tema": "Debate de panelistas sobre declaraciones televisivas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista introduce un tema sobre dichos de Carmen Barbieri."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Se debate sobre el pasado televisivo y dichos polémicos."
+  },
+  {
+   "t": 32,
+   "tramo": "escalada",
+   "que_pasa": "Aparición de anécdotas de archivo y risas en el panel."
+  },
+  {
+   "t": 46,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre el contexto de la televisión de antes."
+  },
+  {
+   "t": 134,
+   "tramo": "cierre",
+   "que_pasa": "Reflexión final del panel sobre las actitudes actuales."
+  }
+ ],
+ "apertura": "Arranca con un panelista hablando a cámara sobre una anécdota pasada, buscando la reacción inmediata del resto.",
+ "cierre": "Termina con una reflexión humorística y picante del panel sobre los códigos de la televisión.",
+ "chistes": [
+  {
+   "t": 35,
+   "dur": 5,
+   "disparador": "Cuenta que el Vasco pedía un trío con Carmen Barbieri.",
+   "preparacion": "Silencio y asombro generalizado en el panel.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "Efecto de sorpresa",
+   "sonido": "Risas y gritos de asombro",
+   "texto_pantalla": "UN TRÍO CON CARMEN BARBIERI",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre el personaje y la anécdota bizarra.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de cortina televisiva de fondo.",
+ "ritmo": "Dinámico, con cortes y reacciones rápidas de los panelistas.",
+ "patrones": [
+  "Contraste entre anécdota escandalosa y reacción del panel"
+ ],
+ "lo_mejor": "La reacción colectiva de sorpresa ante la anécdota desopilante.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco",
+   "en_nuestro_formato": "Zoom brusco a un opositor diciendo algo absurdo sobre la economía para ridiculizar su contradicción.",
+   "con_un_afin": "Usar el zoom en un funcionario oficialista para destacar un anuncio de baja de impuestos o superávit con solemnidad."
+  }
+ ],
+ "id": "BU6MtK0x5oU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Parece que el tiempo pasado no fue mejor😬",
+ "fecha": "2026-09-17T00:27:49Z",
+ "vistas": 2134,
+ "likes": 79,
+ "comentarios": 0,
+ "dur": 116,
+ "url": "https://www.youtube.com/watch?v=BU6MtK0x5oU",
+ "analizado": "2026-12-14T04:21:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

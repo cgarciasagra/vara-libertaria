@@ -1,0 +1,108 @@
+{
+ "es_informe": true,
+ "tema": "El método Scaloni y las lágrimas de los famosos en TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre el liderazgo y Scaloni"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Burlas a Edith Hermida por su risa y archivo"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Análisis del documental y la emoción de De Paul"
+  },
+  {
+   "t": 106,
+   "tramo": "remate",
+   "que_pasa": "Momento de lágrimas de Edith y chistes cruzados"
+  }
+ ],
+ "apertura": "Arranca con un debate serio sobre liderazgo deportivo que se rompe de inmediato con una risa y archivo desopilante.",
+ "cierre": "Termina con Edith llorando en pantalla gigante mientras el panel se burla sin piedad y cierra con reflexiones sobre el recambio.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 8,
+   "disparador": "Edith se ríe de un comentario sobre la selección",
+   "preparacion": "Plano general donde se ríe sola en el estudio y archivo de su cara",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_archivo",
+    "efecto_sonido"
+   ],
+   "otro": "cortes rápidos de audio",
+   "sonido": "Risas y efecto de choque",
+   "texto_pantalla": "DE MI IMAGEN",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad del debate con la risa espontánea y el archivo antiguo.",
+   "intensidad": 4
+  },
+  {
+   "t": 20,
+   "dur": 10,
+   "disparador": "El conductor señala que la gente está angustiada y llora",
+   "preparacion": "Plano detalle de panelista riéndose a carcajadas",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "audio de risa grabada",
+   "sonido": "Risas de estudio",
+   "texto_pantalla": "MIENTRAS VOS HABLAS APARECÍ YO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Juega con el contraste entre el drama social y la tomada de pelo en el panel.",
+   "intensidad": 3
+  },
+  {
+   "t": 106,
+   "dur": 12,
+   "disparador": "Muestran a Edith llorando con un pañuelo",
+   "preparacion": "Archivo en pantalla gigante del estudio mientras ella se cubre la cara",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "música sentimental",
+   "sonido": "Música melodramática y llanto exagerado",
+   "texto_pantalla": "VOY A DAR MI ALMA",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone la falsa sensibilidad televisiva con recursos dignos de melodrama barato.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop alegre de cortina y efectos de sonido cómicos según la escena.",
+ "ritmo": "Cambios de plano y recursos cada 5 a 10 segundos, ritmo sostenido.",
+ "patrones": [
+  "Contraste entre discurso solemne y archivo cómico",
+  "Uso de zoom brusco para resaltar reacciones exageradas"
+ ],
+ "lo_mejor": "La transición entre el análisis táctico de la selección y el archivo de Edith Hermida llorando con música dramática.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel + archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que no hay inflación y cortar de golpe a un archivo de él mismo quejándose de los precios en el súper con un cartel que diga 'DATO MATA RELATO'.",
+   "con_un_afin": "Si habla un diputado afín explicando una baja de impuestos, usar zoom suave y gráficos limpios para remarcar el acierto técnico sin ironía."
+  }
+ ],
+ "id": "kfDtZoDn1AI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El método Scaloni🥹🇦🇷",
+ "fecha": "2026-07-21T00:43:21Z",
+ "vistas": 1859,
+ "likes": 44,
+ "comentarios": 0,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=kfDtZoDn1AI",
+ "analizado": "2026-12-14T04:25:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

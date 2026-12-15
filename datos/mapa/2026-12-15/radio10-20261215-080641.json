@@ -1,0 +1,63 @@
+{
+"id": "radio10-20261215-080641",
+"fecha": "2026-12-15T08:06:41-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 08:00",
+"resumen": "El conductor de Radio 10 y el intendente de Villa Gesell, Gustavo Barrera, critican fuertemente al gobierno nacional de Javier Milei por la falta de obras viales en la provincia de Buenos Aires, contrastándolo con las inauguraciones de la gestión de Axel Kicillof. Más adelante, repasan datos sobre caída de empresas y declaraciones del presidente de River.",
+"hablantes": [
+"el conductor",
+"el intendente Gustavo Barrera",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Javier Milei asfixia a la provincia de Buenos Aires y no hace obras, mientras Kicillof inaugura infraestructura.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"74 kilómetros de la Ruta Onsen",
+"21 camas de internación"
+]
+}
+],
+"momentos": [
+{
+"inicio": "04:46",
+"fin": "05:11",
+"quien": "el conductor",
+"cita": "La dicotomía, Gustavo, mientras tenemos un presidente que está vendiendo lo poco que queda de la República Argentina en Estados Unidos y no hace un centímetro de ruta, como hiciste vos. Acá hay un gobernador que está haciendo obras, que apuesta a la salud, que apuesta a la educación, acá que hace poco inauguramos una escuela. Y bueno, esa es la Argentina que queremos.",
+"tipo": "chicana",
+"tema": "Ataque a Milei y elogio a Kicillof",
+"por_que_explota": "Genera indignación en los libertarios porque utiliza un relato opositor clásico para atacar la gestión nacional y militar la figura de Kicillof ocultando el déficit fiscal.",
+"respuesta_posible": "Las rutas se hacen con plata de los impuestos que Milei bajó o reordenó para frenar la inflación, no con déficit y vacunatorios VIP.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 286.0,
+"fin_s": 311.0,
+"clip": "clip-radio10-20261215-0806-0"
+},
+{
+"inicio": "05:21",
+"fin": "05:47",
+"quien": "el intendente Gustavo Barrera",
+"cita": "Y la verdad que es la única oportunidad que tenemos de salir de este entrevero es que Axel sea presidente. Y la verdad que lo vico con mucha gana, con mucha fuerza y tenemos que hacer la mejor gestión posible, la mejor performada posible para las próximas elecciones y sacar a la derecha que está destruyendo al país. Un desastre lo que están haciendo.",
+"tipo": "indignacion",
+"tema": "Campaña anticipada por Kicillof 2027",
+"por_que_explota": "Muestra cómo los intendentes usan los actos oficiales de gestión bonaerense como plataforma exclusiva de campaña política partidaria contra el gobierno nacional.",
+"respuesta_posible": "Gobernaron 16 de los últimos 20 años la provincia y la dejaron detonada, ahora hacen campaña con la plata de los contribuyentes.",
+"nota": 7,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 321.0,
+"fin_s": 347.0,
+"clip": "clip-radio10-20261215-0806-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en la Vendimia Solidaria 2023 por América TV, en un contexto político y electoral agitado",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 107,
+   "dur": 8,
+   "texto": "Yo presido la Comisión de Presupuesto de la Cámara de Diputados, y nosotros hemos sancionado a fines del año pasado un presupuesto para el 2023, que es una ley",
+   "tema": "presupuesto nacional 2023",
+   "tipo": "dato",
+   "dato": "presupuesto 2023 aprobado por ley",
+   "por_que_sirve": "Muestra la autopercepción oficialista de planificación económica en contraste con la realidad inflacionaria posterior.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 227,
+   "dur": 13,
+   "texto": "La Argentina del 2019 era de verdad un país inviable por todos los lados, estaba endeudada de una manera que era imposible de cumplir",
+   "tema": "herencia económica 2019",
+   "tipo": "acusacion",
+   "dato": "deuda externa insostenible heredada de Cambiemos",
+   "por_que_sirve": "Clásico relato kirchnerista para justificar la gestión propia culpando al gobierno anterior.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 323,
+   "dur": 10,
+   "texto": "En el 2021 la Argentina creció un 10 y pico por ciento, en el 2022 creció 5,4",
+   "tema": "crecimiento económico postpandemia",
+   "tipo": "dato",
+   "dato": "crecimiento 10% en 2021 y 5.4% en 2022",
+   "por_que_sirve": "Cifras de rebote estadístico utilizadas para ocultar la pérdida de poder adquisitivo y la inflación galopante.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 426,
+   "dur": 14,
+   "texto": "Las diferencias son de fondo, no son de forma. Después están los problemas de forma: se puede ser educado y no hace falta gritar como se le gritó el otro día al presidente",
+   "tema": "diferencias con la oposición",
+   "tipo": "critica",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la crispación discursiva del propio oficialismo durante los años de gestión.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 511,
+   "dur": 14,
+   "texto": "Los que se oponen a esta política quieren un estado que no exista, lo dicen con todas las letras, algunos hasta hablan de ponerle bombas al Banco Central",
+   "tema": "modelo de estado de la oposición",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Referencia directa a las propuestas de Javier Milei, que luego triunfaría en las elecciones presidenciales.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "Heh4ElZF8P8",
+ "persona": "carlos-heller",
+ "titulo": "Carlos Heller en la Vendimia Solidaria: \"Con la oposición las diferencias son de fondo\"",
+ "canal": "América TV",
+ "fecha": "2023-03-05",
+ "vistas": 479,
+ "dur": 370,
+ "url": "https://www.youtube.com/watch?v=Heh4ElZF8P8",
+ "analizado": "2026-12-14T22:03:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

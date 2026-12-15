@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Axel Kicillof hablando en C5N sobre el crimen del colectivero en La Matanza y las protestas, 2023.",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 1302,
+   "dur": 7,
+   "texto": "estigar a fondo para entender qué pasó, porque esto no parece un robo a un colectivo.",
+   "tema": "Crimen del colectivero",
+   "tipo": "prediccion",
+   "dato": null,
+   "por_que_sirve": "Insiste en dudar de la inseguridad común para instalar teorías conspirativas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 1306,
+   "dur": 12,
+   "texto": "Un colectivo en un barrio popular, un colectivo donde cuatro de la mañana o a la madrugada, no vas a encontrar un botín como para hacer todo ese despliegue.",
+   "tema": "Modalidad del delito",
+   "tipo": "argumento",
+   "dato": null,
+   "por_que_sirve": "Minimiza la violencia cotidiana desligándose de la responsabilidad de la inseguridad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 1318,
+   "dur": 6,
+   "texto": "parecía un robo blindado pero era un colectivo y se llevaron una mochila.",
+   "tema": "Comparación del robo",
+   "tipo": "argumento",
+   "dato": null,
+   "por_que_sirve": "Busca justificar la inacción policial con una narrativa inverosímil.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 3046,
+   "dur": 12,
+   "texto": "Pero qué es lo que se empezó a encontrar? Y bueno, cruzando primero los cartelitos, digamos, que tenían un cartel que era igual de un acto de Patricia Bullrich.",
+   "tema": "Carteles en protesta",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Acusa a la oposición de armar protestas vinculando carteles genuinos de reclamo.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 3105,
+   "dur": 7,
+   "texto": "la gente que agredió al ministro no la conocen. Es raro que en un corte de ruta...",
+   "tema": "Agresión a Berni",
+   "tipo": "duda",
+   "dato": null,
+   "por_que_sirve": "Duda de la bronca real de los trabajadores frente al ministro de seguridad.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "IoN_357nsog",
+ "persona": "axel-kicillof",
+ "titulo": "Kicillof vinculó a Patricia Bullrich con el crimen del colectivero",
+ "canal": "LA NACION",
+ "fecha": "2023-04-05",
+ "vistas": 152452,
+ "dur": 2764,
+ "url": "https://www.youtube.com/watch?v=IoN_357nsog",
+ "analizado": "2026-12-14T00:14:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

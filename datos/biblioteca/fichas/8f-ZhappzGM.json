@@ -1,0 +1,136 @@
+{
+ "tema": "Humillación de River a Independiente con 6 goles y burlas virales",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Encontramos a Gastón Gaudio mezclado entre la gente de River sacándole fotos a Independiente.",
+  "visual": "Captura de un tuit con una foto de Gastón Gaudio mezclado entre hinchas de River",
+  "tipo": "humor",
+  "por_que_engancha": "Usa una figura pública conocida en una situación insólita y humillante para burlarse de un equipo grande."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el tuit de Gastón Gaudio sacando fotos a Independiente."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Muestra memes de internet sobre la derrota de Independiente."
+  },
+  {
+   "seg": 46,
+   "funcion": "remate",
+   "que_pasa": "Cierra con la placa roja de Crónica y los 24 años sin títulos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 135,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "habla rápido, con tono burlón, irónico y canchero propio de Crónica TV"
+ },
+ "recursos": [
+  "captura de tuit",
+  "memes",
+  "placa roja",
+  "zócalos en movimiento",
+  "zoom"
+ ],
+ "tono": "burlón e irónico",
+ "remate": "El millonario está en la final del campeonato y espera por Rosario Central.",
+ "que_comentan": "Los hinchas de otros equipos se burlan de la crisis de Independiente y discuten sobre su grandeza y sequía de títulos.",
+ "formula": "tuit viral de famoso + memes de burla + datos de sequía de títulos con placa roja",
+ "por_que_funciono": "Combina la humillación deportiva de un clásico con humor de redes sociales, memes reconocibles y la estética inconfundible de placa roja de Crónica.",
+ "chicanas": [
+  {
+   "texto": "Es tan pobre que el ex-tenista no se pudo resistir.",
+   "autor": "Presi.Nuka",
+   "blanco": "Gastón Gaudio e Independiente",
+   "minuto": "0:06",
+   "contexto": "Gaudio infiltrado entre hinchas de River",
+   "tipo": "ironia",
+   "por_que_funciona": "Juega con el doble sentido de pobreza económica e futbolística."
+  },
+  {
+   "texto": "¡Vendo máquina mezcladora! No sé qué le pasa ¡No da vueltas!",
+   "autor": "Redes sociales",
+   "blanco": "Independiente",
+   "minuto": "0:34",
+   "contexto": "Carencia de títulos y vueltas olímpicas",
+   "tipo": "doble_sentido",
+   "por_que_funciona": "Usa una mezcladora de cemento para burlarse de que no dan vueltas olímpicas."
+  },
+  {
+   "texto": "¿Usted fuma? Solo cuando juego como equipo grande. Sus pulmones están completamente sanos.",
+   "autor": "Página partidaria de River",
+   "blanco": "Independiente",
+   "minuto": "1:21",
+   "contexto": "Independiente jugando como equipo chico",
+   "tipo": "ironia",
+   "por_que_funciona": "Ironiza sobre la supuesta grandeza actual del club."
+  },
+  {
+   "texto": "INFELICES 25 años",
+   "autor": "Hinchas de Racing",
+   "blanco": "Independiente",
+   "minuto": "1:46",
+   "contexto": "Banderazo aéreo recordando los años sin títulos",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Recuerda de manera hiriente la sequía de campeonatos locales."
+  }
+ ],
+ "transcripcion": "[0:00] Acá dice: 'Encontramos a Gastón Gaudio mezclado entre la gente de River sacándole fotos a Independiente. Es tan pobre que el ex-tenista no se pudo resistir.' [0:10] Recuerdan ustedes por la declaración totalmente insólita, en realidad condenable de Gaudio, marcando que tenía como hobby sacarle fotos a los homeless... [0:30] ¡Vendo máquina mezcladora! Dice, con el escudo de Independiente, 'No sé qué le pasa, ¡no da vueltas!'. [0:46] Ya déjalo ya está muerto. [1:15] ¿Usted fuma? Solo cuando juego como equipo grande. Sus pulmones están completamente sanos. [1:30] Mira, aparece Spider-Man, se está poniendo las gafas y en Poncio a quién ve... [1:46] Infelices 25 años. [2:09] El millonario aplastó 6-1 al rojo en el Monumental. River humilló a Independiente y es finalista.",
+ "publico": {
+  "que_dispara": "La goleada histórica y los años sin títulos de Independiente",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas de Independiente",
+    "que_los_enoja": "Las burlas por la sequía de títulos y la goleada",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan recordando el descenso y la falta de títulos actuales",
+  "pelea": "Sobre si Independiente sigue siendo un equipo grande o un ex club",
+  "palabras_del_publico": [
+   "equipo chico",
+   "ex club",
+   "25 años",
+   "descendieron"
+  ],
+  "que_se_compartte": "Los memes y la cargada de los 25 años sin títulos",
+  "humor": "Chistes sobre la mezcladora y que no dan vueltas olímpicas"
+ },
+ "miniatura": {
+  "texto": "¡VENDO MAQUINA MEZCLADORA! NO SÉ QUÉ LE PASA ¡NO DA VUELTAS!",
+  "palabras": 10,
+  "cara": "ninguna",
+  "encuadre": "plano medio con fondo rojo",
+  "colores": "rojo, blanco, naranja y negro",
+  "recursos": [
+   "escudo de Independiente",
+   "imagen de hormigonera",
+   "logo de canal"
+  ],
+  "por_que_hace_tocar": "Combina un meme absurdo de venta de hormigonera con el escudo del club humillado"
+ },
+ "id": "8f-ZhappzGM",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "River a la final: los mejores memes que reflejan el papelón del \"Rojo\"",
+ "fecha": "2026-12-07T07:52:23Z",
+ "vistas": 53363,
+ "likes": 247,
+ "comentarios": 32,
+ "dur": 137,
+ "formato": "corto",
+ "x": 10.89,
+ "x_debate": 0.61,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 15,
+ "url": "https://www.youtube.com/watch?v=8f-ZhappzGM",
+ "analizado": "2026-12-12T08:45:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

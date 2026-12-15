@@ -1,0 +1,663 @@
+{
+ "reels": [
+  {
+   "id": "20261210-112458-radio-10-habla-de-tres-anos-de",
+   "fecha": "2026-12-10T11:31:32-03:00",
+   "estado": "muestra",
+   "gancho": "Te mintieron durante tres años seguidos. Mirá los datos reales.",
+   "tesis": "Radio 10 habla de tres años de desgracia para ocultar la devastación económica que dejó el kirchnerismo al irse.",
+   "argumentos": [
+    "Pablo Duggan afirma en Radio 10 que se cumplen tres años de desgracia con el gobierno de Milei.",
+    "El kirchnerismo entregó el dólar blue a 990 pesos y el riesgo país en 1.920 puntos en diciembre de 2023.",
+    "Hoy el riesgo país bajó a 911 puntos, la brecha cambiaria al 1,5% y la inflación mensual al 2,2%."
+   ],
+   "datos": [
+    "Inflación mensual de octubre de 2026: 2,2%",
+    "Riesgo país el 9 de diciembre de 2023: 1.920 puntos",
+    "Riesgo país hoy: 911 puntos",
+    "Dólar blue con Alberto Fernández: $990 al irse",
+    "Brecha entre el dólar blue y el oficial: 1,5% hoy"
+   ],
+   "personas": [
+    "pablo-duggan",
+    "alberto-fernandez",
+    "javier-milei"
+   ],
+   "formato": "dato_bomba",
+   "fuente": "M5"
+  },
+  {
+   "id": "20261210-115136-en-radio-10-lloran-tres-anos-d",
+   "fecha": "2026-12-10T11:56:53-03:00",
+   "estado": "muestra",
+   "gancho": "Llevan 3 años llorando default y la realidad los aplastó.",
+   "tesis": "En Radio 10 lloran tres años de gestión mientras los números económicos demuestran que el país mejoró drásticamente.",
+   "argumentos": [
+    "Los medios opositores inventan un balance catastrófico para ocultar el fracaso de su propio gobierno.",
+    "El riesgo país cayó a la mitad en comparación directa con el final de la gestión de Alberto Fernández.",
+    "La única desgracia que lamentan los relatores K es haber perdido el manejo discrecional de la caja."
+   ],
+   "datos": [
+    "Riesgo país el 9 de diciembre de 2023, antes de que asumiera Milei: 1.920 puntos",
+    "Riesgo país hoy: 911 puntos"
+   ],
+   "personas": [
+    "pablo-duggan"
+   ],
+   "formato": "dato_bomba",
+   "fuente": "M5"
+  },
+  {
+   "id": "20261210-121317-el-senado-de-la-provincia-gast",
+   "fecha": "2026-12-10T12:18:39-03:00",
+   "estado": "producido",
+   "gancho": "Queman 414 millones por día en el Senado para sesionar cuatro veces al año.",
+   "tesis": "El Senado de la provincia gasta una fortuna descomunal por día para tener solo cuatro sesiones reales en todo el año.",
+   "argumentos": [
+    "El costo de mantenimiento diario del Senado bonaerense asciende a 414 millones de pesos.",
+    "De seis sesiones en el año, dos fueron actos conmemorativos y solo cuatro trabajaron en leyes."
+   ],
+   "datos": [
+    "414 millones de pesos por día",
+    "seis sesiones en el año, dos de ellas para actos conmemorativos"
+   ],
+   "personas": [
+    "sebastian-pareja",
+    "axel-kicillof"
+   ],
+   "formato": "refuerzo",
+   "fuente": "M8"
+  },
+  {
+   "id": "20261210-122332-el-kirchnerismo-critica-los-ca",
+   "fecha": "2026-12-10T12:28:43-03:00",
+   "estado": "muestra",
+   "gancho": "La destruyeron con los datos. ¿Por qué Kicillof no habla del dólar?",
+   "tesis": "El kirchnerismo critica los cambios en el Banco Central mientras oculta que con su gestión el dólar y la brecha explotaron.",
+   "argumentos": [
+    "El dólar blue subió 1.314% con Alberto Fernández y solo 69% con Milei.",
+    "La brecha cambiaria bajó del 147% al 1,5%."
+   ],
+   "datos": [
+    "Dólar blue con Alberto Fernández: $70 al asumir (10/12/2019) y $990 al irse (9/12/2023): subió 1.314% en 48 meses",
+    "Dólar blue con Milei: de $990 (9/12/2023) a $1.675 hoy: subió 69% en 36 meses",
+    "Brecha entre el dólar blue y el oficial: 147% el 9/12/2023 y 1,5% hoy"
+   ],
+   "personas": [
+    "axel-kicillof"
+   ],
+   "formato": "antes_ahora",
+   "fuente": "N2"
+  },
+  {
+   "id": "20261210-125410-pablo-duggan-califica-de-bocho",
+   "fecha": "2026-12-10T12:57:37-03:00",
+   "estado": "muestra",
+   "gancho": "Duggan llora por el Banco Central. Te dejo los números reales.",
+   "tesis": "Pablo Duggan califica de bochorno el festejo del Gobierno en el Banco Central, ignorando la catástrofe monetaria que dejaron.",
+   "argumentos": [
+    "El kirchnerismo critica los festejos mientras dejó una inflación anual descontrolada y un cepo asfixiante.",
+    "La reforma del Banco Central entierra décadas de emisión desmedida que destruyó el salario."
+   ],
+   "datos": [
+    "Inflación 2023 anual: 211,4%",
+    "Brecha cambiaria al 9/12/2023: 147%"
+   ],
+   "personas": [
+    "pablo-duggan"
+   ],
+   "formato": "pausa_rebate",
+   "fuente": "M7",
+   "tipos": [
+    "gancho",
+    "clip",
+    "frase",
+    "frase",
+    "frase",
+    "golpe",
+    "cierre"
+   ]
+  },
+  {
+   "id": "20261210-142731-pablo-duggan-califica-el-gobie",
+   "fecha": "2026-12-10T14:30:42-03:00",
+   "estado": "muestra",
+   "gancho": "Duggan dice que vivimos un infierno. El riesgo país bajó a la mitad.",
+   "tesis": "Pablo Duggan califica el gobierno de Milei como tres años de desgracia pero los indicadores de riesgo país demuestran lo contrario.",
+   "argumentos": [
+    "Duggan ataca la gestión calificándola de desgracia en Radio 10.",
+    "El riesgo país se redujo a menos de la mitad pasando de 1.920 puntos a 911."
+   ],
+   "datos": [
+    "Riesgo país hoy: 911 puntos",
+    "Riesgo país el 9 de diciembre de 2023: 1.920 puntos"
+   ],
+   "personas": [
+    "pablo-duggan",
+    "javier-milei"
+   ],
+   "formato": "dato_bomba",
+   "fuente": "M7",
+   "tipos": [
+    "gancho",
+    "clip",
+    "frase",
+    "comparacion",
+    "frase",
+    "golpe",
+    "cierre"
+   ]
+  },
+  {
+   "id": "20261210-145739-la-cupula-de-la-policia-bonaer",
+   "fecha": "2026-12-10T15:02:53-03:00",
+   "estado": "muestra",
+   "gancho": "El conductor de Rivadavia destapó el robo de viandas en la bonaerense.",
+   "tesis": "La cúpula de la policía bonaerense operaba una red de corrupción robándole las viandas y la mitad de las horas extras a sus propios subordinados.",
+   "argumentos": [
+    "Seis altos jefes de la policía bonaerense fueron detenidos por liderar una asociación ilícita.",
+    "Se quedaban con el 50% de las horas extras y hasta la comida de los subalternos."
+   ],
+   "datos": [
+    "Seis altos jefes de la policía bonaerense detenidos este jueves",
+    "Se quedaban con el 50% de las horas extras de sus subordinados",
+    "Se robaban las viandas destinadas al personal subordinado para repartir a su familia"
+   ],
+   "personas": [
+    "conductor-rivadavia"
+   ],
+   "formato": "detras",
+   "fuente": "M0",
+   "tipos": [
+    "gancho",
+    "clip",
+    "dato",
+    "titular",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-rivadavia-mediodia-20261210-1444-0"
+   ]
+  },
+  {
+   "id": "20261210-195952-el-gobierno-elimino-por-dnu-la",
+   "fecha": "2026-12-10T20:04:02-03:00",
+   "estado": "producido",
+   "gancho": "Milei les sacó la careta a los gremios que ocultan el desastre educativo.",
+   "tesis": "El Gobierno eliminó por DNU la censura kirchnerista en las pruebas Aprender y los gremios salieron a defender el secretismo para ocultar el desastre educativo.",
+   "argumentos": [
+    "El Gobierno modificó la Ley de Educación Nacional para permitir identificar a cada escuela en las evaluaciones educativas.",
+    "Los gremios docentes denunciaron estigmatización cuando lo único que se busca es transparencia en los resultados."
+   ],
+   "datos": [
+    "DNU del Gobierno modificando la Ley de Educación Nacional",
+    "Pruebas Aprender con resultados por escuela"
+   ],
+   "personas": [
+    "javier-milei"
+   ],
+   "formato": "antes_ahora",
+   "fuente": "N5",
+   "tipos": [
+    "gancho",
+    "titular",
+    "frase",
+    "golpe",
+    "cierre"
+   ],
+   "clips": []
+  },
+  {
+   "id": "20261211-072929-la-casta-politica-mantiene-est",
+   "fecha": "2026-12-11T07:41:14-03:00",
+   "estado": "producido",
+   "gancho": "Viale te muestra cómo un solo despacho metió 27 asesores tuyos.",
+   "tesis": "La casta política mantiene estructuras sobredimensionadas en el Senado con hasta 27 asesores por despacho pagados con impuestos.",
+   "argumentos": [
+    "Un legislador contrató 27 asesores con sueldos millonarios y múltiples bonos extras.",
+    "Un asesor categoría A1 cobra 2.500.000 pesos de básico más bonos festivos."
+   ],
+   "datos": [
+    "27 asesores",
+    "Sueldo categoría A1 de $2.500.000"
+   ],
+   "personas": [
+    "jonatan-viale"
+   ],
+   "formato": "cuento",
+   "fuente": "M9",
+   "tipos": [
+    "gancho",
+    "clip",
+    "frase",
+    "dato",
+    "frase",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-rivadavia-20261210-1619-2"
+   ]
+  },
+  {
+   "id": "20261211-110552-en-radio-10-aseguran-que-el-go",
+   "fecha": "2026-12-11T11:10:33-03:00",
+   "estado": "producido",
+   "gancho": "Duggan dijo que Milei se comió los mocos. Mirá la inflación real.",
+   "tesis": "En Radio 10 aseguran que el Gobierno se achicó frente a la Iglesia, pero la realidad económica demuestra que el relato K se pinchó.",
+   "argumentos": [
+    "El conductor de Radio 10 aseguró que el Gobierno se comió los mocos tras el informe de la UCA.",
+    "Frente a las operetas de la radio, los datos de inflación muestran una baja sostenida que contrasta con el desastre que dejaron."
+   ],
+   "datos": [
+    "Inflación mensual de octubre de 2026: 2,2%"
+   ],
+   "personas": [
+    "javier-milei"
+   ],
+   "formato": "pausa_rebate",
+   "fuente": "M0",
+   "tipos": [
+    "gancho",
+    "clip",
+    "frase",
+    "dato",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-radio10-20261211-1031-0"
+   ]
+  },
+  {
+   "id": "20261211-205348-kicillof-destaco-medidas-disci",
+   "fecha": "2026-12-11T21:02:01-03:00",
+   "estado": "producido",
+   "gancho": "Kicillof defendió a la policía pero en la radio cuestionaron su discurso.",
+   "tesis": "Kicillof destacó medidas disciplinarias en la policía bonaerense mientras desde El Observador señalaron que las investigaciones no alcanzan a las cúpulas.",
+   "argumentos": [
+    "Axel Kicillof afirmó en un acto oficial en Berazategui que no tolerará hechos de corrupción institucional.",
+    "El conductor de El Observador sostuvo al aire que las sanciones aplicadas recaen sobre subalternos y no sobre las cabecillas de la fuerza."
+   ],
+   "datos": [
+    "Kicillof encabezó un acto en el Instituto Universitario Policial Juan Vucetich en Berazategui.",
+    "La Justicia investiga una presunta asociación ilícita en la policía bonaerense.",
+    "El gobernador declaró que no tolerarán hechos de corrupción según reportó Infobae."
+   ],
+   "personas": [
+    "axel-kicillof"
+   ],
+   "formato": "pausa_rebate",
+   "fuente": "M0",
+   "tipos": [
+    "gancho",
+    "titular",
+    "frase",
+    "clip",
+    "frase",
+    "cierre"
+   ],
+   "clips": [
+    "clip-observador-20261211-1600-0"
+   ]
+  },
+  {
+   "id": "20261211-230402-caro-cabrera-expuso-en-el-obse",
+   "fecha": "2026-12-11T23:16:32-03:00",
+   "estado": "muestra",
+   "gancho": "Alberto Fernández dejó el dólar a 990. Hoy la brecha es 0,9%.",
+   "tesis": "Caro Cabrera expuso en El Observador cómo la educación financiera desarma el modelo de empobrecimiento K.",
+   "argumentos": [
+    "Caro Cabrera explicó al aire que conviene construir patrimonio propio, derivar el riesgo a un seguro de vida y disfrutar el capital.",
+    "Alberto Fernández entregó el gobierno con el dólar blue en 990 pesos y una brecha del 147%.",
+    "La brecha cambiaria cayó al 0,9% actual mientras el cepo se desarma."
+   ],
+   "datos": [
+    "Caro Cabrera en #Majul1079 (Luis Majul), El Observador 107.9 (11/12/2026): yo soy de las que piensan que cada uno se tiene que construir su patrimonio... en tal caso si querés dejarles algo a tus hijos un seguro de vida es algo piola porque vos lo que le derivás el riesgo es a la aseguradora y el capital lo disfrutás vos",
+    "Dólar blue al irse Alberto Fernández (9/12/2023): 990 pesos",
+    "Brecha cambiaria al irse Alberto Fernández (9/12/2023): 147%",
+    "Brecha cambiaria hoy: 0,9%"
+   ],
+   "personas": [
+    "alberto-fernandez"
+   ],
+   "formato": "ironia",
+   "fuente": "M0",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "frase",
+    "dato",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-observador-20261211-1545-1"
+   ]
+  },
+  {
+   "id": "20261212-070855-una-denuncia-destapo-una-banda",
+   "fecha": "2026-12-12T07:41:31-03:00",
+   "estado": "producido",
+   "gancho": "Una afiliada denunció que desvalijaron al PAMI con 13 millones en recetas truchas.",
+   "tesis": "Una denuncia destapó una banda que hackeaba el sistema del PAMI e inventaba afiliados con diabetes para robar 13 millones en medicamentos.",
+   "argumentos": [
+    "Una organización criminal vulneró el sistema del PAMI para cargar recetas truchas a nombre de afiliados sanos.",
+    "El curro consistía en registrar pacientes falsos con diabetes para desviar más de 13 millones de pesos de la salud de los abuelos."
+   ],
+   "datos": [
+    "Una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de 13 millones con recetas falsas.",
+    "La organización accedió sin autorización al sistema del PAMI y registró afiliados sanos como pacientes con diabetes."
+   ],
+   "personas": [
+    "eduardo-feinmann"
+   ],
+   "formato": "refuerzo",
+   "fuente": "M12",
+   "tipos": [
+    "gancho",
+    "frase",
+    "dato",
+    "frase",
+    "clip",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-mitre-20261211-0929-1"
+   ]
+  },
+  {
+   "id": "20261212-111734-la-oposicion-defiende-arancele",
+   "fecha": "2026-12-12T11:38:57-03:00",
+   "estado": "producido",
+   "gancho": "La AM 750 defiende cubiertas a 300 dólares para esquilmarte el sueldo.",
+   "tesis": "La oposición defiende aranceles altos en neumáticos para proteger negocios prebendarios, mientras la apertura permite a la gente ahorrar 200 dólares por cubierta.",
+   "argumentos": [
+    "En AM 750 criticaron la baja de aranceles alegando que destruye puestos de trabajo protegidos.",
+    "Javier Milei explicó que pagar 100 dólares en vez de 300 genera un ahorro directo que reactiva sectores más productivos."
+   ],
+   "datos": [
+    "Diferencia de 300 dólares a 100 dólares por neumático explicada por Javier Milei en AM 750"
+   ],
+   "personas": [
+    "javier-milei",
+    "alberto-fernandez",
+    "cristina-kirchner"
+   ],
+   "formato": "pausa_rebate",
+   "fuente": "M12",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "dato",
+    "frase",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-am750-20261211-1830-0"
+   ]
+  },
+  {
+   "id": "20261212-195120-el-gobierno-reconvierte-los-or",
+   "fecha": "2026-12-12T19:55:46-03:00",
+   "estado": "producido",
+   "gancho": "Transformaron la ratonera de ñoquis kirchneristas del INJUVE en un centro de capacitación real.",
+   "tesis": "El Gobierno reconvierte los organismos estatales del kirchnerismo en centros de formación laboral para terminar con las cajas de la casta.",
+   "argumentos": [
+    "Javier Milei anunció en Radio Rivadavia la apertura del tercer centro de capacitación laboral en Villa Devoto.",
+    "El nuevo centro funcionará en las instalaciones donde operaba el INJUVE.",
+    "Se expone cómo la gestión anterior mantenía estructuras burocráticas mientras ahora se orientan al trabajo y la capacitación real."
+   ],
+   "datos": [
+    "Javier Milei anunció la apertura del tercer centro en Devoto donde estaba ubicado el INJUVE",
+    "Milei definió al INJUVE como una ratonera kirchnerista llena de ñoquis"
+   ],
+   "personas": [
+    "javier-milei",
+    "alberto-fernandez",
+    "cristina-kirchner"
+   ],
+   "formato": "ironia",
+   "fuente": "M1",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "frase",
+    "frase",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-rivadavia-mediodia-20261211-1336-0"
+   ]
+  },
+  {
+   "id": "20261213-152213-agustin-salvia-y-la-uca-estima",
+   "fecha": "2026-12-13T15:36:19-03:00",
+   "estado": "producido",
+   "gancho": "Salvia dice sufrir terrorismo psicológico por un número que no cierra.",
+   "tesis": "Agustín Salvia y la UCA estiman cifras de pobreza alejadas de la medición oficial del INDEC y recurren a la victimización mediática ante las críticas.",
+   "argumentos": [
+    "El 4 de diciembre de 2026 la UCA estimó la pobreza en 43,4%.",
+    "El INDEC informó el 24 de septiembre de 2026 que la pobreza es del 32,3%.",
+    "Al ser cuestionado por las discrepancias metodológicas, Salvia acusó sufrir terrorismo psicológico al aire en Radio Mitre."
+   ],
+   "datos": [
+    "El 4 de diciembre de 2026, la UCA estimó que la pobreza llegó al 43,4%.",
+    "El 24 de septiembre de 2026, el Indec informó que el 32,3 por ciento del país es pobre y el 7,5 indigente."
+   ],
+   "personas": [
+    "agustin-salvia"
+   ],
+   "formato": "refuerzo",
+   "fuente": "M12",
+   "tipos": [
+    "gancho",
+    "frase",
+    "comparacion",
+    "frase",
+    "clip",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-mitre-20261211-0713-0"
+   ]
+  },
+  {
+   "id": "20261213-170739-los-salvajes-ataques-al-aire-e",
+   "fecha": "2026-12-13T17:14:24-03:00",
+   "estado": "producido",
+   "gancho": "En Radio 10 culpan al Gobierno por una muerte en el PAMI.",
+   "tesis": "Los salvajes ataques al aire en Radio 10 confirman que las auditorías de Sandra Pettovello terminaron con las cajas negras del Estado.",
+   "argumentos": [
+    "Sandra Pettovello lidera las auditorías que eliminaron intermediarios y curros estatales.",
+    "Los ataques de la militancia rentada solo confirman que las auditorías tocan los privilegios reales."
+   ],
+   "datos": [
+    "Sandra Pettovello lidera las auditorías que eliminaron intermediarios y curros estatales."
+   ],
+   "personas": [
+    "sandra-pettovello",
+    "alberto-fernandez",
+    "cristina-kirchner",
+    "javier-milei"
+   ],
+   "formato": "pregunta_incomoda",
+   "fuente": "M0",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "frase",
+    "frase",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-radio10-20261211-1111-0"
+   ]
+  },
+  {
+   "id": "20261213-173140-la-radio-opositora-se-indigna-",
+   "fecha": "2026-12-13T17:38:43-03:00",
+   "estado": "producido",
+   "gancho": "En la radio K lloran porque Milei les dijo la verdad.",
+   "tesis": "La radio opositora se indigna porque Milei reivindica haber dicho la verdad sobre el ajuste económico.",
+   "argumentos": [
+    "En la radio K lamentan que el Presidente sostenga que nunca mintió en campaña y que el ajuste fue respaldado en las urnas.",
+    "El kirchnerismo gobernaba con engaños económicos dejando 211,4% de inflación anual en 2023.",
+    "La gestión actual ajustó las cuentas públicas con la verdad y redujo la inflación mensual al 2,2% en octubre de 2026."
+   ],
+   "datos": [
+    "El Presidente afirmó en Pilar que nunca les mintió y que el ajuste fue votado y entendido por la gente.",
+    "La inflación de 2023 fue de 211,4% anual según el INDEC.",
+    "La inflación mensual de octubre de 2026 bajó al 2,2% según el INDEC."
+   ],
+   "personas": [
+    "javier-milei",
+    "alberto-fernandez",
+    "cristina-kirchner",
+    "nestor-kirchner"
+   ],
+   "formato": "pausa_rebate",
+   "fuente": "M3",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "frase",
+    "dato",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-am750-20261211-1732-0"
+   ]
+  },
+  {
+   "id": "20261213-182630-los-insultos-al-aire-en-radio-",
+   "fecha": "2026-12-13T18:32:36-03:00",
+   "estado": "producido",
+   "gancho": "En Radio 10 agreden a Sandra Pettovello porque perdieron las cajas.",
+   "tesis": "Los insultos al aire en Radio 10 demuestran la desesperación de la militancia mediática K tras la eliminación de cajas intermediarias y la baja de la inflación.",
+   "argumentos": [
+    "En la mañana de Radio 10 recurrieron a agredir con insultos personales a los ministros ante la falta de argumentos.",
+    "Las auditorías del Gobierno eliminaron el desvío de fondos y las cajas intermediarias de la política K.",
+    "Frente a los gritos en el micrófono, la realidad económica demuestra la caída drástica de la inflación."
+   ],
+   "datos": [
+    "La inflación de 2023 fue de 211,4% anual según el INDEC.",
+    "La inflación mensual de octubre de 2026 bajó al 2,2% según el INDEC."
+   ],
+   "personas": [
+    "sandra-pettovello",
+    "javier-milei",
+    "alberto-fernandez",
+    "cristina-kirchner"
+   ],
+   "formato": "domada",
+   "fuente": "M5",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "frase",
+    "clip",
+    "frase",
+    "dato",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-radio10-20261211-1031-2",
+    "clip-radio10-20261211-1011-1"
+   ]
+  },
+  {
+   "id": "20261213-195118-la-propia-doctrina-kirchnerist",
+   "fecha": "2026-12-13T19:56:44-03:00",
+   "estado": "producido",
+   "gancho": "Sergio Massa y Alberto Fernández te dejaron el dólar a 990 pesos.",
+   "tesis": "La propia doctrina kirchnerista liquida la candidatura de Sergio Massa tras dejar una debacle económica e imagen destructiva.",
+   "argumentos": [
+    "Alberto Fernández y Sergio Massa dejaron el dólar blue en 990 pesos y una brecha cambiaria del 147%.",
+    "Con la gestión actual, la brecha cambiaria cayó al 1,5% y el dólar se estabilizó.",
+    "En El Observador revelaron que Sergio Massa tiene 60 puntos de imagen negativa.",
+    "Según la regla de Néstor Kirchner, con más del 60% de imagen negativa un político no puede ser candidato a presidente."
+   ],
+   "datos": [
+    "Dólar blue al irse Alberto Fernández: $990",
+    "Brecha cambiaria al irse Alberto Fernández: 147%",
+    "Dólar blue hoy: $1.680",
+    "Brecha cambiaria hoy: 1,5%",
+    "Sergio Massa tiene 60 puntos de imagen negativa y 18 positiva según Boutier",
+    "Frase histórica de Néstor Kirchner sobre el 60% de imagen negativa"
+   ],
+   "personas": [
+    "alberto-fernandez",
+    "cristina-kirchner",
+    "sergio-massa",
+    "javier-milei",
+    "nestor-kirchner"
+   ],
+   "formato": "refuerzo",
+   "fuente": "M13",
+   "tipos": [
+    "gancho",
+    "frase",
+    "comparacion",
+    "frase",
+    "clip",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-observador-20261211-1426-0"
+   ]
+  },
+  {
+   "id": "20261213-204612-la-oposicion-agita-el-fantasma",
+   "fecha": "2026-12-13T20:55:21-03:00",
+   "estado": "producido",
+   "gancho": "Alberto Fernández y Cristina Kirchner te dejaron el riesgo país en 1.920 puntos.",
+   "tesis": "La oposición agita el fantasma del terrorismo psicológico en radio mientras oculta la catástrofe financiera que dejó el kirchnerismo.",
+   "argumentos": [
+    "En la mañana de Radio 10 usan conceptos alarmistas avalados por la UCA para atacar la gestión económica actual.",
+    "Alberto Fernández y Cristina Kirchner dejaron el país fundido con una bomba inflacionaria insostenible.",
+    "Hoy los indicadores mejoran notablemente, el riesgo país cae y la economía muestra estabilidad."
+   ],
+   "datos": [
+    "El riesgo país el 9 de diciembre de 2023 era de 1.920 puntos y hoy se ubica en 940 puntos.",
+    "El dólar blue subió un 1.314% durante los cuatro años del gobierno de Alberto Fernández."
+   ],
+   "personas": [
+    "alberto-fernandez",
+    "cristina-kirchner"
+   ],
+   "formato": "contradiccion",
+   "fuente": "M6",
+   "tipos": [
+    "gancho",
+    "frase",
+    "clip",
+    "frase",
+    "clip",
+    "frase",
+    "dato",
+    "golpe",
+    "cierre"
+   ],
+   "clips": [
+    "clip-radio10-20261211-0812-0",
+    "clip-radio10-20261211-0812-0"
+   ]
+  }
+ ]
+}

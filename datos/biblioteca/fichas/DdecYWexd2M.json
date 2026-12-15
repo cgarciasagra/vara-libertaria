@@ -1,0 +1,111 @@
+{
+ "tema": "Un taxista pasa intencionalmente con su auto bajo un chorro de agua de un caño roto para 'lavarlo' y es entrevistado por un noticiero.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Me tentó. Pasé por ahí y ya está.",
+  "visual": "Un auto negro con techo amarillo pasando por debajo de un potente chorro de agua que sale de la calle frente a un edificio urbano.",
+  "tipo": "humor",
+  "por_que_engancha": "Genera curiosidad e simpatía inmediata ver a un taxista aprovechando un caño roto como lavadero automático improvisado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El taxista explica riendo que se tentó y pasó por el agua."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Imágenes del lugar, barreras y la situación de la calle con agua."
+  },
+  {
+   "seg": 13,
+   "funcion": "prueba",
+   "que_pasa": "Entrevista al taxista dentro de su auto, defendiéndose de los periodistas."
+  },
+  {
+   "seg": 36,
+   "funcion": "remate",
+   "que_pasa": "El taxista insiste en que lo hizo porque le tentó y que no cometió ninguna infracción."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 51,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Casual, divertida, relajada."
+ },
+ "recursos": [
+  "subtítulos grandes resaltados",
+  "toma en movimiento del auto",
+  "cámara dentro del vehículo entrevistando al protagonista"
+ ],
+ "tono": "Humorístico, cotidiano y simpático.",
+ "remate": "Me tentó, pasé por ahí y ya está.",
+ "que_comentan": "La gente defiende al taxista, critica a los periodistas por hacer una noticia de algo menor y destaca la picardía argentina.",
+ "formula": "situación cotidiana insólita + protagonista simpático + defensa humorística ante la crítica periodística",
+ "por_que_funciono": [
+  "Genera identificación inmediata con el 'niño interior' y la picardía cotidiana.",
+  "Contrasta la solemnidad del noticiero con la frescura y simpleza del tachero.",
+  "Despierta empatía hacia un laburante frente al acoso mediático."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Me tentó, pasé por ahí y ya está. [0:03] Tengo todo en regla, trabajo todos los días, tengo 7 hijos. [0:07] No, no me hicieron ninguna multa. [0:13] Estaba en rojo, yo paré ahí y se mojó y nada más. [0:21] No tiene nada que ver lo mojado, no querían que parara ahí para mojarlo. [0:40] No porque tengo todo en regla, así que ahora tengo que ir al lavadero sí o sí.",
+ "publico": {
+  "que_dispara": "El absurdo de que los periodistas cuestionen a un taxista por pasar debajo de un caño roto para 'lavar el auto'.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los espectadores",
+    "que_los_enoja": "Que los periodistas molesten a un laburante por una tontería y hagan una noticia de algo que no es delito.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "N/A",
+  "pelea": "La inutilidad de los medios de comunicación cubriendo noticias menores versus los problemas reales del país.",
+  "palabras_del_publico": [
+   "Un grande el tachero",
+   "No odiamos suficiente a los periodistas",
+   "El notición de TN",
+   "Solo los genios hacen eso",
+   "Se hacen los correctos"
+  ],
+  "que_se_comparte": "La simpatía del taxista y su frase 'me tentó'.",
+  "humor": "Los chistes sobre ahorrarse el lavadero y volver a la infancia."
+ },
+ "miniatura": {
+  "texto": "ASÍ SE APROVECHA UN CAÑO ROTO",
+  "palabras": 6,
+  "cara": "Ninguna",
+  "encuadre": "Plano general vertical",
+  "colores": [
+   "Rojo",
+   "Blanco",
+   "Negro",
+   "Gris"
+  ],
+  "recursos": [
+   "Logo del canal TN",
+   "Cinta roja de recorte vertical"
+  ],
+  "por_que_hace_tocar": "Muestra una escena insólita y urbana con un título llamativo que genera curiosidad al instante."
+ },
+ "id": "DdecYWexd2M",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "¡ESTO ES ARGENTINA! I Un taxista aprovechó un caño roto para lavar el auto",
+ "fecha": "2026-12-08T14:27:42Z",
+ "vistas": 92997,
+ "likes": 1681,
+ "comentarios": 270,
+ "dur": 52,
+ "formato": "corto",
+ "x": 20.57,
+ "x_debate": 1.72,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=DdecYWexd2M",
+ "analizado": "2026-12-12T17:44:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

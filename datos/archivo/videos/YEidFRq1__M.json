@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Leandro Santoro en un programa de C5N analizando el escenario político y económico de cara a las elecciones 2023",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 11,
+   "dur": 10,
+   "texto": "Está claro que el impacto de la devaluación es negativo, pega en el bolsillo, pega en la inflación y por eso me parecía que era importante generar una batería de medidas redistributivas.",
+   "tema": "impacto de la devaluación",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Demuestra la visión intervencionista del espacio político frente a las crisis económicas.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 110,
+   "dur": 14,
+   "texto": "El modelo de desarrollo, ¿qué produce la Argentina, qué le vende al mundo, cómo redistribuye ese excedente, cómo genera empleo de calidad? Esta es la discusión central.",
+   "tema": "modelo de desarrollo económico",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Plantea el debate sobre el modelo productivo que luego contrasta con las propuestas liberales.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 208,
+   "dur": 12,
+   "texto": "La entrega de la soberanía política, la venta de la joya de la abuela. Acá hay un nuevo eje, acá hay un eje que se está construyendo sobre la lógica de que Milei no tiene gobernabilidad.",
+   "tema": "critica a milei",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Ejemplifica el discurso de campaña contra los candidatos opositores de derecha.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 381,
+   "dur": 12,
+   "texto": "Creo que hay que defender el Estado y mejorar el Estado, hay que dar una discusión sobre el rol del Estado, defenderlo pero también asumir que hay cosas que tiene que cambiar.",
+   "tema": "rol del estado",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Refleja la postura de defensa estatal que choca con las propuestas de reducción del gasto público.",
+   "fuerza": 2,
+   "se_ve": false
+  }
+ ],
+ "memes": [],
+ "id": "YEidFRq1__M",
+ "persona": "leandro-santoro",
+ "titulo": "¡TIEMBLA LARRETA! Leandro Santoro dejó llorando a los gorilas con un tremendo discurso político",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-08-28",
+ "vistas": 18190,
+ "dur": 378,
+ "url": "https://www.youtube.com/watch?v=YEidFRq1__M",
+ "analizado": "2026-12-14T09:33:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

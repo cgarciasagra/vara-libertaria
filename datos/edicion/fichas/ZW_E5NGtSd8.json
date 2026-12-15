@@ -1,0 +1,92 @@
+{
+ "es_informe": true,
+ "tema": "La hija de Maru Botana y Franco Colapinto",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema con música e imágenes de archivo."
+  },
+  {
+   "t": 12,
+   "tramo": "presentacion",
+   "que_pasa": "Informe sobre la hija de Maru Botana y Franco Colapinto."
+  },
+  {
+   "t": 111,
+   "tramo": "desarrollo",
+   "que_pasa": "Análisis en el piso con los panelistas sobre el supuesto romance."
+  },
+  {
+   "t": 311,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe y debate final del panel."
+  }
+ ],
+ "apertura": "Arranca con cortina musical y placa de título con animación y música cómica para enganchar rápido al espectador.",
+ "cierre": "Termina con risas en el piso y el clásico saludo final del panel debatiendo sobre los romances ficticios.",
+ "chistes": [
+  {
+   "t": 27,
+   "dur": 4,
+   "disparador": "Grito exagerado de Laura Bozzo en archivo.",
+   "preparacion": "Se muestra a la conductora indignada.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Grito y risas de fondo",
+   "texto_pantalla": "¡QUE PASA LA DESGRACIADA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la exageración de la conductora con el tema liviano.",
+   "intensidad": 4
+  },
+  {
+   "t": 134,
+   "dur": 8,
+   "disparador": "Imágenes de Colapinto chocando en la Fórmula 1.",
+   "preparacion": "Se vincula el choque con el supuesto romance.",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Frenada y choque",
+   "texto_pantalla": "¿POR LA HIJA DE MARU CHOCÓ COLAPINTO?",
+   "repeticiones": 3,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Culpar de un accidente automovilístico a un romance adolescente inventado.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y de misterio que cambia según el tono del informe.",
+ "ritmo": "Cambios de plano y recursos cada 5 a 8 segundos, acelerando hacia los remates.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "rebobinados cómicos",
+  "placas de archivo"
+ ],
+ "lo_mejor": "El rebobinado constante del choque de Colapinto asociándolo con el chisme de la chica.",
+ "traslado": [
+  {
+   "recurso": "rebobinar",
+   "en_nuestro_formato": "Rebobinar tres veces la frase de un opositor diciendo que 'la economía va bien' justo antes de una suba.",
+   "con_un_afin": "Usar el rebobinado en un discurso de Milei para resaltar un logro económico importante."
+  }
+ ],
+ "id": "ZW_E5NGtSd8",
+ "canal": "Bendita",
+ "titulo": "¿Amor fugaz? | #Bendita Informe - El nueve",
+ "fecha": "2026-09-30T13:00:20Z",
+ "vistas": 2037,
+ "likes": 10,
+ "comentarios": 1,
+ "dur": 295,
+ "url": "https://www.youtube.com/watch?v=ZW_E5NGtSd8",
+ "analizado": "2026-12-14T00:18:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

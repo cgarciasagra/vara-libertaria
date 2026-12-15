@@ -1,0 +1,98 @@
+{
+ "tema": "Expedición y patrullaje del Ejército Argentino en el Campo de Hielo Patagónico Sur",
+ "es_politico": false,
+ "gancho": {
+  "texto": "La expedición al Campo de Hielo Patagónico Sur fue una experiencia única.",
+  "visual": "Soldados esquiando en la nieve con montañas imponentes de fondo bajo un cielo nublado.",
+  "tipo": "misterio",
+  "por_que_engancha": "Introduce inmediatamente un escenario extremo y poco común, generando curiosidad sobre una misión militar en condiciones de aislamiento total."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta imágenes de patrullaje en la nieve y la inmensidad del paisaje patagónico."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Un oficial explica los desafíos extremos del clima y el terreno en la Patagonia."
+  },
+  {
+   "seg": 42,
+   "funcion": "prueba",
+   "que_pasa": "Muestra operaciones combinadas con la aviación y trabajos junto a tropas aliadas de Italia."
+  },
+  {
+   "seg": 128,
+   "funcion": "cierre",
+   "que_pasa": "Destaca el profesionalismo, valor y compromiso de los soldados en la zona glacial."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 133,
+  "cortes_por_10s": 6,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Firme, solemne y pausada, típica de mandos militares en declaraciones oficiales."
+ },
+ "recursos": [
+  "pantalla dividida vertical",
+  "texto dinámico en pantalla con subtítulos automáticos",
+  "tomas cenitales con drones",
+  "emblemas institucionales"
+ ],
+ "tono": "Patriótico, solemne y de reconocimiento a las fuerzas armadas",
+ "remate": "Nuestra preparación, valor y compromiso son la base, garantizando que la travesía en la zona glacial se realice con seguridad y eficacia.",
+ "que_comentan": "Orgullo nacional, apoyo incondicional al Ejército Argentino, felicitaciones por la soberanía en la Patagonia y mención a la cooperación con Italia.",
+ "formula": "imágenes impactantes de entorno extremo + testimonio de un oficial + demostración de capacidad operativa",
+ "por_que_funciono": "Combina la fascinación por los paisajes extremos de la Patagonia con un mensaje institucional sólido y emotivo sobre la defensa de la soberanía nacional.",
+ "chicanas": [],
+ "transcripcion": "[0:00] La expedición al Campo de Hielo Patagónico Sur fue una experiencia única. [0:08] Enfrentamos el viento, el frío y el aislamiento total. [0:12] La montaña nos exige al máximo, pero también nos une. [0:16] Esta expedición demostró la fortaleza, la preparación y el espíritu de nuestros soldados. [0:21] Los diferentes desafíos que tuvimos en los hielos fueron diversos y muy variados, pero podemos mencionar tres. [0:27] El primero, estar en un terreno aislado y lejos de todo. [0:34] El segundo desafío fue el clima adverso y muy variado que ponía en juego cada una de nuestras capacidades como montañeses. [0:42] Y el tercer desafío, la transición, salir del glaciar y volver al terreno rocoso, ya que había muchísimas grietas en cada uno de los glaciares que fuimos atravesando. [0:52] La experiencia que deja para las tropas de montaña esta actividad fueron muchas y muy diversas, pero principalmente dejó demostrado las capacidades de las tropas de montaña del Ejército Argentino trabajando en equipo y con espíritu de cuerpo. [1:28] En el extremo sur, donde el hielo desafía al hombre, una patrulla siempre permanece lista. [1:36] Somos un equipo reducido y alistados con los elementos necesarios para asistir y evacuar a las patrullas que están ejecutando la expedición.",
+ "publico": {
+  "que_dispara": "Las imágenes de los soldados patrullando los glaciares y la bandera argentina en la nieve.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay presencia de debate político polarizado en los comentarios.",
+  "pelea": "No hay discusiones significativas, el consenso es unánime de apoyo.",
+  "palabras_del_publico": [
+   "Dios proteja a todos los soldados de la Argentina",
+   "Viva el Ejército Argentino",
+   "Guardianes constantes",
+   "Glorioso ejército",
+   "Viva la patria"
+  ],
+  "que_se_compartte": "El orgullo por el cuidado de los confines de la patria y la capacidad operativa de las fuerzas.",
+  "humor": "Ninguno, el tono es estrictamente de respeto y fervor patriótico."
+ },
+ "miniatura": {
+  "texto": "¡SOLDADOS BAJO CERO!",
+  "palabras": 3,
+  "cara": "Soldados con equipamiento táctico avanzado y lentes de nieve",
+  "encuadre": "Plano medio con montaje fotográfico sobre fondo de montañas nevadas",
+  "colores": "Azul oscuro, blanco de la nieve y tonos camuflados",
+  "recursos": [
+   "logo del medio",
+   "texto destacado en recuadro",
+   "bandera argentina en el uniforme"
+  ],
+  "por_que_hace_tocar": "La combinación de soldados en un entorno alpino extremo genera misterio y curiosidad sobre misiones de supervivencia y defensa nacional."
+ },
+ "id": "44KneFfLnqI",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🇦🇷🇮🇹 ¡PATRULLA CONJUNTA! Los ejércitos de Argentina e Italia en los hielos patagónicos",
+ "fecha": "2026-12-09T00:28:31Z",
+ "vistas": 20863,
+ "likes": 1801,
+ "comentarios": 244,
+ "dur": 140,
+ "formato": "corto",
+ "x": 4.25,
+ "x_debate": 1.99,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=44KneFfLnqI",
+ "analizado": "2026-12-13T14:38:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

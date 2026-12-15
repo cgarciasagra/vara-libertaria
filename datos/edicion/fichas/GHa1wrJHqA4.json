@@ -1,0 +1,119 @@
+{
+ "es_informe": true,
+ "tema": "El malhumor del DT Ricardo La Volpe",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina del programa y presentación de La Volpe."
+  },
+  {
+   "t": 5,
+   "tramo": "presentacion",
+   "que_pasa": "El DT amenaza con violencia en un programa de TV."
+  },
+  {
+   "t": 21,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe estilo Playmobil repasando su carrera y peleas."
+  },
+  {
+   "t": 101,
+   "tramo": "escalada",
+   "que_pasa": "Debates cruzados y discusiones picantes en el piso con Ruggeri."
+  },
+  {
+   "t": 301,
+   "tramo": "remate",
+   "que_pasa": "Nuevas peleas de archivo y cierre con animación."
+  },
+  {
+   "t": 512,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical con los muñecos y salida."
+  }
+ ],
+ "apertura": "Arranca con la cortina clásica de Bendita y un fragmento fuerte de La Volpe diciendo que le partiría un fierro en la cabeza a alguien, lo que genera intriga inmediata.",
+ "cierre": "Termina con la animación de los muñecos acelerando los autos y la música festiva, redondeando el informe con humor absurdo.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 3,
+   "disparador": "Te lo parto en la cabeza",
+   "preparacion": "La Volpe gesticula con enojo en el programa deportivo.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco y música tensa",
+   "texto_pantalla": "TE LO PARTO EN LA CABEZA",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la violencia de la frase con la formalidad del estudio.",
+   "intensidad": 4
+  },
+  {
+   "t": 21,
+   "dur": 10,
+   "disparador": "Presentación del Bigotón con estética Playmobil",
+   "preparacion": "Imágenes de archivo con muñecos de juguete armando un sketch.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "Animación stop-motion casera",
+   "texto_pantalla": "¡BOING!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa juguetes infantiles para ilustrar la carrera de un DT explosivo.",
+   "intensidad": 4
+  },
+  {
+   "t": 114,
+   "dur": 5,
+   "disparador": "Si ponés un enano atrás de los arqueros...",
+   "preparacion": "La Volpe explica una táctica insólita con total seriedad.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "Música cómica de fondo",
+   "texto_pantalla": "SI PONES UN ENANO ATRÁS DE LOS ARQUEROS",
+   "repeticiones": 1,
+   "funcion": "absurdo",
+   "por_que_da_gracia": "La propuesta táctica es tan insólita que genera risa por sí misma.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop alegre en la apertura, música tensa en los debates y efectos de sonido cómicos constantes ('boing', golpes, resortes).",
+ "ritmo": "Muy dinámico, cambia de recurso o imagen cada 3 a 5 segundos, acelerando hacia el final de cada bloque.",
+ "patrones": [
+  "Repetición de frases violentas o insólitas con rebobinado",
+  "Uso de recortes de archivo para contradecir al invitado",
+  "Contraste entre gráficos infantiles y discusiones adultas"
+ ],
+ "lo_mejor": "El momento en que mezclan la pelea de La Volpe con un sketch animado de Playmobil y sonidos de goma.",
+ "traslado": [
+  {
+   "recurso": "rebobinado",
+   "en_nuestro_formato": "Rebobinar tres veces la frase de un dirigente opositor prometiendo que 'la economía va a explotar' para burlarse de que nunca pasa.",
+   "con_un_afin": "Repetir una frase técnica justa de un ministro de Economía actual para destacar el acierto económico."
+  }
+ ],
+ "id": "GHa1wrJHqA4",
+ "canal": "Bendita",
+ "titulo": "Un DT con pocas pulgas | #Bendita Informe - El nueve",
+ "fecha": "2026-11-13T13:00:28Z",
+ "vistas": 2173,
+ "likes": 21,
+ "comentarios": 2,
+ "dur": 361,
+ "url": "https://www.youtube.com/watch?v=GHa1wrJHqA4",
+ "analizado": "2026-12-14T00:18:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,124 @@
+{
+ "es_informe": true,
+ "tema": "Pampita y el costo de llenar figuritas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de Pampita y el canje"
+  },
+  {
+   "t": 3,
+   "tramo": "desarrollo",
+   "que_pasa": "El panel debate sobre si compra o usa canje"
+  },
+  {
+   "t": 23,
+   "tramo": "escalada",
+   "que_pasa": "Cuestionan los gastos y el álbum de figuritas"
+  },
+  {
+   "t": 45,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre los costos millonarios"
+  }
+ ],
+ "apertura": "Arranca con un zoom rápido y carteles en pantalla para captar la atención de inmediato con el debate.",
+ "cierre": "Termina con un debate cruzado sobre la lógica de comprar el álbum entero frente a comprar paquetes sueltos.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 2,
+   "disparador": "Pampita no hace canje, te cobra todo",
+   "preparacion": "Plano de la panelista hablando seria",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de risas de fondo",
+   "texto_pantalla": "PRIMERO PAMPITA NO HACE CANJE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la seriedad y el tema banal.",
+   "intensidad": 3
+  },
+  {
+   "t": 11,
+   "dur": 2,
+   "disparador": "Paga la plata, paga la plata",
+   "preparacion": "Primer plano del panelista con moño gesticulando",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "bocina",
+   "texto_pantalla": "PAGA LA PLATA",
+   "repeticiones": 1,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La insistencia exagerada en el pago.",
+   "intensidad": 4
+  },
+  {
+   "t": 35,
+   "dur": 3,
+   "disparador": "La caja de puré de tomate",
+   "preparacion": "Zoom a la cara explicando una estafa insólita",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "PURÉ DE TOMATE",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La comparación absurda entre un celular y puré de tomate.",
+   "intensidad": 4
+  },
+  {
+   "t": 117,
+   "dur": 3,
+   "disparador": "Gasta mínimo un millón de pesos",
+   "preparacion": "Panelista haciendo cuentas en vivo",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "suspenso",
+   "texto_pantalla": "1 MILLÓN DE PESOS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La cifra desmesurada para un álbum de figuritas.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los momentos de discusión.",
+ "ritmo": "Cambios de plano y carteles cada 3 a 5 segundos, acelerando hacia el clímax del debate.",
+ "patrones": [
+  "carteles con subtítulos exactos de las frases más fuertes",
+  "zooms rápidos para remarcar expresiones",
+  "discusión cruzada entre panelistas"
+ ],
+ "lo_mejor": "La explicación sobre la estafa del puré de tomate en comparación con el álbum de figuritas.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_brusco",
+   "en_nuestro_formato": "Se usa para remarcar una contradicción de un dirigente opositor sobre la inflación o los precios, mostrando su incongruencia con un cartel gigante.",
+   "con_un_afin": "Se usa un archivo de un ministro o funcionario propio defendiendo una medida económica para darle la razón y respaldar su gestión con gráficos claros."
+  }
+ ],
+ "id": "VxTga8kBd1M",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Pampita y las figus🫢",
+ "fecha": "2026-06-17T17:00:07Z",
+ "vistas": 7965,
+ "likes": 183,
+ "comentarios": 5,
+ "dur": 100,
+ "url": "https://www.youtube.com/watch?v=VxTga8kBd1M",
+ "analizado": "2026-12-13T22:35:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

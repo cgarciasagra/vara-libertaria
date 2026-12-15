@@ -1,0 +1,238 @@
+{
+ "es_informe": true,
+ "tema": "Argentina contra Inglaterra en el mundial y las Malvinas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Piratas y jugadores de futbol mezclados con epica historica."
+  },
+  {
+   "t": 47,
+   "tramo": "presentacion",
+   "que_pasa": "El movilero hablando del partido y la gente euforica."
+  },
+  {
+   "t": 120,
+   "tramo": "desarrollo",
+   "que_pasa": "Opiniones cruzadas sobre la rivalidad historica y futbolera."
+  },
+  {
+   "t": 230,
+   "tramo": "escalada",
+   "que_pasa": "Declaraciones subidas de tono y discusiones en vivo."
+  },
+  {
+   "t": 350,
+   "tramo": "remate",
+   "que_pasa": "El debate en el piso sobre los cruces historicos con Inglaterra."
+  },
+  {
+   "t": 443,
+   "tramo": "cierre",
+   "que_pasa": "Messi como capitan epico en una batalla naval animada."
+  }
+ ],
+ "apertura": "Arranca con un montaje epico que mezcla Piratas del Caribe, futbolistas historicos y batallas navales con tono de cine.",
+ "cierre": "Termina con una recreacion cinematografica de Messi como heroe patrio frente a la flota britanica, bajando linea con humor epico.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 4,
+   "disparador": "Un pirata mirando con catalejo",
+   "preparacion": "Se intercala con imagenes de la seleccion y Maradona",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "musica epica",
+   "texto_pantalla": "¡El que no salta es un inglés!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Mezcla la pelicula de piratas con el canto futbolero de cancha.",
+   "intensidad": 3
+  },
+  {
+   "t": 13,
+   "dur": 5,
+   "disparador": "Jack Sparrow mirando por el catalejo",
+   "preparacion": "Corte rapido a Messi vestido de procer argentino",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "¡El que no salta es un inglés!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Pone a Messi como San Martin en medio de la pelicula.",
+   "intensidad": 4
+  },
+  {
+   "t": 20,
+   "dur": 5,
+   "disparador": "Un pug sentado serio en un estudio de TV animado",
+   "preparacion": "Aparece mirando la pantalla con desinteres",
+   "recursos": [
+    "pantalla_dividida",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "¡El que no salta es un inglés!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste absurdo del perro con corbata opinando del mundial.",
+   "intensidad": 3
+  },
+  {
+   "t": 47,
+   "dur": 15,
+   "disparador": "Un imitador de Maradona habla a la camara con munecos Playmobil atras",
+   "preparacion": "Graficos de rayos y una placa con la bandera inglesa",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "musica_contraste",
+   "texto_pantalla": "A los ingleses les tenemos que ganar",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El falso Maradona analiza el partido con juguetes infantiles.",
+   "intensidad": 4
+  },
+  {
+   "t": 120,
+   "dur": 10,
+   "disparador": "Un invitado con cresta habla indignado de geopolitica",
+   "preparacion": "Gesticula exageradamente sobre los ingleses",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "Los suluenses y los argentinos",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Menciona a los 'suluenses' en una teoria historica delirante.",
+   "intensidad": 4
+  },
+  {
+   "t": 142,
+   "dur": 12,
+   "disparador": "Un hincha tatuado cuenta una pelea en un shopping",
+   "preparacion": "Explica que le canto el himno a cuatro ingleses en la cara",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "Le canté el himno a cuatro ingleses en la cara y casi me peleo",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El nivel de fantasmagoria del hincha relatando su hazaña.",
+   "intensidad": 4
+  },
+  {
+   "t": 210,
+   "dur": 5,
+   "disparador": "Un joven argentino insulta a un turista ingles en la calle",
+   "preparacion": "Le pregunta cosas a un ingles desentendido",
+   "recursos": [
+    "censura",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "Fuck England",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La agresion gratuita y bizarra en la calle.",
+   "intensidad": 3
+  },
+  {
+   "t": 323,
+   "dur": 10,
+   "disparador": "Un actor en una ficcion grita enojado en un vestuario",
+   "preparacion": "Discute sobre perder contra los ingleses",
+   "recursos": [
+    "zoom_in",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "¡Los ingleses hijos de mil...",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Mezclan escenas de ficcion dramatica con la fiebre del mundial.",
+   "intensidad": 3
+  },
+  {
+   "t": 415,
+   "dur": 8,
+   "disparador": "Un hincha entrevistado dice que estuvo detenido",
+   "preparacion": "Explica que paso por tirar una botellita",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "Una botellita revolvé",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Lo cuenta con total naturalidad como si fuera un logro.",
+   "intensidad": 4
+  },
+  {
+   "t": 443,
+   "dur": 15,
+   "disparador": "Messi con el escudo de la seleccion convertido en superheroe",
+   "preparacion": "Fondo de guerra epica contra barcos britanicos",
+   "recursos": [
+    "musica_contraste",
+    "zoom_in",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "musica epica",
+   "texto_pantalla": "¡Lio, soy yo!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El nivel de superproduccion bizarra que eleva el partido a guerra mundial de Marvel.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica epica de pelicula belica que se cruza con cumbia y sonidos graciosos de carton segun el segmento.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerandose hacia los remates.",
+ "patrones": [
+  "Mezcla de ficcion epica con archivo de futbol",
+  "Zoom brusco en declaraciones delirantes de hinchas",
+  "Uso de imitadores y titeres para comentar la actualidad"
+ ],
+ "lo_mejor": "La transformacion de Messi en Capitan America con el escudo del sol de mayo enfrentando a la flota britanica.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a un dirigente opositor diciendo que 'la inflacion baja porque la gente no consume' con subtitulo ironico gigante.",
+   "con_un_afin": "Tomar una frase de un legislador propio defendiendo el equilibrio fiscal y ponerle musica triunfal con graficos de aprobacion."
+  }
+ ],
+ "id": "5Ia28TGoM4g",
+ "canal": "Bendita",
+ "titulo": "Afuera piratas | #Bendita Informe - El nueve",
+ "fecha": "2026-07-21T14:53:01Z",
+ "vistas": 414,
+ "likes": 14,
+ "comentarios": 1,
+ "dur": 573,
+ "url": "https://www.youtube.com/watch?v=5Ia28TGoM4g",
+ "analizado": "2026-12-14T01:59:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

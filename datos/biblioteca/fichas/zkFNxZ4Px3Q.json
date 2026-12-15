@@ -1,0 +1,116 @@
+{
+ "tema": "Trágico choque frontal en Ruta 157 de Santiago del Estero donde murieron una adolescente de 14 años y su padre",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Una adolescente de 14 años y su padre fallecieron",
+  "visual": "Fotografía del auto completamente destrozado tras el impacto con fondo rojo y zócalo de la noticia",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina una tragedia familiar conmocionante (muerte de una menor y su padre) con la imagen cruda de los restos del vehículo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncio directo de las dos muertes en choque frontal con foto del auto destruido."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Detalles del lugar (Ruta Nacional 157, La Ponderosa) y modelos de autos involucrados (Vectra y Mégane)."
+  },
+  {
+   "seg": 21,
+   "funcion": "escalada",
+   "que_pasa": "Placa animada con el número '2' destacando las víctimas fatales y mencionando a los 5 heridos."
+  },
+  {
+   "seg": 31,
+   "funcion": "prueba",
+   "que_pasa": "Cita de fuentes policiales indicando que las causas del impacto siguen bajo investigación."
+  },
+  {
+   "seg": 43,
+   "funcion": "remate",
+   "que_pasa": "Placa infográfica con datos clave (14 edad menor, 5 heridos, Ruta 157) y traslado de heridos."
+  },
+  {
+   "seg": 54,
+   "funcion": "cierre",
+   "que_pasa": "Llamado a la acción institucional para leer la nota completa en radiomitre.com.ar."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 66,
+  "cortes_por_10s": 1.5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Voz en off institucional, grave, sobria y respetuosa, con dicción neutra y pausada."
+ },
+ "recursos": [
+  "placas infográficas animadas con cifras destacadas en gran tamaño",
+  "foto de los restos del vehículo del siniestro",
+  "subtítulos palabra por palabra en la parte inferior",
+  "transiciones sobrias sobre fondo institucional rojo y negro",
+  "música incidental de tensión baja y neutra"
+ ],
+ "tono": "trágico, informativo y formal",
+ "remate": "Seguí toda la información de actualidad y los hechos más relevantes en Radio Mitre.",
+ "que_comentan": "Conmoción y dolor generalizado, oraciones y pésames a la familia, debates sobre la imprudencia vial y reclamos de autopistas o mejoras en rutas.",
+ "formula": "Dato shock de tragedia familiar + desglose de datos en placas limpias + sobriedad informativa sin amarillismo",
+ "por_que_funciono": "1. El dramatismo inherente al fallecimiento de una niña de 14 años y su padre genera empatía y dolor inmediato. 2. Formato infográfico limpio y sintético que resume todo el cuadro de situación en segundos. 3. Cobertura respetuosa y sin estridencias que invita a comentar con condolencias y reflexiones viales.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Una adolescente de catorce años y su padre fallecieron tras un violento choque frontal en Santiago del Estero hoy. [0:07] El siniestro vial ocurrió durante la madrugada en la Ruta Nacional ciento cincuenta y siete. Allí, un Chevrolet Vectra y un Renault Mégane impactaron de frente en el paraje La Ponderosa, [0:18] dejando además cinco personas con diversas heridas. [0:21] El saldo fatal del accidente asciende a dos víctimas fatales tras el impacto, mientras que otras cinco personas permanecen heridas tras el choque frontal ocurrido en la provincia santiagueña. [0:31] Las causas todavía son materia de investigación, informaron las autoridades policiales que trabajan en el lugar del hecho para determinar cómo ocurrió la colisión entre los dos vehículos involucrados en la ruta nacional. [0:43] El choque frontal ocurrió en el límite entre Frías y Quirós. Mientras la justicia investiga el hecho, cinco personas fueron trasladadas a centros de salud cercanos para recibir atención médica urgente. [0:54] La investigación continúa su curso para esclarecer las circunstancias del impacto. Seguí toda la información de actualidad y los hechos más relevantes en Radio Mitre.",
+ "publico": {
+  "que_dispara": "El impacto emocional por la muerte de la adolescente junto a su padre y la brutalidad del choque.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Conductores y usuarios de rutas",
+    "que_los_enoja": "La falta de autopistas seguras y la imprudencia de conductores que sobrepasan sin visibilidad o a exceso de velocidad.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Unos apuntan a la negligencia humana ('la velocidad hace estragos', 'se mandó a pasar sin mirar') mientras otros reclaman infraestructura del Estado ('Autopistas ya', 'hay que mejorar las rutas').",
+  "pelea": "Responsabilidad del conductor por imprudencia al volante vs. falta de obras viales y autopistas seguras.",
+  "palabras_del_publico": [
+   "Qué tristeza",
+   "Dios miooo",
+   "En Paz descansen",
+   "Autopistas ya",
+   "La velocidad hace estragos",
+   "choque frontal?"
+  ],
+  "que_se_comparte": "La noticia trágica sobre el fallecimiento de la chica de 14 años y su padre en la ruta.",
+  "humor": "Ninguno, el tono del público es de absoluto respeto, dolor y condolencias."
+ },
+ "miniatura": {
+  "texto": "MURIÓ UNA ADOLESCENTE DE 14 AÑOS JUNTO A SU PAPÁ TRAS UN FUERTE CHOQUE FRONTAL EN SANTIAGO DEL ESTERO",
+  "palabras": 18,
+  "cara": "ninguna",
+  "encuadre": "plano detalle del auto completamente aplastado",
+  "colores": "tonos ocres y metálicos del chasis retorcido, texto en blanco en bloque central y logo de Mitre al pie",
+  "recursos": [
+   "fotografía del choque con desenfoque a los costados",
+   "caja de texto central destacada",
+   "logo corporativo Radio Mitre"
+  ],
+  "por_que_hace_tocar": "La gravedad visual del vehículo destruido combinada con el titular sobre la muerte de una chica y su papá genera un shock visual y emocional inevitable."
+ },
+ "id": "zkFNxZ4Px3Q",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Murió una adolescente de 14 años junto a su papá tras un fuerte choque en Santiago del Estero",
+ "fecha": "2026-12-05T19:19:26Z",
+ "vistas": 14454,
+ "likes": 298,
+ "comentarios": 21,
+ "dur": 66,
+ "formato": "corto",
+ "x": 6.71,
+ "x_debate": 1.72,
+ "tipo_medio": "",
+ "comentarios_leidos": 21,
+ "url": "https://www.youtube.com/watch?v=zkFNxZ4Px3Q",
+ "analizado": "2026-12-13T06:35:24-03:00",
+ "modelo": "gemini-3.7-flash"
+}

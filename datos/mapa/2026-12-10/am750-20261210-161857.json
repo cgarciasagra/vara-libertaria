@@ -1,0 +1,44 @@
+{
+"id": "am750-20261210-161857",
+"fecha": "2026-12-10T16:18:57-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 16:18",
+"resumen": "En Vara Libertaria analizamos el programa de AM 750, donde Nora Veiras entrevista a la economista Delfina Rossi sobre la cumbre contra la oligarquía internacional y la concentración de la riqueza, en un tono crítico hacia los empresarios tecnológicos y el capitalismo actual.",
+"hablantes": [
+"la conductora Nora Veiras",
+"la entrevistada Delfina Rossi",
+"oyentes"
+],
+"argumentos": [
+{
+"tesis": "La concentración extrema de la riqueza en manos de pocos millonarios destruye la democracia y el sistema económico.",
+"quien": "Delfina Rossi",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Las 12 personas más ricas del mundo concentran más riqueza que los 4.000 millones más pobres",
+"Un 2% de gravamen para las personas más ricas"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:02",
+"fin": "16:11",
+"quien": "Delfina Rossi",
+"cita": "Bueno, ahora la verdad que yo tenía que me ibas a llamar por lo del Banco Central y me cambiaste de tema.",
+"tipo": "contradiccion",
+"tema": "Desentendimento en entrevista en vivo",
+"por_que_explota": "Muestra enojo en vivo de la entrevistada porque le cambiaron el temario pactado, dejando al descubierto la bajada de línea de la producción.",
+"respuesta_posible": "Los operadores de la información operan con agenda propia, pero cuando los sacan del guion se arman.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 962.0,
+"fin_s": 971.0,
+"clip": "clip-am750-20261210-1619-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

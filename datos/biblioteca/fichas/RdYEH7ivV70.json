@@ -1,0 +1,124 @@
+{
+ "tema": "Análisis de qué país de Sudamérica podría sobrevivir solo ante un cierre total de fronteras y fin del mundo.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Qué país de Latinoamérica es autosustentable y en caso de que se viniera el fin del mundo o se cerraran las fronteras podría sobrevivir?",
+  "visual": "Mapa de Sudamérica con banderas y un candado en el medio, dividido con el presentador abajo en pantalla partida.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea un escenario hipotético extremo y atrapante (el fin del mundo) que genera curiosidad inmediata sobre el destino de los países de la región."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la pregunta sobre qué país sobreviviría al cierre de fronteras."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Explica la premisa: Sudamérica sin barcos ni camiones ingresando."
+  },
+  {
+   "seg": 16,
+   "funcion": "prueba",
+   "que_pasa": "Prueba 1: La comida según la revista Nature Food."
+  },
+  {
+   "seg": 29,
+   "funcion": "prueba",
+   "que_pasa": "Prueba 2: El combustible y la situación energética de los países."
+  },
+  {
+   "seg": 108,
+   "funcion": "giro",
+   "que_pasa": "La final: Brasil contra Argentina y el análisis de fertilizantes y trigo."
+  },
+  {
+   "seg": 121,
+   "funcion": "remate",
+   "que_pasa": "Declara a Argentina como el único país que sobreviviría solo."
+  },
+  {
+   "seg": 132,
+   "funcion": "cierre",
+   "que_pasa": "El conductor reflexiona sobre la riqueza de Argentina y culpa a la política nefasta."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 125,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Veloz, enérgico, analítico y con tono irónico."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "mapa animado",
+  "zoom en la cara",
+  "iconos dinámicos en el mapa",
+  "memes y banderas"
+ ],
+ "tono": "Nacionalista, analítico, desafiante e irónico.",
+ "remate": "Espero que esto sirva para abrir los ojos.",
+ "que_comentan": "Los comentarios celebran la riqueza natural de Argentina, felicitan al país, y varios usuarios de otros países de Latinoamérica (Perú, Chile, Guatemala) mandan saludos y expresan su deseo de ver a Argentina como potencia mundial.",
+ "formula": "pregunta hipotética extrema + pruebas eliminatorias con datos por país + consagración final del ganador con crítica a la política local",
+ "por_que_funciono": "Combina un formato de ranking/eliminatoria muy visual con datos económicos reales, apelando al orgullo nacional y generando debate regional.",
+ "chicanas": [
+  {
+   "texto": "Y si no fuera por la política nefasta que se encargó de destruir lo que se tocó en este país, hoy estaríamos viviendo otra situación",
+   "autor": "El presentador",
+   "blanco": "La política anterior / kirchnerismo",
+   "minuto": "1:56",
+   "contexto": "Explicando por qué Argentina, teniendo todo, atravesó crisis económicas.",
+   "tipo": "otra",
+   "por_que_funciona": "Conecta los datos de abundancia material con la responsabilidad de la clase política en los problemas del país."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Qué país de Latinoamérica es autosustentable y en caso de que se viniera el fin del mundo o se cerraran las fronteras podría sobrevivir? Miren, este análisis está buenísimo. Si mañana Sudamérica cerrara todas sus fronteras [0:10] sin que entre ni un barco ni un camión, ¿qué país aguantaría solo? Primera prueba: la comida. Según la revista Nature Food, Colombia produce lo que necesita en solo tres de siete grupos de alimentos, [0:20] Chile y Surinam en cuatro. Afuera. ¿Y el vino no cuenta? Segunda prueba: el combustible. Sin gasoil no hay tractores ni cosecha. [0:30] Paraguay saca toda su luz del agua, pero importa todo su combustible. Uruguay no tiene ni un pozo de petróleo. Bolivia compra afuera casi todo su diésel. [0:40] Perú produce menos de la mitad del petróleo que usa. Ecuador en 2024 tuvo apagones de 14 horas. Y Venezuela, con las mayores reservas del mundo, [0:50] pasó años sin poder refinar toda su gasolina. De todas maneras, hay que aclarar acá que hay un dato que en realidad es culpa del chavismo, de la política, si no, si hubieran podido... [1:00] Tercer puesto: Guyana, el único país del planeta que produce todos los grupos de alimentos, pero no tiene ni una refinería. La final: Brasil contra Argentina. [1:10] Pero Brasil compra afuera el 85% de sus fertilizantes y casi la mitad del trigo que come. ¿Y de dónde sale ese trigo? De Argentina. [1:20] Segundo puesto: Brasil. Y el país que sobreviviría solo es Argentina. [1:26] En 2025 tuvo el mayor superávit de energía de su historia y una cosecha récord de trigo. [1:32] Y ahora está viendo una cosecha no solamente récord, sino que también estamos viendo una exportación de carne récord. [1:39] Ta bom... mas o churrasco é nosso. [1:42] Y ojo, leemos este video no para que venga alguien de otro país de Latinoamérica y diga 'eh, no, pero mi país tal cosa', esto no es una no lo vamos a medir a nivel competencia. [1:50] Al revés, esto lo muestro para demostrar que en Argentina tenemos todo, todo. [1:56] Y si no fuera por la política nefasta que se encargó de destruir lo que se tocó en este país, hoy estaríamos viviendo otra situación. Espero que esto sirva para abrir los ojos.",
+ "publico": {
+  "que_dispara": "El análisis de que Argentina es el único país autosustentable de la región y la mención al superávit y las cosechas.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay muestras de enojo de otros países; al contrario, hay apoyo y reconocimiento de hermanos latinoamericanos.",
+  "pelea": "No hay discusiones fuertes, la mayoría coincide en el potencial de Argentina.",
+  "palabras_del_publico": [
+   "Argentina potencia mundial",
+   "Tierra bendita",
+   "País privilegiado",
+   "Viva Argentina",
+   "Gracias a la libertad"
+  ],
+  "que_se_compartte": "El informe sobre la autosuficiencia alimentaria y energética de Argentina.",
+  "humor": "Comentarios irónicos sobre el asado y la cultura rioplatense."
+ },
+ "miniatura": {
+  "texto": "PRODUCE MENOS DE LA MITA DEL PETRÓLEO QUE USA",
+  "palabras": 8,
+  "cara": "Hombre con barba seria mirando fijo a la cámara",
+  "encuadre": "Pantalla dividida (arriba mapa de Sudamérica, abajo presentador con micrófono)",
+  "colores": "Azul oscuro, rojo, verde y blanco",
+  "recursos": [
+   "mapa de Sudamérica",
+   "banderas",
+   "icono de petróleo"
+  ],
+  "por_que_hace_tocar": "Genera intriga geopolítica con un dato contundente y negativo sobre la producción de petróleo en un país de la región."
+ },
+ "id": "RdYEH7ivV70",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Si viene fin del mundo quién sobrevive en Latinoamérica Brasil Chile Argentina Perú",
+ "fecha": "2026-12-02T11:32:01Z",
+ "vistas": 420268,
+ "likes": 15909,
+ "comentarios": 1679,
+ "dur": 126,
+ "formato": "corto",
+ "x": 16.76,
+ "x_debate": 1.05,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=RdYEH7ivV70",
+ "analizado": "2026-12-12T14:39:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

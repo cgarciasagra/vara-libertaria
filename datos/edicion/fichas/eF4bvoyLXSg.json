@@ -1,0 +1,86 @@
+{
+ "es_informe": false,
+ "tema": "Debate sobre piropos y cumplidos en televisión",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la diferencia entre elogiar y faltar el respeto."
+  },
+  {
+   "t": 35,
+   "tramo": "desarrollo",
+   "que_pasa": "El panel se ríe de una anécdota y discuten sobre el uso de la palabra mujerón."
+  },
+  {
+   "t": 70,
+   "tramo": "remate",
+   "que_pasa": "Cierre musical y reflexiones cruzadas sobre hablar a la gente en la calle."
+  }
+ ],
+ "apertura": "Arranca directamente en medio de la charla de panel, generando intriga sobre qué se está discutiendo.",
+ "cierre": "Termina con risas generales y una canción festiva del programa.",
+ "chistes": [
+  {
+   "t": 28,
+   "dur": 4,
+   "disparador": "Un panelista dice que nunca usó la palabra mujerón",
+   "preparacion": "Primer plano del panelista negando con seriedad",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "NUNCA ESCUCHE LA PALABRA MUJERON",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrasta la sorpresa exagerada con un término cotidiano.",
+   "intensidad": 3
+  },
+  {
+   "t": 68,
+   "dur": 8,
+   "disparador": "El panelista cuenta que le dijo 'qué bonita' a una chica en bicicleta y lo puteó",
+   "preparacion": "Gestos ampulosos contando la anécdota callejera",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "risas y bocina",
+   "texto_pantalla": "¡QUE BONITA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El relato de una situación cotidiana que termina mal de forma absurda.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y de fondo propia de la cortina del programa.",
+ "ritmo": "Dinámico, cortes rápidos entre los panelistas cada pocos segundos.",
+ "patrones": [
+  "Interrupción cruzada",
+  "exageración de anécdotas",
+  "remate con música"
+ ],
+ "lo_mejor": "El momento en que el panelista cuenta la anécdota de la bicicleta y recibe la reacción escandalizada de sus compañeras.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco",
+   "en_nuestro_formato": "Se usa para remarcar la contradicción de un dirigente opositor que antes decía una cosa y ahora hace otra.",
+   "con_un_afin": "Se usa un zoom suave en un funcionario propio para destacar un acierto de gestión o una frase contundente."
+  }
+ ],
+ "id": "eF4bvoyLXSg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Todos los días se aprende algo nuevo🤓",
+ "fecha": "2026-09-11T01:07:28Z",
+ "vistas": 1395,
+ "likes": 39,
+ "comentarios": 1,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=eF4bvoyLXSg",
+ "analizado": "2026-12-14T06:51:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

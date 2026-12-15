@@ -1,0 +1,111 @@
+{
+ "es_informe": true,
+ "tema": "Debate sobre si las famosas salen con futbolistas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema con la invitada hablando de futbolistas."
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas discuten sobre si hay que aconsejar a los hijos con los famosos."
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Cruzamientos de opiniones sobre si es un juego o interes."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Pregunta picante a la invitada y cierre con chicana."
+  },
+  {
+   "t": 133,
+   "tramo": "cierre",
+   "que_pasa": "Risas del panel y cierre del informe."
+  }
+ ],
+ "apertura": "Arranca con un corte directo a la invitada haciendo una afirmacion fuerte sobre futbolistas, enganchando con musica y primer plano.",
+ "cierre": "Termina con una carcajada general del panel ante la ironia de haber sido botinera, dejando al espectador con el remate comico.",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 3,
+   "disparador": "Panelista dice si yo fuera padre le diria que no",
+   "preparacion": "Gestos exagerados de preocupacion paternal",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "CUIDADO SI YO FUERA PADRE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La falsa gravedad que le pone a un tema trivial",
+   "intensidad": 3
+  },
+  {
+   "t": 46,
+   "dur": 4,
+   "disparador": "Invitada dice es el cumpleaños de Ivo",
+   "preparacion": "Desvio total del tema serio hacia un saludo random",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "aplausos",
+   "texto_pantalla": "CUMPLEAÑOS DE IVO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Descoloca por completo con un saludo absurdo en medio del debate",
+   "intensidad": 4
+  },
+  {
+   "t": 134,
+   "dur": 4,
+   "disparador": "Conductora remata diciendo botinera la Montse",
+   "preparacion": "Mirada complice a camara y risa general",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas grabadas",
+   "texto_pantalla": "BOTINERA LA MONTSE",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra la discusion adjudicandole el mote de manera graciosa",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica de fondo estilo programa de espectaculos que sube de volumen en los remates.",
+ "ritmo": "Cambios de plano y graficos cada 3 o 4 segundos para mantener la dinamica alta.",
+ "patrones": [
+  "Contraste entre la postura moral del panelista y la realidad de los invitados",
+  "interrupciones constantes con graficos en pantalla"
+ ],
+ "lo_mejor": "El momento en que meten el saludo al cumpleaños de Ivo de la nada rompiendo el debate.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor dice 'nosotros defendemos a los trabajadores' mientras se cruza un cartel gigante con su sueldo millonario.",
+   "con_un_afin": "Si un legislador de nuestro lado dice algo correcto, se pone un primer plano limpio con musica epica para destacar su propuesta sin burlas."
+  }
+ ],
+ "id": "umgQBV-Telg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Quién no quiere un famoso?😏",
+ "fecha": "2026-09-30T18:00:01Z",
+ "vistas": 2393,
+ "likes": 37,
+ "comentarios": 1,
+ "dur": 99,
+ "url": "https://www.youtube.com/watch?v=umgQBV-Telg",
+ "analizado": "2026-12-14T04:17:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

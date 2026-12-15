@@ -1,0 +1,139 @@
+{
+ "tema": "Problemas con la aplicación y el homebanking del Banco Nación tras cambio de proveedor tecnológico",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Hay mucha gente, cliente del Banco Nación, que está a las puteadas porque se les cayó la plataforma y el homebanking",
+  "visual": "Conductor en estudio de radio con auriculares y micrófono, con título en placa inferior sobre clientes del BNA",
+  "tipo": "conflicto",
+  "por_que_engancha": "Conecta de inmediato con la frustración cotidiana masiva de un servicio esencial que no funciona, generando indignación compartida."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el problema masivo de los clientes del Banco Nación con la caída de la plataforma."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Comenta que cambiaron de proveedor de infraestructura digital para las transacciones."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Explica su experiencia personal bajando la app con desconfianza y el atraso tecnológico histórico de los bancos públicos."
+  },
+  {
+   "seg": 45,
+   "funcion": "remate",
+   "que_pasa": "Deja deslizar la sospecha de corrupción o favoritismo en la contratación pública del nuevo proveedor."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 56,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Habla rápido, fluido, con tono de charla informal de radio, combinando ironía y crítica política."
+ },
+ "recursos": [
+  "placa zócalo con texto destacado",
+  "estudio de radio con logo de fondo",
+  "micrófono de condensador",
+  "auriculares de estudio"
+ ],
+ "tono": "Crítico, irónico, indignado",
+ "remate": "Espero que no haya sido que cambiaron de proveedor para hacerle el favor a algún proveedor nuevo, que esto suele pasar mucho con las contrataciones públicas. No sea cosa.",
+ "que_comentan": "Bronca generalizada de clientes y jubilados que no pueden acceder a su dinero, temor a un corralito y sospechas de negociados del gobierno actual.",
+ "formula": "Problema cotidiano masivo + sospecha de corrupción en contratación estatal + remate irónico",
+ "por_que_funciono": [
+  "Toca un dolor real e inmediato de miles de usuarios (no poder usar su banco).",
+  "Conecta un problema técnico con una sospecha de corrupción política.",
+  "Utiliza un tono coloquial y directo que genera identificación instantánea."
+ ],
+ "chicanas": [
+  {
+   "texto": "Espero que no haya sido que cambiaron de proveedor para hacerle el favor a algún proveedor nuevo",
+   "autor": "Conductor",
+   "blanco": "Gobierno nacional / BNA",
+   "minuto": "0:46",
+   "contexto": "Hablando de la caída del sistema del Banco Nación",
+   "tipo": "ironia",
+   "por_que_funcionumbra": "Siembra sospechas sobre la transparencia de las contrataciones públicas del gobierno."
+  }
+ ],
+ "transcripcion": "[0:00] Hay mucha gente cliente del Banco Nación que está a las puteadas porque se les cayó la plataforma y el homebanking. ¿A vos, conocés? [0:09] Conozco gente que está a las puteadas porque se les cayó el homebanking. [0:12] Bueno, me comentaron, me contó un pajarito que cambiaron de proveedor de toda la infraestructura digital de sus transacciones. [0:25] Es algo que andaba bien. [0:27] A mí me hicieron bajar la para una operación, tuve que bajar la aplicación del Banco Nación BNA+ [0:33] Me la bajé con mucha desconfianza, pensando que iba a... [0:37] No, a ver, perdón, pero [0:39] la verdad, los bancos públicos en general en temas de tecnología siempre tuvieron un paso atrás. [0:44] Andaba bárbaro, [0:46] espero que no haya sido que cambiaron de proveedor para hacerle el favor a algún proveedor nuevo, [0:52] que esto suele pasar mucho con las contrataciones públicas, no sea cosa.",
+ "afirmaciones": [
+  {
+   "texto": "Cambiaron de proveedor de toda la infraestructura digital de sus transacciones en el BNA",
+   "quien": "Conductor",
+   "minuto": "0:15",
+   "dato": "Cambio de proveedor tecnológico del Banco Nación",
+   "se_puede_contrastar": true,
+   "con_que": "Comunicados oficiales de contrataciones del Banco Nación"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Los cambios de proveedores tecnológicos en organismos públicos suelen responder a favores políticos y empeoran los servicios que ya funcionaban.",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Cambio de proveedor digital en el BNA",
+    "Antecedentes de contrataciones públicas"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La caída de la aplicación del Banco Nación y la obligación de usar una nueva plataforma que no funciona.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Clientes, jubilados y usuarios en general",
+    "que_los_enoja": "No poder entrar al homebanking, filas largas y mal servicio",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Acusan al gobierno actual de inutilidad, negociados y de armar un posible corralito encubierto.",
+  "pelea": "Incompetencia de la gestión actual vs. defensa de los bancos públicos.",
+  "palabras_del_publico": [
+   "a las puteadas",
+   "un desastre",
+   "corralito",
+   "garcas",
+   "incompetentes",
+   "no puedo entrar",
+   "la app nueva es una reverga"
+  ],
+  "que_se_compartte": "La queja sobre la nueva app del BNA y la sospecha de negociados con proveedores amigos.",
+  "humor": "Ironías sobre que el proveedor es amigo del poder o vinculado a negociados oscuros."
+ },
+ "miniatura": {
+  "texto": "CLIENTES DEL BNA A LAS PUTEADAS: 'ESPERO QUE NO HAYA SIDO QUE CAMBIARON DE PROVEEDOR PARA HACERLE EL FAVOR A ALGÚN PROVEEDOR NUEVO'",
+  "palabras": 22,
+  "cara": "Conductor con anteojos, auriculares y micrófono, expresivo gesticulando",
+  "encuadre": "Medio cuerpo",
+  "colores": "Azul, blanco, celeste",
+  "recursos": [
+   "logo de radio con vos",
+   "placa zócalo inferior con texto enmarcado"
+  ],
+  "por_que_hace_tocar": "Combina una frase polémica y directa ('a las puteadas') con una acusación latente de corrupción en un banco público masivo."
+ },
+ "id": "jcNPRLmAp9I",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "CLIENTES DEL BNA  A LAS PUTEADAS!!! “ESPERO QUE NO HAYA SIDO QUE CAMBIARON DE PROVEEDOR…",
+ "fecha": "2026-12-04T22:30:35Z",
+ "vistas": 45680,
+ "likes": 1101,
+ "comentarios": 109,
+ "dur": 56,
+ "formato": "corto",
+ "x": 5.96,
+ "x_debate": 0.86,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=jcNPRLmAp9I",
+ "analizado": "2026-12-13T03:45:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

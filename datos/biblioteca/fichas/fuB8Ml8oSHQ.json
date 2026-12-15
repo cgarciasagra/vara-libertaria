@@ -1,0 +1,95 @@
+{
+ "tema": "Análisis deportivo sobre el rendimiento de River Plate",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Lo que quería decir es que cuando River tiene jugadores inspirados",
+  "visual": "Conductor hablando con micrófono y pantalla dividida con festejo de gol de River",
+  "tipo": "otro",
+  "por_que_engancha": "Introduce inmediatamente el tema de debate futbolero conectando con un partido reciente"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El conductor arranca afirmando que River tiene jugadores inspirados."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Menciona los casos de Correa y Echeverri como ejemplos destacados."
+  },
+  {
+   "seg": 38,
+   "funcion": "contexto",
+   "que_pasa": "Analiza que River es un equipo que asusta pero tuvo falencias previas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 61,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tono analítico, pausado y de radio deportiva"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "logo del medio",
+  "audio de radio"
+ ],
+ "tono": "analítico y crítico",
+ "remate": "ayer convirtió casi todo lo que no convirtió en Córdoba.",
+ "que_comentan": "Los usuarios reclaman supuestos robos arbitrales al mencionar a Independiente.",
+ "formula": "afirmación sobre rendimiento + ejemplo con jugadores + análisis de fortalezas y debilidades",
+ "por_que_funciono": "Aborda un tema caliente de actualidad futbolística con análisis táctico respaldado por imágenes en pantalla dividida.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Lo que quería decir es que cuando River tiene jugadores inspirados [0:06] como ayer el caso de Correa y de Andrada, [0:10] sobre todo Correa y de Andrada, [0:13] me parece que lo superlativo ayer, sin duda lo de Correa convirtiendo cuatro goles. [0:17] El primer tiempo de Andrada fue exquisito, exquisito. [0:20] También el de Espíndola. [0:23] Cuando River tiene inspirados algunos jugadores y más allá de todas las falencias que puede tener River, [0:33] que ayer no las mostró porque también el rival no lo exigió [0:37] y esto hay que decirlo también. [0:39] Pero más allá de eso, que eso lo hablaremos largo y tendido durante el programa, [0:43] River obviamente es un equipo que asusta, [0:46] pero porque ya había mostrado muchas cosas en el partido en Córdoba, [0:50] muchas cosas y no pudo plasmarlo en la diferencia [0:55] con dos penales a favor que no pudo convertir, [0:58] con varias situaciones de gol y ayer convirtió casi todo lo que no convirtió en Córdoba.",
+ "publico": {
+  "que_dispara": "El análisis del rendimiento de River y sus jugadores",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas rivales",
+    "que_los_enoja": "Supuestos arbitrajes favorables a River",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan ayudas arbitrales y robos a otros equipos.",
+  "pelea": "Discusión sobre arbitrajes y ayudas a River vs mérito deportivo.",
+  "palabras_del_publico": [
+   "robaste",
+   "independiente",
+   "otra ves"
+  ],
+  "que_se_compartte": "La charla sobre el rendimiento del equipo",
+  "humor": "Ninguno destacado"
+ },
+ "miniatura": {
+  "texto": "990 Sport",
+  "palabras": 2,
+  "cara": "Conductor con auriculares hablando con micrófono",
+  "encuadre": "pantalla dividida",
+  "colores": "morado y blanco",
+  "recursos": [
+   "logo del medio",
+   "pantalla dividida con festejo de gol"
+  ],
+  "por_que_hace_tocar": "Combina la figura del periodista en estudio con la celebración eufórica de un gol de River."
+ },
+ "id": "fuB8Ml8oSHQ",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "‼️URANGA en 990 Sport: \"Cuando RIVER tiene jugadores INSPIRADOS, es un equipo que ASUSTA\".",
+ "fecha": "2026-12-07T17:34:08Z",
+ "vistas": 4696,
+ "likes": 75,
+ "comentarios": 1,
+ "dur": 62,
+ "formato": "corto",
+ "x": 4.67,
+ "x_debate": 0.19,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=fuB8Ml8oSHQ",
+ "analizado": "2026-12-12T17:43:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,90 @@
+{
+ "tema": "Entrevista a jugador de fútbol de River Plate sobre su familia y sus hinchas",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Sí, sí, sin duda, son muy importantes para mí.",
+  "visual": "Primer plano de un jugador de fútbol sonriendo con la camiseta de River Plate y ondas de audio de radio en el centro.",
+  "tipo": "otro",
+  "por_que_engancha": "Empieza respondiendo directamente a una pregunta sin rodeos, generando cercanía."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El jugador afirma la importancia de algo personal con una sonrisa."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Cuenta una anécdota emotiva sobre la visita de su abuela y su tío fanáticos de River."
+  },
+  {
+   "seg": 15,
+   "funcion": "remate",
+   "que_pasa": "Expresa la felicidad de tenerlos en la tribuna y cumplir sus recuerdos de infancia."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 26,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Tono calmo, cercano, emocionado y natural"
+ },
+ "recursos": [
+  "onda de audio de radio en pantalla",
+  "imagen fija de celebración con zoom sutil"
+ ],
+ "tono": "Emotivo, cercano y familiar",
+ "remate": "nada, me pone muy feliz.",
+ "que_comentan": "Los usuarios destacan el gran nivel del jugador y su calidad como persona con corazones.",
+ "formula": "afirmación emotiva + anécdota familiar de infancia + cierre de agradecimiento",
+ "por_que_funciono": [
+  "Apela a la fibra íntima y familiar del deportista.",
+  "Genera empatía al conectar la infancia del jugador con los hinchas."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Sí, sí, sin duda, son muy importantes para mí. [0:04] Bueno, hoy también es un día muy especial porque vino mi abuela de Rosario con mi tío que son fanáticos de River. [0:10] Siempre que yo era chico veía un cuadro que tenía mi abuela ahí del Beto Alonso en su casa, [0:16] así que crecí también viendo eso y bueno, su fanatismo por River. [0:21] Y hoy tenerla acá en la tribuna que haya disfrutado de este partido, nada, me pone muy feliz.",
+ "publico": {
+  "que_dispara": "La humildad y el cariño del jugador hacia su familia y el club",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay comentarios de rivales visibles.",
+  "pelea": "No hay discusiones en los comentarios.",
+  "palabras_del_publico": [
+   "gran jugador",
+   "persona"
+  ],
+  "que_se_compartte": "La historia familiar vinculada a los ídolos del club",
+  "humor": "Ninguno"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Jugador de River Plate sonriendo y celebrando",
+  "encuadre": "Primer plano",
+  "colores": "Blanco, rojo, negro y fondo morado",
+  "recursos": [
+   "logo del medio",
+   "ondas de audio"
+  ],
+  "por_que_hace_tocar": "Muestra la alegría de un jugador querido por la hinchada"
+ },
+ "id": "K_Wrb9MF9Oc",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "HINCHA DE CENTRAL, FIGURA EN RIVER: el emotivo recuerdo de ÁNGEL CORREA con su abuela",
+ "fecha": "2026-12-07T14:20:28Z",
+ "vistas": 3393,
+ "likes": 75,
+ "comentarios": 2,
+ "dur": 27,
+ "formato": "corto",
+ "x": 3.37,
+ "x_debate": 0.53,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 2,
+ "url": "https://www.youtube.com/watch?v=K_Wrb9MF9Oc",
+ "analizado": "2026-12-13T00:23:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

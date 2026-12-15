@@ -1,0 +1,100 @@
+{
+ "es_informe": true,
+ "tema": "Analizan los lujosos canjes de Maxi López",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de Maxi López"
+  },
+  {
+   "t": 18,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre si vive de canjes o si le pagan"
+  },
+  {
+   "t": 44,
+   "tramo": "remate",
+   "que_pasa": "Cierre con la panelista fascinada por el formato"
+  }
+ ],
+ "apertura": "Arranca con un panelista hablando indignado sobre famosos en una nube, para luego pasar rápidamente a fragmentos de archivo con intervenciones gráficas.",
+ "cierre": "Termina con una risa generalizada y un comentario sobre lo bizarro y divertido de la situación.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 8,
+   "disparador": "La panelista gesticula exageradamente hablando de llevarla a la Sueca y Liniers.",
+   "preparacion": "Se muestra un video en pantalla dividida mientras gesticula enfrente.",
+   "recursos": [
+    "pantalla_dividida",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Voz de los panelistas discutiendo sobre el fondo",
+   "texto_pantalla": "HAY QUE LLEVARLA A LA SUECA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la exageración geográfica con la gesticulación de la panelista.",
+   "intensidad": 3
+  },
+  {
+   "t": 20,
+   "dur": 5,
+   "disparador": "Afirman que Daniela Christiansson ya aprendió castellano.",
+   "preparacion": "Plano medio de la panelista hablando con seriedad sobre el tema.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Voces del debate cruzadas",
+   "texto_pantalla": "YA SABE TODAS LAS CUESTIONES",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Se burlan de lo bajas que son las expectativas sobre el aprendizaje de idioma de la famosa.",
+   "intensidad": 2
+  },
+  {
+   "t": 44,
+   "dur": 10,
+   "disparador": "Una panelista confiesa fascinada que ve el formato vertical.",
+   "preparacion": "Primer plano de la panelista riéndose y expresando su fanatismo.",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Risas del panel de fondo",
+   "texto_pantalla": "ES MUY DIVERTIDO PARA VER",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Genera humor la sinceridad absoluta sobre consumir contenidos bizarros de redes.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de programa de espectáculos televisivos, sube de volumen en los momentos de discusión.",
+ "ritmo": "Cambios visuales cada 5 a 10 segundos con alternancia entre estudio y material de archivo.",
+ "patrones": [
+  "Contraste entre lo que dice el panel y las imágenes absurdas",
+  "Zoos bruscos para remarcar expresiones"
+ ],
+ "lo_mejor": "El momento en que la panelista confiesa fascinada que ve el formato vertical y se muere de risa.",
+ "traslado": [
+  {
+   "recurso": "pantalla_dividida con zoom sobre contradicciones",
+   "en_nuestro_formato": "Se muestra a un diputado opositor diciendo una cosa en campaña y la opuesta votando en el Congreso, con zoom brusco en la cara.",
+   "con_un_afin": "Si es un diputado afín, se usa para mostrar coherencia y sumar placa con sus proyectos aprobados."
+  }
+ ],
+ "id": "0TK3w7ZJJTc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Quién garpa esto?🤨",
+ "fecha": "2026-05-29T01:01:07Z",
+ "vistas": 2127,
+ "likes": 66,
+ "comentarios": 4,
+ "dur": 106,
+ "url": "https://www.youtube.com/watch?v=0TK3w7ZJJTc",
+ "analizado": "2026-12-14T04:21:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,146 @@
+{
+ "tema": "Patricia Bullrich anuncia que ganó el juicio contra Alberto Fernández por 100 millones de pesos",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Alberto Fernández me inició un juicio por 100 millones de pesos",
+  "visual": "Patricia Bullrich en primer plano hablándole directo a cámara con tono desafiante",
+  "tipo": "conflicto",
+  "por_que_engancha": "Expone inmediatamente un enfrentamiento judicial de alto perfil contra un expresidente por una cifra millonaria"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Bullrich anuncia que Alberto Fernández le inició un juicio por 100 millones de pesos."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Muestra recortes de archivo y programas de televisión donde ella hizo las declaraciones cuestionadas."
+  },
+  {
+   "seg": 7,
+   "funcion": "giro",
+   "que_pasa": "Pregunta '¿Saben qué pasó? Lo gané', cambiando el eje a su victoria."
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "Se intercala material de archivo explicando el trasfondo de las vacunas y las coimas."
+  },
+  {
+   "seg": 19,
+   "funcion": "remate",
+   "que_pasa": "Ratifica que lo que dijo era verdad y que la justicia se lo confirmó a Alberto Fernández."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 36,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Firme, desafiante, rápida y segura de sí misma"
+ },
+ "recursos": [
+  "primer plano",
+  "recortes de televisión en blanco y negro",
+  "zoccalos de programas políticos",
+  "zoom in",
+  "marcos y placas del canal"
+ ],
+ "tono": "Confrontativo y vindicativo",
+ "remate": "Alberto Fernández, lo que yo dije de la Pfizer era verdad y te lo dijo la justicia.",
+ "que_comentan": "Genera furiosa indignación en el bando contrario, acusándola de descarada y de tener cómplices en la justicia.",
+ "formula": "Anuncio de juicio de un expresidente + resolución favorable + reafirmación desafiante",
+ "por_que_funciono": "Combina la figura de una líder opositora fuerte, el chisme político de un juicio millonario y un final de revancha judicial que moviliza a la audiencia.",
+ "chicanas": [
+  {
+   "texto": "Alberto Fernández me inició un juicio por 100 millones de pesos... ¿Saben qué pasó? Lo gané.",
+   "autor": "Patricia Bullrich",
+   "blanco": "Alberto Fernández",
+   "minuto": "0:00",
+   "contexto": "Anuncio de la demanda judicial y su resolución",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Usa una cifra alta y un resultado favorable para dejar mal parado al expresidente."
+  }
+ ],
+ "transcripcion": "[0:00] Alberto Fernández me inició un juicio por 100 millones de pesos por una declaración que yo hice en un programa de Luis Majul. ¿Saben qué pasó? Lo gané. [0:09] El gobierno no planificó que todos los argentinos hoy podamos tener vacunas. El presidente sabía que había un intento de soborno. [0:17] El gobierno argentino había pedido coimas para cerrar el contrato. Hubo cosas raras en el medio, ¿y qué pasó? Las vacunas nunca llegaron. [0:23] Yo lo dije en la tele, porque la verdad hay que defenderla y la verdad siempre triunfa. [0:30] Alberto Fernández, lo que yo dije de la Pfizer era verdad y te lo dijo la justicia.",
+ "afirmaciones": [
+  {
+   "texto": "Alberto Fernández me inició un juicio por 100 millones de pesos... Lo gané.",
+   "quien": "Patricia Bullrich",
+   "minuto": "0:00",
+   "dato": "Juicio por 100 millones de pesos",
+   "se_puede_contrastar": true,
+   "con_que": "Expedientes judiciales del fuero civil"
+  },
+  {
+   "texto": "El gobierno argentino había pedido coimas para cerrar el contrato de vacunas.",
+   "quien": "Patricia Bullrich / Archivo periodístico",
+   "minuto": "0:17",
+   "dato": "Acusación de coimas por vacunas",
+   "se_puede_contrastar": true,
+   "con_que": "Causa judicial investigada por la justicia federal"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Las declaraciones sobre las vacunas y los sobornos eran ciertas y la justicia le dio la razón.",
+   "quien": "Patricia Bullrich",
+   "datos_citados": [
+    "Juicio ganado",
+    "Declaraciones previas en programa de TV"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El tono triunfalista de Patricia Bullrich y la mención de haber ganado un juicio contra un expresidente.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores del kirchnerismo / bando contrario",
+    "que_los_enoja": "La impunidad percibida, que gane causas por tener contactos o amigos en la justicia y el cinismo de sus declaraciones.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "La acusan de corrupta, de tener amiguitos que la ayudan y de descarada.",
+  "pelea": "Discusión sobre la imparcialidad de la justicia y la veracidad de las acusaciones sobre las vacunas.",
+  "palabras_del_publico": [
+   "asquerosamente descarado",
+   "amiguitos que te ayudan",
+   "vinito"
+  ],
+  "que_se_compartte": "La frase de cierre desafiante dirigida a Alberto Fernández.",
+  "humor": "Ironías sobre a qué amigos les habrá regalado vino para ganar el juicio."
+ },
+ "miniatura": {
+  "texto": "\"LA VERDAD SIEMPRE TRIUNFA\" BULLRICH LE GANÓ EL JUICIO A ALBERTO FERNÁNDEZ",
+  "palabras": 11,
+  "cara": "Patricia Bullrich seria y señalando con el dedo",
+  "encuadre": "Primer plano centrado con marcos institucionales",
+  "colores": "Azul, blanco y rojo",
+  "recursos": [
+   "logo del medio",
+   "franja de noticias",
+   "etiqueta de justicia"
+  ],
+  "por_que_hace_tocar": "Combina una frase polémica en mayúsculas con un conflicto político de alto impacto nacional."
+ },
+ "id": "l3dbEiNaVlE",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "\"La verdad siempre triunfa\" Bullrich le ganó el juicio a Alberto fernández",
+ "fecha": "2026-12-03T12:52:43Z",
+ "vistas": 1210,
+ "likes": 20,
+ "comentarios": 5,
+ "dur": 37,
+ "formato": "corto",
+ "x": 4.73,
+ "x_debate": 4132.23,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=l3dbEiNaVlE",
+ "analizado": "2026-12-12T14:36:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

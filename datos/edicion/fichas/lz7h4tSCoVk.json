@@ -1,0 +1,150 @@
+{
+ "es_informe": true,
+ "tema": "Entrevista telefónica con inteligencia artificial y debate en piso",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación de la llamada telefónica con una IA y risas en el panel"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Preguntas sobre candidatos presidenciales y cruces picantes con el panel"
+  },
+  {
+   "t": 44,
+   "tramo": "escalada",
+   "que_pasa": "Preguntas sobre Horacio Pagani y revelación de su equipo de fútbol"
+  },
+  {
+   "t": 114,
+   "tramo": "remate",
+   "que_pasa": "Preguntas sobre Edith Hermida en MasterChef y chistes sobre quién paga"
+  },
+  {
+   "t": 135,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con la resistencia televisiva de Edith Hermida"
+  }
+ ],
+ "apertura": "Arranca con un llamado telefónico a una IA en tono informal que genera sorpresa y risas inmediatas en el estudio, enganchando al espectador con el cruce humorístico.",
+ "cierre": "Termina con un remate sobre la supuesta resistencia televisiva de Edith Hermida en MasterChef, cerrando con aplausos y risas del panel.",
+ "chistes": [
+  {
+   "t": 4,
+   "dur": 2,
+   "disparador": "La reacción de risa del panel ante la llamada a la IA",
+   "preparacion": "Se muestra la respuesta inmediata de los panelistas riéndose",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y efecto cómico",
+   "texto_pantalla": "HOLA PERRI",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Genera complicidad inmediata con el público por la informalidad del trato con la IA.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 3,
+   "disparador": "Edith Hermida interrumpe y dice que preguntan mal",
+   "preparacion": "Edith se levanta y va hacia la mesa a cuestionar las preguntas",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sorpresa",
+   "texto_pantalla": "PREGUNTAS MAL",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la seriedad de la entrevista y la intromisión revoltosa de la panelista.",
+   "intensidad": 4
+  },
+  {
+   "t": 45,
+   "dur": 5,
+   "disparador": "Edith pregunta si Horacio Pagani es de Boca",
+   "preparacion": "El panel se tensiona ante la pregunta prohibida sobre el equipo de Pagani",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Grito de sorpresa general",
+   "texto_pantalla": "HORACIO PAGANI ¿ES DE BOCA?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La reacción de indignación dramática de Pagani al ser consultado sobre su cuadro futbolístico.",
+   "intensidad": 5
+  },
+  {
+   "t": 55,
+   "dur": 4,
+   "disparador": "Pagani insulta fuera de sí a quien hizo la pregunta",
+   "preparacion": "Pagani gesticula con bronca extrema y lentes verdes",
+   "recursos": [
+    "zoom_brusco",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Bocinazo o efecto de golpe",
+   "texto_pantalla": "¡PEDAZO DE BOLUDO!",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El enojo exagerado y clásico de Pagani por una consulta futbolística menor.",
+   "intensidad": 5
+  },
+  {
+   "t": 118,
+   "dur": 8,
+   "disparador": "Edith Hermida y un panelista discuten sobre quién paga",
+   "preparacion": "Cruce de acusaciones económicas entre panelistas",
+   "recursos": [
+    "cartel",
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Risadas de fondo",
+   "texto_pantalla": "PORQUE SOS POBRE",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La liviandad con la que se descalifican económicamente entre compañeros en tono de humor.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y dinámica de programa de espectáculos, con cortes repentinos para remarcar momentos de tensión o enojo.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos; se acelera el ritmo hacia los cruces más picantes.",
+ "patrones": [
+  "Contraste entre la tecnología (IA) y las peleas berretas de panelistas",
+  "Uso de zoom brusco ante reacciones exageradas",
+  "Carteles en pantalla que resumen la frase clave del momento"
+ ],
+ "lo_mejor": "El estallido de furia de Horacio Pagani cuando le preguntan de qué cuadro es, editado con primer plano y subtítulo.",
+ "traslado": [
+  {
+   "recurso": "Zoom brusco + subtítulo irónico + corte a archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo una incoherencia económica, congelar la imagen con zoom en su cara y poner un cartel que diga 'PLAN ECONÓMICO: 0'.",
+   "con_un_afin": "Si habla un diputado afín al gobierno, se usa el zoom limpio y placas con datos positivos para respaldar su exposición sin burla."
+  }
+ ],
+ "id": "lz7h4tSCoVk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Resistencia artificial🤖🪏",
+ "fecha": "2026-09-19T00:45:37Z",
+ "vistas": 13472,
+ "likes": 151,
+ "comentarios": 2,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=lz7h4tSCoVk",
+ "analizado": "2026-12-13T22:22:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,62 @@
+{
+"id": "mitre-20261214-092400",
+"fecha": "2026-12-14T09:24:00-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 14/12 a las 09:23",
+"resumen": "En el programa de Eduardo Feinmann se informa sobre la inseguridad extrema en San Fernando, donde un niño de 10 años que juntaba latitas para comprar cohetes quedó en medio de un tiroteo y recibió un disparo en la cabeza. Se emite la desgarradora entrevista a su madre, Graciela Martínez.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Mercedes Ninci (columnista/periodista)",
+"Graciela Martínez (madre de la víctima, entrevistada)"
+],
+"argumentos": [
+{
+"tesis": "La inseguridad y el narcotráfico en la provincia destruyen vidas inocentes ante la falta de control.",
+"quien": "Mercedes Ninci",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Un chiquito de 10 años baleado en la cabeza en el barrio San Jorge, San Fernando"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:17",
+"fin": "18:46",
+"quien": "Graciela Martínez",
+"cita": "Él sigue en estado crítico. Él no sale del estado crítico, ¿me entiendes? La bala no siguió de largo. No es que entró y salió. Entró por un lado y se le fue para el otro lado de la cabeza. Y hizo que le toque, que le reviente gran parte del cerebro.",
+"tipo": "confesion",
+"tema": "Testimonio desgarrador de madre",
+"por_que_explota": "El relato en primera persona de una madre destrozada genera un impacto emocional masivo y moviliza repudio contra la inseguridad.",
+"respuesta_posible": "Un dolor inmenso que refleja la tragedia social de la delincuencia sin freno.",
+"nota": 10,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1097.0,
+"fin_s": 1126.0,
+"clip": "clip-mitre-20261214-0924-0"
+},
+{
+"inicio": "15:08",
+"fin": "15:25",
+"quien": "Mercedes Ninci",
+"cita": "Balearon, un chiquito de 10 años quedó en medio de un tiroteo de nuevo, en el barrio San Jorge. ¿Te acuerdas que el otro día habíamos hecho el caso de un bebé que murió? Bueno, acá pasó un chiquito de 10 años, está internado gravísimo, acá en el hospital Petrona de Cordero de San Fernando.",
+"tipo": "dato",
+"tema": "Inseguridad y menores baleados",
+"por_que_explota": "Muestra la crudeza de la violencia urbana y el narcotráfico en la provincia de Buenos Aires, generando profunda indignación social por la desprotección de los niños.",
+"respuesta_posible": "El Estado provincial y la justicia local deben dar explicaciones de por qué estas zonas están liberadas al delito.",
+"nota": 9,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 908.0,
+"fin_s": 925.0,
+"clip": "clip-mitre-20261214-0924-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

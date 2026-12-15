@@ -1,0 +1,67 @@
+{
+ "es_informe": false,
+ "tema": "Debate sobre el periodismo y panelistas en Bendita",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Opinión sobre el periodismo."
+  },
+  {
+   "t": 43,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión sobre el rol de incomodar."
+  },
+  {
+   "t": 112,
+   "tramo": "remate",
+   "que_pasa": "Broma sobre el chupamedia y los helados."
+  }
+ ],
+ "apertura": "Arranca con la opinión directa de un panelista sobre el periodismo, enganchando por la seriedad del tono que luego quiebra.",
+ "cierre": "Termina con risas generalizadas del panel y cierre musical cómico.",
+ "chistes": [
+  {
+   "t": 112,
+   "dur": 10,
+   "disparador": "Defensa del rol del periodista e incomodar al poder",
+   "preparacion": "Discusión seria sobre el periodismo y el rol de incomodar en las coberturas",
+   "recursos": [
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "Risas del panel y aplausos coordinados",
+   "sonido": "Risas y música festiva",
+   "texto_pantalla": "¡Qué chupamedias!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contraste entre el discurso solemne y el remate burlesco del panel.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de programa de entretenimiento y cortinas humorísticas al final.",
+ "ritmo": "Dinámico con cortes de cámara entre panelistas y reacciones.",
+ "patrones": [
+  "Contraste entre discurso serio y remate humorístico",
+  "Risas del panel como cierre de bloque"
+ ],
+ "lo_mejor": "El corte abrupto hacia las risas y la chanza sobre 'chupamedias' por traer helados.",
+ "traslado": [
+  {
+   "recurso": "contraste_discurso_remate",
+   "en_nuestro_formato": "Un dirigente opositor habla de 'solidaridad con el pueblo' y de inmediato se corta con una chanza sobre sus privilegios o gastos con plata pública.",
+   "con_un_afin": "Si habla un economista o funcionario afín, se usa su discurso sólido para cerrar con una placa de datos positivos que respalden su postura."
+  }
+ ],
+ "id": "up-ugBUJngI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El fan de Nelson🎙️",
+ "fecha": "2026-11-21T00:09:53Z",
+ "vistas": 7241,
+ "likes": 163,
+ "comentarios": 25,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=up-ugBUJngI",
+ "analizado": "2026-12-13T22:36:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

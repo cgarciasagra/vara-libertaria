@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Leandro Santoro habla con la prensa tras emitir su voto en las PASO de agosto de 2023.",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 3,
+   "dur": 9,
+   "texto": "Lo primero que se me viene a la cabeza es eso, lo que le costó al pueblo argentino reconquistar la democracia y la lucha por darle sentido social y dimensión ética.",
+   "tema": "Valor de la democracia",
+   "tipo": "definicion",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Apela al relato democrático solemne que el kirchnerismo repite sistemáticamente en cada elección.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 16,
+   "dur": 8,
+   "texto": "Le pido, por favor, a la gente que vote lo que quiera votar, pero que venga a votar.",
+   "tema": "Llamado a votar",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Discurso clásico de participación que contrasta con la apatía generalizada hacia la clase política.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 39,
+   "dur": 9,
+   "texto": "Me parece que como cualquiera, a que le tocó vivir la transición democrática, es una emoción. Ojalá los chicos y las chicas más jóvenes puedan sentir lo mismo.",
+   "tema": "Emoción democrática",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Idealiza la transición democrática desde una postura nostálgica y progre.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 111,
+   "dur": 16,
+   "texto": "El sistema electoral de la ciudad de Buenos Aires, como ustedes habrán visto, se modificó por primera vez en 40 años de democracia. Yo no quiero hacer demasiadas opiniones porque no quiero que se interprete que estoy violando la veda.",
+   "tema": "Cambio electoral en CABA",
+   "tipo": "acusacion",
+   "dato": "Modificación del sistema en CABA",
+   "por_que_sirve": "Critica las reglas de juego de la Ciudad gobernada por Juntos por el Cambio, intentando instalar suspicacias.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 235,
+   "dur": 13,
+   "texto": "Mira, es una... la gente se da cuenta también, viste, quiero ser respetuoso. Supongo que Lustó no habrá sido responsable de eso, no quiero creer que él haya dado la orden.",
+   "tema": "Mensajes de texto y Lusto",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Intenta despegar formalmente a Martín Lousteau de las chanchullas electorales mientras desliza la sospecha.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "gteic6Fz-DE",
+ "persona": "leandro-santoro",
+ "titulo": "TREMENDO mensaje de Leandro Santoro al pueblo tras su votó",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-08-13",
+ "vistas": 17206,
+ "dur": 206,
+ "url": "https://www.youtube.com/watch?v=gteic6Fz-DE",
+ "analizado": "2026-12-14T09:33:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

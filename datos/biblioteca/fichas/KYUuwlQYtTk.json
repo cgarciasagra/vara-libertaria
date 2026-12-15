@@ -1,0 +1,97 @@
+{
+ "tema": "Joven cubrió a su novia con el cuerpo durante una tormenta de granizo y muestra las heridas",
+ "es_politico": false,
+ "gancho": {
+  "texto": "JOVEN CUBRIÓ A SU NOVIA CON SU CUERPO PARA PROTEGERLA DEL GRANIZO",
+  "visual": "Espalda de un joven con múltiples marcas rojas e hinchazones causadas por los golpes de granizo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera impacto visual inmediato al mostrar el daño físico extremo en la espalda y la espalda desnuda, combinado con una historia de sacrificio heroico."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Primer plano de la espalda lastimada con marcas rojas del granizo y texto destacado."
+  },
+  {
+   "seg": 2,
+   "funcion": "prueba",
+   "que_pasa": "Cámara recorre distintas partes del cuerpo mostrando las lesiones en la piel y un tatuaje."
+  },
+  {
+   "seg": 5,
+   "funcion": "cierre",
+   "que_pasa": "Muestra la pierna con un tatuaje y más marcas de la granizada."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 6,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sin voz en off, solo sonido ambiente y murmullos."
+ },
+ "recursos": [
+  "texto en pantalla permanente estilo zócalo de noticiero",
+  "tomas de detalle en primer plano de las heridas",
+  "zoom in y paneo sobre la piel afectada"
+ ],
+ "tono": "dramático",
+ "remate": "JOVEN CUBRIÓ A SU NOVIA CON SU CUERPO PARA PROTEGERLA DEL GRANIZO",
+ "que_comentan": "Muchos comentarios irónicos, humorísticos y cínicos sobre la posibilidad de infidelidad a pesar del sacrificio, comparaciones con animé (Caballeros del Zodiaco, Seiya), y debates sobre caballerosidad vs incels.",
+ "formula": "impacto visual extremo + historia de sacrificio romántico + zócalo informativo",
+ "por_que_funciono": "1. Fuerte impacto visual con las marcas de los golpes en la piel. 2. La narrativa de 'héroe romántico' capta la atención emocional. 3. Formato vertical rápido que genera empatía e inmediata reacción en redes.",
+ "chicanas": [],
+ "transcripcion": "[0:00] (Sonido ambiente de charla y fondo de calle sin diálogo claro)",
+ "publico": {
+  "que_dispara": "El contraste entre el sacrificio heroico del joven y la visión cínica o humorística de los usuarios sobre las relaciones de pareja.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios críticos con los comentarios misóginos",
+    "que_los_enoja": "La gran cantidad de comentarios agresivos y resentidos que asumen que la novia lo va a engañar o lo dejará.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Apelan al humor cínico y a experiencias personales de desamor.",
+  "pelea": "Discusión entre quienes valoran el gesto romántico y quienes hacen chistes sobre cuernos e infidelidades.",
+  "palabras_del_publico": [
+   "gorriar",
+   "pollerudo",
+   "caballeros del zodiaco",
+   "incels",
+   "héroe"
+  ],
+  "que_se_compartte": "La historia del sacrificio y las imágenes de la espalda lastimada.",
+  "humor": "Chistes repetidos sobre que la novia lo va a engañar igual ('te va a gorriar igual', 'después busca al más turro')."
+ },
+ "miniatura": {
+  "texto": "TODO POR EL AMOR JOVEN CUBRIÓ A SU NOVIA CON SU CUERPO PARA PROTEGERLA DEL GRANIZO",
+  "palabras": 15,
+  "cara": "Nuca y espalda de un joven con una marca roja visible, de espaldas a la cámara",
+  "encuadre": "Primer plano de espaldas",
+  "colores": "Rojo, blanco, gris y negro",
+  "recursos": [
+   "logo del medio (Rivadavia AM 630)",
+   "franja inferior negra con texto blanco"
+  ],
+  "por_que_hace_tocar": "La marca roja prominente en el cuello y la espalda junto con el título dramático genera curiosidad sobre qué le pasó al joven."
+ },
+ "id": "KYUuwlQYtTk",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "❤️ ¡TODO POR AMOR! UN JOVEN CUBRIÓ A SU NOVIA CON SU PROPIO CUERPO PARA PROTEGERLA DEL GRANIZO",
+ "fecha": "2026-11-25T14:46:00Z",
+ "vistas": 35573,
+ "likes": 380,
+ "comentarios": 29,
+ "dur": 8,
+ "formato": "corto",
+ "x": 3.59,
+ "x_debate": 0.57,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 23,
+ "url": "https://www.youtube.com/watch?v=KYUuwlQYtTk",
+ "analizado": "2026-12-13T14:36:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

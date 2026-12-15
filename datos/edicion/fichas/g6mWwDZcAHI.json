@@ -1,0 +1,94 @@
+{
+ "es_informe": true,
+ "tema": "Prejuicios y mitos sobre la historia argentina",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del invitado hablando de Hollywood y prejuicios."
+  },
+  {
+   "t": 3,
+   "tramo": "desarrollo",
+   "que_pasa": "Interrupción con un perro mirando atento tras una frase."
+  },
+  {
+   "t": 16,
+   "tramo": "escalada",
+   "que_pasa": "El invitado argumenta sobre los nazis en Argentina y EE.UU."
+  },
+  {
+   "t": 37,
+   "tramo": "remate",
+   "que_pasa": "Cruce cómico sobre gente de color y esclavitud."
+  },
+  {
+   "t": 113,
+   "tramo": "cierre",
+   "que_pasa": "Reacción sorpresa del panel con remate final de la conductora."
+  }
+ ],
+ "apertura": "Arranca directo con la declaración fuerte del invitado sobre Hollywood para captar la atención de inmediato.",
+ "cierre": "Termina con la panelista enterándose de un dato histórico en vivo, generando ironía cómica.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 3,
+   "disparador": "El invitado habla de prejuicios sobre los nazis",
+   "preparacion": "Corte abrupto a un perro con expresión curiosa",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Guau o efecto cómico de atención",
+   "texto_pantalla": "DE PREJUICIOS",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Contrasta la seriedad del discurso con la cara de un perro.",
+   "intensidad": 3
+  },
+  {
+   "t": 37,
+   "dur": 5,
+   "disparador": "Discusión sobre si hay gente de color en Argentina",
+   "preparacion": "Panelista interrumpe diciendo que todos son de colores distintos",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio",
+   "texto_pantalla": "GENTE DE COLOR",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El remate literal del panelista arruina el argumento complejo.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión y cortinas de programa de espectáculos que cambian según el remate.",
+ "ritmo": "Dinámico, cortes cada 3 a 5 segundos con apoyo de subtítulos grandes en pantalla.",
+ "patrones": [
+  "Contraste entre discurso serio y animales o reacciones absurdas",
+  "Subtítulos destacados en mayúsculas marcando cada frase clave"
+ ],
+ "lo_mejor": "El corte al perro en el segundo 3, que ridiculiza el tono solemne del invitado.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "en_nuestro_formato": "Usar un animal confundido o una reacción boquiabierta cuando un legislador opositor explica por qué votó en contra de bajar impuestos.",
+   "con_un_afin": "Mostrar a un diputado libertario explicando un logro económico con gráficos claros y aplausos de fondo."
+  }
+ ],
+ "id": "g6mWwDZcAHI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Somos unos adelantados💅",
+ "fecha": "2026-07-23T00:17:09Z",
+ "vistas": 45635,
+ "likes": 1592,
+ "comentarios": 184,
+ "dur": 83,
+ "url": "https://www.youtube.com/watch?v=g6mWwDZcAHI",
+ "analizado": "2026-12-13T22:12:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

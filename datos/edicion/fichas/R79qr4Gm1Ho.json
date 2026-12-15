@@ -1,0 +1,134 @@
+{
+ "es_informe": true,
+ "tema": "Santiago Maratea cierra su cuenta de Instagram",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion animada con titulo y cortina musical del programa."
+  },
+  {
+   "t": 4,
+   "tramo": "presentacion",
+   "que_pasa": "Introduccion al tema con graficos del riesgo pais y clima."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Informes sobre el cierre de redes de Santiago Maratea."
+  },
+  {
+   "t": 33,
+   "tramo": "escalada",
+   "que_pasa": "Sketches de imitacion dramatica de la situacion."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Opiniones cruzadas de los panelistas en estudio."
+  },
+  {
+   "t": 395,
+   "tramo": "cierre",
+   "que_pasa": "Ultimo gag dramatico y saludo final con musica del informe."
+  }
+ ],
+ "apertura": "Arranca con una animacion 3D oscura de una ciudad y un cartel luminoso que introduce el tono ironico del informe con el riesgo pais.",
+ "cierre": "Termina con un gag absurdo de un actor exagerando el sufrimiento por un cafe frio, rematando con risas en estudio y cortina final.",
+ "chistes": [
+  {
+   "t": 4,
+   "dur": 3,
+   "disparador": "NO ES LA DISPARADA DEL RIESGO PAÍS",
+   "preparacion": "Texto gigante amarillo sobre fondo de ciudad nocturna animada.",
+   "recursos": [
+    "cartel",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Musica misteriosa de intriga",
+   "texto_pantalla": "NO ES LA DISPARADA DEL RIESGO PAÍS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Compara un suceso mediatico menor con una crisis economica nacional.",
+   "intensidad": 3
+  },
+  {
+   "t": 33,
+   "dur": 8,
+   "disparador": "Estoy acá encerrado, creo que voy a morir!",
+   "preparacion": "Actor disfrazado golpeando una puerta fingiendo claustrofobia extrema.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Gritos exagerados y golpes en madera",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Lleva el drama personal por cerrar redes sociales a una situacion de vida o muerte.",
+   "intensidad": 4
+  },
+  {
+   "t": 204,
+   "dur": 6,
+   "disparador": "Voy a cerrar mi cuenta de Instagram...",
+   "preparacion": "Video selfie triple de Maratea hablando a camara muy serio.",
+   "recursos": [
+    "pantalla_dividida",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "Audio original de la entrevista",
+   "texto_pantalla": "",
+   "repeticiones": 3,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La repeticion en triple pantalla exagera la solemnidad del anuncio.",
+   "intensidad": 3
+  },
+  {
+   "t": 399,
+   "dur": 8,
+   "disparador": "Pedí un café hace 10 minutos y no llegó...",
+   "preparacion": "El actor mira a la camara con lagrimas en los ojos por un cafe demorado.",
+   "recursos": [
+    "congelar",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Musica tragica de telenovela",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Contrasta un problema minimo cotidiano con el tono epico y tragico del sketch.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica y pop animada de fondo, cambiando a tonos dramaticos y operisticos en los sketches.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos, acelerando el ritmo hacia la mitad del informe.",
+ "patrones": [
+  "Contraste entre declaraciones solemnes y situaciones triviales",
+  "Uso de imitaciones exageradas en tono de telenovela",
+  "Pantallas triples para destacar frases repetidas"
+ ],
+ "lo_mejor": "El gag recurrente del actor sufriendo dramaticamente por cosas cotidianas como si fuera una tragedia nacional.",
+ "traslado": [
+  {
+   "recurso": "pantalla_dividida con repeticion",
+   "en_nuestro_formato": "Mostrar en tres pantallas un archivo de un dirigente opositor prometiendo algo que nunca cumplio, repetido tres veces con musica tragica.",
+   "con_un_afin": "Mostrar un discurso economico exitoso del oficialismo con graficos verdes y musica triunfal para resaltar el logro."
+  }
+ ],
+ "id": "R79qr4Gm1Ho",
+ "canal": "Bendita",
+ "titulo": "Se borró | #Bendita Informe - El nueve",
+ "fecha": "2026-11-26T13:00:12Z",
+ "vistas": 4915,
+ "likes": 31,
+ "comentarios": 17,
+ "dur": 369,
+ "url": "https://www.youtube.com/watch?v=R79qr4Gm1Ho",
+ "analizado": "2026-12-13T22:53:23-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

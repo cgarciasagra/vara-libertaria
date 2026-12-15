@@ -1,0 +1,87 @@
+{
+ "es_informe": false,
+ "tema": "Debate de panelistas sobre la direccion de la seleccion",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista opina sobre conspiraciones del mundial y Scaloni"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discuten si Scaloni fue puesto por Chiqui Tapia o Menotti"
+  },
+  {
+   "t": 51,
+   "tramo": "escalada",
+   "que_pasa": "Horacio da su version sobre Menotti y Tapia con tono serio"
+  },
+  {
+   "t": 125,
+   "tramo": "remate",
+   "que_pasa": "Cierre con humor sobre el personaje de Horacio"
+  }
+ ],
+ "apertura": "Arranca con un panelista hablando gesticulando sobre conspiraciones y la seleccion, engancha por el tono polemico.",
+ "cierre": "Termina con una broma del conductor sobre el personaje serio de Horacio.",
+ "chistes": [
+  {
+   "t": 30,
+   "dur": 3,
+   "disparador": "Gestos exagerados hablando de Scaloni",
+   "preparacion": "Plano medio gesticulando",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio",
+   "texto_pantalla": "ME ESTÁ CARGANDO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La reaccion exagerada del panelista",
+   "intensidad": 3
+  },
+  {
+   "t": 125,
+   "dur": 5,
+   "disparador": "Horacio hablando muy serio",
+   "preparacion": "Plano detalle de Horacio serio",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Risas generales",
+   "texto_pantalla": "QUÉ FOCALADO QUE ESTÁ HOY",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El contraste entre la seriedad fingida y el comentario del conductor",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica de fondo de programa de television de espectaculos y debate",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos segun quien habla",
+ "patrones": [
+  "Contraste entre opiniones de panelistas",
+  "Cortes rapidos a reacciones"
+ ],
+ "lo_mejor": "El cruce de opiniones sobre quien puso a Scaloni en la seleccion",
+ "traslado": [
+  {
+   "recurso": "zoom_in con texto",
+   "en_nuestro_formato": "Zoom brusco a un opositor diciendo que la inflacion baja es un espejismo, con texto ironico.",
+   "con_un_afin": "Zoom a un funcionario nuestro mostrando datos claros con musica seria y triunfal."
+  }
+ ],
+ "id": "ZvKo8zURHJk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Se comió el personaje😬",
+ "fecha": "2026-10-06T15:00:04Z",
+ "vistas": 2009,
+ "likes": 38,
+ "comentarios": 2,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=ZvKo8zURHJk",
+ "analizado": "2026-12-14T04:22:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

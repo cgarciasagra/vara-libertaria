@@ -1,0 +1,200 @@
+{
+ "tema": "El panel de Gelatina reacciona y parodia la presentación de los libros de Javier Milei, burlándose de su cálculo métrico de páginas, el término 'mamotreto' y el remate escatológico de 'me estoica'.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Milei finalmente presentó su trilogía de libros",
+  "visual": "Pedro Rosemblat en el estudio de streaming hablando al micrófono antes de dar paso al video de Milei.",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Introduce con ironía una novedad sobre el presidente Milei para luego contrastarla de inmediato con el fragmento real de su insólita justificación cuantitativa de gestión."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pedro introduce la noticia de la presentación de los libros de Milei."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Corte al discurso de Milei calculando que las hojas puestas en fila miden 614 metros y concluyendo que son el mejor gobierno."
+  },
+  {
+   "seg": 19,
+   "funcion": "escalada",
+   "que_pasa": "Pedro parodia el cálculo diciendo que con las sillas del estudio arman un trencito de una cuadra y son el mejor canal de streaming."
+  },
+  {
+   "seg": 29,
+   "funcion": "prueba",
+   "que_pasa": "Milei proyecta tomos futuros hasta 2031 si la gente lo reelige; en la mesa ironizan con el vecino sin comida pero con hojas en la vereda."
+  },
+  {
+   "seg": 48,
+   "funcion": "giro",
+   "que_pasa": "Milei llama 'mamotretos' a sus propios tomos y muestra el código QR."
+  },
+  {
+   "seg": 118,
+   "funcion": "escalada",
+   "que_pasa": "Carcajadas en la mesa por la combinación de 'mamotreto' de papel y tecnología QR; lo comparan con dos payasos."
+  },
+  {
+   "seg": 133,
+   "funcion": "remate",
+   "que_pasa": "Milei compara su tarea con los estoicos; Charo López remata con el juego de palabras '¿o me estoica?' desatando un ataque de risa colectivo."
+  },
+  {
+   "seg": 200,
+   "funcion": "cierre",
+   "que_pasa": "Siguen las bromas con 'me estoica' y Pedro cierra pidiendo que no vayan al baño."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 135,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Alternancia entre la solemnidad grandilocuente de Milei en el atril y el tono sarcástico, cómplice e histriónico del panel de streaming."
+ },
+ "recursos": [
+  "Pantalla dividida de tres paneles (Pedro arriba, Milei al centro, Charo abajo)",
+  "Contraste directo entre discurso oficial y reacción en vivo",
+  "Parodia por analogía absurda (trencito de sillas)",
+  "Juego de palabras y doble sentido ('estoico' / 'me estoica')",
+  "Risa contagiosa colectiva en plano general y primeros planos"
+ ],
+ "tono": "Humorístico, satírico, mordaz y celebratorio de la comedia política.",
+ "remate": "No vayan al baño que Charo se estaica.",
+ "que_comentan": "Festejo unánime de los seguidores opositores celebrando el humor de Charo López, burlas hacia Milei por llamar 'mamotreto' a su propia obra y señalamientos lógicos sobre la confusión entre 'pila' y 'fila' de hojas.",
+ "formula": "Corte de declaración insólita del adversario + burla por reducción al absurdo + juego de palabras escatológico involuntario.",
+ "por_que_funciono": "Aprovechó las propias palabras inverosímiles de Milei (medir el éxito en metros de papel y llamar 'mamotreto' a su informe), sumado al timing cómico espontáneo de Charo López que convirtió una referencia filosófica en un meme escatológico altamente compartible.",
+ "chicanas": [
+  {
+   "texto": "Si ponemos todas las sillas de Gelatina una atrás de la otra, haríamos un trencito de una cuadra. Somos el mejor canal de streaming de la historia.",
+   "autor": "Pedro Rosemblat",
+   "blanco": "Javier Milei",
+   "minuto": "0:19",
+   "contexto": "Milei afirmó que si pusieran las hojas de sus libros en fila medirían 614 metros y por eso son el mejor gobierno.",
+   "tipo": "comparacion",
+   "por_que_funciona": "Desnuda lo absurdo del argumento cuantitativo de Milei usándolo para proclamarse el mejor canal de streaming con sillas."
+  },
+  {
+   "texto": "Viejita, no tenemos para comer pero tenemos todas estas hojas para el piso. Mirá para el piso y leé, viejita.",
+   "autor": "Pedro Rosemblat",
+   "blanco": "Javier Milei",
+   "minuto": "0:43",
+   "contexto": "Ironizan sobre la desconexión entre la crisis económica cotidiana y la pavimentación metafórica de calles con decretos y libros.",
+   "tipo": "ironia",
+   "por_que_funciona": "Confronta la jactancia de páginas escritas con el problema real del hambre y la falta de comida."
+  },
+  {
+   "texto": "Mamotreto y QR en la misma... parecen dos payasos. ¡Chicos, llegaron mamotreto y QR!",
+   "autor": "Charo López y Pedro Rosemblat",
+   "blanco": "Javier Milei",
+   "minuto": "1:26",
+   "contexto": "Milei sostiene un tomo enorme impreso y anuncia que también viene con código QR.",
+   "tipo": "apodo",
+   "por_que_funciona": "Ridiculiza el anacronismo de mezclar un tomo físico gigante y arcaico con la modernidad del código QR como si fuera una dupla cómica."
+  },
+  {
+   "texto": "¿Estoico es o me estoica?",
+   "autor": "Charo López",
+   "blanco": "Javier Milei",
+   "minuto": "1:45",
+   "contexto": "Milei comparó la épica de su gestión con el estoicismo de Marco Aurelio.",
+   "tipo": "doble_sentido",
+   "por_que_funciona": "Derrumba instantáneamente la pretensión filosófica del presidente asociando 'estoica' con la expresión escatológica popular 'me estoy cagando'."
+  }
+ ],
+ "transcripcion": "[0:00] Pedro: Milei finalmente presentó su trilogía de libros. [0:03] Milei: Si ustedes tomaran cada una de estas hojas y las pusieran una arriba de la otra, esa fila, esa línea que se armaría, tiene 614 metros con 10 centímetros. Vaya que sí somos el mejor gobierno de la historia. [0:19] Pedro: Si ponemos todas las sillas de Gelatina una atrás de la otra, haríamos un trencito de una cuadra. Charo: Vamos, el mejor canal de streaming. Lía: El mejor canal de streaming de la historia. [0:29] Milei: Está faltando el del año que viene, que es el del 2027, y que si los argentinos deciden, habrá cuatro tomos más hasta el 31. [0:37] Pedro: Pero viejita, Milei pavimentó nuestra cuadra con hojas. Viejita, no tenemos para comer, pero tenemos todas estas hojas para el piso. Pero mirá para el piso y leé, viejita. [0:48] Milei: Este mamotreto de 1094 hojas, por ejemplo, es lo que hicimos durante el 2023 y el 2024. Este otro mamotreto es lo que hicimos en el 25. Y este otro mamotreto es lo que llevamos hecho en el 26. Y después, como hay que... queremos probar, que quede claro que somos el mejor gobierno de la historia, está el QR. [1:18] Pedro se ríe a carcajadas. Lía: Última tecnología. Pedro: Llegó el QR del mejor gobierno de la historia. Marcos: Mamotreto y QR, ¿eh? Charo: Mamotreto y QR en la misma... parecen dos payasos. Pedro: ¡Chicos, chicos, llegaron Mamotreto y QR! [1:33] Milei: De manera que no es tan heroica. Lo de los estoicos es mucho más heroico. Lía: No entiendo lo que... Pedro: El rey de los estoicos era Marco Aurelio. Y él dice que está como muy por debajo. Charo: ¿Estoico es o me estoica? Es más me estoica. Disculpame que me estoica. Disculpame que estoica. Ya te llamo que me estoica. [2:00] Pedro: Ya voy, ya voy, pasa que me estoica. Charo: Llegué tarde porque me estoica. Ya bajo, ya bajo que me estoica. Pedro: No vayan al baño que Charo se estaica.",
+ "afirmaciones": [
+  {
+   "texto": "Si ustedes tomaran cada una de estas hojas y las pusieran una arriba de la otra, esa fila, esa línea que se armaría, tiene 614 metros con 10 centímetros.",
+   "quien": "Javier Milei",
+   "minuto": "0:03",
+   "dato": "614 metros con 10 centímetros de hojas en línea recta",
+   "se_puede_contrastar": true,
+   "con_que": "El conteo exacto de páginas impresas en los tomos multiplicado por la longitud estándar del papel (A4 o formato de imprenta)."
+  },
+  {
+   "texto": "Vaya que sí somos el mejor gobierno de la historia.",
+   "quien": "Javier Milei",
+   "minuto": "0:16",
+   "dato": null,
+   "se_puede_contrastar": false,
+   "con_que": "Juicio de valor subjetivo y político no cuantificable de forma unívoca."
+  },
+  {
+   "texto": "Este mamotreto de 1094 hojas, por ejemplo, es lo que hicimos durante el 2023 y el 2024.",
+   "quien": "Javier Milei",
+   "minuto": "0:48",
+   "dato": "1094 hojas en el primer tomo",
+   "se_puede_contrastar": true,
+   "con_que": "Cantidad de páginas de la publicación oficial presentada."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La gestión del gobierno es la mejor de la historia demostrable cuantitativamente por el volumen y extensión física de las medidas documentadas en libros.",
+   "quien": "Javier Milei",
+   "datos_citados": [
+    "614 metros con 10 centímetros de hojas alineadas",
+    "Tomo inicial de 1094 hojas",
+    "Proyección de tomos sucesivos hasta 2031 y soporte digital vía código QR"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El cálculo de Milei de los metros de hojas, su calificación de 'mamotreto' a sus propios libros y el remate de 'me estoica'.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores opositores",
+    "que_los_enoja": "La desconexión presidencial al festejar cantidad de papel en medio de la crisis y que confunda apilar con alinear.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia activa de defensores en los comentarios más votados; predomina la cámara de eco opositora.",
+  "pelea": "Discusiones semánticas y geométricas sobre si poner una hoja arriba de la otra crea una pila (alto) o una fila (largo).",
+  "palabras_del_publico": [
+   "mamotreto",
+   "meestoica",
+   "fila",
+   "pila",
+   "guia telefonica",
+   "señor de los pañales",
+   "Capusotto",
+   "trencito"
+  ],
+  "que_se_comparte": "El momento exacto del chiste de Charo López ('¿Estoico es o me estoica?') y la risa incontrolable de Pedro.",
+  "humor": "Comparaciones con la guía telefónica de Entel, el papel higiénico Higienol y chistes escatológicos sobre no aguantar las ganas de ir al baño ('el búlgaro Mestoicav')."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Pedro Rosemblat riéndose a carcajadas con los ojos cerrados y la mano en el auricular",
+  "encuadre": "Plano medio corto en el estudio",
+  "colores": "Fondo urbano diurno luminoso, ropa oscura y botella azul en primer plano",
+  "recursos": [
+   "Logo de Gelatina en la parte superior"
+  ],
+  "por_que_hace_tocar": "Transmite una risa genuina y desbordante que despierta curiosidad sobre qué causó semejante tentada al aire."
+ },
+ "id": "t1IP5g1Uf5U",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Disculpame que me estoica",
+ "fecha": "2026-12-01T22:26:56Z",
+ "vistas": 77256,
+ "likes": 3709,
+ "comentarios": 284,
+ "dur": 136,
+ "formato": "corto",
+ "x": 9.38,
+ "x_debate": 3.28,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=t1IP5g1Uf5U",
+ "analizado": "2026-12-13T06:24:11-03:00",
+ "modelo": "gemini-3.7-flash"
+}

@@ -1,0 +1,79 @@
+{
+"id": "observador-20261210-143508",
+"fecha": "2026-12-10T14:35:08-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 10/12 a las 14:34",
+"resumen": "En este tramo de El Observador 107.9, el conductor Franco Mercuriali y su equipo debaten sobre los gastos de fin de año, la bajada en el precio de la carne, los costos de la educación y cruzan opiniones sobre los dichos de Thelma Fardin acerca de tener hijos según la situación económica.",
+"hablantes": [
+"Franco Mercuriali (conductor)",
+"Un columnista (integrante de la mesa)",
+"Una oyente (mensaje de audio)"
+],
+"argumentos": [
+{
+"tesis": "El deseo de tener hijos no está condicionado exclusivamente por la economía sino por una cuestión de decisión personal.",
+"quien": "Franco Mercuriali",
+"postura": "neutral",
+"datos_citados": []
+},
+{
+"tesis": "Los precios de la carne vacuna registraron una baja en noviembre según los relevamientos del sector.",
+"quien": "Un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"disminuyó en noviembre 3,3%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:45",
+"fin": "11:06",
+"quien": "el conductor",
+"cita": "la polémica es vieja la de la chica del mafardín que dijo que las amigas no tenían hijos porque no tenían plata... Bueno, para, lo dijo crudamente. Pero es una realidad a tener en cuenta. ¿Vos decís que tique? Obviamente uno tiene en cuenta lo económico. Pero uno no decide ser mamá o papá por lo económico",
+"tipo": "debate",
+"tema": "Hijos y situación económica",
+"por_que_explota": "Genera discusión porque vincula el deseo de ser padres directamente con la posibilidad económica instalada por declaraciones de famosos.",
+"respuesta_posible": "El ajuste y la estabilidad generan previsibilidad para planificar una familia, no discursos ideológicos.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 645.0,
+"fin_s": 666.0,
+"clip": "clip-observador-20261210-1435-0"
+},
+{
+"inicio": "14:52",
+"fin": "15:20",
+"quien": "un columnista",
+"cita": "S te iba a decir que sume lo de la carne Baj 3 respecto A los precios anteriores por supuesto En noviembre la carne seg relevamiento de la promoci de la carne vacuna argentina en el AMBA disminuyó en noviembre 3,3%.",
+"tipo": "dato",
+"tema": "Baja en el precio de la carne",
+"por_que_explota": "Aporta un dato económico positivo sobre la desaceleración de precios que contrasta con el relato de crisis total.",
+"respuesta_posible": "Los precios se acomodan cuando se ordenan las cuentas y se deja fluir el mercado.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 892.0,
+"fin_s": 920.0,
+"clip": "clip-observador-20261210-1435-1"
+},
+{
+"inicio": "14:32",
+"fin": "14:51",
+"quien": "un columnista",
+"cita": "Franco, la mayoría de los oyentes de Radio Rivadavia apoyan al gobierno de mi ley. Esa realidad. Habla Chiche López de La Matanza. Un asistente de la ley, muy bueno... ¿Qué tenía agendada más la radio? Capaz te tenía agendado No, lo deben seguir desde Radio Rivadavia",
+"tipo": "chicana",
+"tema": "Confusión de radio y apoyo al gobierno",
+"por_que_explota": "Es un blooper divertido donde confunden el programa o la emisora al aire al leer un mensaje político.",
+"respuesta_posible": "Nos escuchan de todos lados porque la libertad avanza en cada rincón.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 872.0,
+"fin_s": 891.0,
+"clip": "clip-observador-20261210-1435-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

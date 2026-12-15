@@ -1,0 +1,130 @@
+{
+ "tema": "Opinión sobre la relación del gobierno venezolano y críticas a figuras políticas de Venezuela",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Más allá de las opiniones que uno pueda tener sobre la relación de este gobierno con Estados Unidos respecto a la anterior",
+  "visual": "Pantalla dividida con un hombre mayor hablando arriba y un joven serio abajo, con texto dinámico resaltado en amarillo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce un tema polémico de política internacional y gobierno de inmediato, apelando a la opinión contrastada sobre mandatarios."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se plantea la comparación de los gobiernos y la relación con EE.UU."
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Se califica duramente a figuras del régimen venezolano comparándolas con Nicolás Maduro."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "Se menciona el testimonio de venezolanos en el exterior que conocen la realidad."
+  },
+  {
+   "seg": 30,
+   "funcion": "giro",
+   "que_pasa": "Se introduce la denuncia de la premio Nobel de la Paz y líderes opositores sobre el robo de ayuda."
+  },
+  {
+   "seg": 37,
+   "funcion": "cierre",
+   "que_pasa": "Llamado a mirar el video completo con flecha indicativa hacia abajo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 44,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Ritmo firme, tono analítico, crítico y tajante."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "texto dinámico por palabra en amarillo",
+  "flecha indicativa roja apuntando abajo",
+  "apodos y descalificaciones"
+ ],
+ "tono": "Crítico, indignado y político",
+ "remate": "Y que nos dejan llegar a los grupos de socorro, a los lugares donde está la gente.",
+ "que_comentan": "Los usuarios expresan un fuerte rechazo hacia el régimen venezolano, tildándolos de dictadores, terroristas y corruptos, apoyando unánimemente la postura del video sobre Delcy Rodríguez y Nicolás Maduro.",
+ "formula": "opinión polémica sobre gobierno + descalificación directa de autoridades + denuncia de corrupción institucional + CTA final",
+ "por_que_funciono": [
+  "Utiliza un formato de pantalla dividida que genera dinamismo y atención visual inmediata.",
+  "Ataca directamente a figuras políticas fuertemente cuestionadas por la audiencia objetivo, generando indignación y debate.",
+  "Cuenta con un llamado a la acción claro al final del reel para retener al usuario hacia el video completo."
+ ],
+ "chicanas": [
+  {
+   "texto": "Esta tipa es la misma basura que Nicolás Maduro",
+   "autor": "Orador principal",
+   "blanco": "Delcy Rodríguez",
+   "minuto": "0:07",
+   "contexto": "Hablando de la gestión y el gobierno venezolano actual",
+   "tipo": "apodo",
+   "por_que_funciona": "Reduce la figura de una funcionaria a un insulto directo, generando impacto emocional y viralidad."
+  },
+  {
+   "texto": "Delcy Rodríguez es la misma basura que Nicolás Maduro",
+   "autor": "Orador principal",
+   "blanco": "Delcy Rodríguez",
+   "minuto": "0:25",
+   "contexto": "Reiterando la comparación de los gobernantes venezolanos",
+   "tipo": "comparacion",
+   "por_que_funciona": "Refuerza la premisa principal con una repetición tajante que fija el concepto en el espectador."
+  }
+ ],
+ "transcripcion": "[0:00] Más allá de las opiniones que uno pueda tener sobre la relación de este gobierno con Estados Unidos respecto a la anterior... [0:08] esta tipa es la misma basura que Nicolás Maduro. [0:12] Y eso vale la pena preguntarle si uno vive en la Argentina o en otro país de América al venezolano que encuentren en la calle... [0:20] esos venezolanos maravillosos que vinieron a nuestro país, trabajan, se desloman y saben perfectamente que Delcy Rodríguez es la misma basura que Nicolás Maduro. [0:30] Bueno, ¿qué acaba de denunciar la Premio Nobel de la Paz, la líder de la oposición en Venezuela? [0:37] Que se están robando la mercadería, los medicamentos y que no nos dejan llegar a los grupos de socorro a los lugares donde está la gente.",
+ "publico": {
+  "que_dispara": "La crítica directa al régimen chavista y la comparación de Delcy Rodríguez con Nicolás Maduro.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores opositores y venezolanos en el exterior",
+    "que_los_enoja": "La corrupción, el robo de ayuda humanitaria y la permanencia de la dictadura en Venezuela.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia notable de comentarios chavistas o defensores del régimen en los mensajes destacados.",
+  "pelea": "Consenso generalizado en contra del gobierno venezolano y exigencias de intervención internacional.",
+  "palabras_del_publico": [
+   "basura",
+   "dictadura",
+   "corruptos",
+   "esbirros",
+   "libertad para Venezuela"
+  ],
+  "que_se_compartte": "Las denuncias sobre el manejo de la ayuda humanitaria y el rechazo a Delcy y Maduro.",
+  "humor": "Ironías sobre la inutilidad de los jerarcas del régimen y llamados sarcásticos a la acción internacional."
+ },
+ "miniatura": {
+  "texto": "Y",
+  "palabras": 1,
+  "cara": "Hombre mayor gesticulando con expresión seria arriba y joven con gesto neutral abajo",
+  "encuadre": "Pantalla dividida con dos rostros en primer plano",
+  "colores": "Fondo marrón y trajes oscuros con letras blancas",
+  "recursos": [
+   "pantalla dividida"
+  ],
+  "por_que_hace_tocar": "La expresión seria y el choque visual de dos rostros enfrentados genera curiosidad sobre la discusión a desarrollar."
+ },
+ "id": "y8rLxcILKAQ",
+ "canal": "Fran Fijap",
+ "canal_id": "UC0sLSGnT5u_yChwKjBSJ8jw",
+ "bando": "afin",
+ "titulo": "NO SE CONFUNDAN, DELCY ES UNA BASURA, IGUAL QUE MADURO. TRUMP LO SABE.",
+ "fecha": "2026-06-27T17:35:02Z",
+ "vistas": 325102,
+ "likes": 10273,
+ "comentarios": 345,
+ "dur": 46,
+ "formato": "corto",
+ "x": 9.04,
+ "x_debate": 0.71,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=y8rLxcILKAQ",
+ "analizado": "2026-12-12T00:08:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,79 @@
+{
+ "tema": "Jugadores de Bragantino salieron a la cancha con perros para promover la adopción en Brasil",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Brasil: los jugadores de Bragantino salieron a la cancha con perros para promover la adopción",
+  "visual": "Un hombre con camisa azul sostiene la correa de un perro que está acostado en el césped mientras suena el himno",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina el fútbol profesional con animales de compañía en una situación insólita y tierna (perros acostados durante el himno)."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra a los jugadores en fila con perros y un perro acostado en el césped"
+  },
+  {
+   "seg": 13,
+   "funcion": "contexto",
+   "que_pasa": "Plano general aéreo del estadio durante el himno con los equipos alineados"
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Recorrida por los jugadores firmes y los perros en la cancha"
+  },
+  {
+   "seg": 43,
+   "funcion": "cierre",
+   "que_pasa": "Cierre con logo de Radio Nacional"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 46,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locutor con tono informativo, formal y relajado"
+ },
+ "recursos": [
+  "plano general aéreo",
+  "texto en pantalla permanente con el titular"
+ ],
+ "tono": "Informativo y tierno",
+ "remate": "Radio Nacional",
+ "que_comentan": "No hay comentarios en el video.",
+ "formula": "Noticia curiosa de impacto emocional + cobertura visual del hecho insólito",
+ "por_que_funciono": "Genera ternura instantánea al mezclar el ambiente formal de un partido de fútbol con perros que se acuestan o se distraen.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ...y 26, nosotros tenemos en este momento aquí la ejecución del himno nacional de Brasil. Ojalá que en el acorde, el perro está... [0:08] que está dando una descansada en el gramado, pero vamos a respetar el himno [0:12].",
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Hombre de polo azul con correa rosa mirando serio",
+  "encuadre": "Plano medio corto",
+  "colores": "Azul, negro y verde césped",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra una situación inusual en una cancha de fútbol que genera curiosidad inmediata."
+ },
+ "id": "nLMvaYkHiAw",
+ "canal": "Radio Nacional",
+ "canal_id": "UCgcUYL6ODQniPuwD4N-Tlvg",
+ "bando": "",
+ "titulo": "🇧🇷Los jugadores de Bragantino salieron a la cancha acompañados por perros para promover la adopción",
+ "fecha": "2026-11-24T12:11:01Z",
+ "vistas": 11493,
+ "likes": 26,
+ "comentarios": 0,
+ "dur": 47,
+ "formato": "corto",
+ "x": 2.44,
+ "x_debate": 0.0,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 0,
+ "url": "https://www.youtube.com/watch?v=nLMvaYkHiAw",
+ "analizado": "2026-12-12T08:45:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

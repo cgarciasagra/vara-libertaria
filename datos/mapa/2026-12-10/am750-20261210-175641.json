@@ -1,0 +1,75 @@
+{
+"id": "am750-20261210-175641",
+"fecha": "2026-12-10T17:56:41-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 17:56",
+"resumen": "En el programa se debate duramente contra el modelo económico de Javier Milei a tres años de su asunción, centrándose en la caída de la industria nacional. Entrevistan a Roberto Cristiá, dueño de una pyme de electrodomésticos, quien detalla cierres de fábricas, pérdida de empleo y la invasión de productos importados.",
+"hablantes": [
+"el conductor (Diego García Sáez)",
+"un columnista (Balmi)",
+"el entrevistado (Roberto Cristiá, empresario pyme)",
+"una oyente (Caro de Río Cuarto)"
+],
+"argumentos": [
+{
+"tesis": "La apertura importadora y el modelo económico actual están destruyendo la industria nacional de electrodomésticos y generando desempleo.",
+"quien": "el entrevistado",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Menos de la mitad de la gente trabajando en comparación con 2023",
+"Cierre de plantas de Electrolux y Whirlpool"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:33",
+"fin": "10:08",
+"quien": "el entrevistado",
+"cita": "Despedir pocos s a medida que iban venciendo contratos uno los dejaba ir y obrero que se jubila o que renuncia no es reemplazado Entonces nosotros estamos ahora con menos de la mitad de la gente que ten cuando empez este muchacho en el 23. Esa es la verdad de la minarese.",
+"tipo": "dato",
+"tema": "reduccion de personal en pyme",
+"por_que_explota": "Muestra en primera persona el impacto del modelo actual sobre el empleo industrial, generando indignación en la audiencia opositora.",
+"respuesta_posible": "El achique responde a la pesada mochila estatal heredada y a la necesidad de sanear empresas ineficientes.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 573.0,
+"fin_s": 608.0,
+"clip": "clip-am750-20261210-1756-0"
+},
+{
+"inicio": "10:19",
+"fin": "11:15",
+"quien": "el entrevistado",
+"cita": "los planes neoliberales basados en abrir la importación y frenar el dólar como límite para la inflación, como para reducir la inflación, siempre terminaron igual las primeras tres veces terminaron así y esta va a terminar exactamente igual, el país endeudado, el país endeudado, pobreza, etc",
+"tipo": "dato",
+"tema": "fracaso historico de modelos liberales",
+"por_que_explota": "Un empresario veterano compara la gestión actual con dictaduras y crisis pasadas para alertar sobre un final trágico.",
+"respuesta_posible": "Comparar con el pasado no frena el cambio profundo que votó la mayoría para terminar con décadas de decadencia.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 619.0,
+"fin_s": 675.0,
+"clip": "clip-am750-20261210-1756-1"
+},
+{
+"inicio": "13:21",
+"fin": "13:40",
+"quien": "el conductor",
+"cita": "la gente ya ni se fija digo, enciber, che, con esto que estoy comprando por lo menos estoy dando trabajo a algún argentino, nada además de que no se vende ni una sola heladera porque la gente ya ni mira en aquel de las heladeras pero es increíble el lugar donde nos metieron y la trampa en la que estamos metidos",
+"tipo": "indignacion",
+"tema": "ausencia de consumo e identidad nacional",
+"por_que_explota": "Apela a la fibra patriótica y al consumo local para criticar la falta de ventas y la preferencia por lo importado.",
+"respuesta_posible": "La gente elige libremente precio y calidad sin subsidios encubiertos a la industria prebendaria.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 801.0,
+"fin_s": 820.0,
+"clip": "clip-am750-20261210-1756-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

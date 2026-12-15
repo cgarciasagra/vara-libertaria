@@ -1,0 +1,113 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Victoria Tolosa Paz en C5N (programa M1 / #LosAntiTodo), 17 de enero de 2023",
+ "dichos": [
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 20,
+   "dur": 11,
+   "texto": "Terminó en el día de ayer la validación de identidad, esta auditoría digital que empezó el 22 de noviembre y que buscaba tener un padrón a esta altura que permitiera tener certezas.",
+   "tema": "Validación de identidad Potenciar Trabajo",
+   "tipo": "dato",
+   "dato": "Auditoría digital del Potenciar Trabajo",
+   "por_que_sirve": "Muestra el manejo de cifras y suspensiones de planes sociales bajo su gestión.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 34,
+   "dur": 9,
+   "texto": "Más de 1.210.000 personas son titulares del Potenciar, han validado los datos de identidad con el Renaper.",
+   "tema": "Titulares del Potenciar Trabajo",
+   "tipo": "dato",
+   "dato": "1.210.000 titulares validados",
+   "por_que_sirve": "Permite contrastar con las suspensiones masivas anunciadas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 51,
+   "dur": 10,
+   "texto": "155.000 personas, 154.414 personas no han validado la identidad y tenemos que someternos al procedimiento que tiene el Potenciar.",
+   "tema": "Bajas del plan social",
+   "tipo": "dato",
+   "dato": "154.414 personas sin validar identidad",
+   "por_que_sirve": "Contrasta con la promesa oficial de asistencia universal y los recortes aplicados.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 226,
+   "dur": 15,
+   "texto": "Este es un programa que transfiere recursos en tanto la persona puede certificar o que está trabajando, o que está estudiando, o que está realizando una actividad sociocomunitaria.",
+   "tema": "Condiciones del programa social",
+   "tipo": "definicion",
+   "dato": "Tres condiciones del Potenciar Trabajo",
+   "por_que_sirve": "Define los requisitos que luego miles de beneficiarios no pudieron cumplir.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 337,
+   "dur": 16,
+   "texto": "Todo el norte argentino, las primeras provincias que validaron la identidad fueron Formosa, Santiago del Estero, Tucumán, Catamarca. Hablando de las asimetrías, el problema mayor lo tenemos en AMBA.",
+   "tema": "Asimetrías regionales en planes",
+   "tipo": "dato",
+   "dato": "Provincias del norte con validación completa",
+   "por_que_sirve": "Muestra la diferencia territorial en la ejecución de políticas sociales.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 501,
+   "dur": 8,
+   "texto": "124.000 personas del Potenciar no tienen primaria completa en la República Argentina.",
+   "tema": "Falta de educación en beneficiarios",
+   "tipo": "dato",
+   "dato": "124.000 sin primaria completa",
+   "por_que_sirve": "Evidencia los baches educativos dentro del universo de planes sociales.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 600,
+   "dur": 17,
+   "texto": "Esperemos que se bloquee al Congreso con el llamado a extraordinarias, con una agenda de 27 leyes muy importantes, no solamente la agenda judicial.",
+   "tema": "Bloqueo al Congreso",
+   "tipo": "prediccion",
+   "dato": "27 leyes en agenda de extraordinarias",
+   "por_que_sirve": "Refleja la tensión política con la oposición y el pedido de juicio político a la Corte.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 636,
+   "dur": 12,
+   "texto": "Con respecto al pedido de juicio político, no solamente que estoy de acuerdo con la decisión del Presidente de la Nación, sino creo que es un hecho histórico a 40 años de democracia.",
+   "tema": "Juicio político a la Corte",
+   "tipo": "defensa",
+   "dato": "Juicio político a la Corte Suprema",
+   "por_que_sirve": "Apoyo cerrado a la decisión del Ejecutivo contra el poder judicial.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "VoXbvNKEX78",
+ "persona": "victoria-tolosa-paz",
+ "titulo": "ENTREVISTA COMPLETA a la MINISTRA de DESARROLLO SOCIAL, VICTORIA TOLOSA PAZ",
+ "canal": "C5N",
+ "fecha": "2023-01-17",
+ "vistas": 2545,
+ "dur": 450,
+ "url": "https://www.youtube.com/watch?v=VoXbvNKEX78",
+ "analizado": "2026-12-14T19:56:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,105 @@
+{
+ "tema": "Asalto comando y tiroteo a una camioneta blindada en plena autopista en Perú para robar un botín millonario",
+ "es_politico": false,
+ "gancho": {
+  "texto": "ASALTO DE PELÍCULA EN PERÚ: ACRIBILLARON UNA CAMIONETA BLINDADA Y ESCAPARON CON UN BOTÍN MILLONARIO",
+  "visual": "Plano picado de cámara de seguridad mostrando vehículos chocados, delincuentes armados rodeando una camioneta negra y ráfagas de disparos",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto inmediato por el realismo y violencia de una emboscada con ráfagas continuas de disparos a plena luz del día."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Cámara de seguridad registra el momento del choque intencional y la balacera de los delincuentes a la camioneta."
+  },
+  {
+   "seg": 10,
+   "funcion": "escalada",
+   "que_pasa": "Los asaltantes armados rodean por ambos lados el vehículo blindado mientras continúan los disparos a quemarropa."
+  },
+  {
+   "seg": 20,
+   "funcion": "giro",
+   "que_pasa": "Abren las puertas del vehículo y reducen a los ocupantes para buscar el dinero."
+  },
+  {
+   "seg": 27,
+   "funcion": "remate",
+   "que_pasa": "Los delincuentes extraen los bolsos con el dinero y corren hacia el vehículo de apoyo para escapar."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 36,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sin locución, solo audio crudo de disparos constantes, estruendos y ruidos de vehículos"
+ },
+ "recursos": [
+  "Cámara de seguridad urbana (CCTV)",
+  "Audio original de tiroteo real",
+  "Zócalos informativos de impacto estilo breaking news",
+  "Formato vertical para consumo rápido en Shorts/Reels"
+ ],
+ "tono": "crudo y dramático",
+ "remate": "Los asaltantes huyen corriendo con bolsas de dinero hacia otro vehículo mientras cesan los disparos.",
+ "que_comentan": "Debaten si fue una entrega de la propia custodia o de la policía ('claramente una entrega'), ironizan sobre el origen del dinero ('dinero en blanco me imagino') y bromean sobre la cantidad de asaltantes para repartir el botín.",
+ "formula": "Video crudo de CCTV de atraco cinematográfico + audio ambiente de disparos reales + zócalo descriptivo sensacionalista",
+ "por_que_funciono": "1. Estética hiperrealista y violenta que parece salida de una película de acción hollywoodense pero es real. 2. Despierta morbo y curiosidad por ver si logran llevarse el botín. 3. El audio estridente de disparos frena en seco el scroll del usuario.",
+ "chicanas": [],
+ "transcripcion": "[0:00] (Ráfagas continuas y estruendos de disparos) [0:14] (Detonaciones a quemarropa y ruidos metálicos de puertas) [0:26] (Disparos aislados y pasos apresurados mientras huyen con los bolsos) [0:36]",
+ "publico": {
+  "que_dispara": "La frialdad y coordinación militar del asalto y el instante en que cargan las bolsas con la plata a pie.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Público general harto de la inseguridad e impunidad",
+    "que_los_enoja": "La violencia desmedida en plena vía pública y la sospecha de complicidad policial o judicial",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Comentan con cinismo que al menos no le robaron a un trabajador pobre y dudan de que el dinero transportado fuera legal.",
+  "pelea": "Discusión sobre si fue una entregada interna / policial o un golpe al azar, y si el transporte de semejante suma era legal.",
+  "palabras_del_publico": [
+   "CLARAMENTE UNA ENTREGA",
+   "dinero en blanco me imagino",
+   "ladrón que roba a ladrón",
+   "ni toreto en brazil",
+   "falta bukele",
+   "asalto de película"
+  ],
+  "que_se_comparte": "La secuencia completa del tiroteo a quemarropa contra la camioneta.",
+  "humor": "Comparaciones con películas ('ni Toreto en Brasil lo dividió entre tantos') e ironías sobre la obviedad del plan ('la policía sospecha que fue planificado... claro, atacan al azar')."
+ },
+ "miniatura": {
+  "texto": "ASALTO DE PELÍCULA EN PERÚ ACRIBILLARON UNA CAMIONETA BLINDADA Y ESCAPARON CON UN BOTÍN MILLONARIO",
+  "palabras": 13,
+  "cara": "ninguna",
+  "encuadre": "plano general picado de cámara de vigilancia",
+  "colores": "tonos grises del asfalto urbano con placas de texto negras y letras blancas",
+  "recursos": [
+   "logo de Rivadavia AM 630",
+   "placas de texto destacadas",
+   "captura en el momento exacto del tiroteo"
+  ],
+  "por_que_hace_tocar": "El texto promete una escena de película con un botín millonario y la imagen muestra el momento exacto del tiroteo."
+ },
+ "id": "7nnjtu3gFA4",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 ASALTO DE PELÍCULA EN PERÚ: ACRIBILLARON UNA CAMIONETA BLINDADA Y ESCAPARON CON UN BOTÍN",
+ "fecha": "2026-11-27T18:44:52Z",
+ "vistas": 52745,
+ "likes": 826,
+ "comentarios": 50,
+ "dur": 37,
+ "formato": "corto",
+ "x": 4.49,
+ "x_debate": 0.67,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 37,
+ "url": "https://www.youtube.com/watch?v=7nnjtu3gFA4",
+ "analizado": "2026-12-13T06:38:54-03:00",
+ "modelo": "gemini-flash-latest"
+}

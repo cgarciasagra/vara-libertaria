@@ -1,0 +1,54 @@
+{
+ "es_informe": false,
+ "tema": "Entrevista a Daniel Aráoz recordando La Noticia Rebelde",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del invitado en el estudio."
+  },
+  {
+   "t": 1,
+   "tramo": "desarrollo",
+   "que_pasa": "El invitado rememora el programa histórico y su estética."
+  },
+  {
+   "t": 18,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre la vigencia de ese formato y el paralelismo con Bendita."
+  },
+  {
+   "t": 54,
+   "tramo": "cierre",
+   "que_pasa": "Reflexión final sobre la trayectoria y la comicidad política."
+  }
+ ],
+ "apertura": "Arranca con un plano general en el estudio de streaming y corte inmediato a un archivo de época en blanco y negro, generando contraste temporal.",
+ "cierre": "Termina con una reflexión del invitado comparando la estética antigua con la actual.",
+ "chistes": [],
+ "musica": "Cortinas musicales típicas de streaming al inicio y final de cada bloque, sin música constante de fondo durante la charla.",
+ "ritmo": "Ritmo de entrevista de charla, con pocos cortes visuales salvo el salto al archivo de los primeros segundos.",
+ "patrones": [
+  "contraste pasado y presente",
+  "archivo histórico"
+ ],
+ "lo_mejor": "El uso del archivo en blanco y negro de los años 80 para ilustrar los inicios del invitado.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo algo hace dos años y contrastarlo con lo opuesto que dice hoy.",
+   "con_un_afin": "Mostrar a un funcionario actual sosteniendo la misma postura coherente a lo largo del tiempo para darle autoridad y solidez."
+  }
+ ],
+ "id": "32HH1h0zgvI",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | Daniel Aráoz y la noticia rebelde 🗒️",
+ "fecha": "2025-08-10T21:15:00Z",
+ "vistas": 29523,
+ "likes": 464,
+ "comentarios": 9,
+ "dur": 57,
+ "url": "https://www.youtube.com/watch?v=32HH1h0zgvI",
+ "analizado": "2026-12-13T22:14:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

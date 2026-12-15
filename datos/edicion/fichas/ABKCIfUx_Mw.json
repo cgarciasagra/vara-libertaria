@@ -1,0 +1,72 @@
+{
+ "es_informe": false,
+ "tema": "Panel de debate televisivo sobre relaciones y promiscuidad",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la promiscuidad y las camas compartidas."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Un panelista se enoja y gesticula exageradamente explicando su postura."
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "Gritos, cruces de opiniones y discusiones sobre colchones y hoteles."
+  },
+  {
+   "t": 107,
+   "tramo": "remate",
+   "que_pasa": "Cierre caótico con anécdotas personales sobre parejas y camas."
+  },
+  {
+   "t": 131,
+   "tramo": "cierre",
+   "que_pasa": "Reflexión final interrumpida por el humor del panel."
+  }
+ ],
+ "apertura": "Arranca con un panelista discutiendo acaloradamente sobre la promiscuidad y las parejas en televisión abierta.",
+ "cierre": "Termina con una carcajada general del panel ante la exageración de los argumentos sobre colchones.",
+ "chistes": [
+  {
+   "t": 42,
+   "dur": 5,
+   "disparador": "El panelista se levanta enojado y gesticula bruscamente.",
+   "preparacion": "Discusión subida de tono sobre dónde duermen las parejas.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de risas y golpe cómico",
+   "texto_pantalla": "SE PARA SE ENOJA",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La reacción desmedida y teatral del panelista frente a un tema menor.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y de tensión televisiva de fondo.",
+ "ritmo": "Dinámico, con cortes y acercamientos rápidos cada pocos segundos.",
+ "patrones": [
+  "Escalada de gritos",
+  "Contraste de opiniones absurdas",
+  "Reacciones exageradas"
+ ],
+ "lo_mejor": "El momento en que el panelista se levanta enojado discutiendo por colchones.",
+ "traslado": [],
+ "id": "ABKCIfUx_Mw",
+ "canal": "Bendita",
+ "titulo": "#Bendita | No me expliquen el amor🌹",
+ "fecha": "2026-10-30T01:12:58Z",
+ "vistas": 1602,
+ "likes": 40,
+ "comentarios": 0,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=ABKCIfUx_Mw",
+ "analizado": "2026-12-14T06:45:23-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

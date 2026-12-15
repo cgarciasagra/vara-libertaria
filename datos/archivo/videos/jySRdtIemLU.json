@@ -1,0 +1,101 @@
+{
+ "habla": true,
+ "contexto": "Discurso de asunción presidencial de Javier Milei frente al Congreso Nacional, 10 de diciembre de 2023.",
+ "dichos": [
+  {
+   "persona": "javier-milei",
+   "t": 30,
+   "dur": 15,
+   "texto": "Hoy comienza una nueva era en la Argentina. Hoy damos por terminada una larga y triste historia de decadencia y declive.",
+   "tema": "Nueva era y fin de la decadencia",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Establece el tono refundacional del gobierno y sirve para contrastar los resultados de la gestión futura.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 586,
+   "dur": 12,
+   "texto": "No existe solución viable en la que se evite atacar al déficit fiscal.",
+   "tema": "Ataque al déficit fiscal",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Define el dogma central de la política económica libertaria de ordenamiento fiscal.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 809,
+   "dur": 15,
+   "texto": "Haber emitido por 20 puntos del PIB como se hizo en el gobierno saliente no es gratis. Lo vamos a pagar en inflación.",
+   "tema": "Emisión monetaria e inflación",
+   "tipo": "prediccion",
+   "dato": "20 puntos del PIB",
+   "por_que_sirve": "Justifica las futuras subas de precios endilgando la responsabilidad a la administración anterior.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 1102,
+   "dur": 14,
+   "texto": "Es nuestra máxima prioridad hacer todos los esfuerzos posibles para evitar semejante catástrofe de hiperinflación.",
+   "tema": "Combate a la hiperinflación",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Fija la meta macroeconómica prioritaria para medir el éxito o fracaso de las medidas de shock.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 1642,
+   "dur": 8,
+   "texto": "Por lo tanto, este es el último mal trago para comenzar la reconstrucción de Argentina.",
+   "tema": "Último mal trago",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete que el ajuste y los sacrificios iniciales tendrán un rédito positivo posterior.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 2718,
+   "dur": 13,
+   "texto": "Este nuevo contrato social nos propone un país distinto, un país en el que el Estado no dirija nuestras vidas, sino que vele por nuestros derechos.",
+   "tema": "Nuevo contrato social",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Resume la visión ideológica del rol mínimo del Estado en la nueva administración.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 2985,
+   "dur": 14,
+   "texto": "No vamos a claudicar, no vamos a retroceder, no nos vamos a rendir. Vamos a avanzar con los cambios que el país necesita.",
+   "tema": "Firmeza en las reformas",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete inquebrantabilidad ante las protestas sociales o resistencia legislativa.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "jySRdtIemLU",
+ "persona": "javier-milei",
+ "titulo": "El discurso completo de Javier Milei como presidente de la Argentina el día de su asunción",
+ "canal": "LA NACION",
+ "fecha": "2023-12-10",
+ "vistas": 1480369,
+ "dur": 2033,
+ "url": "https://www.youtube.com/watch?v=jySRdtIemLU",
+ "analizado": "2026-12-15T02:23:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

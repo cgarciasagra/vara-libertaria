@@ -1,0 +1,101 @@
+{
+ "tema": "Despedida tumbera a un motochorro abatido por su víctima",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Despedida tumbera. Así homenajearon a un motochorro que fue abatido por su víctima",
+  "visual": "Una moto incendiándose en medio de la calle de noche y gente reunida alrededor festejando y acelerando motos.",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera alto impacto visual con fuego y exhibición de conductas marginales desafiantes, provocando rechazo e indignación inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Moto en llamas rodeada de personas con motos haciendo cortes y festejando de noche."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Muestran a varios jóvenes reunidos con motos, acelerando, haciendo ruido y mostrando armas o gestos desafiantes."
+  },
+  {
+   "seg": 10,
+   "funcion": "cierre",
+   "que_pasa": "Secuencia rápida de los motoqueros acelerando y celebrando en la vía pública."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 20,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución informativa seria que presenta el título en placa."
+ },
+ "recursos": [
+  "placa zócalo con título institucional LN+",
+  "video casero nocturno de fuerte contenido visual (fuego, motos)",
+  "cámara en movimiento rápido"
+ ],
+ "tono": "Denunciante e indignado",
+ "remate": "Imágenes de la concentración celebrando al delincuente.",
+ "que_comentan": "El público expresa total indignación y pide detenciones masivas, operativos policiales, mano dura e ironiza sobre la inacción de la justicia y la policía.",
+ "formula": "Título impactante sobre delito o marginalidad + video crudo de festejo tumbero sin intervención policial",
+ "por_que_funciono": [
+  "Contraste extremo entre un hecho delictivo y el festejo impune de sus pares.",
+  "Toca una fibra muy sensible de la inseguridad urbana y la frustración con la justicia.",
+  "Alto valor de indignación que impulsa a comentar y compartir."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Despedida tumbera. Así homenajearon a un motochorro que fue abatido por su víctima.",
+ "publico": {
+  "que_dispara": "La impunidad con la que los delincuentes se juntan a festejar en la vía pública sin presencia policial.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos indignados por la inseguridad",
+    "que_los_enoja": "Que se celebre a un delincuente y que la policía o la justicia no actúen deteniendo a todos los presentes que cometen infracciones y tienen motos robadas.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay debate entre bandos políticos partidarios marcados, la postura es unánime de repudio hacia los delincuentes y la falta de seguridad.",
+  "pelea": "Discusión sobre la inacción policial y la necesidad de aplicar métodos más duros o leyes de portación y castigo.",
+  "palabras_del_publico": [
+   "Ahí tendría que estar la policía",
+   "Plomoterapia",
+   "Método Bukele ya",
+   "Un chorro menos",
+   "Todos en cana"
+  ],
+  "que_se_compartes": "La indignación generalizada ante la falta de respuesta estatal frente al vandalismo y la apología del delito.",
+  "humor": "Ironías sobre la inacción judicial y pedidos exagerados de bombardeos o misiles en el lugar."
+ },
+ "miniatura": {
+  "texto": "Despedida tumbera. Así homenajearon a un motochorro que fue abatido por su víctima",
+  "palabras": 14,
+  "cara": "ninguna",
+  "encuadre": "primer plano de personas con gorras y motos de noche",
+  "colores": "azul oscuro, blanco y rojo",
+  "recursos": [
+   "logo del medio LN+",
+   "franja divisoria vertical"
+  ],
+  "por_que_hace_tocar": "Despierta curiosidad e indignación mórbida por ver cómo es un 'homenaje' a un delincuente abatido."
+ },
+ "id": "MkuUNH78oP0",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "Despedida tumbera: así fue el homenaje a un delincuente abatido por su víctima",
+ "fecha": "2026-12-05T22:00:02Z",
+ "vistas": 91514,
+ "likes": 935,
+ "comentarios": 493,
+ "dur": 22,
+ "formato": "corto",
+ "x": 10.99,
+ "x_debate": 3.4,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=MkuUNH78oP0",
+ "analizado": "2026-12-12T08:42:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

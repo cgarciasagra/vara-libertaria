@@ -1,0 +1,88 @@
+{
+"id": "observador-20261214-151846",
+"fecha": "2026-12-14T15:18:46-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 14/12 a las 15:18",
+"resumen": "En el programa de Luis Majul, el conductor entrevista a Pablo Pérez Aztúa, ministro de Movilidad e Infraestructura de la Ciudad de Buenos Aires, sobre el nuevo Trambús y las políticas de tránsito. También se discuten los graves casos de corrupción en la policía bonaerense.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Pablo Pérez Aztúa (Ministro de Movilidad e Infraestructura de CABA)"
+],
+"argumentos": [
+{
+"tesis": "La policía bonaerense está carcomida por la corrupción y el gobierno provincial de Kicillof no se hace cargo.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Hay más de 90 policías sumariados"
+]
+},
+{
+"tesis": "El Trambús y las obras viales en CABA mejoran el transporte sustentable y la conectividad urbana.",
+"quien": "Pablo Pérez Aztúa",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Más de 50 mil personas por día",
+"22 kilómetros de carriles exclusivos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "03:26",
+"fin": "04:02",
+"quien": "un columnista",
+"cita": "Los intendentes, me consta, porque he hablado, por ejemplo, en este caso con gente allegada a Valenzuela, que hacen el pedido de elevación, pero es finalmente el gobernador el que finalmente acepta o no acepta el reclamo. Y más si sos de otro partido político, olvídate. Bueno, está contando todo de la policía bonaerense, ¿no? Los jefes, por supuesto, robando desde lo público. y hoy, por supuesto, toma más dimensión lo que pasa con la policía bonaerense cuando ves lo que pasó en San Fernando con este chiquito al que baldearon en la cabeza y está gravemente herido, internado, pero con muerte cerebral.",
+"tipo": "indignacion",
+"tema": "Corrupción en la policía bonaerense y Kicillof",
+"por_que_explota": "Muestra la inoperancia y la corrupción estructural de la policía bonaerense bajo el mando de Kicillof, afectando directamente a la seguridad de los ciudadanos.",
+"respuesta_posible": "Kicillof destruyó la provincia, la Bonaerense es un antro de corrupción y la gente está a la buena de Dios.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 206.0,
+"fin_s": 242.0,
+"clip": "clip-observador-20261214-1518-0"
+},
+{
+"inicio": "18:04",
+"fin": "18:47",
+"quien": "el conductor",
+"cita": "Capítulos de estacionamientos y cocheras, por ejemplo. ¿Se siguen haciendo edificios y departamentos? Se siguen haciendo, aprobamos cinco. Pero que no cumple con las cocheras, con la cantidad de cocheras. No, no, eso hay un código urbano. Si me preguntás a mí, y yo hice hacer, tengo hecho lo que llamo mapa de calor... Yo creo que ahí hay un lobby que ha ganado en la legislatura.",
+"tipo": "contradiccion",
+"tema": "Falta de cocheras y código urbanístico",
+"por_que_explota": "Deja en evidencia que el propio ministro reconoce fallas graves en el código urbanístico y culpa a la Legislatura, siendo su espacio político el que gobierna.",
+"respuesta_posible": "Gobiernan la Ciudad hace años y ahora le echan la culpa a la Legislatura por el negociado inmobiliario.",
+"nota": 8,
+"linea": 6,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1084.0,
+"fin_s": 1127.0,
+"clip": "clip-observador-20261214-1518-1"
+},
+{
+"inicio": "14:59",
+"fin": "15:21",
+"quien": "Pablo Pérez Aztúa",
+"cita": "Ah tienes un grupo de vecinos enojados. Bueno, en Caballito es verdad. Extendimos unas cuadras, dos líneas de colectivo, que ya venían por la calle Ambrosetti, pero doblaban. Ahora continúan unas cuadras más. Es verdad que ahí hay algunos vecinos que están en contra. ¿Están enojados o están en política? ¿O están enojados porque hoy estaban convocando?",
+"tipo": "chicana",
+"tema": "Reclamo de vecinos en Caballito",
+"por_que_explota": "El funcionario desestima las protestas genuinas de los vecinos tildándolos de 'hacer política', lo cual genera rechazo en la audiencia.",
+"respuesta_posible": "Siempre que los vecinos se quejan de una medida inconsulta, para los funcionarios es 'política'.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 899.0,
+"fin_s": 921.0,
+"clip": "clip-observador-20261214-1519-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

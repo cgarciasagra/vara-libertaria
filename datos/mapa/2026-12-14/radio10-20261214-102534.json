@@ -1,0 +1,81 @@
+{
+"id": "radio10-20261214-102534",
+"fecha": "2026-12-14T10:25:34-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 10:24",
+"resumen": "Pablo Dugan y su equipo en Radio 10 abordan fuertemente la situación del gobierno, centrándose en el caso de corrupción y el trágico suicidio de un funcionario del PAMI en Santa Cruz, vinculando al diputado Jairo Guzmán y criticando la gestión y la agenda internacional de Javier Milei en el G20.",
+"hablantes": [
+"Pablo Dugan (conductor)",
+"Rosario Ayerdi (columnista)",
+"La Colo (columnista)",
+"Rodolfo Aguiar (entrevistado - secretario general de ATE)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Milei está salpicado por casos de corrupción severos en el PAMI y aislado a nivel internacional.",
+"quien": "Pablo Dugan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Un jefe de delegación del PAMI en Santa Cruz muerto",
+"Riesgo país en 951 puntos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "04:39",
+"fin": "05:08",
+"quien": "Pablo Dugan",
+"cita": "Javier Milei, que vino a ser diferente, estuvo dedicado a ver el abierto de Polo de Palermo y todavía no ha dicho nada del militante jefe del PAMI en Santa Cruz muerto. Tienen un muerto con acusaciones de corrupción graves internas del gobierno y no dicen nada.",
+"tipo": "indignacion",
+"tema": "Silencio del gobierno sobre caso PAMI",
+"por_que_explota": "Busca indignar a la audiencia opositora equiparando un hecho trágico con supuesta complicidad o silencio del Presidente.",
+"respuesta_posible": "El gobierno actúa rápido separando corruptos y pidiendo que investigue la justicia, sin hacer política con tragedias personales.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 279.0,
+"fin_s": 308.0,
+"clip": "clip-radio10-20261214-1025-0"
+},
+{
+"inicio": "07:44",
+"fin": "08:12",
+"quien": "Rosario Ayerdi",
+"cita": "Nunca vi en una agenda presidencial cuando un presidente viaja que haya un horario específico en el que se diga y se ponga espacio libre para reuniones bilaterales, este lunes a la tarde.",
+"tipo": "chicana",
+"tema": "Agenda de Milei en el G20",
+"por_que_explota": "Intenta instalar que el presidente está aislado internacionalmente y no lo recibe nadie en Estados Unidos.",
+"respuesta_posible": "Milei prioriza reuniones estratégicas con líderes mundiales y inversores reales, no la rosca diplomática tradicional.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 464.0,
+"fin_s": 492.0,
+"clip": "clip-radio10-20261214-1025-1"
+},
+{
+"inicio": "11:51",
+"fin": "12:15",
+"quien": "La Colo",
+"cita": "El riesgo país baja? No, sube. Sube 1,5% en el arranque de la jornada... Ayer, a última hora, la derecha diario, bueno, saca un tuit diciendo que hoy habría un anuncio importante para hacer bajar el riesgo país.",
+"tipo": "ironia",
+"tema": "Sube el riesgo país",
+"por_que_explota": "Ataca las expectativas económicas del oficialismo y los portales partidarios libertarios.",
+"respuesta_posible": "La economía real se acomoda con bases sólidas a pesar de la volatilidad diaria que festeja la vieja política.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 711.0,
+"fin_s": 735.0,
+"clip": "clip-radio10-20261214-1025-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

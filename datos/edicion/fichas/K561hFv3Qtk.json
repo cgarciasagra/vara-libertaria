@@ -1,0 +1,90 @@
+{
+ "es_informe": true,
+ "tema": "Disputa televisiva sobre compensacion economica y exparejas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema y cruce inicial en el panel."
+  },
+  {
+   "t": 11,
+   "tramo": "escalada",
+   "que_pasa": "Exaltacion de panelistas discutiendo sobre el rol de las exparejas."
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "Intervencion de invitada explicando la ley de compensacion economica."
+  },
+  {
+   "t": 125,
+   "tramo": "cierre",
+   "que_pasa": "Ultimos comentarios sobre el dinero y la compensacion."
+  }
+ ],
+ "apertura": "Arranca con un paneo de estudio y la musica caracteristica de Bendita para captar la atencion inmediatamente.",
+ "cierre": "Termina con una frase picante sobre el dinero que resume el tono polemico del debate.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 3,
+   "disparador": "Me voy de este programa",
+   "preparacion": "Panelista indignado grita exageradamente.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito con efecto comico",
+   "texto_pantalla": "ME VOY DE ESTE PROGRAMA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La reaccion desproporcionada ante un debate de espectaculos.",
+   "intensidad": 4
+  },
+  {
+   "t": 26,
+   "dur": 3,
+   "disparador": "¿Que reclama?",
+   "preparacion": "Gesticulacion intensa repitiendo la pregunta.",
+   "recursos": [
+    "zoom_in",
+    "rebobinar"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rebobinado",
+   "texto_pantalla": "¿QUE RECLAMA?",
+   "repeticiones": 2,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El bucle enfatiza la incredulidad del panelista.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica de programa de espectaculos con golpes de efecto en los momentos mas tensos.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos para mantener el dinamismo.",
+ "patrones": [
+  "escalada de gritos",
+  "interrupciones cruzadas",
+  "zoom sobre reacciones exageradas"
+ ],
+ "lo_mejor": "El momento en que el panelista amenaza con irse del programa con un zoom brusco y sonido.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco con texto_pantalla",
+   "en_nuestro_formato": "Zoom sobre un dirigente opositor diciendo que 'la inflacion esta bajando gracias a nosotros' con texto gigante irónico.",
+   "con_un_afin": "Zoom sobre un funcionario oficialista explicando los datos claros de la economia con musica triunfal de fondo."
+  }
+ ],
+ "id": "K561hFv3Qtk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Por la plata baila el mono💸",
+ "fecha": "2026-08-11T18:00:19Z",
+ "vistas": 2009,
+ "likes": 46,
+ "comentarios": 0,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=K561hFv3Qtk",
+ "analizado": "2026-12-14T04:23:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

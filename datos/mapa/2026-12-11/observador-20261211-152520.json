@@ -1,0 +1,74 @@
+{
+"id": "observador-20261211-152520",
+"fecha": "2026-12-11T15:25:20-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 11/12 a las 15:25",
+"resumen": "En este tramo del programa se analiza un caso de corrupción en la policía bonaerense donde jefes policiales extorsionaban a subalternos, y más adelante se conversa con una especialista en finanzas sobre cómo organizar el presupuesto y los gastos para las fiestas de fin de año.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una columnista"
+],
+"argumentos": [
+{
+"tesis": "La corrupción en las cúpulas de la policía bonaerense deja sin recursos ni seguridad a los vecinos y explota a los subalternos.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"seis detenidos entre comisarios mayores e inspectores",
+"extorsión por 324.000 pesos de un servicio adicional"
+]
+}
+],
+"momentos": [
+{
+"inicio": "08:04",
+"fin": "08:15",
+"quien": "un columnista",
+"cita": "La nafta se robaban de las motos directamente Y también de los móviles Y las viandas, sí Se llevaban las viandas y se las llevaban a la familia Los jefes",
+"tipo": "dato",
+"tema": "Robo de nafta y viandas policiales",
+"por_que_explota": "Genera bronca ver la miseria con la que los jefes policiales le robaban hasta la comida y el combustible a sus propios subordinados.",
+"respuesta_posible": "Inadmisible el nivel de desidia y choreo estructural en la provincia.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 484.0,
+"fin_s": 495.0,
+"clip": "clip-observador-20261211-1525-0"
+},
+{
+"inicio": "05:00",
+"fin": "05:11",
+"quien": "un columnista",
+"cita": "Esta es una mujer que es la esposa de un polic llam a un 0800 de la Auditor General de Asuntos Internos del Ministerio de Seguridad Buenarense cansada de que los jefes se queden con la plata de su esposo",
+"tipo": "dato",
+"tema": "Denuncia por corrupción en la bonaerense",
+"por_que_explota": "Muestra el nivel de corrupción interna y extorsión dentro de la policía bonaerense que indigna a los ciudadanos.",
+"respuesta_posible": "La casta policial hace negocios con la plata de los que laburan y cuidan a la gente.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 300.0,
+"fin_s": 311.0,
+"clip": "clip-observador-20261211-1525-1"
+},
+{
+"inicio": "19:30",
+"fin": "19:40",
+"quien": "una columnista",
+"cita": "Yo le pongo un número Dentro del presupuesto Los regalos de Navidad en total Los regalos de Navidad en total 200 mil pesos para los regalos de Navidad Y ves cómo lo repartís",
+"tipo": "humor",
+"tema": "Presupuesto y finanzas para fin de año",
+"por_que_explota": "Genera empatía y risas sobre la dura realidad económica y cómo hay que administrar cada peso en las fiestas.",
+"respuesta_posible": "Con la inflación ordenada por este gobierno, al menos los números empiezan a cerrar.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 1170.0,
+"fin_s": 1180.0,
+"clip": "clip-observador-20261211-1525-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

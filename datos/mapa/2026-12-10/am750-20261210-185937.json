@@ -1,0 +1,58 @@
+{
+"id": "am750-20261210-185937",
+"fecha": "2026-12-10T18:59:37-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 18:59",
+"resumen": "Panelistas analizan la caída en el consumo de carne vacuna y el aumento de las exportaciones, vinculándolo con la situación económica actual. Luego, introducen un informe crítico de la Televisión Española sobre los tres años de gestión de Javier Milei.",
+"hablantes": [
+"un columnista",
+"la conductora"
+],
+"argumentos": [
+{
+"tesis": "El gobierno actual redujo el consumo interno de carne para favorecer las exportaciones y empobrecer a la población.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"en los primeros 10 meses del año se exportó un 7% más de carne",
+"un kilo de asado está 15 dólares"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:47",
+"fin": "01:57",
+"quien": "un columnista",
+"cita": "o sea, te sacaron la carne del plato es lo que hicieron y la carne va a otras latitudes, se la sacaron los argentinos para dársela a los yanks o al que sea",
+"tipo": "exageracion",
+"tema": "exportación de carne y consumo interno",
+"por_que_explota": "Genera indignación porque usa un relato conspirativo y victimista sobre la comida de los argentinos frente a los extranjeros.",
+"respuesta_posible": "Exportar genera divisas, empleo y, gracias a la apertura económica, hoy los argentinos eligen qué comer sin controles de precios absurdos.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 107.0,
+"fin_s": 117.0,
+"clip": "clip-am750-20261210-1859-0"
+},
+{
+"inicio": "04:00",
+"fin": "04:13",
+"quien": "un columnista",
+"cita": "Casi ni el mejor guionista o el peor enemigo de Milley podía darnos una escena más simbólica sobre sus tres años gobernando. La equidad social y la estabilidad en Argentina a hacer puñetas.",
+"tipo": "chicana",
+"tema": "crítica internacional al gobierno",
+"por_que_explota": "Utilizan un informe de medios extranjeros para pegarle al presidente con tono burlón, buscando ofender a los simpatizantes del gobierno.",
+"respuesta_posible": "Miran medios de afuera porque acá no les dan los números ni la razón; prefieren el relato español antes que aceptar el orden fiscal.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 240.0,
+"fin_s": 253.0,
+"clip": "clip-am750-20261210-1859-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

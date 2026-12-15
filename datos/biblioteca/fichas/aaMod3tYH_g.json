@@ -1,0 +1,111 @@
+{
+ "tema": "Pelea entre un chofer de colectivo y un vendedor ambulante",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Trompadas, patadas, gritos, insultos, empujones, bueno, todo eso pasó arriba del colectivo",
+  "visual": "Presentador en estudio hablando a cámara serio y gesticulando",
+  "tipo": "conflicto",
+  "por_que_engancha": "Enumera una lista de agresiones físicas y verbales extremas que generan curiosidad inmediata por ver el video."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentador introduce la pelea violenta arriba de un colectivo."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Muestra imágenes del video de la pelea en la línea 178."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Se ve a los pasajeros en medio de los golpes entre chofer y vendedor."
+  },
+  {
+   "seg": 23,
+   "funcion": "escalada",
+   "que_pasa": "La discusión sube de tono con empujones y patadas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 20,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Veloz, firme, tono periodístico de crónica policial"
+ },
+ "recursos": [
+  "zócalos llamativos en rojo",
+  "imagen de miniatura integrada",
+  "video vertical dentro de pantalla horizontal"
+ ],
+ "tono": "Sensacionalista y urgente",
+ "remate": "Otro relato salvaje más que van apareciendo en redes sociales.",
+ "que_comentan": "Se divide fuertemente la opinión entre los que defienden al chofer por cumplir normas y los que apoyan al vendedor que solo busca ganarse la vida, además de cuestionar la exageración del título del medio.",
+ "formula": "enumeración de violencia + video crudo + análisis indignado",
+ "por_que_funciono": [
+  "Toca una temática cotidiana muy sensible como la venta en transportes",
+  "Muestra un conflicto físico real sin filtros",
+  "Genera debate inmediato sobre empatía versus reglas"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] trompadas, patadas, gritos, insultos, empujones, bueno, todo eso pasó arriba del colectivo [0:07] 178 entre un chofer y un vendedor ambulante [0:10] en la estación Florencio Varela. Veamos esto [0:14] y escuchen también. [0:23] Claro, sube el vendedor ambulante [0:37] quería vender, él no le dejó el chofer y empieza esta discusión. [0:48] Amenazas, empujones. Claro, la gente que quería ir a laburar, esto pasó en la estación Florencio Varela [0:57] y la gente diciendo 'bajálo, que queremos seguir el camino para trabajar'. [1:06] A ver, técnicamente está prohibido que exista la venta ambulante en los colectivos, esto desde que yo tengo uso de razón. [1:15] Después queda en el chofer o no tener empatía o dejar, o no, que suba el vendedor. En este caso sube, le pregunta si puede vender, [1:22] él le dice que no y ahí empieza una discusión que termina de esta manera. Fíjate ahí como se empujan, [1:27] como se pegan patadas, ¡patatable! [1:31] Ahí sube y baja que quería pelear el vendedor, después la patada que recibió [1:38] de este chofer cerca de la estación de Florencio Varela, la línea 178. [1:44] Y los pasajeros, claro, que iban a laburar. Todo, bueno, el chofer debió estar laburando, el vendedor ambulante a su manera también quería laburar. [1:52] Digo esto porque bueno, vos siendo vendedor ambulante sabés que te pueden decir que no algún chofer porque saben que está prohibido, que después por ahí la sanción la reciben ellos. [2:01] Bueno, todo un escándalo total, eh. [2:02] Una señora que grita 'bajálo, lo que quiero llegar a mi casa', o que quiero laburar, depende porque tengo un turno y estoy llegando tarde. [2:09] Bueno, otro relato salvaje más que van apareciendo en redes sociales [2:14] y acá te lo mostramos, eh. Indigna realmente esto. [2:17] Tremenda situación.",
+ "publico": {
+  "que_dispara": "El enfrentamiento físico entre el chofer y el vendedor ambulante por la prohibición de vender en el colectivo.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios críticos de los medios",
+    "que_los_enoja": "La exageración del título al llamarlo 'tremenda pelea' cuando hubo pocos golpes.",
+    "nivel": 7
+   },
+   {
+    "quien_se_enoja": "Defensores del trabajador informal",
+    "que_los_enoja": "La falta de empatía con alguien que solo intenta ganarse la vida honestamente.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que la venta está prohibida por reglamento, que es una molestia para los pasajeros y que el chofer solo cumple órdenes bajo amenaza de sanción.",
+  "pelea": "Si el vendedor es un trabajador honesto buscando el mango o un incordiante prepotente que rompe las reglas del transporte público.",
+  "palabras_del_publico": [
+   "pobres contra pobres",
+   "venta forzada",
+   "dejalo laburar",
+   "el chofer un ortiva",
+   "cloacocracia argentina"
+  ],
+  "que_se_compartte": "El debate sobre la convivencia urbana y la crisis económica actual.",
+  "miniatura": {
+   "texto": "¡Trompadas arriba de un colectivo! Florencio Varela 178",
+   "palabras": 8,
+   "cara": "Ninguna",
+   "encuadre": "Plano frontal de un colectivo de la línea 178 en la calle",
+   "colores": "Rojo, blanco, amarillo y negro",
+   "recursos": [
+    "logo del medio",
+    "cartel amarillo destacado",
+    "frase en rectángulo rojo fuerte"
+   ],
+   "por_que_hace_tocar": "Mezcla un medio de transporte cotidiano con un hecho de violencia insólito y callejero que promete salseo inmediato."
+  }
+ },
+ "id": "aaMod3tYH_g",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Tremenda pelea entre chofer de colectivo y vendedor ambulante. Mirá el video",
+ "fecha": "2026-12-02T10:19:50Z",
+ "vistas": 13203,
+ "likes": 105,
+ "comentarios": 140,
+ "dur": 143,
+ "formato": "corto",
+ "x": 2.69,
+ "x_debate": 10.81,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 36,
+ "url": "https://www.youtube.com/watch?v=aaMod3tYH_g",
+ "analizado": "2026-12-13T03:46:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

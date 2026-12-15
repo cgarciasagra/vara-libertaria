@@ -1,0 +1,136 @@
+{
+ "es_informe": true,
+ "tema": "Separacion rapida de Julieta Prandi y Emanuel Ortega",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con cortina musical y grafica de Bendita."
+  },
+  {
+   "t": 19,
+   "tramo": "presentacion",
+   "que_pasa": "Introduccion al informe sobre la escandalosa separacion."
+  },
+  {
+   "t": 153,
+   "tramo": "desarrollo",
+   "que_pasa": "Analisis de las razones de la ruptura y los dias de casamiento."
+  },
+  {
+   "t": 650,
+   "tramo": "escalada",
+   "que_pasa": "Debate picante en el piso entre los panelistas sobre celos y telefonos."
+  },
+  {
+   "t": 868,
+   "tramo": "remate",
+   "que_pasa": "Discusion maxima sobre la intimidad de las parejas en la TV."
+  },
+  {
+   "t": 1152,
+   "tramo": "cierre",
+   "que_pasa": "Ultimas reflexiones del panel y despedida con el tema musical caracteristico."
+  }
+ ],
+ "apertura": "Arranca con la cortina musical iconica y titulos rapidos que adelantan el tema escandaloso del dia, generando intriga inmediata.",
+ "cierre": "Termina con una discusion cruzada entre los panelistas a los gritos sobre la confianza en pareja, cerrando con humor y caos caracteristico del programa.",
+ "chistes": [
+  {
+   "t": 20,
+   "dur": 10,
+   "disparador": "Locutor presentando la separacion de Julieta Prandi y Emanuel Ortega",
+   "preparacion": "Muñecos de Playmobil y recortes animados con rayos y corazones rotos",
+   "recursos": [
+    "cartel",
+    "efecto_sonido",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Rayo y risas de fondo",
+   "texto_pantalla": "¡PRANDI Y ORTEGA NO LLEGARON A UN MES DE CASADOS!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la solemnidad de un casamiento con el absurdo de durar menos de un mes mediante animacion de juguetes.",
+   "intensidad": 4
+  },
+  {
+   "t": 110,
+   "dur": 8,
+   "disparador": "Periodista contando el record de corto",
+   "preparacion": "Placa de Twitter con el record de un famoso",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de comedia",
+   "texto_pantalla": "TENGO EL RECORD DE GORDO EN TWITTER",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Descoloca con un zocalo totalmente desvinculado y humoristico.",
+   "intensidad": 3
+  },
+  {
+   "t": 670,
+   "dur": 12,
+   "disparador": "Panelista discutiendo sobre revisar telefonos",
+   "preparacion": "Primer plano de Edith Hermida indignada",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Bocina de remis",
+   "texto_pantalla": "NO SE REVISAN LOS TELEFONOS",
+   "repeticiones": 2,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La exageracion en la discusion de pareja llevada al absurdo televisivo.",
+   "intensidad": 5
+  },
+  {
+   "t": 1140,
+   "dur": 10,
+   "disparador": "Panelista hablando de los vestidos y los nervios",
+   "preparacion": "Muestra del vestido con escote pronunciado",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Boing",
+   "texto_pantalla": "UN DETALLE MAS",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Juega de forma picaresca con la indumentaria en vivo generando risa general.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica pop electronica de cortina, con pasajes de suspenso y efectos de sonido caricatuescos en cada remate de edicion.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos, acelerandose hacia el clímax de los debates en el piso.",
+ "patrones": [
+  "Uso de juguetes Playmobil para representar famosos",
+  "Zocalos ironicos que contradicen al orador",
+  "Rebotes rapidos entre archivo y piso"
+ ],
+ "lo_mejor": "La transicion animada con muñecos de Playmobil simulando el casamiento y la rapida separacion.",
+ "traslado": [
+  {
+   "recurso": "zocalo_ironico y traduccion",
+   "en_nuestro_formato": "A un dirigente opositor que dice 'defendemos el poder adquisitivo' se le pone un zocalo con el aumento de tarifas o inflacion de su gestion pasada.",
+   "con_un_afin": "A un diputado de nuestro espacio se lo muestra firme defendiendo la ley y se le suma musica epica para resaltar su discurso."
+  }
+ ],
+ "id": "H-8M0iodsnQ",
+ "canal": "Bendita",
+ "titulo": "¡Duró 27 días! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-14T13:00:06Z",
+ "vistas": 8717,
+ "likes": 40,
+ "comentarios": 7,
+ "dur": 726,
+ "url": "https://www.youtube.com/watch?v=H-8M0iodsnQ",
+ "analizado": "2026-12-13T22:30:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

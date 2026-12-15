@@ -1,0 +1,174 @@
+{
+ "es_informe": true,
+ "tema": "La escandalosa separación de Luck Ra y La Joaqui",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema con tono misterioso y humoristico."
+  },
+  {
+   "t": 46,
+   "tramo": "presentacion",
+   "que_pasa": "El panel introduce el conflicto entre los cantantes."
+  },
+  {
+   "t": 110,
+   "tramo": "desarrollo",
+   "que_pasa": "Declaraciones cruzadas de Luck Ra sobre su supuesta solteria y terapia."
+  },
+  {
+   "t": 230,
+   "tramo": "escalada",
+   "que_pasa": "Analisis de las indirectas de La Joaqui en su nueva cancion."
+  },
+  {
+   "t": 530,
+   "tramo": "remate",
+   "que_pasa": "El panel debate sobre si estan o no peleados definitivamente."
+  },
+  {
+   "t": 605,
+   "tramo": "cierre",
+   "que_pasa": "Conclusiones ironicas del conductor y despedida del informe."
+  }
+ ],
+ "apertura": "Arranca con musica epica y el logo del programa con estetico tono de misterio, generando expectativa inmediata sobre un tema de farandula.",
+ "cierre": "Termina con risas generales del panel y un cierre ironico sobre la vida amorosa de los artistas.",
+ "chistes": [
+  {
+   "t": 10,
+   "dur": 5,
+   "disparador": "La pareja habla de su relacion toxica.",
+   "preparacion": "Se muestran placas con recortes de notas y animaciones infantiles.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "explosion de dibujo animado",
+   "texto_pantalla": "iLUCK RA Y LA JOAQUI DOS TOXICOS!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la seriedad de una relacion con animaciones infantiles y ruidos.",
+   "intensidad": 3
+  },
+  {
+   "t": 40,
+   "dur": 4,
+   "disparador": "Luck Ra habla de la separacion.",
+   "preparacion": "Se recorta la imagen de Luck Ra en un estudio.",
+   "recursos": [
+    "rebobinar",
+    "filtro_color",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "sonido de rebobinado de cinta",
+   "texto_pantalla": "LUCK RA",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Rebobina la escena para burlarse de su expresion.",
+   "intensidad": 3
+  },
+  {
+   "t": 110,
+   "dur": 5,
+   "disparador": "Luck Ra dice que necesita terapia.",
+   "preparacion": "Primer plano de la cara del cantante reconociendo sus errores.",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina comica",
+   "texto_pantalla": "ESTOY NECESITANDO TERAPIA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone la sincericidio del cantante con placa gigante.",
+   "intensidad": 4
+  },
+  {
+   "t": 211,
+   "dur": 7,
+   "disparador": "La Joaqui declara con gafas oscuras.",
+   "preparacion": "La cantante camina rodeada de movileros.",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "musica dramatica de telenovela",
+   "texto_pantalla": "YO ME QUERIA CASAR CON FACU",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El tamaño de los anteojos y la frase dramatica parecen una pelicula.",
+   "intensidad": 4
+  },
+  {
+   "t": 330,
+   "dur": 8,
+   "disparador": "La Joaqui canta su nuevo tema con indirectas.",
+   "preparacion": "Fragmentos del videoclip con placas de revistas.",
+   "recursos": [
+    "rebobinar",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "HAGO PLATA CON EMBROLLOS CORTE WANDA NARA",
+   "repeticiones": 1,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "Muestra que factura con su propia ruptura en tiempo record.",
+   "intensidad": 5
+  },
+  {
+   "t": 539,
+   "dur": 6,
+   "disparador": "Luck Ra afirma estar soltero.",
+   "preparacion": "Entrevista al cantante negando todo rumor de noviazgo.",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "silbido",
+   "texto_pantalla": "ESTOY SOLTERO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Niega todo con una sonrisa picaresca mientras le ponen placa.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica pop electronica de fondo, variando a melodias romanticas o epicas segun el tono de la nota.",
+ "ritmo": "Cada 4 a 6 segundos hay un cambio de plano, efecto de sonido o cartel para mantener alta la dinamica.",
+ "patrones": [
+  "Uso constante de placas con frases textuales",
+  "Zoos bruscos en momentos clave de las declaraciones",
+  "Contraste entre declaraciones romanticas y rupturas rapidas"
+ ],
+ "lo_mejor": "El momento en que mezclan las declaraciones dramaticas de La Joaqui con placas de revistas del corazon mientras suena musica de telenovela.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor diciendo que 'la inflacion esta bajando' con subtitulo ironico gigante y sonido de papel picado.",
+   "con_un_afin": "Zoom a un funcionario propio dando datos reales con musica epica y graficos de aprobacion en verde."
+  }
+ ],
+ "id": "HyB4eVjlUT0",
+ "canal": "Bendita",
+ "titulo": "Palitos al aire | #Bendita Informe - El nueve",
+ "fecha": "2026-09-24T13:00:23Z",
+ "vistas": 2557,
+ "likes": 15,
+ "comentarios": 0,
+ "dur": 496,
+ "url": "https://www.youtube.com/watch?v=HyB4eVjlUT0",
+ "analizado": "2026-12-14T00:16:23-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

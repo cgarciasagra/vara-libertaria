@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Radio Con Vos, con Ernesto Tenembaum, comunicación telefónica con Oscar Parrilli (mayo 2023)",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 139,
+   "dur": 13,
+   "texto": "estamos viviendo en estos 40 años de conmemoración de la democracia argentina lo que yo denomino una democracia mutilada",
+   "tema": "democracia mutilada",
+   "tipo": "definicion",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Permite contrastar con su propia definición actual y discursos sobre el sistema democrático.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 208,
+   "dur": 14,
+   "texto": "un pacto mínimo, ¿no? Que era la no utilización de la violencia como instrumento de acción política",
+   "tema": "pacto democrático",
+   "tipo": "promesa",
+   "dato": "Pacto del 83",
+   "por_que_sirve": "Contrasta con las acusaciones cruzadas sobre el uso de la violencia en la política actual.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 680,
+   "dur": 10,
+   "texto": "que se investigue si Milman, Patricia Bullrich, este todo este grupo tuvo o no que ver con el magnicidio contra Cristina Kirchner",
+   "tema": "investigación de magnicidio",
+   "tipo": "acusacion",
+   "dato": "Investigación sobre atentado",
+   "por_que_sirve": "Ejemplo de acusación directa a dirigentes opositores en causas judiciales sensibles.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1241,
+   "dur": 6,
+   "texto": "conmigo se termina el kirchnerismo, voy a eliminar el kirchnerismo. ¿Dónde están estas palabras?",
+   "tema": "fin del kirchnerismo",
+   "tipo": "acusacion",
+   "dato": "Declaraciones de la oposición",
+   "por_que_sirve": "Muestra cómo el kirchnerismo usa las frases de la oposición para victimizarse y movilizar a su base.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1395,
+   "dur": 10,
+   "texto": "creo que el resultado electoral del 2023 no está definido",
+   "tema": "resultado electoral",
+   "tipo": "prediccion",
+   "dato": "Elecciones 2023",
+   "por_que_sirve": "Predicción preelectoral que puede contrastarse con el resultado final de las elecciones.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1690,
+   "dur": 10,
+   "texto": "el Fondo Monetario Internacional ha cobrado casi 4.500 millones de dólares de intereses",
+   "tema": "intereses del FMI",
+   "tipo": "dato",
+   "dato": "4500 millones de dólares",
+   "por_que_sirve": "Cifra utilizada para cuestionar el acuerdo con el FMI y atacar la gestión económica.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 159,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Parrilli gesticula ampulosamente mientras habla por teléfono en la pantalla partida.",
+   "por_que_gracia": "La expresividad exagerada sirve para recortar en clips de reacción.",
+   "fuerza": 3
+  }
+ ],
+ "id": "fs4TCh_5kaQ",
+ "persona": "oscar-parrilli",
+ "titulo": "Oscar Parrilli dijo que Patricia Bullrich usa la violencia como herramienta política",
+ "canal": "Radio Con Vos 89.9",
+ "fecha": "2023-05-09",
+ "vistas": 1998,
+ "dur": 1110,
+ "url": "https://www.youtube.com/watch?v=fs4TCh_5kaQ",
+ "analizado": "2026-12-14T18:45:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

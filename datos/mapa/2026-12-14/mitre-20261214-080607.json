@@ -1,0 +1,71 @@
+{
+"id": "mitre-20261214-080607",
+"fecha": "2026-12-14T08:06:07-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 14/12 a las 08:05",
+"resumen": "Eduardo Feinmann entrevista a Javier Bolsico (ADEBA) sobre el balance bancario, el crédito hipotecario y la independencia del Banco Central. Luego, junto a su equipo, informan sobre el paro anunciado por ATE-ANAC en los aeropuertos para las fiestas.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Guillermo Laborde (columnista)",
+"Javier Bolsico (entrevistado, presidente de ADEBA)",
+"Mercedes Ninci (periodista de exteriores)"
+],
+"argumentos": [
+{
+"tesis": "La independencia del Banco Central es clave para evitar la emisión monetaria que financia el gasto político y genera inflación.",
+"quien": "Javier Bolsico",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"El Congreso aprobó una nueva Carta Orgánica que otorga independencia formal y legal al Banco Central."
+]
+},
+{
+"tesis": "Los créditos hipotecarios muestran una tendencia positiva y sostenida en el segundo semestre.",
+"quien": "Javier Bolsico",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Se están desembolsando aproximadamente casi ya 5.000 créditos hipotecarios por mes."
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:00",
+"fin": "11:05",
+"quien": "Javier Bolsico",
+"cita": "cuando no es independiente, lo puede usar el gobierno de turno para financiar sus iniciativas políticas económicas. Entonces, el Banco Central puede emitir para financiar como ha pasado en el pasado, como ha ocurrido en el pasado, puede ceder su reserva, puede imponer a la empresa y personas controles, exigencias, etcétera, que todas tienen su costo en términos de inflación",
+"tipo": "dato",
+"tema": "Independencia del Banco Central y emisión",
+"por_que_explota": "Explica con claridad técnica por qué la emisión descontrolada de los gobiernos anteriores destruyó la moneda y generó inflación.",
+"respuesta_posible": "El fin de la maquinita y la independencia del Central son pilares indiscutibles para ordenar la macroeconomía.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 600.0,
+"fin_s": 665.0,
+"clip": "clip-mitre-20261214-0806-0"
+},
+{
+"inicio": "16:12",
+"fin": "17:18",
+"quien": "Marcelo Velleli",
+"cita": "A partir del día de mañana comienza el plan de acción presentado por ATE a nivel nacional, que fue preavisado el día 4 de diciembre, donde vamos a cumplir plenamente la normativa vigente, garantizando el 75% de los vuelos en todo el país, afectando solamente el 25%.",
+"tipo": "anuncio",
+"tema": "Paro de ATE en ANAC para las fiestas",
+"por_que_explota": "Genera indignación generalizada porque los gremios estatales amenazan con arruinar las vacaciones y los vuelos de fin de año de los ciudadanos.",
+"respuesta_posible": "Extorsionadores seriales que usan a los pasajeros de rehenes para mantener privilegios.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 972.0,
+"fin_s": 1038.0,
+"clip": "clip-mitre-20261214-0806-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,114 @@
+{
+ "tema": "Frustran intento de secuestro a Kylian Mbappé y desmantelan red en Francia",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Ya 28 minutos de las 3 de la tarde es momento de fútbol Manu Martín y ahora qué le pasó a Mbappé",
+  "visual": "Conductora en estudio de noticias dando pie a la nota de deportes",
+  "tipo": "pregunta",
+  "por_que_engancha": "Abre con una incógnita directa sobre una megafigura mundial del fútbol generando curiosidad inmediata en el espectador"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Conductora introduce la noticia sobre Mbappé"
+  },
+  {
+   "seg": 6,
+   "funcion": "contexto",
+   "que_pasa": "Periodista en piso explica el desmantelamiento de una red de jóvenes en Francia"
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Muestran imágenes de Mbappé en su presentación y conferencias mientras detallan el seguimiento"
+  },
+  {
+   "seg": 100,
+   "funcion": "escalada",
+   "que_pasa": "Revelan que operaban desde la cárcel y que también robaron a un joyero"
+  },
+  {
+   "seg": 150,
+   "funcion": "cierre",
+   "que_pasa": "Detallan los robos previos y el monto sustraído antes de la detención"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 142,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, periodística, seria pero con ritmo televisivo ágil"
+ },
+ "recursos": [
+  "placa zócalo con titular urgente",
+  "archivos de video de Mbappé",
+  "capturas de notas periodísticas en pantalla",
+  "cambio de plano entre estudio y cronista"
+ ],
+ "tono": "Informativo, policial y deportivo a la vez",
+ "remate": "A un joyero en la joyería le habían robado 150.000 €",
+ "que_comentan": "Muchos usuarios ironizan sobre el hecho, otros discuten si es real o fake news y algunos defienden o atacan al jugador",
+ "formula": "pregunta inicial sobre estrella mundial + revelación de banda delictiva + detalles del operativo policial",
+ "por_que_funciono": [
+  "Combina la máxima atención mediática de una estrella de Real Madrid como Mbappé con un hecho policial bizarro y peligroso",
+  "El relato mantiene el misterio sobre los cerebros detrás de la banda y los montos robados",
+  "La edición combina imágenes de archivo del jugador con los comunicados oficiales"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Ya 28 minutos de las 3 de la tarde es momento de fútbol Manu Martín y ahora qué le pasó a Mbappé. Una noticia que tiene también que ver con el ámbito policial porque desmantelaron una red de jóvenes entre 18 y 15 años [0:15] que en Francia apuntaba a distintas personalidades que fueran muy adineradas que estuvieran en el mejor momento de sus vidas en cuanto a lo que perciben por sus trabajos y les hacían un seguimiento para luego robarles. [0:30] Este seguimiento que le estaban haciendo a Mbappé entre otras 25 personas por lo menos se demostró que [0:38] había seguimiento a su domicilio que conocían la dirección que habían hecho 50 visitas para conocer movimientos y todo era manejado desde la cárcel por [0:51] un hombre llamado Clermont L. no dieron más información que el propio Clermont después le dijo a las autoridades yo en realidad soy un intermediario trabajo para un cabecilla [1:00] de quien no se sabe todavía la identidad. [1:06] Pero así como Clermont que era quien le ordenaba a los otros chicos que hicieran las visitas los capturaron a los otros seis que formaban parte de la banda cinco de ellos declararon culpabilidad [1:18] hay uno que no que se negó a declarar y el menor de todos tenía 15 años fue puesto en libertad a la espera de que se celebre el juicio en el cual [1:31] va a seguir declarando respecto a estas actividades delictivas porque no fue únicamente [1:36] intentar un secuestro de Mbappé o robarle sino que ya habían hecho distintas operaciones en Francia para robarle [1:46] por ejemplo a un joyero. [1:47] A un joyero le habían intentado entrar a la casa cuando se alertaron en lo que era el barrio de que había movimiento [1:56] no llevaron a cabo el robo habían llevado una caja de cartón en esa caja dejaron sus huellas entonces los rastrearon de esa manera pero antes [2:06] al joyero en la joyería le habían robado 150.000 euros.",
+ "publico": {
+  "que_dispara": "La insólita noticia del intento de secuestro y seguimiento a Kylian Mbappé",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas y espectadores",
+    "que_los_enoja": "La inseguridad y las situaciones extrañas que envuelven a los futbolistas",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "Bromean con que son noticias falsas o inventos para generar atenciones",
+  "pelea": "Discuten si el hecho es real o una comedia absurda y sobre el nivel futbolístico de Mbappé",
+  "palabras_del_publico": [
+   "Intento fallido",
+   "dictador",
+   "travas",
+   "Protegenlo",
+   "Fake news!",
+   "Pecho frio"
+  ],
+  "que_se_compartte": "La rareza de la noticia policial vinculada al astro francés",
+  "humor": "Chistes sobre quiénes habrían mandado a la banda (mencionando streamers o personajes de internet)"
+ },
+ "miniatura": {
+  "texto": "ALERTA EN FRANCIA: FRUSTRAN INTENTO DE SECUESTRO A MBAPPÉ",
+  "palabras": 8,
+  "cara": "Kylian Mbappé con gesto serio y apuntando con el dedo",
+  "encuadre": "Plano medio con fondo oscuro de estadio",
+  "colores": "Blanco, rojo y negro",
+  "recursos": [
+   "logo del canal 26 arriba a la derecha",
+   "franja roja inferior con texto en blanco",
+   "silueta difusa de otra persona de fondo"
+  ],
+  "por_que_hace_tocar": "Combina una figura top del fútbol mundial con una noticia de extrema gravedad e impacto como un secuestro frustrado"
+ },
+ "id": "K4vxGYOoeE4",
+ "canal": "Canal 26",
+ "canal_id": "UCrpMfcQNog595v5gAS-oUsQ",
+ "bando": "",
+ "titulo": "🚨 FRUSTRAN INTENTO DE SECUESTRO A MBAPPÉ | Hay 6 jóvenes detenidos en Francia",
+ "fecha": "2026-12-07T19:00:08Z",
+ "vistas": 67744,
+ "likes": 355,
+ "comentarios": 81,
+ "dur": 142,
+ "formato": "corto",
+ "x": 22.57,
+ "x_debate": 1.0,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 39,
+ "url": "https://www.youtube.com/watch?v=K4vxGYOoeE4",
+ "analizado": "2026-12-11T20:39:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

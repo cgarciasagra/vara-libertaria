@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Mensaje de fin de año del presidente Javier Milei desde Casa Rosada, a tres semanas de asumir (31 de diciembre de 2023).",
+ "dichos": [
+  {
+   "persona": "javier-milei",
+   "t": 22,
+   "dur": 13,
+   "texto": "Desde el 10 de diciembre hemos diseñado un plan de shock de estabilización, hemos achicado el Estado, hemos implementado una nueva doctrina del orden público y hemos impulsado más de 500 reformas, entre otras muchas iniciativas.",
+   "tema": "plan de shock y reformas",
+   "tipo": "promesa",
+   "dato": "más de 500 reformas impulsadas",
+   "por_que_sirve": "Permite contrastar las medidas iniciales anunciadas con los resultados de gestión posteriores y mostrar que se cumplió con la promesa de shock.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 223,
+   "dur": 15,
+   "texto": "Por eso hemos enviado al Congreso de la Nación un proyecto de ley que bien puede determinar el destino de nuestra patria, con la convicción de que se aprobarán en las próximas semanas.",
+   "tema": "ley bases y congreso",
+   "tipo": "promesa",
+   "dato": "envío de proyecto de ley de bases al Congreso",
+   "por_que_sirve": "Muestra la iniciativa legislativa central del gobierno al inicio de la gestión para contraponer con los debates parlamentarios.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 429,
+   "dur": 11,
+   "texto": "Debido a las irresponsables decisiones adoptadas por los últimos gobiernos, el próximo año será duro para todos nosotros.",
+   "tema": "herencia y año duro",
+   "tipo": "prediccion",
+   "dato": "el próximo año será duro por la herencia recibida",
+   "por_que_sirve": "Establece una advertencia temprana sobre el costo del ajuste que luego sirve para respaldar el rumbo económico.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 599,
+   "dur": 18,
+   "texto": "Nuestras reformas implicarían niveles de libertad económica que en un lapso de 45 años nos permitiría aspirar a multiplicar por diez nuestro PBI per cápita, alcanzando niveles similares a los de Irlanda.",
+   "tema": "libertad económica y PBI",
+   "tipo": "prediccion",
+   "dato": "multiplicar por diez el PBI per cápita en 45 años",
+   "por_que_sirve": "Fija una meta a largo plazo basada en el modelo económico propuesto para evaluar los logros futuros.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "8RTMkOiaTws",
+ "persona": "javier-milei",
+ "titulo": "MILEI PUSO LOS HUEV0S Y DIO EL DISCURSO DE SU VIDA DE FIN DE AÑO",
+ "canal": "El Peluca Milei",
+ "fecha": "2023-12-31",
+ "vistas": 1651717,
+ "dur": 450,
+ "url": "https://www.youtube.com/watch?v=8RTMkOiaTws",
+ "analizado": "2026-12-15T02:22:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

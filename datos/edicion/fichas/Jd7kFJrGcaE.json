@@ -1,0 +1,107 @@
+{
+ "es_informe": true,
+ "tema": "Ivo Cutzarida recuerda anécdotas de cámaras ocultas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Ivo Cutzarida arranca contando que participaba de Videomatch"
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Explica que hacían cámaras ocultas reales"
+  },
+  {
+   "t": 16,
+   "tramo": "remate",
+   "que_pasa": "Relata la anécdota donde lo disfrazaron de heladero y lo insultaron"
+  },
+  {
+   "t": 46,
+   "tramo": "cierre",
+   "que_pasa": "Cierra afirmando que esas cámaras eran verdaderas espectaculares"
+  }
+ ],
+ "apertura": "Arranca con Ivo Cutzarida hablando gesticulando en primer plano, introduciendo el recuerdo de Videomatch de forma directa y coloquial para captar atención inmediata.",
+ "cierre": "Termina con risas en el panel tras el remate de la anécdota del heladero, cerrando con la confirmación de la autenticidad de las cámaras.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 3,
+   "disparador": "Ivo dice que las cámaras ocultas de Videomatch eran reales",
+   "preparacion": "Plantea la seriedad de las cámaras con archivo de fondo de Tinelli",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y música juguetona",
+   "texto_pantalla": "CÁMARAS OCULTAS",
+   "repeticiones": 0,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "Contrasta la afirmación de que eran reales con el recuerdo absurdo posterior",
+   "intensidad": 3
+  },
+  {
+   "t": 16,
+   "dur": 5,
+   "disparador": "Ivo cuenta que lo pusieron de heladero",
+   "preparacion": "Muestra material de archivo del programa antiguo mientras relata",
+   "recursos": [
+    "efecto_sonido",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Sonido de risa grabada y sorpresa",
+   "texto_pantalla": "ME PUSIERON DE HELADERO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Genera sorpresa y comicidad la situación bizarra de ver a Cutzarida atendiendo una heladería",
+   "intensidad": 4
+  },
+  {
+   "t": 34,
+   "dur": 4,
+   "disparador": "El cliente le dice que se parece al pelotudo ese de Cutzarida",
+   "preparacion": "Construye la tensión del insulto directo al propio invitado sin que lo reconozcan",
+   "recursos": [
+    "corte_a_archivo",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de comedia y risas generales",
+   "texto_pantalla": "¿ESE DE CUTZARIDA?",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El insulto al propio invitado en su cara sin saber quién era desata la comedia pura",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y de fondo estilo magazine televisivo de espectáculos que acompaña las anécdotas con liviandad.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerando hacia el momento del remate del insulto.",
+ "patrones": [
+  "Anécdota in crescendo que termina en remate absurdo",
+  "Uso de archivo retro para ilustrar el relato",
+  "Reacción del panel con sorpresa y risas"
+ ],
+ "lo_mejor": "El momento en que el cliente insulta a Cutzarida sin reconocerlo, acompañado de efectos de sonido oportunos.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo + efecto_sonido",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo una promesa de campaña pasada y cortar de golpe a la realidad actual con música graciosa.",
+   "con_un_afin": "Usar un archivo de un funcionario propio cumpliendo una meta para contrastar con las mentiras del kirchnerismo."
+  }
+ ],
+ "id": "Jd7kFJrGcaE",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Ivo, historia viva de la TV🥹",
+ "fecha": "2026-05-15T00:07:46Z",
+ "vistas": 27159,
+ "likes": 500,
+ "comentarios": 9,
+ "dur": 51,
+ "url": "https://www.youtube.com/watch?v=Jd7kFJrGcaE",
+ "analizado": "2026-12-13T22:16:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

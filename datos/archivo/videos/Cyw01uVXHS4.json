@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Hotel Libertador y Plaza del Congreso, Buenos Aires. Aníbal Fernández (ministro de Seguridad saliente) en la cobertura de LN+ de la asunción de Javier Milei, 10 de diciembre de 2023.",
+ "dichos": [
+  {
+   "persona": "anibal-fernandez",
+   "t": 9,
+   "dur": 13,
+   "texto": "un bien nacido siempre tiene que desear que le vaya bien al gobierno, porque la realidad es que nosotros hicimos todos los esfuerzos posibles, esto llegó hasta donde llegó, ahora le toca a este presidente hacer lo que tiene que hacer y ojalá aspiro y toco las anclas que le vaya bien.",
+   "tema": "desear buena gestión a Milei",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Demuestra la típica postura de transición donde el funcionario saliente se desmarca y le pasa la pelota al nuevo gobierno, ideal para contrastar con las críticas furiosas posteriores de su espacio político.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 31,
+   "dur": 26,
+   "texto": "el día 29 de noviembre pusimos en marcha el operativo conjunto que es el que se está ocupando en este momento. Trabaja la casa militar también a la par de las cuatro fuerzas federales y lo que además nosotros en esto tenemos elementos que son muy positivos respecto de el cuidado de los cielos y ese tipo de cosas.",
+   "tema": "operativo de seguridad de la transición",
+   "tipo": "defensa",
+   "dato": "29 de noviembre",
+   "por_que_sirve": "El ministro saca chapa del operativo que organizó su gestión para cuidar al presidente electo, algo que luego el kirchnerismo criticó como 'excesivo' o 'represivo'.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 121,
+   "dur": 16,
+   "texto": "Yo con Sergio soy amigo hace 40 años y con mis amigos me digo de todo cuando es necesario y arreglo en tres segundos porque los quiero y yo sé que me quiere.",
+   "tema": "relación personal con Sergio Berni",
+   "tipo": "defensa",
+   "dato": "40 años de amistad",
+   "por_que_sirve": "Mezcla anécdotas personales en medio de un análisis institucional de seguridad, típico personaje querible pero impresentable.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 145,
+   "dur": 16,
+   "texto": "Yo lo que busqué es que Patricia Bullrich viera todo, porque como nuestro ministerio es muy ordenado, somos muy insoportables respecto del cuidado del orden, del funcionamiento de las cosas.",
+   "tema": "orden del ministerio entregado a Bullrich",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Decir que su ministerio era 'muy ordenado' y 'insoportable con el orden' choca con la imagen caótica de los piquetes y la inseguridad durante el gobierno de Alberto Fernández.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 209,
+   "dur": 14,
+   "texto": "Comando unificado lo hicimos en muchos casos, en muchos, varios, consta de un jefe específicamente, en este caso el jefe de la Policía Federal y las cuatro fuerzas federales trabajando detrás de él.",
+   "tema": "explicación del comando unificado",
+   "tipo": "dato",
+   "dato": "cuatro fuerzas federales",
+   "por_que_sirve": "Se pone en modo profesor técnico de seguridad bajando línea de cómo se organizan las fuerzas.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 319,
+   "dur": 17,
+   "texto": "Yo soy contador y abogado, no soy policía, esto es para policías y ellos saben cómo ordenarla esta situación y nosotros tomamos decisiones civiles que son las que coadyuvan a una conclusión importante",
+   "tema": "rol civil vs policial",
+   "tipo": "definicion",
+   "dato": "contador y abogado",
+   "por_que_sirve": "Aclara que él es contador y abogado, no policía, justificando que su rol era meramente político-administrativo.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "Cyw01uVXHS4",
+ "persona": "anibal-fernandez",
+ "titulo": "Asunción de Milei: habla Ánibal Fernández, ministro de Seguridad",
+ "canal": "LA NACION",
+ "fecha": "2023-12-10",
+ "vistas": 30180,
+ "dur": 372,
+ "url": "https://www.youtube.com/watch?v=Cyw01uVXHS4",
+ "analizado": "2026-12-14T15:06:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

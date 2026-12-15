@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Guillermo Moreno en Minuto Final (C5N), entrevistado en mayo de 2023 sobre el peronismo y el 2023",
+ "dichos": [
+  {
+   "persona": "guillermo-moreno",
+   "t": 139,
+   "dur": 15,
+   "texto": "¿Qué puede decir Cristina en el acto que ya no sepamos? Y si tuviera algo importante para decir, lo estaría diciendo ahora en el gobierno, no esperar el acto.",
+   "tema": "Critica a Cristina por hablar tarde",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Demuestra la interna y los reproches K de Moreno hacia Cristina en la previa electoral.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 205,
+   "dur": 15,
+   "texto": "Lo peor que puede haber para un dirigente político es conducir al pueblo a la derrota, y el último acto de esa conducción a la derrota se vio ayer.",
+   "tema": "El acto de Cristina y la derrota",
+   "tipo": "prediccion",
+   "dato": null,
+   "por_que_sirve": "Pronosticaba la derrota del peronismo en 2023 tras el acto en Plaza de Mayo.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 317,
+   "dur": 13,
+   "texto": "Si ella sigue diciendo que el atentado fue una confabulación... yo digo que fue un grupo de loquitos, gracias a Dios.",
+   "tema": "Atentado a Cristina",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Se desmarca de la teoría del complot sobre el atentado y cruza a Cristina con dureza.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 725,
+   "dur": 20,
+   "texto": "Infrán no es socialdemócrata, gran peronista. Por lo tanto, si infrán convoca a la dirigencia peronista... elegimos una fórmula por consenso.",
+   "tema": "Gildo Infrán y el peronismo",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Elogia a Gildo Infrán como referente y propone elegir candidatos por consenso partidario.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 1032,
+   "dur": 15,
+   "texto": "Cuando van a pedir plata a China, que es la antítesis de industrializar el país. China es la defensora de la globalización.",
+   "tema": "Crítica a la relación con China",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Contrasta con la defensa K del vínculo con China y anticipa la postura anti-China de Milei.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 1330,
+   "dur": 16,
+   "texto": "El ciclo económico virtuoso fue de producción y trabajo. En la Argentina no se devaluaba, no se hablaba de la tasa de interés.",
+   "tema": "Modelo económico kirchnerista inicial",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Idealiza su gestión económica de 2003 frente a los fracasos posteriores del propio kirchnerismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 1952,
+   "dur": 12,
+   "texto": "La 125 fue un error técnico. El secretario de Hacienda empezó a hacer gestiones... estaba mal hecha técnicamente.",
+   "tema": "La 125 y Lousteau",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Reabre la polémica por la resolución 125 y le carga toda la culpa a Martín Lousteau.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "guillermo-moreno",
+   "t": 1718,
+   "dur": 4,
+   "tipo": "enojo",
+   "que_pasa": "Moreno señala con el dedo con gesto muy serio y desafiante a la cámara.",
+   "por_que_da_gracia": "La intensidad y el enojo con los que gesticula mientras discute sobre economía.",
+   "fuerza": 3
+  }
+ ],
+ "id": "xsimfhMiPk8",
+ "persona": "guillermo-moreno",
+ "titulo": "Guillermo Moreno en C5N 26/5/23",
+ "canal": "Comunidad Organizada",
+ "fecha": "2023-05-27",
+ "vistas": 80645,
+ "dur": 1377,
+ "url": "https://www.youtube.com/watch?v=xsimfhMiPk8",
+ "analizado": "2026-12-14T17:06:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

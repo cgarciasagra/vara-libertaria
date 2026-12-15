@@ -1,0 +1,89 @@
+{
+ "es_informe": false,
+ "tema": "Entrevista de humor en el piso de Bendita",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion y dinamica del programa"
+  },
+  {
+   "t": 3,
+   "tramo": "desarrollo",
+   "que_pasa": "Preguntas ironicas a Horacio Pagani"
+  },
+  {
+   "t": 35,
+   "tramo": "escalada",
+   "que_pasa": "Preguntas a Ivo Cutzarida y sus reacciones"
+  },
+  {
+   "t": 113,
+   "tramo": "remate",
+   "que_pasa": "Cierre de la seccion con Edith Hermida"
+  }
+ ],
+ "apertura": "Arranca con una charla en el piso con recursos propios de un programa de TV en vivo, dinámico y con reacciones del panel.",
+ "cierre": "Termina con risas del panel y chistes cruzados entre los integrantes sobre las respuestas de los invitados.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "¿Por qué sufriste tanto para llegar a la cúspide?",
+   "preparacion": "Plano cerrado a Horacio Pagani con cara de desconcierto",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo y efecto cómico",
+   "texto_pantalla": "A HORACIO PAGANI?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la pregunta hiperbólica con la cara seria y confundida de Pagani.",
+   "intensidad": 4
+  },
+  {
+   "t": 36,
+   "dur": 6,
+   "disparador": "Ivo Cutzarida no sabe qué responder y se ríe incómodo",
+   "preparacion": "Plano medio de Cutzarida intentando contestar una pregunta difícil",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música alegre y risas",
+   "texto_pantalla": "PREGUNTARÍAS A IVO CUTZARIDA?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La incomodidad del invitado al no saber qué decir frente al panel.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de fondo estilo programa de entretenimientos de TV abierta con golpes musicales puntuales.",
+ "ritmo": "Dinámico, cortes rápidos entre plano y contraplano según las reacciones del panel.",
+ "patrones": [
+  "Pregunta directa del panel y reacción exagerada del invitado",
+  "Uso de zócalos con preguntas en mayúsculas"
+ ],
+ "lo_mejor": "La reacción de Ivo Cutzarida intentando responder sin saber qué decir y terminando tentado.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y zócalo irónico",
+   "en_nuestro_formato": "Se le hace un zoom a un dirigente opositor cuando dice una contradicción evidente, acompañado de un zócalo que exagera su frase.",
+   "con_un_afin": "Se usa un plano limpio y luminoso de un funcionario de nuestro lado para resaltar aciertos en su gestión."
+  }
+ ],
+ "id": "DADm3bkiE8M",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Y ustedes, ¿qué se preguntarían?🤔",
+ "fecha": "2026-10-03T15:00:00Z",
+ "vistas": 3128,
+ "likes": 58,
+ "comentarios": 2,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=DADm3bkiE8M",
+ "analizado": "2026-12-14T02:01:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

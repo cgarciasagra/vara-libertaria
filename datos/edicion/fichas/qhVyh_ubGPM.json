@@ -1,0 +1,185 @@
+{
+ "es_informe": true,
+ "tema": "La Scaloneta maradoneada y el partido contra Inglaterra",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Abuelo bailando con bastón festejando a la Scaloneta."
+  },
+  {
+   "t": 13,
+   "tramo": "presentacion",
+   "que_pasa": "Presentación del informe sobre los festejos y los cruces."
+  },
+  {
+   "t": 56,
+   "tramo": "desarrollo",
+   "que_pasa": "Declaraciones de jugadores, Messi y archivos de Maradona."
+  },
+  {
+   "t": 431,
+   "tramo": "remate",
+   "que_pasa": "Conclusión sobre la polémica de las Malvinas y la reacción inglesa."
+  },
+  {
+   "t": 732,
+   "tramo": "cierre",
+   "que_pasa": "Vuelta al piso con debate de los panelistas sobre el informe."
+  }
+ ],
+ "apertura": "Arranca con un abuelo bailando con un bastón en la calle, con música festiva y carteles, para conectar el clima popular de la Selección con la alegría exagerada.",
+ "cierre": "Termina con el debate en el piso del programa, donde los panelistas discuten sobre la reacción inglesa y cierran con humor sobre las Malvinas.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "Abuelo bailando en la calle con un bastón",
+   "preparacion": "Se muestra al abuelo bailando en la vereda mientras pasan autos.",
+   "recursos": [
+    "rebobinar",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito de gol y bocina",
+   "texto_pantalla": "¡SE MARADONEÓ LA SCALONETA!",
+   "repeticiones": 3,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La repetición en bucle del abuelo bailando genera un efecto cómico inmediato.",
+   "intensidad": 4
+  },
+  {
+   "t": 15,
+   "dur": 15,
+   "disparador": "Imágenes de la Scaloneta con muñecos de Playmobil y recortes",
+   "preparacion": "Se mezclan muñecos, luces navideñas y fotos de Messi y Maradona.",
+   "recursos": [
+    "zoom_brusco",
+    "musica_contraste",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Música épica y relámpagos",
+   "texto_pantalla": "¡SE MARADONEÓ LA SCALONETA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La mezcla bizarra de juguetes infantiles con el partido épico de la selección.",
+   "intensidad": 5
+  },
+  {
+   "t": 56,
+   "dur": 4,
+   "disparador": "Maradona hablando de su relación con el fútbol",
+   "preparacion": "Archivo de Maradona joven respondiendo sobre política y fútbol.",
+   "recursos": [
+    "corte_a_archivo",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de transición",
+   "texto_pantalla": "¡SE MARADONEÓ LA SCALONETA!",
+   "repeticiones": 0,
+   "funcion": "callback",
+   "por_que_da_gracia": "Conecta el espíritu maradoniano con el actual momento de la Selección.",
+   "intensidad": 3
+  },
+  {
+   "t": 102,
+   "dur": 5,
+   "disparador": "Hinchas festejando con pirotecnia en la calle",
+   "preparacion": "Un hincha con la camiseta argentina festeja con humo de colores.",
+   "recursos": [
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Explosiones y bocinas",
+   "texto_pantalla": "¡SE MARADONEÓ LA SCALONETA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración de los festejos populares en la vía pública.",
+   "intensidad": 4
+  },
+  {
+   "t": 136,
+   "dur": 4,
+   "disparador": "Messi hablando tras el partido y tocándose la nuca",
+   "preparacion": "Messi en zona mixta declara mientras otros se ríen de fondo.",
+   "recursos": [
+    "rebobinar",
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rebobinado",
+   "texto_pantalla": "ME SECAN LA NUCA",
+   "repeticiones": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El rebobinado constante sobre el gesto de la nuca de Messi descoloca la seriedad de la entrevista.",
+   "intensidad": 5
+  },
+  {
+   "t": 655,
+   "dur": 8,
+   "disparador": "Hinchas ingleses cantando el himno en la tribuna",
+   "preparacion": "Hinchas contrarios cantando mientras los argentinos los tapan con cánticos.",
+   "recursos": [
+    "rebobinar",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Abucheos y abucheo coral",
+   "texto_pantalla": "ARGENTINA SING THROUGH ENGLAND ANTHEM",
+   "repeticiones": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El primer plano del hincha inglés gritando amplificado y repetido tres veces.",
+   "intensidad": 4
+  },
+  {
+   "t": 718,
+   "dur": 6,
+   "disparador": "Mascotas disfrazadas de Messi peleándose en la calle",
+   "preparacion": "Personajes con cabezas de Messi y coronas peleando a las piñas.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Golpes de boxeo",
+   "texto_pantalla": "¡SE MARADONEÓ LA SCALONETA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La pelea callejera absurda entre botargas en la vía pública.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop festiva en la apertura, pasa a música épica y de tensión en los informes de archivo, y vuelve a la cortina alegre del programa en el piso.",
+ "ritmo": "Cambios de plano y efectos de sonido cada 3 a 5 segundos, acelerándose hacia los momentos de mayor tensión dialéctica.",
+ "patrones": [
+  "Repetición en bucle de gestos insólitos de personajes públicos.",
+  "Contraste entre archivo histórico y declaraciones actuales.",
+  "Uso de carteles en pantalla con tipografía fuerte y exclamaciones."
+ ],
+ "lo_mejor": "El bloque donde rebobinan tres veces el gesto de Messi tocándose la nuca mientras el graph dice 'ME SECAN LA NUCA'.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + subtitulo_ironico",
+   "en_nuestro_formato": "Rebobinar tres veces la cara de un dirigente opositor dudando antes de responder sobre economía, con el subtítulo irónico 'PENSANDO EN UN PLAN'.",
+   "con_un_afin": "Tomar un discurso de un legislador de nuestro espacio y usar el zoom y subtítulos de apoyo para resaltar su claridad conceptual sin burlarse."
+  }
+ ],
+ "id": "qhVyh_ubGPM",
+ "canal": "Bendita",
+ "titulo": "El que no salta | #Bendita Informe - El nueve",
+ "fecha": "2026-07-21T17:19:59Z",
+ "vistas": 1050,
+ "likes": 17,
+ "comentarios": 1,
+ "dur": 627,
+ "url": "https://www.youtube.com/watch?v=qhVyh_ubGPM",
+ "analizado": "2026-12-14T00:20:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

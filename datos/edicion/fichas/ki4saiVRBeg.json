@@ -1,0 +1,134 @@
+{
+ "es_informe": true,
+ "tema": "El casamiento de Tini y Rodrigo de Paul",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre el casamiento de Tini y De Paul"
+  },
+  {
+   "t": 11,
+   "tramo": "presentacion",
+   "que_pasa": "Anuncio de las exigencias y dress code"
+  },
+  {
+   "t": 48,
+   "tramo": "desarrollo",
+   "que_pasa": "Detalles del excel de 20 páginas con la vestimenta"
+  },
+  {
+   "t": 121,
+   "tramo": "escalada",
+   "que_pasa": "Opiniones cruzadas de panelistas y cronistas"
+  },
+  {
+   "t": 202,
+   "tramo": "remate",
+   "que_pasa": "El contenido de la cartera de De Paul"
+  },
+  {
+   "t": 600,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con festejo de boda"
+  }
+ ],
+ "apertura": "Arranca con un plano general del estudio decorado con la estética de Bendita y un tema musical festivo, enganchando rápido con la idea de la boda del año.",
+ "cierre": "Termina con una escena de vals de casamiento intervenida con efectos de gritos y bengalas, cerrando el informe con el tono irónico habitual.",
+ "chistes": [
+  {
+   "t": 14,
+   "dur": 4,
+   "disparador": "Un cura opinando sobre si alguien se opone a la boda",
+   "preparacion": "Corte rápido a un sketch cómico de casamiento",
+   "recursos": [
+    "corte_a_archivo",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas grabadas y bocina",
+   "texto_pantalla": "¡Se viene la boda del año!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad de una boda famosa con un sketch berreta.",
+   "intensidad": 3
+  },
+  {
+   "t": 58,
+   "dur": 5,
+   "disparador": "Conductor hablando de excel de exigencias",
+   "preparacion": "Muestra de carpetas y gráficos sobreimpresos",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de viento",
+   "texto_pantalla": "EXCEL DE 20 HOJAS",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Exagera la burocracia de los preparativos de boda con un excel gigante.",
+   "intensidad": 4
+  },
+  {
+   "t": 112,
+   "dur": 3,
+   "disparador": "Periodista explicando el dress code met gala",
+   "preparacion": "Imágenes de desfiles de moda internacionales",
+   "recursos": [
+    "subtitulo_ironico",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música pasarela",
+   "texto_pantalla": "VESTIMENTA ESTILO MET GALA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrasta la alta costura con la informalidad de la pareja.",
+   "intensidad": 3
+  },
+  {
+   "t": 202,
+   "dur": 4,
+   "disparador": "De Paul mostrando su cartera en video exclusivo",
+   "preparacion": "Zoom a los accesorios y cremas dentro de la cartera",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de sorpresa",
+   "texto_pantalla": "TINI Y DE PAUL",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Burla sobre los productos de cuidado personal masculinos.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop alegre al inicio, pasa a música romántica y de suspenso según la escena, y cierra con música festiva de boda.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos, acelerando hacia el final con cortes rápidos y efectos de sonido.",
+ "patrones": [
+  "Contraste entre archivo antiguo y actualidad",
+  "Uso de gráficos exagerados sobreimpresos",
+  "Repetición de frases clave con efecto de sonido"
+ ],
+ "lo_mejor": "El momento en que revisan el contenido de la cartera de De Paul con zooms rápidos y efectos de sorpresa.",
+ "traslado": [
+  {
+   "recurso": "excel_de_exigencias",
+   "en_nuestro_formato": "Mostrar las 20 hojas de requisitos del kirchnerismo para organizar un acto político.",
+   "con_un_afin": "Usar un documento de gestión exitoso de nuestro espacio para contrastar la improvisación opositora."
+  }
+ ],
+ "id": "ki4saiVRBeg",
+ "canal": "Bendita",
+ "titulo": "Se viene el sí | #Bendita Informe - El nueve",
+ "fecha": "2026-11-27T13:00:12Z",
+ "vistas": 857,
+ "likes": 4,
+ "comentarios": 0,
+ "dur": 379,
+ "url": "https://www.youtube.com/watch?v=ki4saiVRBeg",
+ "analizado": "2026-12-14T00:21:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

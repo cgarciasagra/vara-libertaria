@@ -1,0 +1,90 @@
+{
+ "tema": "Aparición de tiburones de 3 metros en la superficie del Mar Argentino cerca de Mar del Plata",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Tiburones de 3 mts en superficie Mar argentino",
+  "visual": "Aletas dorsales de tiburones nadando en el mar con olas",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera sorpresa e impacto visual inmediato con una noticia marina inusual en la costa argentina."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra las aletas de los tiburones en el agua con texto llamativo sobre la presencia de tiburones de 3 metros."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 14,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "sin voz hablada, solo música de tensión"
+ },
+ "recursos": [
+  "música dramática de fondo",
+  "texto superpuesto en pantalla con tipografía grande"
+ ],
+ "tono": "sensacionalista e informativo",
+ "remate": "Divisaron tiburones en el Mar Argentino, cerca de la costa de Mar del Plata",
+ "que_comentan": "La gente discute si realmente es una noticia inédita, aclaran que son tiburones bacota que aparecen todos los años, bromean con políticos y hacen chistes sobre la situación económica y personajes políticos.",
+ "formula": "visual impactante de animal marino + texto en placa con carácter de alerta + música de misterio",
+ "por_que_funciono": [
+  "Curiosidad por la fauna marina inusual cerca de la costa",
+  "Impacto visual directo de las aletas en el agua",
+  "Tema propicio para el debate y los comentarios irónicos de los usuarios."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] (Música instrumental de tensión sin locución, con textos en pantalla sobre la aparición de tiburones en la costa atlántica).",
+ "publico": {
+  "que_dispara": "La catalogación de la aparición de tiburones como algo 'inédito' o 'alerta', cuando muchos sostienen que es habitual.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Pescadores y habitantes de la costa",
+    "que_los_enoja": "La desinformación de los medios al catalogar de 'inédito' o 'alerta' algo que ocurre todos los años con los tiburones bacota.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Se rigen por el humor y las chicanas políticas comparando a los tiburones con políticos o personajes locales.",
+  "pelea": "Si la noticia es real o desinformación, y si los tiburones son peligrosos o especies habituales de la zona.",
+  "palabras_del_publico": [
+   "bacota",
+   "alerta",
+   "inédita",
+   "toninas",
+   "cazones"
+  ],
+  "que_se_compartte": "La sorpresa por ver tiburones cerca de la costa argentina.",
+  "humor": "Comparar a los tiburones con políticos depredadores, con dirigentes kirchneristas o mandar a políticos a ser comidos por los animales."
+ },
+ "miniatura": {
+  "texto": "Tiburones de 3 mts en superficie Mar argentino INÉDITA APARICIÓN EN LA COSTA ATLÁNTICA Divisaron tiburones en el Mar Argentino, cerca de la costa de Mar del Plata",
+  "palabras": 23,
+  "cara": "ninguna",
+  "encuadre": "plano general del mar con aletas",
+  "colores": "blanco, negro, rojo sobre fondo azul de agua marina",
+  "recursos": [
+   "logo del medio en la esquina superior derecha",
+   "franja negra con texto institucional"
+  ],
+  "por_que_hace_tocar": "Despierta curiosidad e impacto visual por la presencia de tiburones gigantes cerca de una playa concurrida de Argentina."
+ },
+ "id": "aZEvYL4vneM",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🦈 ALERTA: TIBURONES EN LA COSTA ARGENTINA",
+ "fecha": "2026-11-20T11:09:06Z",
+ "vistas": 70366,
+ "likes": 625,
+ "comentarios": 66,
+ "dur": 14,
+ "formato": "corto",
+ "x": 5.99,
+ "x_debate": 0.66,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 30,
+ "url": "https://www.youtube.com/watch?v=aZEvYL4vneM",
+ "analizado": "2026-12-13T00:23:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

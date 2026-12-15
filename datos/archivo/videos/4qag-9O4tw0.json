@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Entrevista telefónica a Luis D'Elía en el programa Pasaron Cosas (Radio Con Vos), conducido por Alejandro Bercovich.",
+ "dichos": [
+  {
+   "persona": "luis-delia",
+   "t": 22,
+   "dur": 8,
+   "texto": "Bueno, yo no no me esperaba este resultado, quizás muy influido por el clima de la Matanza, ¿no?",
+   "tema": "Resultado electoral e influencia de La Matanza",
+   "tipo": "defensa",
+   "dato": "La Matanza votó 70-30",
+   "por_que_sirve": "Minimiza la derrota nacional refugiándose en su bastión electoral.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "luis-delia",
+   "t": 30,
+   "dur": 7,
+   "texto": "La Matanza es el único lugar del país donde Massa gana 70 a 30, ¿no?",
+   "tema": "Porcentaje de votos en La Matanza",
+   "tipo": "dato",
+   "dato": "Massa 70% en La Matanza",
+   "por_que_sirve": "Muestra cómo el kirchnerismo se atrincheraba en su feudo mientras perdía la Nación.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "luis-delia",
+   "t": 40,
+   "dur": 10,
+   "texto": "Hasta Toty Flores del PRO este vago de Cambiemos salió este a votar a Massa, ¿no?, digo",
+   "tema": "Voto de Toty Flores a Massa",
+   "tipo": "acusacion",
+   "dato": "Toty Flores votó a Massa",
+   "por_que_sirve": "Intenta despegar a su espacio criticando pases y apoyos opositores.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "luis-delia",
+   "t": 60,
+   "dur": 10,
+   "texto": "Suscribo aquello de que los pueblos no se suicidan y que normalmente las víctimas no no suelen votar a sus victimarios, ¿no?",
+   "tema": "Voto popular y suicidio político",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Justifica el voto a Milei diciendo que los pueblos no se equivocan, para luego contradecirse con que la gente votó contra sí misma.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "luis-delia",
+   "t": 121,
+   "dur": 16,
+   "texto": "Este Plan Rock, que es el gran financista de Milei, hizo un diseño perfecto en la Argentina pospandemia",
+   "tema": "Financiamiento y plan de Milei",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Atribuye la victoria de Milei a un complot financiero internacional abstracto.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "luis-delia",
+   "t": 301,
+   "dur": 6,
+   "texto": "Nosotros hace cuatro años que no dejamos cagada sin hacer, ¿no?",
+   "tema": "Autocrítica sobre gestión de gobierno",
+   "tipo": "furcio",
+   "dato": "4 años de gobierno",
+   "por_que_sirve": "Una confesión brutal y literal de la gestión kirchnerista que sirve como meme definitivo.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "luis-delia",
+   "t": 301,
+   "dur": 5,
+   "tipo": "furcio",
+   "que_pasa": "Luis D'Elía dice con total naturalidad 'hace cuatro años que no dejamos cagada sin hacer'.",
+   "por_que_da_gracia": "Es una sincericidio absoluto e involuntario dicho en una entrevista radial.",
+   "fuerza": 5
+  }
+ ],
+ "id": "4qag-9O4tw0",
+ "persona": "luis-delia",
+ "titulo": "\"Desde hace cuatro años que no dejamos cagada sin hacer\", Luis D'Elía",
+ "canal": "Radio Con Vos 89.9",
+ "fecha": "2023-11-21",
+ "vistas": 8490,
+ "dur": 397,
+ "url": "https://www.youtube.com/watch?v=4qag-9O4tw0",
+ "analizado": "2026-12-15T04:22:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,187 @@
+{
+ "es_informe": true,
+ "tema": "Escándalo y peleas en el chat de MasterChef",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion de la temporada y el informe sobre el chat de MasterChef."
+  },
+  {
+   "t": 22,
+   "tramo": "desarrollo",
+   "que_pasa": "El panel habla sobre el chat de WhatsApp y las peleas entre los famosos."
+  },
+  {
+   "t": 207,
+   "tramo": "remate",
+   "que_pasa": "Cierre con bromas sobre los mensajes largos en los grupos y saludo final."
+  }
+ ],
+ "apertura": "Arranca con un videoclip animado y la cortina musical del programa, pasando directo a la placa con chistes visuales sobre Edith Hermida y un chat de WhatsApp caliente.",
+ "cierre": "Termina con las risas del panel y un chiste final sobre los audios largos de WhatsApp, cerrando con la cortina musical y placa de cierre.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 8,
+   "disparador": "Trudelbia presenta el primer escándalo de MasterChef.",
+   "preparacion": "Se muestra la foto de la conductora con una diana de dardos y elementos de Playmobil.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de flechazo y explosión",
+   "texto_pantalla": "¡SE PUDRIÓ TODO EN EL CHAT DE MASTERCHEF!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Usa una estética kitsch y un montaje infantil para hablar de un chisme de farándula.",
+   "intensidad": 3
+  },
+  {
+   "t": 14,
+   "dur": 8,
+   "disparador": "Cuentan que la Negra Vernaci se quejó de participar del grupo de WhatsApp.",
+   "preparacion": "Se muestra un teléfono celular gigante con burbujas de chat y la cara de Vernaci.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Zumbido y risas",
+   "texto_pantalla": "EL VOLÚN QUE GIRABA EN TORNO A LA NEGRA VERNACI",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Transforma un detalle menor de WhatsApp en un conflicto galáctico.",
+   "intensidad": 4
+  },
+  {
+   "t": 33,
+   "dur": 5,
+   "disparador": "Un participante dice que se quema cocinando y le sacan fotos.",
+   "preparacion": "Video de un hombre sacando pizza de un horno de barro y enojándose.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito exagerado y bocina",
+   "texto_pantalla": "¡QUE PELOTU... QUE SOS!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La reacción desproporcionada del cocinero ante una foto.",
+   "intensidad": 4
+  },
+  {
+   "t": 54,
+   "dur": 5,
+   "disparador": "Vernaci grita en la radio sobre su teléfono.",
+   "preparacion": "Corte a la radio con la conductora revoleando los brazos y un perro afgano al lado.",
+   "recursos": [
+    "corte_a_archivo",
+    "pantalla_dividida"
+   ],
+   "otro": "",
+   "sonido": "Ladridos y música alta",
+   "texto_pantalla": "TODO FUNCIONA COMO EL O... T... M...",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Comparar a la conductora enojada con un perro de raza.",
+   "intensidad": 5
+  },
+  {
+   "t": 107,
+   "dur": 20,
+   "disparador": "Un humorista con galera escucha un audio largo en su teléfono.",
+   "preparacion": "Primer plano del humorista escuchando un audio que no termina más.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Tic tac de reloj y música de suspenso",
+   "texto_pantalla": "SE ACTUALIZA EL AUDIO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Burlarse de los audios eternos de WhatsApp que duran varios minutos.",
+   "intensidad": 5
+  },
+  {
+   "t": 207,
+   "dur": 8,
+   "disparador": "Comentan que en el grupo hay un pesado que manda mensajes inútiles.",
+   "preparacion": "Edith Hermida explicando cómo mandan cadenas de buena suerte.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de magia y arpa",
+   "texto_pantalla": "COMPARTÍ ESTE CAPIBARA DE LA SUERTE",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone el absurdo de las cadenas de WhatsApp virales.",
+   "intensidad": 3
+  },
+  {
+   "t": 328,
+   "dur": 15,
+   "disparador": "El humorista con galera vuelve a poner un audio interminable.",
+   "preparacion": "Asegura que el audio dura 5 minutos y habla de un vecino.",
+   "recursos": [
+    "zoom_in",
+    "silencio"
+   ],
+   "otro": "",
+   "sonido": "Silencio sepulcral y risas grabadas",
+   "texto_pantalla": "AUDIO DE 5 MINUTOS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La desesperación del panel ante un audio larguísimo.",
+   "intensidad": 4
+  },
+  {
+   "t": 726,
+   "dur": 15,
+   "disparador": "Pagani discute sobre si escribe o no en los grupos de WhatsApp.",
+   "preparacion": "Pagani se enoja y dice que él solo escribe en el grupo de Boca.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco",
+   "texto_pantalla": "PAGANI: ¡SOLO ESCRIBO EN EL GRUPO DE BOCA!",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "El enojo genuino y desubicado de Pagani por temas de redes sociales.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Cortina musical típica de Bendita al inicio y cierre, con cortinas electrónicas y efectos incidentales durante los informes.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos; se acelera en los tramos de debate en el piso.",
+ "patrones": [
+  "Contraste entre la exageración del informe y las caras de los panelistas en el piso.",
+  "Uso constante de recortes de archivo para deschavar contradicciones.",
+  "Zócalos con ironía directa sobre lo que dicen los famosos."
+ ],
+ "lo_mejor": "El gag del audio de WhatsApp de 5 minutos con el humorista con galera y la reacción de todo el estudio.",
+ "traslado": [
+  {
+   "recurso": "zocalo_ironico",
+   "en_nuestro_formato": "Zócalo sobre un dirigente opositor que promete austeridad mientras se filma en un yate: 'Austeridad K: el ajuste empieza por el bolsillo ajeno'.",
+   "con_un_afin": "Zócalo sobre un ministro propio anunciando una baja de impuestos, sumando gráficos positivos y música épica para destacar la gestión."
+  }
+ ],
+ "id": "m9LnUiPrI3k",
+ "canal": "Bendita",
+ "titulo": "Se picó la cocina | #Bendita Informe - El nueve",
+ "fecha": "2026-09-22T13:00:21Z",
+ "vistas": 1954,
+ "likes": 21,
+ "comentarios": 0,
+ "dur": 571,
+ "url": "https://www.youtube.com/watch?v=m9LnUiPrI3k",
+ "analizado": "2026-12-14T00:18:27-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

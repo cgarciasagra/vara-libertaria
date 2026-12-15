@@ -1,0 +1,114 @@
+{
+ "tema": "Un colectivero discute con una pasajera extranjera y le dice \"andá a quejarte a tu país\", generando debate sobre discriminación y xenofobia.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Un día de furia en el bondi. Pasajeros denuncian a chofer de colectivo.",
+  "visual": "Placa roja característica de Crónica TV con texto en letras blancas sobre fondo rojo.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Utiliza el clásico formato de placa roja de urgencia y un conflicto cotidiano elevado al máximo dramatismo, generando inmediata identificación y curiosidad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Placa roja de Crónica TV anunciando un día de furia en un colectivo."
+  },
+  {
+   "seg": 19,
+   "funcion": "prueba",
+   "que_pasa": "Video grabado por un pasajero donde se ve al chofer discutiendo mientras maneja."
+  },
+  {
+   "seg": 55,
+   "funcion": "contexto",
+   "que_pasa": "Los conductores del canal debaten sobre la frase desafortunada del colectivero."
+  },
+  {
+   "seg": 117,
+   "funcion": "escalada",
+   "que_pasa": "Los periodistas analizan el rol del usuario que filma y las posibles consecuencias legales para el chofer."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 155,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución dramática, imperativa y exagerada típica de noticiero sensacionalista."
+ },
+ "recursos": [
+  "placa roja",
+  "zoom en video casero",
+  "pantalla dividida con conductores en estudio",
+  "placas zócalo informativas en la parte inferior"
+ ],
+ "tono": "Sensacionalista, urgente y controversial",
+ "remate": "Pero no es la forma de manejarse.",
+ "que_comentan": "La audiencia se divide entre quienes apoyan firmemente al colectivero justificando que en otros países discriminan a los argentinos y que se debe respetar el orden, y quienes consideran que la frase fue xenófoba. Sin embargo, abrumadoramente la mayoría defiende al chofer con frases como \"dijo la verdad\" y \"andá a quejarte a tu país\".",
+ "formula": "Placa roja de conflicto cotidiano + video casero del hecho + debate en piso con tono indignado",
+ "por_que_funciono": "Toca un fibra ultra sensible y polarizante como la inmigración, la xenofobia y el hartazgo cotidiano en el transporte público, logrando masiva participación en comentarios de gente opinando a favor y en contra.",
+ "chicanas": [
+  {
+   "texto": "Andá a quejarte a tu país",
+   "autor": "Chofer de colectivo",
+   "blanco": "Pasajera extranjera",
+   "minuto": "0:12",
+   "contexto": "Discusión por reclamos de la pasajera durante el viaje",
+   "tipo": "otra",
+   "por_que_funciona": "Apela al nacionalismo directo y al rechazo al reclamo de un extranjero sobre el funcionamiento local."
+  }
+ ],
+ "transcripcion": "[0:00] Un día de furia en el bondi. Pasajeros denuncian a chofer de colectivo. [0:06] Lo acusaron a los gritos por discriminación. [0:11] Colectivero: \"Andá a quejarte a tu país\". [0:20] - ...si querés reclamar. - Andá a reclamar a tu país. [0:25] - ¿Te podés callar? Estoy grabando, eh. ¿Te podés callar, sí? Te estoy grabando porque estás hablando. Y te voy a denunciar, y te voy a denunciar... [0:34] - ...lo que estás ahí discriminando a la gente. No podés hablar así. ¿Qué te pasa? ¿Qué te pasa? ¿Estás hablando a tu país? [0:41] Ahora te voy a denunciar por eso mismo y voy a hablar ahora con el fiscal.",
+ "publico": {
+  "que_dispara": "La frase del colectivero mandando a la pasajera a reclamar a su país y la acusación de discriminación del medio.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores nacionalistas y defensores del chofer",
+    "que_los_enoja": "Que el medio tilde de discriminación algo que consideran una verdad lógica o defensa del orden local, comparándolo con el trato a argentinos en el exterior.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan dónde está la discriminación y afirman que es sentido común o amor al país.",
+  "pelea": "Si la frase del chofer constituye un acto de xenofobia y discriminación o si es una respuesta legítima ante un extranjero que reclama en un país ajeno.",
+  "palabras_del_publico": [
+   "dijo la verdad",
+   "andá a quejarte a tu país",
+   "aplaudo al colectivero",
+   "no hay discriminación",
+   "cada uno en su país",
+   "el chofer tiene razón"
+  ],
+  "que_se_compartte": "El fragmento donde el colectivero responde con la frase de la placa y la discusión dentro de la unidad.",
+  "humor": "Ironías sobre el sueldo del chofer, pedidos de medalla o ascenso, y chistes sobre sindicatos."
+ },
+ "miniatura": {
+  "texto": "COLECTIVERO: \"ANDÁ A QUEJARTE A TU PAÍS\"",
+  "palabras": 7,
+  "cara": "ninguna",
+  "encuadre": "texto plano",
+  "colores": "fondo rojo intenso, letras blancas grandes",
+  "recursos": [
+   "logo superior derecho de Crónica TV",
+   "reloj y temperatura"
+  ],
+  "por_que_hace_tocar": "Genera intriga y choque inmediato por una frase polémica y directa entre un trabajador y un pasajero."
+ },
+ "id": "BCvgXcusoy8",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Colectivero discriminó a pasajera: \"Si querés reclamar andá a quejarte a tu país\". Mirá el video",
+ "fecha": "2026-12-04T10:22:25Z",
+ "vistas": 25739,
+ "likes": 275,
+ "comentarios": 556,
+ "dur": 116,
+ "formato": "corto",
+ "x": 5.25,
+ "x_debate": 22.02,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=BCvgXcusoy8",
+ "analizado": "2026-12-12T06:03:53-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

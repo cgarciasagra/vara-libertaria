@@ -1,0 +1,101 @@
+{
+ "habla": true,
+ "contexto": "Entrevista telefónica a Juan Cabandié (Ministro de Ambiente de Nación) en el programa Jujuy al Momento, octubre de 2023.",
+ "dichos": [
+  {
+   "persona": "juan-cabandie",
+   "t": 0,
+   "dur": 7,
+   "texto": "en Jujuy el presupuesto destinado para el fuego, contando los faros de conservación, llega casi a los 2.500 millones de pesos.",
+   "tema": "Presupuesto para incendios en Jujuy",
+   "tipo": "dato",
+   "dato": "2.500 millones de pesos",
+   "por_que_sirve": "Permite contrastar con la realidad de los incendios forestales sufridos en el norte del país.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 26,
+   "dur": 22,
+   "texto": "Nosotros hemos utilizado un crédito del Banco Mundial, dicho sea de paso, la gestión anterior lo ha documentado esto, la gestión anterior lo había desestimado, no quería usarlo",
+   "tema": "Crédito del Banco Mundial para pozos",
+   "tipo": "acusacion",
+   "dato": "Crédito del Banco Mundial utilizado para 21 pozos en Salta",
+   "por_que_sirve": "Ataca a la gestión anterior acusándola de desestimar fondos internacionales para agua.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 133,
+   "dur": 15,
+   "texto": "Massa es el único de los candidatos con posibilidad de ganar, de ser presidente, que tiene agenda ambiental.",
+   "tema": "Candidatura y agenda ambiental de Massa",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Elogia a Sergio Massa como único candidato con agenda ambiental frente a sus rivales.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 150,
+   "dur": 18,
+   "texto": "Ustedes saben que Milei niega el cambio climático, dice que si una empresa contamina un río, si una empresa la contamina, el Estado no tiene que matarse.",
+   "tema": "Crítica a las propuestas de Javier Milei",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Ataca duramente la postura negacionista de Milei sobre el cambio climático y la contaminación.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 199,
+   "dur": 32,
+   "texto": "Patricia Bullrich ni habla de la agenda ambiental, es más, le voy a confesar algo, no voy a decir quién, pero un gobernador también del norte grande me contó que cuando Macri era presidente fue la ministra en su momento y cuando estaban recorriendo, había una zona boscosa muy grande",
+   "tema": "Anécdota sobre Patricia Bullrich y un gobernador",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Usa una anécdota anónima para ridiculizar el conocimiento ambiental de Patricia Bullrich.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 353,
+   "dur": 16,
+   "texto": "el recurso del litio es un recurso estratégico de cara a la transición ecológica porque el litio nos permite tener baterías de litio para usar la energía eléctrica",
+   "tema": "Importancia estratégica del litio",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Destaca la importancia del litio para la transición ecológica y energética.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 556,
+   "dur": 22,
+   "texto": "Me parece que esa reforma no solamente es inconstitucional, sino que retrocede sobre los derechos alcanzados.",
+   "tema": "Reforma constitucional en Jujuy",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Califica de inconstitucional y regresiva la reforma de la carta magna jujeña.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "j92fT732t9s",
+ "persona": "juan-cabandie",
+ "titulo": "Cabandié en Jujuy: el ministro habló de incendios, sequías y el agua de las comunidades",
+ "canal": "Jujuy al Momento Diario",
+ "fecha": "2023-10-19",
+ "vistas": 29,
+ "dur": 377,
+ "url": "https://www.youtube.com/watch?v=j92fT732t9s",
+ "analizado": "2026-12-15T00:21:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

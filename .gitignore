@@ -1,0 +1,12 @@
+_prueba/
+__pycache__/
+_g20/
+_montaje/
+# 15/12 (dueño: el repo pasó 1 GB): los videos e imágenes de prueba NO van al repositorio; los workflows los dejan
+# como "artifact" del run (se bajan con: gh run download <id>) y se borran solos a los 14 días.
+datos/pruebas/*.mp4
+datos/pruebas/*.jpg
+datos/pruebas/*.png
+datos/pruebas/payaso/
+fotos/_recortes/
+tomas/_previa/

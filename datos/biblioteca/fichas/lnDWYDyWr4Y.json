@@ -1,0 +1,105 @@
+{
+ "tema": "Fallecimiento del futbolista Enzo Luquez en accidente de moto pocas horas después de consagrarse campeón",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Conmoción en el fútbol de Entre Ríos tras el fallecimiento de Enzo Luquez, campeón con el equipo Parque Sur.",
+  "visual": "Foto del joven futbolista con camiseta del equipo sobre fondo rojo oscuro con tipografía grande",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Presenta una tragedia inesperada de un joven deportista asociando éxito y muerte de forma inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la muerte de Enzo Luquez campeón de Parque Sur"
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Explica que fue en un accidente de moto el martes 8 de diciembre"
+  },
+  {
+   "seg": 18,
+   "funcion": "escalada",
+   "que_pasa": "Menciona que horas antes había dedicado el título a su padre fallecido"
+  },
+  {
+   "seg": 29,
+   "funcion": "prueba",
+   "que_pasa": "Cita a fuentes judiciales investigando el hecho en Concepción del Uruguay"
+  },
+  {
+   "seg": 42,
+   "funcion": "cierre",
+   "que_pasa": "Comunidad conmocionada despide al joven deportista"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 64,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución sobria, pausada y respetuosa, con tono de noticia trágica"
+ },
+ "recursos": [
+  "texto resaltado en pantalla palabra por palabra",
+  "transición con zoom sutil",
+  "citas en recuadro verde"
+ ],
+ "tono": "Trágico y solemne",
+ "remate": "El fútbol de la región despide a un joven deportista tras una jornada que pasó de la alegría del título a la tristeza por su partida definitiva.",
+ "que_comentan": "Mensajes de condolencias, tristeza profunda y apoyo religioso o espiritual a la familia.",
+ "formula": "Dato shock de tragedia deportiva + contraste temporal con victoria reciente + llamado a la emoción familiar",
+ "por_que_funciono": [
+  "El contraste impactante entre haber ganado un campeonato y morir horas después.",
+  "El componente emocional de habérselo dedicado a su padre fallecido.",
+  "Tragedia de un joven en ámbito local que genera cercanía y empatía inmediata."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Conmoción en el fútbol de Entre Ríos tras el fallecimiento de Enzo Luquez, campeón con el equipo Parque Sur. [0:07] El futbolista perdió la vida en un accidente de moto durante la mañana del martes 8 de diciembre. El hecho ocurrió pocas horas después de haber logrado el título con su club en la provincia. [0:18] El deportista había celebrado la obtención del campeonato local y dedicó el triunfo a su padre, quien había fallecido hace un año, en un emotivo gesto antes del accidente. [0:29] Según informaron fuentes locales, las autoridades judiciales trabajan para determinar las causas exactas que derivaron en el fatal accidente de tránsito ocurrido en la ciudad de Concepción del Uruguay. [0:42] La comunidad deportiva de Parque Sur expresó su profundo pesar ante la noticia. El jugador era una pieza clave del plantel que logró el campeonato apenas unas horas antes del suceso. [0:54] El fútbol de la región despide a un joven deportista tras una jornada que pasó de la alegría del título a la tristeza por su partida definitiva.",
+ "publico": {
+  "que_dispara": "La trágica ironía de la muerte tras ganar el título y habérselo dedicado a su padre.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "",
+  "palabras_del_publico": [
+   "Pobre pibe",
+   "Descansa en paz",
+   "Qué triste",
+   "QEPD",
+   "Dios mío"
+  ],
+  "que_se_compartte": "La noticia del trágico suceso y los mensajes de pésame a la familia",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "CONMOCIÓN EN EL MUNDO DEL FÚTBOL: MURIÓ ENZO LUQUEZ POCAS HORAS DESPUÉS DE CONSAGRASE CAMPEÓN CON SU EQUIPO",
+  "palabras": 18,
+  "cara": "Enzo Luquez mirando hacia un costado",
+  "encuadre": "Primer plano medio",
+  "colores": "Fondo rojo y letras blancas y amarillas",
+  "recursos": [
+   "logo del medio",
+   "marco naranja"
+  ],
+  "por_que_hace_tocar": "La combinación de éxito deportivo y muerte instantánea genera curiosidad trágica"
+ },
+ "id": "lnDWYDyWr4Y",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Conmoción en el mundo del fútbol: murió Enzo Luquez después de consagrase campeón con su equipo",
+ "fecha": "2026-12-09T20:07:27Z",
+ "vistas": 16699,
+ "likes": 326,
+ "comentarios": 26,
+ "dur": 66,
+ "formato": "corto",
+ "x": 10.89,
+ "x_debate": 2.0,
+ "tipo_medio": "",
+ "comentarios_leidos": 26,
+ "url": "https://www.youtube.com/watch?v=lnDWYDyWr4Y",
+ "analizado": "2026-12-13T17:35:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

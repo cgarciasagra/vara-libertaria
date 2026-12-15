@@ -1,0 +1,70 @@
+{
+"id": "radio10-20261215-111208",
+"fecha": "2026-12-15T11:12:08-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 10:59",
+"resumen": "Pablo Duggan y su equipo se burlan de la agenda internacional de Javier Milei en el G20 y minimizan su foto con Donald Trump. Además, descalifican anticipadamente el dato de inflación que publicará el INDEC acusándolo de ser falso, y repasan con tono burlón las internas políticas de La Libertad Avanza y el costo del club Doral de Trump.",
+"hablantes": [
+"Pablo Duggan (conductor)",
+"Rosalía Costantino (columnista de economía/política)",
+"Damián Di Pace o columnista masculino (panelista)",
+"Periodista deportivo (columnista de deportes)"
+],
+"argumentos": [
+{
+"tesis": "El dato oficial de inflación que publica el INDEC es inválido y engañoso porque utiliza una canasta desactualizada",
+"quien": "Pablo Duggan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"canasta de los años del 2005"
+]
+},
+{
+"tesis": "Javier Milei fracasó en la cumbre del G20 al no concretar reuniones bilaterales formales",
+"quien": "Pablo Duggan y la columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"espacio de 4 y media a 6 y media de la tarde reservado para bilaterales"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:02",
+"fin": "15:22",
+"quien": "Pablo Duggan",
+"cita": "Bueno, hoy sale el dato de inflación. Que vamos a aclarar. Inflación falsa. Inflación falsa. Inflación basada en una canasta de los años del 2005. O sea, mentirosa. Esta inflación es mentira. Es la que da el gobierno, pero es mentirosa.",
+"tipo": "indignacion",
+"tema": "Duggan desconoce el dato de inflación",
+"por_que_explota": "Muestra el nivel de negación absoluto y desesperación del periodismo K ante el éxito del plan económico: como la inflación se desploma, Duggan tiene que salir a decir que el INDEC miente.",
+"respuesta_posible": "Volvió Moreno en forma de Duggan: cuando no les gusta el número, militan que el INDEC trucha los datos.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 902.0,
+"fin_s": 922.0,
+"clip": "clip-radio10-20261215-1112-0"
+},
+{
+"inicio": "05:05",
+"fin": "05:35",
+"quien": "el conductor",
+"cita": "Va a volver virgen, Milei. Así, ni una reunión para... Para puede ser que en el pasillo de vuelta se saca una foto con el frugio. Pero... Tengo un dato tremendo que me dio ayer, sí, la mercado. Que él tenía pedidos de bilaterales. Sí, claro, por eso. Eso es lo más loco. Pero se tenía pedidos y se reservó ese espacio justamente para confirmarlas y hacerlas. El tema es que no tuvo ninguna reunión bilateral.",
+"tipo": "chicana",
+"tema": "Burlas a la agenda de Milei",
+"por_que_explota": "Indigna a los seguidores libertarios por el resentimiento y ninguneo berreta con el que los periodistas militantes tratan al Presidente argentino en cumbres internacionales como el G20.",
+"respuesta_posible": "Mientras ellos lloran en la radio, Milei se sienta al lado de los líderes más poderosos del planeta.",
+"nota": 6,
+"linea": 6,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 305.0,
+"fin_s": 335.0
+}
+],
+"modelo": "gemini-3.7-flash"
+}

@@ -1,0 +1,134 @@
+{
+ "es_informe": true,
+ "tema": "Cura celoso del protagonismo del Papa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con cortina musical y grafica."
+  },
+  {
+   "t": 2,
+   "tramo": "presentacion",
+   "que_pasa": "Cura habla en la tele sobre espiritu festivo."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas y conductor debaten sobre las declaraciones del cura."
+  },
+  {
+   "t": 22,
+   "tramo": "escalada",
+   "que_pasa": "Entrevistas cruzadas y reacciones exageradas del panel."
+  },
+  {
+   "t": 58,
+   "tramo": "remate",
+   "que_pasa": "El cura compara su protagonismo con el del Papa."
+  },
+  {
+   "t": 218,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe con musica y marcas de canal."
+  }
+ ],
+ "apertura": "Arranca con la cortina musical y el logo animado de Bendita sobre la escenografia en 3D para captar la atencion rapido.",
+ "cierre": "Termina con un montaje veloz y un plano general del estudio con creditos y la cortina final.",
+ "chistes": [
+  {
+   "t": 34,
+   "dur": 4,
+   "disparador": "El cura dice que el Papa esta lejos y que nadie lo registra.",
+   "preparacion": "Se muestra al cura hablando en pantalla dividida con un panelista serio.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "EL PAPA ESTA ALLA LEJOS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la solemnidad eclesiastica con un reclamo de ego personal.",
+   "intensidad": 3
+  },
+  {
+   "t": 37,
+   "dur": 4,
+   "disparador": "El cura se pregunta que pasa si despierta esto en la gente.",
+   "preparacion": "Primer plano del cura gesticulando con los brazos cruzados.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "DESPIERTE ESTO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Pone en evidencia la queja infantil por falta de atencion.",
+   "intensidad": 3
+  },
+  {
+   "t": 139,
+   "dur": 6,
+   "disparador": "El cura afirma que la persona mas importante es el.",
+   "preparacion": "Panelista celebra con risas y aplausos en el estudio.",
+   "recursos": [
+    "cartel",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "aplausos",
+   "texto_pantalla": "LA PERSONA MAS IMPORTANTE SOY YO",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Es la confesion literal de un ataque de celos de un sacerdote.",
+   "intensidad": 5
+  },
+  {
+   "t": 142,
+   "dur": 3,
+   "disparador": "El cura aclara 'no Bergoglio' refiriendose al Papa.",
+   "preparacion": "Zoom sobre la cara del cura mientras se desmarca de Francisco.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de golpe",
+   "texto_pantalla": "NO BERGOGLIO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Remata la frase anterior compitiendo directamente con la maxima autoridad.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica instrumental de suspense y comedia que sube de volumen en los remates de los panelistas.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos con aceleracion en la seccion de titulos.",
+ "patrones": [
+  "Contraste entre lo que dice el cura y la reaccion indignada del panel",
+  "Uso constante de carteles en letras grandes resaltando la frase absurda",
+  "Rebote entre estudio de TV y archivo del cura"
+ ],
+ "lo_mejor": "El momento en que el cura dice 'la persona mas importante soy yo' y el panel explota de risa.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_in + corte_a_reaccion",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor quejandose de la inflacion y congelar su cara con un cartel que diga 'YO GOBIERNE DIEZ ANIOS' mientras se corta a un grafico economico en rojo.",
+   "con_un_afin": "Usar la declaracion de un funcionario de nuestro lado para respaldar el dato con un grafico limpio sin burlas."
+  }
+ ],
+ "id": "kbpzKkPsm6M",
+ "canal": "Bendita",
+ "titulo": "¿Más que el Papa? | #Bendita Informe - El nueve",
+ "fecha": "2026-11-12T13:00:25Z",
+ "vistas": 1078,
+ "likes": 12,
+ "comentarios": 3,
+ "dur": 142,
+ "url": "https://www.youtube.com/watch?v=kbpzKkPsm6M",
+ "analizado": "2026-12-14T00:20:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

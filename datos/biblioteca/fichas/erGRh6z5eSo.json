@@ -1,0 +1,116 @@
+{
+ "tema": "El calendario saturado de Boca en enero y las quejas por la cantidad de partidos",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Esta situación que va a tener que afrontar Boca",
+  "visual": "Pantalla dividida en tres: dos panelistas arriba y un hombre en la cancha abajo con zócalo 'TURCO ALALUF'",
+  "tipo": "otro",
+  "por_que_engancha": "Presenta un problema de interés general para los hinchas desde el inicio con tono de urgencia."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el problema del calendario que afrontará Boca"
+  },
+  {
+   "seg": 12,
+   "funcion": "contexto",
+   "que_pasa": "Detalla los torneos en juego: Copa Argentina, Trofeo de Campeones y Supercopa"
+  },
+  {
+   "seg": 35,
+   "funcion": "prueba",
+   "que_pasa": "Desglosa las fechas exactas de enero y la cantidad de partidos"
+  },
+  {
+   "seg": 113,
+   "funcion": "remate",
+   "que_pasa": "Concluye que es una locura jugar 6 partidos en 17 días y critica la falta de defensa a los jugadores"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 121,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Rápida, con énfasis e indignación enérgica"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zócalo con nombre",
+  "micrófono con logo splendid",
+  "cámara en vivo desde la cancha"
+ ],
+ "tono": "indignado y crítico",
+ "remate": "Es una locura lo que están haciendo con los jugadores",
+ "que_comentan": "Los usuarios se burlan de que los futbolistas se quejen por jugar cuando cobran millones y comparan con trabajadores comunes",
+ "formula": "problema de calendario + desglose detallado de fechas + indignación final con los dirigentes",
+ "por_que_funciono": [
+  "Toca un tema de alta sensibilidad deportiva (el calendario y los privilegios de los jugadores)",
+  "El desglose cronológico genera asombro por lo absurdo de la acumulación de partidos",
+  "El contraste entre el sufrimiento de los futbolistas y los comentarios del público"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Esta situación que va a tener que afrontar Boca sobre todo más allá de que también algunos el resto de los equipos pero Boca en particular por lo siguiente. Boca ya dijimos el Vasco Arruabarrena no quiere jugar, no quiere saber nada y para mí lo van a voltear del campeonato el la Recopa de Campeones que dijimos las fecha 13 y 16, pero además hay otra situación. El próximo lunes 14 de diciembre se sortea en AFA la Copa Argentina. Va a tener como partido inaugural al campeón de la Copa Argentina. [0:40] O sea Boca juega con el que le toque cuando se haga el sorteo el próximo lunes en el AFA y va a debutar Boca el miércoles 20 de enero. Es una jod..., es una jod... Y después, como si fuera poco, el domingo 24... arregla el torneo. Y hay fechas entre semana, 24 creo que 24, 27 y 31 hay fechas. 27 se juega la segunda fecha y domingo 31 la tercera. Una locura, o sea, vos fíjate que si Boca juega todos estos torneos y cortamos en esto porque ya tenemos tanto y quiero un mensajito de oyente. Si Boca juega esto jugaría el 13 de enero, el 16 de enero... [1:16] estoy contando como los chicos con los dedos para que ellos no vean por YouTube, el segundo partido el 20 el tercer... juega desde que vuelve en enero juega seis partidos, tres fechas los dos por esta Copa de Campeones, Recopa de Campeones, la Supercopa de Campeones y después la Copa Argentina. Claro, seis partidos jugaría Boca en 20 días en 17 días. [1:36] 17 días seis partidos. Venía de jugar 200 partidos en dos meses. Seis partidos cada tres días. Una locura. Eso es porque a nadie desde el punto de vista médico y lo que me toca a mí, a nadie cuida a los verdaderos intérpretes de esto que son los jugadores. No están saneados la salud de los jugadores. [1:50] A nadie. Después se quejan porque se lesionan y hay chicos que se lesionan de verdad y postergan su futuro. Eso es la verdad de esta historia. Es lamentable lo que están haciendo con los jugadores.",
+ "publico": {
+  "que_dispara": "La queja sobre la cantidad de partidos que jugará Boca en enero y el descanso de los futbolistas",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas y trabajadores en general",
+    "que_los_enoja": "Que los futbolistas millonarios se quejen por jugar 6 partidos en el mes cuando un trabajador común hace doble turno",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Recuerdan finales perdidas, chicanean con la ayuda arbitral y la AFA",
+  "pelea": "Discusión sobre si es mucho trabajo para un jugador profesional o si son unos vagos llorones",
+  "palabras_del_publico": [
+   "lloran",
+   "caraduras",
+   "uber",
+   "rapi",
+   "reserva",
+   "pretemporada",
+   "joda",
+   "chiky"
+  ],
+  "que_se_compartte": "La queja por el calendario imposible de enero",
+  "humor": "Comparaciones irónicas con trabajos de rappi o uber y chistes sobre llorar por ganar títulos"
+ },
+ "miniatura": {
+  "texto": "TURCO ALALUF",
+  "palabras": 2,
+  "cara": "Hombre barbudo con micrófono y hombre pelado con auriculares",
+  "encuadre": "Pantalla dividida con tres personas",
+  "colores": [
+   "azul",
+   "morado",
+   "blanco",
+   "negro"
+  ],
+  "recursos": [
+   "logo de splendid",
+   "cartel con nombre TURCO ALALUF",
+   "micrófono con soporte"
+  ],
+  "por_que_hace_tocar": "El formato de debate en vivo con múltiples panelistas genera intriga sobre la discusión picante"
+ },
+ "id": "erGRh6z5eSo",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "6 partidos en 17 días: la LOCURA de ENERO que pone en RIESGO a los JUGADORES de BOCA",
+ "fecha": "2026-12-08T16:31:16Z",
+ "vistas": 10745,
+ "likes": 152,
+ "comentarios": 23,
+ "dur": 122,
+ "formato": "corto",
+ "x": 4.55,
+ "x_debate": 1.17,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 16,
+ "url": "https://www.youtube.com/watch?v=erGRh6z5eSo",
+ "analizado": "2026-12-13T14:37:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

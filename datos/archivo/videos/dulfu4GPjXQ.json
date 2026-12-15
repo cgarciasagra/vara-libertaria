@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en Radio Con Vos, programa ¿Y ahora quién podrá ayudarnos?, abril de 2023.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 113,
+   "dur": 13,
+   "texto": "yo lo que creo que acá hay una clara intención de generar una corrida porque no hay ninguna razón objetiva para que pase eso",
+   "tema": "intención de generar corrida",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Niega razones objetivas para la crisis cambiaria y culpa a una maniobra especulativa.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 156,
+   "dur": 13,
+   "texto": "el gobierno, el ministro denunció claramente, ¿no es cierto? Maniobras especulativas este que no tiene nada que ver con la economía real.",
+   "tema": "maniobras especulativas",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Atribuye la inestabilidad a maniobras especulativas ajenas a la economía real.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 280,
+   "dur": 20,
+   "texto": "si vos miras todos los datos objetivos todos son de descompresión de una situación que nadie ignora que es difícil",
+   "tema": "datos de descompresión",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Minimiza la gravedad económica argumentando que hay datos de descompresión.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 312,
+   "dur": 7,
+   "texto": "Realmente esto es un golpe de mercado o un intento de golpe de mercado",
+   "tema": "intento de golpe de mercado",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Califica las tensiones cambiarias como un intento de golpe de mercado.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 508,
+   "dur": 5,
+   "texto": "yo estoy completamente convencido que se va a controlar la corrida",
+   "tema": "control de la corrida",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Predice con total seguridad que la corrida cambiaria será controlada.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 535,
+   "dur": 11,
+   "texto": "lo que yo estoy diciendo esto no es producto de un hecho real que este justifica",
+   "tema": "justificación de la crisis",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Insiste en que los problemas no responden a fundamentos reales de la economía.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "carlos-heller",
+   "t": 118,
+   "dur": 6,
+   "tipo": "gesto",
+   "que_pasa": "Carlos Heller toma un sorbo de su taza mientras habla con seriedad.",
+   "por_que_da_gracia": "El contraste entre tomar café relajado mientras habla de una corrida cambiaria catastrófica.",
+   "fuerza": 3
+  }
+ ],
+ "id": "dulfu4GPjXQ",
+ "persona": "carlos-heller",
+ "titulo": "Carlos Heller en ¿Y ahora quién podrá ayudarnos?",
+ "canal": "Radio Con Vos 89.9",
+ "fecha": "2023-04-26",
+ "vistas": 2465,
+ "dur": 419,
+ "url": "https://www.youtube.com/watch?v=dulfu4GPjXQ",
+ "analizado": "2026-12-14T21:57:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

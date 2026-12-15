@@ -1,0 +1,63 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Alberto Fernández en un programa de streaming durante su presidencia",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 16,
+   "dur": 6,
+   "texto": "Nosotros nos vamos de un gobierno sin ninguna denuncia de corrupción.",
+   "tema": "Balance de gobierno sin corrupción",
+   "tipo": "defensa",
+   "dato": "Cero denuncias de corrupción según su relato",
+   "por_que_sirve": "Contrasta con la cantidad de causas e investigaciones que salieron a la luz o avanzaron durante su gestión.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 357,
+   "dur": 7,
+   "texto": "Fabiola me dijo 'mirá, va a nacer un brindis', y dije 'yo después paso' y nunca reparé yo en que eso no se podía hacer.",
+   "tema": "Fiesta en Olivos y Olivosgate",
+   "tipo": "defensa",
+   "dato": "Festejo en Olivos durante la cuarentena estricta",
+   "por_que_sirve": "Intenta minimizar un delito presidencial apelando a un olvido o a que 'no reparó' en las restricciones que él mismo dictaba.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 407,
+   "dur": 8,
+   "texto": "Yo no me lo perdono, la verdad me equivoqué y le pido perdón a la gente, pero ¿qué tiene que ver con que el contexto...",
+   "tema": "Disculpas por la fiesta en Olivos",
+   "tipo": "defensa",
+   "dato": "Disculpas públicas por el festejo en residencia oficial",
+   "por_que_sirve": "Demuestra la contradicción entre pedir perdón y a la vez justificar el hecho culpando al contexto.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 357,
+   "dur": 6,
+   "tipo": "gesto",
+   "que_pasa": "Alberto Fernández gesticula intentando explicar cómo fue invitado al brindis de Fabiola.",
+   "por_que_da_gracia": "Muestra una actitud casi infantil para justificar una violación de decreto presidencial.",
+   "fuerza": 4
+  }
+ ],
+ "id": "G1EHGRea_fo",
+ "persona": "alberto-fernandez",
+ "titulo": "Eduardo Feinmann muy duro con la presidencia de Alberto Fernández: \"No tiene perdón ni de Dios\"",
+ "canal": "LA NACION",
+ "fecha": "2023-11-28",
+ "vistas": 85432,
+ "dur": 713,
+ "url": "https://www.youtube.com/watch?v=G1EHGRea_fo",
+ "analizado": "2026-12-14T02:36:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

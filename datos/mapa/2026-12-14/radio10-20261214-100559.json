@@ -1,0 +1,79 @@
+{
+"id": "radio10-20261214-100559",
+"fecha": "2026-12-14T10:05:59-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 10:05",
+"resumen": "En Radio 10, Gustavo Silvestre y su equipo critican duramente la política exterior del gobierno de Javier Milei en la previa del G20, tildándola de aislacionista y comparándola con Venezuela, además de cuestionar los vínculos internacionales.",
+"hablantes": [
+"Gustavo Silvestre (conductor)",
+"un columnista (columnista)"
+],
+"argumentos": [
+{
+"tesis": "La política exterior de Milei aísla a la Argentina y genera conflictos innecesarios con la región y el mundo.",
+"quien": "Gustavo Silvestre",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Reunión del G20 en Doral",
+"Conflictos con Brasil y Chile"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:56",
+"fin": "18:28",
+"quien": "el conductor",
+"cita": "Y esto de no dejar entrar a diputados ¿Sabes a qué me hace acordar? ¿Qué fue lo que criticaban de Venezuela? Estamos convertidos en Venezuela. No entra aquel que no piensa como yo. Echaron periodistas. Echaron a un periodista brasileño. Echaron a un diputado por ser de un partido de izquierda de España. Es decir, estamos, somos Venezuela.",
+"tipo": "exageracion",
+"tema": "Comparación absurda del gobierno con Venezuela",
+"por_que_explota": "Indigna a los libertarios porque reutilizan el latiguillo clásico opositor de 'somos Venezuela' para atacar medidas de control migratorio o de seguridad, tergiversando la realidad institucional.",
+"respuesta_posible": "Venezuela es una dictadura con presos políticos y fraude electoral; Argentina defiende sus fronteras y su soberanía sin violar derechos humanos.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1076.0,
+"fin_s": 1108.0,
+"clip": "clip-radio10-20261214-1006-0"
+},
+{
+"inicio": "17:15",
+"fin": "17:55",
+"quien": "el conductor",
+"cita": "Dijo, salvo que no arregle el tema con Brasil y con Chile, porque dice, es un desastre la política exterior de Milei. Nunca tuvimos tantos conflictos. Conflicto con España, conflicto con Brasil, con Chile, tenemos el conflicto con todo el Mercosur directamente.",
+"tipo": "dato",
+"tema": "Críticas a la política exterior libertaria",
+"por_que_explota": "Genera rechazo en la base oficialista porque buscan instalar que el país está aislado y peleado con todos sus vecinos cuando se trata de una reconfiguración de alianzas basada en intereses comerciales y pragmatismo.",
+"respuesta_posible": "El Presidente prioriza alianzas con países libres y combate el comunismo regional, rompiendo con la diplomacia tibia de la casta.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1035.0,
+"fin_s": 1075.0,
+"clip": "clip-radio10-20261214-1006-1"
+},
+{
+"inicio": "16:21",
+"fin": "16:37",
+"quien": "el conductor",
+"cita": "La Argentina está en un momento internacional horrible, gato. Horrible, horrible, horrible. Me llamó la televisión. Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump.",
+"tipo": "chicana",
+"tema": "Ataque a la gira presidencial y cumbre",
+"por_que_explota": "Busca menoscabar la agenda internacional del Presidente y ridiculizar su relación con Estados Unidos frente a su audiencia opositora.",
+"respuesta_posible": "Milei es el líder político argentino más influyente del mundo actual, invitado y respetado por la nueva administración norteamericana.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 981.0,
+"fin_s": 997.0,
+"clip": "clip-radio10-20261214-1006-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

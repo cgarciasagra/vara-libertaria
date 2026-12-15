@@ -1,0 +1,170 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita sobre peleas televisivas, ex de Juana Repetto y futbol",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion con cortina musical y placa de titulos"
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "Nota sobre Graciela Alfano y sus cruces con todos"
+  },
+  {
+   "t": 41,
+   "tramo": "desarrollo",
+   "que_pasa": "El ex de Juana Repetto y sus dramas con la alarma"
+  },
+  {
+   "t": 108,
+   "tramo": "desarrollo",
+   "que_pasa": "Comentarios de futbol sobre el superclasico que no fue"
+  },
+  {
+   "t": 121,
+   "tramo": "desarrollo",
+   "que_pasa": "Pagina de humor con la profe de ingles cheta"
+  },
+  {
+   "t": 137,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa con los panelistas y conductora"
+  }
+ ],
+ "apertura": "Arranca con graficos coloridos sobre fondo blanco y violeta, repitiendo la cortina musical y mostrando rapidamente a los panelistas para enganchar al espectador desde el primer segundo.",
+ "cierre": "Termina con la conductora agitando y despidiendose efusivamente mientras suena la cortina final clasica del programa.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 3,
+   "disparador": "Alfano hablando de Susana Gimenez y los demas",
+   "preparacion": "Se muestran recortes de tapas y declaraciones cruzadas",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de cartonazo",
+   "texto_pantalla": "A NADIE LE INTERESA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Descoloca con un cartel gigante que invalida por completo al personaje.",
+   "intensidad": 3
+  },
+  {
+   "t": 17,
+   "dur": 3,
+   "disparador": "Opinion sobre Marcelo en el piso",
+   "preparacion": "Panelista gesticula sobre la edad de Marcelo",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina comica",
+   "texto_pantalla": "¡VIEJO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Un cartel explosivo remarca el insulto de manera grafica.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 3,
+   "disparador": "Alfano pidiendo perdon entre risas",
+   "preparacion": "Imagen de archivo de Susana y Alfano",
+   "recursos": [
+    "rebobinar",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto rebobinado",
+   "texto_pantalla": "PERDONAME, DISCULPAME",
+   "repeticiones": 1,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Rebobina el pedido de disculpas para dejar en evidencia la falsedad.",
+   "intensidad": 4
+  },
+  {
+   "t": 50,
+   "dur": 5,
+   "disparador": "El ex de Juana Repetto explicando que se quedo dormido",
+   "preparacion": "Primer plano del influencer con bigote contando su rutina",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "alarma de fondo",
+   "texto_pantalla": "TENIA CUATRO LLAMADAS PERDIDAS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Muestra la absoluta inutilidad frente a una alarma simple.",
+   "intensidad": 3
+  },
+  {
+   "t": 113,
+   "dur": 3,
+   "disparador": "Comentarista hablando de Boca y la final",
+   "preparacion": "Panelista serio con anteojos en el piso",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto impacto",
+   "texto_pantalla": "¡SE BAJÓ!",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Remata con un cartel fuerte la caida del equipo.",
+   "intensidad": 3
+  },
+  {
+   "t": 128,
+   "dur": 3,
+   "disparador": "Entrevista playera con vocabulario cheto",
+   "preparacion": "Mujer rubia en reposera hablando en ingles improvisado",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "campanita",
+   "texto_pantalla": "¡SORONGATION!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Inventa una traduccion absurda y grosera en ingles.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica alegre y dinamica de magazine televisivo que sube de volumen en los segmentos de humor.",
+ "ritmo": "Cambia de imagen y recurso cada 3 a 5 segundos con graficos flotantes y carteles constantes.",
+ "patrones": [
+  "Uso constante de carteles explosivos con fuentes estilo comic",
+  "Rebobinados para remarcar contradicciones",
+  "Zoos bruscos sobre las caras de los panelistas y entrevistados"
+ ],
+ "lo_mejor": "El segmento de la 'profe de ingles cheta' con el cartel de traduccion absurda en la playa.",
+ "traslado": [
+  {
+   "recurso": "cartel explosivo + rebobinar",
+   "en_nuestro_formato": "Se muestra a un dirigente opositor diciendo que bajó la inflación gracias a su gestión anterior, se rebobina la imagen y aparece un cartel gigante que dice '¡DIBUJASTE LOS NÚMEROS!' con sonido de chicharra.",
+   "con_un_afin": "Cuando habla un legislador oficialista defendiendo el ajuste, se usa un acercamiento limpio sin carteles burlones, sumando un zócalo con datos oficiales que respaldan la medida."
+  }
+ ],
+ "id": "QzmveGZrusM",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del lunes 7 de diciembre: Alfano, a los tiros",
+ "fecha": "2026-12-08T15:00:35Z",
+ "vistas": 318,
+ "likes": 8,
+ "comentarios": 1,
+ "dur": 113,
+ "url": "https://www.youtube.com/watch?v=QzmveGZrusM",
+ "analizado": "2026-12-14T09:02:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

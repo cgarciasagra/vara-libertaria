@@ -1,0 +1,104 @@
+{
+ "tema": "Taxista utiliza un caño de agua roto en la calle para lavar su taxi y recibe una multa",
+ "es_politico": false,
+ "gancho": {
+  "texto": "LAVÓ EL TAXI CON UN CAÑO ROTO Y LO MULTARON",
+  "visual": "Un chorro de agua gigante saliendo de la calle con un taxi negro pasando por al lado",
+  "tipo": "indignacion",
+  "por_que_engancha": "Combina una situación insólita y bizarra con una sanción inmediata que genera curiosidad sobre el desenlace."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestra el chorro de agua y el título en pantalla sobre el taxista multado."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Se ve la magnitud del escape de agua en plena calle y el tráfico pasando."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "El taxi se acerca al chorro y se estaciona para aprovechar el agua."
+  },
+  {
+   "seg": 55,
+   "funcion": "remate",
+   "que_pasa": "La policía de la ciudad aparece para multar al taxista en plena infracción."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 121,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "sin voz superpuesta, solo texto y música"
+ },
+ "recursos": [
+  "texto en pantalla grande",
+  "cámara fija",
+  "título inferior con franja roja y azul"
+ ],
+ "tono": "humorístico e indignante",
+ "remate": "LAVÓ EL TAXI CON UN CAÑO ROTO Y LO MULTARON",
+ "que_comentan": "La gente discute si está bien multar al taxista o si primero deberían arreglar el caño roto del municipio.",
+ "formula": "situación insólita en la vía pública + infracción evidente + intervención policial",
+ "por_que_funciono": [
+  "Es una situación sumamente bizarra y cotidiana a la vez",
+  "El contraste entre el aprovechamiento del agua rota y la llegada de la policía genera gracia y bronca"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] LAVÓ EL TAXI CON UN CAÑO ROTO Y LO MULTARON",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El contraste entre el Estado multando al ciudadano mientras no arregla la infraestructura rota.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "usuarios en comentarios",
+    "que_los_enoja": "que multen al taxista en vez de solucionar el problema del caño roto",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "no aplica",
+  "pelea": "si la culpa es del taxista por aprovecharse o del municipio por no arreglar el caño",
+  "palabras_del_publico": [
+   "Arreglar el caño",
+   "Multar a que moje el coche"
+  ],
+  "que_se_comparte": "la escena del taxi debajo del géiser urbano",
+  "humor": "burlas hacia la viveza criolla y la rapidez de la policía para multar"
+ },
+ "miniatura": {
+  "texto": "LAVÓ EL TAXI CON UN CAÑO ROTO Y LO MULTARON",
+  "palabras": 9,
+  "cara": "ninguna",
+  "encuadre": "plano general de la calle con el taxi y el agua",
+  "colores": "rojo, azul, blanco y negro",
+  "recursos": [
+   "logo del medio",
+   "franja inferior con texto"
+  ],
+  "por_que_hace_tocar": "Muestra una situación tan insólita que obliga a mirar el video para entender qué pasó."
+ },
+ "id": "H73ZcN1Ua_8",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "LAVÓ EL TAXI CON UN CAÑO ROTO Y LO MULTARON",
+ "fecha": "2026-12-08T14:38:52Z",
+ "vistas": 1226,
+ "likes": 21,
+ "comentarios": 4,
+ "dur": 83,
+ "formato": "corto",
+ "x": 4.79,
+ "x_debate": 3262.64,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=H73ZcN1Ua_8",
+ "analizado": "2026-12-12T17:43:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

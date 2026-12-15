@@ -1,0 +1,113 @@
+{
+ "tema": "Advertencia de la jefa del MI16 británico sobre operaciones rusas, IA y ciberataques",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Y una advertencia desde el foro anual de Doha. La directora del MI6, el servicio de inteligencia exterior británico, expuso varios datos que dejan al descubierto la enorme factura humana que está pagando Rusia en su guerra contra Ucrania",
+  "visual": "Soldados rusos con equipo militar y la presentadora en estudio con placa de zócalo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina un escenario geopolítico de alto nivel (foro internacional) con una revelación de inteligencia sobre bajas y costos humanos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación de la noticia sobre advertencia del MI6."
+  },
+  {
+   "seg": 17,
+   "funcion": "contexto",
+   "que_pasa": "Declaraciones de Blaise Metreweli en Doha sobre bajas rusas y territorio."
+  },
+  {
+   "seg": 39,
+   "funcion": "escalada",
+   "que_pasa": "Advertencia sobre IA y campañas de desinformación rusas."
+  },
+  {
+   "seg": 57,
+   "funcion": "prueba",
+   "que_pasa": "Corresponsal Daniel Postico amplía desde Londres la estrategia rusa."
+  },
+  {
+   "seg": 133,
+   "funcion": "remate",
+   "que_pasa": "Cierre del reporte sobre los objetivos de inteligencia artificial y ciberataques."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 140,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución periodística profesional, formal y enfática"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zócalos informativos",
+  "corresponsal en exteriores",
+  "archivo de conferencia"
+ ],
+ "tono": "Informativo y de alerta internacional",
+ "remate": "Que el objetivo del Reino Unido no es la derrota estratégica de Rusia.",
+ "que_comentan": "Los usuarios cuestionan la credibilidad de los servicios de inteligencia occidentales, la narrativa de que Rusia está perdiendo y señalan doble moral.",
+ "formula": "gancho con datos de inteligencia + testimonio en foro internacional + análisis del corresponsal",
+ "por_que_funciono": [
+  "Trata un tema de máxima actualidad sobre la guerra en Ucrania y ciberseguridad",
+  "Involucra a agencias de inteligencia secretas como el MI6",
+  "Cuenta con análisis internacional desde Londres"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Y una advertencia desde el foro anual de Doha. La directora del MI6, el servicio de inteligencia exterior británico, expuso varios datos que dejan al descubierto la enorme factura humana que está pagando Rusia en su guerra contra Ucrania. Según Blaise Metreweli, a lo largo de este año el Kremlin apenas ha conquistado un 0,3% de todo el territorio ucraniano, a pesar, dijo, de sufrir unas 50.000 bajas mensuales estimadas entre heridos y muertos. [0:31] La jefa del MI6 también advirtió del incremento de las campañas de desinformación que podrían, dijo, verse potenciadas por la inteligencia artificial para manipular a la opinión pública y debilitar el apoyo occidental a Ucrania. [0:47] La directora del servicio secreto exterior británico tuvo palabras directas para Rusia, pero como veremos a continuación, no es la única advertencia que lanzó desde Doha. [0:58] Esperamos que la guerra cognitiva se recrudezca en el futuro, ya que Rusia está aumentando drásticamente el presupuesto destinado a la desinformación con la inteligencia artificial ampliando la manipulación personalizada. [1:11] Con la inminente capacidad de automejora de la IA, debemos tener mecanismos para asegurarnos de que sus capacidades no superen las nuestras para controlarla y supervisarla. [1:22] Y el periodista Daniel Postico nos amplia a continuación las implicaciones de la dura advertencia de las autoridades británicas sobre la llamada guerra de desinformación y propaganda. [1:33] Sí, la jefa del espionaje británico ha declarado que Rusia está intentando compensar la falta de progreso sobre el terreno en Ucrania castigando a la población civil con el lanzamiento de misiles y drones contra infraestructura clave y está realizando una campaña de sabotajes, asesinatos y ciberataques por toda Europa con el objetivo de provocar el caos y de hacer que Europa deje de dar su apoyo a Ucrania. [2:10] Ha dicho que en este sentido el rol de la inteligencia artificial es fundamental porque permite acelerar los conflictos, permite acelerar la fabricación de armas biológicas y químicas y vulnerar los sistemas bancarios y debilitar la economía global.",
+ "publico": {
+  "que_dispara": "Las declaraciones de la directora del MI6 sobre Rusia y la inteligencia artificial",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Audiencia escéptica",
+    "que_los_enoja": "Presentar al MI6 o servicios occidentales como dueños de la verdad y dudar de las cifras de bajas rusas",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan contradicciones en los reportes de inteligencia previos sobre Rusia.",
+  "pelea": "Discusión sobre la veracidad de los informes de inteligencia y el verdadero estado de la guerra en Ucrania.",
+  "palabras_del_publico": [
+   "M16",
+   "desinformación",
+   "fake",
+   "Rusia",
+   "Ucrania",
+   "inteligencia artificial"
+  ],
+  "que_se_compartte": "Las advertencias sobre ciberataques e inteligencia artificial.",
+  "humor": "Comentarios irónicos sobre fuentes de deseos y paranoias."
+ },
+ "miniatura": {
+  "texto": "EL REINO UNIDO ADVIERTE SOBRE OPERACIONES RUSAS",
+  "palabras": 7,
+  "cara": "Hombre con gafas y expresión seria gesticulando",
+  "encuadre": "primer plano",
+  "colores": "Azul marino de fondo, letras blancas, recuadro rojo",
+  "recursos": [
+   "logo canal 26",
+   "gráfico EU-UK SUMMIT"
+  ],
+  "por_que_hace_tocar": "Genera intriga institucional y política internacional con un rostro formal de alto perfil."
+ },
+ "id": "6l1ixw0ddts",
+ "canal": "Canal 26",
+ "canal_id": "UCrpMfcQNog595v5gAS-oUsQ",
+ "bando": "",
+ "titulo": "🚨 RUSIA, BAJO SOSPECHA | Londres advierte sobre operaciones encubiertas en Europa",
+ "fecha": "2026-12-06T17:30:17Z",
+ "vistas": 9576,
+ "likes": 73,
+ "comentarios": 19,
+ "dur": 157,
+ "formato": "corto",
+ "x": 3.19,
+ "x_debate": 1.66,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 11,
+ "url": "https://www.youtube.com/watch?v=6l1ixw0ddts",
+ "analizado": "2026-12-12T08:42:27-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

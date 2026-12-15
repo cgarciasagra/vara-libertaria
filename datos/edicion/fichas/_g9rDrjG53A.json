@@ -1,0 +1,124 @@
+{
+ "es_informe": true,
+ "tema": "Debate sobre las rupturas amorosas de las famosas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate en el piso sobre las rupturas amorosas"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Opiniones cruzadas de las panelistas sobre los duelos"
+  },
+  {
+   "t": 20,
+   "tramo": "escalada",
+   "que_pasa": "Cruce picante entre panelistas y la conductora"
+  },
+  {
+   "t": 56,
+   "tramo": "remate",
+   "que_pasa": "Ingreso del informe sobre los videos de los famosos"
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido del estudio y un zócalo fuerte sobre las rupturas amorosas para captar la atención de inmediato.",
+ "cierre": "Termina con una carcajada general del panel ante la confusión de los nombres y la música alta que corta el debate.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "La panelista describe cómo se llora una separación",
+   "preparacion": "Primer plano cerrado de la cara gesticulando",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "SEPARÁS DEL AMOR LLORÁS UN DÍA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Exagera los tiempos de duelo de forma muy gráfica",
+   "intensidad": 3
+  },
+  {
+   "t": 15,
+   "dur": 4,
+   "disparador": "La panelista más joven opina sobre el amor de la vida",
+   "preparacion": "Corte rápido a su cara hablando a cámara",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de risas breves",
+   "texto_pantalla": "EL AMOR DE LA VIDA PUEDE HABER VARIAS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contradice el concepto clásico del amor de la vida",
+   "intensidad": 4
+  },
+  {
+   "t": 28,
+   "dur": 6,
+   "disparador": "La panelista defiende la teoría de un clavo saca otro clavo",
+   "preparacion": "Plano medio con gestos ampulosos de las manos",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de martillazo",
+   "texto_pantalla": "UN CLAVO SACA OTRO CLIVO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Justifica salir de fiesta llorando al mismo tiempo",
+   "intensidad": 4
+  },
+  {
+   "t": 60,
+   "dur": 10,
+   "disparador": "Muestran el video musical en pantalla gigante",
+   "preparacion": "La conductora se levanta a explicar el videoclip",
+   "recursos": [
+    "corte_a_archivo",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Canción pop a todo volumen",
+   "texto_pantalla": "ESTA ES LA CANCIÓN",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El conductor mayor no entiende nada del video que proyectan",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y incidental de televisión que sube de volumen en los momentos de discusión.",
+ "ritmo": "Dinámico, con cambios de plano cada 3 o 4 segundos y carteles constantes en pantalla.",
+ "patrones": [
+  "Contraste entre lo que dicen las panelistas y la realidad de los videos",
+  "Uso de zoom en momentos de expresiones exageradas",
+  "Cortes rápidos entre opiniones opuestas"
+ ],
+ "lo_mejor": "Cuando la conductora se cruza frente a la mesa para explicarle el videoclip al conductor principal.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Se usa con un dirigente opositor diciendo que 'la economía va bien' mientras se intercalan placas con inflación alta.",
+   "con_un_afin": "Se usa para destacar una frase acertada de un diputado oficialista con música épica de fondo para darle la razón."
+  }
+ ],
+ "id": "_g9rDrjG53A",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El living del amor😘",
+ "fecha": "2026-09-15T15:00:14Z",
+ "vistas": 3590,
+ "likes": 107,
+ "comentarios": 4,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=_g9rDrjG53A",
+ "analizado": "2026-12-14T01:59:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

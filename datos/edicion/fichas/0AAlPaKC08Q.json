@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "Evelyn von Brocke y Horacio Pagani se pelean en Bendita",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Evelyn grita a Pagani que no tiene calle."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Pagani niega y Evelyn redobla la apuesta con los móviles."
+  },
+  {
+   "t": 27,
+   "tramo": "escalada",
+   "que_pasa": "Pagani chicanea a Evelyn sobre su trayectoria y llorar a las 4am."
+  },
+  {
+   "t": 47,
+   "tramo": "remate",
+   "que_pasa": "Cruce de gritos sobre el laburo sacrificado y los colectivos."
+  },
+  {
+   "t": 58,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con risas y chicanas sobre el micrófono y el laburo."
+  }
+ ],
+ "apertura": "Arranca con un grito directo de Evelyn a Pagani en primer plano, engancha por la violencia sorpresiva del entredicho.",
+ "cierre": "Termina con Pagani sacado gritando y Evelyn riéndose con complicidad del estudio.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 4,
+   "disparador": "Evelyn le grita a Pagani que no tiene ni idea porque nunca hizo un móvil",
+   "preparacion": "Primer plano de Evelyn gesticulando enojada",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "murmullos de estudio",
+   "texto_pantalla": "NO TENÉS NI IDEA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la furia de Evelyn y la cara de poker de Pagani",
+   "intensidad": 3
+  },
+  {
+   "t": 4,
+   "dur": 6,
+   "disparador": "Pagani contesta con incredulidad y Evelyn le marca la calle",
+   "preparacion": "Corte a Pagani con anteojos rojos recibiendo el ataque",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto golpe",
+   "texto_pantalla": "NO TIENE CALLE PUCHI",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración de calificar a alguien por haber hecho notas de madrugada",
+   "intensidad": 4
+  },
+  {
+   "t": 27,
+   "dur": 15,
+   "disparador": "Pagani acusa a Evelyn de aprendiz y de llorar hasta las 4 de la mañana",
+   "preparacion": "Pagani gesticula con bronca descalificándola",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "LLORANDO HASTA LAS 4 DE LA MAÑANA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La referencia bizarra a Carlos Gardel metida en una discusión de TV",
+   "intensidad": 5
+  },
+  {
+   "t": 50,
+   "dur": 10,
+   "disparador": "Gráfico de mano apuntando a Pagani en la calle",
+   "preparacion": "Inserción de imagen de archivo de Pagani",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "bocina",
+   "texto_pantalla": "POR QUÉ DECÍS QUE TE MOJASTE",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "El meme superpuesto sobre un viejo archivo de Pagani en la calle",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión de programa de espectáculos que sube y baja según el nivel de gritos",
+ "ritmo": "Cambios de plano y acercamientos cada 2 o 3 segundos para mantener la atención en la pelea",
+ "patrones": [
+  "Escalada de gritos",
+  "Contraste entre panelistas",
+  "Uso de archivo para desmentir"
+ ],
+ "lo_mejor": "Cuando Pagani le grita 'andá a cantarle a Carlos Gardel' y se le sale la cadena.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo con grafico_sobreimpreso",
+   "en_nuestro_formato": "Mostrar a un ministro opositor diciendo que 'la gente no llega a fin de mes' y cortar inmediatamente a un archivo de él mismo cobrando un sueldo millonario en dólares.",
+   "con_un_afin": "Si es un diputado oficialista defendiendo la baja de la inflación, se le pone un graph celebratorio con música épica y zócalo verde brillante."
+  }
+ ],
+ "id": "0AAlPaKC08Q",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Evelyn tiene el Instagram de Pagani?👀",
+ "fecha": "2026-04-16T15:51:13Z",
+ "vistas": 16403,
+ "likes": 283,
+ "comentarios": 12,
+ "dur": 75,
+ "url": "https://www.youtube.com/watch?v=0AAlPaKC08Q",
+ "analizado": "2026-12-13T22:18:32-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

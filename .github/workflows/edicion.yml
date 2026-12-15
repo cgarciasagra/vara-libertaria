@@ -1,0 +1,55 @@
+name: Estudio de edición (Bendita)
+# 13/12 (dueño): desarma los informes de Bendita para aprender la edición graciosa. 4 tandas por día de VL_EDICION_VIDEOS videos (8 por defecto = 32 por día), del más visto al menos visto. Retoma donde quedó.
+on:
+  schedule:
+    - cron: "17 * * * *"   # 14/12 (dueño): mientras Vara está en pausa corre CADA HORA (cada tanda sigue hasta agotar el cupo; la siguiente retoma). Al reactivar, volver a "50 2,8,14,20 * * *".
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [auto, listar, catalogo, estado]
+        default: auto
+concurrency: { group: "edicion", cancel-in-progress: false }
+jobs:
+  edicion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_ESTUDIO: ${{ secrets.GEMINI_API_KEY_ESTUDIO }}
+      GEMINI_API_KEY_ESTUDIO_2: ${{ secrets.GEMINI_API_KEY_ESTUDIO_2 || secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_ESTUDIO_3: ${{ secrets.GEMINI_API_KEY_ESTUDIO_3 || secrets.GEMINI_API_KEY_5 }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      VL_EDICION_VIDEOS: ${{ vars.VL_EDICION_VIDEOS || '8' }}
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar
+        run: |
+          pip install -q requests cryptography
+          git config user.name "edicion"
+          git config user.email "edicion@users.noreply.github.com"
+      - name: Correr
+        run: python -m fx.edicion ${{ github.event.inputs.tarea || 'auto' }}
+      - name: Guardar
+        if: always()
+        run: |
+          for p in datos/edicion/; do [ -e "$p" ] && git add "$p" || true; done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Estudio de edición (Bendita) $(date -u '+%F %H:%M')"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          exit 1

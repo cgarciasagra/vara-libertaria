@@ -1,0 +1,104 @@
+{
+ "tema": "Trágico accidente en la autopista con tres muertos, incluidos dos policías y un civil, tras un choque de camión sin frenos.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Tragedia en la autopista, tres muertos. Camión sin frenos arrolló a dos patrulleros.",
+  "visual": "Periodista en estudio con placa roja de Crónica TV de fondo y video del accidente.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina una cifra trágica de muertos con una escena impactante de patrulleros arrollados."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación de la tragedia con placa roja y conductora dando el título."
+  },
+  {
+   "seg": 9,
+   "funcion": "prueba",
+   "que_pasa": "Imágenes del lugar del hecho con policías caminando y vehículos afectados."
+  },
+  {
+   "seg": 35,
+   "funcion": "contexto",
+   "que_pasa": "Detalles técnicos del choque anterior y la intervención del camión."
+  },
+  {
+   "seg": 113,
+   "funcion": "cierre",
+   "que_pasa": "Identificación de las víctimas y estado de la causa judicial."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 167,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Veloz, firme, tono periodístico de crónica policial urgente."
+ },
+ "recursos": [
+  "placa roja",
+  "pantalla dividida",
+  "zócalo dinámico",
+  "zoom en imágenes de archivo"
+ ],
+ "tono": "Dramático y urgente",
+ "remate": "Dos de las víctimas eran policías, había otra persona más involucrada, se quedó sin frenos y mató a tres personas en Ezeiza.",
+ "que_comentan": "Debaten sobre la responsabilidad del chofer versus el mantenimiento del camión, la VTV y la confusión sobre si las víctimas eran policías o civiles.",
+ "formula": "Placa roja con cifra de muertos + video en loop del lugar del hecho + crónica detallada de pericias",
+ "por_que_funciono": [
+  "La crudeza del impacto vial con patrulleros involucrados.",
+  "El ritmo sostenido de la cobertura con datos oficiales al instante."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Tragedia en la autopista, tres muertos, camión sin frenos arrolló a dos patrulleros. [0:09] Dos de las víctimas son policías. [0:18] Efectivos asistían a un accidente anterior. [0:35] Dos de las víctimas son policías. [1:13] Los efectivos de la policía bonaerense que fallecieron fueron identificados como sargento Natalia Soledad Toledo Lea y el sargento Carlos Martín Cabrera.",
+ "publico": {
+  "que_dispara": "La cifra de muertos y la participación de patrulleros en el choque múltiple.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "La falta de mantenimiento de los camiones y la responsabilidad patronal.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Discusión sobre si el chofer se quedó dormido o si fallaron los frenos.",
+  "pelea": "Mantenimiento vehicular vs responsabilidad del conductor.",
+  "palabras_del_publico": [
+   "Personas o policías?",
+   "CAMIÓN SIN FRENOS Y EL CHÓFER SIN CEREBRO",
+   "VTV era un robo"
+  ],
+  "que_se_comparte": "La placa roja inicial con la noticia de la tragedia.",
+  "humor": "Uso de emojis de risa ante la imprudencia del chofer."
+ },
+ "miniatura": {
+  "texto": "TRAGEDIA EN LA AUTOPISTA TRES MUERTOS CAMIÓN SIN FRENOS ARROLLÓ A DOS PATRULLEROS",
+  "palabras": 11,
+  "cara": "ninguna",
+  "encuadre": "plano general de la autopista con patrulleros y personal policial",
+  "colores": "rojo, blanco y negro",
+  "recursos": [
+   "logo del medio",
+   "zócalo rojo de placa roja"
+  ],
+  "por_que_hace_tocar": "La combinación de patrulleros destruidos en la autopista y la magnitud de la tragedia."
+ },
+ "id": "8K0lEFhVwb4",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Camión sin frenos embistió a dos patrulleros y mató a tres personas",
+ "fecha": "2026-12-03T09:11:21Z",
+ "vistas": 28960,
+ "likes": 75,
+ "comentarios": 18,
+ "dur": 169,
+ "formato": "corto",
+ "x": 5.91,
+ "x_debate": 0.63,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 10,
+ "url": "https://www.youtube.com/watch?v=8K0lEFhVwb4",
+ "analizado": "2026-12-13T00:22:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

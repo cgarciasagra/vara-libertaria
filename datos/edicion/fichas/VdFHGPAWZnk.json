@@ -1,0 +1,150 @@
+{
+ "es_informe": true,
+ "tema": "Sandra Bullock enamorada de Ivo Cutzarida",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion con conductor saludando."
+  },
+  {
+   "t": 2,
+   "tramo": "presentacion",
+   "que_pasa": "Invitado cuenta anectoda hollywoodense."
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Insercion de material de archivo y reacciones."
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Cruce de declaraciones y archivos confusos."
+  },
+  {
+   "t": 144,
+   "tramo": "remate",
+   "que_pasa": "Conclusiones sobre el supuesto romance."
+  },
+  {
+   "t": 158,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con animacion final."
+  }
+ ],
+ "apertura": "Arranca con un conductor en pasillo gesticulando exageradamente y cortando rapido al invitado en estudio para generar misterio.",
+ "cierre": "Termina con una animacion de autos en puente y musica de cortina para bajar el tono comico.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 4,
+   "disparador": "Que una mega estrella de Hollywood se habia enamorado de vos",
+   "preparacion": "Primer plano del invitado con texto remarcando la frase",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de presentacion",
+   "texto_pantalla": "QUE UNA MEGA ESTRELLA DE HOLLYWOOD",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Genera expectativa absurda con una estrella internacional.",
+   "intensidad": 4
+  },
+  {
+   "t": 8,
+   "dur": 4,
+   "disparador": "Creo que fue Sandra Bullock",
+   "preparacion": "Plano medio del invitado afirmando con total seguridad",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Musica de misterio",
+   "texto_pantalla": "CREO QUE FUE SANDRA BULLOCK",
+   "repeticiones": 1,
+   "funcion": "remate",
+   "por_que_da_gracia": "Da el nombre de una mega estrella de cine sin filtros.",
+   "intensidad": 4
+  },
+  {
+   "t": 31,
+   "dur": 4,
+   "disparador": "Que despues cortaron",
+   "preparacion": "Gestos con las manos explicando un romance trunco",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Efecto de swoosh",
+   "texto_pantalla": "QUE DESPUES CORTARON",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Habla de una relacion como si hubiera sido algo cotidiano.",
+   "intensidad": 3
+  },
+  {
+   "t": 126,
+   "dur": 4,
+   "disparador": "I know you",
+   "preparacion": "Imitacion del dialogo en ingles con acento argentino",
+   "recursos": [
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "I NOU IU",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El ingles precario le quita todo el glamour a la historia.",
+   "intensidad": 5
+  },
+  {
+   "t": 145,
+   "dur": 4,
+   "disparador": "No, no paso nada",
+   "preparacion": "Negacion rotunda despues de haber dicho lo contrario",
+   "recursos": [
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Silencio breve",
+   "texto_pantalla": "NO, NO PASO NADA",
+   "repeticiones": 1,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Se desdice solo en cuestion de segundos.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica de misterio y tension durante el relato, cortando abruptamente con efectos.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos para mantener el dinamismo televisivo.",
+ "patrones": [
+  "contradiccion",
+  "escalada de relato inverosimil",
+  "cartel resaltando frases clave"
+ ],
+ "lo_mejor": "El momento en que mezcla el ingles basico con la supuesta anecdota hollywoodense.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_in",
+   "en_nuestro_formato": "Cartel gigante sobre un dirigente opositor diciendo 'vamos a bajar la inflacion' mientras se muestran datos de inflacion pasada.",
+   "con_un_afin": "Usar un archivo de un funcionario propio cumpliendo una meta para contrastar con las promesas vacias de la oposicion."
+  }
+ ],
+ "id": "VdFHGPAWZnk",
+ "canal": "Bendita",
+ "titulo": "¿Beso de película? | #Bendita Informe - El nueve",
+ "fecha": "2026-12-03T13:00:09Z",
+ "vistas": 1080,
+ "likes": 7,
+ "comentarios": 2,
+ "dur": 121,
+ "url": "https://www.youtube.com/watch?v=VdFHGPAWZnk",
+ "analizado": "2026-12-14T00:20:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

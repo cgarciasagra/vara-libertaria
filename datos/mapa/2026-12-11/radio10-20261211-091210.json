@@ -1,0 +1,58 @@
+{
+"id": "radio10-20261211-091210",
+"fecha": "2026-12-11T09:12:10-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 09:12",
+"resumen": "En este tramo de Radio 10 se repasan las noticias de la mañana, incluyendo el avance en las licitaciones de centrales eléctricas y el dictamen del presupuesto con fondos para universidades, y se recibe en el estudio a un dúo musical invitado en el marco del Día Nacional del Tango.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"entrevistado"
+],
+"argumentos": [
+{
+"tesis": "El acuerdo presupuestario en universidades demuestra que la presión y el reclamo logran torcer las decisiones del gobierno.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"9,3 billones"
+]
+}
+],
+"momentos": [
+{
+"inicio": "12:02",
+"fin": "12:13",
+"quien": "un columnista",
+"cita": "Bueno, finalmente obtuvo dictamen el gobierno en el presupuesto. Venía complicado, sobre todo por el capítulo educación, el capítulo universidades.",
+"tipo": "dato",
+"tema": "Dictamen del presupuesto y universidades",
+"por_que_explota": "Muestra cómo el medio opositor intenta matizar los logros legislativos del oficialismo llevándolos a su terreno de negociación.",
+"respuesta_posible": "El equilibrio fiscal no se negocia: se dialoga con la política pero sin resignar el orden macroeconómico.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 722.0,
+"fin_s": 733.0,
+"clip": "clip-radio10-20261211-0912-0"
+},
+{
+"inicio": "15:00",
+"fin": "15:08",
+"quien": "un columnista",
+"cita": "En el día de ayer la Corte Suprema de Justicia tomó juramento a los senadores y diputados que van a integrar el Consejo de la Magistratura",
+"tipo": "dato",
+"tema": "Consejo de la Magistratura",
+"por_que_explota": "Informa sobre la integración de un organismo clave de la justicia con figuras de distintos espacios.",
+"respuesta_posible": "Institucionalidad pura y respeto por la división de poderes, algo que antes se avasallaba sistemáticamente.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 900.0,
+"fin_s": 908.0,
+"clip": "clip-radio10-20261211-0912-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

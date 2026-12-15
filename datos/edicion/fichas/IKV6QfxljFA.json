@@ -1,0 +1,106 @@
+{
+ "es_informe": true,
+ "tema": "debate panelistas sobre casamiento Tini y Rodrigo",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas debaten sobre el control de los padres en la pareja"
+  },
+  {
+   "t": 9,
+   "tramo": "desarrollo",
+   "que_pasa": "Opinan sobre posibles reconciliaciones familiares para fin de año"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "El panelista da una teoria polemica sobre los hijos de futbolistas"
+  },
+  {
+   "t": 50,
+   "tramo": "remate",
+   "que_pasa": "Discusión cruzada en el panel por la teoria de los hijos"
+  }
+ ],
+ "apertura": "Arranca con un paneo de estudio y un zócalo televisivo llamativo, captando la atención inmediata con opiniones picantes sobre relaciones familiares.",
+ "cierre": "Termina con una risa generalizada y un cruce divertido entre los panelistas desacreditando al opinador.",
+ "chistes": [
+  {
+   "t": 19,
+   "dur": 3,
+   "disparador": "Imaginando a la familia bailando en la capilla del señor",
+   "preparacion": "Plano medio de la panelista gesticulando con entusiasmo religioso",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto risas breves",
+   "texto_pantalla": "Y ESTÉN BAILANDO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una situación cotidiana a un extremo místico absurdo.",
+   "intensidad": 3
+  },
+  {
+   "t": 30,
+   "dur": 4,
+   "disparador": "¿Qué dice el negro? El negro tiene información",
+   "preparacion": "Corte rápido al panelista serio que se prepara para dar una teoria",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "EL NEGRO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Presenta una teoría absurda con total seriedad.",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 5,
+   "disparador": "Me van a decir machista, machirulo",
+   "preparacion": "El panelista anticipa las críticas sobre su propio argumento misógino",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "MACHIRULO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Se autodenuncia antes de que lo attacken, haciendose el gracioso.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y de programa de espectáculos de fondo que sube en momentos clave de discusión.",
+ "ritmo": "Dinámico con cortes cada 5 a 10 segundos para mantener la atención en los cruces verbales.",
+ "patrones": [
+  "Plano y contraplano de reacciones exageradas",
+  "Acercamientos con zoom en momentos de locura dialéctica"
+ ],
+ "lo_mejor": "El momento en que el panelista introduce una teoría completamente fuera de lugar y todos lo interrumpen.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Usar zoom en un diputado opositor diciendo 'hay que cuidar el gasto público' mientras de fondo corren placas con sus aumentos de sueldo, sumando un subtítulo irónico.",
+   "con_un_afin": "Usar un fragmento de un legislador de nuestro espacio dando datos económicos sólidos con música épica de fondo para remarcar su acierto."
+  }
+ ],
+ "id": "IKV6QfxljFA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Como el sol cuando amanece, Tini es libre🐣",
+ "fecha": "2026-09-04T00:21:28Z",
+ "vistas": 4055,
+ "likes": 108,
+ "comentarios": 8,
+ "dur": 94,
+ "url": "https://www.youtube.com/watch?v=IKV6QfxljFA",
+ "analizado": "2026-12-13T22:55:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

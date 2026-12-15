@@ -1,0 +1,107 @@
+{
+ "es_informe": false,
+ "tema": "debate de panelistas sobre códigos en relaciones de famosos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista discute sobre códigos de pareja y amigos"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Se debate el caso de Tuli Acosta y La Joaqui con cruces picantes"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Panelista acusa a la farándula y a ChatGPT de arruinar los códigos"
+  },
+  {
+   "t": 112,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre si los amigos son de ella o de él con chiste final de Horacio"
+  }
+ ],
+ "apertura": "Arranca directo con un primer plano tenso discutiendo sobre códigos de pareja, enganchando por el tono de indignación exagerada.",
+ "cierre": "Termina con risas generales del panel tras un remate irónico sobre la amistad entre hombres y mujeres.",
+ "chistes": [
+  {
+   "t": 24,
+   "dur": 3,
+   "disparador": "Dice 'con tu psicólogo mi amor' y se ríe",
+   "preparacion": "Intercambio de gritos cruzados en la mesa",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas y música de estudio",
+   "texto_pantalla": "PSICÓLOGO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Corta la tensión con un insulto sutil disfrazado de consejo terapéutico.",
+   "intensidad": 3
+  },
+  {
+   "t": 31,
+   "dur": 5,
+   "disparador": "Panelista culpa a ChatGPT de arruinar la farándula",
+   "preparacion": "Silencio breve y entrada formal al tema de la IA",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "EL DAÑO DE CHATGPT",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Atribuye un problema de códigos sentimentales a una herramienta tecnológica.",
+   "intensidad": 4
+  },
+  {
+   "t": 144,
+   "dur": 4,
+   "disparador": "Panelista afirma que los amigos entre hombres y mujeres no existen",
+   "preparacion": "Debate filosóxico sobre de quién era amigo Tiago",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas del panel y música final",
+   "texto_pantalla": "NO EXISTEN",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra el debate con una frase lapidaria y estereotipada que genera carcajadas.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los momentos de discusión.",
+ "ritmo": "Dinámico con cortes de cámara frecuentes y zoom ins en frases clave.",
+ "patrones": [
+  "Escalada de gritos",
+  "interrupción constante",
+  "remates irónicos de los panelistas"
+ ],
+ "lo_mejor": "El momento en que culpan a ChatGPT de los problemas románticos de los famosos por lo absurdo de la conexión.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtítulo irónico",
+   "en_nuestro_formato": "Hacer zoom a un dirigente opositor diciendo que 'la economía va bien' mientras se intercalan datos de inflación.",
+   "con_un_afin": "Usar el fragmento de un funcionario afín para respaldar con datos duros y gráficos claros la gestión actual."
+  }
+ ],
+ "id": "Sah06WbEVcs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Carancho🦅",
+ "fecha": "2026-09-08T00:43:08Z",
+ "vistas": 5111,
+ "likes": 124,
+ "comentarios": 7,
+ "dur": 107,
+ "url": "https://www.youtube.com/watch?v=Sah06WbEVcs",
+ "analizado": "2026-12-13T22:53:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

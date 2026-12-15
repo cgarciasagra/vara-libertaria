@@ -1,0 +1,105 @@
+{
+ "tema": "Humor absurdo y políticamente incorrecto en Olga",
+ "es_politico": false,
+ "gancho": {
+  "texto": "TAL VEZ CANCELEN A EUGENIO POR ESTE CHISTE",
+  "visual": "Hombre con peluca negra rizada, anteojos oscuros amarillos y puro en la boca frente a la cámara con texto en pantalla.",
+  "tipo": "misterio",
+  "por_que_engancha": "Genera curiosidad sobre un posible límite cruzado en un chiste por una figura conocida."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Título en pantalla desafiante y arranque del relato humorístico."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Presentación de la señora enojada por el bullying a su hijo."
+  },
+  {
+   "seg": 10,
+   "funcion": "escalada",
+   "que_pasa": "El viaje al colegio y la confrontación con la directora."
+  },
+  {
+   "seg": 27,
+   "funcion": "remate",
+   "que_pasa": "El remate políticamente incorrecto sobre el aspecto del hijo."
+  },
+  {
+   "seg": 34,
+   "funcion": "cierre",
+   "que_pasa": "Reacción con humor y el cigarrillo encendido."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 35,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Pausada, teatral, con tono humorístico e irónico característico de personaje."
+ },
+ "recursos": [
+  "texto en pantalla grande",
+  "muñeco miniatura en la mesa",
+  "cambios de plano",
+  "humor absurdo"
+ ],
+ "tono": "Humorístico, incorrecto, teatral",
+ "remate": "Es el gordo con cara de pajero que está ahí",
+ "que_comentan": "Muchos celebran el chiste considerándolo el mejor del programa, destacan la gracia del personaje y mencionan generacionales y comparaciones con otros humoristas.",
+ "formula": "planteo de situación cotidiana + escalada dramática + remate inesperado y políticamente incorrecto",
+ "por_que_funciono": [
+  "El remate rompe las expectativas con humor negro y directo",
+  "La interpretación histriónica y corporal del humorista sostiene la tensión del chiste",
+  "Apela al humor absurdo clásico sin filtros."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Una señora estaba muy enojada porque a su hijo le estaban haciendo bullying en el colegio... [0:10] Va al colegio, abre la puerta del coche violentamente, lo cierra... [0:20] Entra al colegio y le dice a la directora: 'Vengo porque a mi hijo le están haciendo bullying en este mismo colegio' [0:28] Y cuál es su hijo? [0:30] Es el gordo con cara de pajero que está ahí",
+ "publico": {
+  "que_dispara": "El remate inesperado y filoso del chiste sobre el aspecto del hijo.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay rivales políticos en los comentarios.",
+  "pelea": "No hay discusiones políticas relevantes.",
+  "palabras_del_publico": [
+   "Era la mamá de Miguel granados",
+   "este fue el mejor chiste que contó en los 3 años de programa",
+   "Pupito es incensurable",
+   "Pupito sos todo lo bueno",
+   "generación de cristal"
+  ],
+  "que_se_compartte": "El chiste completo por su remate final.",
+  "humor": "Comparaciones con personajes y chistes clásicos de humoristas."
+ },
+ "miniatura": {
+  "texto": "TAL VEZ CANCELEN A EUGENIO POR ESTE CHISTE",
+  "palabras": 7,
+  "cara": "Hombre con peluca negra, anteojos amarillos y un cigarrillo en la boca con gesto serio",
+  "encuadre": "Primer plano",
+  "colores": "Negro, blanco, amarillo",
+  "recursos": [
+   "texto en pantalla grande"
+  ],
+  "por_que_hace_tocar": "Genera intriga sobre la posible cancelación y el riesgo del chiste contado."
+ },
+ "id": "81jvGfVTNwA",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "“EL GORDO CON CARA DE PAJERO”",
+ "fecha": "2026-11-30T20:00:03Z",
+ "vistas": 293240,
+ "likes": 7720,
+ "comentarios": 119,
+ "dur": 35,
+ "formato": "corto",
+ "x": 6.33,
+ "x_debate": 1.65,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=81jvGfVTNwA",
+ "analizado": "2026-12-13T03:47:10-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

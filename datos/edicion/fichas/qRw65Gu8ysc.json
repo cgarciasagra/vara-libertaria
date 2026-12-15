@@ -1,0 +1,71 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico de panel sobre Halloween",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del debate sobre Halloween con Horacio Pagani"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Pagani cuenta su experiencia de Halloween en Estados Unidos"
+  },
+  {
+   "t": 44,
+   "tramo": "escalada",
+   "que_pasa": "Chicana de la panelista sobre los disfraces"
+  },
+  {
+   "t": 102,
+   "tramo": "remate",
+   "que_pasa": "Bailes y risas en el estudio"
+  }
+ ],
+ "apertura": "Arranca con un cruce directo de panelistas hablando de Halloween y metiendo a Pagani en el centro de la escena, lo que genera inmediata curiosidad.",
+ "cierre": "Termina con una coreografia humoristica de la panelista mientras el panel se rie, cerrando con un chiste interno del programa.",
+ "chistes": [
+  {
+   "t": 16,
+   "dur": 6,
+   "disparador": "Pagani cuenta que se disfrazó de zorro",
+   "preparacion": "Gestos exagerados y primer plano de Pagani contando la anecdota",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "Ninguno",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "ME PUSIERON LA CARETA Y ME HICE DE ZORRO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre el tono serio de Pagani y la absurdez de disfrazarse de zorro.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica alegre de programa de TV que sube en los momentos de baile.",
+ "ritmo": "Cambios visuales cada 5 a 8 segundos con zooms y graficos.",
+ "patrones": [
+  "Contraste entre opinion academica y anecdota absurda"
+ ],
+ "lo_mejor": "El momento en que Pagani cuenta que se disfrazó de zorro con total seriedad.",
+ "traslado": [
+  {
+   "recurso": "zoom_in",
+   "en_nuestro_formato": "Zoom brusco a la cara de un dirigente opositor justo cuando dice una contradiccion economica, para remarcar el papelon.",
+   "con_un_afin": "Usarlo en un funcionario propio para destacar con seriedad un logro economico, sin burla."
+  }
+ ],
+ "id": "qRw65Gu8ysc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Mira que zorrito que sos🦊",
+ "fecha": "2026-10-31T00:38:08Z",
+ "vistas": 2103,
+ "likes": 54,
+ "comentarios": 5,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=qRw65Gu8ysc",
+ "analizado": "2026-12-14T04:22:01-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

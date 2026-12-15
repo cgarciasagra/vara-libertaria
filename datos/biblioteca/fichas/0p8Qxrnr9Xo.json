@@ -1,0 +1,112 @@
+{
+ "tema": "Pelea callejera con violencia y posterior intervención policial en un tren",
+ "es_politico": false,
+ "gancho": {
+  "texto": "PIÑAS Y PALAZOS EN EL TREN",
+  "visual": "Un hombre golpeando con un objeto a un vagón de tren en la estación.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra violencia cruda e inmediata desde el primer segundo, generando impacto y curiosidad sobre el motivo de la pelea."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Sujeto atacando a golpes el tren y gritos de fondo."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Se observa la formación del tren y más personas involucradas en la trifulca."
+  },
+  {
+   "seg": 11,
+   "funcion": "escalada",
+   "que_pasa": "Se suman personas con palos agrediéndose alrededor del vagón."
+  },
+  {
+   "seg": 27,
+   "funcion": "giro",
+   "que_pasa": "Intervención de la policía con armas de fuego y bastones para reducir a los involucrados."
+  },
+  {
+   "seg": 51,
+   "funcion": "remate",
+   "que_pasa": "Los sospechosos terminan reducidos en el suelo y esposados por las fuerzas de seguridad."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 61,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locución o gritos en vivo de los testigos con alta carga de indignación y adrenalina."
+ },
+ "recursos": [
+  "título inferior permanente con tipografía grande",
+  "zoom in sobre las agresiones físicas",
+  "audio ambiente crudo con gritos",
+  "aparición de armas de fuego policiales"
+ ],
+ "tono": "violento, caótico, de crónica policial",
+ "remate": "Delincuentes neutralizados en el piso y la policía controlando la situación.",
+ "que_comentan": "La gente expresa profunda indignación con la delincuencia, cuestiona el accionar de los jueces y pide mano dura, uso de pistolas Taser o incluso el regreso de los militares.",
+ "formula": "conflicto violente en la vía pública + caos total + intervención policial con detención",
+ "por_que_funciono": [
+  "Muestra una escena de violencia real y callejera sin filtros.",
+  "La escalada pasa de golpes de puño a palazos y finaliza con intervención armada de la policía.",
+  "Apela directamente al descontento social con la inseguridad y la justicia."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Dale, dale... [0:23] ¡No podés perder nada con estos negros, matálo, pegale un tiro! [0:30] ¡Todo, todo, todo! [0:42] ¡Él me está pidiendo el poli y me pidió que firme! [1:00] ¡Tirale a la cabeza!",
+ "publico": {
+  "que_dispara": "La impunidad con la que actúan los violentos y la necesidad de mayor firmeza policial y judicial.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los usuarios y espectadores",
+    "que_los_enoja": "La delincuencia constante, la falta de seguridad y que los jueces liberen rápidamente a los detenidos.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay debate entre bandos políticos o ideológicos divididos, hay un consenso generalizado de rechazo a los agresores.",
+  "pelea": "Discusión sobre si la policía debería disparar a las piernas, usar pistolas Taser o si el sistema judicial es el principal responsable.",
+  "palabras_del_publico": [
+   "tirá en la pierna",
+   "a lo bukele",
+   "país generoso",
+   "jueces inoperantes",
+   "mano dura"
+  ],
+  "que_se_compartte": "La brutalidad de la pelea en el tren y la respuesta policial.",
+  "humor": "Ironías sobre la falta de pago de boletos y la vestimenta de los agresores."
+ },
+ "miniatura": {
+  "texto": "PIÑAS Y PALAZOS EN EL TREN",
+  "palabras": 5,
+  "cara": "Un hombre calvo de perfil agrediendo con un objeto",
+  "encuadre": "plano medio",
+  "colores": "azul, blanco, negro",
+  "recursos": [
+   "logo del medio",
+   "franja inferior de texto"
+  ],
+  "por_que_hace_tocar": "Muestra una agresión física violenta en plena vía pública, lo que genera inmediata curiosidad mórbida y deseo de ver el desenlace."
+ },
+ "id": "0p8Qxrnr9Xo",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 PIÑAS Y PALAZOSEN EL TREN: POLICÍA APUNTÓ CON ARMAS",
+ "fecha": "2026-11-18T13:40:26Z",
+ "vistas": 152440,
+ "likes": 4229,
+ "comentarios": 647,
+ "dur": 61,
+ "formato": "corto",
+ "x": 12.97,
+ "x_debate": 3.01,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=0p8Qxrnr9Xo",
+ "analizado": "2026-12-12T03:05:41-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

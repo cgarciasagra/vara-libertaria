@@ -1,0 +1,119 @@
+{
+ "tema": "Una joven explica un método ridículamente complicado para calcular la hora en formato de 24 horas y el panel reacciona con incredulidad.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Cómo hacen ustedes para calcular el horario militar, que serían las 15, las 14, las 18, las 20 horas?",
+  "visual": "Una mujer rubia hablando a cámara en primer plano con subtítulos grandes en la parte inferior y la pantalla dividida mostrando a un panelista con peluca y cara de desconcierto.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea un absurdo cotidiano (complicarse con algo tan simple como la hora) generando intriga sobre qué estupidez va a decir a continuación."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "La joven pregunta cómo calculan el horario de 24 horas."
+  },
+  {
+   "seg": 7,
+   "funcion": "prueba",
+   "que_pasa": "Explica su técnica defectuosa y excesivamente compleja restando números al revés."
+  },
+  {
+   "seg": 27,
+   "funcion": "giro",
+   "que_pasa": "El panel interrumpe con carcajadas e incredulidad ante semejante cálculo matemático."
+  },
+  {
+   "seg": 54,
+   "funcion": "remate",
+   "que_pasa": "Debaten sobre si hay que restar 1 o 2, transformando la charla en un sketch humorístico."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 64,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Habla rápido, de forma seria pero diciendo una tontería total, lo que potencia el humor."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtitulos animados",
+  "zoom en la cara",
+  "gesticulacion exagerada",
+  "comentarios en vivo del panel"
+ ],
+ "tono": "humorístico, irónico y burlón",
+ "remate": "Para que le sirva en las 24 horas",
+ "que_comentan": "La gente comenta sobre lo inútil del método y se burlan de que le reste 12 de forma tan marciana, dividiéndose entre los que hacen lo mismo y los que la tratan de tonta.",
+ "formula": "pregunta absurda + explicación innecesariamente compleja + reacciones de desconcierto del panel",
+ "por_que_funciono": [
+  "El contraste entre la seriedad con la que la chica explica su método y la estupidez matemática del mismo.",
+  "Las reacciones en vivo del panel que actúan como el espectador indignado/divertido.",
+  "El formato dinámico de pantalla dividida que mantiene la atención constante."
+ ],
+ "chicanas": [
+  {
+   "texto": "Es un quilombo. En la cuenta que ella hace... a las 18 le resta dos, da 16, y hay que sacarle el número de adelante, el uno.",
+   "autor": "Panelista",
+   "blanco": "La joven del video",
+   "minuto": "0:29",
+   "contexto": "Analizando la pésima explicación matemática de la invitada.",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone con claridad lo ridículo y rebuscado del método que usaba."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Cómo hacen ustedes para calcular el horario militar, que serían las 15, las 14, las 18, las 20 horas? [0:06] Porque yo no tengo mi celular, yo uso el horario militar. [0:09] Mi técnica para saber qué hora es, por ejemplo, si dicen las 18, yo sé que son las 6, [0:15] porque a 18 le resto dos, [0:19] entonces serían 18, 17, 16. [0:21] Y ahí le saco el uno, como que el uno lo ignoro, entonces sé que son las 6. [0:27] No la pude seguir. [0:29] Es un quilombo. La cuenta que ella hace es... a las 18 le resta 2, da 16, y hay que sacarle el número de adelante, el uno. [0:37] Está bien. Entonces te queda 6. [0:40] Es el camino largo. [0:47] Claro. [0:54] No es quitarle el uno, es restarle uno y después restarle dos al que viene. [1:00] Va a tener un futuro mucho mejor, para que le sirva en las 24 horas.",
+ "publico": {
+  "que_dispara": "La explicación matemática insólita para calcular la hora.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios indignados con la educación actual",
+    "que_los_enoja": "Que alguien no sepa restar 12 de manera directa y arme un algoritmo mental absurdo.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Algunos admiten que hacían la misma cuenta de chicos o que también les cuesta.",
+  "pelea": "Discuten si el término 'horario militar' existe o si simplemente es el formato de 24 horas.",
+  "palabras_del_publico": [
+   "El cerebro se le fue de vacaciones",
+   "Inteligencia salió del grupo",
+   "Matemática marciana",
+   "Restar 12",
+   "La busca la NASA"
+  ],
+  "que_se_compartte": "La parte donde explica cómo le resta el uno y los dos.",
+  "humor": "Burlas sobre la necesidad de usar 'instrucciones en el shampoo' y chistes sobre la llegada de un asteroide."
+ },
+ "miniatura": {
+  "texto": "NADIE EN LA GAMBETA SABE LEER LA HORA",
+  "palabras": 8,
+  "cara": "Panelista con expresión de asombro y mano en la barbilla",
+  "encuadre": "Plano medio con el panelista en primer plano y texto grande al centro",
+  "colores": "Fondo gris oscuro con letras blancas y amarillas",
+  "recursos": [
+   "texto grande en pantalla",
+   "figura de miniatura",
+   "marca de agua superior"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad e intriga sobre quién no sabe leer la hora y por qué el panel se sorprende tanto."
+ },
+ "id": "QcebqxVuezA",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "INTENTARON EXPLICAR CÓMO LEEN LA HORA Y FUE PEOR",
+ "fecha": "2026-12-07T19:00:06Z",
+ "vistas": 306461,
+ "likes": 5894,
+ "comentarios": 364,
+ "dur": 65,
+ "formato": "corto",
+ "x": 6.61,
+ "x_debate": 4.82,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=QcebqxVuezA",
+ "analizado": "2026-12-12T11:50:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

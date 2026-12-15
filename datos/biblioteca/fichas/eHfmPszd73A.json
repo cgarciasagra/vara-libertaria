@@ -1,0 +1,140 @@
+{
+ "tema": "Aumento de jubilaciones en diciembre y la miseria del incremento frente a la inflación",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Bueno, atención jubilados porque se ha oficializado el aumento para ustedes a través del Gobierno Nacional",
+  "visual": "Conductor en estudio frente a pantalla gigante roja con grilla de montos jubilatorios y zócalo 'DICIEMBRE: JUBILACIONES AUMENTARON 2,17%'",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Inmediatamente interpela a un sector masivo (jubilados y sus familias) con una cifra oficial de aumento económico."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El conductor anuncia el aumento oficial a jubilados."
+  },
+  {
+   "seg": 12,
+   "funcion": "contexto",
+   "que_pasa": "Repasan los números: jubilación mínima, bono congelado, PBU y PUAM."
+  },
+  {
+   "seg": 37,
+   "funcion": "prueba",
+   "que_pasa": "El conductor detalla la suba de $9.638 y hace ironías sobre lo que alcanza."
+  },
+  {
+   "seg": 126,
+   "funcion": "remate",
+   "que_pasa": "Muestran imágenes de jubilados comiendo mientras el conductor confirma que el bono sigue congelado."
+  },
+  {
+   "seg": 150,
+   "funcion": "cierre",
+   "que_pasa": "Cierre con el zócalo de la jubilación mínima con bono y placa final del programa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 181,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tono periodístico formal pero con matices irónicos y coloquiales al comentar los montos"
+ },
+ "recursos": [
+  "pantalla gigante de datos",
+  "zócalos informativos permanentes",
+  "imágenes de archivo de jubilados",
+  "primer plano del conductor"
+ ],
+ "tono": "Indignante y cínico",
+ "remate": "Jubilación mínima + bono: $523.796,70",
+ "que_comentan": "Bronca absoluta con el gobierno de Milei y los políticos por dar un aumento miserable de $9.000 mientras se aumentan los sueldos en el Congreso, comparando que no alcanza ni para medio kilo de milanesa o un litro de leche.",
+ "formula": "anuncio de aumento oficial + desglose de cifras miserables + ironía del periodista sobre el bono congelado",
+ "por_que_funciono": "Toca el bolsillo de la gente en un contexto de altísima sensibilidad social, exponiendo un número ridículamente bajo ($9.000 de suba) que genera rechazo inmediato y comentarios masivos de bronca.",
+ "chicanas": [
+  {
+   "texto": "ni un kilo de milanesa",
+   "autor": "El conductor",
+   "blanco": "El monto del aumento ($9.638)",
+   "minuto": "0:38",
+   "contexto": "Al leer de cuánto fue la suba en pesos",
+   "tipo": "ironia",
+   "por_que_funciona": "Traduce una cifra abstracta en un bien cotidiano inalcanzable para bajar el relato oficial a tierra."
+  },
+  {
+   "texto": "que sigue en 70 mil pesos congelado ya está con el polo norte",
+   "autor": "El conductor",
+   "blanco": "El bono de ANSES",
+   "minuto": "0:41",
+   "contexto": "Al hablar del bono que no se actualiza",
+   "tipo": "ironia",
+   "por_que_funciona": "Utiliza una exageración climática para graficar la falta de movilidad del bono."
+  },
+  {
+   "texto": "que ya ha quedado prácticamente como una propina, con suerte",
+   "autor": "El conductor",
+   "blanco": "El bono congelado de jubilados",
+   "minuto": "1:42",
+   "contexto": "Cerrando el informe sobre el bono",
+   "tipo": "ironia",
+   "por_que_funciona": "Reduce una ayuda estatal a la categoría de propina insignificante."
+  }
+ ],
+ "transcripcion": "[0:00] Bueno, atención jubilados porque se ha oficializado el aumento para ustedes a través del Gobierno Nacional y vamos a ver cómo quedó la jubilación, no. [0:12] ¿Cuánto fue el aumento? 2,17%. ¿Cuánto fue la inflación el mes pasado? 2,20%. Pero bueno. [0:21] Jubilación mínima: $453.796,70. Eso significa que de noviembre a diciembre, ¿cuánto aumento reciben los jubilados? Unos $9.638,24. [0:38] Ni un kilo de milanesa. [0:40] Jubilación mínima más bono, que sigue en 70.000 pesos congelado, ya está con el Polo Norte, queda en $523.796,70. [1:27] Alcanza para la canasta del jubilado, por supuesto que no alcanza, pero ese es el aumento que se ha oficializado. [1:37] Seguimos con el bono congelado de 70.000 pesos, que ya ha quedado prácticamente como una propina, con suerte.",
+ "publico": {
+  "que_dispara": "El anuncio de un aumento de $9.638 para los jubilados y el bono congelado en $70.000.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Jubilados, trabajadores y ciudadanos en general",
+    "que_los_enoja": "Que presenten un aumento de menos de 10 mil pesos como un logro mientras los políticos cobran millones y la inflación destruye los ingresos",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se echan culpas entre votantes de distintas fuerzas políticas (Kirchenrismo vs Gobierno actual)",
+  "pelea": "Discuten si la culpa es de la gestión actual o de los gobiernos anteriores que jubilaron gente sin aportes",
+  "palabras_del_publico": [
+   "vergüenza",
+   "miseria",
+   "milanesa",
+   "políticos",
+   "indigencia",
+   "aprovechados",
+   "asco",
+   "hdp"
+  ],
+  "que_se_comparte": "El monto ridículo del aumento y la comparación con lo que sale comprar comida o pagar servicios",
+  "humor": "Ironías sobre que con el aumento se compran 'seis medialunas' o 'una patamuslo'"
+ },
+ "miniatura": {
+  "texto": "DICIEMBRE: JUBILACIONES AUMENTARON 2,17% JUBILACIÓN MÍNIMA $453.796,70 (SUBA DE $9.638,24) JUBILACIÓN MÍNIMA + BONO $523.796,70",
+  "palabras": 22,
+  "cara": "Conductor de traje mirando a cámara gesticulando",
+  "encuadre": "Plano medio con infografía de placa roja de fondo",
+  "colores": "Rojo, blanco, gris",
+  "recursos": [
+   "grilla de datos",
+   "logo del canal",
+   "hora y temperatura"
+  ],
+  "por_que_hace_tocar": "Muestra los números fríos del aumento junto al conductor, generando la expectativa de enterarse de cuánto se va a cobrar exactamente"
+ },
+ "id": "eHfmPszd73A",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "El Gobierno confirmó el aumento para jubilados... ¿cuánto van a cobrar en diciembre?",
+ "fecha": "2026-12-02T08:59:15Z",
+ "vistas": 39156,
+ "likes": 149,
+ "comentarios": 60,
+ "dur": 123,
+ "formato": "corto",
+ "x": 7.99,
+ "x_debate": 1.56,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 38,
+ "url": "https://www.youtube.com/watch?v=eHfmPszd73A",
+ "analizado": "2026-12-12T17:42:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,110 @@
+{
+ "es_informe": true,
+ "tema": "El enojo viral de Guillermo Moreno en televisión",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación animada del programa y primeros gritos de Moreno."
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "Introducción al informe sobre las peleas de Guillermo Moreno."
+  },
+  {
+   "t": 23,
+   "tramo": "desarrollo",
+   "que_pasa": "Montaje de archivo con los cruces, insultos y amenazas de Moreno."
+  },
+  {
+   "t": 549,
+   "tramo": "cierre",
+   "que_pasa": "Vuelta al piso con los panelistas debatiendo sobre el enojo."
+  }
+ ],
+ "apertura": "Arranca con la cortina clásica y los títulos del programa, saltando de inmediato al archivo más violento de Moreno para atrapar al espectador desde el segundo cero.",
+ "cierre": "Cierra con Beto Casella y los panelistas analizando en el estudio por qué Moreno se enoja tanto y cómo reaccionar ante la ira.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 3,
+   "disparador": "Moreno discutiendo a los gritos en un estudio de televisión.",
+   "preparacion": "Se muestra la pelea en primer plano con subtítulos grandes resaltando los insultos.",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Golpe de impacto",
+   "texto_pantalla": "¡PERO VOS SOS BOL*DO O TE HACÉS!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Exagera la agresión con tipografía gigante y sonido de golpe.",
+   "intensidad": 4
+  },
+  {
+   "t": 24,
+   "dur": 7,
+   "disparador": "Foto de Guillermo Moreno intervenida con elementos de guerra.",
+   "preparacion": "La escenografía del programa se decora con recortes bizarros del dirigente.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "cartel",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música circense y juguetona",
+   "texto_pantalla": "¡ÚLTIMO MOMENTO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la seriedad de un político con una puesta en escena ridícula y juguetona.",
+   "intensidad": 3
+  },
+  {
+   "t": 107,
+   "dur": 6,
+   "disparador": "Moreno increpando a un panelista en vivo.",
+   "preparacion": "Corte rápido entre la cara desencajada de Moreno y las reacciones en el estudio.",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Rayón de disco",
+   "texto_pantalla": "¡SOS UN PEL*UDO!",
+   "repeticiones": 2,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La repetición del insulto con rebobinado maximiza el momento de tensión convertida en comedia.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de tensión al inicio que pasa rápidamente a temas alegres, bizarros y efectos de sonido cómicos durante todo el informe.",
+ "ritmo": "Muy dinámico, con cambios de plano, efectos de sonido y carteles cada 2 o 3 segundos para mantener la atención arriba.",
+ "patrones": [
+  "Uso sistemático de rebobinados en los insultos",
+  "Carteles gigantes con tipografía de cómic",
+  "Intercalación de animales en el estudio reaccionando al informe"
+ ],
+ "lo_mejor": "El momento en que rebobinan los insultos de Moreno tres veces seguidas combinados con un efecto de rayón de disco.",
+ "traslado": [
+  {
+   "recurso": "Rebobinar y subtítulo gigante con insulto",
+   "en_nuestro_formato": "Cuando un dirigente opositor niega los datos de inflación, rebobinamos su declaración anterior donde decía lo contrario con un cartel que diga 'MENTIROSO SERIAL'.",
+   "con_un_afin": "Si un funcionario de nuestro espacio da una explicación sólida, usamos un zoom lento y música épica para destacar su acierto."
+  }
+ ],
+ "id": "BBJKPM7ZIpc",
+ "canal": "Bendita",
+ "titulo": "¡Se pudrió todo! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-16T13:00:13Z",
+ "vistas": 25317,
+ "likes": 157,
+ "comentarios": 77,
+ "dur": 588,
+ "url": "https://www.youtube.com/watch?v=BBJKPM7ZIpc",
+ "analizado": "2026-12-13T22:21:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

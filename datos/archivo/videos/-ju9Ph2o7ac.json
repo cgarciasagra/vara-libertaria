@@ -1,0 +1,53 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Juan Cabandié (Ministro de Ambiente) en un programa de la campaña de 2023.",
+ "dichos": [
+  {
+   "persona": "juan-cabandie",
+   "t": 358,
+   "dur": 7,
+   "texto": "cuando vos analizás los porcentajes de gases de efecto invernadero en la emisión de los mismos",
+   "tema": "emisiones de gases",
+   "tipo": "dato",
+   "dato": "porcentajes de gases de efecto invernadero",
+   "por_que_sirve": "Demuestra el uso de lenguaje técnico para justificar la inacción o minimizar la responsabilidad local.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 2092,
+   "dur": 5,
+   "texto": "el 124 de la Constitución dice que los recursos naturales... eso fue la reforma del 94",
+   "tema": "recursos naturales",
+   "tipo": "dato",
+   "dato": "artículo 124 de la Constitución",
+   "por_que_sirve": "El ministro confunde el número de artículo o se enreda en la normativa constitucional para excusar responsabilidades.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 1789,
+   "dur": 4,
+   "texto": "alquilamos un avión un helicóptero chinook a Canadá... y que la verdad que nos permitió apagar el fuego en la Patagonia",
+   "tema": "alquiler de aviones hidrantes",
+   "tipo": "defensa",
+   "dato": "alquiler de helicóptero chinook a Canadá",
+   "por_que_sirve": "Contradice la falta de recursos denunciada por bomberos y pobladores durante los incendios históricos.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "-ju9Ph2o7ac",
+ "persona": "juan-cabandie",
+ "titulo": "#YoVotoAmbiente | \"Humedales, incendios, errores y aciertos\" | Juan Cabandié (Ministro de Ambiente)",
+ "canal": "Eco House Global",
+ "fecha": "2023-08-24",
+ "vistas": 375,
+ "dur": 2596,
+ "url": "https://www.youtube.com/watch?v=-ju9Ph2o7ac",
+ "analizado": "2026-12-15T00:20:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

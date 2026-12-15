@@ -1,0 +1,41 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Javier Milei sobre sorteo de su dieta como diputado y proyecciones de su gobierno.",
+ "dichos": [
+  {
+   "persona": "javier-milei",
+   "t": 24,
+   "dur": 8,
+   "texto": "Los liberales respetamos la propiedad, respetamos los contratos. La palabra también se cumpla. ¡Viva la libertad, carajo!",
+   "tema": "respeto a la propiedad y contratos",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Promete solemnemente el cumplimiento de contratos y palabra.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 48,
+   "dur": 8,
+   "texto": "Un millón 762 mil 835 pesos con 69 centavos.",
+   "tema": "monto de dieta sorteada",
+   "tipo": "dato",
+   "dato": "1.762.835,69 pesos",
+   "por_que_sirve": "Muestra el valor exacto de la dieta de diputado sorteada.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "Psdwr3wtmQQ",
+ "persona": "javier-milei",
+ "titulo": "🔴 JAVIER MILEI PRESIDENTE: \"Las promesas de campaña se cumple para los libertarios\"",
+ "canal": "A24com",
+ "fecha": "2023-11-23",
+ "vistas": 21045,
+ "dur": 958,
+ "url": "https://www.youtube.com/watch?v=Psdwr3wtmQQ",
+ "analizado": "2026-12-15T02:25:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

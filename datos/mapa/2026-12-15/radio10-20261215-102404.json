@@ -1,0 +1,59 @@
+{
+"id": "radio10-20261215-102404",
+"fecha": "2026-12-15T10:24:04-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 10:19",
+"resumen": "En este tramo de Radio 10, los conductores y columnistas realizan un juego de preguntas y respuestas sobre series clásicas, mezclándolo con chistes políticos y críticas filosas a figuras de la televisión como Santiago del Moro y Marcelo Tinelli, cuestionando sus nuevos proyectos y su ambición.",
+"hablantes": [
+"el conductor",
+"Pablo Duggan",
+"el columnista"
+],
+"argumentos": [
+{
+"tesis": "Los formatos de televisión importan más que los conductores y hay conductores millonarios que aceptan cualquier proyecto por necesidad de protagonismo.",
+"quien": "Pablo Duggan",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "05:15",
+"fin": "05:35",
+"quien": "el conductor",
+"cita": "¿Cómo lo invitan a Moritán a ver los problemas de televisión? ¿Y por qué da pena eso general? Porque el rey tú te da. Reitino. Porque él lo pelea. Pero así empezó mi ley. Yendo los programas a decir pero tú des. Por acá tenemos un presidente. Teníamos cuidado. Con quien llevamos la tele.",
+"tipo": "chicana",
+"tema": "Menciones políticas y críticas a la TV",
+"por_que_explota": "Menciona a Roberto García Moritán y hace un paralelismo despectivo con los inicios de Javier Milei en la televisión, intentando bajarle el precio a la llegada del espacio político a los medios.",
+"respuesta_posible": "Milei llegó a la presidencia por el voto popular y por decir verdades, no por hacer pavadas en la tele como la casta que ustedes defienden.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 315.0,
+"fin_s": 335.0,
+"clip": "clip-radio10-20261215-1024-0"
+},
+{
+"inicio": "11:27",
+"fin": "11:51",
+"quien": "Pablo Duggan",
+"cita": "no como la casa no sé quién me no me pregunté por qué hay que hay que darle programas todos los años a la gente en televisión que ya es millonaria y puede descansar un año hay que buscarle formato y le terminan dando bailando por un sueño del muro deja joder",
+"tipo": "indignacion",
+"tema": "Crítica a Santiago del Moro por su contrato",
+"por_que_explota": "Genera polémica por el ataque directo y la crítica económica a figuras mediáticas de primera línea, exponiendo internas de la televisión.",
+"respuesta_posible": "Se quejan de los millonarios en la tele pero cobran sobres del Estado kirchnerista para operarlo todo el día.",
+"nota": 6,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 687.0,
+"fin_s": 711.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

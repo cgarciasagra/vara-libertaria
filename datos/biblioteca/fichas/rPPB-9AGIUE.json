@@ -1,0 +1,107 @@
+{
+ "tema": "Homenaje a la Bandera Argentina y el orgullo nacional",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Hoy no es un día como cualquiera...",
+  "visual": "Una toma en picada a través de un arco arquitectónico mostrando la bandera argentina flameando en una plaza.",
+  "tipo": "otro",
+  "por_que_engancha": "Combina música marcial imponente con una vista panorámica institucional de alto valor estético y patriótico."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Toma general de la bandera argentina con música de trompetas y tambores."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Secuencia rápida de monumentos, estatuas ecuestres y detalles del izamiento."
+  },
+  {
+   "seg": 16,
+   "funcion": "prueba",
+   "que_pasa": "Imágenes de la bandera flameando en distintos paisajes y contextos de Argentina."
+  },
+  {
+   "seg": 30,
+   "funcion": "escalada",
+   "que_pasa": "Aparición de gente celebrando, niños dibujando y multitudes con camisetas de la selección."
+  },
+  {
+   "seg": 47,
+   "funcion": "remate",
+   "que_pasa": "Texto final: 20 de junio Día de la Bandera sobre la bandera flameando."
+  },
+  {
+   "seg": 51,
+   "funcion": "cierre",
+   "que_pasa": "Logo final de Casa Rosada."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 51,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "No hay locución hablada, solo música instrumental patriótica con coros y banda militar."
+ },
+ "recursos": [
+  "transiciones rápidas sincronizadas con la música",
+  "tomas cenitales y contrapicadas de estatuas",
+  "uso de símbolos patrios en distintas locaciones del país",
+  "placa institucional final minimalista"
+ ],
+ "tono": "patriótico, solemne y emotivo",
+ "remate": "20 de junio Día de la Bandera",
+ "que_comentan": "Genera comentarios de profundo fervor patriótico, bendiciones y agradecimiento a la patria, con gran entusiasmo por los símbolos nacionales.",
+ "formula": "imágenes imponentes de símbolos patrios + música épica + fecha conmemorativa",
+ "por_que_funciono": "Apunta directamente al sentimiento de pertenencia nacional utilizando estética cinematográfica y sincronización musical perfecta.",
+ "chicanas": [],
+ "transcripcion": "[0:00] [Música instrumental patriótica con trompetas y tambores militares] [0:48] 20 de junio Día de la Bandera [0:51] [Casa Rosada]",
+ "publico": {
+  "que_dispara": "Las imágenes de la bandera flameando en distintos paisajes y los símbolos patrios.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay comentarios de rivales políticos, solo expresiones de orgullo y fervor nacional.",
+  "pelea": "No hay discusiones políticas significativas en los comentarios analizados.",
+  "palabras_del_publico": [
+   "soberanía y libertad",
+   "Ciudadanos del Cielo",
+   "Flamear, Nuestra Majestuosa Bandera",
+   "BICOLOR",
+   "Viva la patria"
+  ],
+  "que_se_compartte": "El orgullo por la bandera y los mensajes de bendición a la patria.",
+  "humor": "No hay chistes ni ironías."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "persona de espaldas con el pelo recogido",
+  "encuadre": "plano medio desde atrás",
+  "colores": "celeste, blanco y negro",
+  "recursos": [
+   "bandera argentina cubriendo la espalda",
+   "semáforo en rojo de fondo"
+  ],
+  "por_que_hace_tocar": "Muestra a una persona vistiendo la bandera en la calle, generando curiosidad sobre el contexto de celebración."
+ },
+ "id": "rPPB-9AGIUE",
+ "canal": "casarosada",
+ "canal_id": "UCXOIosipLXV0p_35MjTu0Aw",
+ "bando": "",
+ "titulo": "20 de junio - Día de la Bandera",
+ "fecha": "2026-06-20T13:08:16Z",
+ "vistas": 5912,
+ "likes": 296,
+ "comentarios": 9,
+ "dur": 55,
+ "formato": "corto",
+ "x": 3.13,
+ "x_debate": 0.78,
+ "tipo_medio": "",
+ "comentarios_leidos": 9,
+ "url": "https://www.youtube.com/watch?v=rPPB-9AGIUE",
+ "analizado": "2026-12-13T08:54:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

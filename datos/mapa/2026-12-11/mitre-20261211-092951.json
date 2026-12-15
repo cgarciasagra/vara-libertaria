@@ -1,0 +1,58 @@
+{
+"id": "mitre-20261211-092951",
+"fecha": "2026-12-11T09:29:51-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 09:29",
+"resumen": "En este tramo de Alguien tiene que decirlo, Eduardo Feinmann repasa temas de actualidad política y económica nacional e internacional, incluyendo la privatización de centrales termoeléctricas por parte de Luis Caputo, la conformación del Consejo de la Magistratura, una millonaria estafa al PAMI desbaratada y la situación del petróleo y Medio Oriente.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Un columnista (internacionales / economía)",
+"Alberto (columnista de salud)"
+],
+"argumentos": [
+{
+"tesis": "Las privatizaciones de empresas y centrales del Estado avanzan para ordenar la economía y atraer inversión privada.",
+"quien": "un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"potencia instalada en 1.600 megawatts"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:03",
+"fin": "13:20",
+"quien": "un columnista",
+"cita": "Bueno, te cuento Eduardo, posteo reciente del ministro de Economía Luis Caputo, avanza la privatización de las centrales termoeléctricas Manuel Belgrano y José de San Martín lanzaron hoy la licitación pública nacional e internacional para la venta de estas dos centrales",
+"tipo": "anuncio",
+"tema": "Privatización de centrales termoeléctricas",
+"por_que_explota": "Muestra el avance concreto de las desregulaciones y privatizaciones del gobierno actual, generando apoyo en liberales y rechazo en estatistas.",
+"respuesta_posible": "Estado eficiente es el que no gasta en empresas que pagan los contribuyentes. ¡Afuera!",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 783.0,
+"fin_s": 800.0,
+"clip": "clip-mitre-20261211-0929-0"
+},
+{
+"inicio": "17:31",
+"fin": "18:04",
+"quien": "el conductor",
+"cita": "una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de 13 millones con recetas falsas la organización accedió sin autorización al sistema del PAMI y registró afiliados sanos como pacientes con diabetes",
+"tipo": "dato",
+"tema": "Estafa millonaria al PAMI detectada",
+"por_que_explota": "Indigna a la gente ver cómo curros estatales robaban con la salud de los jubilados usando recetas truchas.",
+"respuesta_posible": "La caja de la política y las mafias farmacéuticas vaciando a los abuelos. Se les terminó la joda.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1051.0,
+"fin_s": 1084.0,
+"clip": "clip-mitre-20261211-0929-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

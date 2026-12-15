@@ -1,0 +1,113 @@
+{
+ "es_informe": true,
+ "tema": "Lali Espósito, su nuevo look y parecido con Virginia Luque",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista habla de Lali y su corte de pelo."
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelista opina sobre la onda de Lali."
+  },
+  {
+   "t": 35,
+   "tramo": "escalada",
+   "que_pasa": "Debaten sobre el parecido con Virginia Luque."
+  },
+  {
+   "t": 44,
+   "tramo": "remate",
+   "que_pasa": "Comparación visual y cierre con humor."
+  },
+  {
+   "t": 140,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión del panel sobre el look y cierre del informe."
+  }
+ ],
+ "apertura": "Arranca directo con una anécdota intensa de pelea de fans en un grupo, enganchando con chismes del espectáculo.",
+ "cierre": "Termina con la confirmación humorística del parecido físico y el sello clásico del programa.",
+ "chistes": [
+  {
+   "t": 4,
+   "dur": 3,
+   "disparador": "Pelea a los gritos por Tini y Lali.",
+   "preparacion": "Gestos exagerados de la panelista contando la discusión.",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe de audio cómico",
+   "texto_pantalla": "A LOS GRITOS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una discusión de chat a un nivel de caos absoluto con recursos visuales.",
+   "intensidad": 4
+  },
+  {
+   "t": 35,
+   "dur": 5,
+   "disparador": "Comparación con Virginia Luque.",
+   "preparacion": "Panelista pregunta si le parece a Virginia Luque.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "A VIRGINIA LUQUE?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Saca una referencia vintage totalmente inesperada para una estrella pop.",
+   "intensidad": 4
+  },
+  {
+   "t": 44,
+   "dur": 6,
+   "disparador": "Se levanta a mostrar la foto en pantalla gigante.",
+   "preparacion": "Panelista camina hacia la pantalla de la escenografía.",
+   "recursos": [
+    "corte_a_archivo",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Aplausos",
+   "texto_pantalla": "VERDAD",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La puesta en escena refuerza el chiste con la foto comparativa enorme.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y de cortina de programa de TV de espectáculos, sube en los momentos de remate.",
+ "ritmo": "Cambios de plano y carteles cada 3 a 5 segundos, acelerando hacia el final con las comparaciones.",
+ "patrones": [
+  "Uso constante de carteles con palabras clave de lo que dicen",
+  "cortes a pantalla gigante con fotos de archivo",
+  "gestualidad exagerada del panel"
+ ],
+ "lo_mejor": "El momento en que la panelista camina hacia la pantalla gigante para confrontar la foto de Lali con la de Virginia Luque.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel con frase textual + música",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor dice una contradicción económica brutal en televisión, congelando su cara con zoom y un cartel irónico.",
+   "con_un_afin": "Si habla un legislador afín a nuestro gobierno, se usa música épica y un cartel que resalte su acierto económico sin cortes burlones."
+  }
+ ],
+ "id": "tt4GueEa4Rw",
+ "canal": "Bendita",
+ "titulo": "#Bendita |  Lali, el pelo corto y un parecido que nadie esperaba 💇‍♀️",
+ "fecha": "2026-12-12T01:10:25Z",
+ "vistas": 1671,
+ "likes": 39,
+ "comentarios": 0,
+ "dur": 109,
+ "url": "https://www.youtube.com/watch?v=tt4GueEa4Rw",
+ "analizado": "2026-12-14T04:25:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

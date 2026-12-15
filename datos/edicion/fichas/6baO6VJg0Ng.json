@@ -1,0 +1,88 @@
+{
+ "es_informe": true,
+ "tema": "La perimetral de Moyano y el estrés de Candela",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del caso del divorcio y el estres de Candela."
+  },
+  {
+   "t": 18,
+   "tramo": "desarrollo",
+   "que_pasa": "Panel debate sobre la perimetral y abogados renunciantes."
+  },
+  {
+   "t": 58,
+   "tramo": "escalada",
+   "que_pasa": "Contrastes entre las fotos relajadas de Candela y el estres que dice tener."
+  },
+  {
+   "t": 113,
+   "tramo": "remate",
+   "que_pasa": "Burlas a su definicion de estres con jacuzzi y vino."
+  }
+ ],
+ "apertura": "Arranca con un paneo rapido del estudio y la pantalla gigante mostrando los protagonistas con graficos divertidos para captar la atencion.",
+ "cierre": "Termina con la conductora cerrando el informe y risas generales del panel.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "Imagen de Candela y Moyano en pantalla gigante.",
+   "preparacion": "Se muestra la foto de ambos en el estudio.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto de presentacion",
+   "texto_pantalla": "MOYANITO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Pone un apodo burlon al protagonista con grafico animado.",
+   "intensidad": 3
+  },
+  {
+   "t": 116,
+   "dur": 8,
+   "disparador": "Candela diciendo que estaba estresada.",
+   "preparacion": "Video de ella en la pileta contrastando con la queja.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "musica de contraste",
+   "texto_pantalla": "ME QUIERO ESTRESAR ASI",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la queja de estres con una vida de lujo total.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica de fondo ligera que sube de volumen en los remates.",
+ "ritmo": "Cambios visuales cada 3 a 5 segundos con graficos o zooms.",
+ "patrones": [
+  "Contraste entre lo que dice la famosa y lo que muestra su vida en redes."
+ ],
+ "lo_mejor": "El momento en que la panelista imita el estres de Candela con el jacuzzi.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico",
+   "en_nuestro_formato": "Ponerle un subtitulo sarcastico a un discurso de un sindicalista diciendo que defiende a los trabajadores mientras se cruza de brazos con pose de aburrido.",
+   "con_un_afin": "Si habla un legislador nuestro, se usa un subtitulo resaltando una frase clave de su propuesta con grafico de aprobacion."
+  }
+ ],
+ "id": "6baO6VJg0Ng",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Con ese estrés cualquiera...😜",
+ "fecha": "2026-09-19T16:00:16Z",
+ "vistas": 2344,
+ "likes": 57,
+ "comentarios": 3,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=6baO6VJg0Ng",
+ "analizado": "2026-12-14T04:19:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,115 @@
+{
+ "es_informe": true,
+ "tema": "Panelistas discuten sobre la fama de Colapinto",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación rápida con música y efectos sobre la discusión del panel"
+  },
+  {
+   "t": 3,
+   "tramo": "desarrollo",
+   "que_pasa": "Horacio opina sobre Colapinto y es interrumpido por los demás"
+  },
+  {
+   "t": 10,
+   "tramo": "escalada",
+   "que_pasa": "Debate cruzado en el piso con chistes gráficos sobre el piloto"
+  },
+  {
+   "t": 58,
+   "tramo": "remate",
+   "que_pasa": "El panel se burla de los carteles de apoyo y cierran con risas"
+  },
+  {
+   "t": 133,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical y humorístico con chistes finales"
+  }
+ ],
+ "apertura": "Arranca con cortes rápidos y carteles sobre la cara de los panelistas para atrapar al espectador desde el segundo uno.",
+ "cierre": "Termina con un corte abrupto de música festiva sobre la risa del panel, cerrando el gag principal.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 2,
+   "disparador": "Horacio pone cara de indignación ante el furor por Colapinto",
+   "preparacion": "Plano cerrado a su cara con anteojos verdes llamativos",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de bocina grave",
+   "texto_pantalla": "COLAPINTO VAMOS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad del abuelo con la exageración del graph",
+   "intensidad": 3
+  },
+  {
+   "t": 10,
+   "dur": 3,
+   "disparador": "Panelista gesticula exageradamente hablando del piloto",
+   "preparacion": "Plano general que se acerca rápido a su cara",
+   "recursos": [
+    "zoom_brusco",
+    "subtitulo_ironico",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de golpe seco",
+   "texto_pantalla": "MUCHOS PROBLEMITAS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Apunta la exageración de la panelista con subtítulos gigantes",
+   "intensidad": 4
+  },
+  {
+   "t": 59,
+   "dur": 3,
+   "disparador": "Panelista muestra un cartel improvisado en su ropa",
+   "preparacion": "Cámara panea hacia su pecho donde dice COLAPA TE AMO",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "sonido de risas de fondo",
+   "texto_pantalla": "COLAPA TE AMO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El cartel bizarro colocado de forma improvisada genera contraste cómico",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop alegre de fondo con golpes de efectos de sonido en cada remate cómico.",
+ "ritmo": "Cambios de plano y recursos visuales cada 2 a 4 segundos, acelerando hacia los remates.",
+ "patrones": [
+  "Contraste entre la postura seria de Horacio y las locuras del resto",
+  "Uso constante de carteles flotantes sobre la cabeza de los panelistas",
+  "Zumos bruscos para resaltar caras de desconcierto"
+ ],
+ "lo_mejor": "El momento en que la panelista muestra el cartel en su pecho mientras Horacio discute furioso.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Hacer zoom a la cara de un legislador opositor mientras contradice un dato económico propio, subtitulándolo con ironía.",
+   "con_un_afin": "Usar el mismo zoom y cartel pero con un diputado oficialista para destacar un logro económico y darle la razón."
+  }
+ ],
+ "id": "sAbs2gWkldo",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¡Aguante Colapinto, Horacio!🤩",
+ "fecha": "2026-09-15T18:00:01Z",
+ "vistas": 2486,
+ "likes": 39,
+ "comentarios": 2,
+ "dur": 97,
+ "url": "https://www.youtube.com/watch?v=sAbs2gWkldo",
+ "analizado": "2026-12-14T02:03:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

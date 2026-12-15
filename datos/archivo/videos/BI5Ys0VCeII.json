@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en el Congreso Nacional durante la Asamblea Legislativa del 1 de marzo de 2023.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 9,
+   "dur": 20,
+   "texto": "Bueno, a mí me pareció un discurso excelente, completo, como corresponde al informe del estado de la nación, porque uno a veces pierde la perspectiva.",
+   "tema": "Balance del discurso presidencial",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Destaca la excelencia de un discurso de apertura de sesiones en un contexto de altísima inflación y crisis económica que derivó en la derrota del oficialismo.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 139,
+   "dur": 13,
+   "texto": "Estamos celebrando 40 años de democracia, pero tenemos que construir igualdad, y construir igualdad requiere entre otras cosas leyes que defiendan a aquellos que necesitan de la protección del Estado",
+   "tema": "Democracia e igualdad",
+   "tipo": "defensa",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "El relato K sobre la igualdad y el rol del Estado choca frontalmente con el posterior ajuste y la desregulación económica implementada por la gestión liberal.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 210,
+   "dur": 20,
+   "texto": "Varias veces se mencionó obras que se hicieron con parte de lo que se recaudó con el aporte solidario, la ley del aporte solidario que en su momento aprobó este Parlamento, de la que tuve el orgullo de ser uno de sus promotores.",
+   "tema": "Aporte solidario",
+   "tipo": "defensa",
+   "dato": "Ley de aporte solidario",
+   "por_que_sirve": "Defiende impuestos extraordinarios que la actual administración considera confiscatorios y destructores de la economía.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 241,
+   "dur": 15,
+   "texto": "Para eso hace falta más universidades, para eso falta más escuelas, para eso hace falta mejores caminos, para eso hace falta más agua potable",
+   "tema": "Falta de infraestructura y servicios",
+   "tipo": "dato",
+   "dato": "",
+   "por_que_sirve": "Enumera necesidades básicas insatisfechas tras años de gestión kirchnerista, reconociendo implícitamente las falencias del Estado presente que defendían.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "BI5Ys0VCeII",
+ "persona": "carlos-heller",
+ "titulo": "NOTA A DIP. CARLOS HELLER - ASAMBLEA LEGISLATIVA 01-03-23",
+ "canal": "Senado Argentina",
+ "fecha": "2023-03-01",
+ "vistas": 183,
+ "dur": 194,
+ "url": "https://www.youtube.com/watch?v=BI5Ys0VCeII",
+ "analizado": "2026-12-14T22:05:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

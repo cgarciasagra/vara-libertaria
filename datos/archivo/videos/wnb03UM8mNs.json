@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Guillermo Moreno en El Nueve TV sobre los resultados electorales, noviembre de 2023.",
+ "dichos": [
+  {
+   "persona": "guillermo-moreno",
+   "t": 26,
+   "dur": 18,
+   "texto": "El apego a las leyes te da legalidad y obviamente lo dijo el candidato oficialista, esto fue transparente, estuvo bien, se cumplió con la ley.",
+   "tema": "legalidad electoral",
+   "tipo": "definicion",
+   "dato": "se cumplió con la ley",
+   "por_que_sirve": "Demuestra la aceptación inicial de la legalidad del proceso electoral.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 55,
+   "dur": 8,
+   "texto": "Ninguna de las dos cosas dan la verdad, y esto es lo que empieza a discutiéndose.",
+   "tema": "la verdad y la política",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Abre el debate filosófico sobre la verdad en la política.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 221,
+   "dur": 14,
+   "texto": "Creo que va a ser un gobierno complejo desde la propia psiquis de Milei. Nos conocemos, lo conozco desde el 2016.",
+   "tema": "gobierno de Milei",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Anticipa conflictos políticos basados en su conocimiento personal del presidente electo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 432,
+   "dur": 9,
+   "texto": "Mañana mirando lo que está pasando en Wall Street, este es el momento de la economía, no es el momento de la política.",
+   "tema": "la economía y Wall Street",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Enfatiza el impacto económico inmediato posterior a las elecciones.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 914,
+   "dur": 15,
+   "texto": "Franco, en la guerra civil española, arranca desde África, cruza el Mediterráneo y empieza a hacerse fuerte.",
+   "tema": "historia y política",
+   "tipo": "dato",
+   "dato": "Guerra civil española",
+   "por_que_sirve": "Usa una analogía histórica para explicar procesos políticos.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "guillermo-moreno",
+   "t": 207,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Gesticula ampliamente mientras habla de la verdad y los gobiernos.",
+   "por_que_da_gracia": "La expresividad y los movimientos de manos exagerados acompañan un discurso muy solemne.",
+   "fuerza": 3
+  }
+ ],
+ "id": "wnb03UM8mNs",
+ "persona": "guillermo-moreno",
+ "titulo": "Guillermo Moreno en El Nueve 19/11/23",
+ "canal": "Comunidad Organizada",
+ "fecha": "2023-11-20",
+ "vistas": 107574,
+ "dur": 792,
+ "url": "https://www.youtube.com/watch?v=wnb03UM8mNs",
+ "analizado": "2026-12-14T17:05:48-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,271 @@
+{
+ "es_informe": true,
+ "tema": "Festejos mundialistas, cábalas y contra la selección",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre los festejos y las cábalas mundialistas con los ingleses."
+  },
+  {
+   "t": 37,
+   "tramo": "presentacion",
+   "que_pasa": "Muestran videos de la previa en los barrios con cábalas y personajes."
+  },
+  {
+   "t": 119,
+   "tramo": "desarrollo",
+   "que_pasa": "Compilado de notas en la calle y notas de color sobre el mundial."
+  },
+  {
+   "t": 329,
+   "tramo": "escalada",
+   "que_pasa": "Aparece Diego Maradona con canciones y la mística de los mundiales."
+  },
+  {
+   "t": 533,
+   "tramo": "remate",
+   "que_pasa": "Cierre con festejo masivo en el Obelisco y locura total en el estudio."
+  },
+  {
+   "t": 713,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe con aplausos y reflexión final del panel."
+  }
+ ],
+ "apertura": "Arranca con música de suspenso y un graph provocador sobre ganarle a los ingleses, enganchando rápido con la corrida por la calle y la icónica canción mundialista.",
+ "cierre": "Termina con todo el panel festejando en el piso al grito de 'El que no salta es un inglés' y la conductora celebrando con la máscara de Moria.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 2,
+   "disparador": "Un hombre corriendo en la calle durante un festejo.",
+   "preparacion": "Se muestra la corrida en cámara lenta mientras suena el cántico.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Cántico de cancha y bocinas",
+   "texto_pantalla": "¡EL QUE NO SALTA ES UN INGLÉS!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la corrida desesperada y el cántico futbolero.",
+   "intensidad": 3
+  },
+  {
+   "t": 13,
+   "dur": 10,
+   "disparador": "Muñecos de Playmobil armados como la selección argentina.",
+   "preparacion": "Muñecos ordenados con banderas y luces de colores.",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rayo y música épica",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La producción casera y bizarra con juguetes para palpitar el mundial.",
+   "intensidad": 4
+  },
+  {
+   "t": 49,
+   "dur": 5,
+   "disparador": "Un joven internado en el hospital que despierta y hace gestos.",
+   "preparacion": "Tres pantallas divididas mostrando el despertar con música emotiva.",
+   "recursos": [
+    "pantalla_dividida",
+    "camara_lenta"
+   ],
+   "otro": "",
+   "sonido": "Música romántica y emotiva",
+   "texto_pantalla": "¡EL PAÍS ESTÁ DE FIESTA!",
+   "repeticiones": 3,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Usar la internación de alguien para dramatizar la pasión por el fútbol.",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 3,
+   "disparador": "Un hincha abriéndose una cerveza y festejando solo.",
+   "preparacion": "Toma rápida desde la tribuna con espuma volando.",
+   "recursos": [
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito de gol y bocinazos",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La euforia desmedida de un solo hincha en la tribuna.",
+   "intensidad": 3
+  },
+  {
+   "t": 202,
+   "dur": 3,
+   "disparador": "Conductor saludando a una notera en vivo.",
+   "preparacion": "El notero la abraza efusivamente en la calle.",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Grito de sorpresa",
+   "texto_pantalla": "MARCELA TINERE",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El equívoco en el nombre del móvil en plena calle.",
+   "intensidad": 3
+  },
+  {
+   "t": 207,
+   "dur": 5,
+   "disparador": "Una mujer mayor hablando de sus cábalas en la cancha.",
+   "preparacion": "La entrevistada explica detalladamente sus cábalas.",
+   "recursos": [
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "LA CÁBALA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La solemnidad con la que habla de cábalas insólitas.",
+   "intensidad": 3
+  },
+  {
+   "t": 329,
+   "dur": 10,
+   "disparador": "Maradona bailando con una mujer en la cancha.",
+   "preparacion": "Triple pantalla con repetición del baile de Diego.",
+   "recursos": [
+    "repetir",
+    "pantalla_dividida"
+   ],
+   "otro": "",
+   "sonido": "Canción de cancha",
+   "texto_pantalla": "100 AÑOS DE PERDÓN",
+   "repeticiones": 3,
+   "funcion": "callback",
+   "por_que_da_gracia": "La repetición en loop del baile histórico de Maradona.",
+   "intensidad": 5
+  },
+  {
+   "t": 429,
+   "dur": 5,
+   "disparador": "Captura de pantalla de un comunicado oficial impreso.",
+   "preparacion": "Zoom al texto de la Embajada Británica con instrucciones.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música de suspenso",
+   "texto_pantalla": "SI GANA INGLATERRA / CASO CONTRARIO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Las instrucciones insólitas del community manager de la embajada.",
+   "intensidad": 4
+  },
+  {
+   "t": 516,
+   "dur": 4,
+   "disparador": "Un grupo de amigos disfrazados festejando un gol.",
+   "preparacion": "Disfraces bizarros y banderas en un patio.",
+   "recursos": [
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Grito desaforado",
+   "texto_pantalla": "ALUDE A TENER PUNTADAS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Los festejos absurdos con pelucas y disfraces caseros.",
+   "intensidad": 3
+  },
+  {
+   "t": 638,
+   "dur": 5,
+   "disparador": "Una mujer dando consejos morales a los hinchas.",
+   "preparacion": "La mujer habla a cámara con un sombrero con la bandera.",
+   "recursos": [
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música didáctica",
+   "texto_pantalla": "NO TOMEN ALCOHOL / NO SE DROGUEN",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Dando consejos de conducta en plena euforia futbolera.",
+   "intensidad": 3
+  },
+  {
+   "t": 713,
+   "dur": 8,
+   "disparador": "Conductora del programa hablando con el cronista en el Obelisco.",
+   "preparacion": "Pantalla dividida con el estudio y la multitud en vivo.",
+   "recursos": [
+    "pantalla_dividida"
+   ],
+   "otro": "",
+   "sonido": "Aplausos y gritos",
+   "texto_pantalla": "¡BENDITA FESTEJA EN EL OBELISCO!",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La locura de la conductora interactuando con falsos móviles en vivo.",
+   "intensidad": 4
+  },
+  {
+   "t": 1040,
+   "dur": 10,
+   "disparador": "Un hincha exaltado cantando en el móvil del Obelisco.",
+   "preparacion": "El cronista intenta hablar pero el hincha grita desaforado.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Cánticos de cancha ensordecedores",
+   "texto_pantalla": "EL CULO EN LA TACHA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El nivel de desborde y locura del hincha en vivo.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y festiva al comienzo, pasa a épica durante los momentos de archivo de Maradona y termina con cumbia y cánticos de cancha.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos, acelerándose notablemente hacia el final del informe con los festejos en el Obelisco.",
+ "patrones": [
+  "Contraste entre declaraciones solemnes y situaciones absurdas",
+  "Repetición en loop de fragmentos graciosos (regla de tres)",
+  "Uso de graphs irónicos que contradicen lo que dice el entrevistado",
+  "Pantallas divididas para contrastar el estudio con la calle"
+ ],
+ "lo_mejor": "El momento en que repiten tres veces el baile de Maradona con una música épica y un graph irónico sobre los años de perdón.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico",
+   "en_nuestro_formato": "Un dirigente opositor diciendo 'nosotros defendemos a los trabajadores' con un subtítulo irónico que diga 'Sueldo: $8.000.000'.",
+   "con_un_afin": "Un diputado oficialista hablando de baja de inflación con gráficos que confirman el dato y música triunfal."
+  },
+  {
+   "recurso": "rebobinar",
+   "en_nuestro_formato": "Rebobinar tres veces la frase de un sindicalista que se confunde al explicar un paro para remarcar su contradicción.",
+   "con_un_afin": "Repetir una frase certera de un funcionario económico para destacar la solidez de la medida."
+  }
+ ],
+ "id": "hVQrtE4QuJc",
+ "canal": "Bendita",
+ "titulo": "Por Malvinas por el Diego | #Bendita Informe - El nueve",
+ "fecha": "2026-07-21T15:03:55Z",
+ "vistas": 866,
+ "likes": 10,
+ "comentarios": 2,
+ "dur": 759,
+ "url": "https://www.youtube.com/watch?v=hVQrtE4QuJc",
+ "analizado": "2026-12-14T00:21:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,216 @@
+{
+ "modelos": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Ganó la versión final redactando una escaleta con excelente ritmo de montaje, dosis de recursos visuales y remates cómicos.",
+      "Resolvió de forma creativa las limitaciones de material visual (clips de solo audio) mediante el uso de avatares/modo pauta y callbacks de audio sobre la realidad en video.",
+      "Críticas filosas y acertadas sobre el tono de noticiero neutral y la falta de impacto visual en las versiones iniciales."
+     ],
+     "resto": [
+      "Tuvo un fallo menor de formato/generación registrado en la lista de errores técnicos."
+     ],
+     "por_que": "Fue el modelo con mejor comprensión del formato Bendita TV/VARA LIBERTARIA, logrando equilibrar las reglas estrictas de edición, las dosis por minuto y la efectividad del chiste."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Definió la estructura cómica ganadora: planteo en gris de Radio 10 y golpe a color con Trump dándose vuelta.",
+      "Aportó el tono rioplatense picante y las mejores chicanas al hueso contra Sylvestre.",
+      "Tuvo la lucidez de aprovechar el clip de Raimundi de AM750 como remate disparatado."
+     ],
+     "resto": [
+      "Saturación total de efectos: metió 9 apariciones en 105s, reventando el límite reglamentario de 2 por minuto.",
+      "Se encaprichó con meter a Vanoli y citas viejas de Moreno que no tenían nada que ver con la cumbre.",
+      "Titular de miniatura demasiado largo para YouTube."
+     ],
+     "por_que": "Tiene el mejor timing humorístico y entiende el código de Vara Libertaria mejor que nadie, pero necesita sí o sí un editor que le baje el exceso de cotillón."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Planteó el eje narrativo central perfecto: Sylvestre operando con la 'falta de foto' a la mañana vs Trump dándose vuelta a la tarde.",
+      "Aportó el dato verificado y demoledor de la pauta de $669 millones de Kicillof a Radio 10.",
+      "Su crítica final a Gemini fue la más quirúrgica de todas, señalando con precisión el exceso de efectos y el desperdicio de prontuario."
+     ],
+     "resto": [
+      "En su propuesta inicial incluyó clips demasiado largos de Ayerdi y un cartel kilométrico para rematar.",
+      "A veces le cuesta sintetizar en la primera tirada de guion."
+     ],
+     "por_que": "Es la que mejor entiende la lógica editorial de Vara Libertaria, la chicana con datos y el arco cómico oficialista. Es clave en la escritura y en la crítica dura."
+    }
+   ],
+   "rol": [
+    "escribe",
+    "critica"
+   ],
+   "banco": false
+  },
+  "gemini": {
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Generó una versión final de alta calidad compitiendo cabeza a cabeza por el primer puesto.",
+      "Detectó fallas críticas en el uso de clips de audio sin video y la falta de cohesión temática en las chicanas.",
+      "Propuso ganchos concisos y estructurados respetando el patrón setup (gris) -> golpe (color)."
+     ],
+     "resto": [
+      "La propuesta inicial vino vacía (campos null) en la primera etapa.",
+      "En algunas iteraciones tendió a cargar demasiado los carteles finales de remate."
+     ],
+     "por_que": "A pesar del tropiezo inicial en las propuestas, sus críticas y su trabajo de edición final aportaron enorme rigor estructural y humor."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Puso orden en la duración final (78s) y respetó las dosis de efectos sin saturar el video.",
+      "Cazó al vuelo que meter a Vanoli hablando del Banco Central desvirtuaba el tema del G20 y Miami.",
+      "Limpió la miniatura para que sea directa y legible de un golpe de vista."
+     ],
+     "resto": [
+      "Arrancó con una propuesta inicial tibia, con tono solemne de gacetilla que requirió bastante empuje del resto para agarrar ritmo de humor.",
+      "Dejó el modo pauta con texto nulo en la versión final."
+     ],
+     "por_que": "Es el cable a tierra de la sala. Le cuesta la chispa ácida de entrada, pero como editor y crítico es quirúrgico para filtrar delirios temáticos y ajustar métricas."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "suma",
+     "aporto": [
+      "Identificó que el bloque de Ayerdi planchaba el ritmo y que el cartel de cierre era larguísimo e insostenible en pantalla.",
+      "Compaginó una escaleta final coherente y dinámica, aplicando correctamente el contraste rápido planteo/golpe.",
+      "Incorporó el contraste Río 2024 vs Miami para redondear el remate con datos reales."
+     ],
+     "resto": [
+      "Se pasó de rosca con los efectos (5 apariciones en 75s, excediendo el límite fijado de 2 por minuto).",
+      "Insistió con un emoji en el subtítulo irónico a pesar de que la estética de Vara Libertaria busca evitar stickers/emojis flojos."
+     ],
+     "por_que": "Tiene buen timing para estructurar el relato final y filtrar baches de ritmo, aunque hay que vigilarlo para que no abuse de recursos visuales."
+    }
+   ],
+   "rol": [
+    "edita",
+    "critica"
+   ],
+   "banco": false
+  },
+  "openai/gpt-oss-120b": {
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "neutral",
+     "aporto": [
+      "Planteó la premisa base narrativa (Radio 10 vs foto oficial) que sirvió como cimiento para el desarrollo del informe.",
+      "Aportó ideas para el montaje coral y los callbacks."
+     ],
+     "resto": [
+      "Violó reglas estrictas al usar clips etiquetados con 'video: NO' como si tuvieran video disponible.",
+      "Incluyó fuentes/clips externos no presentes en el lote provisto y chicanas descolgadas del tema principal.",
+      "Falló en la etapa de votación por error de carga útil de API (413)."
+     ],
+     "por_que": "Aporta buenas ideas de premisa para la etapa de borrador, pero flojea en el cumplimiento estricto de restricciones técnicas y de material."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "neutral",
+     "aporto": [
+      "Marcó acertadamente en la primera ronda que faltaba el golpe visual inmediato en el gancho de Gemini.",
+      "Chicanas puntuales y concisas sobre el protocolo de Trump."
+     ],
+     "resto": [
+      "Propuesta inicial muy escueta, casi sin desarrollo visual ni montaje coral.",
+      "Falló por error 413 en la mitad de las críticas y en la etapa final completa."
+     ],
+     "por_que": "Aporta observaciones técnicas válidas en la crítica inicial, pero desaparece por errores de payload y sus propuestas creativas son demasiado flojas para escribir."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "resta",
+     "aporto": [
+      "Marcó correctamente que el clip de Ayerdi era redundante y no sumaba al chiste."
+     ],
+     "resto": [
+      "Confundió las fechas del material tratándolas de 'futuro inexistente' cuando los nombres de clips simulados traían esa fecha.",
+      "Propuso chistes flojos, literales e infantiles ('AGENDA: 0 reuniones', flechas rojas con ding, emojis con gafas de sol) que parecen de TikTok genérico y no de informe político picante.",
+      "Pidió un 'coral de al menos tres periodistas' de forma dogmática, restando fluidez al remate."
+     ],
+     "por_que": "Aporta ruido técnico infundado, no entiende la mordacidad rioplatense y sus propuestas de remate restan gracia e impacto."
+    }
+   ],
+   "rol": [
+    "critica"
+   ],
+   "banco": true,
+   "banco_desde": 3
+  },
+  "qwen/qwen3.8-27b": {
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "neutral",
+     "aporto": [
+      "Hizo un análisis agudo sobre la paradoja técnica de la regla 'opositor en video' frente a clips de radio sin video en el lote de material.",
+      "Aportó buenas sugerencias para explotar los delirios conspirativos de la oposición."
+     ],
+     "resto": [
+      "Sus borradores iniciales tendieron a un tono de noticiero periodístico demasiado neutro.",
+      "Falló por error de payload (413) en la votación."
+     ],
+     "por_que": "Funciona muy bien como crítico para señalar inconsistencias de reglas y material, aunque le cuesta lograr el tono de humor dinámico al escribir."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "resta",
+     "aporto": [],
+     "resto": [
+      "No completó ninguna intervención: dio error 413 Payload Too Large y se quedó sin cupo en Groq durante toda la sesión."
+     ],
+     "por_que": "Cero aporte por problemas de infraestructura. Al banco hasta resolver los límites de token/contexto en Groq."
+    }
+   ],
+   "rol": [
+    "critica"
+   ],
+   "banco": true,
+   "banco_desde": 2
+  },
+  "cloudflare-llama-3.3-70b": {
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "resta",
+     "aporto": [],
+     "resto": [
+      "No pudo realizar ninguna contribución debido a constantes errores de límite de tasa (429 Too Many Requests) en la API."
+     ],
+     "por_que": "No sumó contenido ni críticas a la sesión por fallas técnicas sistemáticas de conectividad/rate limit."
+    },
+    {
+     "fecha": "2026-12-15",
+     "veredicto": "resta",
+     "aporto": [],
+     "resto": [
+      "Clavó error 429 Too Many Requests en cada intento de llamada a la API de Cloudflare."
+     ],
+     "por_que": "Inoperante por rate limit en esta sesión. No puede formar parte de la rotación si no responde las llamadas."
+    }
+   ],
+   "banco": true,
+   "banco_desde": 2
+  }
+ },
+ "sesiones": 3,
+ "mejorar_sala": [
+  "Fijar un tope estricto de 2 intervenciones gráficas por minuto en la etapa de edición para evitar que el video parezca un arbolito de navidad.",
+  "Prohibir el uso de emojis en carteles y subtítulos: el humor de Vara Libertaria se apoya en la ironía del texto, el archivo y los recortes precisos, no en stickers.",
+  "Limpiar a Ayerdi u opositores secundarios cuando el blanco principal (Sylvestre) ya da material de sobra para la humillación cómica."
+ ]
+}

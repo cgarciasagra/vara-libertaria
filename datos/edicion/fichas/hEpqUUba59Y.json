@@ -1,0 +1,197 @@
+{
+ "es_informe": true,
+ "tema": "Lali y Tini juntas en el escenario",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del informe con cortina del programa"
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "Lali y Tini cantando juntas vestidas de novia"
+  },
+  {
+   "t": 18,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas opinan sobre el reencuentro"
+  },
+  {
+   "t": 125,
+   "tramo": "escalada",
+   "que_pasa": "Analisis de los mensajes cruzados y el rol del padre de Tini"
+  },
+  {
+   "t": 405,
+   "tramo": "remate",
+   "que_pasa": "Comparacion con la politica y cierre del informe"
+  }
+ ],
+ "apertura": "Arranca con la cortina musical y la estetica visual clasica del programa con la placa del tema, enganchando rapido con imagenes del show de Lali y Tini.",
+ "cierre": "Termina con la vuelta al piso del programa donde los panelistas discuten sobre politica, relaciones y cierran con un chiste rematando la comparacion.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 3,
+   "disparador": "Imagen de Lali y Tini cantando juntas en el escenario",
+   "preparacion": "Se muestra un plano corto de ambas artistas en pantalla dividida mientras un perro en el estudio mira serio",
+   "recursos": [
+    "pantalla_dividida",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito de perro de fondo",
+   "texto_pantalla": "¡LALI Y TINI CERRARON LA GRIETA!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Contasta la solemnidad del evento con la reaccion absurda de un perro con bandana",
+   "intensidad": 3
+  },
+  {
+   "t": 42,
+   "dur": 5,
+   "disparador": "Panelista hablando con ironia sobre el marketing de las artistas",
+   "preparacion": "Muestra rapida de recortes de revistas y juguetes con la cara de las cantantes",
+   "recursos": [
+    "zoom_brusco",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rayo",
+   "texto_pantalla": "¡LALI Y TINI CERRARON LA GRIETA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa elementos infantiles para burlarse de la operacion de marketing de la rivalidad",
+   "intensidad": 4
+  },
+  {
+   "t": 124,
+   "dur": 4,
+   "disparador": "Panelista pidiendo ver el video del discurso",
+   "preparacion": "Corte abrupto a un panelista señalando a la pantalla con seriedad exagerada",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Musica de suspenso",
+   "texto_pantalla": "¡LALI Y TINI CERRARON LA GRIETA!",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Trata un tema de chimentos con la seriedad de un informe geopolitico",
+   "intensidad": 3
+  },
+  {
+   "t": 211,
+   "dur": 3,
+   "disparador": "Hinchas de River cantando en la cancha",
+   "preparacion": "Corte a un hincha con piluso arengando desaforado",
+   "recursos": [
+    "corte_a_archivo",
+    "acelerar"
+   ],
+   "otro": "",
+   "sonido": "Bochinche de tribuna",
+   "texto_pantalla": "¡TINI SE LO DEDICO AL PADRE!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Mezcla la interna pop con la pasion futbolera irracional",
+   "intensidad": 4
+  },
+  {
+   "t": 328,
+   "dur": 6,
+   "disparador": "Tini y Lali besandose en el escenario con un guitarrista",
+   "preparacion": "Secuencia en camara lenta del beso con aplausos de fondo",
+   "recursos": [
+    "camara_lenta",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Musica romantica exagerada",
+   "texto_pantalla": "¡TINI SE LO DEDICO AL PADRE!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La puesta en escena operistica de las cantantes queda ridiculizada por la musica romantica berreta",
+   "intensidad": 5
+  },
+  {
+   "t": 504,
+   "dur": 6,
+   "disparador": "Fanatico entrevistado en la calle diciendo 'mi amo loli'",
+   "preparacion": "Entrevista callejera a fans desorientados que balbucean",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Silencio antes del remate",
+   "texto_pantalla": "PERO MI AMO LOLI",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Deja expuesto al fanatico fanatico que no sabe ni que responder",
+   "intensidad": 4
+  },
+  {
+   "t": 632,
+   "dur": 4,
+   "disparador": "Panelista imitador haciendo un chiste sobre el estudio",
+   "preparacion": "Aparicion repentina de un panelista disfrazado gritando a la camara",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito de sorpresa",
+   "texto_pantalla": "¡LALI Y TINI CERRARON LA GRIETA!",
+   "repeticiones": 0,
+   "funcion": "callback",
+   "por_que_da_gracia": "Rompe el clima con una caracterizacion bizarra totalmente fuera de contexto",
+   "intensidad": 4
+  },
+  {
+   "t": 708,
+   "dur": 4,
+   "disparador": "Conductora hablando gesticulando con los brazos abiertos",
+   "preparacion": "La conductora camina por el estudio imitando un discurso politico",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Aplausos enlatados",
+   "texto_pantalla": "¡LALI Y TINI CERRARON LA GRIETA!",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Lleva el conflicto de las cantantes al plano de la politica partidaria con total liviandad",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica pop electronica al inicio, pasa a melodias de suspenso en los debates de panel y remata con cumbia y temas romanticos ironicos.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 o 4 segundos; se acelera notablemente en el ultimo tramo con la acumulacion de archivos.",
+ "patrones": [
+  "Contraste entre la seriedad de los panelistas y lo frivolo del tema",
+  "Uso sistematico de recortes de archivo para contradecir lo que dicen en vivo",
+  "Regla de tres en las opiniones cruzadas de los invitados"
+ ],
+ "lo_mejor": "El momento en que mezclan el beso en el escenario con imagenes de hinchas de futbol festejando en la tribuna con musica romantica.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo + subtitulo_ironico",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor prometiendo austeridad en TV cortando de golpe con un archivo de el mismo viajando en avion privado, con subtitulo ironico 'Austeridad para todos menos para mi'.",
+   "con_un_afin": "Mostrar a un legislador nuestro defendiendo el equilibrio fiscal y sumar un grafico animado de un cohete subiendo para darle la razon con humor celebratorio."
+  }
+ ],
+ "id": "hEpqUUba59Y",
+ "canal": "Bendita",
+ "titulo": "Por fin juntas | #Bendita Informe - El nueve",
+ "fecha": "2026-09-29T13:00:06Z",
+ "vistas": 2209,
+ "likes": 18,
+ "comentarios": 0,
+ "dur": 600,
+ "url": "https://www.youtube.com/watch?v=hEpqUUba59Y",
+ "analizado": "2026-12-14T00:17:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

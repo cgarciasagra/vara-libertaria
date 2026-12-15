@@ -1,0 +1,63 @@
+{
+"id": "observador-20261214-145914",
+"fecha": "2026-12-14T14:59:14-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 14/12 a las 14:58",
+"resumen": "El programa aborda la inseguridad y la corrupción en la Policía Bonaerense a raíz del caso de Ramiro, un niño de 10 años baleado en San Fernando. Se discuten las coimas para elegir comisarías, el negocio de las horas extra y los vínculos sospechosos de la fiscal del caso.",
+"hablantes": [
+"Franco Mercuriali (conductor)",
+"Un columnista (Tomás)",
+"Gustavo (periodista en móviles/exteriores)"
+],
+"argumentos": [
+{
+"tesis": "La Policía Bonaerense y el sistema de seguridad en la provincia sufren de corrupción estructural y encubrimiento.",
+"quien": "Franco Mercuriali y columnistas",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Sueldo base de menos de un millón de pesos",
+"La fiscal Cecilia Corfil es esposa de un comisario"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:46",
+"fin": "18:02",
+"quien": "Franco Mercuriali",
+"cita": "La fiscal que está investigando el caso es Cecilia Corfil, que tomó las primeras determinaciones. El tema es que Cecilia Corfil es mujer de un comisario de la policía bonaerense. Ya tenés un problema ahí.",
+"tipo": "dato",
+"tema": "Fiscal investiga corrupción policial y es esposa de comisario",
+"por_que_explota": "Muestra la impunidad y los nexos turbios en la justicia y la policía bonaerense de Kicillof.",
+"respuesta_posible": "La casta judicial y policial cuidándose entre ellos en la Provincia.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1066.0,
+"fin_s": 1082.0,
+"clip": "clip-observador-20261214-1459-0"
+},
+{
+"inicio": "19:24",
+"fin": "19:59",
+"quien": "un columnista",
+"cita": "Por ejemplo, los policías pueden, y hay de hecho investigaciones al respecto, pagar un porcentaje de su sueldo, Es decir, hablamos de un sueldo base de menos de un millón de pesos, para ir a una mejor comisaría.",
+"tipo": "dato",
+"tema": "Policías pagan coimas para elegir comisaría",
+"por_que_explota": "Expone el nivel de corrupción estructural dentro de la Bonaerense.",
+"respuesta_posible": "Un antro de corrupción sostenido durante décadas en la provincia de Buenos Aires.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1164.0,
+"fin_s": 1199.0,
+"clip": "clip-observador-20261214-1459-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

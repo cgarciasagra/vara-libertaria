@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "Mario Pergolini llorando en televisión y panelistas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Grilla de presentación y título del resumen"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Nota sobre Pergolini llorando y debate en el panel"
+  },
+  {
+   "t": 46,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre la diseñadora que no da notas"
+  },
+  {
+   "t": 106,
+   "tramo": "remate",
+   "que_pasa": "Página de humor sobre Tranquilino el barman"
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa y agradecimientos"
+  }
+ ],
+ "apertura": "Arranca con diseño de grilla gráfica estilo revista y placas con las fotos de los panelistas, generando expectativa con música rápida y estética pop retro.",
+ "cierre": "Termina con la conductora Edith Hermida saludando a todo el equipo y técnicos con una gran ovación y coro festivo.",
+ "chistes": [
+  {
+   "t": 20,
+   "dur": 6,
+   "disparador": "Edith dice que le gusta Mario pero más el veterano que se emociona",
+   "preparacion": "Placa en pantalla sobre los gustos de Edith",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "burbuja de diálogo de historieta",
+   "sonido": "efecto de chiste visual",
+   "texto_pantalla": "ME GUSTA ESTE MARIO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Visualiza de forma exagerada y cómica el pensamiento de la conductora.",
+   "intensidad": 3
+  },
+  {
+   "t": 42,
+   "dur": 5,
+   "disparador": "Tamara dice que le molestan las emociones en general y más las de Pergolini",
+   "preparacion": "Zoom brusco a la cara de Tamara gesticulando",
+   "recursos": [
+    "zoom_brusco",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "burbuja de explosión",
+   "sonido": "efecto de estallido",
+   "texto_pantalla": "¡ME MOLESTAN!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la reacción exagerada de rechazo con un globo de historieta punzante.",
+   "intensidad": 4
+  },
+  {
+   "t": 102,
+   "dur": 4,
+   "disparador": "Guille cuenta que Marian Saud convoca gente para su cafecito",
+   "preparacion": "Zoom brusco y risas del panel",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "burbuja de historieta con golpe",
+   "sonido": "efecto ¡PAM!",
+   "texto_pantalla": "¡PAM!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Remata con un golpe de sonido y cartel la humorada sobre la convocatoria.",
+   "intensidad": 3
+  },
+  {
+   "t": 126,
+   "dur": 4,
+   "disparador": "Tranquilino cuenta el chiste de la piña colada",
+   "preparacion": "Primer plano de Tranquilino con peluca desarreglada explicando el bar",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "burbuja de exclamación gigante",
+   "sonido": "efecto de sorpresa",
+   "texto_pantalla": "¡PIÑA COLADA!",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El remate del chiste de humor absurdo se corona con un cartel exagerado.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música pop y rock pop animada de fondo durante todo el programa, con efectos musicales breves para remarcar los chistes.",
+ "ritmo": "Cambios de plano y efectos visuales cada 3 a 5 segundos, con mayor dinamismo en los momentos de debate cruzado.",
+ "patrones": [
+  "Uso de globos de historieta amarillos con onomatopeyas",
+  "Zooms bruscos a las caras de los panelistas",
+  "Placas temáticas tituladas por páginas de revista"
+ ],
+ "lo_mejor": "El gag de Tranquilino el barman con la caracterización exagerada y el remate con la piña colada.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y grafico_sobreimpreso con burbuja de historieta",
+   "en_nuestro_formato": "Se le hace zoom brusco a un dirigente opositor diciendo 'no hay plata' y se le agrega un cartel de historieta con la contradicción.",
+   "con_un_afin": "A un legislador oficialista explicando la ley se le pone un gráfico limpio de aprobación y música épica sin burlas."
+  }
+ ],
+ "id": "R4wjGgCheGA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del viernes 27 de noviembre: ¡Pergolini no para de llorar!",
+ "fecha": "2026-11-28T02:16:12Z",
+ "vistas": 922,
+ "likes": 21,
+ "comentarios": 2,
+ "dur": 115,
+ "url": "https://www.youtube.com/watch?v=R4wjGgCheGA",
+ "analizado": "2026-12-14T06:55:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

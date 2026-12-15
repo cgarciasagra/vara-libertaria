@@ -1,0 +1,134 @@
+{
+ "es_informe": true,
+ "tema": "El supuesto romance de Mauro Icardi y Natasha Rey",
+ "estructura": [
+  {
+   "t": 210,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la supuesta infidelidad de Mauro Icardi."
+  },
+  {
+   "t": 321,
+   "tramo": "desarrollo",
+   "que_pasa": "Testimonios cruzados y declaraciones de los protagonistas en redes y TV."
+  },
+  {
+   "t": 441,
+   "tramo": "escalada",
+   "que_pasa": "Muestra del chat polémico y los supuestos videos enviados por Icardi."
+  },
+  {
+   "t": 616,
+   "tramo": "remate",
+   "que_pasa": "Debate en paneles televisivos y conclusiones humorísticas del informe."
+  },
+  {
+   "t": 945,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical y humorístico con el tono clásico del programa."
+  }
+ ],
+ "apertura": "Arranca con un meme musical y un paneo acelerado sobre el muñeco de Mauro Icardi en el decorado, enganchando con la música pegadiza y la promesa de un escándalo insólito.",
+ "cierre": "Termina con la cortina musical del programa y los muñecos de los panelistas bailando, dejando una sensación de vértigo humorístico.",
+ "chistes": [
+  {
+   "t": 210,
+   "dur": 4,
+   "disparador": "¿Y Icardi, vos sos manicero?",
+   "preparacion": "Plano medio del notero con cara de asombro y zócalo con preguntas absurdas.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto de bocina y risas de fondo",
+   "texto_pantalla": "¿¡ICARDI INFIEL Y MANICERO!?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad de una supuesta infidelidad con un apodo insólito y gráfico.",
+   "intensidad": 4
+  },
+  {
+   "t": 441,
+   "dur": 5,
+   "disparador": "Lectura del chat donde la supuesta amante expone las pruebas.",
+   "preparacion": "Zoom lento sobre la captura de pantalla con los mensajes tapados y luego destapados.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "suspenso musical cortado por un 'pip'",
+   "texto_pantalla": "La última cokacola... Te la hacen culera... Traka...",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre el tono amenazante y el vocabulario coloquial bizarro.",
+   "intensidad": 5
+  },
+  {
+   "t": 619,
+   "dur": 6,
+   "disparador": "Natasha Rey pidiendo a todos que graben la pantalla.",
+   "preparacion": "Primer plano de la protagonista suplicando que difundan el video antes de que se lo bajen.",
+   "recursos": [
+    "rebobinar",
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto de rebobinado de cinta",
+   "texto_pantalla": "VOY A SUBIR EL VIDEO",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Muestra la desesperación por la fama en redes sociales de forma patética.",
+   "intensidad": 5
+  },
+  {
+   "t": 945,
+   "dur": 6,
+   "disparador": "Comentarios sobre las chetas de zona norte y sus manías.",
+   "preparacion": "Recorte de una ficción con mujeres quejándose de sus empleadas domésticas.",
+   "recursos": [
+    "corte_a_archivo",
+    "musica_contraste",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "música de telenovela dramática",
+   "texto_pantalla": "¡LAS CHETAS DE ZONA NORTE COMO LOCAS!",
+   "repeticiones": 0,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "Banaliza un problema menor llevándolo al nivel de tragedia nacional.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música electrónica pop y pegadiza en los bloques, con cortes repentinos de música de suspenso o romántica según el gag.",
+ "ritmo": "Cambios de plano y recursos gráficos cada 2 o 3 segundos; velocidad sostenida que se acelera sobre el final de cada bloque.",
+ "patrones": [
+  "Regla de tres en los testimonios de los panelistas",
+  "Escalada desde la sospecha menor hasta la amenaza de apocalipsis en redes",
+  "Contraste entre archivo formal y zócalos delirantes",
+  "Callback constante al muñeco de Icardi con maníes"
+ ],
+ "lo_mejor": "El montaje que cruza los chats con capturas de pantalla de la ficción 'Vidas Negras' para mofarse de los modismos chetos, logrando un paralelismo perfecto y desopilante.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "Se usa para mostrar una contradicción de un dirigente opositor (ej: Massa hablando de inflación), congelando su cara justo en el momento de la mentira con un zócalo irónico.",
+   "con_un_afin": "Cuando habla un funcionario propio, se usa un zoom_in suave acompañado de música épica para remarcar un acierto de gestión o una frase contundente."
+  }
+ ],
+ "id": "KNBotVyNvCw",
+ "canal": "Bendita",
+ "titulo": "¡Todos con parte de enfermo! | #Bendita Completo 24/07 - El nueve",
+ "fecha": "2025-07-26T00:03:14Z",
+ "vistas": 30772,
+ "likes": 335,
+ "comentarios": 154,
+ "dur": 1188,
+ "url": "https://www.youtube.com/watch?v=KNBotVyNvCw",
+ "analizado": "2026-12-13T22:13:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

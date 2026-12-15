@@ -1,0 +1,63 @@
+{
+ "habla": false,
+ "contexto": "Acto de cierre de campaña de Unión por la Patria en el Luna Park, Buenos Aires (octubre de 2023).",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 39,
+   "dur": 7,
+   "texto": "Gracias, queridos compañeros, queridas compañeras...",
+   "tema": "Agradecimiento a militantes",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra el tono discursivo típico de campaña antes de la derrota en el balotaje.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 116,
+   "dur": 6,
+   "texto": "Hoy vengo en primer lugar a acompañar a un apasionado...",
+   "tema": "Apoyo a Leandro Santoro",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Elogia a Santoro en la previa de las elecciones porteñas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 118,
+   "dur": 5,
+   "texto": "Cueste lo que cueste, el domingo tenemos que ganar",
+   "tema": "Llamado a ganar las elecciones",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Slogan de campaña muy repetido que contrasta con el resultado electoral posterior.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 139,
+   "dur": 4,
+   "tipo": "gestos",
+   "que_pasa": "Massa hace una broma sobre el tamaño de Leandro Santoro y la gente en la tribuna se ríe.",
+   "por_que_da_gracia": "La reacción del público y la complicidad en el chiste interno quedan expuestas en primer plano.",
+   "fuerza": 3
+  }
+ ],
+ "id": "RUQpSuMEE1s",
+ "persona": "leandro-santoro",
+ "titulo": "Sergio Massa: \"Santoro es un creativo en búsqueda de soluciones\"",
+ "canal": "Crónica TV",
+ "fecha": "2023-10-19",
+ "vistas": 19396,
+ "dur": 201,
+ "url": "https://www.youtube.com/watch?v=RUQpSuMEE1s",
+ "analizado": "2026-12-14T09:32:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

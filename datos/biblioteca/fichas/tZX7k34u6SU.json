@@ -1,0 +1,146 @@
+{
+ "tema": "Entrevista a una emprendedora y docente que votó a Javier Milei y, a pesar de sus dificultades económicas actuales, lo sigue apoyando",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Votó a Milei, trabaja como emprendedora, le cuesta llegar a fin de mes y lo sigue apoyando",
+  "visual": "Primer plano en blanco y negro de una mujer entrevistada con un micrófono con el logo de 'd'",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera curiosidad e indignación inmediata al contraponer una situación económica difícil con el apoyo político inquebrantable a un gobierno criticado por su impacto social."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Texto en pantalla resume la paradoja de la entrevistada."
+  },
+  {
+   "seg": 1,
+   "funcion": "contexto",
+   "que_pasa": "La mujer explica que le cuesta llegar a fin de mes pero votó por el cambio y sigue apostando."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Diálogo sobre la dificultad de las vacaciones y la situación económica."
+  },
+  {
+   "seg": 40,
+   "funcion": "escalada",
+   "que_pasa": "La entrevistada revela que es docente de Río Negro con licencia sin goce de haberes y emprendedora de artesanías."
+  },
+  {
+   "seg": 137,
+   "funcion": "remate",
+   "que_pasa": "La mujer destaca lo que le gustó del gobierno (cortar privilegios y medidas de salud/YPF), generando rechazo en la audiencia opositora."
+  },
+  {
+   "seg": 157,
+   "funcion": "cierre",
+   "que_pasa": "Fin de la entrevista con reflexiones sobre convenios con YPF y la postura del gobierno."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 118,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Entrevistada con tono calmo y reflexivo; entrevistadora neutral."
+ },
+ "recursos": [
+  "filtro en blanco y negro",
+  "texto grande en pantalla con subtitulado de zócalo",
+  "micrófono institucional con isotipo 'd'",
+  "cortes de edición enfocados en las reacciones"
+ ],
+ "tono": "Crítico, periodístico, polarizante",
+ "remate": "El último convenio que hizo con IPF",
+ "que_comentan": "Indignación masiva de votantes opositores hacia la entrevistada por considerarla 'ignorante' o 'víctima de la propaganda', cuestionando especialmente su rol como docente y su apoyo a pesar de la crisis.",
+ "formula": "Entrevista a un votante en contradicción + texto en pantalla con su paradoja + debate en comentarios sobre la ignorancia política",
+ "por_que_funciono": [
+  "Genera un profundo sentimiento de incredulidad e indignación en el electorado opositor al ver a una persona afectada económicamente defender las medidas.",
+  "Toca un tema sumamente sensible (la clase media, el costo de vida, la educación y los emprendedores).",
+  "Utiliza subtítulos en pantalla muy claros y directos que resumen el conflicto desde el segundo cero."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Actualmente me cuesta llegar a fin de mes como emprendedora.\n[0:04] ¿En su momento apoyaste este proyecto, apoyaste a Javier Milei?\n[0:07] Sí, yo lo voté. Voté al cambio y sigo apostando por eso.\n[0:16] ¿Te vas de vacaciones?\n[0:17] Ojalá. Estamos ahí, estamos viendo. Está complicada la situación.\n[0:41] Yo soy de la provincia de Río Negro y estoy acá radicada hace 3 años. Ahora de noche docente.\n[0:47] ¿Cómo está tu situación económica como docente para llegar a fin de mes?\n[0:50] Yo ahora estoy con una licencia sin goce de haberes y soy emprendedor hasta que me pueda reincorporar a mi trabajo como docente.\n[1:37] Lo que más me encantó... que se cortaron estos de que cobran de arriba y no trabajan... a los famosos ñoquis.",
+ "afirmaciones": [
+  {
+   "texto": "Se cortaron estos de que cobran de arriba y no trabajan, a los famosos ñoquis",
+   "quien": "La entrevistada",
+   "minuto": "1:37",
+   "dato": "Supuesta eliminación masiva de ñoquis",
+   "se_puede_contrastar": true,
+   "con_que": "Informes oficiales de empleo público y bajas en el Estado"
+  },
+  {
+   "texto": "Aportó nuevas alternativas para la salud que está bueno",
+   "quien": "La entrevistada",
+   "minuto": "1:48",
+   "dato": "Nuevas alternativas en salud del gobierno actual",
+   "se_puede_contrastar": true,
+   "con_que": "Datos del Ministerio de Salud y estadísticas de gestión sanitaria"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Se votó al cambio y se sigue apoyando a pesar de las dificultades porque se eliminaron privilegios de la casta y ñoquis",
+   "quien": "La entrevistada",
+   "datos_citados": [
+    "Corte de privilegios estatales",
+    "Convenios y medidas generales"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La contradicción de la docente/emprendedora que sufre la crisis pero defiende las medidas del gobierno.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores y autodenominados críticos",
+    "que_los_enoja": "La supuesta ignorancia de la entrevistada, el hecho de ser docente y sostener contradicciones argumentales, y la normalización de la crisis.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Tratan a la entrevistada de ignorante, 'liverboba', víctima de la propaganda o insinúan que le falta capacidad de razonamiento crítico.",
+  "pelea": "Discusión sobre la educación pública, la idoneidad docente y si el relato oficial condice con la realidad económica de los trabajadores independientes.",
+  "palabras_del_publico": [
+   "sociedad mediocre",
+   "verdugo",
+   "shampoo con instrucciones",
+   "víctima de la propaganda",
+   "papada con patas",
+   "docente un peligro",
+   "liverboba"
+  ],
+  "que_se_compartte": "La frase inicial de la contradicción y la justificación final sobre los 'ñoquis' y YPF.",
+  "humor": "Ironías sobre la educación, el uso de licencias docentes prolongadas y comparaciones sarcásticas sobre la inteligencia de la entrevistada."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Perfil de una mujer joven (la entrevistadora) hablando con un micrófono azul",
+  "encuadre": "Primer plano lateral",
+  "colores": "Azul oscuro, blanco y tonos oscuros",
+  "recursos": [
+   "logo del medio 'd'"
+  ],
+  "por_que_hace_tocar": "Invita a ver el desarrollo de la entrevista generando intriga sobre qué responde la entrevistada ante una pregunta picante."
+ },
+ "id": "tZX7k34u6SU",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "Votó a Milei, es docente, tiene un emprendimiento que no llega a fin de mes y lo sigue bancando 👀",
+ "fecha": "2026-12-05T22:15:25Z",
+ "vistas": 110372,
+ "likes": 2232,
+ "comentarios": 1239,
+ "dur": 119,
+ "formato": "corto",
+ "x": 6.91,
+ "x_debate": 3.79,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=tZX7k34u6SU",
+ "analizado": "2026-12-12T14:39:27-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

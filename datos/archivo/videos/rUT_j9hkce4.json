@@ -1,0 +1,96 @@
+{
+ "habla": true,
+ "contexto": "Archivo histórico de discursos y entrevistas de Cristina Fernández de Kirchner (y dirigentes kirchneristas) a lo largo de 20 años.",
+ "dichos": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 1818,
+   "dur": 7,
+   "texto": "creo, sinceramente, argentinos, que así no se arreglan las cosas",
+   "tema": "protestas del campo",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Demuestra la visión autoritaria frente a la protesta social.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 2648,
+   "dur": 10,
+   "texto": "A partir de mañana tenemos que ponernos a trabajar en función de lo que la gente señale hoy como mensaje.",
+   "tema": "elecciones 2013",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Muestra el discurso de Massa tras ganarle al kirchnerismo en 2013, hoy aliado del espacio.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 3698,
+   "dur": 30,
+   "texto": "No voy a someter a la fuerza política que me dio el honor de ser dos veces presidenta y una vicepresidenta a que la maltraten en período electoral con una candidata condenada, con inhabilitación perpetua...",
+   "tema": "elecciones y causas judiciales",
+   "tipo": "acusacion",
+   "dato": "45 mil millones de dólares del FMI",
+   "por_que_sirve": "Explica su decisión de no ser candidata en 2023 tras su condena en Vialidad.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 3950,
+   "dur": 6,
+   "texto": "A partir de las 00:00 nadie podrá salir",
+   "tema": "cuarentena estricta",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Recuerda las restricciones más duras de la cuarentena de 2020.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 4022,
+   "dur": 7,
+   "texto": "Este presupuesto es prudente y realista",
+   "tema": "presupuesto nacional",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Contasta con la inflación récord y la situación económica actual bajo su gestión.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 1124,
+   "dur": 4,
+   "tipo": "silencio_incomodo",
+   "que_pasa": "Alberto Fernández escucha con cara de aburrimiento y la mano en la mejilla en una cumbre internacional.",
+   "por_que_sirve": "Ideal para reaccionar a discursos largos y aburridos.",
+   "fuerza": 4
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 2634,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Sergio Massa sonriente metiendo el sobre en la urna en 2013.",
+   "por_que_sirve": "Muestra el momento triunfal de la oposición opositora al kirchnerismo.",
+   "fuerza": 4
+  }
+ ],
+ "id": "rUT_j9hkce4",
+ "persona": "cristina-kirchner",
+ "titulo": "20 años de kirchnerismo: auge, consolidación y declive. El documental exclusivo de LA NACION",
+ "canal": "LA NACION",
+ "fecha": "2023-05-25",
+ "vistas": 704815,
+ "dur": 2511,
+ "url": "https://www.youtube.com/watch?v=rUT_j9hkce4",
+ "analizado": "2026-12-14T00:14:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

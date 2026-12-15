@@ -1,0 +1,113 @@
+{
+ "es_informe": true,
+ "tema": "Escaloni llorando y la angustia en el mundo",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Compilation of crying people with emotional music"
+  },
+  {
+   "t": 60,
+   "tramo": "desarrollo",
+   "que_pasa": "Escaloni crying at press conference and people reacting"
+  },
+  {
+   "t": 120,
+   "tramo": "escalada",
+   "que_pasa": "Panels discussing Escaloni's future and contract"
+  },
+  {
+   "t": 200,
+   "tramo": "remate",
+   "que_pasa": "More crying and exaggerated emotional reactions"
+  },
+  {
+   "t": 600,
+   "tramo": "cierre",
+   "que_pasa": "Studio debate and final emotional wrap up"
+  }
+ ],
+ "apertura": "Arranca con una seguidilla rápida de famosos y futbolistas llorando con música ultrasentimental, engancha directo al absurdo de la llorería nacional.",
+ "cierre": "Termina en el piso con el panel discutiendo y riéndose de la exageración colectiva con un cierre irónico.",
+ "chistes": [
+  {
+   "t": 60,
+   "dur": 5,
+   "disparador": "Escaloni se toca la cara en conferencia",
+   "preparacion": "Se muestra al DT con gestos de dolor",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música bajón y llanto",
+   "texto_pantalla": "LLORÉ TODO LO QUE TENÍA QUE LLORAR",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la solemnidad del DT con el meme",
+   "intensidad": 4
+  },
+  {
+   "t": 120,
+   "dur": 4,
+   "disparador": "Pregunta sobre su futuro",
+   "preparacion": "Silencio incómodo del DT",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco",
+   "texto_pantalla": "DESPUÉS VEO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La respuesta displicente ante una pregunta existencial",
+   "intensidad": 3
+  },
+  {
+   "t": 210,
+   "dur": 6,
+   "disparador": "Hombre llorando desconsoladamente",
+   "preparacion": "Plano detalle de la cara de llanto",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grillos",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Llantos desproporcionados por fútbol",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música melancólica que arranca suave y se interrumpe por efectos de sonido cómicos.",
+ "ritmo": "Cambia cada 3 o 4 segundos con cortes rápidos y gráficos sobreimpresos.",
+ "patrones": [
+  "Contraste llanto/comedia",
+  "Repetición de frases clave",
+  "Zoom sobre gestos exagerados"
+ ],
+ "lo_mejor": "El momento en que mezclan el llanto de Escaloni con reacciones de personajes totalmente bizarros.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor dice que la economía va a explotar, congelando su cara con zoom y subtitulando 'confía en mí bro'.",
+   "con_un_afin": "Si habla un funcionario de nuestro lado, se usa zoom para destacar un anuncio de baja de impuestos con música épica."
+  }
+ ],
+ "id": "yx1PziXz9MM",
+ "canal": "Bendita",
+ "titulo": "Se metió una basurita en el ojo | #Bendita Informe - El nueve",
+ "fecha": "2026-07-22T15:00:30Z",
+ "vistas": 831,
+ "likes": 16,
+ "comentarios": 2,
+ "dur": 471,
+ "url": "https://www.youtube.com/watch?v=yx1PziXz9MM",
+ "analizado": "2026-12-14T00:21:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

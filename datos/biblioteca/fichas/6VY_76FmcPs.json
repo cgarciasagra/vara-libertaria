@@ -1,0 +1,100 @@
+{
+ "tema": "Humor e imitaciones en el programa de Olga",
+ "es_politico": false,
+ "gancho": {
+  "texto": "EUGENIO TIRÓ EL MEJOR CHISTE DEL MES",
+  "visual": "Un hombre riendo en un estudio de radio con texto grande superpuesto",
+  "tipo": "humor",
+  "por_que_engancha": "Genera expectativa anticipando un remate humorístico excelente que obliga a quedarse a escuchar el chiste."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Risas y texto en pantalla anunciando el mejor chiste."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "El humorista (imitando a Eugenio) comienza el chiste sobre próstata."
+  },
+  {
+   "seg": 13,
+   "funcion": "escalada",
+   "que_pasa": "Plantea el segundo chiste sobre sed en Praga y boca chica."
+  },
+  {
+   "seg": 23,
+   "funcion": "remate",
+   "que_pasa": "Risas generales en el estudio."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 25,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Voz pausada con tono humorístico e imitación"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto en pantalla",
+  "risas de fondo",
+  "miniatura flotante de personaje"
+ ],
+ "tono": "Humorístico",
+ "remate": "Tengo la boca chica?",
+ "que_comentan": "La gente destaca las reacciones de risa y partes específicas del sketch como 'La boca checa'.",
+ "formula": "gancho con título superlativo + sketch humorístico corto + remate sorpresivo",
+ "por_que_funciono": [
+  "El carisma y la interpretación del humorista",
+  "Las reacciones genuinas de risa de los compañeros en el estudio",
+  "La brevedad y el punchline del chiste"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:02] Dice, lo voy a ayudar con su problema de próstata. Gracias, doctor, me haría muy feliz. Y con este me retiro, es una pregunta, es algo muy lindo. Si [0:17] tengo sed en Praga, tengo la boca chica?",
+ "publico": {
+  "que_dispara": "Las expresiones graciosas y los remates del sketch",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "",
+  "palabras_del_publico": [
+   "Lo quebro al pelado",
+   "Es hermoso",
+   "La boca checa",
+   "Crack pupito"
+  ],
+  "que_se_compartte": "El remate del chiste",
+  "humor": "Risas por las ocurrencias y los chistes de Eugenio"
+ },
+ "miniatura": {
+  "texto": "EUGENIO TIRÓ EL MEJOR CHISTE DEL MES",
+  "palabras": 7,
+  "cara": "Hombre sonriendo a carcajadas",
+  "encuadre": "Plano medio",
+  "colores": "Blanco, negro y rojo",
+  "recursos": [
+   "texto grande en pantalla",
+   "miniatura de personaje animado abajo"
+  ],
+  "por_que_hace_tocar": "Promete un momento extremadamente gracioso con una afirmación contundente"
+ },
+ "id": "6VY_76FmcPs",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "YAYO NO AGUANTÓ LAS LOCURAS DE EUGENIO",
+ "fecha": "2026-11-22T20:00:37Z",
+ "vistas": 242744,
+ "likes": 6533,
+ "comentarios": 27,
+ "dur": 27,
+ "formato": "corto",
+ "x": 5.69,
+ "x_debate": 0.47,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 27,
+ "url": "https://www.youtube.com/watch?v=6VY_76FmcPs",
+ "analizado": "2026-12-13T17:34:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

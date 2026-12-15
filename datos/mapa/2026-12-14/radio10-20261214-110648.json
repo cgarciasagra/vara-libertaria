@@ -1,0 +1,63 @@
+{
+"id": "radio10-20261214-110648",
+"fecha": "2026-12-14T11:06:48-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 11:04",
+"resumen": "En este tramo de Radio 10 se comenta la elección en el club Independiente y la incorporación del Kun Agüero a la lista ganadora. Luego, se realiza una entrevista al abogado Sergio Macaño sobre la causa judicial por corrupción en el PAMI que salpica al diputado nacional Jairo Guzmán.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Sergio Macaño (abogado)"
+],
+"argumentos": [
+{
+"tesis": "El diputado Jairo Guzmán persiguió y echó a trabajadoras del PAMI por denunciar corrupción y uso de recursos para su espacio político.",
+"quien": "Sergio Macaño",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"transferencias por 1 millón 200 mil pesos",
+"facturación de 6 millones 800 mil por un trabajo de un solo día"
+]
+}
+],
+"momentos": [
+{
+"inicio": "08:45",
+"fin": "09:18",
+"quien": "el conductor",
+"cita": "Con lo cual aquí muestra que en sus declaraciones públicas es muy contradictorio el diputado, porque le echa la culpa a un asesor del presidente Milley cuando en realidad está claro y sabido que el que quería manejar y sentirse dueño de los organismos nacionales de Santa Cruz era él. con lo cual ahora echarle culpas a un asesor del presidente o al gobierno provincial en la charla ni disimula Guzmán ni pone otra excusa de por qué charla le dice te echamos porque elevaste la denuncia a la central del PAMI",
+"tipo": "dato",
+"tema": "Denuncian aprietes del diputado Guzmán en el PAMI",
+"por_que_explota": "Involucra directamente a un diputado libertario en presuntas coimas y persecución laboral, generando munición pesada para los opositores.",
+"respuesta_posible": "El kirchnerismo opera operetas mediáticas desde Radio 10 usando causas armadas para ensuciar a los legisladores que apoyan el cambio.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 525.0,
+"fin_s": 558.0,
+"clip": "clip-radio10-20261214-1106-0"
+},
+{
+"inicio": "11:53",
+"fin": "12:35",
+"quien": "el conductor",
+"cita": "Yo no entiendo nada porque me parece medio increíble, pero entiendo que es verdad, que un proveedor le pagó una coima a Kruger mandándole una transferencia bancaria digamos en blanco si así fue es un nivel de de prolijidad y de impunidad porque no se puede creer porque como va a justificar que ha recibido guita",
+"tipo": "indignacion",
+"tema": "Transferencias en blanco por supuestas coimas",
+"por_que_explota": "Muestra un nivel de supuesta torpeza o impunidad insólita en la corrupción denunciada dentro de un organismo estatal.",
+"respuesta_posible": "Si hay pruebas en blanco la justicia tiene que investigar a fondo caiga quien caiga, sin circo político.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 713.0,
+"fin_s": 755.0,
+"clip": "clip-radio10-20261214-1106-1"
+}
+],
+"modelo": "gemini-flash-lite-latest"
+}

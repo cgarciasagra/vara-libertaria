@@ -1,0 +1,156 @@
+{
+ "es_informe": true,
+ "tema": "Premios Idolo Argentina, cobertura y burlas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion animada de Bendita y cortina musical"
+  },
+  {
+   "t": 4,
+   "tramo": "presentacion",
+   "que_pasa": "Introduccion al informe sobre los premios Idolo"
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "Fragmentos de la alfombra roja y los conductores"
+  },
+  {
+   "t": 37,
+   "tramo": "escalada",
+   "que_pasa": "Reacciones del panel y cruces de famosos"
+  },
+  {
+   "t": 120,
+   "tramo": "remate",
+   "que_pasa": "Momentos bizarros de la premiacion y comentarios filosos"
+  },
+  {
+   "t": 355,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe con devolucion en el piso"
+  }
+ ],
+ "apertura": "Arranca con animacion cibernetica y musical pegadiza, generando clima de programa de espectaculos.",
+ "cierre": "Termina volviendo al estudio con el panel opinando y riendose de los premios y los asistentes.",
+ "chistes": [
+  {
+   "t": 48,
+   "dur": 6,
+   "disparador": "Conductor repitiendo tres veces un numero en slow motion",
+   "preparacion": "Pausa la escena y repite la cuenta regresiva con camara lenta y audio deformado",
+   "recursos": [
+    "rebobinar",
+    "camara_lenta",
+    "voz_modificada",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "Voz grave y lenta estirada",
+   "texto_pantalla": "3 2 3 2 3 2",
+   "repeticiones": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Por la exageracion del bucle absurdo en camara lenta",
+   "intensidad": 4
+  },
+  {
+   "t": 122,
+   "dur": 8,
+   "disparador": "Invitada diciendo que no esta nominada",
+   "preparacion": "Zoom brusco y repeticion en bucle de la frase con sticker animado",
+   "recursos": [
+    "zoom_brusco",
+    "repetir",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Efecto de salto",
+   "texto_pantalla": "YO NO ESTOY NOMINADA",
+   "repeticiones": 4,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Reitera una obviedad de forma ciclica hasta volverla comica",
+   "intensidad": 3
+  },
+  {
+   "t": 135,
+   "dur": 10,
+   "disparador": "Insulto al pasar entre famosos",
+   "preparacion": "Cartel gigante en pantalla resaltando el improperio y rebobinado",
+   "recursos": [
+    "rebobinar",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Rayen de disco y pitido",
+   "texto_pantalla": "DALE SORETE...",
+   "repeticiones": 2,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Contrasta la gala cheta con un insulto vulgar inesperado",
+   "intensidad": 5
+  },
+  {
+   "t": 243,
+   "dur": 5,
+   "disparador": "Conductor vestido elegante que saca de apuros a una invitada",
+   "preparacion": "Texto flotante sobre la pantalla marcando la frase desafortunada",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "HAS DESVESTIDO A TODAS MIS AMIGAS",
+   "repeticiones": 2,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "El doble sentido literal en plena alfombra roja",
+   "intensidad": 4
+  },
+  {
+   "t": 401,
+   "dur": 6,
+   "disparador": "Bochorno en la entrega de premios",
+   "preparacion": "Cartel grande y repeticion de la escena con musica epica",
+   "recursos": [
+    "cartel",
+    "musica_contraste",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "Musica de combate",
+   "texto_pantalla": "SAN MAXI LOPEZ CONTRA LAS ICARDEADAS",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Compara un evento pedorro con una gesta heroica",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica electronica de fondo en la apertura, beats pop durante los premios y cumbia sintetizada en los graficos.",
+ "ritmo": "Dinamico; un golpe visual o sonoro cada 3 o 4 segundos, acelerandose hacia el clímax.",
+ "patrones": [
+  "Repeticion en bucle de frases cortas",
+  "Carteles gigantes de texto resaltando furcios",
+  "Contraste entre alfombra roja y comentarios acidos del panel"
+ ],
+ "lo_mejor": "El loop y subtitulado del insulto en la alfombra roja con efecto de rebobinado.",
+ "traslado": [
+  {
+   "recurso": "rebobinar y zoom brusco a furcio",
+   "en_nuestro_formato": "Cuando un dirigente opositor niega la inflacion, se rebobina la imagen tres veces haciendo zoom en su cara mientras tartamudea.",
+   "con_un_afin": "Si habla un diputado oficialista, se usa el zoom y un grafico de apoyo para resaltar la solidez de sus datos sin editar con burla."
+  }
+ ],
+ "id": "COaeLZSqsy4",
+ "canal": "Bendita",
+ "titulo": "Premios nenazos | #Bendita Informe - El nueve",
+ "fecha": "2026-10-30T13:00:26Z",
+ "vistas": 3552,
+ "likes": 22,
+ "comentarios": 1,
+ "dur": 406,
+ "url": "https://www.youtube.com/watch?v=COaeLZSqsy4",
+ "analizado": "2026-12-14T00:14:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Entrevista informal a Wado de Pedro con un grupo de jóvenes (Infobae, mayo de 2023, en campaña electoral previa a las PASO)",
+ "dichos": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 23,
+   "dur": 6,
+   "texto": "estoy muy a favor de la industria del cannabis medicinal en las provincias del norte",
+   "tema": "cannabis medicinal",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Posición sobre regulación del cannabis",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1046,
+   "dur": 8,
+   "texto": "cuando escucho algunas de las propuestas de Milei son justamente las propuestas que ya fracasaron en Argentina",
+   "tema": "critica a Milei",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Cruces discursivos con las propuestas libertarias",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1109,
+   "dur": 8,
+   "texto": "estuve en el 19 y en el 20 de diciembre en la puerta de la Casa Rosada diciéndole que se vayan todos",
+   "tema": "crisis 2001",
+   "tipo": "dato",
+   "dato": "diciembre de 2001 en Plaza de Mayo",
+   "por_que_sirve": "Recuerdo de su rol en la crisis de 2001",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1118,
+   "dur": 10,
+   "texto": "estuve en los 90 en contra del menemismo porque para mí no tenía nada que ver con la revolución productiva",
+   "tema": "critica al menemismo",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Revisionismo histórico sobre los 90",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1128,
+   "dur": 6,
+   "texto": "todas esas frases muy lindas en Argentina terminaron con el 50% de los pobres",
+   "tema": "pobreza en Argentina",
+   "tipo": "dato",
+   "dato": "50% de pobres",
+   "por_que_sirve": "Admite niveles altos de pobreza tras años de gestión kirchnerista",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1810,
+   "dur": 9,
+   "texto": "lo que hicimos nosotros hasta el 2015 fue desendeudar a la Argentina para comenzar un proceso de desarrollo sostenido",
+   "tema": "desendeudamiento K",
+   "tipo": "defensa",
+   "dato": "gestión hasta 2015",
+   "por_que_sirve": "Balance económico del período kirchnerista",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1910,
+   "dur": 17,
+   "texto": "le pedimos primero 100.000 millones de dólares a los fondos de inversión, cuando no teníamos para pagarle, fuimos al Fondo Monetario Internacional, le pedimos 45.000 millones",
+   "tema": "deuda externa y FMI",
+   "tipo": "dato",
+   "dato": "100.000 millones de dólares y 45.000 millones al FMI",
+   "por_que_sirve": "Mención de acuerdos con el FMI y endeudamiento",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 322,
+   "dur": 3,
+   "tipo": "gestjon",
+   "que_pasa": "Wado responde con ironía 'No me comprometas entonces' ante una pregunta picante.",
+   "por_que_da_gracia": "Momento distendido y rápido de complicidad con la audiencia.",
+   "fuerza": 3
+  }
+ ],
+ "id": "UBLrq1HWcY8",
+ "persona": "wado-de-pedro",
+ "titulo": "EDUARDO \"WADO\" DE PEDRO EN #LAENTREVISTAINFORMAL",
+ "canal": "Infobae",
+ "fecha": "2023-05-27",
+ "vistas": 23260,
+ "dur": 1863,
+ "url": "https://www.youtube.com/watch?v=UBLrq1HWcY8",
+ "analizado": "2026-12-14T04:45:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

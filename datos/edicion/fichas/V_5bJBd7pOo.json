@@ -1,0 +1,107 @@
+{
+ "es_informe": false,
+ "tema": "Edith Hermida cuenta su experiencia en un reality de cocina",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Edith Hermida anuncia que va a participar de un reality de cocina"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas comentan y debaten sobre su participación"
+  },
+  {
+   "t": 60,
+   "tramo": "remate",
+   "que_pasa": "Debate sobre las salsas y la personalidad de Edith"
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con Wanda como figura central y chistes del panel"
+  }
+ ],
+ "apertura": "Arranca con Edith gesticulando sorprendida y la placa de ella vestida de chef con una cuchara de madera, generando contraste inmediato entre su nerviosismo y el tono humorístico del programa.",
+ "cierre": "Termina con risas generalizadas del panel y chistes sobre su relación con Wanda Nara, cerrando con un tono distendido y festivo.",
+ "chistes": [
+  {
+   "t": 7,
+   "dur": 3,
+   "disparador": "Edith dice que está practicando para el reality",
+   "preparacion": "Plano medio de Edith hablando y luego corte a panelistas opinando",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio",
+   "texto_pantalla": "ESTOY PRACTICANDO",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El contraste entre la seriedad con la que habla y la sorpresa del panel.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 4,
+   "disparador": "Un perro se cruza en el estudio",
+   "preparacion": "Plano general de la mesa de panelistas donde aparece un perro en suéter",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de sorpresa y risas",
+   "texto_pantalla": "TE PUEDO ASEGURAR",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La intromisión inesperada de una mascota en medio de una discusión seria de cocina.",
+   "intensidad": 4
+  },
+  {
+   "t": 104,
+   "dur": 3,
+   "disparador": "Edith contesta 'eso sí' a una pregunta sobre cocinar rápido",
+   "preparacion": "Intercambio rápido de preguntas y respuestas con Any Ventura",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas y bocina cómica",
+   "texto_pantalla": "UN OMELET",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La espontaneidad y picardía en la respuesta de Edith.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música típica de magazine televisivo de entretenimiento con golpes de efecto y cortinas humorísticas en momentos clave.",
+ "ritmo": "Dinámico, con cambios de plano constantes y cortes rápidos entre los panelistas cada 3 a 5 segundos.",
+ "patrones": [
+  "Contraste entre la teoría de cocinar fácil y la dificultad real",
+  "Interrupciones humorísticas de los panelistas",
+  "Reacciones exageradas de Edith ante la presión"
+ ],
+ "lo_mejor": "La interacción cuando Any Ventura le pregunta sobre cuántas salsas preparó y la reacción de Edith dudando y riéndose.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtítulo irónico y efecto de sonido",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor dice que 'nunca vivió un ajuste' pero se muestran imágenes de su paso por el Estado con sueldos millonarios, subtitulando irónicamente sus contradicciones.",
+   "con_un_afin": "Cuando un funcionario de nuestro gobierno explica un logro económico, se usa para destacar su solvencia y dejar en claro la diferencia con la gestión anterior sin burlas."
+  }
+ ],
+ "id": "V_5bJBd7pOo",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Edith enciende las hornallas🔥",
+ "fecha": "2026-09-02T01:00:25Z",
+ "vistas": 2844,
+ "likes": 109,
+ "comentarios": 5,
+ "dur": 112,
+ "url": "https://www.youtube.com/watch?v=V_5bJBd7pOo",
+ "analizado": "2026-12-14T02:02:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

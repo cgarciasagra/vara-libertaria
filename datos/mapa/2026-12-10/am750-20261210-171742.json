@@ -1,0 +1,103 @@
+{
+"id": "am750-20261210-171742",
+"fecha": "2026-12-10T17:17:42-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 17:17",
+"resumen": "Editorial y apertura del programa 'Damos la vuelta' con motivo de cumplirse tres años de la asunción de Javier Milei. Los conductores realizan un duro descargo contra el gobierno, tildándolo de autoritario y grotesco, e inician una cuenta regresiva de un año para el final del mandato.",
+"hablantes": [
+"Diego García Sáez (conductor)",
+"Balmiro Mainetti (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Javier Milei es el peor de la historia democrática y se sostiene sobre la crueldad.",
+"quien": "Diego García Sáez y Balmiro Mainetti",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"3 años de gobierno",
+"35% de imagen positiva según encuestas",
+"4% de caída en la industria"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:47",
+"fin": "16:12",
+"quien": "Diego García Sáez",
+"cita": "Empezó la cuenta regresiva... la caterva de funcionarios que eligieron este sorete que nos gobierna en algún momento se vaya y que este mal termine",
+"tipo": "indignacion",
+"tema": "Cuenta regresiva y descalificación al gobierno",
+"por_que_explota": "Insulta directamente al presidente y celebra el fin del mandato con un tono sumamente agresivo.",
+"respuesta_posible": "La desesperación opositora ante la estabilidad económica los lleva a desear el fracaso del país.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 947.0,
+"fin_s": 972.0,
+"clip": "clip-am750-20261210-1717-0"
+},
+{
+"inicio": "14:46",
+"fin": "15:11",
+"quien": "Diego García Sáez",
+"cita": "ayer se vivió una escena dantesca patética estábamos viendo como un presidente bajo el agua le quedaban los pelos todos salidos adem que nos damos cuenta que esa curtiembre que tiene arriba la verdad que era rara Y parec qué parecía la película de River Phoenix la del Guas pero la dos El Joker, pero la segunda, la que es malísima.",
+"tipo": "chicana",
+"tema": "Burlas sobre la estética del presidente",
+"por_que_explota": "Genera indignación en los seguidores del gobierno por el nivel de descalificación personal y burla grotesca hacia la figura presidencial.",
+"respuesta_posible": "El ataque personal constante demuestra que no tienen argumentos económicos ni políticos para debatir la gestión.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 886.0,
+"fin_s": 911.0,
+"clip": "clip-am750-20261210-1717-1"
+},
+{
+"inicio": "17:36",
+"fin": "17:59",
+"quien": "Diego García Sáez",
+"cita": "¿Es el peor presidente de la historia? ¿Podríamos catalogarlo así? ¿Podríamos esa ponerla como consigna en estos cuarenta y pico años de democracia en la que no vimos un tipo que sea un mamarracho tal como el que se eligió? A mí me da vergüenza, a mí por momentos tengo todos los sentimientos, vergüenza, asco, lástima, sorpresa, todo, todo, todo lo que es, es mi ley.",
+"tipo": "indignacion",
+"tema": "Debate sobre el peor presidente",
+"por_que_explota": "Intenta instalar bajada de línea extrema deshumanizando al mandatario con adjetivos agraviantes.",
+"respuesta_posible": "Recuerden que asumieron con hiperinflación y déficit récord; el único mamarracho fue la herencia que dejaron.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1056.0,
+"fin_s": 1079.0,
+"clip": "clip-am750-20261210-1717-2"
+},
+{
+"inicio": "19:34",
+"fin": "19:50",
+"quien": "Balmiro Mainetti",
+"cita": "Sumale la crueldad. Me parece que tiene que ver con eso, con la mala intención, con la perversidad, con la crueldad, con la falta de luces absoluta. Para mí todo, absolutamente todo lo de este gobierno está mal.",
+"tipo": "exageracion",
+"tema": "Acusaciones de crueldad y perversidad",
+"por_que_explota": "Etiqueta de 'cruel' una política de orden fiscal que busca sanear la economía, buscando la sensibilidad del oyente.",
+"respuesta_posible": "Cruel era robarse el PBI con la fiesta populista y dejar 50% de pobreza sin que les importe.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1174.0,
+"fin_s": 1190.0,
+"clip": "clip-am750-20261210-1718-3"
+},
+{
+"inicio": "18:21",
+"fin": "18:52",
+"quien": "Balmiro Mainetti",
+"cita": "A tres años, a tres años de la gestión mileísta, yo me atrevo a decir que es el peor presidente desde la llegada de la democracia. Me ha tocado vivir los primeros años de mi vida con gobierno de dictadura y después toda la sucesión de gobiernos democráticos. Tengo como más registro, por edad, del advenimiento de la democracia. Para mí, este señor es el peor presidente de la era democrática aquí en la República Argentina.",
+"tipo": "dato",
+"tema": "Balance comparativo de presidentes democráticos",
+"por_que_explota": "Busca instalar un relato histórico sesgado equiparando la gestión actual con dictaduras o peores crisis.",
+"respuesta_posible": "Comparar un gobierno votado por la mayoría con dictaduras muestra la falta de respeto republicano de los medios opositores.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 1101.0,
+"fin_s": 1132.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

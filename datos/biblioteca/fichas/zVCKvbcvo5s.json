@@ -1,0 +1,114 @@
+{
+ "tema": "Discurso de León XIV ante una multitud eufórica en Argentina con cánticos populares",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¡Olé, olé, olé, León!",
+  "visual": "Primer plano del religioso saludando con micrófono en mano mientras la multitud canta eufórica.",
+  "tipo": "emocion",
+  "por_que_engancha": "Genera impacto inmediato combinando un cántico típico de estadio de fútbol aplicado a una figura religiosa con un marco de multitud impresionante."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Saluda a la multitud y agradece la recepción."
+  },
+  {
+   "seg": 8,
+   "funcion": "contexto",
+   "que_pasa": "Vista aérea de la masiva concurrencia en el evento nocturno."
+  },
+  {
+   "seg": 13,
+   "funcion": "prueba",
+   "que_pasa": "Primer plano del orador sonriendo ante los cánticos."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": " paneo de la multitud coreando el nombre."
+  },
+  {
+   "seg": 44,
+   "funcion": "remate",
+   "que_pasa": "El público ovaciona y el orador agradece nuevamente."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 59,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Tono solemne, pausado y cálido, con agradecimiento efusivo."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "tomas aéreas de drone",
+  "cartel inferior con texto fijo",
+  "efecto de glitch al cierre",
+  "cántico superpuesto"
+ ],
+ "tono": "Entusiasta, religioso, festivo y celebratorio",
+ "remate": "Muchas gracias",
+ "que_comentan": "Dividido entre fieles que celebran la visita y expresan entusiasmo patriótico/religioso, y comentarios críticos o irónicos sobre la figura.",
+ "formula": "Cántico popular masivo + plano aéreo multitudinario + reacción carismática del protagonista",
+ "por_que_funciono": [
+  "Utiliza un formato de estadio aplicándolo a un evento solemne.",
+  "Genera contraste visual entre primer plano íntimo y tomas aéreas masivas.",
+  "Toca fibras emocionales y patrióticas del público objetivo."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Bueno, antes de todo muy buenas noches y gracias. [0:07] Qué maravillosa acogida, una bienvenida que quizás solo Argentina puede dar. Gracias. [0:25] Gracias. [0:57] Muchas gracias.",
+ "publico": {
+  "que_dispara": "El cántico '¡Olé, olé, olé, León!' y la masiva asistencia de jóvenes.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios críticos",
+    "que_los_enoja": "Que traten al Papa/figura religiosa como si fuera una estrella de rock o idolatría excesiva.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten sobre si hay fanatismo religioso o si se trata de una verdadera fiesta cristiana.",
+  "pelea": "Discusión sobre la idolatría vs. la alegría genuina del pueblo argentino.",
+  "palabras_del_publico": [
+   "Argentina es Grande",
+   "Santo Padre",
+   "León",
+   "vllc",
+   "gracias por venir"
+  ],
+  "que_se_compartte": "La magnitud de la convocatoria y la energía de los jóvenes.",
+  "humor": "Ironías sobre la solución de los problemas del país con un discurso."
+ },
+ "miniatura": {
+  "texto": "¡OLÉ, OLÉ, OLÉ, LEÓN!",
+  "palabras": 4,
+  "cara": "Líder religioso sonriendo y saludando con la mano en alto",
+  "encuadre": "Plano medio con multitud de fondo",
+  "colores": "Azul oscuro, rojo carmesí y blanco",
+  "recursos": [
+   "Cruz en la parte superior derecha",
+   "Logo del medio",
+   "Franja inferior con texto destacado"
+  ],
+  "por_que_hace_tocar": "La combinación de una figura central carismática con una multitud imponente de noche genera curiosidad y sentido de evento histórico."
+ },
+ "id": "zVCKvbcvo5s",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🥹🇦🇷 El papa León XIV quedó maravillado con el recibimiento de los argentinos",
+ "fecha": "2026-11-11T02:30:21Z",
+ "vistas": 13131,
+ "likes": 1332,
+ "comentarios": 30,
+ "dur": 66,
+ "formato": "corto",
+ "x": 3.04,
+ "x_debate": 0.39,
+ "tipo_medio": "",
+ "comentarios_leidos": 24,
+ "url": "https://www.youtube.com/watch?v=zVCKvbcvo5s",
+ "analizado": "2026-12-12T08:42:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

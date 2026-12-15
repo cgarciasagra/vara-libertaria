@@ -1,0 +1,143 @@
+{
+ "tema": "Entrevista callejera a un simpatizante oficialista que justifica expresiones violentas contra peronistas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "QUE NO DIGAN QUE EL MENSAJE DE ODIO NO BAJA: \"A LOS PERONEROS HAY QUE PIOLARLOS\"",
+  "visual": "Primer plano de un manifestante con gorra conversando con una periodista en la calle, con un cartel grande en la pantalla que destaca una frase violenta.",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Expone una frase de extrema violencia verbal de un militante oficialista, generando inmediata indignación y curiosidad por ver la justificación del entrevistado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se muestra un clip rápido donde un entrevistado habla de 'piolar' peronistas y entra el zócalo impactante."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "La periodista encara al manifestante y le pide explicaciones sobre la frase viralizada."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "El entrevistado ratifica sus dichos, minimiza la frase y justifica que se trata de algo figurativo en el marco de las elecciones."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "La periodista repregunta sobre el significado literal de 'piolarlos' y el entrevistado compara el acto con 'pegarle a la mujer siendo presidente', bajándole el precio a su propia declaración."
+  },
+  {
+   "seg": 32,
+   "funcion": "remate",
+   "que_pasa": "El entrevistado insiste en que es figurativo y se cierra la nota con la incredulidad del entorno."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 35,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Entrevistado con tono displicente, irónico y provocador; periodista con tono incisivo y firme."
+ },
+ "recursos": [
+  "zócalo permanente con frase textual destacada",
+  "micrófono de medio de comunicación",
+  "plano medio en exteriores"
+ ],
+ "tono": "Denuncia política / Indignación",
+ "remate": "Pero es figurativamente, no es que lo vamos a hablar...",
+ "que_comentan": "Rechazo total y condena social hacia el entrevistado, calificándolo de enfermo, violento y desequilibrado mental, además de criticar al medio y al gobierno.",
+ "formula": "cita textual aberrante del militante + repregunta de la periodista + justificación cínica del entrevistado",
+ "por_que_funciono": [
+  "Exhibe sin filtros el discurso de odio y la violencia verbal de un militante oficialista.",
+  "La actitud cínica del entrevistado al minimizar su propia frase genera un pico de rechazo.",
+  "El contraste entre la gravedad de la declaración y la naturalidad con la que se expresa moviliza a la audiencia a comentar."
+ ],
+ "chicanas": [
+  {
+   "texto": "Peor es pegarle a la mujer siendo presidente, ¿no?",
+   "autor": "Entrevistado",
+   "blanco": "Opositores / Gobierno anterior o actual según se interprete",
+   "minuto": "0:27",
+   "contexto": "Ante el señalamiento de que su mensaje es feo y violento",
+   "tipo": "comparacion",
+   "por_que_funciona": "Desvía el eje de la acusación personal trayendo a colación un escándalo político general para relativizar su propia violencia."
+  }
+ ],
+ "transcripcion": "[0:00] ...nero y hay que piolar. ¿Qué? ¿Qué? [0:03] La GVP, los peroneros hay que piolarlos en el 2027. No entiendo. [0:08] Buscalo en Twitter después, salió en todos lados. La gran pioladera nacional. [0:12] ¿No lo escuchaste? No, no lo escuché. Ah, bueno, vinimos para eso básicamente. [0:16] ¿Qué significa eso? Que a los peroneros hay que piolarlos en las elecciones. ¿Qué significa? Piolarlos, piolarlos. [0:23] Feo el mensaje, ¿no? Y bueno, peor es pegarle a la mujer siendo presidente, ¿no? [0:30] Pero bueno. ¿Peor que violar? Pero es figurativamente, no es que lo vamos a hablar...",
+ "afirmaciones": [
+  {
+   "texto": "A los peroneros hay que piolarlos en el 2027",
+   "quien": "Entrevistado",
+   "minuto": "0:04",
+   "dato": "Llamado a la eliminación o agresión física (piolar) en un plazo electoral",
+   "se_puede_contrastar": false,
+   "con_que": "Leyes contra la apología del delito y la incitación a la violencia"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La violencia verbal y el odio hacia los peroneros se promueven abiertamente en la calle y las redes.",
+   "quien": "Medio / Canal opositor (Revolución Popular)",
+   "datos_citados": [
+    "Declaraciones textuales del militante en vía pública"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La naturalización de la violencia y la frase explícita contra los peronistas por parte de un militante en la calle.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores opositores y críticos del gobierno",
+    "que_los_enoja": "La impunidad con la que se promueve el odio, la apología del delito y la falta de intervención de la justicia y los fiscales.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan problemas psicológicos en el entrevistado, cuestionan su nivel intelectual y critican al espacio político al que representa.",
+  "pelea": "Discusión sobre los límites de la libertad de expresión versus la apología del delito y el hostigamiento político.",
+  "palabras_del_publico": [
+   "enfermos",
+   "violencia",
+   "apología del delito",
+   "psicópata",
+   "fiscales",
+   "asco",
+   "locos peligrosos"
+  ],
+  "que_se_compartte": "La declaración completa del entrevistado y la pregunta sobre la inacción de la justicia frente a los mensajes de odio.",
+  "humor": "Ironías sobre la salud mental del entrevistado y comparaciones con personajes desequilibrados ('alemán', 'le vuela la plomada')."
+ },
+ "miniatura": {
+  "texto": "QUE NO DIGAN QUE EL MENSAJE DE ODIO NO BAJA: \"A LOS PERONEROS HAY QUE PIOLARLOS\"",
+  "palabras": 14,
+  "cara": "Entrevistado con gorra y anteojos gesticulando y periodista con gesto serio sosteniendo el micrófono",
+  "encuadre": "Plano medio con multitud difusa de fondo",
+  "colores": "Azul, blanco, rojo y negro",
+  "recursos": [
+   "logo del canal (RP)",
+   "hora en pantalla",
+   "zócalo institucional azul con texto destacado"
+  ],
+  "por_que_hace_tocar": "Combina una frase extremadamente agresiva explícitamente citada en un título llamativo con la imagen de un rostro en plena confrontación callejera."
+ },
+ "id": "q6N4Dbn8BCM",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "QUE NO DIGAN QUE EL MENSAJE DE ODIO NO BAJA : \" A LOS PERONEROS HAY QUE PIOLARLOS”",
+ "fecha": "2026-12-10T00:00:07Z",
+ "vistas": 61308,
+ "likes": 726,
+ "comentarios": 361,
+ "dur": 36,
+ "formato": "corto",
+ "x": 6.81,
+ "x_debate": 2.31,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=q6N4Dbn8BCM",
+ "analizado": "2026-12-13T20:31:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

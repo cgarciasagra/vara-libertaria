@@ -1,0 +1,127 @@
+{
+ "es_informe": false,
+ "tema": "Debate humorístico sobre complejos paternales y famosos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista cuenta anécdota y desata debate."
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "Cruce picante sobre Edipo y los padres de famosos."
+  },
+  {
+   "t": 50,
+   "tramo": "escalada",
+   "que_pasa": "Se discute el cordón umbilical y la plata de los padres."
+  },
+  {
+   "t": 108,
+   "tramo": "remate",
+   "que_pasa": "Reflexión final con humor y complicidad del panel."
+  }
+ ],
+ "apertura": "Arranca con un invitado contando una anécdota bizarra con un tono exaltado que atrapa de inmediato.",
+ "cierre": "Termina con risas generales del panel cerrando el debate sobre los padres y la televisión.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "El invitado grita y exagera su anécdota.",
+   "preparacion": "Primer plano del invitado gesticulando con exageración.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas del panel y música de fondo.",
+   "texto_pantalla": "QUE TODO EL MUNDO LE CANTABA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La intensidad del relato choca con lo absurdo de la situación.",
+   "intensidad": 3
+  },
+  {
+   "t": 13,
+   "dur": 4,
+   "disparador": "Duda sobre si el cantante sabía quién era Tinelli.",
+   "preparacion": "Plano medio de la reacción de sorpresa y risa del panel.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio.",
+   "texto_pantalla": "SABRÁ QUIEN ES TINELLI?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre una estrella internacional y la cultura televisiva local.",
+   "intensidad": 4
+  },
+  {
+   "t": 22,
+   "dur": 10,
+   "disparador": "La panelista joven habla de Sigmund Freud y el Edipo.",
+   "preparacion": "Corte a la panelista con maquillaje oscuro y gesto serio.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música baja de fondo.",
+   "texto_pantalla": "SIGMUND FREUD INSOPORTABLEMENTE VIVO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste generacional y el uso de conceptos psicológicos complejos en televisión.",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 15,
+   "disparador": "Hablan de cortar el cordón umbilical y controlar la billetera.",
+   "preparacion": "Plano de panelista gesticulando con ambas manos.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de comedia y risas.",
+   "texto_pantalla": "EL CORDON UMBILICAL",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Llevar la discusión paternal al extremo de la billetera y la edad.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música pop/televisiva alegre de fondo que acompaña el ritmo dinámico del debate.",
+ "ritmo": "Cambios de plano y acercamientos cada 2 o 3 segundos para mantener la atención alta.",
+ "patrones": [
+  "Contraste entre generaciones",
+  "exageración de anécdotas",
+  "remates cruzados entre panelistas"
+ ],
+ "lo_mejor": "La intervención de la panelista joven hablando de Freud y el Edipo con total seriedad en un programa de espectáculos.",
+ "traslado": [
+  {
+   "recurso": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "en_nuestro_formato": "Usar zoom sobre un dirigente opositor diciendo una incoherencia económica con subtítulo irónico.",
+   "con_un_afin": "Resaltar una declaración de un diputado oficialista que da en el clavo con datos sólidos."
+  }
+ ],
+ "id": "KaMjGrndMY8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El drama de las Tinis😗",
+ "fecha": "2026-08-28T01:00:30Z",
+ "vistas": 2866,
+ "likes": 81,
+ "comentarios": 1,
+ "dur": 105,
+ "url": "https://www.youtube.com/watch?v=KaMjGrndMY8",
+ "analizado": "2026-12-14T02:01:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

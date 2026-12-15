@@ -1,0 +1,152 @@
+{
+ "tema": "Critica a la economia subterranea y la informalidad defendidas por el gobierno de Javier Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Otra vez el presidente Javier Milei insiste en algo que sería una vergüenza en cualquier país del mundo",
+  "visual": "Primer plano del conductor con auriculares y anteojos gesticulando con la mano, zócalo rojo y azul con título LA TRAMPA DE LA ECONOMIA SUBTERRANEA",
+  "tipo": "indignacion",
+  "por_que_engancha": "Ataca directamente una postura del presidente de forma tajante generando rechazo y curiosidad por el argumento"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El conductor cuestiona la postura de Javier Milei sobre la economía subterránea y la informalidad."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Explica que el gobierno lo presenta como una ventaja y una promesa de progreso."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Introduce el dato de economistas que señalan que el liberalismo extremo asume que la informalidad tiene menor inflación."
+  },
+  {
+   "seg": 77,
+   "funcion": "escalada",
+   "que_pasa": "Compara con Paraguay y Perú, criticando que el gobierno busca un modelo con menor recaudación estatal y economías informales masivas."
+  },
+  {
+   "seg": 135,
+   "funcion": "cierre",
+   "que_pasa": "Advierte que la informalidad genera estados pobres sin capacidad de invertir en infraestructura, salud ni jubilaciones."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 135,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Velocidad constante, tono indignado, analítico y crítico"
+ },
+ "recursos": [
+  "primer plano con auriculares",
+  "zócalo con título fijo en pantalla",
+  "gesticulación con manos"
+ ],
+ "tono": "Critico e indignado",
+ "remate": "Ni en salud, ni en jubilaciones, ni en cosas para el bienestar de la población.",
+ "que_comentan": "Dividido entre seguidores de Milei que insultan al medio y lo defienden como prócer, y críticos que alertan sobre la pobreza y la informalidad",
+ "formula": "ataque frontal al presidente + contraste con teoría económica + advertencia sobre consecuencias sociales",
+ "por_que_funciono": [
+  "aborda un tema económico complejo con lenguaje directo y accesible",
+  "genera alto rechazo en el electorado oficialista lo que dispara interacciones y comentarios",
+  "conecta la política macroeconómica con el impacto cotidiano en los estados provinciales"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] otra vez el presidente Javier Milei insiste en algo que sería una vergüenza en cualquier país del mundo lo quiere presentar como una ventaja, una economía subterránea que nadie ve y un y el aumento de la informalidad. [0:13] Esto que insisto en cualquier país razonable, civilizado, desarrollado sería una vergüenza. Acá el presidente lo presenta como una ventaja, como una luz de esperanza, como que esto es una promesa de progreso para la Argentina. [0:28] La verdad que no es una promesa de progreso, pero sí hay un dato que algunos economistas en privado, cuando hablas con ellos, se animan a contarte y que dicen que en la mirada del liberalismo extremo las economías informales tienen menor inflación, [0:43] que ahí por ahí hay que buscar esta idea o esta este ensayo y error del gobierno de decir dejar crecer la economía informal porque dicen que la economía informal genera una baja, genera una especie de competencia desleal que obliga a los que producen en blanco, garpan los impuestos, ponen un local a la calle, etcétera, etcétera, etcétera, los obliga a bajar los precios porque si no tienen que cerrar, sobre todo cuando esto sucede en un contexto recesivo. [1:17] La mirada en esto, y además esto no es ninguna novedad, los propios voceros del gobierno lo han dicho montones de veces, que a ellos les encanta y quieren que la Argentina sea un país normal como Paraguay o como Perú. [1:30] ¿Qué es lo que ellos destacan de Paraguay y de Perú? Que hay un banco central, que el titular del banco central permanece a lo largo de los cambios de gobierno, que no hay inflación y que la economía desde ese punto de vista está más o menos en como decirlo normalizada, que tiene un curso previsible. [1:52] El problema es que tanto en Paraguay como en Perú, y esto no lo dicen, hay tremendos márgenes de economía informal. [2:00] ¿Esto qué hace? Que no se paguen impuestos y que los estados, el estado paraguayo, el estado peruano sean estados pobres que no puedan invertir en infraestructura y en una cantidad de cosas, ni en salud, ni en jubilaciones, ni en cosas para el bienestar de la población.",
+ "afirmaciones": [
+  {
+   "texto": "Las economías informales tienen menor inflación según la mirada del liberalismo extremo",
+   "quien": "Conductor",
+   "minuto": "0:42",
+   "dato": "Economías informales con menor inflación",
+   "se_puede_contrastar": true,
+   "con_que": "Estudios económicos sobre informalidad y recaudación fiscal"
+  },
+  {
+   "texto": "Los voceros del gobierno han dicho que quieren que la Argentina sea un país normal como Paraguay o como Perú",
+   "quien": "Conductor",
+   "minuto": "1:27",
+   "dato": "Paraguay y Perú como modelos",
+   "se_puede_contrastar": true,
+   "con_que": "Declaraciones públicas de funcionarios del gobierno"
+  },
+  {
+   "texto": "En Paraguay y Perú hay tremendos márgenes de economía informal que generan estados pobres",
+   "quien": "Conductor",
+   "minuto": "1:56",
+   "dato": "Margen de informalidad y pobreza estatal",
+   "se_puede_contrastar": true,
+   "con_que": "Datos macroeconómicos de organismos internacionales"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La promoción de la economía informal y subterránea como ventaja genera estados pobres e incapacidad de inversión social",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Economías informales en Paraguay y Perú",
+    "Falta de recaudación impositiva para infraestructura y salud"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La crítica al modelo económico de Javier Milei y la mención de la informalidad",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores de Milei",
+    "que_los_enoja": "Los cuestionamientos al presidente y la defensa de posturas del medio",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Criticos del gobierno",
+    "que_los_enoja": "La aceptación de la pobreza y la informalidad",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden al presidente tildándolo de prócer y descalifican al canal",
+  "pelea": "Discuten sobre si el modelo de Milei destruye el estado o genera un país normal frente a la corrupción anterior",
+  "palabras_del_publico": [
+   "Milei es un procer",
+   "Vamos milei 2027",
+   "Homo humo",
+   "LLA fana",
+   "estado proteccionista"
+  ],
+  "que_se_comparte": "La discusión sobre los modelos económicos de Paraguay y Perú",
+  "humor": "Ironías sobre el humo y la falta de contenido real"
+ },
+ "miniatura": {
+  "texto": "LA TRAMPA DE LA ECONOMÍA SUBTERRÁNEA",
+  "palabras": 6,
+  "cara": "Conductor con anteojos y auriculares gesticulando con la mano",
+  "encuadre": "Primer plano",
+  "colores": "Azul, blanco y rojo",
+  "recursos": [
+   "logo de Radio Del Plata",
+   "zócalo rojo con letras blancas"
+  ],
+  "por_que_hace_tocar": "Plantea una trampa económica con un título llamativo en un medio opositor"
+ },
+ "id": "U0nBmw7kS-8",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "👀 ¿\"Economía subterránea\" como ventaja?",
+ "fecha": "2026-12-09T15:19:58Z",
+ "vistas": 2685,
+ "likes": 84,
+ "comentarios": 12,
+ "dur": 136,
+ "formato": "corto",
+ "x": 9.26,
+ "x_debate": 4469.27,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 8,
+ "url": "https://www.youtube.com/watch?v=U0nBmw7kS-8",
+ "analizado": "2026-12-13T11:48:32-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

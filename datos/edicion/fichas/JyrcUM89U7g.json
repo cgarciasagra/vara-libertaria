@@ -1,0 +1,175 @@
+{
+ "es_informe": true,
+ "tema": "Guerra mediática y cruces en APTRA",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con cortina musical y placa de chisme."
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Declaraciones cruzadas entre Luis Ventura y Damián Rojo."
+  },
+  {
+   "t": 105,
+   "tramo": "escalada",
+   "que_pasa": "El panel del programa debate sobre el escándalo."
+  },
+  {
+   "t": 339,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe con bromas telefónicas en vivo y despedida."
+  }
+ ],
+ "apertura": "Arranca con la cortina clásica y una placa titulada 'Luis Ventura liquidó a Damián Rojo', lo que genera intriga inmediata sobre la pelea en APTRA.",
+ "cierre": "Cierra con una broma telefónica en vivo donde confunden a Damián Rojo con Demian, culminando en risas y entrega de dinero simbólico en el piso.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 4,
+   "disparador": "Damián Rojo hablando de su lugar en APTRA.",
+   "preparacion": "Placa en pantalla con título de chisme y música de tensión.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "golpe seco",
+   "texto_pantalla": "SOY DE LOS SOCIOS DE SEGUNDA DE APTRA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone la queja insólita de ser socio de segunda categoría.",
+   "intensidad": 3
+  },
+  {
+   "t": 31,
+   "dur": 9,
+   "disparador": "Damián Rojo reclamando balance y memoria.",
+   "preparacion": "Zoom a la cara mientras gesticula indignado en la calle.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "ninguno",
+   "sonido": "silbido cómico",
+   "texto_pantalla": "TODAVÍA ESTOY ESPERANDO LA MEMORIA Y BALANCE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Eleva una queja burocrática a nivel de drama nacional.",
+   "intensidad": 4
+  },
+  {
+   "t": 106,
+   "dur": 3,
+   "disparador": "Imagen de Batman girando en bucle.",
+   "preparacion": "Corte rápido con música estridente.",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "rayón de disco",
+   "texto_pantalla": "APTRA",
+   "repeticiones": 3,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El loop absurdo corta la seriedad del testimonio anterior.",
+   "intensidad": 5
+  },
+  {
+   "t": 142,
+   "dur": 4,
+   "disparador": "Luis Ventura diciendo 'me meto porque es la realidad'.",
+   "preparacion": "Pantalla dividida con Maradona y Ventura enojado.",
+   "recursos": [
+    "pantalla_dividida",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "golpe",
+   "texto_pantalla": "ME METO PORQUE ES LA REALIDAD",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La actitud soberbia de Ventura contrastada con su propia furia.",
+   "intensidad": 4
+  },
+  {
+   "t": 206,
+   "dur": 4,
+   "disparador": "Damián Rojo quejándose de que Ventura se metió con su honestidad.",
+   "preparacion": "Ventura gesticulando desde su casa y Rojo en móvil.",
+   "recursos": [
+    "pantalla_dividida",
+    "subtitulo_ironico"
+   ],
+   "otro": "ninguno",
+   "sonido": "bocina",
+   "texto_pantalla": "ME CHOREO LA GUITA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Se acusan mutuamente de robar plata en una entidad de espectáculos.",
+   "intensidad": 4
+  },
+  {
+   "t": 242,
+   "dur": 3,
+   "disparador": "Ventura diciendo que está escupiendo al lugar al que pertenece.",
+   "preparacion": "Primer plano de Ventura furioso con un premio en la mano.",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "grito",
+   "texto_pantalla": "ESTÁ ESCUPIENDO AL LUGAR QUE PERTENECE",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa metáforas exageradas para hablar de internas de periodistas.",
+   "intensidad": 4
+  },
+  {
+   "t": 326,
+   "dur": 5,
+   "disparador": "Ventura mostrando un ticket fiscal de 18 pesos.",
+   "preparacion": "Zoom a la mano de Ventura sosteniendo un recibo insignificante.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "grillos",
+   "texto_pantalla": "TOTAL 18 PESOS",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El monto ridículo del ticket destruye toda la gravedad del pase de factura.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de tensión al inicio, cortinas electrónicas rápidas para los cambios de escena y efectos de sonido cómicos puntuales.",
+ "ritmo": "Dinámico, cambia de plano o introduce un recurso gráfico cada 4 o 6 segundos.",
+ "patrones": [
+  "Contraste entre la gravedad con la que hablan los protagonistas y lo absurdo del tema.",
+  "Uso de pantalla dividida para carear declaraciones cruzadas.",
+  "Rebobinados y loops rápidos para remarcar momentos de furia."
+ ],
+ "lo_mejor": "El momento en que Ventura muestra un ticket de 18 pesos como prueba de su pelea económica, rematado con silencio y zoom.",
+ "traslado": [
+  {
+   "recurso": "Pantalla dividida con zoom y subtítulo irónico",
+   "en_nuestro_formato": "Mostrar a un legislador opositor prometiendo austeridad mientras se cruza con imágenes de gastos insólitos del Estado, con música de comedia de fondo.",
+   "con_un_afin": "Usar el archivo de un economista de nuestro espacio explicando con solidez una medida, sin efectos de burla, respaldando su acierto con gráficos limpios."
+  }
+ ],
+ "id": "JyrcUM89U7g",
+ "canal": "Bendita",
+ "titulo": "¡Se dijeron todo! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-21T13:00:29Z",
+ "vistas": 21058,
+ "likes": 71,
+ "comentarios": 3,
+ "dur": 386,
+ "url": "https://www.youtube.com/watch?v=JyrcUM89U7g",
+ "analizado": "2026-12-13T22:22:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

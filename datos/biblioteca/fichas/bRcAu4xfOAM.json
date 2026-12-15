@@ -1,0 +1,106 @@
+{
+ "tema": "Madre retando a su hijo sobre su pareja y haciéndole pasar vergüenza",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Vos no fuiste el primer novio de ella: a vos te re envolvió",
+  "visual": "Una mujer adulta hablando y señalando con el dedo a un joven que está sentado en una mesa",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga inmediata y empatía por la situación incómoda y graciosa del joven siendo expuesto por su propia madre."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "La madre le recrimina al hijo que no fue el primer novio."
+  },
+  {
+   "seg": 4,
+   "funcion": "desarrollo",
+   "que_pasa": "Explica que la chica volvió, se volvió a ir y lo envolvió."
+  },
+  {
+   "seg": 11,
+   "funcion": "remate",
+   "que_pasa": "El hijo sonríe incómodo ante las cámaras."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 11,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Colloquial, rápido, fluido y directo"
+ },
+ "recursos": [
+  "texto en pantalla grande resaltado",
+  "plano contra plano de la madre y el hijo",
+  "reacción de risa incómoda"
+ ],
+ "tono": "humorístico",
+ "remate": "Vos no fuiste el primer novio de ella, a vos te re envolvió",
+ "que_comentan": "La gente comenta sobre la honestidad brutal de la madre y la reacción del hijo, haciendo bromas sobre infidelidades y consejos maternos.",
+ "formula": "Madre expone públicamente al hijo + remate directo sobre su relación + reacción de risa incómoda del afectado",
+ "por_que_funciono": "La autenticidad de la situación familiar, el humor involuntario y la identificación universal con los consejos directos de una madre.",
+ "chicanas": [
+  {
+   "texto": "Vos no fuiste el primer novio de ella: a vos te re envolvió",
+   "autor": "La madre",
+   "blanco": "El hijo",
+   "minuto": "0:02",
+   "contexto": "Discusión de pareja y relaciones pasadas",
+   "tipo": "comparacion",
+   "por_que_funciona": "Expone con total naturalidad la ingenuidad del hijo frente a su pareja."
+  }
+ ],
+ "transcripcion": "[0:00] Porque estas pibitas así, vos no fuiste el primer novio de ella, eh. [0:05] Ella cuando fue, volvió, re contra revolvió [0:10] y a vos te re envolvió.",
+ "publico": {
+  "que_dispara": "La franqueza de la madre y la cara de resignación del hijo.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Algunos usuarios críticos",
+    "que_los_enoja": "La forma de hablar de la madre o que exponga de esa manera a su hijo.",
+    "nivel": 2
+   }
+  ],
+  "que_contestan_los_rivales": "Bromean con que el pibe fue gorreado o que la mamá es una genia tirando factos.",
+  "pelea": "Entre quienes defienden la sinceridad de la madre y quienes critican la manera de hablar.",
+  "palabras_del_publico": [
+   "Te re gorreo",
+   "A vos te re envolvió",
+   "La cruda verdad",
+   "Factos"
+  ],
+  "que_se_compartte": "La frase remate de la madre y la reacción del pibe.",
+  "humor": "Comparaciones con paquetes de regalo, ser 'gorreado' y la sabiduría popular de las madres."
+ },
+ "miniatura": {
+  "texto": "VOS NO FUISTE EL PRIMER NOVIO DE ELLA: A VOS TE RE ENVOLVIÓ",
+  "palabras": 11,
+  "cara": "El joven con una expresión seria y la mano de la madre apuntándole",
+  "encuadre": "Dos caras enfrentadas",
+  "colores": "Rojo, negro, blanco",
+  "recursos": [
+   "logo del medio",
+   "subtítulo destacado"
+  ],
+  "por_que_hace_tocar": "La confrontación visual y la frase fuerte en pantalla generan curiosidad por ver el desenlace del conflicto familiar."
+ },
+ "id": "bRcAu4xfOAM",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴  “VOS NO FUISTE EL PRIMER NOVIO DE ELLA: A VOS TE RE ENVOLVIÓ”: UNA MADRE RETO A SU HIJO",
+ "fecha": "2026-11-18T13:35:13Z",
+ "vistas": 62718,
+ "likes": 1143,
+ "comentarios": 55,
+ "dur": 13,
+ "formato": "corto",
+ "x": 5.34,
+ "x_debate": 0.62,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=bRcAu4xfOAM",
+ "analizado": "2026-12-13T03:47:42-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

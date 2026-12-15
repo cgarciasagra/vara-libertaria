@@ -1,0 +1,148 @@
+{
+ "tema": "Critica a Javier Milei por atacar las mediciones de pobreza de la UCA y confrontar con el observatorio de Agustín Salvia",
+ "is_politico": true,
+ "gancho": {
+  "texto": "Maten al mensajero",
+  "visual": "Conductor con anteojos y auriculares frente a un micrófono en estudio de radio",
+  "tipo": "indignacion",
+  "por_que_engancha": "Empieza con una frase fuerte e imperativa que genera intriga inmediata sobre a quién o qué se refieren"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El conductor dice 'Maten al mensajero'"
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Explica que el Observatorio de la Deuda Social de Agustín Salvia midió aumento de pobreza"
+  },
+  {
+   "seg": 34,
+   "funcion": "escalada",
+   "que_pasa": "Muestra un clip de archivo de Javier Milei criticando metodologías y festejando bajas de pobreza"
+  },
+  {
+   "seg": 128,
+   "funcion": "giro",
+   "que_pasa": "El conductor contrasta el cambio de criterio de Milei cuando los números no le favorecen"
+  },
+  {
+   "seg": 210,
+   "funcion": "remate",
+   "que_pasa": "Concluye que el gobierno se pelea contra los datos y la realidad en lugar de contra la pobreza"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 145,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Seria, indignada, con tono de editorial periodístico"
+ },
+ "recursos": [
+  "split screen entre audio del conductor y video de archivo de Milei",
+  "subtítulos dinámicos palabra por palabra",
+  "zoom in en la cara del conductor"
+ ],
+ "tono": "Crítico, periodístico, opositor",
+ "remate": "Y el enemigo es la pobreza, y mucho menos pedir la cabeza de alguien que te da una información que no te gusta.",
+ "que_comentan": "Genera indignación en seguidores opositores que critican el aumento de la pobreza y la gestión del gobierno.",
+ "formula": "frase fuerte inicial + exposición de contradicción del presidente con archivo + cierre moral sobre la realidad",
+ "por_que_funciono": [
+  "Usa un archivo político fuerte que contradice el discurso actual",
+  "Plantea un conflicto claro entre el poder y un analista respetado",
+  "Mantiene ritmo constante con subtítulos y cortes precisos"
+ ],
+ "chicanas": [
+  {
+   "texto": "se desató una suerte de cacería de Salvia: le dijeron de todo",
+   "autor": "Conductor",
+   "blanco": "Gobierno / Seguidores oficialistas",
+   "minuto": "0:26",
+   "contexto": "Tras la publicación de índices de pobreza de la UCA",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa la metáfora de 'cacería' para dramatizar la reacción contra el estadístico"
+  },
+  {
+   "texto": "En lugar de pelearse contra la pobreza, se pelean contra los datos, se pelean contra la realidad",
+   "autor": "Conductor",
+   "blanco": "Javier Milei",
+   "minuto": "2:32",
+   "contexto": "Cierre editorial sobre la actitud oficial ante los informes",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Contrapone de forma simple el foco equivocado del gobierno"
+  }
+ ],
+ "transcripcion": "[0:00] Maten al mensajero. En eso está el gobierno desde que el Observatorio de la Deuda Social que dirige Agustín Salvia [0:10] presentó sus índices de pobreza diciendo que, comparando los terceros trimestres de 2025/2026, había aumentado la pobreza del 36,3% al 43,4% [0:22] y la indigencia del 6,8% al 9,8%. [0:26] A partir de allí se desató una suerte de cacería de Salvia, le dijeron de todo. [1:03] Fruto de eso es que observamos cómo la pobreza en la frecuencia mensual medida por la Universidad Torcuato Di Tella... [1:37] No sé si están al tanto, pero hoy se publicaron datos de un estudio realizado en base a la metodología del INDEC... [2:10] Ahora que dice que la pobreza aumentó, es horrible y es una gran operación política.",
+ "afirmaciones": [
+  {
+   "texto": "había aumentado la pobreza del 36,3% al 43,4%",
+   "quien": "Conductor",
+   "minuto": "0:18",
+   "dato": "Aumento del 36,3% al 43,4% en pobreza",
+   "se_puede_contrastar": true,
+   "con_que": "Informes oficiales de INDEC y UCA"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno ataca a los medidores de pobreza cuando los datos son desfavorables pero los validaba cuando daban baja.",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Informes del Observatorio de la Deuda Social de la UCA",
+    "Declaraciones previas de Javier Milei"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El debate sobre los índices de pobreza y la reacción oficialista ante los datos",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Opositores",
+    "que_los_enoja": "El aumento de la pobreza y la falta de reconocimiento oficial",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Acusan al medio y a los analistas de operar políticamente",
+  "pelea": "Entre la validez de las estadísticas oficiales versus las privadas/universitarias",
+  "palabras_del_publico": [
+   "Una barbaridad",
+   "Horrible",
+   "Que asco",
+   "kuka"
+  ],
+  "que_se_compartte": "El corte donde se expone la contradicción en el discurso del presidente",
+  "humor": "Ironías sobre militantes oficialistas"
+ },
+ "miniatura": {
+  "texto": "la UCA",
+  "palabras": 2,
+  "cara": "Javier Milei con gesto de grito y enojo extremo",
+  "encuadre": "Primer plano cerrado",
+  "colores": "Fondo oscuro, letras blancas",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "La expresión exagerada y agresiva del presidente genera curiosidad por saber qué dijo"
+ },
+ "id": "RY2rZeAw9wo",
+ "canal": "Radio Con Vos",
+ "canal_id": "UCxDteokWBemJvLI_I0VUGdA",
+ "bando": "opositor",
+ "titulo": "El Gobierno, contra los datos de la realidad | El editorial de Sietecase",
+ "fecha": "2026-12-09T19:22:04Z",
+ "vistas": 5221,
+ "likes": 200,
+ "comentarios": 4,
+ "dur": 165,
+ "formato": "corto",
+ "x": 2.03,
+ "x_debate": 0.75,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 3,
+ "url": "https://www.youtube.com/watch?v=RY2rZeAw9wo",
+ "analizado": "2026-12-13T20:32:55-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

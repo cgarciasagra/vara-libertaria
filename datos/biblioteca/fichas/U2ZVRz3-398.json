@@ -1,0 +1,142 @@
+{
+ "tema": "Advertencia sobre un posible colapso económico ('ACV económico') y retorno del cepo en el gobierno de Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Acá esperan dos semanas de crisis fuerte económica, dos semanas",
+  "visual": "Pantalla dividida con el conductor en la parte superior y un invitado con auriculares abajo, la palabra 'dos' destacada en amarillo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera alarma inmediata al ponerle un plazo preciso ('dos semanas') a una crisis fuerte y usar la metáfora de 'ACV económico'."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se introduce la advertencia de dos semanas de crisis fuerte y el concepto de 'ACV económico'."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "Se detalla la estimación de venta de dólares del Banco Central por día (500 a 1000 millones)."
+  },
+  {
+   "seg": 28,
+   "funcion": "escalada",
+   "que_pasa": "Se plantean las dos únicas salidas previstas: pedir más guita o ir rumbo a un cepo de vuelta."
+  },
+  {
+   "seg": 34,
+   "funcion": "giro",
+   "que_pasa": "Se analiza el problema del cepo: subida del dólar paralelo, brecha cambiaria y parálisis de exportadores."
+  },
+  {
+   "seg": 62,
+   "funcion": "cierre",
+   "que_pasa": "Se atribuye la incertidumbre económica a la percepción de que Milei podría perder el año que viene."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 83,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, periodística, con énfasis y tono de alerta constante"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtítulos dinámicos con palabras clave resaltadas en amarillo",
+  "zoom in sutil",
+  "gesticulación de preocupación"
+ ],
+ "tono": "Alarma, advertencia económica, crítico hacia el gobierno",
+ "remate": "y esto genera que muchos inversionistas creen que si viene un gobierno peronista va a refinanciar la deuda y demás.",
+ "que_comentan": "Los usuarios expresan bronca extrema contra Caputo y Milei, recuerdan la crisis de 2001, piden puebladas, reclaman salir a la calle y alertan sobre un posible corralito.",
+ "formula": "advertencia temporal de crisis + pronóstico catastrófico del Banco Central + advertencia de cepo y falta de salida",
+ "por_que_funciono": [
+  "Toca el nervio sensible de la crisis económica y el fantasma del 2001.",
+  "Utiliza metáforas médicas impactantes como 'ACV económico'.",
+  "Presenta un horizonte temporal cercano ('dos semanas') que genera urgencia y atención."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Acá esperan dos semanas [0:01] de crisis fuerte económica, dos semanas, [0:03] me dicen: 'O cede la presión [0:04] en dos semanas o vamos rumbo [0:06] a un ACV económico'. Bueno, ¿qué es un ACV económico? [0:09] Me dicen que en dos semanas [0:11] el Banco Central esté vendiendo [0:13] entre 500 y 1000 [0:14] millones de dólares por día. [0:15] Bueno, ¿yo pregunto, bueno, estamos ante un escenario [0:18] como ese? Me dijeron: 'No es probable', [0:20] me dicen, 'puede pasar, [0:22] pero no es probable'. Digo: 'Bueno, ¿qué pasa si el Banco Central empieza a vender esa cantidad de dólares por día?'. [0:27] Me dice: 'Bueno, hay dos opciones: [0:29] o le volvemos a pedir guita a Bessent, [0:30] cosa que está muy difícil, [0:32] y la segunda opción [0:33] es ir rumbo a un cepo de vuelta'. [0:34] Hay mucha gente que piensa [0:35] que van a poner un cepo, [0:36] el tema es que vos le pones el cepo [0:38] y entonces el dólar paralelo [0:39] se te va mucho más alto, [0:40] y cuando se arma una brecha así, [0:41] los exportadores no liquidan, [0:43] los importadores adelantan [0:44] importaciones y hacen agujeros [0:46] más grandes que lo que compra la gente. [0:48] Claro, bueno, es un escenario [0:49] que hoy lo ven lejano, [0:51] pero si se dan esta [0:52] serie de cuestiones, [0:54] no cede [0:55] el riesgo país, [0:56] empieza a haber esta incertidumbre [0:58] económica, [0:59] sobre todo política, [1:00] porque ¿qué es lo que está pasando ahora? [1:02] Creen que Milei pierde el año que viene. [1:03] Y esto genera que [1:05] muchos inversionistas creen que [1:06] si viene un gobierno peronista, [1:08] va a refinanciar la deuda y demás.",
+ "afirmaciones": [
+  {
+   "texto": "El Banco Central podría estar vendiendo entre 500 y 1000 millones de dólares por día en dos semanas.",
+   "quien": "Periodista / Fuentes del mercado",
+   "minuto": "0:11",
+   "dato": "500 a 1000 millones de dólares diarios",
+   "se_puede_contrastar": true,
+   "con_que": "Informes diarios de reservas y liquidación del Banco Central"
+  },
+  {
+   "texto": "Hay temor de que Milei pierda las elecciones el año que viene y por eso los inversores dudan.",
+   "quien": "Periodista",
+   "minuto": "1:02",
+   "dato": "Incertidumbre política electoral",
+   "se_puede_contrastar": false,
+   "con_que": "Encuestas de opinión pública y comportamiento del riesgo país"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La economía se encamina hacia un 'ACV económico' por la falta de dólares y la presión cambiaria.",
+   "quien": "Periodista y fuentes consultadas",
+   "datos_citados": [
+    "Venta estimada de reservas del BCRA",
+    "Efectos negativos de imponer un nuevo cepo cambiario"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La advertencia sobre un inminente colapso económico, el fantasma del cepo/corralito y la crítica al ministro de Economía.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores opositores / votantes críticos",
+    "que_los_enoja": "Las políticas de bicicleta financiera, la fuga de dólares y la falta de reacción social ante el ajuste.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan que se busca generar caos y agitar fantasmas políticos prematuros.",
+  "pelea": "Entre quienes convocan a protestas y paros inmediatos y quienes dudan de la reacción de la sociedad.",
+  "palabras_del_publico": [
+   "preso",
+   "2001",
+   "corralito",
+   "fugarla",
+   "pueblada",
+   "fiestita"
+  ],
+  "que_se_compartte": "La advertencia sobre el 'ACV económico' y las comparaciones con la crisis del 2001.",
+  "humor": "Ironías sobre el fin de año, las fiestas y las caras de preocupación de los funcionarios."
+ },
+ "miniatura": {
+  "texto": "EL GOBIERNO CREE QUE VAMOS RUMBO A UN ACV ECONÓMICO",
+  "palabras": 9,
+  "cara": "Luis Caputo con expresión de preocupación y manos juntas en el mentón",
+  "encuadre": "Plano medio",
+  "colores": "Azul oscuro, blanco y recuadro rojo",
+  "recursos": [
+   "logo del medio",
+   "caja de texto destacado en azul",
+   "fotografía de archivo de funcionario"
+  ],
+  "por_que_hace_tocar": "Usa una frase de alto impacto ('ACV económico') combinada con la imagen de un funcionario clave con gesto de derrota o preocupación extrema."
+ },
+ "id": "U2ZVRz3-398",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "BOMBA DE HEGUIER: \"El Gobierno cree que vamos rumbo a UN ACV ECONÓMICO\"",
+ "fecha": "2026-11-25T11:30:21Z",
+ "vistas": 145978,
+ "likes": 2882,
+ "comentarios": 271,
+ "dur": 83,
+ "formato": "corto",
+ "x": 9.14,
+ "x_debate": 0.63,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=U2ZVRz3-398",
+ "analizado": "2026-12-12T06:03:10-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

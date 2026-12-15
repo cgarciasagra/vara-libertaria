@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Programa A dos voces, TN, debate entre Victoria Tolosa Paz, Hernán Lacunza y Gerardo Morales, marzo de 2023.",
+ "dichos": [
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 138,
+   "dur": 26,
+   "texto": "Hay una confusión muy grande, primero porque somos un gobierno que se hace cargo de las dificultades que hoy tenemos y que son muchas, no hace falta que les diga las últimas 48 horas que nos toca vivir. Pero estamos claros que en la búsqueda de tratar de confundir y que parezca todo lo mismo, el exministro de economía de Mauricio Macri...",
+   "tema": "Gobierno y herencia",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Intenta despegarse de la crisis actual culpando a la gestión anterior, un clásico discursivo del Frente de Todos.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 196,
+   "dur": 33,
+   "texto": "El exministro de economía de Mauricio Macri que fue corresponsable de los niveles de deuda más importantes que tengamos en la historia de la República Argentina, que tomaron no solamente la deuda de manera irresponsable con el Fondo Monetario Internacional que ahora nosotros hace 3 años estamos tratando de salir de esa trampa mortal.",
+   "tema": "Deuda y FMI",
+   "tipo": "acusacion",
+   "dato": "Deuda con el FMI",
+   "por_que_sirve": "Acusa a la gestión de Cambiemos por el acuerdo con el FMI, ignorando los sucesivos aumentos de deuda de su propio gobierno.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 305,
+   "dur": 47,
+   "texto": "Por qué ponemos la Argentina de pie? Porque a pesar de los problemas que tenemos de inflación y de pérdida del poder adquisitivo del salario, lo puede decir el gobernador Morales, lo pueden decir todos los gobernadores del Norte argentino, la Argentina tiene problemas, pero arrancó un camino de inversión, de crecimiento y de niveles de exportaciones récord.",
+   "tema": "Economía y crecimiento",
+   "tipo": "defensa",
+   "dato": "Crecimiento y exportaciones récord",
+   "por_que_sirve": "Habla de un 'camino de crecimiento' en medio de una inflación galopante y pérdida de poder adquisitivo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 806,
+   "dur": 35,
+   "texto": "Somos conscientes de que hay que construir equilibrio fiscal, no de un día para el otro, construimos en el 2022 2.5, este año estamos con una meta de 1.9 e iremos haciendo una reducción paulatina porque en el medio queremos el equilibrio de la vida de los argentinos y argentinas en tanto ingreso y capacidad de adquisición.",
+   "tema": "Equilibrio fiscal",
+   "tipo": "promesa",
+   "dato": "Meta fiscal 1.9",
+   "por_que_sirve": "Promete un equilibrio fiscal gradual que nunca se cumplió y terminó en hiperinflación.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 1400,
+   "dur": 36,
+   "texto": "Nosotros decimos que el corte de unidad piquetera que se dio en todo el país, incluso en Jujuy, en Chaco, en Formosa y en Mendoza, es obviamente un posicionamiento político de la izquierda, que quiere que esta ministra liquide sin tener certezas un padrón del Potenciar, se ha acabado.",
+   "tema": "Piquetes y planes",
+   "tipo": "acusacion",
+   "dato": "Cortes de unidad piquetera",
+   "por_que_sirve": "Cuestiona las protestas sociales y defiende su política de control de planes sociales.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 1395,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Victoria Tolosa Paz agita un vaso de agua en la mesa mientras gesticula con enojo.",
+   "por_que_da_gracia": "El manotazo al vaso parece sacado de una discusión de bar más que de un debate presidencial.",
+   "fuerza": 3
+  }
+ ],
+ "id": "PtONtMUb7e4",
+ "persona": "victoria-tolosa-paz",
+ "titulo": "Gerardo Morales, Hernán Lacunza y Victoria Tolosa Paz debaten en \"A dos voces\"",
+ "canal": "Todo Noticias",
+ "fecha": "2023-03-16",
+ "vistas": 15513,
+ "dur": 958,
+ "url": "https://www.youtube.com/watch?v=PtONtMUb7e4",
+ "analizado": "2026-12-14T19:55:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

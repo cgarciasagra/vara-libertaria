@@ -1,0 +1,143 @@
+{
+ "es_informe": true,
+ "tema": "River campeón por penales y cargadas a Boca",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion con musica y ritmo frenetico del titulo del programa"
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "Festejos de los hinchas de River y declaraciones de los jugadores"
+  },
+  {
+   "t": 112,
+   "tramo": "escalada",
+   "que_pasa": "Cruce de cargadas por el dia del hincha de Boca"
+  },
+  {
+   "t": 409,
+   "tramo": "remate",
+   "que_pasa": "Cierre musical con los hinchas cantando"
+  },
+  {
+   "t": 602,
+   "tramo": "cierre",
+   "que_pasa": "Animacion final y despedida"
+  }
+ ],
+ "apertura": "Arranca con un zoom digital acelerado y titulos llamativos que enganchan al espectador con el tono comico.",
+ "cierre": "Termina con musica alegre de banda y festejo tribunero, cerrando el informe con un tono festivo.",
+ "chistes": [
+  {
+   "t": 4,
+   "dur": 4,
+   "disparador": "Jugadores tomando en el auto celebrando el titulo",
+   "preparacion": "Musica y ambiente festivo nocturno con cargadas",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Musica festiva y sonido de tribuna",
+   "texto_pantalla": "¡RIVER SALVÓ EL AÑO POR PENALES!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la celebracion exagerada con el sufrimiento por penales.",
+   "intensidad": 3
+  },
+  {
+   "t": 27,
+   "dur": 4,
+   "disparador": "Hincha insultando a la madre de Boca en la calle",
+   "preparacion": "Movimiento de camara rapido con movilero",
+   "recursos": [
+    "censura"
+   ],
+   "otro": "",
+   "sonido": "Pitido de censura en el insulto",
+   "texto_pantalla": "¡RIVER SALVÓ EL AÑO POR PENALES!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la euforia y el exabrupto en plena calle.",
+   "intensidad": 4
+  },
+  {
+   "t": 149,
+   "dur": 3,
+   "disparador": "Conductora pidiendo minuto de silencio",
+   "preparacion": "Tapa seria pidiendo silencio en estudio",
+   "recursos": [
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Silencio breve",
+   "texto_pantalla": "UN MINUTO DE SILENCIOOO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Llevar la cargada futbolera al terreno institucional con seriedad fingida.",
+   "intensidad": 4
+  },
+  {
+   "t": 209,
+   "dur": 4,
+   "disparador": "Otamendi diciendo que soñaba con ser campeon",
+   "preparacion": "Entrevista post partido con sombrero de hincha",
+   "recursos": [
+    "subtitulo_ironico",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Musica emotiva",
+   "texto_pantalla": "DESDE QUE SALI DE LA PANZA DE MI VIEJA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La frase hecha llevada al paroxismo literal.",
+   "intensidad": 3
+  },
+  {
+   "t": 343,
+   "dur": 3,
+   "disparador": "Hinchas cantando contra Boca en la calle",
+   "preparacion": "Movil en vivo rodeado de hinchas cantando",
+   "recursos": [
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Canto de tribuna",
+   "texto_pantalla": "FELIZ DIA DEL HINCHA BOSTERO AMARGO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Saludar al rival en su dia con una chicana pesada.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica festiva de cumbia y canciones de cancha, con golpes de efectos en los remates.",
+ "ritmo": "Dinamico, cambia de plano cada 3 a 5 segundos con graficos y carteles.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "uso de subtitulos exagerados",
+  "corte a reacciones de archivo"
+ ],
+ "lo_mejor": "El momento en que los hinchas cantan la chicana y se pixela el insulto con humor.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico",
+   "en_nuestro_formato": "Subtitular con ironia una frase de un dirigente opositor que dice austeridad mientras se muestra su patrimonio.",
+   "con_un_afin": "Usar el subtitulo para destacar un logro economico del gobierno con una frase contundente."
+  }
+ ],
+ "id": "LwNxwS5mR_I",
+ "canal": "Bendita",
+ "titulo": "River super campeón | #Bendita Informe - El nueve",
+ "fecha": "2026-12-15T13:00:02Z",
+ "vistas": 20,
+ "likes": 0,
+ "comentarios": 0,
+ "dur": 365,
+ "url": "https://www.youtube.com/watch?v=LwNxwS5mR_I",
+ "analizado": "2026-12-15T10:54:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

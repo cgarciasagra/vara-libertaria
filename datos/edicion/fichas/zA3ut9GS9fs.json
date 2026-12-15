@@ -1,0 +1,94 @@
+{
+ "es_informe": true,
+ "tema": "Debate sobre el feminismo y las acusaciones mediáticas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista discute sobre las acusaciones contra Nacho Levy."
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "Bruchstein interrumpe y la conductora debate sobre el protagonismo."
+  },
+  {
+   "t": 24,
+   "tramo": "escalada",
+   "que_pasa": "Intervenciones cruzadas del panel sobre el feminismo y el machismo."
+  },
+  {
+   "t": 58,
+   "tramo": "remate",
+   "que_pasa": "Primer plano a un perro con expresión desconcertada."
+  },
+  {
+   "t": 108,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con discusión sobre los derechos y el rol de los hombres y mujeres."
+  }
+ ],
+ "apertura": "Arranca con un primer plano cerrado y en blanco y negro de la panelista expresando indignación, enganchando por la intensidad dramática.",
+ "cierre": "Termina con un cruce acalorado entre el panel sobre el feminismo en el siglo XXI y la desigualdad de derechos.",
+ "chistes": [
+  {
+   "t": 58,
+   "dur": 3,
+   "disparador": "La panelista dice que a ciertos personajes se les mira de otra manera.",
+   "preparacion": "Plano general del estudio y corte brusco a un perro con collar a rayas.",
+   "recursos": [
+    "corte_a_reaccion",
+    "filtro_color"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "PERO NUNCA LO HIZO OTRA GENTE",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Intercala la cara de un perro perplejo para mimetizar la incomodidad del debate.",
+   "intensidad": 4
+  },
+  {
+   "t": 108,
+   "dur": 4,
+   "disparador": "Discusión sobre el machismo y el feminismo en el estudio.",
+   "preparacion": "Plano de un perro con bandana y expresión graciosa mirando a un costado.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de comedia",
+   "texto_pantalla": "Y EL MACHISMO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa la reacción de una mascota para ridiculizar la seriedad de la discusión ideológica del panel.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de tensión televisiva de fondo que se intensifica en los momentos de discusión y cambia a alegre en los cortes de reacción.",
+ "ritmo": "Cambios de plano y subtitulado dinámico cada 3 a 5 segundos, acelerando hacia los cruces más fuertes.",
+ "patrones": [
+  "Contraste entre discursos solemnes de panelistas y reacciones de animales",
+  "Subtitulado permanente con énfasis en palabras clave"
+ ],
+ "lo_mejor": "La inserción del perro con cara de desconcierto en medio de un debate acalorado sobre feminismo y machismo.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion con animal",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor hablando de 'solidaridad con los trabajadores' y cortar de inmediato a un perro bostezando o durmiendo plácidamente.",
+   "con_un_afin": "Mostrar a un economista afín explicando una baja de inflación y cortar a una placa gráfica con festejo o aplausos."
+  }
+ ],
+ "id": "zA3ut9GS9fs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Se come entre dos panes🌭",
+ "fecha": "2026-07-01T00:16:05Z",
+ "vistas": 1493,
+ "likes": 53,
+ "comentarios": 5,
+ "dur": 99,
+ "url": "https://www.youtube.com/watch?v=zA3ut9GS9fs",
+ "analizado": "2026-12-14T06:48:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

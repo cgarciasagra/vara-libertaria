@@ -1,0 +1,112 @@
+{
+ "tema": "Patrullero policial chocando y huyendo en el conurbano bonaerense",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Todo muy tranquilo hasta que...",
+  "visual": "Calle nocturna con un patrullero policial parado de manera extraña y gente alrededor gritando.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga inmediata al mostrar una situación insólita con la policía y romper la expectativa de tranquilidad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Texto en pantalla anticipa un giro insólito en la calle."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Se ve un patrullero de la Policía bonaerense en plena calle de noche."
+  },
+  {
+   "seg": 5,
+   "funcion": "escalada",
+   "que_pasa": "La gente grita indignada y el patrullero arranca de forma imprudente."
+  },
+  {
+   "seg": 12,
+   "funcion": "giro",
+   "que_pasa": "El patrullero acelera y escapa chocando y generando caos, mientras la gente filma y grita."
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "Reacción final de los testigos incrédulos ante la huida del móvil policial."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 39,
+  "cortes_por_10s": 1,
+  "texto_in_pantalla": true,
+  "subtitulos": false,
+  "voz": "Voces de testigos alteradas, gritos y risas nerviosas."
+ },
+ "recursos": [
+  "texto en pantalla",
+  "cámara en mano movida",
+  "registros de audio ambiente genuinos"
+ ],
+ "tono": "Indignación y absurdo",
+ "remate": "Le arruinó el auto",
+ "que_comentan": "La gente apunta contra la policía bonaerense, ironiza sobre el estado de ebriedad o consumo de drogas de los agentes y critica la falta de seguridad.",
+ "formula": "Situación cotidiana nocturna + patrullero haciendo desastre y huyendo + indignación popular",
+ "por_que_funciono": [
+  "Muestra un hecho insólito y vergonzoso de fuerzas de seguridad.",
+  "Genera fuerte indignación combinada con humor absurdo.",
+  "Formato de video casero rápido y directo."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Todo muy tranquilo hasta que...\n[0:01] Mirá, mirá, está pinchado.\n[0:03] ¡Durísimo, durísimo!\n[0:09] ¡Policía! Dale, dale, dale.\n[0:11] ¡Pasale el seguro!\n[0:13] ¡Ahí no se hace, nene!\n[0:22] Está reborracho.\n[0:32] ¡Seguilo, seguilo!\n[0:38] ¡Le arruinó el auto!",
+ "publico": {
+  "que_dispara": "El comportamiento imprudente y presuntamente intoxicado de los policías en el patrullero.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y usuarios en general",
+    "que_los_enoja": "La impunidad, falta de profesionalismo y posible estado de ebriedad de los policías encargados de cuidar.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "No hay debate político partidario cerrado, la crítica es unánime contra la fuerza policial.",
+  "pelea": "Discusión sobre el estado de los agentes y la desidia institucional.",
+  "palabras_del_publico": [
+   "re duros",
+   "alcoholizados",
+   "policía de Kichi",
+   "delincuencia",
+   "imparable"
+  ],
+  "que_se_compartes": "La huida del patrullero y la reacción de los vecinos con el perro colaborando.",
+  "humor": "Chistes sobre que los policías están más drogados o borrachos que los delincuentes y la participación del perro."
+ },
+ "miniatura": {
+  "texto": "Todo muy tranquilo hasta que",
+  "palabras": 5,
+  "cara": "ninguna",
+  "encuadre": "plano general nocturno inclinado",
+  "colores": "blanco y negro con luces azules de patrullero",
+  "recursos": [
+   "logo del medio",
+   "texto en pantalla",
+   "emoji"
+  ],
+  "por_que_hace_tocar": "La toma inclinada y caótica de noche con un patrullero genera misterio y promesa de un conflicto fuerte."
+ },
+ "id": "UOpUJln-WFY",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 POLICIA CHOCÓ A UN AUTO Y ESCAPÓ",
+ "fecha": "2026-11-24T12:19:22Z",
+ "vistas": 202912,
+ "likes": 4070,
+ "comentarios": 326,
+ "dur": 40,
+ "formato": "corto",
+ "x": 17.27,
+ "x_debate": 1.14,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=UOpUJln-WFY",
+ "analizado": "2026-12-11T15:04:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,45 @@
+{
+"id": "rivadavia-20261214-164056",
+"fecha": "2026-12-14T16:40:56-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 14/12 a las 16:40",
+"resumen": "Jonatan Viale y su equipo repasan un informe de Daniel Santoro sobre la AFA, revelando una flota de 115 vehículos de lujo y millonarias transferencias injustificadas a un presunto testaferro, cuestionando el manejo financiero del organismo.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "La AFA estaría vinculada a maniobras financieras oscuras y compra de flota de lujo a través de testaferros.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"115 vehículos",
+"4.500.000 millones de pesos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:26",
+"fin": "18:00",
+"quien": "el conductor",
+"cita": "Ahí dice Daniel Santoro, Agencia de Autos AFA, el testaferro de Tobigino, tuvo 115 vehículos entre 2022 y 2025. 115 vehículos. Y solo la mitad fueron valuados en más de 4,5 mil millones de pesos. 4.500.000 millones de pesos. Tremendo",
+"tipo": "dato",
+"tema": "Autos de lujo y testaferros en AFA",
+"por_que_explota": "Expone la corrupción y el despilfarro millonario en el fútbol argentino, generando indignación en los hinchas y la sociedad.",
+"respuesta_posible": "El curro de siempre: mientras le vacían el bolsillo a la gente, la casta del fútbol maneja Ferrari y Porsche con plata dudosa.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1046.0,
+"fin_s": 1080.0,
+"clip": "clip-rivadavia-20261214-1640-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

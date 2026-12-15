@@ -1,0 +1,107 @@
+{
+ "es_informe": true,
+ "tema": "Pelea de panelistas entre Polino y Ventura",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Evelyn von Brocke discute sobre Polino y Ventura."
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "El panel analiza los dichos de Ventura y los trapitos al sol."
+  },
+  {
+   "t": 58,
+   "tramo": "escalada",
+   "que_pasa": "Discusión cruzada sobre APTRA y las amistades rotas."
+  },
+  {
+   "t": 112,
+   "tramo": "remate",
+   "que_pasa": "Revelación sobre Polino pidiendo censura y cierre del debate."
+  }
+ ],
+ "apertura": "Arranca directo en medio de una discusión picante en el piso, mostrando la incomodidad y el enojo para atrapar al espectador de inmediato.",
+ "cierre": "Termina con una revelación explosiva sobre los pedidos de censura, cerrando el debate con tono irónico.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "Evelyn elige bando entre Polino y Ventura de forma tajante.",
+   "preparacion": "Plano medio de la panelista gesticulando con seguridad.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "POLINO O VENTURA?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la solemnidad de la pregunta y la respuesta inmediata.",
+   "intensidad": 3
+  },
+  {
+   "t": 15,
+   "dur": 10,
+   "disparador": "Un panelista dice que hay que echar a varios por hablar mal.",
+   "preparacion": "Plano cerrado al panelista gesticulando indignado.",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "HAY QUE ECHARLO A NICO PERALTA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La liviandad con la que pide despidos en vivo.",
+   "intensidad": 4
+  },
+  {
+   "t": 41,
+   "dur": 5,
+   "disparador": "Discusión sobre quién llora por quién en el programa.",
+   "preparacion": "Cruce de miradas y cruces verbales acelerados.",
+   "recursos": [
+    "corte_a_reaccion",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "POR VOS TE LLORO",
+   "repeticiones": 1,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "La falsa emotividad llevada al absurdo teatral.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y de tensión televisiva típica de programa de espectáculos, que sube en los momentos de discusión.",
+ "ritmo": "Cambios de plano y efectos cada 4 o 6 segundos para mantener el vértigo.",
+ "patrones": [
+  "Pregunta capciosa al inicio",
+  "Zoom brusco para remarcar enojos",
+  "Contraposición de bandos en el panel"
+ ],
+ "lo_mejor": "El momento en que se acusan mutuamente de pedir despidos y se arma el revuelo general.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y subtitulo_ironico",
+   "en_nuestro_formato": "Usarlo cuando un dirigente opositor dice que defiende a los trabajadores mientras se cruza de brazos en su despacho.",
+   "con_un_afin": "Si es de nuestro lado, usar el zoom para destacar su firmeza ante las críticas gremiales."
+  }
+ ],
+ "id": "S_Q5CimqDSU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Todo lo que das, vuelve🧐",
+ "fecha": "2026-11-04T15:00:11Z",
+ "vistas": 1384,
+ "likes": 25,
+ "comentarios": 3,
+ "dur": 94,
+ "url": "https://www.youtube.com/watch?v=S_Q5CimqDSU",
+ "analizado": "2026-12-14T06:52:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

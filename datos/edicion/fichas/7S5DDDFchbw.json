@@ -1,0 +1,111 @@
+{
+ "es_informe": false,
+ "tema": "debate de panelistas sobre ir a programas dificiles",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "discusion sobre ir o no a programas de debate intenso"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "panelista opina sobre tener temas que tocar"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "disputa entre panelistas sobre si ir o no a un programa"
+  },
+  {
+   "t": 59,
+   "tramo": "remate",
+   "que_pasa": "opinion sobre la industria de la television y el show"
+  },
+  {
+   "t": 90,
+   "tramo": "cierre",
+   "que_pasa": "cierre con humor sobre invitaciones y programas"
+  }
+ ],
+ "apertura": "comienza en el estudio con panelistas debatiendo con ritmo dinamico y cruces directos.",
+ "cierre": "termina con risas generales y comentarios picantes sobre la television y las invitaciones a programas.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 4,
+   "disparador": "mencionar que el programa esta a nada de llamarse de otra manera",
+   "preparacion": "primer plano de panelista hablando con expresion exagerada",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto risas",
+   "texto_pantalla": "ESTA A NADA DE LLAMARSE HDP",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "juega con el limite del nombre del programa de manera comica",
+   "intensidad": 3
+  },
+  {
+   "t": 31,
+   "dur": 5,
+   "disparador": "reclamar que hay que ser muy marmota para ir a ese programa",
+   "preparacion": "toma al panelista mayor con gafas verdes respondiendo",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "MUY MARMOTA PARA IR A ESE PROGRAMA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "el insulto coloquial descoloca al resto del panel",
+   "intensidad": 4
+  },
+  {
+   "t": 115,
+   "dur": 8,
+   "disparador": "discurso exaltado sobre la industria televisiva y los enfrentamientos",
+   "preparacion": "panelista gesticula ampliamente con los brazos defendiendo el show",
+   "recursos": [
+    "zoom_in",
+    "acelerar"
+   ],
+   "otro": "",
+   "sonido": "musica de fondo sube",
+   "texto_pantalla": "VIVIMOS DE LA TELEVISION",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "expone la logica cinica del medio con total honestidad",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica de programa de television de panel con golpes de efecto en los momentos tensos.",
+ "ritmo": "cambios de plano cada 3 a 5 segundos para mantener la atencion en la discusion.",
+ "patrones": [
+  "escalada de gritos y cruces entre panelistas",
+  "uso de carteles con frases destacadas en pantalla"
+ ],
+ "lo_mejor": "el cruce donde tratan de marmotas a los que van al programa y la respuesta indignada.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y cartel con frase textual",
+   "en_nuestro_formato": "usar un zoom brusco sobre un dirigente opositor diciendo algo contradictorio sobre la economia, con cartel gigante que lo exagere.",
+   "con_un_afin": "mostrar a un diputado oficialista defendiendo con datos claros un logro economico, sumando aplausos graficos."
+  }
+ ],
+ "id": "7S5DDDFchbw",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Si saben cómo me pongo...😗",
+ "fecha": "2026-11-17T00:41:02Z",
+ "vistas": 10128,
+ "likes": 185,
+ "comentarios": 9,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=7S5DDDFchbw",
+ "analizado": "2026-12-13T22:24:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

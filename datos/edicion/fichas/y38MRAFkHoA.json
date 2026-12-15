@@ -1,0 +1,118 @@
+{
+ "es_informe": true,
+ "tema": "Boca Juniors campeón y el fastidio de la oposición",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del programa con cortina musical y estética de ciudad de noche"
+  },
+  {
+   "t": 1,
+   "tramo": "presentacion",
+   "que_pasa": "Imágenes de Boca festejando campeonatos y el título de humor sobre bosteros"
+  },
+  {
+   "t": 8,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas y periodistas debaten sobre los festejos de Boca"
+  },
+  {
+   "t": 16,
+   "tramo": "escalada",
+   "que_pasa": "Se mezclan festejos, hinchas fanáticos, declaraciones cruzadas y recortes de redes"
+  },
+  {
+   "t": 57,
+   "tramo": "remate",
+   "que_pasa": "Goles, reacciones de streamers y el humor constante del informe con recortes exagerados"
+  },
+  {
+   "t": 200,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical y humorístico sobre el éxito incesante de Boca"
+  }
+ ],
+ "apertura": "Arranca con la cortina musical clásica del programa, una estética animada de ciudad nocturna y el logo brillante, enganchando al espectador con un ritmo vertiginoso y carteles en pantalla.",
+ "cierre": "Termina con una combinación de festejos repetidos en bucle, risas de los panelistas en piso y música alegre que sintetiza el tono festivo y burlón del informe.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 3,
+   "disparador": "Hincha fanático corriendo con la camiseta de Boca en la calle",
+   "preparacion": "Se muestra al hincha en plano secuencia corriendo desaforado",
+   "recursos": [
+    "zoom_brusco",
+    "repetir"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto_sonido de golpe seco",
+   "text_pantalla": "¡Y ahora quién aguanta a los bosteros?!",
+   "repeticions": 3,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La intensidad desmedida del hincha se repite tres veces con un golpe de sonido",
+   "intensidad": 4
+  },
+  {
+   "t": 48,
+   "dur": 4,
+   "disparador": "Hincha golpeando un cartel de la calle con furia",
+   "preparacion": "Pantalla dividida con panelistas observando y riéndose",
+   "recursos": [
+    "pantalla_dividida",
+    "repetir",
+    "zoom_in"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto_sonido de golpe",
+   "text_pantalla": "1 2 3 TO-DO PARA ABAJO",
+   "repeticions": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la seriedad del panel y el vandalismo cómico del hincha",
+   "intensidad": 5
+  },
+  {
+   "t": 107,
+   "dur": 3,
+   "disparador": "Jugador de Boca negando una declaración ante el cronista",
+   "preparacion": "Primer plano del jugador intentando hablar serio con lentes de sol",
+   "recursos": [
+    "subtitulo_ironico",
+    "repetir"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto_sonido de bocina",
+   "text_pantalla": "NO, LA PALABRA QUE VOS DECÍS",
+   "repeticions": 2,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Se repite la negativa confusa del jugador generando desconcierto humorístico",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música alegre y festiva de cumbia y pop al inicio y durante los festejos, con golpes de efecto y cortinas de suspenso en los momentos de debate.",
+ "ritmo": "Muy dinámico, cambia de imagen, plano o recurso cada 2 a 4 segundos, acelerándose hacia el final del informe.",
+ "patrones": [
+  "Repetición en bucle de gestos desacertados o festejos exagerados",
+  "Pantalla dividida mostrando la reacción del panelista en simultáneo con el video",
+  "Uso de zócalos con preguntas irónicas y carteles gigantes"
+ ],
+ "lo_mejor": "El momento en que un hincha festeja de manera insólita en la calle y se repite tres veces sincronizado con un golpe de sonido.",
+ "traslado": [
+  {
+   "recurso": "repetir + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor (ej. Axel Kicillof) dudando en una conferencia de prensa, repitiendo el titubeo tres veces con un zoom brusco a su cara y efectos de sonido cómicos.",
+   "con_un_afin": "Si es un diputado de nuestro espacio, se usa el fragmento completo sin cortes para resaltar una propuesta sólida, acompañado de música épica y gráficos positivos."
+  }
+ ],
+ "id": "y38MRAFkHoA",
+ "canal": "Bendita",
+ "titulo": "¡Campeones de todo! | #Bendita Informe - El nueve",
+ "fecha": "2026-12-04T13:00:20Z",
+ "vistas": 5382,
+ "likes": 103,
+ "comentarios": 4,
+ "dur": 323,
+ "url": "https://www.youtube.com/watch?v=y38MRAFkHoA",
+ "analizado": "2026-12-13T22:52:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

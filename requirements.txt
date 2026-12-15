@@ -1,0 +1,8 @@
+playwright==1.49.1
+requests>=2.31
+cryptography>=42
+edge-tts>=7.0
+pillow>=10
+yt-dlp
+opencv-python-headless>=4.8,<5
+faster-whisper>=1.0

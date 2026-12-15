@@ -1,0 +1,96 @@
+{
+ "habla": true,
+ "contexto": "Entrevista entre Wado de Pedro y Esteban Lamothe en un estudio, en campaña electoral 2023.",
+ "dichos": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 8,
+   "dur": 3,
+   "texto": "Porque soy ministro del Interior.",
+   "tema": "Cargo ministerial",
+   "tipo": "definicion",
+   "dato": "Ministro del Interior",
+   "por_que_sirve": "Muestra su rol de funcionario en medio de la campaña.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 53,
+   "dur": 5,
+   "texto": "Yo soy el Wado militante, Wado de Mercedes, Wado familiero...",
+   "tema": "Identidad personal y política",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Busca mostrarse cercano y alejado del cargo técnico.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 107,
+   "dur": 3,
+   "texto": "Esto es por un determinado tiempo y yo no soy esto...",
+   "tema": "Temporalidad del cargo",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Relativiza su rol de ministro.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 732,
+   "dur": 12,
+   "texto": "Santiago del Estero, una provincia que está en el centro del norte, hace un estadio el mejor de la Argentina y los salen a matar los medios porteños.",
+   "tema": "Inversión en provincias vs medios",
+   "tipo": "acusacion",
+   "dato": "Estadio en Santiago del Estero",
+   "por_que_sirve": "Critica a los medios de Buenos Aires por criticar obras del norte.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 820,
+   "dur": 11,
+   "texto": "Necesitamos más de ese tipo de inversiones, descentralizar la Argentina, conocer la Argentina para amarla y defenderla.",
+   "tema": "Descentralización del país",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Discurso federal repetido por oficialismos que centralizan recursos.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 16,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Lamothe se acomoda de forma exagerada en la silla.",
+   "por_que_da_gracia": "Gesto corporal incómodo y cómico.",
+   "fuerza": 3
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 317,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Wado levanta el dedo índice sonriendo con complicidad.",
+   "por_que_da_gracia": "Expresión de triunfo tras un chiste sobre fonoaudiólogas.",
+   "fuerza": 4
+  }
+ ],
+ "id": "fo9U1KkW-pM",
+ "persona": "wado-de-pedro",
+ "titulo": "Wado de Pedro y Esteban Lamothe | “¿Te puedo hacer una pregunta?”",
+ "canal": "Wado de Pedro",
+ "fecha": "2023-06-12",
+ "vistas": 94162,
+ "dur": 736,
+ "url": "https://www.youtube.com/watch?v=fo9U1KkW-pM",
+ "analizado": "2026-12-14T04:42:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,48 @@
+{
+ "es_informe": false,
+ "tema": "panelistas opinan sobre postura de políticos en entrevistas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "panelista opina sobre posturas políticas"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "debate entre panelistas sobre hablar con los que piensan distinto"
+  },
+  {
+   "t": 60,
+   "tramo": "cierre",
+   "que_pasa": "cierre del debate sobre la honestidad periodística"
+  }
+ ],
+ "apertura": "comienza con plano medio en blanco y negro hablando de políticos, generando expectativa",
+ "cierre": "termina con risas y comentarios sobre comparaciones insólitas",
+ "chistes": [],
+ "musica": "sin música destacada de fondo, sonido ambiente de estudio",
+ "ritmo": "cambios de plano cada pocos segundos sin efectos especiales",
+ "patrones": [
+  "intercambio de opiniones en mesa de debate"
+ ],
+ "lo_mejor": "la fluidez de la charla en el panel",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "mostrar a un dirigente opositor diciendo algo hoy y contrastarlo con lo opuesto que decía hace un año",
+   "con_un_afin": "mostrar a un funcionario oficialista ratificando el rumbo económico con firmeza"
+  }
+ ],
+ "id": "61mfVwDsrh4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Políticos eran de antes 🧐",
+ "fecha": "2026-06-02T18:17:06Z",
+ "vistas": 4464,
+ "likes": 119,
+ "comentarios": 8,
+ "dur": 102,
+ "url": "https://www.youtube.com/watch?v=61mfVwDsrh4",
+ "analizado": "2026-12-13T22:54:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

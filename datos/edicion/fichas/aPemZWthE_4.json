@@ -1,0 +1,130 @@
+{
+ "es_informe": true,
+ "tema": "La salida de un panelista de un programa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del conflicto con archivo del panelista"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión en el piso sobre la salida del programa"
+  },
+  {
+   "t": 35,
+   "tramo": "escalada",
+   "que_pasa": "Cruce intenso entre panelistas con cortes a archivo"
+  },
+  {
+   "t": 48,
+   "tramo": "remate",
+   "que_pasa": "Remates humorísticos sucesivos con imágenes emotivas de archivo"
+  },
+  {
+   "t": 60,
+   "tramo": "cierre",
+   "que_pasa": "Reflexión final cínica sobre los códigos en televisión"
+  }
+ ],
+ "apertura": "Arranca directo con la confrontación en el panel y un paneo rápido al archivo del protagonista para ubicar el conflicto en los primeros segundos.",
+ "cierre": "Termina con un contraplancorriente de reflexiones cínicas y risas del panel que bajan la tensión del debate.",
+ "chistes": [
+  {
+   "t": 16,
+   "dur": 4,
+   "disparador": "Dice que arrasó en su primera interna",
+   "preparacion": "Se le da espacio para hablar y gesticular con confianza",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio",
+   "texto_pantalla": "ARRASÓ",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contasta la grandilocuencia con la realidad del panel",
+   "intensidad": 3
+  },
+  {
+   "t": 40,
+   "dur": 6,
+   "disparador": "El conductor se ríe y llora falsamente por el archivo",
+   "preparacion": "Se muestra la cara de emoción exagerada en la pantalla gigante",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "Aplausos y risas",
+   "texto_pantalla": "EL ÉXITO",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La puesta en escena del llanto es burda y evidente",
+   "intensidad": 4
+  },
+  {
+   "t": 56,
+   "dur": 5,
+   "disparador": "La panelista amenaza con una venganza terrible",
+   "preparacion": "Se cruzan de brazos y se apunta con el dedo",
+   "recursos": [
+    "zoom_in",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Suspenso breve",
+   "texto_pantalla": "LA VENGANZA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Amenaza exagerada sin sustento real",
+   "intensidad": 3
+  },
+  {
+   "t": 105,
+   "dur": 10,
+   "disparador": "Explica que en 60 años cumplidos ya vio todo en la tele",
+   "preparacion": "Se toma la cabeza y se acomoda los anteojos con dramatismo",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco",
+   "texto_pantalla": "60 AÑOS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa su propia veteranía como escudo contra las chicanas",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los remates y se corta para los silencios incómodos.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos; se acelera notablemente en la sección de archivo y reacciones.",
+ "patrones": [
+  "Contraste entre lo que dicen en el panel y lo que muestra el archivo",
+  "Regla de tres en los primeros planos de llanto falso",
+  "Uso de gráficos sobreimpresos para remarcar contradicciones"
+ ],
+ "lo_mejor": "El uso del archivo en pantalla gigante reaccionando en tiempo real a las palabras del propio protagonista en el piso.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo algo hoy y cortando de inmediato a un archivo de hace un año diciendo exactamente lo contrario, con zoom a su cara.",
+   "con_un_afin": "Usar el archivo de un funcionario propio para reforzar un logro de gestión con una placa seria que valide sus dichos."
+  }
+ ],
+ "id": "aPemZWthE_4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La serruchada del año🪚",
+ "fecha": "2026-10-31T00:08:22Z",
+ "vistas": 3105,
+ "likes": 68,
+ "comentarios": 6,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=aPemZWthE_4",
+ "analizado": "2026-12-14T02:01:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

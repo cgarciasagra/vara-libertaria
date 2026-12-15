@@ -1,0 +1,20 @@
+name: Chequeo de claves
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/claves.py", ".github/workflows/claves.yml"]
+jobs:
+  claves:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_ESTUDIO: ${{ secrets.GEMINI_API_KEY_ESTUDIO }}
+      GEMINI_API_KEY_ESTUDIO_2: ${{ secrets.GEMINI_API_KEY_ESTUDIO_2 || secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_ESTUDIO_3: ${{ secrets.GEMINI_API_KEY_ESTUDIO_3 || secrets.GEMINI_API_KEY_5 }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python tools/claves.py

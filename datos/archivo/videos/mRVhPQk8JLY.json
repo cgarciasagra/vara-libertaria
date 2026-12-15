@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Guillermo Moreno en Desayuno Americano (América TV, 28/12/23), analizando el inicio del gobierno de Javier Milei.",
+ "dichos": [
+  {
+   "persona": "guillermo-moreno",
+   "t": 6,
+   "dur": 9,
+   "texto": "No puede porque su tema, amigo, es un tema de seguridad. Ir a casa Rosada y secreto de Estado en todos lados.",
+   "tema": "Seguridad y Casa Rosada",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Demuestra la visión rígida y desconfiada con la que la oposición juzgó los protocolos de seguridad iniciales del nuevo gobierno.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 25,
+   "dur": 7,
+   "texto": "La derrota que tiene el gobierno, la va a tener en la Corte Suprema, seguramente, en los hechos legales.",
+   "tema": "Derrota en la Corte Suprema",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Anticipa conflictos legales y judiciales duros contra las medidas del Ejecutivo que luego marcaron la agenda política.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 328,
+   "dur": 12,
+   "texto": "Martínez de Hoz a ustedes no los conocieron, la mayoría de los que están acá son jóvenes... en su momento Martínez de Hoz le prometió a Massera dos submarinos nucleares.",
+   "tema": "Promesas de Martínez de Hoz",
+   "tipo": "dato",
+   "dato": "Dos submarinos nucleares a Massera",
+   "por_que_sirve": "Una analogía histórica extravagante para criticar las promesas económicas de liberalización.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 505,
+   "dur": 6,
+   "texto": "¿Qué es? Es un anarcocapitalista. ¿Qué es un anarcocapitalista?",
+   "tema": "Definición de anarcocapitalismo",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Intenta encasillar ideológicamente a Javier Milei usando conceptos teóricos de manera peyorativa.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 903,
+   "dur": 8,
+   "texto": "Entendamos que el presidente tiene una cabeza revolucionaria, es un anarcocapitalista. Y a una revolución se le opone el poder...",
+   "tema": "Presidente revolucionario",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Caracteriza al gobierno entrante como una fuerza disruptiva frente al statu quo institucional.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 1127,
+   "dur": 10,
+   "texto": "No podés mechar razonablemente y pretender gobernar la sociedad con precios nuevísimos e ingresos viejísimos.",
+   "tema": "Precios nuevos e ingresos viejos",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Resume el argumento económico central contra la desregulación de precios y la caída del salario real.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "guillermo-moreno",
+   "t": 1245,
+   "dur": 7,
+   "texto": "El jueves a la tarde, los exportadores cárnicos, que es la Cámara ABC, hicieron un acuerdo de precios...",
+   "tema": "Acuerdo de precios de la carne",
+   "tipo": "dato",
+   "dato": "Acuerdo de precios con la Cámara ABC",
+   "por_que_sirve": "Utiliza un ejemplo empírico para defender la efectividad histórica de los acuerdos de precios sectoriales frente al libre mercado.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "guillermo-moreno",
+   "t": 1227,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Moreno revolea el control remoto enfurecido mientras habla de los precios de la carne.",
+   "por_que_da_gracia": "La violencia con la que maneja el control remoto contrasta cómicamente con la formalidad del estudio.",
+   "fuerza": 4
+  }
+ ],
+ "id": "mRVhPQk8JLY",
+ "persona": "guillermo-moreno",
+ "titulo": "Moreno JUGÓ DE VISITANTE en América y le explicó CUANTOS PARES SON TRES BOTAS al gorila de turno",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-12-28",
+ "vistas": 214556,
+ "dur": 925,
+ "url": "https://www.youtube.com/watch?v=mRVhPQk8JLY",
+ "analizado": "2026-12-14T17:04:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,107 @@
+{
+ "tema": "Fallecimiento de una docente en Neuquén tras ser atropellada por un camión",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Falleció María de los Ángeles Andrian, la docente de 33 años atropellada por un camión en Neuquén.",
+  "visual": "Primer plano de la docente sonriendo con fondo rojo de noticiero",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Presenta directamente la tragedia y la identidad de la víctima en los primeros segundos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncio de la muerte de la docente."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Detalles del accidente y los días de internación."
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Edades, tiempos y datos duros de la tragedia."
+  },
+  {
+   "seg": 30,
+   "funcion": "escalada",
+   "que_pasa": "Repercusión del gremio docente y la comunidad."
+  },
+  {
+   "seg": 53,
+   "funcion": "cierre",
+   "que_pasa": "Despedida institucional y llamado a informarse en la web."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 64,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución informativa seria, pausada y solemne"
+ },
+ "recursos": [
+  "texto grande resaltado en pantalla palabra por palabra",
+  "placas con datos estadísticos",
+  "citas textuales en bloques amarillos"
+ ],
+ "tono": "Trágico, solemne e informativo",
+ "remate": "La comunidad educativa de Plottier despide a la docente con profundo dolor.",
+ "que_comentan": "La audiencia expresa profundo dolor, condolencias a la familia, mensajes de paz y críticas indirectas a las condiciones laborales docentes y al rol del Estado.",
+ "formula": "Dato shock de la víctima + contexto de la tragedia + impacto en la comunidad",
+ "por_que_funciono": "Combina una noticia de alto impacto emocional con la identificación directa de una trabajadora de la educación, generando empatía masiva y debate sobre la seguridad laboral.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Falleció María de los Ángeles Andrian, la docente de 33 años atropellada por un camión en Neuquén. [0:07] La maestra de apoyo a la inclusión permaneció internada durante casi tres semanas tras el grave accidente. [0:13] El hecho ocurrió mientras se trasladaba en bicicleta entre dos establecimientos educativos, generando un profundo dolor en toda la comunidad. [0:21] La docente tenía 33 años de edad al momento de su fallecimiento tras luchar por su vida durante casi veintiún días en el centro de salud local. [0:30] La comunidad educativa y ATEN expresaron su profundo pesar ante la pérdida de la trabajadora, quien se desempeñaba en la Escuela Especial número trece de la localidad de Plottier. [0:42] El gremio docente manifestó su dolor por la pérdida de la colega. La investigación sobre las circunstancias del siniestro vial continúa su curso para determinar las responsabilidades del conductor del camión. [0:53] La comunidad educativa de Plottier despide a la docente con profundo dolor. Seguí toda la información actualizada sobre este caso a través de nuestras plataformas digitales.",
+ "publico": {
+  "que_dispara": "La muerte de la docente y las condiciones de traslado entre escuelas",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Docentes y usuarios",
+    "que_los_enoja": "La falta de cobertura o responsabilidad del Estado ante los traslados laborales y la negligencia de los camioneros",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "No hay debate polarizado, hay consenso absoluto de dolor y reclamo de justicia",
+  "pelea": "Discusión sobre la responsabilidad estatal en los traslados y la imprudencia de los conductores de camiones",
+  "palabras_del_publico": [
+   "Q.E.P.D",
+   "pobrecita",
+   "servidora publica",
+   "negligencia",
+   "siniestro vial"
+  ],
+  "que_se_comparte": "El repudio a la negligencia vial y el pedido de justicia para la docente",
+  "humor": "Ninguno"
+ },
+ "miniatura": {
+  "texto": "MURIÓ LA DOCENTE DE 33 AÑOS QUE LUCHABA POR SU VIDA TRAS SER ATROPELLADA POR UN CAMIÓN",
+  "palabras": 16,
+  "cara": "Ninguna",
+  "encuadre": "Foto del vehículo accidentado destrozado",
+  "colores": "Blanco, rojo y negro",
+  "recursos": [
+   "logo del medio",
+   "texto central grande"
+  ],
+  "por_que_hace_tocar": "La imagen del vehículo destruido junto con la noticia de una muerte joven genera impacto visual y curiosidad urgente."
+ },
+ "id": "j980OyCKd-A",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Murió la docente de 33 años que luchaba por su vida tras ser atropellada por un camión",
+ "fecha": "2026-12-08T14:51:12Z",
+ "vistas": 12931,
+ "likes": 347,
+ "comentarios": 49,
+ "dur": 66,
+ "formato": "corto",
+ "x": 6.0,
+ "x_debate": 4.48,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=j980OyCKd-A",
+ "analizado": "2026-12-13T03:47:32-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

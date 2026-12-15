@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Wado de Pedro en el programa 'Siempre es Hoy' con Daniel Tognetti en mayo de 2023.",
+ "dichos": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 354,
+   "dur": 4,
+   "texto": "Soy una militante desde muy joven, soy parte de la generación diezmada",
+   "tema": "generación diezmada",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "La frase sobre la 'generación diezmada' de Cristina es un latiguillo repetido por el kirchnerismo que suele usarse para victimización ideológica.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 424,
+   "dur": 56,
+   "texto": "Yo eh como a las 11:10 me me suben entre tres policías o me suben eh a la fuerza y bueno yo me me resistí",
+   "tema": "represión 2001",
+   "tipo": "dato",
+   "dato": "Diciembre 2001",
+   "por_que_sirve": "Relato en primera persona sobre su detención en diciembre de 2001, usado para construir épica militante.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 735,
+   "dur": 26,
+   "texto": "Recordemos que eso fue después del 19 y 20 de diciembre donde veníamos de gobierno de transición",
+   "tema": "gobierno de transición",
+   "tipo": "dato",
+   "dato": "Diciembre 2001",
+   "por_que_sirve": "Contextualiza la crisis de 2001 minimizando los aciertos de la salida institucional posterior.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1335,
+   "dur": 13,
+   "texto": "Me cuesta y me costó mucho más antes que hoy",
+   "tema": "dificultad al hablar",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Explicación personal sobre su tartamudez y su evolución, útil para mostrar empatía o manipulación discursiva según el enfoque.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1354,
+   "dur": 12,
+   "texto": "No hablo, ni voy a la tele, ni nada o no hablo mucho porque tengo un problema en el habla",
+   "tema": "problema en el habla",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Justifica su perfil bajo mediático por su condición.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1404,
+   "dur": 30,
+   "texto": "Yo me acuerdo de por ejemplo pedir siempre la misma comida en el restaurante cuando íbamos porque era la comida que me salía mejor. Era milanesas.",
+   "tema": "anécdota de juventud",
+   "tipo": "dato",
+   "dato": "",
+   "por_que_sirve": "Anécdota simpática sobre las estrategias para disimular la tartamudez en restaurantes.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1426,
+   "dur": 30,
+   "texto": "Yo me tomaba el colectivo cuando se sacaba el boleto en el 97, yo tenía que pasar Scalabrini Ortiz y decía Canning primero porque era más cortito",
+   "tema": "estrategias de tartamudez",
+   "tipo": "dato",
+   "dato": "Año 1997",
+   "por_que_sirve": "Otra anécdota personal sobre cómo elegía colectivos y rutas para evitar trabarse.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 5750,
+   "dur": 15,
+   "texto": "La verdad es la primera vez que veo ese video, lo estuve me mandaron unas unas capturas",
+   "tema": "primer video propio",
+   "tipo": "dato",
+   "dato": "",
+   "por_que_sirve": "Reacción genuina al verse en su primera nota de televisión en 2001.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 4725,
+   "dur": 6,
+   "tipo": "silencio_incomodo",
+   "que_pasa": "Tognetti le pregunta si le gustaría ser presidente; Wado se queda en silencio y toma mate.",
+   "por_que_da_gracia": "El silencio absoluto ante una pregunta directa sobre candidatura presidencial.",
+   "fuerza": 5
+  }
+ ],
+ "id": "vZbeWqHmnOA",
+ "persona": "wado-de-pedro",
+ "titulo": "ENTREVISTA a WADO DE PEDRO ¿El FUTURO del KICHNERISMO? | SIEMPRE ES HOY",
+ "canal": "Canal Red",
+ "fecha": "2023-05-21",
+ "vistas": 19174,
+ "dur": 3733,
+ "url": "https://www.youtube.com/watch?v=vZbeWqHmnOA",
+ "analizado": "2026-12-14T04:48:27-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

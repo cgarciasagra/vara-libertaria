@@ -1,0 +1,59 @@
+{
+"id": "am750-20261210-185517",
+"fecha": "2026-12-10T18:55:17-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 18:55",
+"resumen": "En el programa Damos la Vuelta (AM 750), a tres años de la asunción de Javier Milei, se debatió con oyentes sobre la crisis económica, el impacto en la industria y universidades, y se analizó la caída histórica en el consumo de carne vacuna.",
+"hablantes": [
+"el conductor",
+"una columnista",
+"un oyente"
+],
+"argumentos": [
+{
+"tesis": "Las políticas de Javier Milei destruyeron la industria nacional y empobrecieron a la población.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Es el consumo más bajo de carne en los argentinos de los últimos 20 años",
+"Bajó más o menos entre 5 y 6 kilos menos que desde hace un año"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:17",
+"fin": "18:43",
+"quien": "una columnista",
+"cita": "Es el consumo más bajo de carne en los argentinos de los últimos 20 años Y yo me pregunto, ¿cuánto dejamos de comer menos? ¿Cuánto es ese número? Comemos más o menos casi 6 kilos de asado de carne De ponerle el corte que quieras por año cada argentino",
+"tipo": "dato",
+"tema": "baja en el consumo de carne",
+"por_que_explota": "Ataca directo al bolsillo y a un símbolo cultural argentino como el asado, generando rechazo a las políticas económicas.",
+"respuesta_posible": "Se consume menos carne roja porque cambiaron los hábitos alimenticios y se diversificó la dieta con pollo y cerdo.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1097.0,
+"fin_s": 1123.0,
+"clip": "clip-am750-20261210-1855-0"
+},
+{
+"inicio": "05:10",
+"fin": "05:34",
+"quien": "un oyente",
+"cita": "yo tengo un negocio donde hago, soy proveedor de todo tipo de industria, todo tipo de reparaciones navales, tornería y vendo a todo el país. y la verdad, en el caso mío en particular, como está muy relacionado a la industria, cero. O sea, bajó de 100 a 0 o de 100 a 20, si vos querés, pero un desastre.",
+"tipo": "dato",
+"tema": "caída de la actividad industrial",
+"por_que_explota": "Muestra el testimonio directo de un pyme afectado por la recesión bajo el actual gobierno, generando empatía o indignación según el sector.",
+"respuesta_posible": "La apertura comercial y el ordenamiento macroeconómico sinceran sectores que vivieron subsidiados.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 310.0,
+"fin_s": 334.0,
+"clip": "clip-am750-20261210-1855-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

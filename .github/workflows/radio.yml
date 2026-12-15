@@ -1,0 +1,75 @@
+name: Vara Libertaria · Radio en vivo
+# Escucha completos los programas de radio y saca clips reales. Va aparte para no frenar los reels.
+on:
+  schedule:
+    - cron: "10 8 * * 1-5"    # 05:10 Argentina · Mitre (Feinmann) y Radio 10. 10/12: GitHub la arrancó con 2 h de atraso y se perdió el editorial de 6 a 8; ahora se pide 50 min antes (el programa espera solo hasta las 6)
+    - cron: "50 15 * * 1-5"   # 12:50 · El Observador (#Majul1079, 13 a 16)
+    - cron: "50 14 * * 1-5"   # 11:50 · mediodía de Rivadavia
+    - cron: "50 17 * * 1-5"   # 14:50 · Rivadavia (Viale) y AM 750
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [prueba, grabar]
+        default: prueba
+      radio:
+        description: "Solo para grabar a mano: mitre, radio10, observador, rivadavia-mediodia, rivadavia, am750"
+        required: false
+        default: ""
+      minutos:
+        description: "Solo para grabar a mano: cuántos minutos"
+        required: false
+        default: "30"
+concurrency: { group: "radio-${{ github.event.schedule || github.run_id }}", cancel-in-progress: false }
+jobs:
+  radio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      VL_RADIO: ${{ github.event.inputs.radio }}
+      VL_MINUTOS: ${{ github.event.inputs.minutos }}
+      # sin esto, si GitHub arranca el horario con más de 45 min de atraso (pasa seguido), no graba nada en todo el día
+      VL_CRON: ${{ github.event.schedule }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q requests faster-whisper
+          git config user.name "vara-libertaria"
+          git config user.email "vara-libertaria@users.noreply.github.com"
+      - name: Escuchar
+        # v2: la IA arma el mapa de argumentos con lo que se dice al aire (si falla, usa el método anterior sola)
+        run: |
+          if [ "${{ github.event.inputs.tarea || 'grabar' }}" = "grabar" ]; then python -m fx.escucha radio; else python -m vl.radio prueba; fi
+      - name: Guardar
+        if: always()
+        run: |
+          for p in clips/_auto/ datos/mapa/ datos/gasto/ datos/radios_prueba.json; do [ -e "$p" ] && git add "$p" || true; done   # cada ruta por separado: si una no existe, las demás igual se guardan
+          python -m vl.fusionar || true; for p in clips/_auto/; do [ -e "$p" ] && git add "$p" || true; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Radio $(date -u '+%F %H:%M')"
+          for i in 1 2 3 4 5 6; do
+            python -m vl.fusionar || true; git add clips/_auto/ 2>/dev/null || true; git diff --cached --quiet || git commit -q -m "Catálogo unido" || true
+            if git pull --rebase --autostash -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          exit 1

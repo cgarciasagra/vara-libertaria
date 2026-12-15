@@ -1,0 +1,100 @@
+{
+ "tema": "El futuro de la dirigencia y el cuerpo técnico de River (Ponzio) atado a la clasificación a la Copa Libertadores.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Usted dice que Ponzio sigue a prueba? Si gana, sigue.",
+  "visual": "Pantalla dividida con el periodista arriba y Leonardo Ponzio con campera de River abajo, con una onda de audio en el centro.",
+  "tipo": "misterio",
+  "por_que_engancha": "Plantea una interna dirigencial fuerte en River sobre la continuidad de un referente histórico en función del próximo resultado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta directa sobre si Ponzio sigue a prueba y respuesta tajante: 'Si gana, sigue'."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "El cronista cuenta que se quedó hasta las 11 de la noche en el Monumental para hablar con dirigentes clave."
+  },
+  {
+   "seg": 18,
+   "funcion": "escalada",
+   "que_pasa": "Relata la pregunta que le hizo a la dirigencia: '¿Qué van a hacer?'."
+  },
+  {
+   "seg": 26,
+   "funcion": "remate",
+   "que_pasa": "Revela la respuesta dirigencial: 'Hay que esperar la final porque depende si entramos o no a Libertadores'."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 36,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Conversación radial periodística, tono de primicia e información de vestuario en off."
+ },
+ "recursos": [
+  "onda de audio animada",
+  "pantalla dividida con foto de periodista y protagonista",
+  "información en off de pasillo de club"
+ ],
+ "tono": "periodístico, confidencial, de primicia deportiva",
+ "remate": "Porque de esto depende si entramos o no a Libertadores. Bueno.",
+ "que_comentan": "Hinchas y rivales debatiendo el arbitraje del partido previo y las decisiones dirigenciales.",
+ "formula": "Pregunta punzante sobre continuidad + relato de guardia periodística nocturna + revelación de la condición dirigencial",
+ "por_que_funciono": "1. Apunta directamente a una figura emblemática de River (Ponzio) y el clima de incertidumbre deportiva.\n2. Formato de audio exclusivo/filtrado de pasillo que genera sensación de 'data posta'.\n3. La condición extrema planteada (ganar o afuera) moviliza el interés del hincha.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Usted dice que Ponzio sigue a prueba? Si gana, sigue. [0:05] Mirá, yo te digo, me quedé hasta tarde ayer en el Monumental, me fui como a las 11 de la noche, [0:10] cuando no había nadie. Y esperé a alguien muy, a dos personas muy importantes en algún lugar del Monumental que sé por dónde salen. [0:18] Una sola, le dije: 'Mirá, [0:20] en esta noche feliz, una sola pregunta: ¿qué van a hacer?'. [0:24] Así. 'Hay que esperar la final'. [0:28] '¿Cómo hay que esperar la final?'. 'Hay que esperar la final, [0:30] porque de esto depende si entramos o no a Libertadores'. [0:34] Bueno.",
+ "publico": {
+  "que_dispara": "El análisis del rendimiento del equipo y los condicionamientos arbitrales del último partido.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas rivales o descontentos con el resultado",
+    "que_los_enoja": "Fallas arbitrales que según ellos cambiaron el trámite del partido previo a esta decisión",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Apuntan que el partido estuvo condicionado por jugadas polémicas no cobradas.",
+  "pelea": "Si el resultado que sostiene el proyecto deportivo fue legítimo o favorecido por el árbitro.",
+  "palabras_del_publico": [
+   "doble amarilla",
+   "el partido era otro"
+  ],
+  "que_se_comparte": "La confirmación de que la continuidad depende exclusivamente de clasificar a la Copa.",
+  "humor": "Sin registro de humor en comentarios."
+ },
+ "miniatura": {
+  "texto": "990 Sport splendid CARP",
+  "palabras": 4,
+  "cara": "Dos caras: arriba el periodista sonriendo con saco; abajo Leonardo Ponzio serio/preocupado con indumentaria de River.",
+  "encuadre": "Pantalla dividida verticalmente, planos medios cortos.",
+  "colores": "Rojo, azul, blanco y negro.",
+  "recursos": [
+   "onda de audio en el medio",
+   "escudo de River",
+   "logo de la radio 990 Sport"
+  ],
+  "por_que_hace_tocar": "El contraste entre la seriedad de Ponzio y el logo deportivo promete una revelación o conflicto interno en el club."
+ },
+ "id": "5bgQ1Q44R3M",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "💥‼️ SRUR: \"Si RIVER sale campeón, PONZIO sigue: si no, no está confirmada la continuidad\"",
+ "fecha": "2026-12-07T18:18:50Z",
+ "vistas": 2739,
+ "likes": 10,
+ "comentarios": 2,
+ "dur": 36,
+ "formato": "corto",
+ "x": 2.72,
+ "x_debate": 0.66,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=5bgQ1Q44R3M",
+ "analizado": "2026-12-13T06:40:19-03:00",
+ "modelo": "gemini-3.7-flash"
+}

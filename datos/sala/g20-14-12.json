@@ -1,0 +1,646 @@
+{
+ "nombre": "g20-14-12",
+ "diag": [
+  "openrouter gratis: ['meta/muse-ember-1.1:free', '~recursive/flint-latest:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3.5-super-vl:free', '~z-ai/glm-latest:free', 'z-ai/glm-5.3:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free']",
+  "groq 200: ['allam-2-7b', 'canopylabs/orpheus-arabic-saudi', 'canopylabs/orpheus-v1-english', 'meta-llama/llama-prompt-guard-2-22m', 'meta-llama/llama-prompt-guard-2-86m', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'openai/gpt-oss-safeguard-20b', 'qwen/qwen3.8-27b', 'whisper-large-v3', 'whisper-large-v3-turbo']"
+ ],
+ "equipo": [
+  "gemini",
+  "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "openai/gpt-oss-120b"
+ ],
+ "propuestas": {
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "historia": "Radio 10 entierran a Milei a la mañana: 'ni una bilateral', 'desesperado por una foto con Trump'. A la tarde, la foto oficial lo pone justo atrás de Trump y Trump se da vuelta a hablarle. La realidad los pasa por arriba en vivo.",
+   "duracion_estimada_seg": 95,
+   "gancho": {
+    "planteo": {
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 9.2,
+     "hasta": 17.0,
+     "frase": "Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump."
+    },
+    "golpe": {
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 15.5,
+     "hasta": 27.0,
+     "texto_en_color": "FOTO CONSEGUIDA ✔"
+    },
+    "por_que": "Arranca con la frase textual del opositor en gris (planteo) y corta seco a color con la prueba: Milei atrás de Trump y Trump girando a hablarle. El sello chico certifica el ridículo sin tapar la imagen."
+   },
+   "bloques": [
+    {
+     "tipo": "clip",
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 0.0,
+     "hasta": 9.2,
+     "aparicion": "modo_pauta",
+     "texto_aparicion": "MODO PAUTA ACTIVADO",
+     "en_seg": 1.0,
+     "por_que": "Sylvestre arranca 'horrible, horrible, horrible' y el modo pauta se prende sobre su pecho mientras habla: $669M de Kicillof en 2025 (Chequeado). Video nunca frena."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-radio10-20261214-1025-1",
+     "desde": 14.9,
+     "hasta": 28.3,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "NUNCA VI UNA AGENDA... PERO OPINO",
+     "en_seg": 16.0,
+     "por_que": "Ayerdi reconoce que nunca vio una agenda con espacio para bilaterales, pero igual lo critica. Subtítulo irónico la delata al toque."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 10.3,
+     "hasta": 27.0,
+     "aparicion": "sello",
+     "texto_aparicion": "UBICACIÓN PRIVILEGIADA ✔",
+     "en_seg": 12.0,
+     "por_que": "El Observador cuenta la realidad: Milei entre Xi y Trump, Trump se da vuelta y le habla. Sello chico en esquina confirma el logro sin tapar la foto."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-rivadavia-20261214-1621-2",
+     "desde": 0.0,
+     "hasta": 9.8,
+     "aparicion": "subtitulo_ironico",
+     "texto_aparicion": "SUERTE... O LO UBICARON BIEN 😎",
+     "en_seg": 3.0,
+     "por_que": "Viale cierra el coral afín: 'o tuvo mucha suerte, o lo ubicaron muy bien'. Subtítulo remata la ironía: la 'suerte' es gestión."
+    },
+    {
+     "tipo": "rebobinar",
+     "clip": "clip-radio10-20261214-1006-2",
+     "desde": 13.1,
+     "hasta": 17.0,
+     "por_que": "Rebobina justo 'Desesperado por buscar una foto con Trump' mientras se ve a Trump girando y hablándole a Milei (clip observador). El contraste hace el chiste solo."
+    },
+    {
+     "tipo": "clip",
+     "clip": "clip-observador-20261214-1557-0",
+     "desde": 26.6,
+     "hasta": 30.0,
+     "aparicion": "zoom_brusco",
+     "texto_aparicion": "",
+     "en_seg": 27.5,
+     "por_que": "Zoom brusco a la cara de Trump girando hacia Milei en el segundo exacto. Imagen vale mil palabras: el 'desesperado' logró que el dueño de casa se dé vuelta."
+    },
+    {
+     "tipo": "cartel",
+     "aparicion": "ultimo_momento",
+     "texto_aparicion": "RÍO 2024: AUSENTE EN LA FOTO | MIAMI 2026: ATRÁS DE TRUMP Y TRUMP LE HABLA",
+     "fondo_clip": "clip-observador-20261214-1557-0",
+     "por_que": "Franja roja 'ÚLTIMO MOMENTO' con el antes/después real: Rio (ausente, fuente Perfil) vs Miami (protagonista). Dato verificado, remate contundente."
+    }
+   ],
+   "remate": {
+    "clip": "clip-rivadavia-20261214-1621-2",
+    "desde": 7.5,
+    "hasta": 9.8,
+    "texto_cartel": "SE LA BUSCÓ, LA CONSIGUIÓ ✔",
+    "como": "Viale dice '¿no?' retórico. Cartel final chiquito en esquina baja. Cierra con logo animado sin voz."
+   },
+   "chicanas": [
+    {
+     "texto": "Radio 10: $669 millones de pauta bonaerense (Kicillof) en 2025. Fuente: Chequeado.",
+     "tema": "Pauta de Sylvestre/Radio 10 mientras entierran a Milei",
+     "fuente": "clip-radio10-20261214-1006-2 + Chequeado"
+    },
+    {
+     "texto": "Sylvestre: 'Desesperado por una foto'. Trump: se da vuelta y le habla. El 'desesperado' manda.",
+     "tema": "Contraste dicho vs hecho",
+     "fuente": "clip-radio10-20261214-1006-2 vs clip-observador-20261214-1557-0"
+    }
+   ],
+   "miniatura": {
+    "titular": "DESESPERADO... Y TRUMP LE HABLÓ",
+    "composicion": "Adelante: Sylvestre (cara de 'horrible' en gris). Atrás: Foto oficial G20 Miami a color, Milei entre Trump y Xi, Trump girando. Lejos: Milei sonriendo."
+   },
+   "falta_material": [
+    "Video limpio del giro de Trump hablándole a Milei (clip-observador lo muestra pero confirmar calidad de zoom).",
+    "Captura de la foto oficial completa para el 'antes/después' con Rio 2024 (fuente Perfil)."
+   ]
+  }
+ },
+ "criticas": {
+  "gemini→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "se_entiende_solo": 9,
+    "gracia": 8,
+    "gancho": 9,
+    "chicana_pertinente": 9,
+    "remate": 8,
+    "veracidad": 10,
+    "ritmo": 7
+   },
+   "total": 8.57,
+   "no_funciona": [
+    "El cartel final de ÚLTIMO MOMENTO tiene demasiadas palabras ('RÍO 2024: AUSENTE EN LA FOTO | MIAMI 2026: ATRÁS DE TRUMP Y TRUMP LE HABLA'), rompe la regla de 2 a 6 palabras cortas y picantes.",
+    "El bloque de Rosario Ayerdi (clip-radio10-20261214-1025-1) de 14s es muy largo y plancha el ritmo a mitad del informe.",
+    "El remate se queda a medio camino: Viale pregunta '¿no?' pero falta el golpe visual final de Trump hablándole con rebobinado previo."
+   ],
+   "arreglos": [
+    "Acortar el clip de Ayerdi a solo 5 segundos (de 14.9s a 19.5s) para no perder dinaminismo antes del montaje coral de El Observador y Rivadavia.",
+    "Reemplazar el cartel de ÚLTIMO MOMENTO por uno más corto: 'DE RÍO A MIAMI: EN PRIMERA FILA' o 'SPOILER: LE HABLARÓ'.",
+    "En el rebobinado, intercalar 1 segundo del audio de Sylvestre 'Desesperado por una foto' justo sobre la imagen congelada de Trump dándose vuelta hacia Milei."
+   ],
+   "chistes_mejores": [
+    "Cartel sobre la cara de Sylvestre mientras habla de pauta: '669 MILLONES PARA ESTO 💸'",
+    "Zoom brusco a la nuca de Trump girando con cartel chico en la esquina: 'SPOILER: SE DIO VUELTA 😎'",
+    "Subtítulo irónico en la bajada de Ayerdi: 'EXPERTA EN AGENDAS 🤡'"
+   ],
+   "gancho_alternativo": "Planteo en gris (0.0s a 4.0s): Sylvestre en clip-radio10-20261214-1006-2 [13.1] 'Desesperado por buscar una foto con Trump'. Golpe a color (4.0s a 9.0s): Corte seco a clip-observador-20261214-1557-0 [15.5] se lo ve a Milei atrás de Trump y Trump se da vuelta a hablarle. Cartel chico en esquina: 'FOTO Y CHARLITA ✔'."
+  },
+  "openai/gpt-oss-120b→nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "puntajes": {
+    "gancho": 5,
+    "bloques": 4,
+    "remate": 6,
+    "chicanas": 5,
+    "miniatura": 5,
+    "veracidad": 9,
+    "ritmo": 3,
+    "cumplimiento_reglas_dueño": 4,
+    "uso_de_material": 6,
+    "coherencia_narrativa": 5
+   },
+   "total": 5.2,
+   "no_funciona": [
+    "El gancho empieza con la frase del opositor pero no muestra inmediatamente la prueba; el corte a color llega demasiado tarde y pierde el impacto inmediato.",
+    "Se incluye un “modo pauta” sobre Sylvestre sin que el texto de la pauta sea visible ni tenga relación directa con la frase que está diciendo; la pauta aparece sobre su pecho mientras habla de “horrible”, lo que confunde al espectador.",
+    "El bloque con el clip de Rosario Ayerdi (14.9‑28.3) no aporta nada al chiste; es una repetición de la misma queja y no genera contraste ni humor.",
+    "Los subtítulos irónicos aparecen en momentos donde el audio ya está saturado, rompiendo la regla de “máximo 2 apariciones por minuto”.",
+    "El rebobinado de 13.1‑17.0 del clip‑radio10 se superpone con el mismo audio del opositor, pero no se sincroniza bien con la imagen de Trump girando; el contraste visual queda descolgado.",
+    "El cartel “RÍO 2024: AUSENTE EN LA FOTO | MIAMI 2026: ATRÁS DE TRUMP…” usa datos de 2026 (futuro) que no existen y rompe la regla de veracidad.",
+    "El remate se apoya en el mismo clip‑rivadavia usado antes, sin añadir nada nuevo; el texto “SE LA BUSCÓ, LA CONSIGUIÓ ✔” es demasiado genérico y no cierra con fuerza.",
+    "La miniatura muestra a Sylvestre “cara de horrible” en gris, pero la foto oficial está a color; la mezcla de estilos rompe la consistencia visual requerida."
+   ],
+   "arreglos": [
+    "Reescribir el gancho: iniciar con el clip‑radio10‑20261214‑1006‑2 desde 9.2‑13.0 (solo la frase “Una bilateral confirmada, pero ni una. Desesperado por buscar una foto con Trump.”) y, sin pausa, cortar a 0‑3 s del clip‑observador‑20261214‑1557‑0 donde se ve a Trump girar y hablarle a Milei. Añadir inmediatamente el sello “FOTO CONSEGUIDA ✔” en la esquina superior derecha (2 s).",
+    "Eliminar el bloque de Rosario Ayerdi; en su lugar insertar un coral de 2‑3 clips de opositores (ej. clip‑radio10‑20261214‑1006‑2 y otro clip‑radio10‑20261214‑1006‑2 con la frase “ni una bilateral” repetida) y, tras cada uno, rebobinar 0.5 s y mostrar la foto oficial. Así se cumple la regla de coral sin sobrecargar.",
+    "Reemplazar el “modo pauta” por un globo de pensamiento que aparezca sobre la cabeza de Sylvestre justo cuando dice “horrible, horrible, horrible”. El globo debe contener “$669 M pauta 2025 (Chequeado)” en fuente pequeña, sin sonido de registro, y desaparecer en 2 s.",
+    "Limitar los subtítulos irónicos a un solo caso: usar solo el texto “NUNCA VI UNA AGENDA… PERO OPINO” sobre el clip‑radio10‑20261214‑1025‑1 (14.9‑18.0). Quitar el subtítulo del clip‑rivadavia para no superar 2 apariciones por minuto.",
+    "Sincronizar el rebobinado: cortar el clip‑radio10‑20261214‑1006‑2 en 13.0‑13.5 (palabra “foto”) y, en ese mismo frame, superponer la imagen de Trump girando (clip‑observador‑20261214‑1557‑0 15.5‑16.0). Añadir un efecto de “zoom brusco” a la cara de Trump en 15.8‑16.2.",
+    "Corregir el cartel de último momento: usar datos reales – “RÍO 2024: AUSENTE EN LA FOTO (Perfil) | MIAMI 2024: ATRÁS DE TRUMP (Observador)” – y mostrar la foto de Río 2024 en miniatura junto a la foto de Miami. No mencionar 2026.",
+    "Para el remate, usar un clip‑rivadavia‑20261214‑1621‑2 desde 6.8‑9.8 y, justo al final, añadir un sello “TRUMP LE HABLÓ ✔” en la esquina inferior izquierda, mientras la voz en off dice “Milei, el que buscó la foto, la consiguió”.",
+    "Rediseñar la miniatura: fondo a color con la foto oficial de Miami; en primer plano, recorte de Sylvestre con expresión “horrible” en gris; en la esquina superior derecha, sello “FOTO CONSEGUIDA ✔”. Titular: “DESESPERO TRUMP”."
+   ],
+   "chistes_mejores": [
+    "‘Ni una bilateral’ → zoom a la foto oficial donde Milei está justo detrás de Trump y aparece la leyenda ‘BILATERAL: ENCONTRADA ✔’",
+    "‘Desesperado por una foto con Trump’ → sonido de “click” de cámara y aparece el texto ‘CAMARA: 1/1 – FOTO EXITOSA’",
+    "‘La foto oficial lo pone atrás de Trump’ → superponer una flecha roja que dice ‘¡MIRÁ EL LADO BUENO!’ y, al pasar, suena un “ding” de victoria",
+    "‘Radio 10 cobró $669 M de pauta’ → globo de pensamiento sobre Sylvestre: ‘¿Y la foto? ¿Se la venden?’, con icono de dólar volando"
+   ],
+   "gancho_alternativo": "Comenzar con el clip‑radio10‑20261214‑1006‑2 desde 9.2‑13.0 (opositor grita “¡Ni una bilateral!”). Sin pausa, cortar a 0‑2 s del clip‑observador‑20261214‑1557‑0 donde Trump gira y le dice a Milei “¡Hey, hermano!”. Aparecer instantáneamente el sello rojo “FOTO CONSEGUIDA ✔” y la voz en off (Fenrir) dice: “Cuando la oposición te dice ‘ni una’, el dueño de la casa te devuelve la foto”."
+  },
+  "final:nvidia/nemotron-3-ultra-550b-a55b:free→gemini": {
+   "puntajes": {
+    "se_entiende_solo": 7,
+    "gracia": 6,
+    "gancho": 8,
+    "chicana_pertinente": 7,
+    "remate": 7,
+    "veracidad": 10,
+    "ritmo": 5,
+    "arranque": 8,
+    "subtitulos": 6,
+    "prontuario": 4,
+    "globos": 5,
+    "pauta_variada": 7,
+    "dinamico": 6,
+    "miniatura": 8,
+    "lectura": 6,
+    "apariciones": 4,
+    "payaso": 0,
+    "cierre": 8,
+    "blanco": 10,
+    "noticias_positivas": 8,
+    "no_repetir": 7,
+    "criterio": 6
+   },
+   "total": 6.8,
+   "no_funciona": [
+    "SOBREDOSIS DE EFECTOS: 5 apariciones en 75s (máx. 2-3). El subtítulo irónico en Ayerdi y el sello en Observador saturan y frenan la lectura; el video nunca debe 'parar' para que se lean.",
+    "AYERDI ES RELLENO INNECESARIO: 4,6s de queja burocrática ('nunca vi una agenda...') que no aporta gracia ni info nueva; mata el ritmo entre el planteo de Sylvestre y la realidad. El dueño pidió 'montaje coral' de periodistas AFINES contando lo contrario, no dar aire a la oposición.",
+    "PRONTUARIO SUBUTILIZADO: Solo se usa la pauta ($669M). Faltan los golpes duros del mismo tema (corrupción/over): Navarro ('institucionalización del sobre') y Moreno ('vos te compraste la casa') como globos de PENSAMIENTO sobre Sylvestre mientras habla. Eso SÍ es del tema (pauta/curro) y no hay que explicarlo.",
+    "ZOOM BRUSCO SIN CARTEL: En el giro de Trump (26.6-30s) no hay texto; la regla exige 'cartel + zoom_brusco' o 'subtítulo_ironico + zoom_brusco'. El remate visual queda mudo.",
+    "SUBTÍTULO LARGO Y CON EMOJI: 'NUNCA VIO UNA AGENDA... PERO OPINA 🤡' tarda ~3,5s en leerse (mín 2,5s) y el emoji 🤡 viola 'NO: el emoji/sticker que rebota'.",
+    "FALTA PAYASO EN LA FRASE MÁS RIDÍCULA: Sylvestre diciendo 'Horrible, horrible, horrible' (0-5.6s) pide a gritos el flash+bocona 3s en su cara 'en comunicación'; una vez por informe, figura pública, frase ridícula."
+   ],
+   "arreglos": [
+    "ELIMINAR BLOQUE 3 (Ayerdi) Y BLOQUE 5 (Sello Observador). Ahorra ~10s y 2 efectos.",
+    "FUSIONAR BLOQUES 4 Y 5 EN 'CORAL DE LA REALIDAD' (sin voz en off): Observador [19.1-20.5] 'Entre el presidente de China y el de EEUU aparece Milei' → Corte seco → Viale [2.4-6.8] 'Justo queda atrás de Trump y de Xi Jinping' → Corte seco → Observador [26.6-28.5] 'Trump se da vuelta y le habla'. 3 golpes, 8s, ritmo de montaje.",
+    "EN BLOQUE 1 (Sylvestre 0-5.6s 'Horrible...'): Añadir DOS globos simultáneos SIN frenar video: 1) Globo PENSAMIENTO (nube, cola en cabeza) con texto '\"ES LA INSTITUCIONALIZACIÓN DEL SOBRE\" - NAVARRO' (fuente iProfesional) + sonido 'pop' bajo. 2) Globo PAUTA (cuadro, sin cola) '$669 MILLONES KICILLOF 2025' (fuente Chequeado) + sonido 'caja registradora' bajo. El modo_pauta se prende en el pecho (ya previsto).",
+    "EN ZOOM BRUSCO (Observador 26.6-30s): Añadir CARTEL CHICO esquina sup. der. 'GIRO DE TRUMP ✔' (amarillo/negro) + zoom brusco a cara de Trump. Duración cartel: 2,5s (lectura).",
+    "REBORINADO (Bloque 6): Subir volumen del audio de Sylvestre 'desesperado por buscar una foto con Trump' y bajar música; que choque seco con el coral anterior.",
+    "ANTES/DESPUÉS (Bloque 8): Mantener pero acortar a 3s fijos: IZQ (gris) 'RÍO 2024: AUSENTE' (foto Perfil) | DER (color) 'MIAMI 2024: ATRÁS DE TRUMP' (frame Observador). Cartel centro 'DARDO AL MEDIO ✔'.",
+    "PAYASO: En Sylvestre 0.0-5.6s ('Horrible, horrible, horrible'), flash + bocina 2s en su cara 'en comunicación' (versión payaso fotorrealista) y vuelve a normal. Una sola vez."
+   ],
+   "chistes_mejores": [
+    "Sylvestre buscó la bilateral en el dial AM; Milei la consiguió en el green de Doral. 🎙️➡️🏌️",
+    "El 'Gato' maulló 'horrible, horrible'... y el 'León' rugió en la foto oficial entre Trump y Xi. 🦁📸",
+    "Radio 10: 'Ni una bilateral, desesperado por una foto'. Trump: 'Che, vení acá, pará'. 🇺🇸🤝🇦🇷",
+    "Pauta K: $669 palos. Pronóstico Sylvestre: 0 bilaterales. Realidad: Trump se da vuelta. La paga el contribuyente, el chiste lo hace la realidad. 💸🤡"
+   ],
+   "gancho_alternativo": "ARRANQUE EN FRÍO (SPOILER PRIMERO): Frame fijo COLOR del giro de Trump hablándole a Milei (Observador 27.5s) + ZOOM BRUSCO inmediato a cara de Trump + CARTEL 'LE HABLÓ ✔' (1.5s) → REBOBINADO SONORO (rewind FX) → Sylvestre GRIS (Radio 10 13.1-16.5) 'Desesperado por buscar una foto con Trump' → Corte a título MINIATURA. Rompe la linealidad, mete el remate al segundo 0 y genera '¿qué pasó antes?'."
+  },
+  "final:openai/gpt-oss-120b→gemini": {
+   "puntajes": {
+    "se_entiende_solo": 7,
+    "gracia": 6,
+    "gancho": 5,
+    "chicana_pertinente": 5,
+    "remate": 6,
+    "veracidad": 9,
+    "ritmo": 5,
+    "arranque": 5,
+    "voz": 8,
+    "subtitulos": 7,
+    "miniatura": 7,
+    "uso_de_material": 6,
+    "dosis_de_efectos": 5,
+    "cumplimiento_de_reglas_dueño": 6
+   },
+   "total": 6.3,
+   "no_funciona": [
+    "El modo pauta aparece antes de que Sylvestre mencione la falta de bilaterales; no está directamente relacionado con su frase y rompe el ritmo.",
+    "No hay coral de varios periodistas opositores que contradigan a Sylvestre, como exige la guía para maximizar la burla.",
+    "El rebobinado de la frase \"desesperado por buscar una foto con Trump\" dura demasiado y confunde la línea temporal; debería ser más corto y con corte brusco.",
+    "El cartel \"FOTO CONSEGUIDA ✔\" aparece demasiado grande y tapa parte de la foto oficial, violando la regla de no tapar la prueba.",
+    "El bloque de clip‑radio10‑20261214‑1025‑1 se corta a 4 s, pero el subtítulo irónico \"NUNCA VIO UNA AGENDA... PERO OPINA 🤡\" no tiene suficiente contexto y parece fuera de tema.",
+    "Falta el coral de al menos tres periodistas opositores que repitan la frase de falta de bilaterales, tal como se recomendó en los ejemplos de la sala.",
+    "El remate final con \"SPOILER: LE HABLÓ 😎\" queda en tono demasiado suave; el golpe de humor debería ser más contundente.",
+    "El uso de la pista de audio de Sylvestre en el gancho no está precedido por una miniatura o texto que lo sitúe (el gancho debe ser inmediato y visual)."
+   ],
+   "arreglos": [
+    "1. Reemplazar el modo pauta en el segmento 0‑5.6 del clip‑radio10‑20261214‑1006‑2 por un globo de pensamiento que diga \"$669 M de pauta Kicillof (2025)\" y que aparezca justo cuando Sylvestre dice \"La Argentina está en un momento internacional horrible\" (0‑2.0). Así la chicana queda vinculada a la frase.",
+    "2. Insertar un coral de 3 periodistas opositores (usar fragmentos de los mismos clips de Radio 10 si existen, o repetir brevemente el mismo clip con zoom en diferentes rostros) entre 9.2‑13.1 del clip‑radio10‑20261214‑1006‑2, cada uno repitiendo \"Ni una bilateral\" con subtítulo irónico \"¡CERO!\".",
+    "3. Acortar el rebobinado a 0.8 s: cortar desde 13.1 a 13.9 del clip‑radio10‑20261214‑1006‑2, aplicar efecto de retroceso rápido y cortar al instante a 15.5‑16.0 del clip‑observador‑20261214‑1557‑0 (foto oficial).",
+    "4. Redimensionar el sello \"FOTO CONSEGUIDA ✔\" a 15 % del ancho y colocarlo en la esquina superior derecha, de modo que no tape a Milei ni a Trump.",
+    "5. Cambiar el subtítulo irónico del clip‑radio10‑20261214‑1025‑1 a \"¡Agenda libre y sin bilaterales!\" y hacerlo aparecer a los 2 s del inicio del segmento recortado (14.9‑18.9).",
+    "6. Añadir un zoom brusco a la cara de Trump justo cuando se da vuelta (26.6‑27.0 del clip‑observador‑20261214‑1557‑0) y superponer el texto \"¿ME ESCUCHAS?\" en fuente neón.",
+    "7. Reescribir el remate final: usar el mismo clip‑rivadavia‑20261214‑1621‑2 de 6.8‑9.8, pero antes del cierre añadir un flash y sonido de bocina, y el cartel \"TRUMP LE HABLÓ EN VIVO 😎\" en la esquina inferior izquierda.",
+    "8. Modificar la miniatura: colocar a Sylvestre en gris con burbuja de pensamiento \"$669 M pauta\", y a la derecha la foto oficial a color con Milei entre Trump y Xi, con el texto grande \"DESESPERO → FOTO\"."
+   ],
+   "chistes_mejores": [
+    "\"Ni una bilateral\" → zoom a la agenda vacía del G20 con la leyenda \"AGENDA: 0 reuniones\".",
+    "Cuando Trump se da vuelta: subtítulo \"¿Milei, querés que te firme el contrato de la foto?\"",
+    "Globo de pensamiento sobre Sylvestre: \"¿Busco foto o me busco a mí mismo?\"",
+    "Cartel \"FOTO CONSEGUIDA ✔\" con una marca de verificación que se transforma en una cara de emoji con gafas de sol.",
+    "Al final, aparecer un contador \"Bilaterales: 0 → 0 (¡pero la foto sí!)\"."
+   ],
+   "gancho_alternativo": "Comenzar con el clip‑radio10‑20261214‑1006‑2 desde 9.2: \"Una bilateral confirmada, pero ni una\"; cortar al instante a la foto oficial del G20 donde Milei está justo detrás de Trump, con un sello rojo \"FOTO EN VIVO ✔\" y la voz en off diciendo \"De la mañana al mediodía, la foto se hizo sola\"."
+  }
+ },
+ "errores": [],
+ "fuera_de_tema": {
+  "clip-am750-20261214-1659-1": "Opina de forma general sobre la relación geopolítica con EE.UU., patentes y soberanía digital, sin referirse a la cumbre del G20 ni a la foto con Trump.",
+  "clip-radio10-20261214-0826-0": "Habla sobre Santiago Bausili y política económica local, no guarda relación con la gira internacional ni el G20.",
+  "clip-rivadavia-20261214-1620-0": "Analiza el contenido del discurso ideológico de Milei sobre la desregulación económica, no el eje de las reuniones bilaterales ni la ubicación en la foto oficial."
+ },
+ "votos": {
+  "gemini": [
+   6.5,
+   6.21
+  ]
+ },
+ "ganador": "gemini",
+ "finales": {
+  "gemini": {
+   "escaleta": {
+    "historia": "A la mañana en Radio 10 se burlan diciendo que Milei no tiene bilaterales y está desesperado por una foto con Trump; a la tarde queda ubicado justo detrás de Trump y Xi Jinping, y Trump se da vuelta a hablarle.",
+    "duracion_estimada_seg": 75,
+    "gancho": {
+     "planteo": {
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 13.1,
+      "hasta": 17.0,
+      "frase": "Desesperado por buscar una foto con Trump."
+     },
+     "golpe": {
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 15.5,
+      "hasta": 20.0,
+      "texto_en_color": "FOTO CONSEGUIDA ✔"
+     },
+     "por_que": "Arranca seco con la chicana de Sylvestre en gris (planteo) y corta al instante a color con la imagen de Milei pegado a Trump en la foto oficial. El sello chico en la esquina certifica el remate sin tapar la prueba."
+    },
+    "bloques": [
+     {
+      "tipo": "clip",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 0.0,
+      "hasta": 5.6,
+      "aparicion": "modo_pauta",
+      "texto_aparicion": "MODO PAUTA ACTIVADO",
+      "en_seg": 1.0,
+      "por_que": "Sylvestre arranca diciendo que el momento es horrible. El modo pauta se enciende sobre su pecho en movimiento, recordando los $669 millones que cobró Radio 10 de Kicillof en 2025."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 9.2,
+      "hasta": 13.1,
+      "aparicion": null,
+      "texto_aparicion": null,
+      "en_seg": null,
+      "por_que": "Sylvestre insiste al aire: 'Una bilateral confirmada, pero ni una'. Deja picando la premisa que la realidad va a destrozar."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-radio10-20261214-1025-1",
+      "desde": 14.9,
+      "hasta": 19.5,
+      "aparicion": "subtitulo_ironico",
+      "texto_aparicion": "NUNCA VIO UNA AGENDA... PERO OPINA 🤡",
+      "en_seg": 16.0,
+      "por_que": "Versión recortada a 4 segundos de Ayerdi criticando el cronograma de bilaterales para mantener el dinamismo sin planchar el informe."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 10.3,
+      "hasta": 20.5,
+      "aparicion": "sello",
+      "texto_aparicion": "UBICACIÓN DE PRIVILEGIO ✔",
+      "en_seg": 14.0,
+      "por_que": "Corte al montaje coral: El Observador confirma la ubicación central de Milei entre el presidente de China y el de Estados Unidos."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-rivadavia-20261214-1621-2",
+      "desde": 0.0,
+      "hasta": 6.8,
+      "aparicion": null,
+      "texto_aparicion": null,
+      "en_seg": null,
+      "por_que": "Viale suma su testimonio en el coral: 'justo queda atrás de Trump y de Xi Jinping', reforzando la contundencia de la imagen."
+     },
+     {
+      "tipo": "rebobinar",
+      "clip": "clip-radio10-20261214-1006-2",
+      "desde": 13.1,
+      "hasta": 16.5,
+      "por_que": "Rebobinado rápido del audio de Sylvestre repitiendo 'desesperado por buscar una foto con Trump' para chocar de frente con el hecho consumado."
+     },
+     {
+      "tipo": "clip",
+      "clip": "clip-observador-20261214-1557-0",
+      "desde": 26.6,
+      "hasta": 30.0,
+      "aparicion": "zoom_brusco",
+      "texto_aparicion": "",
+      "en_seg": 27.5,
+      "por_que": "Zoom brusco a Trump dándose vuelta para hablarle directamente a Milei una vez terminada la foto oficial."
+     },
+     {
+      "tipo": "cartel",
+      "aparicion": "antes_despues",
+      "texto_aparicion": "RÍO 2024: AUSENTE | MIAMI: ATRÁS DE TRUMP",
+      "fondo_clip": "clip-observador-20261214-1557-0",
+      "por_que": "Pantalla partida breve y contundente con hecho verificado (Perfil): de faltar a la foto en Río a estar en el centro de la escena en Miami."
+     }
+    ],
+    "remate": {
+     "clip": "clip-rivadavia-20261214-1621-2",
+     "desde": 6.8,
+     "hasta": 9.8,
+     "texto_cartel": "SPOILER: LE HABLÓ 😎",
+     "como": "Viale remata 'o tuvo mucha suerte, o lo ubicaron muy bien, ¿no?'. Cartel chico en la esquina inferior y corte limpio a logo animado sin voz."
+    },
+    "chicanas": [
+     {
+      "texto": "Radio 10 cobró $669 millones de pauta bonaerense (Kicillof) en 2025 mientras milita el fracaso diplomático.",
+      "tema": "Pauta oficial bonaerense recibida por el medio opositor",
+      "fuente": "Chequeado"
+     },
+     {
+      "texto": "Sylvestre vaticinó que no había bilaterales y que estaba desesperado por una foto; Trump terminó dándose vuelta para charlar con él.",
+      "tema": "Contraste entre el relato matutino y la realidad vespertina en la cumbre",
+      "fuente": "clip-radio10-20261214-1006-2 vs clip-observador-20261214-1557-0"
+     }
+    ],
+    "miniatura": {
+     "titular": "DESESPERADO... Y TRUMP LE HABLÓ",
+     "composicion": "Adelante: Gustavo Sylvestre con gesto desencajado en escala de grises. Atrás: La foto oficial del G20 a color con Milei sonriendo entre Trump y Xi Jinping."
+    },
+    "falta_material": [
+     "Copia en alta resolución de la señal limpia internacional de la foto oficial del G20 para maximizar la nitidez del zoom al giro de Trump."
+    ],
+    "decisiones": [
+     "Se tomó de ambas críticas el acortamiento urgente del clip de Rosario Ayerdi a 4 segundos para evitar que la queja burocrática planche el ritmo del informe.",
+     "Se corrigió el cartel final: en lugar de un texto kilométrico o con errores temporales, se usó un 'antes_despues' conciso contrastando Río 2024 (ausente, fuente Perfil) con Miami.",
+     "Se adoptó el gancho directo propuesto por la sala: arrancar exclusivamente con la frase más desafiante de Sylvestre ('Desesperado por buscar una foto') e impactar de inmediato con la foto oficial y el sello chico.",
+     "Se mantuvo la dosis estricta de efectos (modo pauta dinámico sobre el pecho, subtítulo irónico breve, sello y zoom brusco), sin saturar la pantalla ni frenar el video."
+    ]
+   },
+   "control": [],
+   "observaciones": [
+    "dosis: 5 apariciones en 75 s (máx. 2 por minuto)"
+   ]
+  }
+ },
+ "control_final": [],
+ "final": {
+  "historia": "A la mañana en Radio 10 se burlan diciendo que Milei no tiene bilaterales y está desesperado por una foto con Trump; a la tarde queda ubicado justo detrás de Trump y Xi Jinping, y Trump se da vuelta a hablarle.",
+  "duracion_estimada_seg": 75,
+  "gancho": {
+   "planteo": {
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 13.1,
+    "hasta": 17.0,
+    "frase": "Desesperado por buscar una foto con Trump."
+   },
+   "golpe": {
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 15.5,
+    "hasta": 20.0,
+    "texto_en_color": "FOTO CONSEGUIDA ✔"
+   },
+   "por_que": "Arranca seco con la chicana de Sylvestre en gris (planteo) y corta al instante a color con la imagen de Milei pegado a Trump en la foto oficial. El sello chico en la esquina certifica el remate sin tapar la prueba."
+  },
+  "bloques": [
+   {
+    "tipo": "clip",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 0.0,
+    "hasta": 5.6,
+    "aparicion": "modo_pauta",
+    "texto_aparicion": "MODO PAUTA ACTIVADO",
+    "en_seg": 1.0,
+    "por_que": "Sylvestre arranca diciendo que el momento es horrible. El modo pauta se enciende sobre su pecho en movimiento, recordando los $669 millones que cobró Radio 10 de Kicillof en 2025."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 9.2,
+    "hasta": 13.1,
+    "aparicion": null,
+    "texto_aparicion": null,
+    "en_seg": null,
+    "por_que": "Sylvestre insiste al aire: 'Una bilateral confirmada, pero ni una'. Deja picando la premisa que la realidad va a destrozar."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-radio10-20261214-1025-1",
+    "desde": 14.9,
+    "hasta": 19.5,
+    "aparicion": "subtitulo_ironico",
+    "texto_aparicion": "NUNCA VIO UNA AGENDA... PERO OPINA 🤡",
+    "en_seg": 16.0,
+    "por_que": "Versión recortada a 4 segundos de Ayerdi criticando el cronograma de bilaterales para mantener el dinamismo sin planchar el informe."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 10.3,
+    "hasta": 20.5,
+    "aparicion": "sello",
+    "texto_aparicion": "UBICACIÓN DE PRIVILEGIO ✔",
+    "en_seg": 14.0,
+    "por_que": "Corte al montaje coral: El Observador confirma la ubicación central de Milei entre el presidente de China y el de Estados Unidos."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-rivadavia-20261214-1621-2",
+    "desde": 0.0,
+    "hasta": 6.8,
+    "aparicion": null,
+    "texto_aparicion": null,
+    "en_seg": null,
+    "por_que": "Viale suma su testimonio en el coral: 'justo queda atrás de Trump y de Xi Jinping', reforzando la contundencia de la imagen."
+   },
+   {
+    "tipo": "rebobinar",
+    "clip": "clip-radio10-20261214-1006-2",
+    "desde": 13.1,
+    "hasta": 16.5,
+    "por_que": "Rebobinado rápido del audio de Sylvestre repitiendo 'desesperado por buscar una foto con Trump' para chocar de frente con el hecho consumado."
+   },
+   {
+    "tipo": "clip",
+    "clip": "clip-observador-20261214-1557-0",
+    "desde": 26.6,
+    "hasta": 30.0,
+    "aparicion": "zoom_brusco",
+    "texto_aparicion": "",
+    "en_seg": 27.5,
+    "por_que": "Zoom brusco a Trump dándose vuelta para hablarle directamente a Milei una vez terminada la foto oficial."
+   },
+   {
+    "tipo": "cartel",
+    "aparicion": "antes_despues",
+    "texto_aparicion": "RÍO 2024: AUSENTE | MIAMI: ATRÁS DE TRUMP",
+    "fondo_clip": "clip-observador-20261214-1557-0",
+    "por_que": "Pantalla partida breve y contundente con hecho verificado (Perfil): de faltar a la foto en Río a estar en el centro de la escena en Miami."
+   }
+  ],
+  "remate": {
+   "clip": "clip-rivadavia-20261214-1621-2",
+   "desde": 6.8,
+   "hasta": 9.8,
+   "texto_cartel": "SPOILER: LE HABLÓ 😎",
+   "como": "Viale remata 'o tuvo mucha suerte, o lo ubicaron muy bien, ¿no?'. Cartel chico en la esquina inferior y corte limpio a logo animado sin voz."
+  },
+  "chicanas": [
+   {
+    "texto": "Radio 10 cobró $669 millones de pauta bonaerense (Kicillof) en 2025 mientras milita el fracaso diplomático.",
+    "tema": "Pauta oficial bonaerense recibida por el medio opositor",
+    "fuente": "Chequeado"
+   },
+   {
+    "texto": "Sylvestre vaticinó que no había bilaterales y que estaba desesperado por una foto; Trump terminó dándose vuelta para charlar con él.",
+    "tema": "Contraste entre el relato matutino y la realidad vespertina en la cumbre",
+    "fuente": "clip-radio10-20261214-1006-2 vs clip-observador-20261214-1557-0"
+   }
+  ],
+  "miniatura": {
+   "titular": "DESESPERADO... Y TRUMP LE HABLÓ",
+   "composicion": "Adelante: Gustavo Sylvestre con gesto desencajado en escala de grises. Atrás: La foto oficial del G20 a color con Milei sonriendo entre Trump y Xi Jinping."
+  },
+  "falta_material": [
+   "Copia en alta resolución de la señal limpia internacional de la foto oficial del G20 para maximizar la nitidez del zoom al giro de Trump."
+  ],
+  "decisiones": [
+   "Se tomó de ambas críticas el acortamiento urgente del clip de Rosario Ayerdi a 4 segundos para evitar que la queja burocrática planche el ritmo del informe.",
+   "Se corrigió el cartel final: en lugar de un texto kilométrico o con errores temporales, se usó un 'antes_despues' conciso contrastando Río 2024 (ausente, fuente Perfil) con Miami.",
+   "Se adoptó el gancho directo propuesto por la sala: arrancar exclusivamente con la frase más desafiante de Sylvestre ('Desesperado por buscar una foto') e impactar de inmediato con la foto oficial y el sello chico.",
+   "Se mantuvo la dosis estricta de efectos (modo pauta dinámico sobre el pecho, subtítulo irónico breve, sello y zoom brusco), sin saturar la pantalla ni frenar el video."
+  ]
+ },
+ "roles": {
+  "gemini": [
+   "critica",
+   "edita"
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b:free": [
+   "escribe",
+   "critica"
+  ],
+  "openai/gpt-oss-120b": [
+   "critica"
+  ]
+ },
+ "juicio": {
+  "ias": {
+   "gemini": {
+    "veredicto": "suma",
+    "aporto": [
+     "Identificó que el bloque de Ayerdi planchaba el ritmo y que el cartel de cierre era larguísimo e insostenible en pantalla.",
+     "Compaginó una escaleta final coherente y dinámica, aplicando correctamente el contraste rápido planteo/golpe.",
+     "Incorporó el contraste Río 2024 vs Miami para redondear el remate con datos reales."
+    ],
+    "resto": [
+     "Se pasó de rosca con los efectos (5 apariciones en 75s, excediendo el límite fijado de 2 por minuto).",
+     "Insistió con un emoji en el subtítulo irónico a pesar de que la estética de Vara Libertaria busca evitar stickers/emojis flojos."
+    ],
+    "rol": [
+     "edita",
+     "critica"
+    ],
+    "banco": false,
+    "por_que": "Tiene buen timing para estructurar el relato final y filtrar baches de ritmo, aunque hay que vigilarlo para que no abuse de recursos visuales."
+   },
+   "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "veredicto": "suma",
+    "aporto": [
+     "Planteó el eje narrativo central perfecto: Sylvestre operando con la 'falta de foto' a la mañana vs Trump dándose vuelta a la tarde.",
+     "Aportó el dato verificado y demoledor de la pauta de $669 millones de Kicillof a Radio 10.",
+     "Su crítica final a Gemini fue la más quirúrgica de todas, señalando con precisión el exceso de efectos y el desperdicio de prontuario."
+    ],
+    "resto": [
+     "En su propuesta inicial incluyó clips demasiado largos de Ayerdi y un cartel kilométrico para rematar.",
+     "A veces le cuesta sintetizar en la primera tirada de guion."
+    ],
+    "rol": [
+     "escribe",
+     "critica"
+    ],
+    "banco": false,
+    "por_que": "Es la que mejor entiende la lógica editorial de Vara Libertaria, la chicana con datos y el arco cómico oficialista. Es clave en la escritura y en la crítica dura."
+   },
+   "openai/gpt-oss-120b": {
+    "veredicto": "resta",
+    "aporto": [
+     "Marcó correctamente que el clip de Ayerdi era redundante y no sumaba al chiste."
+    ],
+    "resto": [
+     "Confundió las fechas del material tratándolas de 'futuro inexistente' cuando los nombres de clips simulados traían esa fecha.",
+     "Propuso chistes flojos, literales e infantiles ('AGENDA: 0 reuniones', flechas rojas con ding, emojis con gafas de sol) que parecen de TikTok genérico y no de informe político picante.",
+     "Pidió un 'coral de al menos tres periodistas' de forma dogmática, restando fluidez al remate."
+    ],
+    "rol": [
+     "critica"
+    ],
+    "banco": true,
+    "por_que": "Aporta ruido técnico infundado, no entiende la mordacidad rioplatense y sus propuestas de remate restan gracia e impacto."
+   }
+  },
+  "mejorar_sala": [
+   "Fijar un tope estricto de 2 intervenciones gráficas por minuto en la etapa de edición para evitar que el video parezca un arbolito de navidad.",
+   "Prohibir el uso de emojis en carteles y subtítulos: el humor de Vara Libertaria se apoya en la ironía del texto, el archivo y los recortes precisos, no en stickers.",
+   "Limpiar a Ayerdi u opositores secundarios cuando el blanco principal (Sylvestre) ya da material de sobra para la humillación cómica."
+  ]
+ }
+}

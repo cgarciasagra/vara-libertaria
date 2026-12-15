@@ -1,0 +1,126 @@
+{
+ "es_informe": false,
+ "tema": "debate en panel televisivo sobre la fortuna de las hijas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentación de los temas del programa por la conductora"
+  },
+  {
+   "t": 2,
+   "tramo": "desarrollo",
+   "que_pasa": "panelistas discuten sobre la fortuna familiar y los padres"
+  },
+  {
+   "t": 58,
+   "tramo": "escalada",
+   "que_pasa": "intervención de una panelista criticando a los medios"
+  },
+  {
+   "t": 115,
+   "tramo": "remate",
+   "que_pasa": "defensa de figuras públicas y cierre con risas del panel"
+  }
+ ],
+ "apertura": "la conductora arranca presentándose y dando pie al debate en el estudio con energía y risas del panel",
+ "cierre": "bromas finales entre los panelistas sobre el pasado y el humor del programa, cerrando con risas generales",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 2,
+   "disparador": "gesto cómico de los perros en el estudio",
+   "preparacion": "primer plano de las mascotas reaccionando al debate",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de comedia sutil",
+   "texto_pantalla": "ninguno",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "genera contraste absurdo entre la seriedad del debate y la reacción de los perros",
+   "intensidad": 3
+  },
+  {
+   "t": 41,
+   "dur": 4,
+   "disparador": "comentario irónico sobre quitarle dinero a los hijos",
+   "preparacion": "risas en el panel tras la frase exagerada",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "risas de estudio",
+   "texto_pantalla": "ninguno",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "lleva al extremo una situación familiar cotidiana con tono humorístico",
+   "intensidad": 4
+  },
+  {
+   "t": 58,
+   "dur": 15,
+   "disparador": "queja sobre cómo los medios revuelven el pasado",
+   "preparacion": "tapa con foto del archivo en pantalla gigante",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "música de tensión cómica",
+   "texto_pantalla": "UNA VEZ SE COLGÓ LA LUZ",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "minimiza un hecho periodístico serio comparándolo con una anécdota escolar menor",
+   "intensidad": 4
+  },
+  {
+   "t": 117,
+   "dur": 20,
+   "disparador": "defensa apasionada de ídolos televisivos",
+   "preparacion": "gesticulación exagerada y primer plano con placa de archivo",
+   "recursos": [
+    "zoom_in",
+    "corte_a_archivo",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de impacto",
+   "texto_pantalla": "ESTUVO CHOREANDO EN UN SUPERMERCADO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "contrasta la defensa idealizada del personaje con una acusación absurda y exagerada",
+   "intensidad": 5
+  }
+ ],
+ "musica": "música de cortina televisiva de fondo durante todo el debate, sin cambios abruptos",
+ "ritmo": "cambios visuales cada 5 a 10 segundos apoyados por placas en pantalla y reacciones del panel",
+ "patrones": [
+  "contraste dicho/hecho con placas de archivo",
+  "exageración de situaciones cotidianas",
+  "remate con humor autorreferencial del panel"
+ ],
+ "lo_mejor": "el uso de placas de archivo con fotos modificadas de los personajes mientras el panel los defiende o critica",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "mostrar un archivo de un dirigente opositor prometiendo austeridad cruzado con imágenes de gastos extravagantes recientes",
+   "con_un_afin": "mostrar a un economista afín explicando la baja de la inflación y usar el archivo para remarcar cómo acertó en su pronóstico"
+  }
+ ],
+ "id": "4Dc0VphzoyU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Don Stoessel que agarre la pala🙄",
+ "fecha": "2026-09-02T00:14:00Z",
+ "vistas": 2410,
+ "likes": 90,
+ "comentarios": 3,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=4Dc0VphzoyU",
+ "analizado": "2026-12-14T04:14:32-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

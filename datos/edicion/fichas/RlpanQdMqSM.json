@@ -1,0 +1,140 @@
+{
+ "es_informe": true,
+ "tema": "Escándalo familiar y allanamiento de Mauro Icardi",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina musical y presentacion del programa con animacion 3D"
+  },
+  {
+   "t": 5,
+   "tramo": "presentacion",
+   "que_pasa": "Imagenes de moviles policiales y placas con el titulo del escandalo"
+  },
+  {
+   "t": 16,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas y archivo comentando la denuncia de Wanda Nara"
+  },
+  {
+   "t": 199,
+   "tramo": "escalada",
+   "que_pasa": "Lectura de los chats y detalles del operativo policial"
+  },
+  {
+   "t": 315,
+   "tramo": "remate",
+   "que_pasa": "Cierre con el perro animado y placa de perimetral"
+  },
+  {
+   "t": 520,
+   "tramo": "cierre",
+   "que_pasa": "Animacion final y creditos de cierre"
+  }
+ ],
+ "apertura": "Arranca con animacion 3D urbana de puente y ciudad, cortina rockera y pasa de inmediato a patrulleros con sirenas azules para generar clima de policial urgente.",
+ "cierre": "Termina con la animacion clasica de la ciudad nocturna y el perro asomado, cerrando el informe con un tono ironico sobre el fin de la familia.",
+ "chistes": [
+  {
+   "t": 18,
+   "dur": 4,
+   "disparador": "Denuncias, policias y ambulancias",
+   "preparacion": "Placa roja con tipografia urgente y voz en off exagerada",
+   "recursos": [
+    "cartel",
+    "voz_en_off"
+   ],
+   "otro": "",
+   "sonido": "efecto de suspenso y bateria",
+   "texto_pantalla": "DENUNCIAS, POLICÍAS Y AMBULANCIAS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Presenta un conflicto domestico como si fuera una pelicula catastrofe.",
+   "intensidad": 3
+  },
+  {
+   "t": 43,
+   "dur": 5,
+   "disparador": "Policia gritando en operativo",
+   "preparacion": "Video crudo de camara policial en pasillo oscuro",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "gritos y sirenas",
+   "texto_pantalla": "",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre el tono de chusmerio de farandula y un allanamiento con armas largas.",
+   "intensidad": 4
+  },
+  {
+   "t": 48,
+   "dur": 13,
+   "disparador": "Monologo ironico del conductor sobre la saga",
+   "preparacion": "Colocacion de fotomontaje de Wanda e Icardi con armas y estilo comic",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "explosion de comic BANG",
+   "texto_pantalla": "BANG",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Trata el conflicto de pareja como una novela belica interminable.",
+   "intensidad": 4
+  },
+  {
+   "t": 315,
+   "dur": 5,
+   "disparador": "Perro asomado hablando con voz deformada",
+   "preparacion": "Corte a animacion de mascota observando el caos",
+   "recursos": [
+    "voz_modificada",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "chillido y voz aguda de perro",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Inserta un personaje animado bizarro que opina de la situacion familiar.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica electronica y rock pop con beats acelerados para mantener ritmo de magazine de espectaculos.",
+ "ritmo": "Cambios constantes cada 3 a 5 segundos entre placas rojas, archivos de TV y videos de operativos.",
+ "patrones": [
+  "Uso constante de placas rojas urgentes para temas absurdos",
+  "Insercion de recortes de chats con lectura dramatizada",
+  "Contraste entre movileros en vivo y archivo historico"
+ ],
+ "lo_mejor": "El montaje que cruza imagenes de allanamientos policiales reales con fotos de Wanda e Icardi editadas como heroes de comic.",
+ "traslado": [
+  {
+   "recurso": "cartel + placa roja urgente",
+   "en_nuestro_formato": "Usar placa roja con tipografia catastrofe para anunciar un ajuste menor o una marcha opositora fallida, titulando 'CAOS TOTAL EN EL CONGRESO'",
+   "con_un_afin": "Usar la placa para destacar un logro economico del gobierno con tono epico y datos confirmados sin ironia."
+  },
+  {
+   "recurso": "zoom_brusco + efecto_sonido",
+   "en_nuestro_formato": "Aplicar zoom digital sobre la cara de un dirigente opositor en el preciso momento que se contradice en television.",
+   "con_un_afin": "Aplicar zoom sobre un funcionario afirmativo explicando un dato tecnico con claridad para darle autoridad."
+  }
+ ],
+ "id": "RlpanQdMqSM",
+ "canal": "Bendita",
+ "titulo": "Escándalo terrible | #Bendita Informe - El nueve",
+ "fecha": "2026-11-10T13:00:11Z",
+ "vistas": 4179,
+ "likes": 25,
+ "comentarios": 0,
+ "dur": 322,
+ "url": "https://www.youtube.com/watch?v=RlpanQdMqSM",
+ "analizado": "2026-12-13T22:55:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

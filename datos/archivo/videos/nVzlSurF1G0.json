@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Victoria Tolosa Paz en A24",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 410,
+   "dur": 35,
+   "texto": "asumía desde el 10 de diciembre como presidente y voy a convocar no sobre la base del principio de gobierno oposición sino sobre la base de la construcción con los mejores no importa qué partidos sean",
+   "tema": "convocatoria gobierno de unidad",
+   "tipo": "promesa",
+   "dato": "10 de diciembre",
+   "por_que_sirve": "Prometía un gobierno de unidad nacional con opositores, algo que después no se concretó como tal.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 716,
+   "dur": 15,
+   "texto": "para quitar el impuesto a las ganancias a las y los trabajadores en la Argentina buscó el consenso con un sector de juntos por el cambio",
+   "tema": "impuesto a las ganancias",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Defiende la medida impositiva de Massa destacando supuestos consensos políticos.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 927,
+   "dur": 15,
+   "texto": "creo que nosotros necesitamos construir un país serio y en ese país serio las fechas del calendario de cada uno de los feriados se establecen con mucha anticipación",
+   "tema": "feriado 20 de noviembre",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Justifica la decisión del gobierno sobre el feriado con argumentos de previsibilidad económica.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 1906,
+   "dur": 20,
+   "texto": "nos faltaron 22.000 millones de dólares de la sequía y parece una excusa después de vivir la pandemia",
+   "tema": "impacto sequía y pandemia",
+   "tipo": "defensa",
+   "dato": "22000 millones de dólares",
+   "por_que_sirve": "Atribuye los problemas económicos a factores externos como la sequía y la pandemia.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "nVzlSurF1G0",
+ "persona": "victoria-tolosa-paz",
+ "titulo": "📢 Victoria Tolosa Paz: \"Sergio Massa escuchó al pueblo argentino\"",
+ "canal": "A24com",
+ "fecha": "2023-10-23",
+ "vistas": 1814,
+ "dur": 1279,
+ "url": "https://www.youtube.com/watch?v=nVzlSurF1G0",
+ "analizado": "2026-12-14T19:58:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

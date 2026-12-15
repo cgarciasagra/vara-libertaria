@@ -1,0 +1,109 @@
+{
+ "tema": "Visita del Papa León XIV a Argentina con multitudinaria recepción",
+ "es_politico": false,
+ "gancho": {
+  "texto": "",
+  "visual": "Un papamóvil blanco avanzando por una avenida en Buenos Aires rodeado de una marea humana y cámaras de televisión.",
+  "tipo": "otro",
+  "por_que_engancha": "Genera impacto visual inmediato con la multitud masiva y la figura del Papa saludando."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El papamóvil avanza entre multitudes que gritan y filman con sus teléfonos."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Vista aérea de la avenida totalmente colapsada de gente y banderas."
+  },
+  {
+   "seg": 26,
+   "funcion": "prueba",
+   "que_pasa": "Discurso de bienvenida llamando a expresar amor y fe."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 50,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Emotiva, solemne y festiva."
+ },
+ "recursos": [
+  "toma cenital con dron",
+  "cámara en mano cercana al papamóvil",
+  "música emotiva de fondo"
+ ],
+ "tono": "solemne y celebratorio",
+ "remate": "Viva el Papa León!",
+ "que_comentan": "La emoción por la visita papal, bendiciones a Argentina y confusión/debate sobre si es el Papa Francisco o un sucesor (León XIV).",
+ "formula": "imágenes impactantes de multitud + discurso emotivo de bienvenida",
+ "por_que_funciono": [
+  "Magnitud visual impresionante de la multitud en Buenos Aires.",
+  "Alto contenido emocional religioso que moviliza a la comunidad católica."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:11] Queridos hermanos, expresemos con alegría todo el amor que llevamos en el corazón. [0:20] Agitemos nuestros pañuelos, hagamos flamear nuestras banderas. [0:28] Y al paso del Santo Padre, extendamos nuestras manos como signo de afecto, de fe y de esperanza, [0:38] deseosos de recibir de corazón su bendición apostólica. [0:46] ¡Viva el Papa León!",
+ "afirmaciones": [
+  {
+   "texto": "Al paso del Santo Padre, extendamos nuestras manos como signo de afecto",
+   "quien": "Narrador / Locutor",
+   "minuto": "0:28",
+   "dato": "",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La visita del Papa genera una masiva muestra de fe y unión en el pueblo argentino.",
+   "quien": "Narrador del video",
+   "datos_citados": []
+  }
+ ],
+ "publico": {
+  "que_dispara": "La masiva concentración de personas y la presencia del Papa.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "Discusión entre usuarios sobre si es Francisco, León XIV, o comentarios sobre la ausencia previa de Bergoglio en Argentina.",
+  "palabras_del_publico": [
+   "Viva el papá Leon",
+   "Dios bendiga ah la argentina",
+   "Gracias PAPA",
+   "Que orgullo ser argentino y católico"
+  ],
+  "que_se_compartte": "La magnitud de la movilización y la emoción de la gente.",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "El Papa saludando desde el papamóvil con expresión sonriente.",
+  "encuadre": "Plano medio corto",
+  "colores": "Blanco, celeste y dorado",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra claramente al Papa en primer plano rodeado de una multitud enfervorizada."
+ },
+ "id": "u3cjIteGGbk",
+ "canal": "Blender",
+ "canal_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+ "bando": "opositor",
+ "titulo": "Así recibieron al Papa en Argentina 🇦🇷 #papaleónxiv #blender",
+ "fecha": "2026-11-09T16:17:09Z",
+ "vistas": 114152,
+ "likes": 3264,
+ "comentarios": 107,
+ "dur": 51,
+ "formato": "corto",
+ "x": 30.84,
+ "x_debate": 1.5,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=u3cjIteGGbk",
+ "analizado": "2026-12-11T20:39:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

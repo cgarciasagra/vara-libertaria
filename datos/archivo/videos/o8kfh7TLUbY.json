@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Leandro Santoro en el programa 'La Cruel Verdad' (A24) conducido por Esteban Trebucq en la campaña electoral de octubre de 2023.",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 4511,
+   "dur": 7,
+   "texto": "La Argentina tiene que producir, tiene que exportar, también tiene que redistribuir.",
+   "tema": "Modelo económico de producción y distribución",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Demuestra la típica contradicción discursiva del oficialismo kirchnerista de prometer crecimiento y exportaciones mientras la realidad macroeconómica posterior demostró colapso.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 4625,
+   "dur": 7,
+   "texto": "La ciudad de Buenos Aires es muy desigual. La expectativa en el norte de la ciudad es 7 años más que en el sur.",
+   "tema": "Desigualdad en CABA",
+   "tipo": "dato",
+   "dato": "7 años de diferencia en la expectativa de vida norte-sur en CABA",
+   "por_que_sirve": "Utiliza un dato estadístico de desigualdad urbana para confrontar con la gestión opositora de la Ciudad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 4725,
+   "dur": 6,
+   "texto": "La inflación distorsiona el problema, pero no lo crea, lo agrava, pero no lo crea, porque es un problema global.",
+   "tema": "Causas de la inflación",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Minimiza la responsabilidad del gobierno en la inflación desbocada de 2023 atribuyéndola a causas exógenas globales.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 5212,
+   "dur": 6,
+   "texto": "Yo voy a gobernar con el peronismo, con el radicalismo, con el progresismo, incorporando a la mayor cantidad de independientes posibles.",
+   "tema": "Gobierno de coalición plural",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete un gobierno de unidad nacional y transversalidad política que choca con la lógica facciosa tradicional del kirchnerismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 5318,
+   "dur": 8,
+   "texto": "¿Cómo hacés para plantarte frente a un gremio que te para la educación? Porque Juntos por el Cambio no es provincia de Buenos Aires, es la Ciudad.",
+   "tema": "Conflictos gremiales educativos",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Intenta desviar el foco de los históricos paros docentes en la Provincia de Buenos Aires hacia la gestión porteña.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 6215,
+   "dur": 7,
+   "texto": "Hay que financiar una buena educación inicial. Hay que apoyar la meritocracia desde la misma línea de largada.",
+   "tema": "Educación inicial y meritocracia",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Intenta apropiarse del concepto liberal de 'meritocracia' condicionándolo a un punto de partida igualitario estatal.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "o8kfh7TLUbY",
+ "persona": "leandro-santoro",
+ "titulo": "Leandro Santoro mano a mano con Esteban Trebucq #LaCruelVerdad | PROGRAMA COMPLETO 19/10/2023",
+ "canal": "A24com",
+ "fecha": "2023-10-20",
+ "vistas": 57303,
+ "dur": 5970,
+ "url": "https://www.youtube.com/watch?v=o8kfh7TLUbY",
+ "analizado": "2026-12-14T09:24:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

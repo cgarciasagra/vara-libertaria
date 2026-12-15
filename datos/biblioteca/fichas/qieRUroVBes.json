@@ -1,0 +1,106 @@
+{
+ "tema": "Operación militar de Estados Unidos en Irán y advertencia sobre tropas en riesgo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Hay un bombardeo muy fuerte en Bandar-e Anzali y en Kesheh",
+  "visual": "Rostro serio de un hombre mayor hablando a cámara y video de lanzamiento de múltiples misiles abajo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina una noticia de alto impacto geopolítico internacional ('bombardeo muy fuerte') con imágenes bélicas en movimiento desde el segundo cero."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Inicia hablando del bombardeo fuerte en ciudades de Irán y muestra lanzamientos de misiles."
+  },
+  {
+   "seg": 7,
+   "funcion": "prueba",
+   "que_pasa": "Afirma que preparan un ataque sobre la montaña Picazé basándose en datos del Pentágono."
+  },
+  {
+   "seg": 18,
+   "funcion": "escalada",
+   "que_pasa": "Informa que familiares del personal embarcado fueron notificados de que no volverán a casa para las fiestas."
+  },
+  {
+   "seg": 30,
+   "funcion": "cierre",
+   "que_pasa": "Muestra equipamiento militar en el desierto y cierra la secuencia de análisis."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 31,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Tono formal, grave, informativo, pausado y con énfasis en los datos militares."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "imagen de archivo de lanzamientos de misiles",
+  "cartel grande de suscripción de Fran Fijap",
+  "texto en pantalla palabra por palabra con colores contrastantes"
+ ],
+ "tono": "Informativo y de tensión geopolítica militar",
+ "remate": "no volverá a su casa para las fiestas.",
+ "que_comentan": "Genera profunda empatía hacia los soldados de Estados Unidos, apoyo a Donald Trump contra el régimen iraní, y oraciones por la paz y las familias.",
+ "formula": "noticia de bombardeo internacional + revelación de fuente oficial del Pentágono + drama humano de los soldados",
+ "por_que_funciono": "1. Conecta un conflicto bélico global de máxima tensión con una tragedia humana cercana (los soldados que no vuelven en Navidad). 2. Utiliza imágenes de archivo impactantes de misiles y armamento pesado. 3. Cuenta con un analista experto que aporta supuestos datos de inteligencia del Pentágono.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Hay un bombardeo muy fuerte en Bandar-e Anzali y en Kesheh. [0:07] En mi opinión están preparando un ataque sobre un lugar clave que ya lo hemos dicho mucho: la montaña Picazé. [0:16] Pero además, si alguien tiene claro lo que está ocurriendo son los familiares del personal embarcado. [0:23] Acaban de ser notificados por el Pentágono que el personal que está en la operación frente a Irán no volverá a su casa para las fiestas.",
+ "publico": {
+  "que_dispara": "La situación de vulnerabilidad de los soldados norteamericanos y la mención de que no volverán para las fiestas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores y usuarios en general",
+    "que_los_enoja": "La tiranía y el terrorismo de los Ayatolá en Irán y el sufrimiento de los militares",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia organizada de detractores en los comentarios principales, predomina el apoyo unánime.",
+  "pelea": "Debate menor sobre si los soldados aceptan las consecuencias de ir a la guerra o si es una situación injustamente trágica para las familias.",
+  "palabras_del_publico": [
+   "pobres soldados",
+   "infinitas fuerzas",
+   "Abajo la dictadura",
+   "Dios bendiga a los soldados",
+   "viva la libertad carajo"
+  ],
+  "que_se_compartte": "La información sobre el operativo militar frente a Irán y la situación de las tropas.",
+  "humor": "Ninguno, el tono general es de absoluta seriedad, preocupación y apoyo religioso."
+ },
+ "miniatura": {
+  "texto": "TRUMP BOMBARDEA IRÁN NO VUELVEN EN NAVIDAD",
+  "palabras": 7,
+  "cara": "Donald Trump apuntando con expresión severa y soldados estadounidenses con rostros de angustia y llanto cubriéndose la cara",
+  "encuadre": "Composición de múltiples capas: Trump arriba a la izquierda, bandera de Irán, ataques aéreos en una ciudad nocturna, árbol de navidad e iluminación festiva combinada con soldados llorando en primer plano medio",
+  "colores": "Rojo brillante, amarillo, negro y tonos militares",
+  "recursos": [
+   "bandera de Irán",
+   "aviones de combate",
+   "explosiones en ciudad",
+   "árbol de navidad con luces",
+   "texto grande en mayúsculas con fondo negro y rojo"
+  ],
+  "por_que_hace_tocar": "Contrasta una noticia bélica de alto impacto (Trump bombardeando Irán) con el fuerte drama humano y emocional de la navidad (soldados llorando que no vuelven a sus casas), generando curiosidad inmediata y alto nivel de empatía."
+ },
+ "id": "qieRUroVBes",
+ "canal": "Fran Fijap",
+ "canal_id": "UC0sLSGnT5u_yChwKjBSJ8jw",
+ "bando": "afin",
+ "titulo": "🚨¡TRUMP BOMBARDEA IRÁN! ¡SOLDADOS LLORAN PORQUE NO VOLVERÁN PARA NAVIDAD!",
+ "fecha": "2026-11-13T19:05:03Z",
+ "vistas": 125101,
+ "likes": 4068,
+ "comentarios": 125,
+ "dur": 33,
+ "formato": "corto",
+ "x": 3.48,
+ "x_debate": 0.67,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=qieRUroVBes",
+ "analizado": "2026-12-13T00:22:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

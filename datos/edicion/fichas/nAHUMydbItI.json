@@ -1,0 +1,73 @@
+{
+ "es_informe": false,
+ "tema": "debate de panel televisivo sobre machismo y violencia",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "desarrollo",
+   "que_pasa": "panelista mujer expone sobre el machismo y las víctimas hombres"
+  },
+  {
+   "t": 16,
+   "tramo": "remate",
+   "que_pasa": "panelista hombre mayor se confunde con su teléfono y genera una interrupción cómica"
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "continúa la exposición sobre la educación machista"
+  },
+  {
+   "t": 48,
+   "tramo": "cierre",
+   "que_pasa": "otra panelista opina sobre pruebas y abogados"
+  }
+ ],
+ "apertura": "Arranca con una panelista hablando a cámara sobre un tema serio (machismo), lo que engancha por la inmediatez del debate de estudio sin preámbulos.",
+ "cierre": "Termina con una discusión técnica sobre validez de pruebas en chats y audios, cerrando el debate con argumentos jurídicos de panel.",
+ "chistes": [
+  {
+   "t": 16,
+   "dur": 4,
+   "disparador": "Panelista mayor desatento manipulando su teléfono en medio de un tema serio",
+   "preparacion": "La panelista habla seria sobre el machismo y el panelista se desentiende completamente",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "efecto de confusión o desconcierto",
+   "texto_pantalla": "HORACIO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la solemnidad del discurso con la distracción total de un colega.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Sin música incidental destacable, predominan efectos de sonido puntuales y audio de estudio.",
+ "ritmo": "Ritmo dinámico basado en el intercambio de planos entre los distintos panelistas.",
+ "patrones": [
+  "contraste entre seriedad del tema y despiste de un panelista",
+  "alternancia de planos cortos de cada orador"
+ ],
+ "lo_mejor": "La reacción en vivo del panelista mayor desorientado con el celular en pleno debate serio.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + efecto de sonido",
+   "en_nuestro_formato": "Hacer zoom brusco a un legislador oficialista o opositor cuando se queda dormido en plena sesión o revisa redes sociales mientras hablan de un ajuste.",
+   "con_un_afin": "Enfocar a un diputado de nuestro espacio asintiendo con convicción ante un discurso técnico correcto."
+  }
+ ],
+ "id": "nAHUMydbItI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Esa maldita cosa llamada machismo🙄",
+ "fecha": "2026-10-07T00:14:12Z",
+ "vistas": 2832,
+ "likes": 65,
+ "comentarios": 6,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=nAHUMydbItI",
+ "analizado": "2026-12-14T02:02:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

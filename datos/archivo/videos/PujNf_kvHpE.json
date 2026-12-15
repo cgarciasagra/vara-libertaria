@@ -1,0 +1,63 @@
+{
+ "habla": true,
+ "contexto": "Acto político en General Rodríguez con el intendente Mauro García y Wado de Pedro hablando en el escenario (julio de 2023).",
+ "dichos": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 319,
+   "dur": 11,
+   "texto": "Yo la otra cosa junta la otra cosa junta no es escucho o hablo no sé no sale la grabador",
+   "tema": "trabas al hablar",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Muestra un momento en el que se traba con el micrófono y no le sale la oración.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 587,
+   "dur": 15,
+   "texto": "hicieron la transferencia de los recursos de los trabajadores y trabajadoras al sector concentrado más rápido de la historia, más rápido que la dictadura militar",
+   "tema": "crítica a la gestión anterior",
+   "tipo": "acusacion",
+   "dato": "transferencia de recursos comparada con la dictadura",
+   "por_que_sirve": "Usa la exageración histórica para atacar al gobierno opositor anterior.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 691,
+   "dur": 12,
+   "texto": "sumen al discurso que lo que está en juego en esta elección es el destino de la patria",
+   "tema": "elecciones y patria",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Llamado épico a sumarse a la campaña electoral planteándolo como una cuestión de vida o muerte patria.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 319,
+   "dur": 8,
+   "tipo": "trabada",
+   "que_pasa": "Wado se enreda con el micrófono y dice que no le sale la grabadora.",
+   "por_que_da_gracia": "Se confunde en vivo y genera un momento confuso con el sonido.",
+   "fuerza": 3
+  }
+ ],
+ "id": "PujNf_kvHpE",
+ "persona": "wado-de-pedro",
+ "titulo": "El discurso de Wado de Pedro en el lanzamiento de la candidatura de Mauro García",
+ "canal": "LA POSTA TV",
+ "fecha": "2023-07-10",
+ "vistas": 104,
+ "dur": 576,
+ "url": "https://www.youtube.com/watch?v=PujNf_kvHpE",
+ "analizado": "2026-12-14T07:15:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,108 @@
+{
+ "tema": "Raid delictivo en El Palomar con persecución, enfrentamiento y delincuente atropellado",
+ "es_politico": false,
+ "gancho": {
+  "texto": "En el Palomar, estos delincuentes estaban de raid",
+  "visual": "Cámara de seguridad de calle con personas forcejeando y asaltando",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una situación de inseguridad violenta en vivo desde el primer segundo, captando la atención inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Imágenes de cámaras de seguridad de un asalto callejero."
+  },
+  {
+   "seg": 16,
+   "funcion": "contexto",
+   "que_pasa": "Relato de los hechos: 4 delincuentes, robo de moto, camioneta y auto en Morón."
+  },
+  {
+   "seg": 41,
+   "funcion": "prueba",
+   "que_pasa": "Detalles de la persecución policial y el escape."
+  },
+  {
+   "seg": 105,
+   "funcion": "giro",
+   "que_pasa": "Enfrentamiento armado con la policía en el puente Rosales."
+  },
+  {
+   "seg": 120,
+   "funcion": "remate",
+   "que_pasa": "Un auto atropella al delincuente que termina muriendo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 86,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Locución periodística formal, rápida y descriptiva."
+ },
+ "recursos": [
+  "cámaras de seguridad",
+  "círculos rojos indicadores",
+  "relato en off de noticiero"
+ ],
+ "tono": "Periodístico, policial, urgente",
+ "remate": "El delincuente terminó muerto.",
+ "que_comentan": "Celebración de la muerte del delincuente, preocupación por la situación judicial del conductor que lo atropelló, pedidos de mano dura y Bukele.",
+ "formula": "Caso policial crudo + persecución + giro inesperado con desenlace fatal para el delincuente",
+ "por_que_funciono": "Combina la tensión de un video de seguridad real con un final inesperado y trágico para el delincuente que generó fuerte debate y catarsis en la audiencia.",
+ "chicanas": [],
+ "transcripcion": "En el Palomar, estos delincuentes estaban de raid [0:16]. Son cuatro delincuentes. El primer hecho lo cometieron en Morón [0:22]. Emboscaron a un hombre, ellos llegaron en moto, lo obligaron a entregar una camioneta [0:27]. Después siguieron, fueron y robaron ese auto que estamos viendo ahí [0:29]. Siguieron, se fueron dos delincuentes en una moto [0:34], otro delincuente en la camioneta, otro en el auto y otro en otra moto [0:37]. Los vecinos llamaron al 911 [0:41], se armó todo un anillo digital en esa zona oeste, hasta llegar a la zona de Lamberti y Colectora [0:48], donde uno de los delincuentes escapó en una moto que es muy particular, muy fácil de identificar [0:53]. Hasta el punto fue tan fácil empezar toda una persecución por la zona hasta llegar al conocido puente Rosales [1:03], donde la policía se enfrenta con los delincuentes, empiezan a dispararse y uno de los policías le tira un balazo de goma a uno de los delincuentes que iba atrás de la moto [1:12]. Los delincuentes tiran la moto al piso y uno de ellos empezó a correr por el acceso este [1:18]. Venía un pobre muchacho, terminó chocando al delincuente, el delincuente terminó muerto [1:24].",
+ "publico": {
+  "que_dispara": "El desenlace donde el delincuente muere atropellado y la situación del conductor.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos",
+    "que_los_enoja": "Que el conductor que atropelló al delincuente pueda ir preso por homicidio culposo.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "No hay debate político partidario fuerte, hay consenso en festejar la muerte del ladrón.",
+  "pelea": "Entre celebrar la muerte del delincuente y lamentar la situación legal del automovilista inocente.",
+  "palabras_del_publico": [
+   "final feliz",
+   "uno menos",
+   "pobre conductor",
+   "homicidio culposo",
+   "plomo",
+   "bukele"
+  ],
+  "que_se_compartte": "El final del video con el desenlace del delincuente.",
+  "humor": "Ironías sobre el 'espíritu navideño' y el estado del auto."
+ },
+ "miniatura": {
+  "texto": "Raid delictivo en El Palomar: robaron una camioneta, un auto y celular",
+  "palabras": 11,
+  "cara": "ninguna",
+  "encuadre": "plano cenital de seguridad",
+  "colores": "rojo, blanco, negro",
+  "recursos": [
+   "círculo rojo",
+   "logo de canal"
+  ],
+  "por_que_hace_tocar": "Muestra una escena de inseguridad callejera en miniatura con un título de raid delictivo."
+ },
+ "id": "La4DJzpZlqA",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "RAID DELICTIVO Y MUERTE I Cuatro ladrones robaron una camioneta y cometieron varios asaltos en serie",
+ "fecha": "2026-12-03T13:15:02Z",
+ "vistas": 168479,
+ "likes": 3465,
+ "comentarios": 347,
+ "dur": 86,
+ "formato": "corto",
+ "x": 37.27,
+ "x_debate": 1.22,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=La4DJzpZlqA",
+ "analizado": "2026-12-11T20:39:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

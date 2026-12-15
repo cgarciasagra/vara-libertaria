@@ -1,0 +1,139 @@
+{
+ "tema": "Crónica de Revolución Popular sobre Javier Milei saliendo al balcón de la Casa Rosada y comentarios burlones sobre la poca concurrencia.",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¡Lo que dijo esta Chad! 'Quiero que filmen que son tres gatos locos'",
+  "visual": "Plaza de Mayo con gente corriendo hacia las rejas y placa celeste con texto grande.",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Expone una frase despectiva y burlona de la propia militancia o entorno sobre el acto, generando curiosidad inmediata."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Imágenes de gente corriendo hacia las rejas y placa con la frase de la 'Chad'."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Milei sale al balcón de la Casa Rosada a saludar sorpresivamente."
+  },
+  {
+   "seg": 20,
+   "funcion": "prueba",
+   "que_pasa": "Audio de la movilera o militante diciendo 'quiero que filmen que son tres gatos locos'."
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "Comentarios de los cronistas riéndose de la situación y la poca gente."
+  },
+  {
+   "seg": 40,
+   "funcion": "cierre",
+   "que_pasa": "Cierre de la cobertura con plano de Milei saludando en el balcón."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 42,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Crónica periodística y comentarios de fondo en tono irónico y burlón."
+ },
+ "recursos": [
+  "placa de zócalo con texto resaltado",
+  "zoom a cámara en el balcón",
+  "audio superpuesto de la transmisión"
+ ],
+ "tono": "irónico",
+ "remate": "Quiero que filmen que son tres gatos locos",
+ "que_comentan": "Burla total hacia el presidente, comparándolo con que saluda a la nada, a las palomas o que son pocos militantes.",
+ "formula": "cita despectiva del rival + imágenes del político saludando solo + burla en piso",
+ "por_que_funciono": [
+  "Muestra una filtración o comentario desafortunado del propio espacio oficialista.",
+  "Usa un tono burlón muy efectivo para el consumo militante opositor.",
+  "Cuenta con un gancho textual claro."
+ ],
+ "chicanas": [
+  {
+   "texto": "Quiero que filmen que son tres gatos locos",
+   "autor": "Militante o integrante del equipo",
+   "blanco": "La movilización propia / el acto",
+   "minuto": "0:26",
+   "contexto": "Hablando sobre la cantidad de gente en la plaza",
+   "tipo": "otra",
+   "por_que_funciona": "Expone la autocrítica interna de manera pública y humorística."
+  }
+ ],
+ "transcripcion": "[0:00] Ahí vemos que están todos corriendo hacia la reja, Milei sí hay, eh, los alienta. [0:05] Ahí la vemos también bueno a Karina al lado... [0:10] Salió al balcón a saludar, no estaba previsto, por lo menos no nos habían dicho que iba a pasar. [0:15] Sí que tenía una reunión el presidente a las 5 de la tarde acá en la Casa Rosada, antes del acto en el Banco Central que es a las 6. [0:23] Vamos a escuchar a ver qué cantan... [0:26] Quiero que filmen que son tres gatos locos, un ridículo este chavón. [0:30] Bueno ahí está, gente que pasa también que no está formando parte del acto. [0:40] Gente que está trabajando...",
+ "afirmaciones": [
+  {
+   "texto": "Tenía una reunión el presidente a las 5 de la tarde acá en la Casa Rosada",
+   "quien": "Periodista",
+   "minuto": "0:15",
+   "dato": "Reunión a las 17:00",
+   "se_puede_contrastar": true,
+   "con_que": "Agenda oficial de presidencia"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El acto convocó a muy poca gente y el presidente salió a saludar a un espacio casi vacío.",
+   "quien": "Cronistas de Revolución Popular",
+   "datos_citados": [
+    "'Son tres gatos locos'"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La poca concurrencia al acto y el saludo de Milei al balcón.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores opositores",
+    "que_los_enoja": "Las políticas de gobierno y la supuesta mentira sobre el apoyo popular",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Burlas, memes y afirmaciones de que nadie fue o que son pagados.",
+  "pelea": "Críticas a la gestión económica y descalificaciones mutuas sobre la cantidad de gente.",
+  "palabras_del_publico": [
+   "tres gatos locos",
+   "corruptos",
+   "inútiles",
+   "saluda a las palomas"
+  ],
+  "que_se_compartte": "La frase de los 'tres gatos locos' y el saludo al vacío.",
+  "humor": "Comparaciones con Chávez saludando a la nada y saludos a las palomas."
+ },
+ "miniatura": {
+  "texto": "¡LO QUE DIJO ESTA CHAD! 'QUIERO QUE FILMEN QUE SON TRES GATOS LOCOS'",
+  "palabras": 11,
+  "cara": "Javier Milei saludando sonriente en el balcón",
+  "encuadre": "Plano medio",
+  "colores": "Rosa, blanco y azul",
+  "recursos": [
+   "logo de RP",
+   "placa inferior azul con texto blanco"
+  ],
+  "por_que_hace_tocar": "Promete una frase escandalosa o graciosa de una 'Chad' sobre el acto político de Milei."
+ },
+ "id": "Zta4-9O1JfY",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "¡LO QUE DIJO ESTA CHAD!",
+ "fecha": "2026-12-09T21:15:45Z",
+ "vistas": 76660,
+ "likes": 1310,
+ "comentarios": 307,
+ "dur": 42,
+ "formato": "corto",
+ "x": 8.51,
+ "x_debate": 1.57,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Zta4-9O1JfY",
+ "analizado": "2026-12-13T11:51:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

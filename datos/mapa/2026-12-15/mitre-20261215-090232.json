@@ -1,0 +1,62 @@
+{
+"id": "mitre-20261215-090232",
+"fecha": "2026-12-15T09:02:32-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 15/12 a las 08:58",
+"resumen": "En el programa se repasan temas de actualidad política e institucional, destacando la reestructuración en la SIDE con recortes y continuidad de funcionarios, novedades sobre el calendario y posibles finales del fútbol argentino, y un informe sobre la situación en Venezuela y el indulto político.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Un columnista deportivo (columnista)"
+],
+"argumentos": [
+{
+"tesis": "La reestructuración de la SIDE con la intervención de Santiago Caputo busca depurar organismos de inteligencia y recortar personal vinculado a gestiones anteriores.",
+"quien": "Eduardo Feinmann",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"echaron a 103 agentes",
+"oficina de la Side en el piso 6"
+]
+}
+],
+"momentos": [
+{
+"inicio": "03:55",
+"fin": "04:21",
+"quien": "el conductor",
+"cita": "Por ejemplo, Clarín habla sobre Santiago Caputo. Se instaló en una oficina de la Side y echaron a 103 agentes, muchos vinculados a Stiuso. El organismo que depende del asesor y estratega electoral del presidente aparentemente estuvo en el piso 6, según dice Clarín, en el piso 6 de la oficina de la Side y allí hizo el recorte este de 103 empleados.",
+"tipo": "dato",
+"tema": "Recorte y reestructuración en la SIDE",
+"por_que_explota": "Muestra el avance de la gestión y del entorno de Santiago Caputo sobre la estructura de inteligencia heredada, generando apoyo en la base oficialista.",
+"respuesta_posible": "Menos espías ñoquis y más inteligencia real. El Estado se achica.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 235.0,
+"fin_s": 261.0,
+"clip": "clip-mitre-20261215-0902-0"
+},
+{
+"inicio": "14:02",
+"fin": "14:12",
+"quien": "el conductor",
+"cita": "a mí me encantó el otro día también del sábado cuando le entrega Tapia el cheque, lo tira, lo tiró a la mierda, el cheque de 500 mil dólares lo tiró a la mierda",
+"tipo": "indignacion",
+"tema": "Crítica a la gestión de la AFA",
+"por_que_explota": "Expone la desprolijidad y falta de seriedad en el manejo de los premios y la organización del fútbol local por parte de la AFA.",
+"respuesta_posible": "Un papelón total el manejo de la AFA y sus premios.",
+"nota": 8,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 842.0,
+"fin_s": 852.0,
+"clip": "clip-mitre-20261215-0902-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

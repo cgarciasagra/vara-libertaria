@@ -1,0 +1,96 @@
+{
+ "tema": "critica a la venta de entradas de River y Boca",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Y esto pasa en Boca, en River, en Central y en todos los clubes de Argentina",
+  "visual": "hombre con auriculares hablando a cámara en pantalla superior y escudos de River y Central en pantalla inferior",
+  "tipo": "dato_shock",
+  "por_que_engancha": "genera curiosidad inmediata al involucrar a los clubes mas grandes del pais en un tema polemico"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "menciona que los problemas de entradas pasan en todos los clubes"
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "da el dato de las 20 mil entradas para River y como se venden por internet"
+  },
+  {
+   "seg": 26,
+   "funcion": "cierre",
+   "que_pasa": "explica el sistema de listas internas y venta para filiales"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 41,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "habla rapido, con tono seguro, enfatico y critico"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "logo de radio arriba",
+  "escudos de futbol abajo"
+ ],
+ "tono": "critico y polemico",
+ "remate": "Van a ser los menos",
+ "que_comentan": "genera indignacion extrema de hinchas de River que lo acusan de mentiroso y mercenario",
+ "formula": "afirmacion polemica sobre el futbol + datos de venta de entradas + conclusion tajante",
+ "por_que_funciono": "toca un tema sensible para los hinchas (la compra de entradas) y menciona a los clubes mas populares generando debate y enojo",
+ "chicanas": [],
+ "transcripcion": "[0:00] Y esto pasa en Boca, en River, en Central y en todos los clubes de Argentina. [0:04] De 20.000 entradas que hay para River, [0:07] a lo sumo, [0:10] por esta página, se van a poner a la venta 2.000 o 3.000. El resto... [0:16] Usted tiene alguna duda? El resto, el resto generalmente la mayor cantidad de entradas generalmente y pasa con Boca cuando jugó Copa Argentina, pasa con River cuando juega los partidos importantes, [0:26] las entradas las tiene el club [0:29] y tiene una lista y una venta interna, para filiales, para gente que va habitualmente, que viajan siempre, esto pasa en todos lados. [0:35] Entonces digo, la gente no va a tener muchas chances de comprar por internet. [0:40] Bueno, van a ser los menos.",
+ "publico": {
+  "que_dispara": "la afirmacion de que hay pocas entradas a la venta publica y que quedan para allegados y filiales",
+  "indignacion": [
+   {
+    "quien_se_enoja": "hinchas de River",
+    "que_los_enoja": "que hable mal de River y mienta sobre la compra de entradas",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "se burlan del club rival y de los manejos dirigenciales",
+  "pelea": "discuten si las entradas se consiguen legalmente por la pagina o si es todo un negocio turbio",
+  "palabras_del_publico": [
+   "Mercenario",
+   "Mentira",
+   "fantasma",
+   "pesetero"
+  ],
+  "que_se_compartte": "la acusacion sobre la venta de entradas",
+  "humor": "ironias sobre los dirigentes y los negociados"
+ },
+ "miniatura": {
+  "texto": "990 Sport",
+  "palabras": 2,
+  "cara": "hombre con auriculares con expresion seria hablando frente al microfono",
+  "encuadre": "pantalla dividida con el conductor arriba y los escudos de River y Central abajo sobre fondo de estadio",
+  "colores": "blanco, rojo, amarillo, violeta y negro",
+  "recursos": [
+   "logo de radio",
+   "escudos de futbol"
+  ],
+  "por_que_hace_tocar": "muestra los escudos de dos grandes del futbol argentino enfrentados junto a una figura de radio conocida"
+ },
+ "id": "7lEXvr80zlE",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "‼️ NASARALA: \"Va a ser muy difícil que la gente de RIVER consiga entradas por INTERNET\".",
+ "fecha": "2026-12-09T18:21:32Z",
+ "vistas": 10925,
+ "likes": 54,
+ "comentarios": 20,
+ "dur": 42,
+ "formato": "corto",
+ "x": 4.63,
+ "x_debate": 1.0,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 15,
+ "url": "https://www.youtube.com/watch?v=7lEXvr80zlE",
+ "analizado": "2026-12-13T11:48:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

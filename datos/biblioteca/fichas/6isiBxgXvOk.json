@@ -1,0 +1,106 @@
+{
+ "tema": "Dueño de una fiambrería increpa a un delincuente tras un robo en la calle",
+ "es_politico": false,
+ "gancho": {
+  "texto": "\"¿Por qué robás? Si pedís, yo te doy\"",
+  "visual": "Un hombre de gris forcejeando y tirando al suelo a un delincuente en la vereda",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto inmediato al ver un enfrentamiento directo en plena calle entre un comerciante y un ladrón."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El comerciante encara y reduce al delincuente en la vereda."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "El policía interviene en el suelo con el ladrón mientras la gente observa."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "El ladrón reducido grita y pide clemencia mientras el comerciante lo increpa."
+  },
+  {
+   "seg": 40,
+   "funcion": "remate",
+   "que_pasa": "Los transeúntes pasan y el ladrón sigue tirado intentando ser esposado."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 78,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "No aplica, audio ambiente de calle y gritos"
+ },
+ "recursos": [
+  "texto en pantalla grande con frase destacada",
+  "logo de medio en esquina superior derecha",
+  "toma continua de celular"
+ ],
+ "tono": "indignación urbana y justicia por mano propia",
+ "remate": "\"¿Por qué robás? Si pedís, yo te doy\"",
+ "que_comentan": "La gente debate sobre la inseguridad, la lentitud policial, la inutilidad de los jueces que los liberan rápido y el hartazgo con los delincuentes.",
+ "formula": "conflicto en la calle + frase fuerte del comerciante + detención policial caótica",
+ "por_que_funciono": [
+  "Muestra una situación real de inseguridad cotidiana resuelta por la gente",
+  "La frase interpeladora del comerciante resume el hartazgo social",
+  "La tensión del forcejeo atrapa la atención hasta el final"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Por qué robás? Si pedís, yo te doy [0:20] ¡Date vuelta, loco! [0:46] ¡Amigo, escuchame!",
+ "publico": {
+  "que_dispara": "El reproche del comerciante al ladrón y la demora en esposarlo",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos comunes",
+    "que_los_enoja": "Que los jueces los suelten en pocas horas y la inseguridad general",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "No hay bandos políticos divididos netamente, todos coinciden en la bronca contra la delincuencia y la justicia blanda",
+  "pelea": "Discuten sobre si hay que darles algo o si son incorregibles y merecen castigo duro",
+  "palabras_del_publico": [
+   "fisu",
+   "ameo",
+   "kuka",
+   "chorros",
+   "políticos"
+  ],
+  "que_se_comparte": "La frase 'Si pedís, yo te doy'",
+  "humor": "Las referencias burlonas al lenguaje de los delincuentes como 'ameo' y 'eh amigo'"
+ },
+ "miniatura": {
+  "texto": "DUEÑO DE UNA FIAMBRERÍA INCREPÓ A UN DELINCUENTE \"¿POR QUÉ ROBÁS? SI PEDÍS, YO TE DOY\"",
+  "palabras": 18,
+  "cara": "ninguna",
+  "encuadre": "plano general de espaldas en la calle",
+  "colores": "verde, negro y blanco",
+  "recursos": [
+   "logo del medio",
+   "texto en caja inferior"
+  ],
+  "por_que_hace_tocar": "Muestra una escena de calle inusual con una frase provocativa que genera curiosidad sobre el motivo del enojo"
+ },
+ "id": "6isiBxgXvOk",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 “¿POR QUÉ ROBÁS? SI PEDÍS, YO TE DOY”: DUEÑO DE FIAMBRERIA CONTRA DELINCUENTE",
+ "fecha": "2026-11-24T16:42:19Z",
+ "vistas": 150073,
+ "likes": 3430,
+ "comentarios": 346,
+ "dur": 99,
+ "formato": "corto",
+ "x": 12.77,
+ "x_debate": 1.63,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=6isiBxgXvOk",
+ "analizado": "2026-12-12T06:04:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

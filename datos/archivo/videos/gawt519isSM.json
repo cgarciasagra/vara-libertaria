@@ -1,0 +1,100 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Axel Kicillof en Radio 10 (Mañana Sylvestre) el 29/12/23 sobre el plan de ajuste y el DNU de Milei.",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 3,
+   "dur": 18,
+   "texto": "Nos lo dijo a nosotros, a los gobernadores, cuando estuvimos reunidos. Dijo que él no le gustaba, pero es lo que está haciendo, que incluye devaluación, ajuste monetario, ajuste fiscal.",
+   "tema": "Reunión con gobernadores y ajuste",
+   "tipo": "dato",
+   "dato": "Milei admitió ante gobernadores que su plan incluye devaluación, ajuste monetario y fiscal",
+   "por_que_sirve": "Permite exponer las contradicciones entre lo dicho en privado a los gobernadores y el discurso público.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 22,
+   "dur": 18,
+   "texto": "Es muy parecido al de Macri, más rápido y más profundo. Y empiezan a producir dificultades por todos lados.",
+   "tema": "Comparación con el plan de Macri",
+   "tipo": "prediccion",
+   "dato": "El plan actual es más rápido y profundo que el de Macri",
+   "por_que_sirve": "Sirve para agitar el fantasma del macrismo y advertir sobre la velocidad del ajuste.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 212,
+   "dur": 8,
+   "texto": "Se equivoca mi ley diciendo que el cacerolazo estaba preparado. Tal vez lo tranquiliza, pero no es verdad.",
+   "tema": "Cacerolazos espontáneos",
+   "tipo": "acusacion",
+   "dato": "Negación de que los cacerolazos hayan sido armados",
+   "por_que_sirve": "Busca desacreditar la lectura oficial que minimiza las protestas sociales.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 336,
+   "dur": 8,
+   "texto": "Devaluaron, hicieron la devaluación más grande de la historia argentina a dos días de asumir.",
+   "tema": "Magnitud de la devaluación",
+   "tipo": "dato",
+   "dato": "Devaluación más grande de la historia a dos días de asumir",
+   "por_que_sirve": "Pone el foco en la magnitud inicial de la medida económica para cuestionar el relato oficial.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 399,
+   "dur": 9,
+   "texto": "Es absolutamente contrario a la división de poderes, contrario a este instrumento de los DNU.",
+   "tema": "Inconstitucionalidad del DNU",
+   "tipo": "definicion",
+   "dato": "El DNU viola la división de poderes",
+   "por_que_sirve": "Permite contrastar la postura institucionalista actual frente al uso de decretos.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 482,
+   "dur": 10,
+   "texto": "Hace más cara y más compleja la vida cotidiana para las pymes, en los supermercados, quita todos los instrumentos...",
+   "tema": "Impacto cotidiano del DNU",
+   "tipo": "prediccion",
+   "dato": "El DNU complica la vida diaria y quita defensas contra abusos",
+   "por_que_sirve": "Agita el impacto negativo en el consumo y la economía diaria de la gente.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 535,
+   "dur": 15,
+   "texto": "Acá en la Provincia de Buenos Aires la Defensoría del Pueblo también presentó una cautelar, después también lo hicieron varios municipios...",
+   "tema": "Acciones judiciales provinciales",
+   "tipo": "dato",
+   "dato": "Presentación de cautelares por parte de la Provincia y municipios",
+   "por_que_sirve": "Muestra la resistencia legal y política organizada desde el territorio bonaerense.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "id": "gawt519isSM",
+ "persona": "axel-kicillof",
+ "titulo": "¡BOMBA DE KICILLOF! El gobernador MANDÓ AL FRENTE a Milei sobre su plan de ajuste: \"Nos dijo que...\"",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-12-29",
+ "vistas": 66553,
+ "dur": 443,
+ "url": "https://www.youtube.com/watch?v=gawt519isSM",
+ "analizado": "2026-12-13T23:53:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

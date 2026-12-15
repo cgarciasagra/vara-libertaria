@@ -1,0 +1,99 @@
+{
+ "habla": false,
+ "contexto": "Entrevista a Mayra Mendoza y Aníbal Fernández en Futurock / LN+ sobre internas del oficialismo, 2023.",
+ "dichos": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 122,
+   "dur": 30,
+   "texto": "La verdad que no considero inteligente atacar a compañeros de ese modo, no me parece correcto, acertado. Creo que todos tenemos grandes responsabilidades institucionales y, en este caso, el ministro con un tema que la verdad es muy preocupante y que nos tiene a todos ocupados.",
+   "tema": "critica a anibal fernandez",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Demuestra la interna feroz entre ministros e intendentes K en medio de la crisis de seguridad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 325,
+   "dur": 28,
+   "texto": "Lo que encuentra Alberto cuando asume la presidencia de la nación con Cristina es una catástrofe, y esa catástrofe se termina exacerbando con una pandemia, y con una guerra, y con la Cámpora... son todas las calamidades que le tocó vivir al presidente.",
+   "tema": "calamidades del gobierno",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Aníbal metió a La Cámpora en la lista de catástrofes junto con la pandemia y la guerra, y después intentó arreglarlo diciendo que se le escapó.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 346,
+   "dur": 3,
+   "texto": "No, se me escapó.",
+   "tema": "admision de furcio",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Admite en vivo que calificar a La Cámpora como calamidad fue un fallido.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 603,
+   "dur": 26,
+   "texto": "El otro día en el acto en Avellaneda, ustedes no me van a dejar mentir, Máximo le llama la atención, reprende al gobernador por determinadas condiciones, determinados candidatos y no sé qué cosa, ¿o no lo escucharon ustedes?",
+   "tema": "critica a maximo kirchner",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Expone las tensiones internas y peleas por candidaturas dentro del Frente de Todos.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 626,
+   "dur": 24,
+   "texto": "Mi queja con respecto de lo de Máximo es con criterio, porque si no... si no se explican cuáles son las acciones que están llevando a la práctica ellos, a qué quieren apostar, cuál es el tema.",
+   "tema": "critica a maximo kirchner",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Cuestiona la gestión y el accionar político de La Cámpora.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 639,
+   "dur": 11,
+   "texto": "La realidad es que donde vos mencionás esta orga, como le dicen ellos, gozan de un pésimo prestigio con respecto de la sociedad y fundamentalmente, peronista.",
+   "tema": "prestigio de la campora",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Un ministro peronista destroza la imagen pública de La Cámpora.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "anibal-fernandez",
+   "t": 346,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Aníbal dice que se le escapó haber puesto a La Cámpora como calamidad.",
+   "por_que_da_gracia": "El sincericidio en vivo de un ministro que insulta a sus propios aliados y despues se arrepiente.",
+   "fuerza": 5
+  }
+ ],
+ "id": "OxVD81QgC7s",
+ "persona": "maximo-kirchner",
+ "titulo": "Internas en el oficialismo: Aníbal Fernández apuntó contra Máximo Kirchner",
+ "canal": "LA NACION",
+ "fecha": "2023-03-15",
+ "vistas": 4017,
+ "dur": 492,
+ "url": "https://www.youtube.com/watch?v=OxVD81QgC7s",
+ "analizado": "2026-12-14T00:24:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

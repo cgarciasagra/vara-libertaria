@@ -1,0 +1,103 @@
+{
+ "tema": "Proyecto de inversión millonaria en infraestructura energética y gasoductos en Argentina",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Hay que hacer una planta de alrededor de unos tres mil millones de dólares",
+  "visual": "Invitado hablando gesticulando en un estudio de radio con pantalla dividida mostrando al operador de perfil",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Impacta de entrada mencionando cifras astronómicas de miles de millones de dólares y dimensiones descomunales."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el proyecto millonario y la magnitud de la planta."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Explica el funcionamiento técnico del gasoducto y el poliducto."
+  },
+  {
+   "seg": 48,
+   "funcion": "prueba",
+   "que_pasa": "Da datos específicos de medidas, espesores y toneladas de acero."
+  },
+  {
+   "seg": 110,
+   "funcion": "escalada",
+   "que_pasa": "Detalla la llegada a Río Negro y la dimensión de la refinería comparándola con countries."
+  },
+  {
+   "seg": 206,
+   "funcion": "remate",
+   "que_pasa": "Enumera los productos derivados como etano, propano y butano."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 160,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Explicativa, segura, didáctica y con tono técnico."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "subtitulos dinámicos palabra por palabra",
+  "logo superior",
+  "zoom in sutil"
+ ],
+ "tono": "Técnico, informativo y optimista sobre el desarrollo energético",
+ "remate": "Que se hacen líquidos.",
+ "que_comentan": "Elogios rotundos a la gestión y la figura del invitado, comparándolo con próceres históricos de YPF y contrastando con gobiernos anteriores.",
+ "formula": "cifra impactante de inversión + explicación técnica didáctica + escala gigante comparativa",
+ "por_que_funciono": "Combina datos duros de ingeniería con una narrativa de gran proyecto nacional que genera orgullo y esperanza económica.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Hay que hacer una planta de alrededor de unos tres mil millones de dólares, tres mil quinientos millones de dólares, que es tres a cuatro veces más grande que la planta más grande existente en la Argentina, que eso lo que hace es separa los productos. El agua no no se transporta, se se se pone se reinyecta abajo de la tierra bien bien bajo, bien profundo. Los gases van por ese gasoducto, y ahora explico el gasoducto y los líquidos van por un se llama poliducto, pero hagamos el poliducto, un poliducto por un caño, por un tubo, son dos caños. El caño de gases tan grande [0:36] que tiene la altura de un metro veinte, un metro veinte es un N de cinco años más o menos. Y el espesor del caño es de 2,5 centímetros y el peso de todo de toda la cañería es 400.000 toneladas, que eso es lo que consume la Argentina en todo acero en todo el año en todos los sectores. O sea que es una planta donde se procesa y se separa todo el material, se separa y después viene el gasoducto ese y después viene un poliducto. Después llega a Río Negro, cuando llega a Río Negro, ¿cómo llega a Río Negro? Por el gasoducto y el oleoducto. ¿Cuántos kilómetros son desde [1:21] quinientos veinte kilómetros más o menos, desde donde se separan los materiales hasta hasta la costa de Río Negro, quinientos veinte kilómetros. Cuando llega ahí hay que hacer una planta que es como una refinería, que es casi tan grande como la refinería de La Plata, doscientas hectáreas. A ver, el country más grande de la Argentina [1:41] quiero que tiene trescientas hectáreas, estos de de barrios sí, de campo, no hay muchos clubes de campo de doscientas hectáreas, y llega y ahí hay que separarlo y esa es una inversión de nueve mil millones de dólares y a partir de ahí qué se hace, se tiene, y digo los productos para que entienda que hace cada producto, ahí se separa etano, etano [2:13] es para la petroquímica, se para hacer plásticos, propano y butano que es lo que las garrafas, la garrafa y la bombona, petróleo [2:31] y gas seco que después pasa a los barcos, que se hacen líquidos.",
+ "publico": {
+  "que_dispara": "La escala del proyecto de inversión en infraestructura energética",
+  "indignacion": [],
+  "que_contestan_los_rivales": "Cuestionan si la situación económica actual permite estos grandes proyectos o si se prioriza el capital extranjero frente a la mano de obra local.",
+  "pelea": "Entre quienes defienden el rumbo económico actual comparándolo con gestiones pasadas y quienes dudan de su viabilidad o impacto real.",
+  "palabras_del_publico": [
+   "Prócer absoluto",
+   "Mosconi",
+   "Hermitte",
+   "Este hombre vale oro",
+   "Qué bien puse mi voto"
+  ],
+  "que_se_compartte": "Los datos sobre la magnitud de la inversión y la explicación técnica de los caños y gasoductos.",
+  "humor": "Comparaciones de medidas con personas o elementos cotidianos."
+ },
+ "miniatura": {
+  "texto": "¡RUMBO A SER POTENCIA ENERGÉTICA!",
+  "palabras": 5,
+  "cara": "Hombre de traje hablando con gesto serio y explicativo",
+  "encuadre": "Plano medio con fondo de planta industrial al atardecer",
+  "colores": "Azul oscuro, blanco, gris y tonos anaranjados del atardecer",
+  "recursos": [
+   "logo del medio",
+   "texto destacado en franja inferior",
+   "imagen de refinería de fondo"
+  ],
+  "por_que_hace_tocar": "Promete una buena noticia económica y de desarrollo nacional con una frase contundente en placa."
+ },
+ "id": "HSTKBLjXaj4",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🚨🇦🇷 Horacio Marín reveló la gigantesca infraestructura que requerirá Argentina GNL",
+ "fecha": "2026-12-02T01:42:08Z",
+ "vistas": 14128,
+ "likes": 863,
+ "comentarios": 26,
+ "dur": 166,
+ "formato": "corto",
+ "x": 3.27,
+ "x_debate": 0.31,
+ "tipo_medio": "",
+ "comentarios_leidos": 18,
+ "url": "https://www.youtube.com/watch?v=HSTKBLjXaj4",
+ "analizado": "2026-12-12T03:07:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

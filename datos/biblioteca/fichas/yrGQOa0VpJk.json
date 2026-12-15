@@ -1,0 +1,159 @@
+{
+ "tema": "Desmontaje de la propaganda del gobierno de Pedro Sánchez en España mediante la confrontación de sus datos oficiales con la realidad económica de los ciudadanos",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Se cae la mentira de Pedro Sánchez en España. 'Gracias, Pedro. Esto es todo lo que hiciste por nosotros'. Eso dice un carrusel con 350.000 likes. Casi todo lo que pones es verdad. Y aun así, es pura propaganda.",
+  "visual": "Pantalla dividida: arriba el reel propagandístico original con el rostro de Pedro Sánchez y corazones flotando, abajo el presentador frente a su micrófono en su estudio con luces LED.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Ataca directamente un contenido viral masivo que el espectador probablemente ya vio en redes, generando curiosidad inmediata al prometer revelar la 'verdad oculta' detrás de las cifras oficiales."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el video propagandístico viral a favor de Pedro Sánchez y cuestiona su veracidad."
+  },
+  {
+   "seg": 20,
+   "funcion": "prueba",
+   "que_pasa": "Contrasta el aumento del salario mínimo con la subida real de la comida, la inflación y los impuestos."
+  },
+  {
+   "seg": 43,
+   "funcion": "escalada",
+   "que_pasa": "Muestra datos sobre la incapacidad de los hogares para pagar imprevistos y el encarecimiento de la vida."
+  },
+  {
+   "seg": 55,
+   "funcion": "prueba",
+   "que_pasa": "Analiza las pensiones y la nueva cotización (MEI) en la nómina que reduce el poder adquisitivo."
+  },
+  {
+   "seg": 114,
+   "funcion": "escalada",
+   "que_pasa": "Compara el aumento de población con las altas tasas de paro y pobreza infantil en la UE."
+  },
+  {
+   "seg": 150,
+   "funcion": "prueba",
+   "que_pasa": "Revela el incremento desmedido de la deuda pública bajo su mandato."
+  },
+  {
+   "seg": 216,
+   "funcion": "cierre",
+   "que_pasa": "Aplica la teoría de Daniel Kahneman ('lo que ves es todo lo que hay') para explicar cómo manipula la propaganda al mostrar solo los datos buenos."
+  },
+  {
+   "seg": 234,
+   "funcion": "remate",
+   "que_pasa": "Presenta la factura final ('Ticket 2018-2026') que resume el costo real del sanchismo para los ciudadanos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 247,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, rápida, con tonos irónicos y sarcásticos cuando lee los logros del gobierno."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "gráficos animados sobre el reel original",
+  "efectos de sonido",
+  "marcos de colores (rojo/verde) sobre las afirmaciones"
+ ],
+ "tono": "Crítico, analítico, sarcástico e indignado con la gestión política",
+ "remate": "Mándaselo. Ticket 2018-2026: comida +35.5%, IRPF sin deflactar, imprevistos 36.4%, paro 2º UE, pobreza inf. 28.4%, deuda 1.77 bill. Total: A tu nombre.",
+ "que_comentan": "Los usuarios expresan profunda indignación contra el socialismo y el comunismo, comparando la situación de España con la de Venezuela, Argentina, Cuba y México, y exigiendo cárcel para los políticos corruptos.",
+ "formula": "video viral propagandístico del político rival + contraste rápido con la realidad económica de la gente + ticket final de la gestión",
+ "por_que_funciono": [
+  "Usa un formato visual muy dinámico con pantalla dividida que mantiene la atención constante.",
+  "Toma un contenido viral real que la audiencia ya conoce en Instagram y lo desarma punto por punto con datos verificados.",
+  "Conecta directamente la macroeconomía (deuda, inflación) con el bolsillo cotidiano del ciudadano (la lavadora rota, la comida cara)."
+ ],
+ "chicanas": [
+  {
+   "texto": "Y Hacienda, sin ajustar el IRPF a la inflación... te sube el sueldo y se queda un trozo. O sea, te fundieron. Y acá te robaron.",
+   "autor": "Presentador",
+   "blanco": "Gobierno de Pedro Sánchez / Hacienda",
+   "minuto": "0:36",
+   "contexto": "Al hablar del aumento salarial frente a la inflación y los impuestos.",
+   "tipo": "ironia",
+   "por_que_funciona": "Resume de forma muy gráfica y callejera cómo el Estado confisca el poder adquisitivo mediante impuestos no ajustados."
+  },
+  {
+   "texto": "Te dice, orgulloso, que casi 2,7 millones de personas cobran el Ingreso Mínimo Vital... Más de un millón niños. Es celebrar la pobreza.",
+   "autor": "Presentador",
+   "blanco": "Pedro Sánchez",
+   "minuto": "1:24",
+   "contexto": "Analizando las ayudas sociales como un supuesto éxito gubernamental.",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Gira un argumento que el gobierno usa como trofeo y lo convierte en evidencia de su propio fracaso económico."
+  },
+  {
+   "texto": "Y lo peor de todo esto es que él... no es que estuvo cuatro años nada más... ¿Qué le dejaron antes a Pedro Sánchez? Habría que preguntarle a Pedro Sánchez también.",
+   "autor": "Presentador",
+   "blanco": "Pedro Sánchez",
+   "minuto": "1:58",
+   "contexto": "Mostrando el crecimiento exponencial de la deuda pública.",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa el autohomenaje de Sánchez para ridiculizar la excusa de culpar a gobiernos anteriores cuando él mismo lleva dos mandatos."
+  }
+ ],
+ "transcripcion": "[0:00] Se cae la mentira de Pedro Sánchez en España. [0:03] 'Gracias, Pedro. Esto es todo lo que hiciste por nosotros'. [0:07] Eso dice un carrusel con 350.000 likes. [0:10] Casi todo lo que pones es verdad. Y aun así, es pura propaganda. [0:14] Acá se va a dar cuenta cómo tergiversan la realidad, porque te dan datos que son reales, pero recortados. [0:20] Te dice que el salario mínimo pasó de 735 a 1.221 euros. ¿Verdad? [0:27] Lo que no te dice es que el resto de sueldos no subió ni de lejos. La comida, más de un 30% más cara que en 2021. [0:35] O sea, te fundió. [0:36] Y Hacienda, sin ajustar el IRPF a la inflación... te sube el sueldo y se queda un trozo. [0:43] Resultado: el 36,4% de los hogares no puede pagar un imprevisto. [0:50] Más que en 2018, cuando llegó. Se te rompe la lavadora y no llegas a fin de mes. [0:55] Te dice que las pensiones suben con el IPC. ¿Verdad? [0:59] Lo que no te dice es que te han metido en la nómina una cotización nueva que sube cada año. [1:04] Tu abuelo cobra más, tú menos. [1:07] Te dice que trabajan más personas que nunca. Claro, hay casi 3 millones de habitantes más que en 2018. [1:17] Y aun así, España tiene el segundo paro más alto de la Unión Europea. Una vergüenza. Casi el doble que la media. [1:24] Te dice, orgulloso, que casi 2,7 millones de personas cobran el Ingreso Mínimo Vital. Más de un millón niños. Es celebrar la pobreza. [1:34] Un buen gobierno no presume de cuánta gente necesita una ayuda, presume de cuánta ha dejado de necesitarla. [1:40] Y esa cifra no para de subir. [1:42] España tiene la pobreza infantil más alta de la Unión Europea: 28,4%. [1:48] Pero esto no te lo muestra. [1:50] Y la diapositiva que falta: la deuda. [1:52] En 2018, 1,17 billones de euros de deuda pública. Ahora, 1,77. [1:58] Y lo peor de todo esto es que él no es que estuvo cuatro años nada más... ¿Qué le dejaron antes a Pedro Sánchez? Habría que preguntarle a Pedro Sánchez también. [2:08] Récord. Él se va, la deuda se queda a tu nombre. [2:12] ¿Y por qué 350.000 personas le dan like? [2:16] En 2011, Daniel Kahneman le puso nombre: 'Lo que ves es todo lo que hay'. [2:22] Tu cerebro decide con lo que tiene delante. Te enseñan 10 datos buenos y no echas de menos los malos. [2:27] Un carrusel no necesita mentirte, le basta con elegir qué ves. [2:32] El famoso cherry picking en inglés. [2:34] 'Gracias, Pedro. Gracias por la factura'. [2:36] Mándaselo.",
+ "publico": {
+  "que_dispara": "La constatación de que las ayudas sociales y subidas salariales son neutralizadas por la inflación, los nuevos impuestos y el aumento masivo de la deuda pública.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y espectadores de España y Latinoamérica",
+    "que_los_enoja": "La mentira sistemática de los gobiernos de izquierda, la destrucción de la economía, el aumento de impuestos y la comparación con la situación sufrida en Venezuela, Argentina y Cuba.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se defienden destacando nominalmente el aumento del salario mínimo o las pensiones, ignorando el impacto de la inflación y la presión fiscal.",
+  "pelea": "Entre quienes defienden las medidas sociales del gobierno basándose en cifras aisladas y quienes denuncian que la pérdida de poder adquisitivo y el aumento de impuestos empobrecen a la población.",
+  "palabras_del_publico": [
+   "miseria",
+   "socialismo empobrecedor",
+   "cárcel",
+   "impuestos",
+   "robar",
+   "venezuela",
+   "deuda",
+   "mentira"
+  ],
+  "que_se_comparte": "La recopilación final de datos económicos negativos ('el ticket') y la crítica a la manipulación propagandística.",
+  "humor": "Ironías sobre que el destino final del político y su entorno debería ser la cárcel y la elección de literas."
+ },
+ "miniatura": {
+  "texto": "Y aun PARO EN LA UNIÓN EUROPEA",
+  "palabras": 6,
+  "cara": "Presentador sonriendo ligeramente mirando a cámara",
+  "encuadre": "Pantalla dividida: arriba captura de reel con texto sobre la UE, abajo plano medio del presentador con micrófono",
+  "colores": "Verde azulado oscuro, rojo y blanco",
+  "recursos": [
+   "marco rojo alrededor de la pantalla superior",
+   "texto en pantalla"
+  ],
+  "por_que_hace_tocar": "Plantea un contraste visual entre un título institucional sobre Europa y la presencia del creador, generando curiosidad sobre qué dato de la Unión Europea va a ser destrozado."
+ },
+ "id": "yrGQOa0VpJk",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Las mentiras de Pedro Sánchez al descubierto",
+ "fecha": "2026-12-03T01:32:03Z",
+ "vistas": 374879,
+ "likes": 22880,
+ "comentarios": 658,
+ "dur": 167,
+ "formato": "corto",
+ "x": 14.95,
+ "x_debate": 0.46,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=yrGQOa0VpJk",
+ "analizado": "2026-12-13T00:22:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

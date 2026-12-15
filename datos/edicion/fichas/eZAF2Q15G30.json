@@ -1,0 +1,148 @@
+{
+ "es_informe": true,
+ "tema": "Alejandro Fantino y sus supuestos fantasmas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion animada del programa."
+  },
+  {
+   "t": 4,
+   "tramo": "presentacion",
+   "que_pasa": "Introduccion del informe sobre Fantino en Italia."
+  },
+  {
+   "t": 21,
+   "tramo": "desarrollo",
+   "que_pasa": "Locucion en off presentando la noticia con humor."
+  },
+  {
+   "t": 100,
+   "tramo": "escalada",
+   "que_pasa": "Declaraciones de Fantino y reacciones del panel."
+  },
+  {
+   "t": 534,
+   "tramo": "remate",
+   "que_pasa": "Cierre del informe con comentarios del panel en piso."
+  }
+ ],
+ "apertura": "Arranca con animacion 3D del estudio y musica vertiginosa, generando clima de show de humor.",
+ "cierre": "Termina con risas del panel y chistes sobre convivir con fantasmas.",
+ "chistes": [
+  {
+   "t": 4,
+   "dur": 3,
+   "disparador": "Fantino asustado en la cama",
+   "preparacion": "Escena de pelicula de terror con musica de suspenso",
+   "recursos": [
+    "musica_contraste",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito de terror y musica tétrica",
+   "texto_pantalla": "¡FANTINO ESTÁ EN UNA CASA EMBRUJADA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta un relato serio con una dramatizacion bizarra.",
+   "intensidad": 4
+  },
+  {
+   "t": 57,
+   "dur": 4,
+   "disparador": "Conductor gesticulando con los dedos",
+   "preparacion": "Primer plano del conductor señalando a cámara",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de viento fantasmagórico",
+   "texto_pantalla": "USTED VA A SENTIR MIEDO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Anuncia miedo con tono dramático y exagerado.",
+   "intensidad": 3
+  },
+  {
+   "t": 107,
+   "dur": 5,
+   "disparador": "Oveja con bufanda en el campo",
+   "preparacion": "Muestran un video insólito de una oveja en Puglia",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Sonido de sorpresa y música cómica",
+   "texto_pantalla": "¿Qué te has puesto una bufanda?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Mezcla una investigacion paranormal con una oveja con abrigo.",
+   "intensidad": 4
+  },
+  {
+   "t": 204,
+   "dur": 4,
+   "disparador": "Hombre cayéndose del banco",
+   "preparacion": "Archivo bizarro de television",
+   "recursos": [
+    "efecto_sonido",
+    "repeticion"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco y risas",
+   "texto_pantalla": "SE CAYÓ UNA OLLA",
+   "repeticiones": 1,
+   "funcion": "remate",
+   "por_que_da_gracia": "Ejemplifica eventos sobrenaturales con una caída tonta.",
+   "intensidad": 5
+  },
+  {
+   "t": 304,
+   "dur": 10,
+   "disparador": "Jóvenes corriendo asustados por un pasillo",
+   "preparacion": "Video viral de sustos con máscara",
+   "recursos": [
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Gritos y música de terror",
+   "texto_pantalla": "¡FANTINO ESTÁ EN UNA CASA EMBRUJADA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Compara la casa de Fantino con un video amateur de terror.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica electronica al inicio, musicalizacion depenelicula de terror durante el informe y cumbia festiva al cierre.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerando hacia el final del informe.",
+ "patrones": [
+  "Contraste entre relato periodistico serio y archivos bizarros",
+  "Uso de zócalos exagerados con signos de exclamación",
+  "Intervenciones del locutor en off con tono socarrón"
+ ],
+ "lo_mejor": "La transicion entre el relato paranormal de Fantino y el archivo de la oveja con bufanda.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + zoom_in",
+   "en_nuestro_formato": "Zoom a un dirigente opositor diciendo que la economía está destruida, con subtítulo irónico: 'Y sí, sin laburar cuesta'.",
+   "con_un_afin": "Se usa un discurso de un diputado propio destacando datos positivos de inflacion, con graficos limpios y sin burlas."
+  }
+ ],
+ "id": "eZAF2Q15G30",
+ "canal": "Bendita",
+ "titulo": "¿Casa embrujada? | #Bendita Informe - El nueve",
+ "fecha": "2026-10-09T13:00:10Z",
+ "vistas": 8335,
+ "likes": 49,
+ "comentarios": 10,
+ "dur": 457,
+ "url": "https://www.youtube.com/watch?v=eZAF2Q15G30",
+ "analizado": "2026-12-13T22:34:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

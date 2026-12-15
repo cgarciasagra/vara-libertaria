@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "Disputa mediática sobre Wanda Nara y Gustavo Méndez",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema sobre Wanda Nara y Gustavo Méndez"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate del panel sobre acusaciones y denuncias"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Explicación del emprendimiento y las ventas"
+  },
+  {
+   "t": 90,
+   "tramo": "remate",
+   "que_pasa": "Opiniones cruzadas sobre la fortuna de Wanda Nara"
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "Llamado a la cordura en el panel"
+  }
+ ],
+ "apertura": "Arranca con primer plano de una panelista hablando con subtítulos automáticos llamativos, generando intriga rápida.",
+ "cierre": "Termina con una reflexión del conductor pidiendo cordura y cerrando el debate con tono humorístico.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 2,
+   "disparador": "Comentario inicial sobre la denuncia y los dichos",
+   "preparacion": "Primer plano en blanco y negro con subtítulos grandes",
+   "recursos": [
+    "filtro_color",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música de fondo misteriosa",
+   "texto_pantalla": "SEGURAMENTE MUCHO NEGRO TAMBIÉN",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste del blanco y negro con una frase sacada de contexto.",
+   "intensidad": 3
+  },
+  {
+   "t": 10,
+   "dur": 4,
+   "disparador": "Análisis de si nombraron o no a Wanda",
+   "preparacion": "Plano medio gesticulando con énfasis",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de atención",
+   "texto_pantalla": "HAY QUE VER HAY QUE VER",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Repetición de palabras clave resaltadas en texto grande.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 3,
+   "disparador": "Aclaración sobre la pedofilia y Gustavo Méndez",
+   "preparacion": "Plano detalle de panelista con lentes",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Golpe de efecto",
+   "texto_pantalla": "LO QUIERO ACLARAR",
+   "repeticiones": 0,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "La seriedad con la que se desmiente algo absurdo.",
+   "intensidad": 4
+  },
+  {
+   "t": 90,
+   "dur": 4,
+   "disparador": "Mención sobre los millones de Wanda en el banco",
+   "preparacion": "Primer plano de panelista gesticulando indignada",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "WANDA CÁLLATE",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El consejo directo y desmedido a una figura pública.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de misterio y debate televisivo que sube de intensidad en los cruces.",
+ "ritmo": "Cambios de plano y subtítulos cada 2 o 3 segundos para mantener la atención.",
+ "patrones": [
+  "Uso constante de subtítulos en mayúsculas resaltados",
+  "Alternancia rápida entre panelistas",
+  "Zooms en momentos clave de indignación"
+ ],
+ "lo_mejor": "El momento donde explican el negocio de venta de celulares y las contradicciones sobre facturación en negro.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que 'ahora sí hay austeridad' mientras se le hace zoom a su reloj de lujo con subtítulo gigante en pantalla.",
+   "con_un_afin": "Usar el fragmento de un funcionario propio explicando una medida económica con gráficos claros y música épica de fondo para remarcar el acierto."
+  }
+ ],
+ "id": "vg-WMLVBcKo",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Nuevo laburito para la justicia🧐",
+ "fecha": "2026-07-21T00:58:49Z",
+ "vistas": 2602,
+ "likes": 51,
+ "comentarios": 1,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=vg-WMLVBcKo",
+ "analizado": "2026-12-14T02:02:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

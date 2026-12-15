@@ -1,0 +1,75 @@
+{
+"id": "rivadavia-20261210-161938",
+"fecha": "2026-12-10T16:19:38-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 10/12 a las 16:19",
+"resumen": "Jonatan Viale y su equipo repasan noticias de actualidad, criticando duramente a Victoria Villarruel por los aumentos y bonos a asesores del Senado, y luego comparan los precios de consumo entre Argentina y Brasil.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "Los aumentos y bonos otorgados a los asesores del Senado son un gasto desmedido que va en contra del esfuerzo del contribuyente.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Sueldo categoría A1 de 2.500.000 pesos",
+"Bono de diciembre de 500.000 pesos",
+"Bono de enero de 150.000 pesos",
+"27 asesores contratados por un solo senador"
+]
+}
+],
+"momentos": [
+{
+"inicio": "12:32",
+"fin": "13:02",
+"quien": "el conductor",
+"cita": "Llegó Mamá Noel Villaruel. Quiero avisarles, dame un poquito de Navidad. Porque la vicepresidente más populista de la historia, sin lugar a duda, le mandamos un beso a Victoria, decretó aumento para todos en el Senado. ¿Por qué no tenemos una Villarruel acá? Es un chiste. Tapa de Infoay ahora: Villarruel se vuelve a diferenciar y habilita el pago de dos bonos de fin de año para los trabajadores del Senado. ¿Doble aguinaldo? ¿Qué aplaudís, boludo, con la tuya? Con la nuestra.",
+"tipo": "pelea",
+"tema": "Aumentos y bonos en el Senado",
+"por_que_explota": "Indigna al contribuyente porque expone un gasto desmedido de la política con fondos públicos mientras se ajusta en otros sectores.",
+"respuesta_posible": "El Estado debe dar el ejemplo: basta de casta y privilegios con la plata de los contribuyentes.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 752.0,
+"fin_s": 782.0,
+"clip": "clip-rivadavia-20261210-1619-0"
+},
+{
+"inicio": "14:12",
+"fin": "14:38",
+"quien": "el conductor",
+"cita": "sueldo, categoría A1, un asesor, 2.500.000, a eso sumale 1.200.000 de aguinaldo, el bono de diciembre de 500 lucas, que Lucas lo defiende, y el bono de enero de 150 lucas. A mi me gusta que le retribuyan a los trabajadores el esfuerzo. Ahora la pregunta es si los trabajadores del senado o de diputados lo merecen",
+"tipo": "dato",
+"tema": "Sueldos y bonos millonarios de asesores",
+"por_que_explota": "Muestra números concretos que escandalizan al ciudadano de a pie por las diferencias salariales con el sector privado.",
+"respuesta_posible": "Sueldos de privilegio financiados compulsivamente por el sector privado que sufre la crisis.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 852.0,
+"fin_s": 878.0,
+"clip": "clip-rivadavia-20261210-1619-1"
+},
+{
+"inicio": "15:46",
+"fin": "16:02",
+"quien": "el conductor",
+"cita": "¡Uf, este! ¡No! Este es terrible. ¡Te dije! 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27 asesores. Prepará, no hay límite. No hay límite. 27 asesores.",
+"tipo": "exageracion",
+"tema": "Cantidad absurda de asesores políticos",
+"por_que_explota": "Demuestra la magnitud del aguantadero estatal y la estructura sobredimensionada de la casta política.",
+"respuesta_posible": "Reducción drástica de asesores ya: cada senador debería pagarse su equipo con su propio sueldo.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 946.0,
+"fin_s": 962.0,
+"clip": "clip-rivadavia-20261210-1619-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

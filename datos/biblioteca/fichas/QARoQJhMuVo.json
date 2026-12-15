@@ -1,0 +1,134 @@
+{
+ "tema": "Declaraciones violentas de militantes de Milei en un acto público",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Horror por los comentarios en el acto de la militancia de Milei: A los peronegros hay que vi*larlos",
+  "visual": "Primer plano de un militante con gorra roja y placa de texto con la cita escandalosa",
+  "tipo": "indignacion",
+  "por_que_engancha": "Expone de forma cruda una frase de odio extrema dicha por un partidario del gobierno, generando shock inmediato en la audiencia opositora."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Muestran la placa con el comentario aberrante y al primer militante hablando."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Entrevistan a un segundo militante con gorra blanca y lentes que justifica y repite la idea de 'piolar a los peronegros'."
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "El entrevistador presiona para que aclare el mensaje y el militante se enreda y reafirma la agresión con total impunidad."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 42,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Entrevistador neutral y firme; entrevistados tartamudeantes, fanatizados y displicentes."
+ },
+ "recursos": [
+  "placa de texto fija con frase censurada",
+  "entrevista callejera a pie de calle",
+  "primer plano cerrado al rostro de los militantes"
+ ],
+ "tono": "Denuncia periodística, indignante, alarmante",
+ "remate": "La naturalidad y frialdad con la que los jóvenes militantes reproducen discursos de odio fascistoides sin dimensión de sus palabras.",
+ "que_comentan": "Indignación generalizada de la oposición, críticas a la salud mental de los jóvenes, pedidos de cárcel y análisis sobre la pérdida de valores y educación.",
+ "formula": "Cita textual repudiable de un militante callejero + repregunta del cronista que expone su desvarío + reacción de shock del público",
+ "por_que_funciono": [
+  "Usa el factor 'shock value' con una declaración aberrante e indefendible.",
+  "Expone la alienación y el fanatismo extremo de los seguidores del oficialismo sin filtro.",
+  "Genera un profundo rechazo transversal que incita a comentar y compartir masivamente para repudiarlo."
+ ],
+ "chicanas": [
+  {
+   "texto": "Yo vine porque Santiago Caputo ordenó que al peronegro hay que piolarlo",
+   "autor": "Militante con gorra blanca",
+   "blanco": "Santiago Caputo / Militancia libertaria",
+   "minuto": "0:04",
+   "contexto": "Explicando el motivo de su presencia en el acto",
+   "tipo": "otra",
+   "por_que_funciona": "Expone públicamente la bajada de línea violenta que supuestamente reciben desde la cúpula del gobierno."
+  },
+  {
+   "texto": "Peor es pegarle a la mujer siendo presidente, ¿no?",
+   "autor": "Militante con gorra blanca",
+   "blanco": "El presidente (Javier Milei)",
+   "minuto": "0:33",
+   "contexto": "Ante la repregunta sobre lo feo del mensaje violento que emite",
+   "tipo": "comparacion",
+   "por_que_funciona": "Intenta desviar el foco atacando al líder opositor/oficial con otra polémica para justificar su propio discurso de odio."
+  }
+ ],
+ "transcripcion": "[0:00] Horror por los comentarios en el acto de la militancia de Milei: A los peronegros hay que vi*larlos. [0:01] -¿Cómo es? -Así es. Venimos a acompañar al presidente. [0:04] Yo vine porque Santiago Caputo ordenó que al peronegro hay que piolarlo. [0:08] -¿Qué? -La GBD, los peronegros hay que piolarlos, para el 2027. [0:13] -No te entiendo. -Búscalo en Twitter después, salió en todos lados, la gran pioladera nacional. [0:19] -¿No lo escuchaste? -No, no lo escuché. [0:21] -Ah bueno, vinimos para eso básicamente. [0:22] -¿Qué significa eso? [0:24] -Que a los peronegros hay que piolarlos en las elecciones. [0:27] -¿Qué significa? -Piolarlos. Violarlos. [0:31] -Feo el mensaje, ¿no? [0:32] -Y bueno, peor es pegarle a la mujer siendo presidente, ¿no? Pero bueno. [0:37] -¿Peor que violar? [0:39] -Pero es figurativamente, no es que lo vamos a violar literalmente. [0:41] -Te agradezco. [0:42] -A vos.",
+ "afirmaciones": [
+  {
+   "texto": "Santiago Caputo ordenó que al peronegro hay que piolarlo",
+   "quien": "Militante con gorra blanca",
+   "minuto": "0:04",
+   "dato": "Orden directa de la cúpula de comunicación oficial",
+   "se_puede_contrastar": false,
+   "con_que": "Declaraciones oficiales o investigaciones periodísticas sobre directivas de comunicación del gobierno"
+  }
+ ],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "La naturalidad y violencia explícita con la que un joven militante justifica expresiones aberrantes en un acto político",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Bando opositor y usuarios en general",
+    "que_los_enoja": "La absoluta falta de empatía, educación, salud mental y los discursos de odio promovidos desde la militancia libertaria",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Repudian enfáticamente la degradación social, el nivel intelectual de los jóvenes y exigen la intervención de la justicia o atención psicológica.",
+  "pelea": "Discusión sobre la decadencia cultural, la responsabilidad de los líderes políticos en la formación de sus bases y la salud mental colectiva.",
+  "palabras_del_publico": [
+   "salud mental",
+   "mal de la cabeza",
+   "pobre pibe",
+   "tocando fondo",
+   "estética y moral",
+   "involución",
+   "cárcel",
+   "terroristas"
+  ],
+  "que_se_compartte": "La desfachatez del militante al repetir el agravio frente a la cámara sin dimensión del delito.",
+  "humor": "Ironías sobre la falta de coeficiente intelectual, la condición psiquiátrica de los militantes y comparaciones con robots."
+ },
+ "miniatura": {
+  "texto": "Horror por los comentarios en el acto de la militancia de Milei: \"A los peronegros hay que vi*larlos\"",
+  "palabras": 15,
+  "cara": "Primer plano lateral de un joven con barba, anteojos y gorra blanca",
+  "encuadre": "Primer plano",
+  "colores": "Fondo urbano grisáceo y rojo, texto en caja negra con letras blancas",
+  "recursos": [
+   "logo de canal am 1070 El Destape",
+   "caja de texto subtitulada"
+  ],
+  "por_que_hace_tocar": "El titular explícito con una frase censurada y violenta genera profunda curiosidad y repudio inmediato, incitando a ver el video para comprobar si realmente ocurrió."
+ },
+ "id": "QARoQJhMuVo",
+ "canal": "El Destape",
+ "canal_id": "UC5wAqJ9NF0fpGH9dVf3h6HA",
+ "bando": "opositor",
+ "titulo": "El repudiable comentario de un libertario en un acto de MileI: \"A los peronegros hay que vi0larlos\"",
+ "fecha": "2026-12-10T05:30:27Z",
+ "vistas": 78202,
+ "likes": 1107,
+ "comentarios": 779,
+ "dur": 43,
+ "formato": "corto",
+ "x": 4.97,
+ "x_debate": 3.24,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=QARoQJhMuVo",
+ "analizado": "2026-12-13T11:51:32-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

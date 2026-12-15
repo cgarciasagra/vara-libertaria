@@ -1,0 +1,133 @@
+{
+ "tema": "Reacción al discurso de Podemos tras la derrota electoral en España",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Vergüenza mundial de la ultraizquierda española, esto realmente no se puede entender, salió a llorar",
+  "visual": "Pantalla dividida con una política de Podemos hablando arriba y el conductor con micrófono abajo",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera curiosidad y satisfacción inmediata al prometer la derrota y el llanto de un referente político odiado por la audiencia"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la noticia del llanto de Podemos con tono burlón y de incredulidad"
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Muestra fragmentos del discurso de Podemos empezando con el 'todes'"
+  },
+  {
+   "seg": 12,
+   "funcion": "escalada",
+   "que_pasa": "El conductor frena el video para burlarse de las caras de los dirigentes"
+  },
+  {
+   "seg": 23,
+   "funcion": "prueba",
+   "que_pasa": "Continúa el discurso justificando la victoria de la derecha y ultraderecha"
+  },
+  {
+   "seg": 126,
+   "funcion": "remate",
+   "que_pasa": "El conductor ironiza sobre tener razón cuando nadie los votó y cierra despidiéndolos"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 119,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Veloz, enérgica, muy irónica y burlona"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "interrupciones con pausa y gesto",
+  "texto en pantalla destacado con rojo",
+  "captura y marca visual"
+ ],
+ "tono": "Burlón, indignado, sarcástico",
+ "remate": "Se acabó, dedíquense a otra cosa",
+ "que_comentan": "Celebración absoluta de la caída de Podemos, críticas al lenguaje inclusivo 'todes', reproches por la gestión pasada y alivio por la salida del poder",
+ "formula": "ridiculizar discurso del rival + pausar para burlarse de las caras + rematar con ironía sobre su fracaso electoral",
+ "por_que_funciono": [
+  "Toca un tema de alta polarización política con un enfoque de victoria para la audiencia opositora",
+  "Usa el humor y la burla directa hacia figuras políticas muy cuestionadas",
+  "El formato de reacción rápida con interrupciones mantiene alta la retención"
+ ],
+ "chicanas": [
+  {
+   "texto": "Todas esas caritas que están ahí afuera",
+   "autor": "Mate con Mote",
+   "blanco": "Dirigentes de Podemos",
+   "minuto": "0:13",
+   "contexto": "Mirando a los dirigentes detrás de la oradora",
+   "tipo": "ironia",
+   "por_que_funciona": "Exhibe la derrota reflejada en las expresiones de los acompañantes"
+  },
+  {
+   "texto": "Si tuvieran razón los hubieran votado, justamente los votaron por no tener razón de nada, cero",
+   "autor": "Mate con Mote",
+   "blanco": "Ione Belarra",
+   "minuto": "1:28",
+   "contexto": "La política dice que lamenta haber tenido razón",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Destruye con lógica simple el argumento de la supuesta superioridad moral del discurso"
+  }
+ ],
+ "transcripcion": "[0:00] Verguenza mundial de la ultraizquierda española, esto realmente no se puede entender, salió a llorar. [0:05] Buenas tardes a todos, todas y todes. [0:08] Todes. [0:08] Gracias por asistir a este Consejo Ciudadano Estatal extraordinario [0:12] el último de Podemos, chau, todas esas caritas que están ahí afuera. [0:16] que celebramos a menos de veinticuatro horas [0:18] Este lo recordarán, el del tipo este de la izquierda, vergüenza tras vergüenza en la televisión. [0:24] de que el Partido Popular y Vox hayan ganado las elecciones con una aplastante mayoría que suma 184 escaños. [0:33] Que bueno que dijo aplastante. [0:35] Lamentablemente se ha confirmado lo que las encuestas llevaban más de dos años anunciando, que el Partido Popular y la ultraderecha de Vox [0:44] Bien, acá también otra carita. [0:45] accederán al Gobierno del Estado después de controlar muchos gobiernos autonómicos, la justicia, las fuerzas y cuerpos de seguridad del Estado, la mayoría de los medios de comunicación y contar con el respaldo de los principales poderes económicos de este país. [1:02] Tenían ya mucho poder y ahora tendrán aún más. [1:06] Qué bien. [1:08] Se nos ha criticado mucho durante toda la legislatura por advertir de lo que ocurriría si el Gobierno continuaba por el camino del rearme, de la corrupción y de ignorar la brutal crisis de vivienda que sufre nuestro país. [1:22] Pocas veces en mi vida he lamentado tanto tener razón. [1:26] Porque quienes [1:27] Si tuvieran razón los hubieran votado, justamente los votaron por no tener razón de nada, cero. [1:31] van a sufrir las consecuencias de este gobierno, ya sabemos quiénes son: las personas migrantes y racializadas, las mujeres, las personas LGTBI, las niñas y los niños, las personas mayores [1:43] Le apuesto que sigue con esta mentira, todo este show que la llevó a que tengan cero votos, sigue sin entenderlo, sigue diciendo las mismas mentiras. [1:49] quienes están enfermas o no pueden pagar su vivienda. [1:54] Qué vergüenza, realmente es impresionante lo humillados que están, igual no existen, se acabó, dedíquense a otra cosa.",
+ "publico": {
+  "que_dispara": "El saludo con lenguaje inclusivo 'todes', la justificación de la derrota y las caras de los dirigentes de Podemos",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores opositores",
+    "que_los_enoja": "El uso del lenguaje inclusivo, la soberbia y que culpen a otros de su fracaso tras años gobernando",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia de simpatizantes de Podemos en los comentarios destacados, solo burlas masivas",
+  "pelea": "Discusión sobre la corrupción, la gestión de la vivienda y la falsedad del discurso progresista",
+  "palabras_del_publico": [
+   "todes",
+   "pobresismo",
+   "chorradas",
+   "chusma",
+   "cero diputados",
+   "viva la libertad carajo"
+  ],
+  "que_se_compartir": "Las partes donde se ríen de los rostros de derrota y la mención al ridículo electoral",
+  "humor": "Ironía constante sobre el 'todes', chistes acerca de que ni su familia los votó y despedidas con emojis de aplausos"
+ },
+ "miniatura": {
+  "texto": "SALIÓ A LLORAR",
+  "palabras": 3,
+  "cara": "La política de Podemos hablando seria arriba y el conductor sonriendo abajo",
+  "encuadre": "Pantalla dividida con marco rojo",
+  "colores": "Rojo, blanco, violeta y negro",
+  "recursos": [
+   "cuadro rojo",
+   "texto en caja roja"
+  ],
+  "por_que_hace_tocar": "Combina una expresión dramática de una figura política con la reacción burlona del creador y letras grandes de impacto"
+ },
+ "id": "Up_ME7swSvM",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Ione Belarra totalmente humillada salió a llorar",
+ "fecha": "2026-12-01T03:31:43Z",
+ "vistas": 547039,
+ "likes": 22482,
+ "comentarios": 3789,
+ "dur": 121,
+ "formato": "corto",
+ "x": 21.82,
+ "x_debate": 1.83,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Up_ME7swSvM",
+ "analizado": "2026-12-12T06:03:28-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

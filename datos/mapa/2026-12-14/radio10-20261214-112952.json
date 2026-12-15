@@ -1,0 +1,45 @@
+{
+"id": "radio10-20261214-112952",
+"fecha": "2026-12-14T11:29:52-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 11:29",
+"resumen": "En Radio 10 critican la gestión económica de Javier Milei, afirmando que planea un ajuste mayor en un posible segundo mandato, cuestionan los datos de inflación del INDEC y debaten sobre la medición de la pobreza y la emigración de argentinos a Brasil.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "Las mediciones oficiales de inflación y pobreza del INDEC están desactualizadas y no reflejan la realidad.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"canasta de mil nueve",
+"canasta del 2004"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:31",
+"fin": "01:49",
+"quien": "el conductor",
+"cita": "y porque además, chicos cada vez que salga la inflación hay que decir, esta inflación es una mentira, porque es una canasta de mil nueve de dos mil cuatro no, no, es de antes del dos mil",
+"tipo": "exageracion",
+"tema": "Cuestionamiento sin sustento de la inflación",
+"por_que_explota": "Indigna porque descalifican las estadísticas oficiales del INDEC tildándolas de mentirosas de forma arbitraria para negar la baja de la inflación.",
+"respuesta_posible": "Invéntense otra excusa, la inflación baja mes a mes y los datos oficiales son auditados.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 91.0,
+"fin_s": 109.0,
+"clip": "clip-radio10-20261214-1129-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

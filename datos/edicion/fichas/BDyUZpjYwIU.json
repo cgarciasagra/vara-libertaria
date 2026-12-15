@@ -1,0 +1,83 @@
+{
+ "es_informe": false,
+ "tema": "Panelistas discuten sobre Gerardo Romano y una anécdota sexual",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas debaten sobre un actor clásico en un programa de TV."
+  },
+  {
+   "t": 13,
+   "tramo": "desarrollo",
+   "que_pasa": "Intercambian bromas y cruces divertidos entre panelistas."
+  },
+  {
+   "t": 33,
+   "tramo": "remate",
+   "que_pasa": "Cierran con risas y comentarios picantes sobre anécdotas de famosos."
+  }
+ ],
+ "apertura": "Arranca con un cruce directo sobre quién es famoso y quién no, enganchando con la dinámica del panel.",
+ "cierre": "Termina con risas generales y comentarios distendidos tras una anécdota bizarra.",
+ "chistes": [
+  {
+   "t": 14,
+   "dur": 3,
+   "disparador": "Tamara se ríe a carcajadas de un comentario.",
+   "preparacion": "El conductor se burla de que no discute con Tamara.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio",
+   "texto_pantalla": "TAMARA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La risa exagerada genera complicidad con el público.",
+   "intensidad": 3
+  },
+  {
+   "t": 41,
+   "dur": 3,
+   "disparador": "Una panelista se levanta y acota con gestos teatrales.",
+   "preparacion": "Camina por el estudio gesticulando y criticando.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Murmullos",
+   "texto_pantalla": "IMPLACABLE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La teatralidad para contar algo menor resulta graciosa.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos de fondo de forma continua.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con apoyo de zócalos temáticos.",
+ "patrones": [
+  "Contraste entre anécdota seria y comentarios humorísticos del panel."
+ ],
+ "lo_mejor": "El momento en que la panelista se levanta a actuar la discusión sobre las puteadas.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y zócalo irónico",
+   "en_nuestro_formato": "Hacer zoom a un diputado opositor diciendo una incoherencia económica con un zócalo que diga 'Matemática K'.",
+   "con_un_afin": "Mostrar a un legislador oficialista explicando con claridad y sumar gráficos que respalden su postura."
+  }
+ ],
+ "id": "BDyUZpjYwIU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Hacía frío🥶",
+ "fecha": "2026-06-25T23:28:56Z",
+ "vistas": 1142,
+ "likes": 37,
+ "comentarios": 2,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=BDyUZpjYwIU",
+ "analizado": "2026-12-14T06:54:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,135 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita del 14 de diciembre",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con la cortina musical y grafica."
+  },
+  {
+   "t": 9,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre el notero y el agresor."
+  },
+  {
+   "t": 31,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre el reality de Laura Ubfal."
+  },
+  {
+   "t": 49,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre Hernan Drago soltero."
+  },
+  {
+   "t": 111,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre Horacio Pagani youtuber."
+  },
+  {
+   "t": 128,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa."
+  }
+ ],
+ "apertura": "Arranca con un ritmo acelerado, graficas coloridas, cortina musical reconocible y una presentacion dinamica que atrapa al espectador desde el primer segundo.",
+ "cierre": "Termina con la conductora despidiendo el programa de manera energica y alegre, invitando a ver la proxima emisión.",
+ "chistes": [
+  {
+   "t": 10,
+   "dur": 9,
+   "disparador": "Un joven es increpado en la calle por el notero.",
+   "preparacion": "Se muestra al chico respondiendo de forma confusa.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de suspenso y risas",
+   "texto_pantalla": "¿Vos nos agrediste?",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El joven no sabe bien que responder y queda expuesto.",
+   "intensidad": 3
+  },
+  {
+   "t": 32,
+   "dur": 10,
+   "disparador": "Laura Ubfal habla de su reality bizarro con 21 personas.",
+   "preparacion": "Se cruzan imagenes de la conductora hablando con exageracion.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Efecto comico",
+   "texto_pantalla": "¡21 días!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageracion en los numeros y la forma de contarlo genera comicidad.",
+   "intensidad": 4
+  },
+  {
+   "t": 50,
+   "dur": 15,
+   "disparador": "Hernan Drago dice que tiene miedo de que se termine.",
+   "preparacion": "Primer plano sostenido de la cara de Drago con expresion seria.",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Musica de suspenso",
+   "texto_pantalla": "¡MIEDO!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre su imagen de galan y la frase dramatica.",
+   "intensidad": 4
+  },
+  {
+   "t": 112,
+   "dur": 15,
+   "disparador": "Horacio Pagani saluda a los seguidores de YouTube.",
+   "preparacion": "Se intercalan sus videos caseros con sus reacciones en el estudio.",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Musica alegre",
+   "texto_pantalla": "¡SUSCRIBITE!",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Ver a Pagani haciendo de youtuber moderno resulta bizarro.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica pop electronica alegre durante los informes y cortinas musicales clasicas del programa.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos, acelerando hacia los remates.",
+ "patrones": [
+  "Contraste entre lo que dice el personaje y la reaccion del panel",
+  "Uso de zoom brusco para remarcar frases"
+ ],
+ "lo_mejor": "El informe sobre Horacio Pagani como youtuber pionero, combinando sus videos caseros con la ironia del panel.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Usarlo con un dirigente opositor que promete austeridad mientras se filma en un lugar lujoso, congelando la imagen y poniendo un subtitulo ironico.",
+   "con_un_afin": "Si es un aliado, usar el mismo recurso para remarcar una frase acertada sobre economia con musica epica."
+  }
+ ],
+ "id": "JKA-GvTB8M4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del lunes 14 de diciembre: ¿Vos nos agrediste a nosotros?",
+ "fecha": "2026-12-15T02:35:10Z",
+ "vistas": 27,
+ "likes": 1,
+ "comentarios": 0,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=JKA-GvTB8M4",
+ "analizado": "2026-12-15T00:50:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,132 @@
+{
+ "tema": "Reflexión sobre las parejas que acompañan procesos de éxito y luego son dejadas (la mujer del proceso)",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Siento que vos sos una mujer que ama demasiado",
+  "visual": "Pantalla dividida con un hombre hablando en un stream y una mujer hablando",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una afirmación fuerte sobre la personalidad y los vínculos amorosos de la protagonista, generando intriga."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Afirman que es una mujer que ama demasiado y recuerdan relaciones pasadas."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Muestran fragmentos de entrevistas televisivas hablando de relaciones y rupturas."
+  },
+  {
+   "seg": 10,
+   "funcion": "escalada",
+   "que_pasa": "Explica la teoría de hacerse fan de un rol y esperar que el otro triunfe y se acuerde de uno."
+  },
+  {
+   "seg": 23,
+   "funcion": "giro",
+   "que_pasa": "Introduce la frase clave: La mujer del estudiante no es la mujer del ingeniero."
+  },
+  {
+   "seg": 44,
+   "funcion": "remate",
+   "que_pasa": "Confusión en el panel sobre la frase y cierre con el intercambio cómico."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 62,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, conversacional, con tonos irónicos y reflexivos"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "texto en pantalla resaltado en colores",
+  "archival footage de programas de TV",
+  "zoom in",
+  "corte rápido"
+ ],
+ "tono": "Reflexivo, picante, debate de relaciones",
+ "remate": "¿Y vos decís como... eh?",
+ "que_comentan": "Discusión profunda sobre si la famosa frase aplica a casos reales del espectáculo, críticas a la postura de la protagonista y debates sobre si el éxito se debe a la pareja o al esfuerzo individual.",
+ "formula": "afirmación sobre relaciones + archivo televisivo contrastante + frase célebre o metáfora + confusión humorística final",
+ "por_que_funciono": [
+  "Toca un tema universal y doloroso de pareja (bancar el proceso y que te dejen).",
+  "Utiliza un archivo de televisión abierta muy reconocible combinado con streaming actual.",
+  "El remate genera desconcierto y humor por la falta de entendimiento del interlocutor."
+ ],
+ "chicanas": [
+  {
+   "texto": "Me dejó 7 veces",
+   "autor": "La protagonista",
+   "blanco": "Su ex pareja",
+   "minuto": "0:19",
+   "contexto": "Hablando de cuántas veces la abandonó en la relación",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Expone la contradicción de seguir apostando a alguien que demostró reiteradamente no elegirla."
+  },
+  {
+   "texto": "La mujer del estudiante no es la mujer del ingeniero",
+   "autor": "La protagonista",
+   "blanco": "Los hombres que triunfan tras ser ayudados",
+   "minuto": "0:41",
+   "contexto": "Explicando que quien banca el proceso no suele ser quien disfruta el éxito final",
+   "tipo": "comparacion",
+   "por_que_funciona": "Usa una metáfora popular contundente que resume la tesis central del video."
+  }
+ ],
+ "transcripcion": "[0:00] Siento que vos sos una mujer que ama demasiado. Empezó siendo amigo, pero ahora es mi gran amor. ¿Has mantenido hombres? Muchísimo. Dijo es mi gran amor y el mío también. Yo ahora lo entiendo [0:10] que ahí a veces que uno se hace fan de un rol. Cuando yo he mantenido un novio pensé en ese momento como... es obvio que él cuando triunfe se va a acordar de mí. Me dejó 7 veces. Él estaba muy curtido ya. Triunfan y se van. [0:23] Triunfan, o te prenden... pero es una ley, o sea, ni siquiera es que me las agarro con ellos, no, no, es como una ley matemática. Le deseo más el bien a ella que a mí mismo [0:31] y sé que a ella le pasa lo mismo. No seas la del proceso. Me enseñaste mucho, fueron 5 años. Podría hablar de un montón de cosas. [0:40] O sea, en México me enseñaron esta frase: 'La mujer del estudiante no es la mujer del ingeniero'. Terminé el colegio y no quería estudiar nada y no me mandó a laburar con él, mi viejo tiene un corralón de materiales. [0:49] No estás entendiendo. La mujer del estudiante no es la mujer del ingeniero. Y no. Hice un año eso y dije bueno, listo, ahora voy a laburar con mi viejo y me mandó a hacer fletes. [0:56] La mujer del estudiante... el... no es la mujer del ingeniero y vos decís como... ¿eh?",
+ "publico": {
+  "que_dispara": "La frase 'la mujer del proceso' y la metáfora de la mujer del estudiante y el ingeniero.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores críticos de la protagonista",
+    "que_los_enoja": "Que se victimice o culpe a los ex parejas cuando ella misma eligió mal o se quedó esperando a alguien que la dejó múltiples veces.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que muchas veces el éxito es individual o que la persona ya no estaba en pareja cuando despegó su carrera.",
+  "pelea": "Discuten si las parejas realmente se benefician mutuamente en los procesos o si se usan por conveniencia para llegar a la fama.",
+  "palabras_del_publico": [
+   "la mujer del proceso",
+   "no seas la del proceso",
+   "el estudiante y el ingeniero",
+   "siete veces te dejó",
+   "elegir mal"
+  ],
+  "que_se_compartte": "La frase 'la mujer del estudiante no es la mujer del ingeniero' y la reflexión sobre bancar procesos ajenos.",
+  "humor": "Las bromas recurrentes sobre que el interlocutor no entendió la consigna ni la metáfora."
+ },
+ "miniatura": {
+  "texto": "LE DESEO MÁS EL BIEN A ELLA QUE A MI MISMO",
+  "palabras": 11,
+  "cara": "Un hombre con barba mirando a cámara con expresión seria",
+  "encuadre": "Primer plano",
+  "colores": "Morado, blanco, rojo y negro",
+  "recursos": [
+   "logo del medio en la esquina superior",
+   "caja de texto inferior con subtítulo"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad por la frase profunda y empática que dice el protagonista en primer plano."
+ },
+ "id": "Q7cUg9XIyd0",
+ "canal": "Bondi Live",
+ "canal_id": "UCnZidingmuqNkaT9Wm64Xxg",
+ "bando": "afin",
+ "titulo": "¿NICO OCCHIATO USÓ A FLOR VIGNA PARA SER FAMOSO?",
+ "fecha": "2026-11-06T00:12:44Z",
+ "vistas": 55656,
+ "likes": 860,
+ "comentarios": 74,
+ "dur": 64,
+ "formato": "corto",
+ "x": 8.56,
+ "x_debate": 1.71,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Q7cUg9XIyd0",
+ "analizado": "2026-12-12T17:43:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

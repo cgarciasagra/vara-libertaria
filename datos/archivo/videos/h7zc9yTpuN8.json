@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en Radio con Vos (Pasaron Cosas) en marzo de 2023 sobre el canje de bonos y la economia.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 144,
+   "dur": 15,
+   "texto": "yo no tengo dos posturas, siempre mis posturas coinciden, no tendría una contradicción aunque, aunque esté más de un lugar, en general digo siempre lo mismo porque pienso lo mismo.",
+   "tema": "Postura política coherente",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Se puede usar como contraste con cualquier cambio de opinión futuro o contradicción dentro del mismo espacio político.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 207,
+   "dur": 22,
+   "texto": "El fondo de garantía de sustentabilidad del régimen previsional público de reparto fue creado en el 2007, justamente cuando se liquidaron las AFJP y con los activos que en ese momento tenían esas AFJP y sus inversiones",
+   "tema": "Origen del FGS",
+   "tipo": "dato",
+   "dato": "Creado en 2007 con la liquidación de las AFJP",
+   "por_que_sirve": "Historial técnico útil para debatir sobre el uso de los fondos de jubilación.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 413,
+   "dur": 6,
+   "texto": "Los jubilados cobran en pesos en la Argentina, y si sus fondos están en bonos emitidos por el Estado nacional",
+   "tema": "Jubilaciones y bonos",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Permite contrastar con la pérdida de poder adquisitivo real frente a la inflación posterior.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 534,
+   "dur": 7,
+   "texto": "Había bonos emitidos por el Estado nacional bajo legislación extranjera y en moneda extranjera, que serán canjeados por bonos emitidos por el mismo emisor",
+   "tema": "Canje de bonos",
+   "tipo": "dato",
+   "dato": "Canje de 4000 millones bajo legislación extranjera",
+   "por_que_sirve": "Explica la operación técnica que luego la oposición tildó de reperfilamiento o repercusión en la deuda.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 1030,
+   "dur": 6,
+   "texto": "Esto es canje de una deuda por otra, de ninguna manera es endeudamiento.",
+   "tema": "Canje vs endeudamiento",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Una definición categórica que sirve para discutir si cambiar bonos en dólares por bonos duales implica o no más deuda.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "h7zc9yTpuN8",
+ "persona": "carlos-heller",
+ "titulo": "⚡️ BERCOVICH LE REPREGUNTA TODO A HELLER en un debate por las decisiones de Massa",
+ "canal": "Diario K",
+ "fecha": "2023-03-24",
+ "vistas": 11645,
+ "dur": 1433,
+ "url": "https://www.youtube.com/watch?v=h7zc9yTpuN8",
+ "analizado": "2026-12-14T21:56:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

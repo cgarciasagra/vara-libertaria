@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Wado de Pedro responde a dichos discriminatorios de Gabriel Levinas, en un acto público ante la prensa, mayo 2023.",
+ "dichos": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 128,
+   "dur": 11,
+   "texto": "Yo quiero transmitir que hay que tener más responsabilidad a la hora de comunicar determinadas cosas",
+   "tema": "Responsabilidad al comunicar",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Demanda responsabilidad en la comunicación mientras su propio gobierno era cuestionado por la crisis.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 203,
+   "dur": 8,
+   "texto": "Nosotros venimos trabajando una campaña que es Argentina contra el bullying",
+   "tema": "Campaña contra el bullying",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Utiliza la campaña contra el bullying para responder a las críticas personales.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 195,
+   "dur": 6,
+   "tipo": "trabada",
+   "que_pasa": "Wado de Pedro se traba al intentar pronunciar varias palabras seguidas frente a los micrófonos.",
+   "por_que_da_gracia": "El esfuerzo visible al hablar contrasta con la temática de la entrevista.",
+   "fuerza": 3
+  }
+ ],
+ "id": "ImrtJxJ3sY4",
+ "persona": "wado-de-pedro",
+ "titulo": "Wado de Pedro le respondió a Levinas por sus críticas discriminatorias",
+ "canal": "Telenueve",
+ "fecha": "2023-05-23",
+ "vistas": 407,
+ "dur": 468,
+ "url": "https://www.youtube.com/watch?v=ImrtJxJ3sY4",
+ "analizado": "2026-12-14T07:14:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

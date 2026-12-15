@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Oscar Parrilli en El Tribuno (Salta), agosto de 2023, en el marco de la campaña electoral.",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 296,
+   "dur": 22,
+   "texto": "el acuerdo que hizo Macri con el Fondo Monetario Internacional y con Donald Trump, que en una semana le dieron el crédito, de 50 mil millones de dólares",
+   "tema": "acuerdo FMI con Macri",
+   "tipo": "dato",
+   "dato": "50 mil millones de dólares",
+   "por_que_sirve": "Criticaba el préstamo del FMI obtenido por Macri, omitiendo las propias negociaciones del kirchnerismo con el organismo.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 401,
+   "dur": 11,
+   "texto": "de agosto a noviembre del año 2019 se fugaron 22 mil millones de dólares se fueron a la de la Argentina al exterior",
+   "tema": "fuga de capitales 2019",
+   "tipo": "dato",
+   "dato": "22 mil millones de dólares",
+   "por_que_sirve": "Atribuye la fuga de capitales exclusivamente al gobierno macrista en los meses previos a las elecciones de 2019.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 429,
+   "dur": 15,
+   "texto": "Néstor Kirchner junto con Lula en el 2005 o le pagamos y nos sacamos de encima y así pudimos crecer",
+   "tema": "pago al FMI en 2005",
+   "tipo": "defensa",
+   "dato": "año 2005",
+   "por_que_sirve": "Defiende la cancelación de la deuda con el FMI realizada por Néstor Kirchner como hito económico positivo.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 512,
+   "dur": 9,
+   "texto": "a mí me denunciaron 12 causas, tuve, bueno, Cristina tuvo más de 600 causas",
+   "tema": "causas judiciales K",
+   "tipo": "defensa",
+   "dato": "12 causas propias, más de 600 de Cristina",
+   "por_que_sirve": "Minimiza las investigaciones por corrupción presentándolas como persecución política sistemática.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 206,
+   "dur": 3,
+   "tipo": "tos",
+   "que_pasa": "Parrilli tose roncamente en medio de una frase solemne sobre la democracia.",
+   "por_que_da_gracia": "Interrumpe su propio discurso grandilocuente con un carraspeo inoportuno.",
+   "fuerza": 3
+  }
+ ],
+ "id": "i9E_PTxXgos",
+ "persona": "oscar-parrilli",
+ "titulo": "Entrevista al senador nacional Oscar Parrilli - Parte 1",
+ "canal": "El Tribuno Salta",
+ "fecha": "2023-08-07",
+ "vistas": 66,
+ "dur": 525,
+ "url": "https://www.youtube.com/watch?v=i9E_PTxXgos",
+ "analizado": "2026-12-14T18:47:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

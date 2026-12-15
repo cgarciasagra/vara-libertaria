@@ -1,0 +1,83 @@
+{
+"id": "am750-20261211-175152",
+"fecha": "2026-12-11T17:51:52-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 17:51",
+"resumen": "El programa analiza la crisis económica actual, la relación del gobierno con el FMI y las dificultades cotidianas de la gente. Luego, el debate desvía hacia un tono humorístico y cotidiano sobre modales urbanos, y finalmente retoma la charla económica con el ex viceministro Fernando Morra sobre el ajuste y las reservas.",
+"hablantes": [
+"el conductor",
+"una columnista",
+"un oyente",
+"el entrevistado"
+],
+"argumentos": [
+{
+"tesis": "El ajuste económico y el plan de Milei destruyen el empleo y la actividad económica sin lograr acumular reservas.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"500.000 laburantes sin laburo",
+"35% de apoyo según las encuestas"
+]
+},
+{
+"tesis": "El FMI presiona al gobierno porque no ve una sustentabilidad externa real y la economía real se cae.",
+"quien": "el entrevistado",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"El programa del FMI y la falta de dólares"
+]
+}
+],
+"momentos": [
+{
+"inicio": "02:35",
+"fin": "02:56",
+"quien": "el conductor",
+"cita": "¿cómo se puede votar a alguien que dejó sin laburo a 500.000 personas, a 500.000 laburantes, ¿cómo se puede dejar de no votarlo o seguirlo votando a alguien que detonó así la vida a las familias,",
+"tipo": "indignacion",
+"tema": "Crítica feroz al gobierno por desempleo",
+"por_que_explota": "Genera indignación en la audiencia opositora al dramatizar cifras de despidos masivos bajo la gestión actual.",
+"respuesta_posible": "Los puestos destruidos por la macroeconomía insostenible del kirchnerismo hoy se reconvierten en empleo privado genuino.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 155.0,
+"fin_s": 176.0,
+"clip": "clip-am750-20261211-1751-0"
+},
+{
+"inicio": "18:49",
+"fin": "19:17",
+"quien": "el entrevistado",
+"cita": "El fondo se quiere ir. El fondo le prestó plata al gobierno y quiere cobrar. Entonces, lo que le está diciendo al gobierno es, muchachos, todo muy lindo, hicieron el ajuste [...] no alcanza, la economía se cae",
+"tipo": "analisis",
+"tema": "Exigencias y postura del FMI",
+"por_que_explota": "Un exfuncionario cuestiona la sustentabilidad a largo plazo del modelo económico y la presión externa.",
+"respuesta_posible": "Los mismos que nos endeudaron durante años ahora critican que se ordene la macroeconomía.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1129.0,
+"fin_s": 1157.0,
+"clip": "clip-am750-20261211-1751-1"
+},
+{
+"inicio": "17:15",
+"fin": "17:42",
+"quien": "el conductor",
+"cita": "Nos seguimos preguntando, entonces, ¿qué quiere el FMI? Hacer los deberes y cómo, y que los numeritos te den con la gente adentro, que te cierren, lo que suele pasar siempre. O sea, el Fondo Monetario, ya sabemos, no es Papá Noel",
+"tipo": "dato",
+"tema": "Críticas al rol del FMI y el ajuste",
+"por_que_explota": "Pone en duda la viabilidad social del plan económico exigido por organismos internacionales.",
+"respuesta_posible": "El equilibrio fiscal no es caprichoso, es la única herramienta para terminar con la inflación crónica.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 1035.0,
+"fin_s": 1062.0,
+"clip": "clip-am750-20261211-1752-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

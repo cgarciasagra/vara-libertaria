@@ -1,0 +1,113 @@
+{
+ "tema": "Salida de Sam Mallinson de Alpine y despedida a Franco Colapinto",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Sam Mallinson, responsable de prensa de Franco Colapinto en Alpine, confirmó su salida del equipo francés hacia el año dos mil veintisiete.",
+  "visual": "Foto de Franco Colapinto con gorra de Alpine sobre fondo rojo.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Informa sobre un cambio clave en el entorno del piloto argentino y un alejamiento de la escudería."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Sam Mallinson confirma su salida de Alpine y despide a Colapinto."
+  },
+  {
+   "seg": 8,
+   "funcion": "contexto",
+   "que_pasa": "El equipo Alpine se reestructura tras el cierre de la temporada."
+  },
+  {
+   "seg": 22,
+   "funcion": "prueba",
+   "que_pasa": "Balance del año de Colapinto: puesto 12 en el campeonato con 35 puntos."
+  },
+  {
+   "seg": 32,
+   "funcion": "giro",
+   "que_pasa": "Cita textual del emotivo mensaje de despedida de Mallinson."
+  },
+  {
+   "seg": 45,
+   "funcion": "escalada",
+   "que_pasa": "Resumen completo de la temporada del piloto argentino en grandes premios."
+  },
+  {
+   "seg": 56,
+   "funcion": "cierre",
+   "que_pasa": "Cierre del año de crecimiento y llamado a leer la nota completa en radiomitre.com.ar"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 65,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución periodística profesional, formal y clara, con tono informativo."
+ },
+ "recursos": [
+  "texto en pantalla resaltado por palabras",
+  "infografías de estadísticas",
+  "citas textuales en bloques verdes"
+ ],
+ "tono": "Informativo y deportivo",
+ "remate": "El piloto argentino cierra un año de crecimiento y vínculos sólidos dentro de la categoría.",
+ "que_comentan": "Los usuarios discuten sobre la interpretación de la noticia, aclarando que quien se va es el jefe de prensa y no Colapinto, y debaten sobre el periodismo.",
+ "formula": "Noticia sobre entorno de deportista + balance de temporada + cita emotiva de despedida",
+ "por_que_funciono": [
+  "Involucra a una figura querida como Colapinto",
+  "Usa datos precisos de la temporada",
+  "Presenta una cita textual emotiva que genera empatía"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Sam Mallinson, responsable de prensa de Franco Colapinto en Alpine, confirmó su salida del equipo francés hacia el año dos mil veintisiete. [0:08] Tras el cierre de la temporada dos mil veintiséis, el equipo Alpine comienza a reestructurarse. [0:13] En este marco, el británico Sam Mallinson, pieza clave en el entorno del piloto argentino, anunció que no continuará en la escudería durante el próximo ciclo. [0:22] El piloto argentino Franco Colapinto finalizó su participación en el Campeonato Mundial de Fórmula 1 ocupando el puesto número doce, tras sumar treinta y cinco unidades en total. [0:32] No solo un gran conductor, sino una gran y amable persona... y sobre todo un amigo. Nos vemos alrededor del 43, escribió Sam Mallinson en sus redes sociales para despedir al argentino. [0:45] El balance de la temporada para el argentino incluyó veintitrés grandes premios disputados, logrando sumar puntos en nueve de ellos, con dos sextos puestos como sus mejores resultados finales. [0:56] Mientras Alpine define los cambios en su estructura para el dos mil veintisiete, el piloto argentino cierra un año de crecimiento y vínculos sólidos dentro de la categoría.",
+ "publico": {
+  "que_dispara": "El título y las palabras sobre la salida de Sam Mallinson y Colapinto.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores de la F1",
+    "que_los_enoja": "Confusión en los títulos que hacen parecer que Colapinto se va o hay fake news sobre contratos",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "Aclaran que quien se va es el responsable de prensa y no el piloto.",
+  "pelea": "Discusión sobre la calidad del periodismo argentino y los contratos de Colapinto.",
+  "palabras_del_publico": [
+   "LEAN BIEN",
+   "Fake",
+   "Colapinto tiene contrato"
+  ],
+  "que_se_compartte": "La despedida de Sam a Franco.",
+  "humor": "Comentarios irónicos sobre postularse como fotógrafo."
+ },
+ "miniatura": {
+  "texto": "UNA FIGURA CLAVE DE ALPINE CONFIRMó SU SALIDA Y SE DESPIDIO DE FRANCO COLAPINTO: \"SOBRE TODO UN AMIGO\"",
+  "palabras": 18,
+  "cara": "Franco Colapinto con expresión seria",
+  "encuadre": "Plano medio",
+  "colores": "Fondo azul y letras blancas con detalles amarillos",
+  "recursos": [
+   "logo de M TRE"
+  ],
+  "por_que_hace_tocar": "Genera intriga sobre quién deja el equipo vinculado a Colapinto y qué dijo"
+ },
+ "id": "T3zAMPSiNW0",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Una figura clave de Alpine confirmó su salida y se despidió de Franco Colapinto",
+ "fecha": "2026-12-08T14:50:20Z",
+ "vistas": 22134,
+ "likes": 312,
+ "comentarios": 9,
+ "dur": 67,
+ "formato": "corto",
+ "x": 10.27,
+ "x_debate": 0.48,
+ "tipo_medio": "",
+ "comentarios_leidos": 7,
+ "url": "https://www.youtube.com/watch?v=T3zAMPSiNW0",
+ "analizado": "2026-12-12T06:04:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

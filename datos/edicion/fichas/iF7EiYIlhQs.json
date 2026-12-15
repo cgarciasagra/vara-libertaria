@@ -1,0 +1,105 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico sobre exigencias de participantes",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Edith habla de sus exigencias a la produccion"
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas debaten sobre si hay bajada de linea"
+  },
+  {
+   "t": 43,
+   "tramo": "desarrollo",
+   "que_pasa": "Chicanas cruzadas sobre privilegios y comida"
+  },
+  {
+   "t": 122,
+   "tramo": "remate",
+   "que_pasa": "Conductor advierte al resto sobre Edith"
+  }
+ ],
+ "apertura": "Arranca con Edith en el estudio contando su lista de peticiones con tono canchero.",
+ "cierre": "Termina con la advertencia humoristica del conductor sobre Edith y la reaccion general de risas.",
+ "chistes": [
+  {
+   "t": 9,
+   "dur": 3,
+   "disparador": "Risa exagerada del conductor ante el comentario de los kiwis",
+   "preparacion": "Se muestra la cara del conductor riendose a carcajadas",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas y carcajadas de estudio",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Amplifica la reaccion del conductor para destacar la ocurrencia",
+   "intensidad": 3
+  },
+  {
+   "t": 33,
+   "dur": 4,
+   "disparador": "Comentario picante sobre el celular y botonear",
+   "preparacion": "Intercambio cruzado entre panelistas",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Voces superpuestas y risas",
+   "texto_pantalla": "QUE BOTONA QUE ES",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Expone una interna en tono de comedia",
+   "intensidad": 3
+  },
+  {
+   "t": 128,
+   "dur": 8,
+   "disparador": "Advertencia seria pero graciosa del conductor sobre Edith",
+   "preparacion": "El conductor apunta con el dedo a todos los participantes",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Musica de tension y golpe final",
+   "texto_pantalla": "OJO CON EDITH",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra el bloque con una amenaza comica que genera complicidad",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica de programa de entretenimientos que sube de tono segun la tension comica",
+ "ritmo": "Cambios dinamicos cada 5 a 10 segundos segun las reacciones del panel",
+ "patrones": [
+  "Contraste entre lo que pide el invitado y lo que opina el panel",
+  "remate final del conductor"
+ ],
+ "lo_mejor": "La advertencia final del conductor señalando a la camara.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con texto en pantalla",
+   "en_nuestro_formato": "Se usa sobre un opositor diciendo algo contradictorio, sumando un texto ironico gigante que lo exponga.",
+   "con_un_afin": "Se usa sobre un funcionario propio destacando un logro con grafica festiva."
+  }
+ ],
+ "id": "iF7EiYIlhQs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La banda de Edith👋",
+ "fecha": "2026-09-11T00:28:44Z",
+ "vistas": 3792,
+ "likes": 45,
+ "comentarios": 0,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=iF7EiYIlhQs",
+ "analizado": "2026-12-13T22:56:50-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

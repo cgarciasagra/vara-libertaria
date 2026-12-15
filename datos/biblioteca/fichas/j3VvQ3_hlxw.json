@@ -1,0 +1,102 @@
+{
+ "tema": "Muerte de empresario argentino por un blindex desprendido en temporal en Paraguay",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Tragedia en Paraguay: El empresario argentino Raúl Constantino falleció este martes tras ser golpeado por un blindex desprendido.",
+  "visual": "Título en pantalla roja con foto del empresario y texto en movimiento palabra por palabra.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Presenta una muerte trágica, insólita y de alto impacto emocional con detalles concretos desde el primer segundo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncia la muerte trágica del empresario argentino por un blindex."
+  },
+  {
+   "seg": 8,
+   "funcion": "contexto",
+   "que_pasa": "Explica cuándo y dónde ocurrió el temporal en Asunción."
+  },
+  {
+   "seg": 23,
+   "funcion": "prueba",
+   "que_pasa": "Detalla la edad (62 años) y su rol como presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios."
+  },
+  {
+   "seg": 33,
+   "funcion": "escalada",
+   "que_pasa": "Muestra las condolencias y el impacto de la cámara empresaria."
+  },
+  {
+   "seg": 46,
+   "funcion": "cierre",
+   "que_pasa": "Invita a seguir informado en la web de Radio Mitre."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 69,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución periodística profesional, formal, pausada y con tono trágico."
+ },
+ "recursos": [
+  "texto destacado palabra por palabra",
+  "pantallas con datos numéricos grandes",
+  "citas textuales con comillas gráficas",
+  "captura de artículo periodístico"
+ ],
+ "tono": "Trágico, periodístico e informativo",
+ "remate": "Seguí informado sobre este caso en la web de Radio Mitre.",
+ "que_comentan": "La gente lamenta la tragedia, reflexiona sobre lo frágil de la vida y algunos especulan con teorías conspirativas o de lavado de dinero.",
+ "formula": "Dato shock de muerte insólita + contexto geográfico y de cargo + comunicado oficial de despedida + cierre a la web.",
+ "por_que_funciono": "Combina una muerte absurda y violenta (un blindex volando), la nacionalidad de la víctima y una edición muy limpia y dinámica típica de medio masivo.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Tragedia en Paraguay. El empresario argentino Raúl Constantino falleció este martes tras ser golpeado por un blindex desprendido. [0:09] El hecho ocurrió durante el fuerte temporal que azotó Asunción en las últimas horas. Constantino, de sesenta y dos años, se encontraba en su departamento cuando el vidrio se desprendió, provocándole heridas fatales de manera inmediata. [0:23] La víctima tenía sesenta y dos años al momento del accidente. Su fallecimiento fue confirmado tras el impacto del ventanal durante la tormenta que afectó a la capital paraguaya. [0:33] La Cámara Paraguaya de Desarrolladores Inmobiliarios expresó su profundo pesar ante la pérdida de quien fuera su presidente, destacando su trayectoria y compromiso con el sector inmobiliario en el país vecino. [0:46] El temporal generó graves daños en diversas zonas de Asunción. Las autoridades locales continúan evaluando el impacto de las ráfagas de viento, que provocaron la caída de estructuras y árboles. [0:58] La justicia paraguaya investiga las circunstancias del accidente, mientras la comunidad empresarial despide al dirigente. Seguí informado sobre este caso en la web de Radio Mitre.",
+ "publico": {
+  "que_dispara": "La insólita y trágica forma de muerte (un blindex que se cae en un temporal)",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay bandos políticos definidos, pero algunos usuarios cruzan comentarios conspirativos de lavado de dinero con reflexiones religiosas.",
+  "pelea": "Discusión entre quienes lo ven como una fatalidad y destino, y quienes teorizan sobre negocios turbios o lavado.",
+  "palabras_del_publico": [
+   "Que desgracias por favor",
+   "No estás seguro ni en tu casa",
+   "Destino final",
+   "Mmmmmmmmm Permítame dudar",
+   "lavado de guita"
+  ],
+  "que_se_compartte": "La noticia sobre la tragedia del empresario y los comentarios sobre la fragilidad de la vida.",
+  "humor": "Ninguno"
+ },
+ "miniatura": {
+  "texto": "MURIÓ EL EMPRESARIO ARGENTINO RAÚL CONSTANTINO DURANTE EL TEMPORAL EN PARAGUAY: UN BLINDEX SE DESPRENDIÓ Y CAYÓ SOBRE ÉL",
+  "palabras": 20,
+  "cara": "ninguna",
+  "encuadre": "primer plano",
+  "colores": "rojo, negro y blanco",
+  "recursos": [
+   "logo del medio",
+   "foto del lugar del hecho"
+  ],
+  "por_que_hace_tocar": "El título en la miniatura detalla una muerte tan específica y bizarra (un blindex cayendo encima) que genera curiosidad inmediata por saber cómo pasó."
+ },
+ "id": "j3VvQ3_hlxw",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Murió el empresario Raúl Constantino durante el temporal en Paraguay: un blindex cayó sobre él",
+ "fecha": "2026-12-09T15:51:57Z",
+ "vistas": 22369,
+ "likes": 371,
+ "comentarios": 32,
+ "dur": 71,
+ "formato": "corto",
+ "x": 14.59,
+ "x_debate": 1.84,
+ "tipo_medio": "",
+ "comentarios_leidos": 27,
+ "url": "https://www.youtube.com/watch?v=j3VvQ3_hlxw",
+ "analizado": "2026-12-13T14:36:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

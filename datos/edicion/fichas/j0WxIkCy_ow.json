@@ -1,0 +1,95 @@
+{
+ "es_informe": true,
+ "tema": "Escándalo y pelea judicial interna en APTRA",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación animada del programa y anuncio del escándalo"
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "Noticia sobre Luis Ventura y Marcelo Polino"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe con muñecos y gráficos sobre la interna"
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "Reacciones de panelistas y archivos cruzados"
+  },
+  {
+   "t": 60,
+   "tramo": "remate",
+   "que_pasa": "Cierre con llamados y chicanas en el piso"
+  }
+ ],
+ "apertura": "Arranca con la cortina musical clásica animada de la ciudad y los muñecos del programa, generando clima de show de espectáculos",
+ "cierre": "Termina con gritos cruzados en el estudio y la clásica cortina musical de cierre",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "Polino quiere quedarse con APTRA",
+   "preparacion": "Zócalo catástrofe en pantalla con placa roja de PrimiciasYa",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "timbre de teléfono",
+   "texto_pantalla": "¡POLINO QUIERE QUEDARSE CON APTRA!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Presenta un chisme de pasillo con tono de tragedia nacional",
+   "intensidad": 3
+  },
+  {
+   "t": 51,
+   "dur": 4,
+   "disparador": "¡VENTURA QUIERE FAJAR A POLINO!",
+   "preparacion": "Video casero de chicos peleando en un techo",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "grito de pelea y golpe",
+   "texto_pantalla": "¡VENTURA QUIERE FAJAR A POLINO!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Ilustra una pelea de chimentos con imágenes absurdamente violentas",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión y misterio de fondo, alternando con efectos de golpes y timbres",
+ "ritmo": "Cambios de plano y zócalos cada 3 a 5 segundos, acelerando hacia el final",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de gritos",
+  "muñecos como metáfora"
+ ],
+ "lo_mejor": "La mezcla de recortes de noticieros serios con animaciones infantiles de Playmobil",
+ "traslado": [
+  {
+   "recurso": "cartel + efecto_sonido",
+   "en_nuestro_formato": "Zócalo gigante con tipografía de urgencia: 'INFORME EXCLUSIVO: Kicillof descubrió que 2+2 es 4'",
+   "con_un_afin": "Usar la declaración de un legislador propio para contrastar con las incoherencias opositoras sin chistes a su costa"
+  }
+ ],
+ "id": "j0WxIkCy_ow",
+ "canal": "Bendita",
+ "titulo": "¿Quién manda acá? | #Bendita Informe - El nueve",
+ "fecha": "2026-11-04T13:00:35Z",
+ "vistas": 2643,
+ "likes": 14,
+ "comentarios": 1,
+ "dur": 548,
+ "url": "https://www.youtube.com/watch?v=j0WxIkCy_ow",
+ "analizado": "2026-12-14T00:15:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

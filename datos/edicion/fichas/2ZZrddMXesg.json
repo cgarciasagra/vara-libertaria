@@ -1,0 +1,147 @@
+{
+ "es_informe": true,
+ "tema": "Escándalo y pelea judicial en APTRA",
+ "estructura": [
+  {
+   "t": 11,
+   "tramo": "presentacion",
+   "que_pasa": "Presentación del conflicto entre Ventura y Polino en APTRA"
+  },
+  {
+   "t": 51,
+   "tramo": "desarrollo",
+   "que_pasa": "Declaraciones cruzadas sobre la intervención de la IGJ"
+  },
+  {
+   "t": 147,
+   "tramo": "escalada",
+   "que_pasa": "Socios de APTRA opinan sobre el conflicto"
+  },
+  {
+   "t": 485,
+   "tramo": "remate",
+   "que_pasa": "Cierre con discusión sobre el futuro de la institución"
+  }
+ ],
+ "apertura": "Arranca con muñecos de Playmobil en un escenario simulando la pelea de APTRA, musicalizado con suspenso y subtítulos irónicos para atrapar al espectador desde el segundo uno.",
+ "cierre": "Termina con un resumen humorístico de la pelea entre Ventura y Polino, con música épica y un plano final del estudio riéndose.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 20,
+   "disparador": "La pelea interna de APTRA",
+   "preparacion": "Muñecos de Playmobil en un set de televisión bailando",
+   "recursos": [
+    "subtitulo_ironico",
+    "musica_contraste",
+    "voz_en_off"
+   ],
+   "otro": "",
+   "sonido": "música épica y efectos de golpecitos",
+   "texto_pantalla": "¡Polino quiere quedarse con APTRA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa juguetes infantiles para ilustrar una pelea seria de adultos",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 10,
+   "disparador": "Luis Ventura furioso con Polino",
+   "preparacion": "Imágenes de archivo de peleas callejeras",
+   "recursos": [
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "gritos y efectos de golpe",
+   "texto_pantalla": "¡Ventura quiere fajar a Polino!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la pelea formal con imágenes de violencia callejera absurda",
+   "intensidad": 5
+  },
+  {
+   "t": 147,
+   "dur": 15,
+   "disparador": "Documentos de la Inspección General de Justicia",
+   "preparacion": "Muestran papeles oficiales con música de tensión",
+   "recursos": [
+    "musica_contraste",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "suspenso televisivo",
+   "texto_pantalla": "APTRAMED",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Eleva un trámite burocrático a nivel de thriller policial",
+   "intensidad": 3
+  },
+  {
+   "t": 350,
+   "dur": 15,
+   "disparador": "Marcelo Tinelli compra canales",
+   "preparacion": "Zócalos exagerados de noticias falsas",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina cómica",
+   "texto_pantalla": "MARCELO TINELLI COMPRA CANALES",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Mezcla temas que no tienen nada que ver con el chisme central",
+   "intensidad": 3
+  },
+  {
+   "t": 508,
+   "dur": 10,
+   "disparador": "Polino no se anima",
+   "preparacion": "Explosión animada sobre la sede",
+   "recursos": [
+    "efecto_sonido",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "explosión",
+   "texto_pantalla": "ES UN MOUNSTRO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Usa una explosión nuclear para describir un chisme de farándula",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de misterio y tensión al inicio, pasa a música alegre en los testimonios y cierra con música épica.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerando hacia los tramos de discusión en el piso.",
+ "patrones": [
+  "Uso de Playmobil para recrear peleas de famosos",
+  "Zócalos con títulos exagerados en color rojo",
+  "Voz en off con tono de narrador de policiales"
+ ],
+ "lo_mejor": "La recreación con muñecos Playmobil de la comisión directiva de APTRA peleándose en un estudio de televisión.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico",
+   "en_nuestro_formato": "Ponerle subtítulos irónicos a un discurso de un dirigente opositor prometiendo austeridad mientras se muestran imágenes de gastos faraónicos.",
+   "con_un_afin": "Usar los subtítulos para resaltar y solemnizar una propuesta económica exitosa de un funcionario de nuestro gobierno."
+  },
+  {
+   "recurso": "musica_contraste",
+   "en_nuestro_formato": "Poner música de circo o infantil de fondo cuando un legislador opositor da una conferencia de prensa seria.",
+   "con_un_afin": "Poner música épica y esperanzadora cuando habla un ministro defendiendo las reformas de Milei."
+  }
+ ],
+ "id": "2ZZrddMXesg",
+ "canal": "Bendita",
+ "titulo": "Nunca más | #Bendita Informe - El nueve",
+ "fecha": "2026-11-05T13:00:33Z",
+ "vistas": 3410,
+ "likes": 16,
+ "comentarios": 0,
+ "dur": 548,
+ "url": "https://www.youtube.com/watch?v=2ZZrddMXesg",
+ "analizado": "2026-12-14T00:14:50-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

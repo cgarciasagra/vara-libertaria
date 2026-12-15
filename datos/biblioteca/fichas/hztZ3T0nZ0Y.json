@@ -1,0 +1,106 @@
+{
+ "tema": "Crítica al precio de las entradas de fútbol y mercantilización del deporte",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Hay una diferencia con respecto a los res- para mí, eh.",
+  "visual": "Hombre hablando con auriculares y micrófono en estudio, con pantalla dividida mostrando escudos de River y Rosario Central y entradas.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una diferencia de criterio sobre un tema popular y genera expectativa sobre la controversia."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Introduce el desacuerdo sobre la visión del presidente de la AFA."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Cita la frase de que el fútbol es un deporte nacional y popular."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "Contrasta con los recitales que son un negocio y señala que el fútbol debería ser de la gente."
+  },
+  {
+   "seg": 25,
+   "funcion": "remate",
+   "que_pasa": "Afirma que si le suben el precio a la gente, el fútbol deja de ser popular."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 34,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Habla a velocidad normal, tono reflexivo pero crítico, firme y seguro."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "escudos de equipos de fútbol",
+  "gráfico de entradas de partidos",
+  "auriculares y micrófono de radio"
+ ],
+ "tono": "Crítico, periodístico, opinionado",
+ "remate": "deja de ser como dice el presidente de la AFA un deporte nacional y popular.",
+ "que_comentan": "Los usuarios debaten sobre los altos precios de las entradas, critican a la conducción del fútbol argentino ('chiqui mafia') y discuten si los estadios llenos justifican los precios.",
+ "formula": "'cita oficial contradictoria + contraste con la realidad económica + remate sobre la pérdida de la esencia popular'",
+ "por_que_funciono": [
+  "Toca un tema sensible para todos los hinchas (el costo de ir a la cancha)",
+  "Genera identificación inmediata con la queja económica",
+  "Utiliza un formato de radio con apoyo visual claro"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Hay una diferencia con respecto a los res- para mí, eh.\n[0:03] Yo escucho siempre al presidente de la Asociación del Fútbol Argentino decir que el fútbol es un deporte nacional y popular.\n[0:10] Eh, a diferencia de los recitales, donde los recitales no son nacionales y populares, pues es un negocio.\n[0:15] Acá el fútbol es de, el fútbol es de la gente.\n[0:19] Esto sí que es de la gente, el fútbol es de la gente, sin gente no hay fútbol.\n[0:23] No hay clubes, no hay nada.\n[0:26] Entonces, si vos le pisás la cabeza a la gente con los precios de las entradas, deja de ser, como dice el presidente de la AFA, un deporte nacional y popular. [0:34]",
+ "publico": {
+  "que_dispara": "La queja sobre los precios abusivos de las entradas y la contradicción con la etiqueta de 'deporte popular'.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas y oyentes",
+    "que_los_enoja": "Los precios caros de las entradas y los premios bajos para los campeones en comparación con lo que se cobra",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan que si los estadios se llenan es porque la gente los puede pagar, o desvían la discusión hacia temas políticos partidarios.",
+  "pelea": "Discusión entre si el fútbol es un negocio inevitable o si hay una estafa de los dirigentes hacia los hinchas.",
+  "palabras_del_publico": [
+   "chiqui mafia",
+   "caras las entradas",
+   "el clú e de lo socio",
+   "FUTBOL ES DE GENTE RICA"
+  ],
+  "que_se_compartte": "La reflexión sobre cómo ir a la cancha se ha vuelto un lujo inaccesible.",
+  "humor": "Ironías sobre la complicidad dirigencial y los aumentos."
+ },
+ "miniatura": {
+  "texto": "Final - Torneo Clausura 2026 - River Plate vs. Rosario Central",
+  "palabras": 10,
+  "cara": "Hombre con auriculares en plano medio superior, gesto serio y pensativo",
+  "encuadre": "Pantalla dividida con conductor arriba y escudos/entradas abajo",
+  "colores": "Rojo, amarillo, negro, blanco",
+  "recursos": [
+   "escudos de River y Rosario Central",
+   "gráfica de entradas de partidos"
+  ],
+  "por_que_hace_tocar": "Muestra un partido definitorio y una final atractiva con entradas simuladas, generando curiosidad sobre el evento y el debate."
+ },
+ "id": "hztZ3T0nZ0Y",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "URANGA: \"El fútbol es de la GENTE. Si le pisás la CABEZA con las entradas, deja de ser POPULAR\"",
+ "fecha": "2026-12-09T18:07:18Z",
+ "vistas": 6118,
+ "likes": 72,
+ "comentarios": 15,
+ "dur": 35,
+ "formato": "corto",
+ "x": 2.59,
+ "x_debate": 1.34,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 9,
+ "url": "https://www.youtube.com/watch?v=hztZ3T0nZ0Y",
+ "analizado": "2026-12-13T17:36:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

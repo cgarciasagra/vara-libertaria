@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Alberto Fernández en C5N (Minuto Uno, Gustavo Sylvestre), 11 de septiembre de 2023",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 61,
+   "dur": 11,
+   "texto": "La verdad es que en la campaña no lo toqué, pero cuando llegamos al gobierno nos ocupamos de ir corrigiendo eso.",
+   "tema": "impuesto a las ganancias en campaña",
+   "tipo": "defensa",
+   "dato": "no tocó ganancias en campaña",
+   "por_que_sirve": "Prometió eliminarlo o no lo tocó, y luego lo mantuvo o aumentó según la oposición.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 208,
+   "dur": 2,
+   "texto": "No, ya está, ya está, ya está, ya está",
+   "tema": "confusión con el auricular",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Se enreda con el auricular en plena entrevista en vivo y repite varias veces que ya está solucionado con risas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 356,
+   "dur": 13,
+   "texto": "En condiciones muy adversas, vuelvo a repetirles, porque el contexto no es el más favorable. Piensen ustedes que la sequía nos privó de tres puntos del producto bruto interno",
+   "tema": "excusas por la crisis",
+   "tipo": "defensa",
+   "dato": "sequía privó de 3 puntos del PBI",
+   "por_que_sirve": "Atribuye todos los problemas económicos a la sequía y factores externos ignorando la gestión propia.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 556,
+   "dur": 8,
+   "texto": "He sido el presidente que llevó a la Argentina por primera vez al G7.",
+   "tema": "logros internacionales",
+   "tipo": "defensa",
+   "dato": "llevó a Argentina al G7 por primera vez",
+   "por_que_sirve": "Afirma haber llevado a Argentina al G7, un grupo al cual el país nunca fue miembro pleno (participó como invitado).",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 980,
+   "dur": 10,
+   "texto": "Nosotros incorporamos un artículo que decía expresamente que si la economía argentina sufría algún desgaste como consecuencias no atribuibles al gobierno... el programa debía revisarse.",
+   "tema": "cláusula en acuerdo con FMI",
+   "tipo": "defensa",
+   "dato": "artículo sobre desgaste por causas externas en el FMI",
+   "por_que_sirve": "Justifica las fallas del acuerdo con el FMI culpando al contexto y diciendo que el fondo no cumplió lo pactado.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1317,
+   "dur": 10,
+   "texto": "Trump levantó el teléfono y le hizo dar a la Argentina 57.000 millones de dólares de la noche a la mañana",
+   "tema": "préstamo de Trump al gobierno de Macri",
+   "tipo": "acusacion",
+   "dato": "57.000 millones de dólares de préstamo exprés de Trump",
+   "por_que_sirve": "Señala el mega préstamo de Trump a Macri como un acto arbitrario que condenó al país.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 207,
+   "dur": 5,
+   "tipo": "furcio",
+   "que_pasa": "Alberto Fernández se acomoda el auricular de manera torpe, se ríe y dice que ya está.",
+   "por_que_da_gracia": "El momento de torpeza con el aparato técnico en plena transmisión en vivo resulta gracioso.",
+   "fuerza": 3
+  }
+ ],
+ "id": "3Zh78uM_mEQ",
+ "persona": "gustavo-sylvestre",
+ "titulo": "Entrevista en \"Minuto Uno\" con Gustavo Sylvestre por C5N 11-9-2023",
+ "canal": "Alberto Fernández",
+ "fecha": "2023-09-12",
+ "vistas": 6951,
+ "dur": 1146,
+ "url": "https://www.youtube.com/watch?v=3Zh78uM_mEQ",
+ "analizado": "2026-12-15T06:46:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

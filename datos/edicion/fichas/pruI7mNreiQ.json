@@ -1,0 +1,147 @@
+{
+ "es_informe": false,
+ "tema": "Explicación de jerga adolescente en panel de TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la jerga adolescente"
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "Explicación del verbo farmear"
+  },
+  {
+   "t": 35,
+   "tramo": "desarrollo",
+   "que_pasa": "Explicación del concepto de aura"
+  },
+  {
+   "t": 58,
+   "tramo": "escalada",
+   "que_pasa": "Prueba de farmear aura con los panelistas"
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Reacción incrédula de Pagani"
+  },
+  {
+   "t": 144,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión de la clase sobre jerga"
+  }
+ ],
+ "apertura": "Arranca en el estudio con la conductora presentando el tema de forma directa y dinámica con una pizarra.",
+ "cierre": "Termina con un remate de Pagani cuestionando la utilidad de lo enseñado y la ironía sobre los niños que no dividen.",
+ "chistes": [
+  {
+   "t": 17,
+   "dur": 3,
+   "disparador": "Pagani confunde granja con farmacia",
+   "preparacion": "La profesora pregunta qué significa farm farmear",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "murmullos del estudio",
+   "texto_pantalla": "GRANJA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La confusión ingenua de Pagani con una farmacia",
+   "intensidad": 3
+  },
+  {
+   "t": 44,
+   "dur": 3,
+   "disparador": "Daniel Gómez Rinaldi dice 'ser canchero' como definición de aura",
+   "preparacion": "La profesora define aura",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "SER CANCHERO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La definición rápida y directa de Rinaldi",
+   "intensidad": 2
+  },
+  {
+   "t": 58,
+   "dur": 8,
+   "disparador": "La conductora le pide al Negro Bulos que 'farmee aura'",
+   "preparacion": "Bulos duda y se ríe de cómo actuar con la música",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas del estudio",
+   "texto_pantalla": "¿CÓMO TENGO QUE HACER?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La incomodidad y el comentario desubicado del panelista",
+   "intensidad": 4
+  },
+  {
+   "t": 110,
+   "dur": 8,
+   "disparador": "Pagani dice que farmear aura no existe",
+   "preparacion": "Le piden a Pagani que farmee aura",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "NO EXISTE",
+   "repeticiones": 0,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "La negativa rotunda y la sinceridad brutal del panelista mayor",
+   "intensidad": 4
+  },
+  {
+   "t": 156,
+   "dur": 5,
+   "disparador": "Pagani dice que los chicos van a cuarto grado y no saben dividir",
+   "preparacion": "Discusión sobre las nuevas palabras de los jóvenes",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "risas generales",
+   "texto_pantalla": "Y NO SABEN DIVIDIR",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El contraste generacional y la queja escolar clásica",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop de fondo tipo programa de entretenimiento que se mantiene constante.",
+ "ritmo": "Cambios rápidos cada pocos segundos entre la pizarra, la profesora y las reacciones de los panelistas.",
+ "patrones": [
+  "Pregunta de la profesora seguida de respuestas desacertadas del panel",
+  "Cortes constantes a las caras de los panelistas mayores"
+ ],
+ "lo_mejor": "La interacción cuando le piden a Pagani que 'farmee aura' y su negativa total con desconcierto.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion + texto_pantalla",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor prometiendo algo imposible y cortar de inmediato a la cara de un ministro actual riéndose o con cara de asombro.",
+   "con_un_afin": "Usar la declaración de un legislador propio explicando con datos claros un tema económico para contrastarla con el desconcierto opositor."
+  }
+ ],
+ "id": "pruI7mNreiQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Qué es farmear aura? ✨🕺🏻",
+ "fecha": "2026-08-18T19:52:47Z",
+ "vistas": 5256,
+ "likes": 130,
+ "comentarios": 6,
+ "dur": 121,
+ "url": "https://www.youtube.com/watch?v=pruI7mNreiQ",
+ "analizado": "2026-12-13T22:52:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

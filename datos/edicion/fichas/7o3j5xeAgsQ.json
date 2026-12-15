@@ -1,0 +1,144 @@
+{
+ "es_informe": true,
+ "tema": "Debate picante sobre la conducta de los famosos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista arranca hablando de apariencias y contradicciones de famosos"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Cruce picante sobre quién tiene doble cara y quién no"
+  },
+  {
+   "t": 35,
+   "tramo": "escalada",
+   "que_pasa": "Conductor analiza un exabrupto y se arma debate en el panel"
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "Otra panelista se suma a los gritos y cierran con reflexión sobre el fútbol"
+  }
+ ],
+ "apertura": "Arranca directo en medio de un debate acalorado con una frase fuerte sobre apariencias, generando intriga inmediata.",
+ "cierre": "Cierra con una reflexión humorística comparando el debate con la pasión del fútbol, sintetizando el tono del programa.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 3,
+   "disparador": "La panelista se indigna y dice '¡No, nena!'",
+   "preparacion": "Se ven gestos exagerados y primer plano de la panelista",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "grito de sorpresa",
+   "texto_pantalla": "¡NO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la seriedad del tema y la reacción exagerada.",
+   "intensidad": 4
+  },
+  {
+   "t": 19,
+   "dur": 2,
+   "disparador": "Sonrisa cómplice de otra panelista en segundo plano",
+   "preparacion": "Enfoque rápido a la reacción silenciosa",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La cara de complicidad desarma el argumento anterior.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 6,
+   "disparador": "Conductor admite que se le fue la chaveta",
+   "preparacion": "Plano medio gesticulando con anteojos llamativos",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "rayón de disco",
+   "texto_pantalla": "SE ME FUE LA CHAVETA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El autodescubrimiento cómico del conductor.",
+   "intensidad": 4
+  },
+  {
+   "t": 50,
+   "dur": 4,
+   "disparador": "Conductor se señala los ojos y pregunta qué tiene que ver",
+   "preparacion": "Primer plano con anteojos naranjas muy visibles",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina graciosa",
+   "texto_pantalla": "¿QUÉ TIENE QUE VER?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La gestualidad exagerada ante una pregunta obvia.",
+   "intensidad": 4
+  },
+  {
+   "t": 118,
+   "dur": 12,
+   "disparador": "Panelista compara todo con la pasión del fútbol",
+   "preparacion": "Primer plano serio gesticulando con las manos abiertas",
+   "recursos": [
+    "zoom_in",
+    "musica_contraste",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "música épica de fondo",
+   "texto_pantalla": "EL FÚTBOL",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Elevar una discusión de TV a categoría de evento deportivo mundial.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre de magazine televisivo que sube de volumen en los remates y se vuelve épica al final.",
+ "ritmo": "Cambios de plano y recursos gráficos cada 4 o 5 segundos, acelerando hacia el final del informe.",
+ "patrones": [
+  "Contraste entre lo que dicen y la reacción del panel",
+  "Uso de zooms bruscos en momentos clave",
+  "Carteles con palabras clave en pantalla"
+ ],
+ "lo_mejor": "El momento en que el conductor analiza su propio furcio con anteojos naranjas y zoom brusco.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel + efecto_sonido",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor cuando dice que 'la economía va a mejorar', con cartel que dice 'FANTASÍA' y sonido de risas.",
+   "con_un_afin": "Para un diputado de nuestro espacio, usar el zoom y cartel con su frase pero agregando subtítulo de 'DATOS' y música triunfal para validar su postura."
+  }
+ ],
+ "id": "7o3j5xeAgsQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Será bueno en la cama?🛏️",
+ "fecha": "2026-12-10T00:13:48Z",
+ "vistas": 1797,
+ "likes": 35,
+ "comentarios": 3,
+ "dur": 97,
+ "url": "https://www.youtube.com/watch?v=7o3j5xeAgsQ",
+ "analizado": "2026-12-14T04:25:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

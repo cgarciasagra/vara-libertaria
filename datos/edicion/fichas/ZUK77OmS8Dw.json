@@ -1,0 +1,84 @@
+{
+ "es_informe": false,
+ "tema": "Panel de Bendita discute sobre artistas y la realeza argentina",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas debaten sobre monarquías y familias ilustres de Argentina."
+  },
+  {
+   "t": 32,
+   "tramo": "desarrollo",
+   "que_pasa": "Cantan y bromean sobre Lali Espósito y su linaje."
+  },
+  {
+   "t": 52,
+   "tramo": "cierre",
+   "que_pasa": "Leen supuestos mensajes de directivos del plantel sobre el mundial."
+  }
+ ],
+ "apertura": "Arranca con un cruce picante en el piso del estudio donde se cuestiona el linaje y se genera confusión sobre próceres y artistas, lo que engancha por la rápida réplica del panel.",
+ "cierre": "Termina con una lectura humorística de supuestos mensajes de futbolistas sobre entradas y la ansiedad previa al partido.",
+ "chistes": [
+  {
+   "t": 16,
+   "dur": 2,
+   "disparador": "Mencionan a Mirtha Legrand como parte de la realeza.",
+   "preparacion": "Se nombran figuras ilustres y se descartan opciones hasta llegar al remate.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sorpresa",
+   "texto_pantalla": "MIRTHA LEGRAND?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste inesperado entre una reina y una figura televisiva.",
+   "intensidad": 3
+  },
+  {
+   "t": 32,
+   "dur": 4,
+   "disparador": "Se ponen a cantar y bailar en el estudio.",
+   "preparacion": "La conductora introduce la idea de que tienen el 'estirpe de próceres' como Esmeralda Mitre.",
+   "recursos": [
+    "zoom_brusco",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música alegre y descontracturada",
+   "texto_pantalla": "¡ES VERDAD!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La transición abrupta del debate serio al baile espontáneo.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de fondo televisiva estándar de programa de espectáculos, con golpes de efectos de sonido según la humorada.",
+ "ritmo": "Dinámico, con cortes de cámara rápidos entre los panelistas y la conductora.",
+ "patrones": [
+  "Contraste entre un debate serio y un remate absurdo",
+  "Uso de primeros planos para enfatizar las reacciones de sorpresa"
+ ],
+ "lo_mejor": "El momento en que se confunden los próceres con artistas actuales y se desata el baile en el estudio.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con efecto de sonido y texto en pantalla",
+   "en_nuestro_formato": "Se hace un zoom brusco a la cara de un dirigente opositor diciendo una incoherencia económica, agregando un cartel irónico.",
+   "con_un_afin": "Si habla un funcionario de nuestro lado, se usa el zoom y subtítulo para resaltar un logro económico con música épica."
+  }
+ ],
+ "id": "ZUK77OmS8Dw",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Úuultimo momeeento📢",
+ "fecha": "2026-07-18T00:39:15Z",
+ "vistas": 4455,
+ "likes": 93,
+ "comentarios": 1,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=ZUK77OmS8Dw",
+ "analizado": "2026-12-13T22:54:25-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

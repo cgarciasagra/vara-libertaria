@@ -1,0 +1,94 @@
+{
+"id": "radio10-20261215-112436",
+"fecha": "2026-12-15T11:24:36-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 15/12 a las 11:18",
+"resumen": "En Radio 10, Pablo Dugán y el analista Gabriel Puricheli critican duramente la política exterior del gobierno de Javier Milei, tildándola de aislamiento y sumisión total a Estados Unidos. Además, repasan declaraciones sobre el G20 y abordan testimonios críticos de oyentes sobre el PAMI.",
+"hablantes": [
+"el conductor (Pablo Dugán)",
+"un oyente",
+"el analista internacional (Gabriel Puricheli)",
+"una columnista (Nora Costa)"
+],
+"argumentos": [
+{
+"tesis": "Argentina sufre un aislamiento internacional sin precedentes y una sumisión total a Estados Unidos.",
+"quien": "Gabriel Puricheli",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Argentina está sistemáticamente entre la minoría que pierde las votaciones en Naciones Unidas"
+]
+},
+{
+"tesis": "La política exterior del gobierno carece de profesionalismo y se basa únicamente en afinidades ideológicas.",
+"quien": "Gabriel Puricheli",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+},
+{
+"tesis": "El modelo económico actual no genera crecimiento real y es ridículo que dé recetas al mundo.",
+"quien": "Pablo Dugán",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"crecimiento de 0.5 este año"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:30",
+"fin": "19:58",
+"quien": "el conductor (Pablo Dugán)",
+"cita": "Es verdad, volvió a repetir las mismas tonterías, pero a mí me encantó que Milay, y me pareció muy bueno que Milay le dé la receta de crecimiento al mundo, una maravilla de crecimiento que tenemos este año, por ejemplo, 0.5, está buenísimo que le cuente al mundo la fórmula de la Coca-Cola, le fue a contar al mundo entero, ¿no? Milagro que no se le cagaron de resa en la cara, pero bueno.",
+"tipo": "chicana",
+"tema": "Burlas al discurso de Milei en el G20",
+"por_que_explota": "Usa el sarcasmo y la ironía grosera contra el presidente frente a su audiencia opositora, ridiculizando los indicadores económicos y su discurso ideológico.",
+"respuesta_posible": "Se ríen porque prefieren un presidente que hable de comunismo y pobreza en lugar de defender la libertad económica que saca a la gente de la miseria.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1170.0,
+"fin_s": 1198.0,
+"clip": "clip-radio10-20261215-1124-0"
+},
+{
+"inicio": "14:25",
+"fin": "15:12",
+"quien": "el conductor (Pablo Dugán)",
+"cita": "Yo creo que es uno de los momentos, vamos a ver qué opina él, uno de los momentos en donde la Argentina tiene peores relaciones internacionales en la historia, peleados con Chile, con Brasil, con el Mercosur. De verdad, una cosa loquísima con España. Tenemos problemas por todos lados.",
+"tipo": "exageracion",
+"tema": "Aislamiento internacional de Argentina",
+"por_que_explota": "Indigna a los votantes de Milei porque presenta una visión catastrofista y sesgada de la diplomacia actual, alineándose con el relato kirchnerista de que el país está aislado.",
+"respuesta_posible": "El gobierno prioriza aliarse con los líderes del mundo libre y no con dictadores socialistas. Las relaciones se basan en comercio real, no en diplomacia hipócrita.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 865.0,
+"fin_s": 912.0,
+"clip": "clip-radio10-20261215-1124-1"
+},
+{
+"inicio": "16:47",
+"fin": "17:30",
+"quien": "el analista internacional (Gabriel Puricheli)",
+"cita": "Bueno, ¿qué es la relación con esto que decíamos? Bueno, es una política exterior llevada adelante por gente que es a la vez muy poco profesional y está muy poco preparada y a la vez es extremadamente ideológica que ve el mundo por la ranura de la sonrisa que le dirige o no Trump al presidente de Milay y ese es el único elemento orientador de la política exterior.",
+"tipo": "chicana",
+"tema": "Crítica a la diplomacia de Milei",
+"por_que_explota": "Ataca directamente la capacidad técnica del cuerpo diplomático y la relación personal con Donald Trump, buscando desacreditar la gestión internacional del presidente.",
+"respuesta_posible": "Los 'profesionales' que aplaudían a Maduro y a Irán nos dejaron el país fundido. Hoy la diplomacia defiende los valores occidentales y abre mercados.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1007.0,
+"fin_s": 1050.0,
+"clip": "clip-radio10-20261215-1124-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

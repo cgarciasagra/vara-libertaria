@@ -1,0 +1,125 @@
+{
+ "es_informe": true,
+ "tema": "Guerra de streams entre Migue Granados y Nico Occhiato",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre la pelea de streams."
+  },
+  {
+   "t": 10,
+   "tramo": "presentacion",
+   "que_pasa": "Exposición del conflicto entre Migue Granados y Nico Occhiato."
+  },
+  {
+   "t": 40,
+   "tramo": "desarrollo",
+   "que_pasa": "Recorrido por las supuestas indirectas y reacciones."
+  },
+  {
+   "t": 120,
+   "tramo": "escalada",
+   "que_pasa": "Análisis de los números de rating de streaming."
+  },
+  {
+   "t": 200,
+   "tramo": "remate",
+   "que_pasa": "Cierre con humor sobre el final de ciclo."
+  },
+  {
+   "t": 300,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión del informe con compilado final."
+  }
+ ],
+ "apertura": "Arranca con un compilado rápido de peleas mediáticas clásicas de TV y cruces de streams para poner en clima y enganchar al espectador con el tono de chusmerio.",
+ "cierre": "Termina con un resumen musicalizado y una última chicana gráfica sobre el fin de los ciclos de streaming, dejando la sensación de cierre definitivo.",
+ "chistes": [
+  {
+   "t": 35,
+   "dur": 15,
+   "disparador": "Imágenes decorativas del streaming con caras superpuestas.",
+   "preparacion": "Se arma una escenografía casera con juguetes y recortes de las caras de los conductores.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efectos de sonido infantiles y risas grabadas",
+   "texto_pantalla": "PELEA DE NENES!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Convierte una discusión de adultos en una pelea de jardín de infantes con juguetes.",
+   "intensidad": 4
+  },
+  {
+   "t": 115,
+   "dur": 10,
+   "disparador": "Imágenes de niños haciendo judo y peleando.",
+   "preparacion": "Se compara la pelea de los streamers con chicos practicando artes marciales.",
+   "recursos": [
+    "pantalla_dividida",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Sonidos de golpes de dibujo animado",
+   "texto_pantalla": "¡Hoy vas a comer suelo!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Literaliza la rivalidad verbal como una pelea física infantil.",
+   "intensidad": 4
+  },
+  {
+   "t": 235,
+   "dur": 12,
+   "disparador": "Migue Granados hablando sobre el final de su ciclo en el stream.",
+   "preparacion": "Se repite la frase de cierre varias veces con música dramática de fondo.",
+   "recursos": [
+    "rebobinar",
+    "musica_contraste",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música dramática de despedida",
+   "texto_pantalla": "ES INMINENTE EL ANUNCIO",
+   "repeticiones": 2,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Maximiza un anuncio menor como si fuera una tragedia nacional.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y incidental humorística al inicio, pasando a música dramática de telenovela en los momentos de supuesta tensión y cerrando con música alegre.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos, acelerando hacia los bloques finales.",
+ "patrones": [
+  "Contraste entre declaraciones grandilocuentes y la nula importancia del conflicto",
+  "Uso de recortes de archivo para mostrar contradicciones",
+  "Musicalización épica para situaciones cotidianas"
+ ],
+ "lo_mejor": "La utilización de juguetes intervenidos con las caras de los protagonistas para simular una pelea en miniatura.",
+ "traslado": [
+  {
+   "recurso": "rebobinar",
+   "en_nuestro_formato": "Rebobinar el momento exacto en que un diputado opositor dice que la inflación va a ser del 500% para contrastarlo con el índice real que da baja.",
+   "con_un_afin": "Tomar una declaración de un legislador oficialista explicando la ley bases y repetirla dos veces para destacar la precisión técnica."
+  },
+  {
+   "recurso": "pantalla_dividida",
+   "en_nuestro_formato": "Poner en paralelo la promesa de campaña de un gobernador kirchnerista de 'no ajustar' con las imágenes de los nuevos impuestos que creó.",
+   "con_un_afin": "Mostrar en simultáneo al ministro de Economía anunciando superávit fiscal y las placas de los diarios festejando el logro."
+  }
+ ],
+ "id": "lUraA2-Nr0Y",
+ "canal": "Bendita",
+ "titulo": "Guerra de streams | #Bendita Informe - El nueve",
+ "fecha": "2026-12-11T13:00:13Z",
+ "vistas": 815,
+ "likes": 7,
+ "comentarios": 0,
+ "dur": 391,
+ "url": "https://www.youtube.com/watch?v=lUraA2-Nr0Y",
+ "analizado": "2026-12-14T00:21:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

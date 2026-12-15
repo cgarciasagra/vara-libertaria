@@ -1,0 +1,147 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita con pelea de pelos y escándalo de Alfano",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del programa y resumen del día con cortina musical."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Edith Hermida cuenta que la Negra Vernaci le arrancó un mechón de pelo."
+  },
+  {
+   "t": 58,
+   "tramo": "desarrollo",
+   "que_pasa": "Graciela Alfano no quiere saber nada con Luis Ventura."
+  },
+  {
+   "t": 127,
+   "tramo": "desarrollo",
+   "que_pasa": "Página de humor: taxista lava el taxi con un caño roto en la calle."
+  },
+  {
+   "t": 143,
+   "tramo": "cierre",
+   "que_pasa": "Saludo de cumpleaños a la productora y cierre del programa."
+  }
+ ],
+ "apertura": "Arranca con animación acelerada de la gráfica del programa, música estridente y títulos rápidos para captar la atención de inmediato.",
+ "cierre": "Termina con abrazos en el estudio y el clásico grito grupal del equipo, cerrando con la cortina musical y placa de redes.",
+ "chistes": [
+  {
+   "t": 13,
+   "dur": 4,
+   "disparador": "Edith Hermida dice que está bien porque tiene toda su cabellera.",
+   "preparacion": "Se muestra a Edith gesticulando en el piso del estudio.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de viento o golpe cómico",
+   "texto_pantalla": "¡CON TODO EL PELO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Amplifica con humor una situación menor y la reacción exagerada de la panelista.",
+   "intensidad": 3
+  },
+  {
+   "t": 35,
+   "dur": 4,
+   "disparador": "Video de archivo donde la Negra Vernaci agarra del pelo a Edith.",
+   "preparacion": "Se anticipa con música de tensión y corte directo al archivo.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "¡Tirón!",
+   "texto_pantalla": "¡TIRÓN!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre la charla de estudio y la violencia física del archivo genera sorpresa.",
+   "intensidad": 5
+  },
+  {
+   "t": 46,
+   "dur": 6,
+   "disparador": "Edith muestra el hueco en su pelo frente a las cámaras.",
+   "preparacion": "El panel la rodea y señala la zona afectada.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Risas del panel",
+   "texto_pantalla": "TE ARRANCO UN MECHON",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Se burlan de la supuesta 'lesión' capilar con total liviandad.",
+   "intensidad": 4
+  },
+  {
+   "t": 103,
+   "dur": 4,
+   "disparador": "Graciela Alfano dice tajante que con Ventura no.",
+   "preparacion": "La notera le pregunta por varios nombres y ella descarta a Ventura.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de tachado",
+   "texto_pantalla": "¡VENTURA NO!",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Muestra la absoluta negativa de Alfano con gestos cortantes.",
+   "intensidad": 3
+  },
+  {
+   "t": 140,
+   "dur": 3,
+   "disparador": "Panelista bromea sobre el lavado del taxi.",
+   "preparacion": "Se ve el video del taxi bajo el agua del caño roto.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risadas de estudio",
+   "texto_pantalla": "¡Y QUEDO SUCIO!",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El remate irónico sobre el estado final del auto tras el 'lavado'.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música pop televisiva alegre y cortinas de tensión dramática para los momentos de escándalo que cambian según la nota.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos, acelerando el vértigo hacia los momentos de mayor tensión.",
+ "patrones": [
+  "Contraste entre lo que dice el panel en el estudio y las imágenes de archivo",
+  "Uso de carteles coloridos con exclamaciones",
+  "Zoom brusco para destacar reacciones exageradas"
+ ],
+ "lo_mejor": "El momento en que Edith muestra el supuesto hueco en su pelo mientras el panel exagera la situación pidiendo juicio.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel + subtitulo_ironico",
+   "en_nuestro_formato": "Se usa para mostrar a un dirigente opositor contradiciéndose en dos entrevistas distintas, con un cartel gigante que diga 'CAMBIO DE OPINIÓN' y zoom a su cara.",
+   "con_un_afin": "Si habla un funcionario de nuestro lado, se usa el zoom suave y cámara lenta para destacar una frase sólida sin burlas, dándole autoridad y respaldo."
+  }
+ ],
+ "id": "2iXJGkh2kNU",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del miércoles 9 de diciembre: ¡la Negra le arrancó un mechón a Edith!",
+ "fecha": "2026-12-10T02:27:57Z",
+ "vistas": 329,
+ "likes": 7,
+ "comentarios": 0,
+ "dur": 118,
+ "url": "https://www.youtube.com/watch?v=2iXJGkh2kNU",
+ "analizado": "2026-12-14T09:01:50-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

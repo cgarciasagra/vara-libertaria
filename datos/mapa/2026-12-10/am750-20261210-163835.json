@@ -1,0 +1,43 @@
+{
+"id": "am750-20261210-163835",
+"fecha": "2026-12-10T16:38:35-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 16:38",
+"resumen": "En este tramo de la AM 750 se repasa la condena judicial a empleados de una estación de servicio por un video misógino, y luego en la columna de cine se critica duramente una película de acción norteamericana tildándola de propaganda ultraderechista.",
+"hablantes": [
+"la conductora",
+"Nora Veiras (columnista)",
+"Fernando Juan Lima (columnista de cine)"
+],
+"argumentos": [
+{
+"tesis": "El cine comercial norteamericano actual promueve mensajes políticos conservadores y de ultraderecha.",
+"quien": "Fernando Juan Lima",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Jim Caviezel es el protagonista"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:37",
+"fin": "19:55",
+"quien": "Fernando Juan Lima",
+"cita": "Se ha estrenado El Ángel Guardián, una película de acción que si uno pensaba que esas películas de la década del 80, tipo Comando, las películas con Schwarzenegger, Stallone y compañía, eran demasiado claras en cuanto a su mensaje político. Les tengo que decir que esas eran sutilezas al lado de esta película de propaganda en la cual se valora solamente a la familia, las armas, se descree de cualquier tipo de política y la única solución es terminar con los migrantes y defender lo propio con todas las armas a las que uno pueda acceder. El ángel guardián es de estas películas que se relacionan con cierto cine muy bancado desde algunas iglesias muy conservadoras, no en vano. Jim Caviezel, el protagonista de La Pasión de Cristo, pero también de Sonido y Libertad, una figura muy importante de la ultraderecha en Estados Unidos, es el protagonista. Realmente llama la atención cómo una película puede ser tan mala,",
+"tipo": "indignacion",
+"tema": "Crítica ideológica a película de cine",
+"por_que_explota": "Genera indignación en el público progresista al vincular el cine comercial con valores de derecha, armas y conservadurismo.",
+"respuesta_posible": "Defender la libertad artística y el derecho del público a consumir entretenimiento sin bajada de línea ideológica progresista.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1117.0,
+"fin_s": 1195.0,
+"clip": "clip-am750-20261210-1638-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

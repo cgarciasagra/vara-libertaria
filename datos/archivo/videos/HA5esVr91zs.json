@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Máximo Kirchner en un espacio ambientado con imágenes históricas, sobre política, liderazgo y economía.",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 3,
+   "dur": 7,
+   "texto": "La intención de cualquier dirigente, militante político, no es que desaparezca un momento político, sino que se adapta a reglas democráticas.",
+   "tema": "reglas democráticas y dirigentes",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Permite contrastar con las acusaciones actuales de autoritarismo y ataque a la oposición.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 10,
+   "dur": 10,
+   "texto": "Hay sectores que entendemos que la diversidad, la pluralidad es lo mejor que nos puede pasar, digamos, con las consecuencias que eventualmente puedas ganar o perder una elección.",
+   "tema": "diversidad y pluralidad electoral",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Útil para ironizar sobre la aceptación de las derrotas electorales del kirchnerismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 33,
+   "dur": 10,
+   "texto": "O descabezar aquello que sintetiza el pueblo, porque es difícil construir un liderazgo popular y popular en el mejor de los sentidos.",
+   "tema": "construccion de liderazgo popular",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Sirve para mostrar la victimización constante frente a causas judiciales y cuestionamientos políticos.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 109,
+   "dur": 15,
+   "texto": "Bueno, ¿qué modelo de constitución tenemos? ¿Para qué nos sirve? Creo que da un ejemplo de que no se sacan los dientes igual ahora que hace 100 años o 120 años.",
+   "tema": "modelo de constitucion y cambios",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "La metáfora de los dientes es bizarra y sirve para un compilado de frases insólitas.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 140,
+   "dur": 10,
+   "texto": "Sí, claro, van midiendo el miedo. O sea, es el miedo y después ese miedo se traslada a los dirigentes que piensan que no pueden hacer esto.",
+   "tema": "el miedo en la politica",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Útil para usar en informes sobre la polarización y la generación de temor en la sociedad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 151,
+   "dur": 9,
+   "texto": "A ver, lo que le pasó a la Argentina con el fondo fue producto del miedo también.",
+   "tema": "acuerdo con el FMI",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Contradice la responsabilidad propia en la toma de deuda y la gestión del acuerdo con el FMI.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 208,
+   "dur": 11,
+   "texto": "A la falta, a la ausencia de razones que está habiendo prácticas comprobables, empíricas de sus ideas, que es lo que les está pasando, reaccionan cada vez más violentamente.",
+   "tema": "violencia politica e ideas",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Sirve para contraponer con discursos propios considerados violentos o intolerantes.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 245,
+   "dur": 11,
+   "texto": "Porque obviamente, cuando suceden estas cosas es terrible para un país, para una sociedad. El miedo es disciplinador.",
+   "tema": "el miedo como disciplinador social",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Permite ironizar sobre el uso del miedo como herramienta de control político.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 155,
+   "dur": 3,
+   "tipo": "frase_absurda",
+   "que_pasa": "Máximo Kirchner sonríe irónico tras hablar del FMI.",
+   "por_que_da_gracia": "La sonrisa socarrona fuera de contexto sirve como reacción meme.",
+   "fuerza": 4
+  }
+ ],
+ "id": "HA5esVr91zs",
+ "persona": "maximo-kirchner",
+ "titulo": "MÁXIMO KIRCHNER ENTREVISTA REALIZADO POR COHETE A LA LUNA",
+ "canal": "omar alarcon",
+ "fecha": "2023-01-30",
+ "vistas": 48,
+ "dur": 191,
+ "url": "https://www.youtube.com/watch?v=HA5esVr91zs",
+ "analizado": "2026-12-14T00:24:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

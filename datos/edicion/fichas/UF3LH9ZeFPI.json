@@ -1,0 +1,84 @@
+{
+ "es_informe": true,
+ "tema": "Beto Casella cuenta su laburo más insólito",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Beto arranca contando una anécdota insólita de una pareja."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Aparecen las reacciones de los panelistas y zoom en la cara de Beto."
+  },
+  {
+   "t": 38,
+   "tramo": "remate",
+   "que_pasa": "Chistes y carcajadas sobre el intercambio de parejas."
+  }
+ ],
+ "apertura": "Arranca con Beto Casella hablando a cámara y de fondo se repite un fragmento para generar intriga.",
+ "cierre": "Termina con una carcajada general del panel ante el remate de la anécdota.",
+ "chistes": [
+  {
+   "t": 15,
+   "dur": 5,
+   "disparador": "Beto cuenta que una pareja buscaba un tercero.",
+   "preparacion": "Plano medio y corte brusco para acentuar el remate.",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "hay una pareja que tiene ganas de sumar a un tercero",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La cara de incredulidad del panel.",
+   "intensidad": 3
+  },
+  {
+   "t": 39,
+   "dur": 4,
+   "disparador": "Comentario picante sobre la estación de servicio.",
+   "preparacion": "Corte rápido a la reacción del panelista sorprendido.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sorpresa",
+   "texto_pantalla": "como los técnicos de boca",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La comparación inesperada con técnicos de fútbol.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los remates.",
+ "ritmo": "Cambios de plano cada 4 a 6 segundos para mantener el dinamismo.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de bizarren"
+ ],
+ "lo_mejor": "El zoom brusco en la cara de Beto justo cuando tira la frase más desopilante de la anécdota.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + corte_a_reaccion",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor diciendo que 'no hay plata' mientras se cruza con un auto importado, con reacción de asombro en zócalo.",
+   "con_un_afin": "Zoom en un ministro nuestro anunciando superávit con una placa gráfica que valida el logro con datos oficiales."
+  }
+ ],
+ "id": "UF3LH9ZeFPI",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | El laburo más loco de Beto 👀",
+ "fecha": "2025-08-04T18:30:38Z",
+ "vistas": 31373,
+ "likes": 409,
+ "comentarios": 26,
+ "dur": 106,
+ "url": "https://www.youtube.com/watch?v=UF3LH9ZeFPI",
+ "analizado": "2026-12-13T22:13:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

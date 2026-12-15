@@ -1,0 +1,113 @@
+{
+ "tema": "Auto esquiva un control de alcoholemia en Palermo y se da a la fuga",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Mirá este capo, mirá este capo",
+  "visual": "Auto gris acelerando y pasando rápido al lado de conos de tránsito y agentes viales en una avenida",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una infracción en vivo y la fuga audaz de un conductor, generando curiosidad inmediata sobre el desenlace."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Auto pasa a toda velocidad esquivando el control de alcoholemia en la calle."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Conductor y periodista en piso debaten sorprendidos sobre la maniobra."
+  },
+  {
+   "seg": 19,
+   "funcion": "prueba",
+   "que_pasa": "Repetición en cámara de seguridad del momento exacto en que evade el control y sigue su marcha."
+  },
+  {
+   "seg": 35,
+   "funcion": "remate",
+   "que_pasa": "Los periodistas explican que le tomaron la patente pero hoy no dan información de multas específicas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 68,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Conversacional, acelerada y de sorpresa en tono periodístico."
+ },
+ "recursos": [
+  "repetición",
+  "cámara de seguridad",
+  "zoom en movimiento"
+ ],
+ "tono": "Periodístico, indignado y de sorpresa ante la imprudencia",
+ "remate": "No solamente estaba la infracción del semáforo en rojo sino el peligro de cruzar una arteria tan importante.",
+ "que_comentan": "Debate intenso entre quienes repudian la evasión por peligro de vida y quienes critican a los agentes de tránsito diciendo que solo sirven para recaudar multas.",
+ "formula": "video de infracción en vivo + repetición de la fuga + debate de panelistas sobre la falta de castigo",
+ "por_que_funciono": [
+  "Captura una situación insólita e ilegal en la calle en tiempo real.",
+  "Tiene registro de cámaras de seguridad que permite ver la maniobra con claridad.",
+  "Genera debate inmediato sobre los controles y las multas en Argentina."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Mirá este capo, mirá este capo, mirá [0:01] Pasó un auto [0:05] Es increíble [0:07] Y de una torpeza absoluta [0:10] Inmediatamente es multa, no? [0:11] Claro, a ver, volvemos con vos, estamos viendo el episodio [0:16] Está, pasa pegado al control, lo ven, están las cámaras, o sea [0:23] Cómo siguió esta historia? [0:26] Bueno, tomaron, el personal de tránsito hasta acá tomó nota de la patente [0:30] Inclusive también hasta tiene el respaldo de las imágenes, no de quién iba conduciendo, pero tomaron nota de la patente [0:37] Hoy no nos dan información como en otras oportunidades, pero imaginamos que habrá todo un procedimiento para empezar: eludió el control de alcoholemia, circuló por un carril no permitido [0:50] sí, por lo menos lo que se ve en la continuidad de la imagen tomada por Osvaldo Berisso es que se detuvo en el semáforo [1:00] de Juan B. Justo y Santa Fe, porque si encima pasaba ese semáforo en rojo [1:03] no solamente estaba la infracción del semáforo en rojo, sino el peligro de cruzar una arteria tan importante",
+ "publico": {
+  "que_dispara": "El auto evadiendo el control de tránsito y la discusión sobre si los operativos son para cuidar o para recaudar.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y conductores",
+    "que_los_enoja": "Sienten que los controles de tránsito son solo un negocio para recaudar plata con multas en lugar de cuidar.",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Otros usuarios remarcan que si el conductor estaba borracho podía haber matado a alguien y exigen que lo metan preso.",
+  "pelea": "Discuten entre si el conductor es un genio por escapar del Estado ladrón o un irresponsable peligroso al volante.",
+  "palabras_del_publico": [
+   "recaudar",
+   "multas",
+   "corrupción",
+   "plata",
+   "operativo",
+   "alcoholizado",
+   "preso"
+  ],
+  "que_se_compartte": "El momento exacto en que el auto pasa a los agentes y esquiva el control.",
+  "humor": "Chistes sobre GTA, persecuciones del FBI, el olor a alcohol y falsas excusas de que llevaban un fiambre en el baúl."
+ },
+ "miniatura": {
+  "texto": "Así un auto se escapó del control de alcoholemia en Palermo",
+  "palabras": 11,
+  "cara": "ninguna",
+  "encuadre": "plano medio en movimiento",
+  "colores": [
+   "gris",
+   "rojo",
+   "blanco"
+  ],
+  "recursos": [
+   "logo del medio",
+   "franja roja vertical",
+   "texto destacado en blanco"
+  ],
+  "por_que_hace_tocar": "Muestra el auto en plena fuga con un título fuerte que promete ver una situación insólita de tránsito."
+ },
+ "id": "dzVvuMtVKPU",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "LOCURA EN PALERMO I Así escapó un auto por el Metrobús para escapar de un control de alcoholemia",
+ "fecha": "2026-12-07T13:19:04Z",
+ "vistas": 91368,
+ "likes": 1438,
+ "comentarios": 349,
+ "dur": 70,
+ "formato": "corto",
+ "x": 20.21,
+ "x_debate": 2.27,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=dzVvuMtVKPU",
+ "analizado": "2026-12-13T00:23:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

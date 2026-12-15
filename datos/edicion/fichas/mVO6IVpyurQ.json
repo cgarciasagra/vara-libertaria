@@ -1,0 +1,89 @@
+{
+ "es_informe": false,
+ "tema": "Panel de Bendita discute si Rosalía saluda",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate sobre Rosalía."
+  },
+  {
+   "t": 3,
+   "tramo": "desarrollo",
+   "que_pasa": "Debaten si Rosalía saluda a los fans en el hotel."
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Discuten sobre la ignorancia de Mía Khalifa y Rosalía."
+  },
+  {
+   "t": 50,
+   "tramo": "remate",
+   "que_pasa": "Pagani admite que no sabe quién es Rosalía."
+  }
+ ],
+ "apertura": "Arranca directo en medio del panel discutiendo con el zócalo clásico y la cortina del programa para enganchar al espectador.",
+ "cierre": "Termina con la confesión de Pagani sobre las redes sociales y los bloqueos, cerrando con humor la charla.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 7,
+   "disparador": "El panelista relata cómo Rosalía finalmente saludó.",
+   "preparacion": "Gestos exagerados y primer plano del panelista.",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "NO HABÍA SALUDADO A NADIE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La dramatización de un saludo menor genera contraste humorístico.",
+   "intensidad": 3
+  },
+  {
+   "t": 50,
+   "dur": 6,
+   "disparador": "Pagani confiesa que no sabe quién es Rosalía.",
+   "preparacion": "Plano cerrado a Pagani con cara de desconcierto total.",
+   "recursos": [
+    "zoom_in",
+    "silencio"
+   ],
+   "otro": "",
+   "sonido": "Silencio momentáneo seguido de risas del panel",
+   "texto_pantalla": "NO SABES QUIÉN ES ROSALÍA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El choque generacional y la sinceridad brutal de Pagani.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música típica de magazine televisivo de espectáculos, con cortes y golpes de efecto según el remate.",
+ "ritmo": "Dinámico, cortes de plano cada pocos segundos y zócalos permanentes con texto.",
+ "patrones": [
+  "Contraste entre los panelistas jóvenes y los mayores que no conocen a los artistas.",
+  "Exageración de situaciones cotidianas de los famosos."
+ ],
+ "lo_mejor": "La reacción de Pagani al enterarse de quién es Rosalía, manteniendo su personaje incorregible.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco",
+   "en_nuestro_formato": "Se usa un zoom rápido sobre la cara de un dirigente opositor cuando se contradice con una medida económica pasada.",
+   "con_un_afin": "Se usa para destacar la firmeza de un funcionario oficialista con una sonrisa o afirmación contundente."
+  }
+ ],
+ "id": "mVO6IVpyurQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Rosalía ve Bendita😜🥳",
+ "fecha": "2026-08-04T15:00:34Z",
+ "vistas": 2522,
+ "likes": 58,
+ "comentarios": 1,
+ "dur": 97,
+ "url": "https://www.youtube.com/watch?v=mVO6IVpyurQ",
+ "analizado": "2026-12-14T02:03:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

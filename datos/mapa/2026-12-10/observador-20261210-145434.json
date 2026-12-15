@@ -1,0 +1,62 @@
+{
+"id": "observador-20261210-145434",
+"fecha": "2026-12-10T14:54:34-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 10/12 a las 14:54",
+"resumen": "En este tramo del programa se habla de las despedidas de año laborales, los grupos de WhatsApp de padres de colegio, y se detalla una grave investigación por corrupción en la Policía Bonaerense donde jefes policiales robaban sueldos y combustible a la tropa.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Gustavo Carabajal",
+"oyentes mediante audios"
+],
+"argumentos": [
+{
+"tesis": "Los jefes policiales bonaerenses operaban como una asociación ilícita robando sueldos adicionales y combustible a la tropa.",
+"quien": "Gustavo Carabajal",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Seis jefes policiales investigados",
+"Cinco detenidos y un prófugo",
+"Investigación de la fiscal Cecilia Corfield",
+"Robo del 50% de las horas cores en recitales"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:44",
+"fin": "07:01",
+"quien": "Gustavo Carabajal",
+"cita": "Franco, hay una investigación que está realizando la fiscal Cecilia Corfield, fiscal platense, porque llegó una denuncia hace dos meses de que había policías que, jefes policiales sobre todo, que se estaban quedando con el sueldo de la tropa, de los efectivos.",
+"tipo": "dato",
+"tema": "Corrupción en la Policía Bonaerense",
+"por_que_explota": "Expone la corrupción estructural en la policía provincial, afectando directamente a la seguridad y generando indignación sobre cómo los jefes roban a sus propios subordinados.",
+"respuesta_posible": "La casta policial haciendo de las suyas mientras la gente común paga los platos rotos. Mano dura y control real.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 404.0,
+"fin_s": 421.0,
+"clip": "clip-observador-20261210-1454-0"
+},
+{
+"inicio": "07:29",
+"fin": "07:55",
+"quien": "Gustavo Carabajal",
+"cita": "Suponete, la maniobra era así. El empresario organizador del recital pagaba un dinero, acordaba cierta cantidad de policías que iban a dar seguridad. La cuestión franco es que no iba ese número finalmente los jefes policiales a los integrantes de la tropa los hacían firmar como que iban y después se quedaban con la plata le daban 50% a los policías para que firmaran y 50% se quedaban ellos",
+"tipo": "dato",
+"tema": "Modus operandi de extorsión policial",
+"por_que_explota": "Detalla con precisión cínica el negocio negro detrás de los operativos de seguridad adicional en recitales masivos.",
+"respuesta_posible": "Un curro histórico que demuestra por qué las instituciones necesitan una limpieza profunda de arriba a abajo.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 449.0,
+"fin_s": 475.0,
+"clip": "clip-observador-20261210-1454-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

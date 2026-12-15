@@ -1,0 +1,60 @@
+{
+ "es_informe": false,
+ "tema": "Panchu pizza",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del proyecto y critica inicial"
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "anecdota de la pizzeria de pichu"
+  },
+  {
+   "t": 135,
+   "tramo": "remate",
+   "que_pasa": "cierre del juicio y risas del panel"
+  }
+ ],
+ "apertura": "comienza directo con el debate sobre el fracaso de un proyecto sin introduccion formal",
+ "cierre": "termina con la anecdota delirante de la pizzeria y el juicio",
+ "chistes": [
+  {
+   "t": 14,
+   "dur": 15,
+   "disparador": "pichu cuenta que tuvo una pizzeria que no tenia mesas",
+   "preparacion": "pausa dramatica y cambio de tema radical",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "pizzeria",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "el negocio no tenia mesas y era un absurdo",
+   "intensidad": 4
+  }
+ ],
+ "musica": "ninguna",
+ "ritmo": "lento, dialogado",
+ "patrones": [
+  "interrupcion constante"
+ ],
+ "lo_mejor": "el remate del juicio inesperado",
+ "traslado": [],
+ "id": "BLk219xCbp8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Puchi pizza🍕",
+ "fecha": "2026-11-06T01:20:47Z",
+ "vistas": 3892,
+ "likes": 86,
+ "comentarios": 7,
+ "dur": 99,
+ "url": "https://www.youtube.com/watch?v=BLk219xCbp8",
+ "analizado": "2026-12-13T22:56:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

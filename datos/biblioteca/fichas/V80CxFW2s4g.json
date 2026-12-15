@@ -1,0 +1,185 @@
+{
+ "tema": "Editorial sobre la histeria del gobierno de Milei frente al dato de pobreza de la UCA y los ataques a Agustín Salvia",
+ "es_politico": true,
+ "gancho": {
+  "texto": "La histeria del gobierno, realmente una histeria muy fuerte frente al dato de pobreza.",
+  "visual": "Primer plano del conductor Ernesto Tenembaum con auriculares puestos y micrófono al frente, gesticulando de forma seria en estudio de radio.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Ataca frontalmente a un actor político central (el gobierno) usando un diagnóstico psicológico fuerte ('histeria') desde el primer segundo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el conflicto principal: la reacción histérica del gobierno ante la pobreza."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Repasa los fracasos de Macri, Alberto Fernández y las evidencias sobre Milei."
+  },
+  {
+   "seg": 11,
+   "funcion": "escalada",
+   "que_pasa": "Señala que bajar la pobreza era el eje del discurso de Milei y menciona las cifras que revoleaba."
+  },
+  {
+   "seg": 25,
+   "funcion": "prueba",
+   "que_pasa": "Introduce el informe de Agustín Salvia de la UCA (43,4%) que disparó la reacción oficial."
+  },
+  {
+   "seg": 42,
+   "funcion": "giro",
+   "que_pasa": "Muestra la reacción furibunda y agresiva de Milei contra Salvia en redes sociales (captura de tweet)."
+  },
+  {
+   "seg": 63,
+   "funcion": "remate",
+   "que_pasa": "Define la lógica oficialista: el que dice que la pobreza baja es amigo, el que dice que sube es enemigo."
+  },
+  {
+   "seg": 125,
+   "funcion": "cierre",
+   "que_pasa": "Concluye que es un operativo autodestructivo, autoritario y de baja política que suma mentira sobre mentira."
+  },
+  {
+   "seg": 150,
+   "funcion": "bucle",
+   "que_pasa": "Zócalo final con el título del editorial y logo del canal."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 151,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Veloz, enfática, con tono analítico pero de fuerte indignación e ironía sostenida."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "captura de tuit de Javier Milei",
+  "captura de pantalla de programa de TV con Eduardo Feinmann y Pablo Rossi",
+  "subtítulos dinámicos palabra por palabra con destacados en amarillo"
+ ],
+ "tono": "Crítico, analítico, desafiante e indignado",
+ "remate": "Y a la mentira de la pobreza que baja, le agregan la persecución al tipo que dice la verdad.",
+ "que_comentan": "Discusión dividida entre kirchneristas/opositores que celebran el ataque a Milei y cuestionan los datos de la UCA, y cruces sobre qué gobierno bajó o subió la pobreza.",
+ "formula": "diagnóstico enérgico del conflicto + antecedente del rival + dato incómodo + captura de la agresión + conclusión categórica",
+ "por_que_funciono": [
+  "Toca un tema ultrasensible (la pobreza y el relato oficial).",
+  "Utiliza un recurso visual fuerte (capturas de tweets y programas de TV mostrando la agresión del presidente).",
+  "Mantiene un ritmo editorial ágil con tono de confrontación directa."
+ ],
+ "chicanas": [
+  {
+   "texto": "O sea, ha fracasado Macri, ha fracasado Alberto Fernández, y empieza a haber evidencias de que fracasa Milei.",
+   "autor": "Ernesto Tenembaum",
+   "blanco": "Javier Milei, Mauricio Macri y Alberto Fernández",
+   "minuto": "0:04",
+   "contexto": "Analizando los datos de pobreza acumulados de las distintas gestiones",
+   "tipo": "comparacion",
+   "por_que_funciona": "Iguala a los tres presidentes en el fracaso económico estructurado."
+  },
+  {
+   "texto": "Milei, muy agresivo contra él, diciéndole operador, mentiroso, chanta, cualquier barbaridad.",
+   "autor": "Ernesto Tenembaum",
+   "blanco": "Javier Milei",
+   "minuto": "0:43",
+   "contexto": "Describiendo la reacción del presidente ante el informe de Agustín Salvia",
+   "tipo": "exageracion",
+   "por_que_funciona": "Expone con crudeza el método de descalificación del mandatario."
+  },
+  {
+   "texto": "Si el tipo dice, 'che, el rey está desnudo', 'mátenlo'. A ver, estás pidiendo un castigo a alguien que dijo algo y al cual el gobierno está diciendo 'mátenlo'.",
+   "autor": "Ernesto Tenembaum",
+   "blanco": "Gobierno nacional / Javier Milei",
+   "minuto": "0:51",
+   "contexto": "Criticando la virulencia de los ataques contra analistas de datos",
+   "tipo": "ironia",
+   "por_que_funciona": "Lleva al absurdo la reacción gubernamental frente a una mala noticia económica."
+  },
+  {
+   "texto": "Cuando el tipo refleja que la pobreza baja porque la pobreza baja, es un amigo. Cuando el tipo refleja que la pobreza sube porque la pobreza sube, es un enemigo.",
+   "autor": "Ernesto Tenembaum",
+   "blanco": "Gobierno nacional",
+   "minuto": "1:07",
+   "contexto": "Explicando la lógica oficial respecto a las mediciones estadísticas",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Resume de forma binaria y contundente el doble rasero del poder ante las estadísticas."
+  }
+ ],
+ "transcripcion": "[0:00] La histeria del gobierno, realmente una histeria muy fuerte frente al dato de pobreza. [0:04] O sea, ha fracasado Macri, ha fracasado Alberto Fernández, y empieza a haber evidencias de que fracasa Milei. [0:11] Y entonces, como el tema \"bajamos la pobreza\" es un elemento central del discurso de Milei, ustedes van a recordar la cantidad de veces que dijo *bajamos 15 millones, 12 millones, 8 millones*, revolea millones de personas como si fueran nada. [0:25] Los especialistas independientes están diciendo la pobreza en el periodo de Milei no bajó. [0:30] ¿Qué fue lo que disparó la histeria del gobierno? [0:32] El viernes Agustín Salvia distribuye, difunde que el número que le da al Observatorio de la Deuda Social de la UCA es 43,4%, una cosa así. [0:42] Milei muy agresivo contra él, diciéndole operador, mentiroso, chanta, cualquier barbaridad. [0:48] Pero es una cosa realmente muy obscurantista. [0:51] Si el tipo dice, che, el rey está desnudo, *mátenlo*. [0:55] A ver, estás pidiendo un castigo a alguien que dijo algo y al cual el gobierno está diciendo *mátenlo*. [1:01] O sea, explicame eso, explicame eso en un liberal. [1:04] Si es un operador, ¿por qué reflejaría eso? [1:06] Lo que pasa es que cuando el tipo refleja que la pobreza baja porque la pobreza baja, es un amigo. [1:12] Cuando el tipo refleja que la pobreza sube porque la pobreza sube, es un enemigo. [1:16] O sea, el gobierno, de ahora en más, lo que diga Salvia pasa a ser un perseguido. [1:20] Y no hay nadie más creíble que un perseguido, porque cada vez que alguien diga algo contra él, va a decir *me persigue el gobierno*. [1:25] La idea de que el INDEC miente es una idea que empieza a instalarse a partir de este operativo que han hecho, que es un operativo tan autodestructivo y tan autoritario y tan tonto y tan de baja política. [1:37] ¿Por qué? [1:37] Porque a la pobreza creciendo, que es el principal problema, le agregan la mentira de la pobreza que baja. [1:46] Y a la mentira de la pobreza que baja, le agregan la persecución al tipo que dice la verdad.",
+ "afirmaciones": [
+  {
+   "texto": "El número que le da al Observatorio de la Deuda Social de la UCA es 43,4%",
+   "quien": "Ernesto Tenembaum sobre datos de Agustín Salvia",
+   "minuto": "0:40",
+   "dato": "43,4%",
+   "se_puede_contrastar": true,
+   "con_que": "Informes oficiales del Observatorio de la Deuda Social Argentina (ODSA-UCA)"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno reacciona de forma autoritaria e histérica desacreditando estadísticas cuando los datos de pobreza no le son favorables.",
+   "quien": "Ernesto Tenembaum",
+   "datos_citados": [
+    "Dato de pobreza de la UCA de 43,4%",
+    "Declaraciones y ataques públicos de Javier Milei contra analistas y encuestadores"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El debate sobre la veracidad del índice de pobreza de la UCA y las acusaciones de operaciones políticas contra el gobierno.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores oficialistas / simpatizantes libertarios",
+    "que_los_enoja": "Que se cite a la UCA o se cuestione la baja de la pobreza lograda por la gestión actual",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan la credibilidad de la UCA ('¿El que después salió a decir que se equivocó?'), critican nombramientos estatales y señalan que la pobreza sube por el cierre de empresas.",
+  "pelea": "Discusión sobre la confiabilidad de las consultoras y universidades midiendo pobreza, y sobre qué administración generó más indigencia.",
+  "palabras_del_publico": [
+   "UCA",
+   "Kuka",
+   "empobrecedores",
+   "Milei fracasa día a día",
+   "Tenembaum"
+  ],
+  "que_se_compartte": "La crítica frontal a la reacción agresiva del presidente frente a los informes independientes.",
+  "humor": "Ironías sobre las rectificaciones de consultoras y la contradicción en el relato oficial."
+ },
+ "miniatura": {
+  "texto": "ustedes van a recordar",
+  "palabras": 4,
+  "cara": "Ernesto Tenembaum con expresión seria y las manos abiertas hablando ante el micrófono",
+  "encuadre": "Primer plano cerrado",
+  "colores": "Morado, blanco, gris y negro",
+  "recursos": [
+   "logo de Radio Con Vos",
+   "ondas de audio",
+   "subtitulado integrado en la imagen"
+  ],
+  "por_que_hace_tocar": "Muestra al conductor gesticulando con énfasis en medio de un debate picante sobre la figura presidencial."
+ },
+ "id": "V80CxFW2s4g",
+ "canal": "Radio Con Vos",
+ "canal_id": "UCxDteokWBemJvLI_I0VUGdA",
+ "bando": "opositor",
+ "titulo": "🔥TENEMBAUM SOBRE LA DESESPERACIÓN DEL GOBIERNO POR DEFENDERSE DEL DATO DE POBREZA",
+ "fecha": "2026-12-08T13:34:03Z",
+ "vistas": 6624,
+ "likes": 226,
+ "comentarios": 16,
+ "dur": 112,
+ "formato": "corto",
+ "x": 2.58,
+ "x_debate": 2.36,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 6,
+ "url": "https://www.youtube.com/watch?v=V80CxFW2s4g",
+ "analizado": "2026-12-13T17:35:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

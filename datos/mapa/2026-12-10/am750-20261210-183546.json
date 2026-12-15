@@ -1,0 +1,82 @@
+{
+"id": "am750-20261210-183546",
+"fecha": "2026-12-10T18:35:46-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 10/12 a las 18:35",
+"resumen": "Programa de la tarde donde se critica duramente la gestión económica y política del gobierno de Javier Milei, se repasan noticias internacionales, tránsito y se cierra con un homenaje a Chespirito vinculando humorísticamente a sus personajes con la política actual.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"un oyente"
+],
+"argumentos": [
+{
+"tesis": "El gobierno actual es el peor de los últimos 40 años y destruyó los logros populares.",
+"quien": "un oyente",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Este es el peor gobierno que tuvimos 40 años."
+]
+},
+{
+"tesis": "La devaluación y la suba del riesgo país impactan directamente en los precios cotidianos.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"riesgo país otra vez volvió a subir, 9.23",
+"dólar oficial también, 1.655"
+]
+}
+],
+"momentos": [
+{
+"inicio": "00:29",
+"fin": "00:39",
+"quien": "el conductor",
+"cita": "Sí, pero Milei usa pañales, es el jinete de los pañales, usa siete camperas en verano, critica a nuestro oyente que le tiene como el ojo crítico en su indumentaria.",
+"tipo": "chicana",
+"tema": "Burla sobre la vestimenta presidencial",
+"por_que_explota": "Porque utiliza un tono despectivo y humorístico para atacar la investidura presidencial mediante burlas personales.",
+"respuesta_posible": "Atacan la ropa porque no pueden debatir el rumbo económico ni los logros de la gestión.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 29.0,
+"fin_s": 39.0,
+"clip": "clip-am750-20261210-1835-0"
+},
+{
+"inicio": "00:08",
+"fin": "00:11",
+"quien": "un oyente",
+"cita": "Este es el peor gobierno que tuvimos 40 años.",
+"tipo": "indignacion",
+"tema": "Critica lapidaria a cuarenta años",
+"por_que_explota": "Genera indignación porque generaliza y ataca directamente la legitimidad del gobierno actual comparándolo con toda la democracia.",
+"respuesta_posible": "Es la visión sesgada de un sector que no acepta la decisión democrática de la mayoría de los argentinos.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 8.0,
+"fin_s": 11.0,
+"clip": "clip-am750-20261210-1835-1"
+},
+{
+"inicio": "07:22",
+"fin": "07:28",
+"quien": "el conductor",
+"cita": "¿Hacemos como Millet que no creemos en nada y decimos que eso es mentira?",
+"tipo": "chicana",
+"tema": "Dudas sobre la inflación de la ciudad",
+"por_que_explota": "Ironiza sobre la credibilidad de los índices oficiales y la postura del presidente frente a los datos estadísticos.",
+"respuesta_posible": "Los datos económicos oficiales se basan en metodologías serias, muy lejos del relato kirchnerista.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 442.0,
+"fin_s": 448.0,
+"clip": "clip-am750-20261210-1835-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,78 @@
+{
+ "es_informe": false,
+ "tema": "Debate de panelistas sobre familia en television",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la defensa de una famosa"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Opiniones cruzadas sobre la familia y la exposición"
+  },
+  {
+   "t": 45,
+   "tramo": "escalada",
+   "que_pasa": "Discusión sobre redes sociales y vida real"
+  },
+  {
+   "t": 75,
+   "tramo": "remate",
+   "que_pasa": "Lectura fallida de informe y risas generalizadas"
+  },
+  {
+   "t": 115,
+   "tramo": "cierre",
+   "que_pasa": "Broma por leer mal un término y final divertido"
+  }
+ ],
+ "apertura": "Arranca con un panelista preguntando en estudio y cortando rápido a los invitados opinando, generando intriga sobre el tema.",
+ "cierre": "Termina con risas a carcajadas por un furcio en la lectura de un papel, cerrando con distensión.",
+ "chistes": [
+  {
+   "t": 75,
+   "dur": 10,
+   "disparador": "Un panelista lee un informe que dice algo inesperado",
+   "preparacion": "Se genera expectativa sobre lo que dicen los papeles",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas y música alegre",
+   "texto_pantalla": "EMBARGADA",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El panelista lee mal y genera una confusión divertida entre todos.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de programa de espectáculos de fondo, sube en momentos de tensión y se alegra en los bloopers.",
+ "ritmo": "Dinámico, cambia de plano cada 3 a 5 segundos entre los distintos panelistas.",
+ "patrones": [
+  "Contraste entre discurso serio y blooper inesperado",
+  "Cortes rápidos de reacción"
+ ],
+ "lo_mejor": "El momento en que el panelista lee mal una palabra y todos estallan de risa.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "en_nuestro_formato": "Mostrar la cara de un dirigente opositor diciendo algo y cortar de inmediato a la reacción de asombro de un militante o panelista.",
+   "con_un_afin": "Usar la reacción de un funcionario propio para asentir y validar un logro económico."
+  }
+ ],
+ "id": "qXjHNrwfsmI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La familia no se elige😬",
+ "fecha": "2026-11-07T00:12:51Z",
+ "vistas": 6056,
+ "likes": 104,
+ "comentarios": 2,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=qXjHNrwfsmI",
+ "analizado": "2026-12-13T22:37:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

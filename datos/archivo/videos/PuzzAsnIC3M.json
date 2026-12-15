@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Mayra Mendoza discute en vivo por teléfono con un periodista de Crónica TV durante las secuelas del temporal en Quilmes, diciembre de 2023.",
+ "dichos": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 651,
+   "dur": 8,
+   "texto": "Hola, ¿quién habla? Mayra habla. Mayra Mendoza.",
+   "tema": "Presentación telefónica en vivo",
+   "tipo": "dato",
+   "dato": "Su propio nombre",
+   "por_que_sirve": "Demuestra la tensión inicial y la incomodidad de la intendenta al atender en vivo y sin filtro.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 701,
+   "dur": 4,
+   "texto": "Y te quiero contar qué estamos haciendo.",
+   "tema": "Acciones municipales en temporal",
+   "tipo": "defensa",
+   "dato": "Trabajo municipal",
+   "por_que_sirve": "Intenta justificar su gestión en medio de las críticas por el corte de luz y agua.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 717,
+   "dur": 9,
+   "texto": "Los centros de evacuados, hay cuatro centros de evacuados ahora funcionando, hay uno a cuatro cuadras de donde está el móvil...",
+   "tema": "Centros de evacuados en Quilmes",
+   "tipo": "dato",
+   "dato": "4 centros habilitados",
+   "por_que_sirve": "Aporta datos de su operativo para rebatir que no hay presencia del Estado.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 725,
+   "dur": 12,
+   "texto": "que es el Club Argentina de Quilmes, donde ya hay familias, donde estamos sacándolos con los móviles de Defensa Civil.",
+   "tema": "Evacuación en Quilmes",
+   "tipo": "defensa",
+   "dato": "Club Argentina de Quilmes",
+   "por_que_sirve": "Muestra la asistencia a los vecinos afectados.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 751,
+   "dur": 9,
+   "texto": "Hace 48 horas estoy viviendo un temporal que, gracias a Dios, no tengo víctimas.",
+   "tema": "Duración y saldo del temporal",
+   "tipo": "dato",
+   "dato": "48 horas sin víctimas",
+   "por_que_sirve": "Enfatiza la magnitud de la tragedia climática y celebra que no hubo muertes.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 760,
+   "dur": 9,
+   "texto": "Pero no pueden hacer esto, porque lo que hacés es desinformar por completo.",
+   "tema": "Crítica a los medios",
+   "tipo": "acusacion",
+   "dato": "Desinformación mediática",
+   "por_que_sirve": "Arremete contra el canal por la cobertura del temporal y la falta de información oficial.",
+   "fuerza": 4,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 776,
+   "dur": 5,
+   "texto": "Hace 48 horas estoy viviendo un temporal que, gracias a Dios, no tengo víctimas.",
+   "tema": "Temporal en Quilmes",
+   "tipo": "defensa",
+   "dato": "48 horas sin víctimas",
+   "por_que_sirve": "Reitera su argumento principal sobre el esfuerzo de su equipo.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 817,
+   "dur": 8,
+   "texto": "Yo simplemente necesitaba llamar, o sea, hay gente que está diciendo que no llega...",
+   "tema": "Motivo de la llamada",
+   "tipo": "defensa",
+   "dato": "Aclaración telefónica",
+   "por_que_sirve": "Explica que llamó para corregir supuestas mentiras de la cobertura.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 760,
+   "dur": 6,
+   "tipo": "enojo",
+   "que_pasa": "Mayra Mendoza discute a los gritos por teléfono con el periodista acusándolo de desinformar.",
+   "por_que_da_gracia": "El tono confrontativo y fuera de sí en plena transmisión en vivo.",
+   "fuerza": 5
+  }
+ ],
+ "id": "PuzzAsnIC3M",
+ "persona": "mayra-mendoza",
+ "titulo": "El temporal de Mayra Mendoza contra la TV. El pase de Alfredo Leuco y Viviana Canosa.",
+ "canal": "LA NACION",
+ "fecha": "2023-12-20",
+ "vistas": 76850,
+ "dur": 1263,
+ "url": "https://www.youtube.com/watch?v=PuzzAsnIC3M",
+ "analizado": "2026-12-14T04:42:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

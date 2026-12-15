@@ -1,0 +1,112 @@
+{
+ "tema": "Robo violentos de camioneta en Morón",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Unos delincuentes aprovecharon que el portón estaba abierto y asaltaron a estos pobres vecinos.",
+  "visual": "Video de cámara de seguridad mostrando a un delincuente corriendo hacia una camioneta",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una situación de inseguridad extrema en plena calle que genera inmediata indignación y empatía."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Delincuente entra corriendo por un portón abierto hacia una camioneta"
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Mujer es abordada junto a la camioneta por el ladrón"
+  },
+  {
+   "seg": 16,
+   "funcion": "escalada",
+   "que_pasa": "Los ladrones se llevan el vehículo haciendo maniobras"
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "El dueño y la mujer se lamentan agarrándose la cabeza en la vereda"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 34,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locutor periodístico serio y preocupado"
+ },
+ "recursos": [
+  "camara de seguridad",
+  "texto en pantalla destacado",
+  "marca de agua de canal de noticias",
+  "zoom en los damnificados"
+ ],
+ "tono": "dramático, alarmista, periodístico policial",
+ "remate": "unos descuidistas.",
+ "que_comentan": "La gente discute entre culpar a la inseguridad del gobierno provincial (Kicillof) o criticar a las víctimas por dejar el portón abierto.",
+ "formula": "video de seguridad de robo + locución indignada + cierre con lamento de la víctima",
+ "por_que_funciono": [
+  "Toca el tema más sensible de la provincia (inseguridad)",
+  "Muestra imágenes reales y cercanas de cámara de seguridad",
+  "Genera debate polarizado en comentarios sobre culpabilidad de la víctima vs. el gobierno"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Unos delincuentes aprovecharon que el portón estaba abierto [0:06] y asaltaron a estos pobres vecinos. [0:10] Se tapa un poco la cara el delincuente con la remera de la selección argentina [0:16] y se van a llevar este vehículo. Pobre señora, [0:19] ahí lo maniobran. [0:21] Es el momento más vulnerable del vecino. [0:23] 14 horas [0:25] en Morón. [0:27] 10:08, [0:29] el dueño del vehículo también se agarra la cabeza, Sebastián Domet, [0:31] unos descuidistas.",
+ "publico": {
+  "que_dispara": "El hecho de inseguridad a plena luz del día y la discusión sobre si la víctima se 'regaló' o no.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos opositores y vecinos",
+    "que_los_enoja": "La impunidad de los delincuentes y la situación de la provincia",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Se cruzan acusaciones sobre si hay complicidad política o si la gente es imprudente al descuidarse.",
+  "pelea": "Discusión sobre si la culpa es de la inseguridad/gobierno o de la gente por regalarse y dejar portones abiertos.",
+  "palabras_del_publico": [
+   "Pena de muerte",
+   "Kicillof",
+   "Modo Bukele",
+   "Inseguridad",
+   "Tierra de nadie"
+  ],
+  "que_se_comparte": "El video completo del robo por la crudeza de la situación.",
+  "humor": "Ironías sobre el 'Estado presente' y la inoperancia."
+ },
+ "miniatura": {
+  "texto": "SALVAJE ROBO EN MORÓN",
+  "palabras": 4,
+  "cara": "Dos personas enfrentadas discutiendo/forcejeando junto a la camioneta",
+  "encuadre": "plano medio con marca de agua de canal de noticias",
+  "colores": [
+   "rojo",
+   "gris",
+   "blanco"
+  ],
+  "recursos": [
+   "rectángulo rojo vertical",
+   "logo del canal TN",
+   "texto grande en blanco"
+  ],
+  "por_que_hace_tocar": "La violencia explícita y la promesa de un asalto salvaje en una zona residencial."
+ },
+ "id": "z2OFNZ5C1bQ",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "VIOLENTO ASALTO A UNA PAREJA DE JUBILADOS EN MORÓN",
+ "fecha": "2026-12-07T13:36:46Z",
+ "vistas": 120573,
+ "likes": 1565,
+ "comentarios": 248,
+ "dur": 35,
+ "formato": "corto",
+ "x": 26.68,
+ "x_debate": 1.22,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=z2OFNZ5C1bQ",
+ "analizado": "2026-12-12T11:48:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,46 @@
+{
+"id": "observador-20261214-155748",
+"fecha": "2026-12-14T15:57:48-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 14/12 a las 15:57",
+"resumen": "El equipo de Majul repasa temas de actualidad política e internacional: la mega inversión de Shell e YPF en Vaca Muerta, la citación a indagatoria a Cristina y Máximo Kirchner, y la destacada ubicación de Javier Milei en la foto oficial del G20 junto a Trump y Biden, contrastando con el rol secundario de Lula.",
+"hablantes": [
+"el conductor (Franco)",
+"una columnista (Vanina)",
+"un columnista (Tommy)"
+],
+"argumentos": [
+{
+"tesis": "El presidente Javier Milei ocupa un lugar central y de privilegio en la geopolítica internacional actual.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"en la foto oficial se lo ve a Milei atrás de Donald Trump",
+"Entre el presidente de China y el presidente de Estados Unidos aparece ubicado Javier Milei"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:14",
+"fin": "11:00",
+"quien": "el conductor",
+"cita": "El presidente Milei se prepara para hablar en el G20 ante los líderes del mundo. En la cumbre que se está realizando en Miami, en Florida y que te venimos contando. en un contexto además donde el presidente tuvo una ubicación casi preferencial, en la foto oficial se lo ve a Milei atrás de Donald Trump. Entre el presidente de China y el presidente de Estados Unidos aparece ubicado Javier Milei. De hecho Trump se da vuelta y le habla cuando termina la foto oficial.",
+"tipo": "dato",
+"tema": "Ubicación preferencial de Milei en el G20",
+"por_que_explota": "Muestra el fuerte respaldo y protagonismo internacional que tiene Javier Milei frente a las potencias globales, dejando en evidencia la irrelevancia de otros líderes regionales como Lula.",
+"respuesta_posible": "El mundo reconoce el liderazgo de Milei mientras la casta local sigue poniendo palos en la rueda.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 614.0,
+"fin_s": 660.0,
+"clip": "clip-observador-20261214-1557-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

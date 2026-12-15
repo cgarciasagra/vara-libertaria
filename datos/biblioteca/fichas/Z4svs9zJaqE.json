@@ -1,0 +1,146 @@
+{
+ "tema": "Testimonio callejero de un jubilado sobre la crisis económica y el gobierno actual",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Trabajamos mucho y no hicimos la jubilación. En momentos difíciles nosotros laburamos.",
+  "visual": "Primer plano cerrado de un hombre mayor hablando frente a la cámara con micrófono de C5N.",
+  "tipo": "indignacion",
+  "por_que_engancha": "Genera empatía inmediata con un jubilado que expresa una queja sentida sobre su situación económica y laboral."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El jubilado habla de haber trabajado mucho y la dificultad de la jubilación."
+  },
+  {
+   "seg": 6,
+   "funcion": "escalada",
+   "que_pasa": "Critica al gobierno actual y usa un calificativo fuerte ('cipayo')."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Menciona su dificultad para mantener su casa de vacaciones en San Bernardo."
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "Explica que debe pagar pasajes y hacer arreglos en una casa deshabitada."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 41,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Habla de manera coloquial, pausada, con tono de queja y frustración."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "zócalos de C5N",
+  "apodo"
+ ],
+ "tono": "Crítico, quejoso, opositor",
+ "remate": "Y vas, siempre tenés algo para hacer.",
+ "que_comentan": "Los usuarios se dividen fuertemente: unos apoyan al jubilado solidarizándose con la crisis de los jubilados, mientras que otros lo critican por tener una casa de veraneo en San Bernardo y lo acusan de ser actor o opositor funcional.",
+ "formula": "testimonio de jubilado + crítica directa al presidente + mención de dificultad económica cotidiana",
+ "por_que_funciono": [
+  "Toca un tema sumamente sensible como la situación de los jubilados.",
+  "Genera polarización inmediata entre quienes defienden y quienes atacan al gobierno.",
+  "Incluye frases coloquiales y descalificaciones directas que alimentan el debate."
+ ],
+ "chicanas": [
+  {
+   "texto": "El cipayo este que está gobernando.",
+   "autor": "El jubilado entrevistado",
+   "blanco": "El presidente",
+   "minuto": "0:12",
+   "contexto": "Hablando sobre las medidas económicas y el gobierno actual.",
+   "tipo": "apodo",
+   "por_que_funciona": "Usa un término despectivo político clásico para deslegitimar a la figura presidencial."
+  }
+ ],
+ "transcripcion": "[0:00] Trabajamos mucho y no hicimos la jubilación. En momentos difíciles nosotros laburamos, no como ahora que nos están haciendo caminar de rodilla el cipayo este que está gobernando. [0:14] La estamos pasando muy mal. Este, para irme de vacaciones, ¿qué te crees? Tengo la casa ahí, me cuesta un huevo mantenerla. [0:22] A eso iba, me cuesta un huevo mantenerla. No, no es fácil. [0:27] Ahora voy a arreglarla un poco para ir después, ¿viste? Tuve que pagar el pasaje, ahora tengo que pagar el pasaje de vuelta. [0:33] Cuando voy tengo que hacer algunos arreglos, porque siempre la casa cuando está deshabitada y vas, siempre tenés algo para hacer.",
+ "afirmaciones": [
+  {
+   "texto": "El cipayo este que está gobernando.",
+   "quien": "El jubilado entrevistado",
+   "minuto": "0:12",
+   "dato": "Calificación al gobierno",
+   "se_puede_contrastar": false,
+   "con_que": ""
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Los jubilados la están pasando mal y el gobierno actual perjudica a los trabajadores.",
+   "quien": "El jubilado entrevistado",
+   "datos_citados": [
+    "Costo de mantenimiento de una casa de veraneo",
+    "Precio de pasajes"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El testimonio del jubilado quejándose de la economía y mencionando que le cuesta mantener su casa de veraneo.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Partidarios del gobierno",
+    "que_los_enoja": "Que el jubilado se queje mientras tiene una casa de veraneo en San Bernardo y tildan la nota de armada.",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Opositores",
+    "que_los_enoja": "La situación crítica de los jubilados y la falta de empatía del gobierno.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Se cruzan entre acusaciones de 'kukas', 'actores', 'cipayos' y discusiones sobre si tener casa en la costa es símbolo de riqueza o algo común.",
+  "pelea": "Discuten si el jubilado es un actor pagado por el canal, si está realmente mal económicamente por tener propiedades, y si la culpa es del gobierno actual o de la herencia kirchnerista.",
+  "palabras_del_publico": [
+   "cipayo",
+   "Kukas",
+   "actores",
+   "San Bernardo",
+   "jubilación",
+   "vacaciones"
+  ],
+  "que_se_compartte": "La contradicción percibida por los libertarios entre quejarse de pobreza y tener casa de veraneo.",
+  "humor": "Ironías sobre irse de vacaciones y ser 'el experto en crecimiento económico'."
+ },
+ "miniatura": {
+  "texto": "La estamos pasando muy mal",
+  "palabras": 5,
+  "cara": "Hombre mayor con expresión seria y preocupada",
+  "encuadre": "Primer plano",
+  "colores": [
+   "rojo",
+   "blanco",
+   "negro"
+  ],
+  "recursos": [
+   "logo de C5N",
+   "caja de texto destacada"
+  ],
+  "por_que_hace_tocar": "Apela a la empatía y al conflicto social con una frase fuerte en placa roja."
+ },
+ "id": "Z4svs9zJaqE",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "“La estamos pasando muy mal”",
+ "fecha": "2026-11-17T20:07:14Z",
+ "vistas": 25759,
+ "likes": 905,
+ "comentarios": 67,
+ "dur": 43,
+ "formato": "corto",
+ "x": 3.92,
+ "x_debate": 1.27,
+ "tipo_medio": "",
+ "comentarios_leidos": 38,
+ "url": "https://www.youtube.com/watch?v=Z4svs9zJaqE",
+ "analizado": "2026-12-13T14:38:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

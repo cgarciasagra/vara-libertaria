@@ -1,0 +1,149 @@
+{
+ "tema": "Crítica a la justicia argentina por la causa de la criptoestafa Libra y la supuesta complicidad del gobierno",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Estamos ante quizás el caso más bochornoso de la justicia argentina de los últimos tiempos",
+  "visual": "Primer plano del conductor con auriculares y micrófono en estudio, mirando el celular",
+  "tipo": "indignacion",
+  "por_que_engancha": "Usa una afirmación categórica y un tono grave sobre un tema de corrupción institucional que moviliza repudio inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el caso como el más bochornoso de la justicia argentina"
+  },
+  {
+   "seg": 8,
+   "funcion": "contexto",
+   "que_pasa": "Menciona la demolición de la causa de la criptoestafa Libra y la participación de Javier Milei"
+  },
+  {
+   "seg": 23,
+   "funcion": "escalada",
+   "que_pasa": "Cuestiona el rol del presidente y detalla los engranajes judiciales y recusaciones"
+  },
+  {
+   "seg": 110,
+   "funcion": "giro",
+   "que_pasa": "Expone las contradicciones en los reemplazos de los jueces y los vínculos familiares con el poder"
+  },
+  {
+   "seg": 229,
+   "funcion": "remate",
+   "que_pasa": "Concluye que es la consagración de la impunidad y el principal problema de la Argentina"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 164,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Seria, indignada, pausada y con énfasis en los nombres clave"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos dinámicos con palabras destacadas",
+  "isotipo de Radio Con Vos",
+  "micrófono con logo"
+ ],
+ "tono": "Denuncia periodística e indignación política",
+ "remate": "Estamos a un paso de que se sepulte la causa Libra",
+ "que_comentan": "Bronca generalizada contra la justicia corrupta, los jueces y la clase política, pidiendo medidas drásticas, movilización o reforma judicial.",
+ "formula": "denuncia de caso bochornoso + nombres propios y conexiones oscuras + remate sobre la consagración de la impunidad",
+ "por_que_funciono": [
+  "Toca una fibra muy sensible sobre la corrupción judicial y la impunidad política.",
+  "Va nombrando actores con precisión, lo que le da aparente rigor a la denuncia.",
+  "El tono del conductor transmite genuina indignación que contagia a la audiencia."
+ ],
+ "chicanas": [
+  {
+   "texto": "El presidente Javier Milei participó en forma directa de la difusión de una criptomoneda",
+   "autor": "Reynaldo Sietecase",
+   "blanco": "Javier Milei",
+   "minuto": "0:14",
+   "contexto": "Explicando los antecedentes de la criptoestafa Libra",
+   "tipo": "otra",
+   "por_que_funciona": "Vincula directamente al jefe de Estado con una estafa masiva."
+  }
+ ],
+ "transcripcion": "[0:00] Estamos ante quizás el caso más bochornoso de la justicia argentina de los últimos tiempos. [0:09] Y es la demolición de la causa de la criptoestafa Libra. [0:14] El presidente Javier Milei participó en forma directa de la difusión de una criptomoneda. [0:23] Es tan evidente que se trata de una megaestafa... [0:41] El juez responsable de hacerlo, Martínez de Giorgi, el fiscal encargado de investigar esta causa, se encargaron de no hacerlo. [1:10] Lo curioso es que el argumento para apartar a Ledesma... [2:30] Es la consagración de la impunidad. Este caso va a ser estudiado... [2:40] Estamos a un paso de que se sepulte la causa Libra.",
+ "afirmaciones": [
+  {
+   "texto": "El presidente Javier Milei participó en forma directa de la difusión de una criptomoneda",
+   "quien": "Reynaldo Sietecase",
+   "minuto": "0:14",
+   "dato": "Participación en difusión de cripto",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de redes sociales y peritajes sobre la criptomoneda Libra"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "La causa de la criptoestafa Libra fue deliberadamente demolida por la justicia para garantizar impunidad.",
+   "quien": "Reynaldo Sietecase",
+   "datos_citados": [
+    "Resoluciones de la Cámara de Casación",
+    "Recusaciones de jueces",
+    "Vínculos familiares y laborales en el Ministerio de Justicia"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La denuncia sobre la manipulación de la justicia para proteger a los poderosos en causas de corrupción y estafas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Oyentes y ciudadanos opositores al gobierno y críticos de la justicia",
+    "que_los_enoja": "La impunidad judicial, la corrupción de los jueces y el encubrimiento a los políticos",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan la imparcialidad del medio o desvían hacia responsabilidades de gestiones anteriores.",
+  "pelea": "Discusión sobre si la corrupción judicial actual es peor que la de gobiernos anteriores o si todo el sistema es insalvable.",
+  "palabras_del_publico": [
+   "corrupta",
+   "impunidad",
+   "vergüenza",
+   "justicia",
+   "jueces",
+   "delincuentes",
+   "revolución"
+  ],
+  "que_se_compartte": "La denuncia sobre cómo manipulan los tribunales para cajonear causas complejas.",
+  "humor": "Ironías sobre la honestidad de los jueces y la inutilidad de denunciar."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Reynaldo Sietecase con gesto de concentración y preocupación mirando hacia abajo",
+  "encuadre": "Primer plano vertical",
+  "colores": [
+   "negro",
+   "blanco",
+   "violeta"
+  ],
+  "recursos": [
+   "logo de Radio Con Vos",
+   "micrófono"
+  ],
+  "por_que_hace_tocar": "Genera intriga y transmite seriedad ante un escándalo inminente."
+ },
+ "id": "19xupLFHpak",
+ "canal": "Radio Con Vos",
+ "canal_id": "UCxDteokWBemJvLI_I0VUGdA",
+ "bando": "opositor",
+ "titulo": "El caso $LIBRA y la consagración de la impunidad | El editorial de Sietecase",
+ "fecha": "2026-12-04T19:19:59Z",
+ "vistas": 15854,
+ "likes": 851,
+ "comentarios": 66,
+ "dur": 166,
+ "formato": "corto",
+ "x": 2.04,
+ "x_debate": 2.15,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=19xupLFHpak",
+ "analizado": "2026-12-11T15:05:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

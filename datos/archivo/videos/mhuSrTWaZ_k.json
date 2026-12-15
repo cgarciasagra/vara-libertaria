@@ -1,0 +1,53 @@
+{
+ "habla": true,
+ "contexto": "Aníbal Fernández en conferencia de prensa en Rosario (2023)",
+ "dichos": [
+  {
+   "persona": "anibal-fernandez",
+   "t": 313,
+   "dur": 34,
+   "texto": "Solamente una pregunta, consultarle por las amenazas que están recibiendo los vecinos de barrio Los Pumitas...",
+   "tema": "Amenazas en barrio Los Pumitas",
+   "tipo": "acusacion",
+   "dato": "Amenazas a vecinos de Los Pumitas",
+   "por_que_sirve": "Demuestra la negativa del ministro a responder sobre el reclamo de seguridad en los barrios.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 348,
+   "dur": 73,
+   "texto": "Usted no sabe nada de lo que vinimos a hacer nosotros y opina, y entonces eso es lo más malo, opinan los que no saben...",
+   "tema": "Críticas sin conocimiento",
+   "tipo": "insulto",
+   "dato": "Opiniones de la oposición y periodistas",
+   "por_que_sirve": "Insulta directamente a la periodista descalificando su trabajo y su conocimiento sobre el territorio.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 421,
+   "dur": 1,
+   "texto": "Ministro, yo tengo una pregunta.",
+   "tema": "Pregunta de periodista",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Muestra la insistencia de la prensa frente a la negativa del funcionario.",
+   "fuerza": 1,
+   "se_ve": false
+  }
+ ],
+ "memes": [],
+ "id": "mhuSrTWaZ_k",
+ "persona": "anibal-fernandez",
+ "titulo": "Rosario: Aníbal Fernández maltrató a una periodista durante la conferencia de prensa",
+ "canal": "LA NACION",
+ "fecha": "2023-03-09",
+ "vistas": 48865,
+ "dur": 2031,
+ "url": "https://www.youtube.com/watch?v=mhuSrTWaZ_k",
+ "analizado": "2026-12-14T15:03:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

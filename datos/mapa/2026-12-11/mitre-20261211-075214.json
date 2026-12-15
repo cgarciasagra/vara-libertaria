@@ -1,0 +1,51 @@
+{
+"id": "mitre-20261211-075214",
+"fecha": "2026-12-11T07:52:14-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 07:51",
+"resumen": "En este tramo del programa se repasan efemérides y se arma la clásica sección de música para el recuerdo y el romance ('el desembarco'), con anécdotas de boliches, bromas entre los columnistas y dedicatorias de oyentes.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Un columnista (Dr. Cormillot)",
+"Una columnista (María)",
+"Un columnista (Rolo)",
+"Un oyente (Coco)"
+],
+"argumentos": [],
+"momentos": [
+{
+"inicio": "13:16",
+"fin": "14:52",
+"quien": "Rolo",
+"cita": "No, me hace acordar a una vez que estaba una señora amamantando a su hijo en la plaza. ¿Qué pasó? Yo le dije, el señor oтена me va a creer, pero hoy su hijo me invitó a almorzar. Yo le toqué una de las tetas.",
+"tipo": "confesion",
+"tema": "Anécdota desopilante y bizarra en colectivo",
+"por_que_explota": "Genera sorpresa absoluta y risa descontrolada en el estudio por lo insólito, gracioso y ligeramente incorrecto de la anécdota.",
+"respuesta_posible": "Insuperable, un clásico instantáneo de radio para cortar y subir solo.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 796.0,
+"fin_s": 892.0,
+"clip": "clip-mitre-20261211-0752-0"
+},
+{
+"inicio": "08:18",
+"fin": "08:42",
+"quien": "el conductor",
+"cita": "Es un desastre lo tuyo. ¿Qué necesitan para desembarcar ustedes? Yo pedí permiso. Lo que pasa es que vos desembarcás hasta con la marcha de San Lorenzo, no podés resfregarnos en la cara que a vos te resulta fácil, el desembarco es difícil.",
+"tipo": "pelea",
+"tema": "Discusión sobre la elección musical romántica",
+"por_que_explota": "Muestra el chisporroteo y la chicana entre el conductor y su equipo sobre quién elige mejor los temas para 'conquistar'.",
+"respuesta_posible": "El debate eterno de los gustos musicales de otra época.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 498.0,
+"fin_s": 522.0,
+"clip": "clip-mitre-20261211-0752-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

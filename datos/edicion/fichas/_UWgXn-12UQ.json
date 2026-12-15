@@ -1,0 +1,108 @@
+{
+ "es_informe": true,
+ "tema": "Panelistas debaten sobre una invitada antipática",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre los panelistas debatiendo."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Críticas cruzadas en el panel con inserción de fragmentos de archivo."
+  },
+  {
+   "t": 35,
+   "tramo": "remate",
+   "que_pasa": "Comentarios irónicos y bromas sobre los modales de la invitada."
+  },
+  {
+   "t": 109,
+   "tramo": "cierre",
+   "que_pasa": "Anécdota desopilante y remate final del debate."
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido y un comentario picante sobre la actitud de la invitada, enganchando al espectador con el contraste de opiniones.",
+ "cierre": "Termina con una broma absurda de Ivo Cutzarida sobre un secador de pelo, coronado con risas generales.",
+ "chistes": [
+  {
+   "t": 16,
+   "dur": 3,
+   "disparador": "La panelista dice 'yo casi no voy porque me da paja'.",
+   "preparacion": "Se muestra la sinceridad brutal de la panelista sobre su asistencia a programas.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas del panel y efecto de golpe suave",
+   "texto_pantalla": "YO CASI NO VOY",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la falsa modestia televisiva con la pereza real.",
+   "intensidad": 3
+  },
+  {
+   "t": 32,
+   "dur": 3,
+   "disparador": "La panelista es interrumpida de manera abrupta en la conversación.",
+   "preparacion": "El panel se ríe y se cruzan chistes sobre el desconocimiento mutuo.",
+   "recursos": [
+    "zoom_brusco",
+    "rebobinar"
+   ],
+   "otro": "",
+   "sonido": "Rayón de disco",
+   "texto_pantalla": "NO LA VAS A CONOCER",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El rebobinado enfatiza el momento incómodo entre los panelistas.",
+   "intensidad": 4
+  },
+  {
+   "t": 109,
+   "dur": 10,
+   "disparador": "Ivo Cutzarida habla en inglés de manera forzada.",
+   "preparacion": "Se le da pie para que intente hablar en inglés y demuestre su nivel.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música de tensión cómica",
+   "texto_pantalla": "WHICH IS THE REAL PROBLEM",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El esfuerzo bilingüe descoloca a todo el estudio.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y ligera de fondo, con golpes musicales y silencios breves para remarcar los remates.",
+ "ritmo": "Cambios visuales cada 5 a 10 segundos, con un incremento de los zooms y rebobinados hacia los momentos más picantes.",
+ "patrones": [
+  "Contraste entre lo que dicen y lo que muestran los archivos.",
+  "Rebobinados para remarcar frases desafortunadas.",
+  "Zoom in a las reacciones de los panelistas."
+ ],
+ "lo_mejor": "El momento en que Ivo Cutzarida intenta hablar en inglés y el panel lo cruza con subtítulos irónicos.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor prometiendo austeridad y rebobinar justo cuando se lo ve viajando en avión privado.",
+   "con_un_afin": "Usar el fragmento de un legislador oficialista explicando una medida con claridad para contrastar y dejar en evidencia las mentiras de la oposición."
+  }
+ ],
+ "id": "_UWgXn-12UQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | No nos encanta🤔",
+ "fecha": "2026-10-01T00:10:29Z",
+ "vistas": 12822,
+ "likes": 177,
+ "comentarios": 22,
+ "dur": 103,
+ "url": "https://www.youtube.com/watch?v=_UWgXn-12UQ",
+ "analizado": "2026-12-13T22:22:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

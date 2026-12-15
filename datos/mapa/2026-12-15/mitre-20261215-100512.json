@@ -1,0 +1,62 @@
+{
+"id": "mitre-20261215-100512",
+"fecha": "2026-12-15T10:05:12-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 15/12 a las 09:59",
+"resumen": "Se destaca la relevancia internacional del presidente Javier Milei y sus reuniones con figuras globales en Mar-a-Lago y Estados Unidos, contrastando con la falta de costumbre de que Argentina juegue en las grandes ligas.",
+"hablantes": [
+"el conductor Eduardo Feinmann",
+"un funcionario o entrevistado"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Javier Milei logró posicionar a la Argentina en las grandes ligas internacionales con relaciones de alto nivel.",
+"quien": "un entrevistado",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Siete u ocho veces con el presidente de los Estados Unidos",
+"Reuniones con Andrea Bocelli, familia Trump, Tim Cook, Sam Altman"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:40",
+"fin": "01:50",
+"quien": "un entrevistado",
+"cita": "A ver, no hay presidente en la historia argentina que en su mandato ya ha estado siete o ocho veces con el presidente de los Estados Unidos. Este presidente lo hizo.",
+"tipo": "dato",
+"tema": "Reuniones internacionales de Javier Milei",
+"por_que_explota": "Muestra el peso geopolítico y la relación inédita de Milei con EE.UU., generando orgullo en los libertarios e impotencia en la oposición que lo trataba de aislar.",
+"respuesta_posible": "El kirchnerismo nos aisló del mundo y nos juntaba con dictadores; Milei reúne elogios de líderes globales y de los principales empresarios tecnológicos.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 100.0,
+"fin_s": 110.0,
+"clip": "clip-mitre-20261215-1005-0"
+},
+{
+"inicio": "02:05",
+"fin": "02:18",
+"quien": "un entrevistado",
+"cita": "Porque no estamos acostumbrados que Argentina esté jugando el partido. Entonces entendíamos si se sacaba la foto acá o se sacaba la foto allá. Eso se acabó. O sea, Argentina está jugando el partido y está jugando partió la Grande Liga.",
+"tipo": "exageracion",
+"tema": "Argentina en las grandes ligas internacionales",
+"por_que_explota": "Contrasta la visión mediocre de la política exterior anterior con la actual inserción de primer nivel defendida por el espacio.",
+"respuesta_posible": "Pasamos de mendigar créditos con los K a ser el centro de atención de los inversores más grandes del mundo.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 125.0,
+"fin_s": 138.0,
+"clip": "clip-mitre-20261215-1005-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Bunker de Union por la Patria tras la primera vuelta de las elecciones presidenciales de 2023",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 225,
+   "dur": 3,
+   "texto": "Muy buenas noches.",
+   "tema": "saludo inicial",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Saludo formal sin contenido",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 411,
+   "dur": 11,
+   "texto": "A los ms de 25 millones de argentinos que fueron a votar...",
+   "tema": "participacion electoral",
+   "tipo": "dato",
+   "dato": "25 millones de votantes",
+   "por_que_sirve": "Menciona datos de participacion",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 804,
+   "dur": 14,
+   "texto": "No les voy a fallar. Sepan que como presidente desde el 10 de diciembre no les voy a fallar.",
+   "tema": "promesa presidencial",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesa repetida de gestion",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 1229,
+   "dur": 9,
+   "texto": "Voy a convocar a un gobierno de unidad nacional el 10 de diciembre como presidente.",
+   "tema": "gobierno de unidad nacional",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesa central de coalicion ampliada",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 1705,
+   "dur": 12,
+   "texto": "Es que la grieta se muri y empieza una nueva etapa desde el 10 de diciembre en mi gobierno.",
+   "tema": "fin de la grieta",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Prediccion sobre el fin de la polarizacion",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 2427,
+   "dur": 13,
+   "texto": "A mi principal sosten, a mi familia, a mi mujer y a mis hijos que me acompaan.",
+   "tema": "agradecimiento familiar",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Agradecimiento personal",
+   "fuerza": 1,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 2511,
+   "dur": 8,
+   "tipo": "gesto",
+   "que_pasa": "Massa besa a su esposa en el escenario rodeado de colaboradores",
+   "por_que_da_gracia": "Escena melodramatica post electoral",
+   "fuerza": 3
+  }
+ ],
+ "id": "mc_9Dp8__GA",
+ "persona": "sergio-massa",
+ "titulo": "El discurso de SERGIO MASSA tras su VICTORIA en las ELECCIONES GENERALES",
+ "canal": "C5N",
+ "fecha": "2023-10-23",
+ "vistas": 109362,
+ "dur": 1820,
+ "url": "https://www.youtube.com/watch?v=mc_9Dp8__GA",
+ "analizado": "2026-12-14T02:36:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

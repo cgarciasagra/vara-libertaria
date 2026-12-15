@@ -1,0 +1,92 @@
+{
+ "es_informe": true,
+ "tema": "critica a nicolas occhiato y su programa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del tema con comparacion humoristica."
+  },
+  {
+   "t": 3,
+   "tramo": "desarrollo",
+   "que_pasa": "analisis de la actitud defensiva del conductor."
+  },
+  {
+   "t": 31,
+   "tramo": "escalada",
+   "que_pasa": "repeticion y refuerzo de la comparacion con bruce willis."
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "cierre del informe con risas del panel."
+  }
+ ],
+ "apertura": "arranca directo con la comparacion extravagante y un zoom brusco para enganchar al espectador desde el segundo cero.",
+ "cierre": "termina con risas generales del panel cerrando la ironia sobre el protagonista del informe.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "nico es medio bruce willis",
+   "preparacion": "presentacion de la invitada hablando en blanco y negro",
+   "recursos": [
+    "filtro_color",
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto comico de golpe",
+   "texto_pantalla": "NICO ES MEDIO BRUCE WILLIS",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "la asociacion absurda entre un conductor de streaming y una estrella de accion.",
+   "intensidad": 4
+  },
+  {
+   "t": 41,
+   "dur": 10,
+   "disparador": "pelea con fantasmas",
+   "preparacion": "repeticion del remate de la comparacion con imagenes de archivo",
+   "recursos": [
+    "rebobinar",
+    "repetir",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas grabadas",
+   "texto_pantalla": "VE GENTE MUERTA",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "juega con la frase celebre de sexto sentido aplicada a la exageracion de las peleas del streaming.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica de misterio al inicio y cortinas de comedia durante los remates.",
+ "ritmo": "cambios visuales cada dos o tres segundos con textos y zoom.",
+ "patrones": [
+  "repeticion de frase clave",
+  "uso de archivo visual para contrastar",
+  "filtro de color para remarcar ironia"
+ ],
+ "lo_mejor": "el uso del recurso de rebobinar y repetir la frase 've gente muerta' para potenciar el remate.",
+ "traslado": [
+  {
+   "recurso": "rebobinar y repetir frase con texto en pantalla",
+   "en_nuestro_formato": "mostrar a un dirigente opositor diciendo algo contradictorio, rebobinar la imagen con sonido de disco rayado y poner un cartel gigante que diga 'mentira'",
+   "con_un_afin": "si es un funcionario de nuestro lado, usar el mismo recurso para destacar un logro economico indiscutible repetido tres veces con musica epica"
+  }
+ ],
+ "id": "SCzijKouQQs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿No será medio fantasioso?👻",
+ "fecha": "2026-06-20T00:38:41Z",
+ "vistas": 4299,
+ "likes": 108,
+ "comentarios": 6,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=SCzijKouQQs",
+ "analizado": "2026-12-13T22:54:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

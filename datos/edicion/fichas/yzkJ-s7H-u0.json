@@ -1,0 +1,113 @@
+{
+ "es_informe": true,
+ "tema": "Nicole Neumann y el escándalo del pancho",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación animada del programa y arranque con sketch"
+  },
+  {
+   "t": 20,
+   "tramo": "presentacion",
+   "que_pasa": "El conductor introduce el informe sobre Nicole"
+  },
+  {
+   "t": 50,
+   "tramo": "desarrollo",
+   "que_pasa": "Se muestra la foto de la polémica y el descargo de Nicole"
+  },
+  {
+   "t": 213,
+   "tramo": "escalada",
+   "que_pasa": "Opiniones del panel y más testimonios del lugar"
+  },
+  {
+   "t": 622,
+   "tramo": "remate",
+   "que_pasa": "Conclusión del informe y cierre en el piso"
+  }
+ ],
+ "apertura": "Arranca con cortina animada de la ciudad de noche, un auto estilo DeLorean y el cartel luminoso de Bendita, montado sobre una estética pop retro que atrapa visualmente de inmediato.",
+ "cierre": "Cierra con una placa final animada, música arriba y el panel del programa opinando entre risas sobre la polémica.",
+ "chistes": [
+  {
+   "t": 20,
+   "dur": 5,
+   "disparador": "Conductor presentando el informe",
+   "preparacion": "Placa en pantalla con título dramático",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de suspenso",
+   "texto_pantalla": "¡EL DRAMA DEL PANCHO DE NICOLE!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Eleva un hecho menor a categoría de tragedia nacional",
+   "intensidad": 3
+  },
+  {
+   "t": 58,
+   "dur": 10,
+   "disparador": "Sketch parodiando al pochoclero",
+   "preparacion": "Actor disfrazado explicando cómo preparar un pancho",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina cómica",
+   "texto_pantalla": "¡EL PANCHERO DE NICOLE LA ROMPE!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Parodia bizarra de un comerciante callejero analizando la situación",
+   "intensidad": 4
+  },
+  {
+   "t": 300,
+   "dur": 6,
+   "disparador": "Nicole Neumann furiosa en su programa",
+   "preparacion": "Audio de Nicole insultando al grito de la rep... que te parió",
+   "recursos": [
+    "rebobinar",
+    "repetir",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "rayón de disco",
+   "texto_pantalla": "LA REP... QUE TE PARIÓ",
+   "repeticiones": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La repetición obsesiva del exabrupto en loop potencia el absurdo de su enojo",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y rock dinámico de fondo, con efectos de tensión en momentos clave y cortinas de transición rápidas.",
+ "ritmo": "Muy vertiginoso; cambia de plano, inserta texto o efecto cada 2 o 3 segundos para mantener alta la atención.",
+ "patrones": [
+  "Contraste entre la queja indignada de la famosa y la trivialidad absoluta del tema (un pancho).",
+  "Uso constante de repeticiones en loop de frases desafortunadas.",
+  "Inserción de sketches humorísticos en paralelo con la noticia real."
+ ],
+ "lo_mejor": "El loop reiterado del insulto de Nicole Neumann combinado con zooms bruscos y efectos de sonido en el segundo 300.",
+ "traslado": [
+  {
+   "recurso": "repetir y rebobinar",
+   "en_nuestro_formato": "Repetir en loop tres veces la frase desafortunada de un diputado opositor diciendo que 'la inflación baja sola', agregando un contador en pantalla que sume contradicciones.",
+   "con_un_afin": "Mostrar un discurso de un legislador de nuestro espacio explicando con datos claros, congelando la placa con un zócalo que remarque 'Claridad y gestión'."
+  }
+ ],
+ "id": "yzkJ-s7H-u0",
+ "canal": "Bendita",
+ "titulo": "¿Pancho veggie? | #Bendita Informe - El nueve",
+ "fecha": "2026-09-25T13:00:26Z",
+ "vistas": 3484,
+ "likes": 21,
+ "comentarios": 1,
+ "dur": 604,
+ "url": "https://www.youtube.com/watch?v=yzkJ-s7H-u0",
+ "analizado": "2026-12-14T00:14:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

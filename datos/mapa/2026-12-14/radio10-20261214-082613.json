@@ -1,0 +1,81 @@
+{
+"id": "radio10-20261214-082613",
+"fecha": "2026-12-14T08:26:13-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 08:26",
+"resumen": "Gustavo Silvestre critica al gobierno de Javier Milei y entrevista al ex titular del Banco Central Alejandro Vanoli, quien advierte sobre el supuesto riesgo de embargo del oro argentino en Londres y cuestiona la nueva carta orgánica del BCRA.",
+"hablantes": [
+"Gustavo (conductor)",
+"Alejandro Vanoli (entrevistado / ex titular del Banco Central)",
+"Un columnista",
+"Nacho (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El oro depositado en Londres corre peligro de ser embargado debido a las políticas y conflictos diplomáticos del gobierno.",
+"quien": "Alejandro Vanoli",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"antecedentes concretos de países a los que les han embargado las reservas y el oro como Rusia y Venezuela",
+"operación que le hizo perder al Banco Central 1300 millones de dólares"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:09",
+"fin": "19:28",
+"quien": "Alejandro Vanoli",
+"cita": "todo esto fue hecho también en su momento para blindar a Bausili que de independiente no tiene nada y creo que ese acto lamentable del otro día donde estaban saltando y abrazándose como militantes, desnuda de que son parte de un proyecto político y un proyecto de negocios",
+"tipo": "chicana",
+"tema": "Crítica a la carta orgánica y a Bausili",
+"por_que_explota": "Ataca directamente la independencia del Banco Central y descalifica al equipo económico tildándolo de hacer negocios.",
+"respuesta_posible": "Independencia real es no emitir para financiar políticos corruptos como los que defendés vos, Vanoli.",
+"nota": 8,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1149.0,
+"fin_s": 1168.0,
+"clip": "clip-radio10-20261214-0826-0"
+},
+{
+"inicio": "14:56",
+"fin": "15:08",
+"quien": "Alejandro Vanoli",
+"cita": "nosotros habíamos hablado de que había dos riesgos primero el riesgo financiero por esa operación que le hizo perder al Banco Central 1300 millones de dólares",
+"tipo": "dato",
+"tema": "Supuesta pérdida del Banco Central por el oro",
+"por_que_explota": "Instala un relato económico alarmista sobre la gestión de las reservas para golpear la credibilidad del BCRA.",
+"respuesta_posible": "El oro fue trasladado para generar rendimientos financieros seguros que antes no tenía, y Vanoli destruyó el Banco Central.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 896.0,
+"fin_s": 908.0,
+"clip": "clip-radio10-20261214-0826-1"
+},
+{
+"inicio": "16:53",
+"fin": "17:01",
+"quien": "Gustavo",
+"cita": "Ahora, lo único que le faltaría a este gobierno, ¿no? Que embarguen el oro que se llevaron a Londres, ¿no?",
+"tipo": "indignacion",
+"tema": "Riesgo de embargo del oro en Londres",
+"por_que_explota": "Busca generar pánico económico y deslegitimar las decisiones financieras del gobierno nacional asociándolas a una pérdida soberana.",
+"respuesta_posible": "Es operación berreta de la oposición para asustar; el oro está seguro y protegido bajo normativas internacionales.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1013.0,
+"fin_s": 1021.0,
+"clip": "clip-radio10-20261214-0826-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

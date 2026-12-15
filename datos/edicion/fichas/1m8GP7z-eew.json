@@ -1,0 +1,108 @@
+{
+ "es_informe": true,
+ "tema": "Debate sobre la sospechosa renuncia de Gran Hermano",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate sobre la fecha de renuncia en Gran Hermano."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Reacciones del panel y mascotas del programa."
+  },
+  {
+   "t": 35,
+   "tramo": "escalada",
+   "que_pasa": "Análisis humorístico de las expectativas y la realidad de los participantes."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Intercambio final entre panelistas con chistes sobre la repetición."
+  }
+ ],
+ "apertura": "Arranca con un zoom rápido y repetición de la fecha 'el 31', generando intriga inmediata con la edición acelerada.",
+ "cierre": "Termina con risas generales y una frase rematada con efectos musicales de cierre cómico.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 4,
+   "disparador": "Es sospechoso justo el 31",
+   "preparacion": "Plano cerrado de la panelista recalcando la fecha con énfasis teatral.",
+   "recursos": [
+    "zoom_in",
+    "repetir",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "ES SOSPECHOSO JUSTO EL 31",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración en la coincidencia del fin de mes con una renuncia.",
+   "intensidad": 4
+  },
+  {
+   "t": 20,
+   "dur": 3,
+   "disparador": "Un perro mirando atento a la cámara",
+   "preparacion": "Corte abrupto a un perro reaccionando al debate del panel.",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste absurdo entre la seriedad del panel y la reacción de la mascota.",
+   "intensidad": 5
+  },
+  {
+   "t": 115,
+   "dur": 10,
+   "disparador": "Sos el panelista más caro y siempre decís lo mismo",
+   "preparacion": "Discusión en el estudio sobre la repetición de argumentos.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "OTRA VEZ LO MISMO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Exponer en cámara la falta de originalidad del panelista de manera directa.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los remates.",
+ "ritmo": "Cambios de plano y recursos visuales cada 2 a 4 segundos, acelerando hacia los remates.",
+ "patrones": [
+  "Repetición de palabras clave (el 31)",
+  "Cortes a animales o reacciones inesperadas",
+  "Uso de zócalos con tipografía grande y colorida"
+ ],
+ "lo_mejor": "La transición rápida entre la discusión del panel y la cara del perro con efecto de sonido.",
+ "traslado": [
+  {
+   "recurso": "repetir + zoom_in + subtitulo_ironico",
+   "en_nuestro_formato": "Repetir tres veces la promesa incumplida de un ministro opositor sobre la inflación, con zoom en su cara y subtítulo gigante.",
+   "con_un_afin": "Mostrar un gráfico económico de la gestión actual con música épica para destacar el logro."
+  }
+ ],
+ "id": "1m8GP7z-eew",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Justo el 31🗓️",
+ "fecha": "2026-06-02T00:50:23Z",
+ "vistas": 3017,
+ "likes": 94,
+ "comentarios": 3,
+ "dur": 98,
+ "url": "https://www.youtube.com/watch?v=1m8GP7z-eew",
+ "analizado": "2026-12-14T02:01:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,119 @@
+{
+ "tema": "El caos y la superpoblación de torneos, copas y campeonatos en el fútbol argentino",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Es todo un caos",
+  "visual": "Pantalla dividida con un comentarista gesticulando en un estudio de radio arriba y una figura sonriente con anteojos de sol abajo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce de inmediato una postura crítica y tajante sobre un tema masivo y debatido como la organización del fútbol local"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Afirma que el fútbol argentino es un caos"
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Explica que todo nace de la base de los 30 equipos y la acumulación de copas"
+  },
+  {
+   "seg": 11,
+   "funcion": "escalada",
+   "que_pasa": "Enumera la cantidad excesiva de títulos, supercopas y trofeos sin saber qué se está jugando"
+  },
+  {
+   "seg": 26,
+   "funcion": "remate",
+   "que_pasa": "Cierra cuestionando cuándo hay fecha para tantas copas superpuestas"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 33,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Tono rápido, indignado, de debate radial periodístico"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "micrófono de radio con logo",
+  "gesticulación enfática",
+  "imagen estática de invitado o dirigente inferior sonriendo"
+ ],
+ "tono": "Crítico, indignado y quejoso sobre la gestión del torneo",
+ "remate": "Boca nacional",
+ "que_comentan": "Los usuarios debaten sobre si el formato actual beneficia a ciertos equipos, cuestionan a la AFA, recuerdan las SAD y discuten los méritos de los campeonatos anuales.",
+ "formula": "afirmación fuerte sobre un problema masivo + enumeración caótica de datos + pregunta final retórica",
+ "por_que_funciono": [
+  "Toca un tema que genera bronca generalizada en los hinchas de cualquier club sobre la desorganización de los torneos",
+  "El formato de pantalla dividida mantiene el dinamismo visual entre quien habla y la reacción del otro",
+  "La enumeración rápida de copas y trofeos refleja el absurdo que critica"
+ ],
+ "chicanas": [
+  {
+   "texto": "y encima le agregas copas y copas y copas y ya no sabes si es supercopa internacional, supercopa argentina, trofeo de campeones...",
+   "autor": "Conductor",
+   "blanco": "AFA / Organización del fútbol",
+   "minuto": "0:10",
+   "contexto": "Criticando la sobrepoblación de torneos",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa la repetición y acumulación para ridiculizar la cantidad de torneos inventados"
+  }
+ ],
+ "transcripcion": "[0:00] Es todo un caos. [0:02] Después lo que pasa es que es aburrido, decís siempre lo mismo, pero todo nace de los 30 equipos. [0:07] [0:10] Y encima le agregas copas y copas y ya no sabes si es supercopa internacional, supercopa argentina, trofeo de campeones, campeones ahora triangular de campeones... [0:20] Y más el campeonato, más la copa Argentina, [0:23] más las copas internacionales, y cuándo hay fecha? [0:26] Ahora se agrega la copa Río de la Plata. [0:28] La copa Río de la Plata ahora... [0:29] El campeón de la Copa Argentina con el campeón de la Copa Uruguay. [0:33] Boca nacional.",
+ "publico": {
+  "que_dispara": "La queja sobre el formato caótico del fútbol argentino y la superpoblación de copas",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas de fútbol en general",
+    "que_los_enoja": "La invención constante de torneos, los arbitrajes y la falta de claridad en los campeonatos",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Se acusan mutuamente de llorar o de beneficiarse según el club del que son hinchas",
+  "pelea": "Discuten sobre si el formato actual favorece a River, a Boca o si responde a manejos mafiosos de la AFA",
+  "palabras_del_publico": [
+   "SAD",
+   "Chiqui mafia",
+   "tabla anual",
+   "caos",
+   "38-38",
+   "copa argentina"
+  ],
+  "que_se_compartte": "La crítica abierta a la estructura actual de los torneos de AFA",
+  "humor": "Ironías sobre la cantidad interminable de copas y campeonatos inventados"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Hombre canoso con auriculares arriba y hombre con anteojos de sol sonriendo abajo",
+  "encuadre": "Pantalla dividida en dos",
+  "colores": "Morado, blanco y negro",
+  "recursos": [
+   "logo de AM 990 Sport",
+   "logo de Splendid",
+   "micrófono"
+  ],
+  "por_que_hace_tocar": "Genera intriga al contraponer la seriedad o queja del conductor con la sonrisa desafiante del personaje inferior"
+ },
+ "id": "TZlJTI0U-PI",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "‼️URANGA en 990 Sport: \"El fútbol argentino es un CAOS y todo NACE de los 30 EQUIPOS\".",
+ "fecha": "2026-12-08T17:38:33Z",
+ "vistas": 5690,
+ "likes": 64,
+ "comentarios": 16,
+ "dur": 34,
+ "formato": "corto",
+ "x": 2.41,
+ "x_debate": 1.54,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 12,
+ "url": "https://www.youtube.com/watch?v=TZlJTI0U-PI",
+ "analizado": "2026-12-13T20:33:30-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

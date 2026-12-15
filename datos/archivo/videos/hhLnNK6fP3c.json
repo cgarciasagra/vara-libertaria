@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Reunión de la Comisión Estado y Administración Pública del Instituto Patria, con Oscar Parrilli, en un año electoral (2023).",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 128,
+   "dur": 8,
+   "texto": "yo recuerdo que en alguna oportunidad cuando el año 2000-2001 cuando había ese discurso antipolítica...",
+   "tema": "discurso antipolítica",
+   "tipo": "defensa",
+   "dato": "Años 2000-2001",
+   "por_que_sirve": "Habla de discursos antipolítica en 2001, cuando luego creció fuertemente el fenómeno de Javier Milei que terminó ganando la presidencia.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 403,
+   "dur": 12,
+   "texto": "si la democracia no sirve para que el vecino del barrio pueda hacerse una piecita más para el hijo...",
+   "tema": "para qué sirve la democracia",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Asocia la democracia directamente al consumo individual y familiar (bicicletas, zapatillas, mejoras de vida), algo que colisiona fuertemente con la crisis económica de los años posteriores.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 688,
+   "dur": 12,
+   "texto": "Ustedes saben que el 2014 y el 2015 fueron los índices de nacimiento más altos que hubo en la Argentina, 770.000",
+   "tema": "índice de natalidad",
+   "tipo": "dato",
+   "dato": "770.000 nacimientos en 2014-2015",
+   "por_que_sirve": "Usa la natalidad como indicador económico de bienestar y felicidad kirchnerista, contrastando con la caída demográfica posterior.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 832,
+   "dur": 18,
+   "texto": "tomaba un taxi y un taxista me reconoció, nos pusimos a hablar... era kishnerista, pero me dice algo, dice: 'yo nunca pensé que me podía ir de vacaciones al exterior'",
+   "tema": "vacaciones y taxistas",
+   "tipo": "dato",
+   "dato": "",
+   "por_que_sirve": "Anecdotario clásico kirchnerista sobre taxistas viajando al exterior, usado frecuentemente para ridiculizar el relato de bonanza económica.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1330,
+   "dur": 15,
+   "texto": "hoy la discusión es ya hay una guerra, hay una guerra tecnológica sin duda entre China y Estados Unidos que claramente la está ganando China...",
+   "tema": "guerra tecnológica global",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Analiza el tablero geopolítico mundial decretando que China le está ganando la guerra a Estados Unidos.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1604,
+   "dur": 10,
+   "texto": "no puede volver la derecha en Argentina. La derecha está construyendo un discurso a nivel latinoamericano diciendo que en realidad la vuelta de los gobiernos populares es una cosa temporal...",
+   "tema": "la derecha en Argentina",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Afirma que la derecha no puede volver y tilda de 'temporal' la alternancia democrática, anticipando la derrota electoral de su espacio.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 1806,
+   "dur": 10,
+   "texto": "Mire, yo estoy convencido que no van a ganar las elecciones. Las elecciones las va a seguir ganando este proyecto político.",
+   "tema": "triunfo electoral asegurado",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Predice con total seguridad que su espacio político ganará las elecciones, chocando de frente con el resultado electoral real de 2023.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 832,
+   "dur": 4,
+   "tipo": "frase_absurda",
+   "que_pasa": "Cuenta una anécdota con un taxista kirchnerista que viajaba al exterior.",
+   "por_que_da_gracia": "Recurre al clásico estereotipo del relato K del taxista feliz con el modelo.",
+   "fuerza": 3
+  }
+ ],
+ "id": "hhLnNK6fP3c",
+ "persona": "oscar-parrilli",
+ "titulo": "Realidad nacional, regional e  internacional. Senador Oscar Parrilli.",
+ "canal": "Claudia Bernazza",
+ "fecha": "2023-04-03",
+ "vistas": 378,
+ "dur": 1271,
+ "url": "https://www.youtube.com/watch?v=hhLnNK6fP3c",
+ "analizado": "2026-12-14T18:46:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

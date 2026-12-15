@@ -1,0 +1,122 @@
+{
+ "tema": "Cuántos mundiales tiene Uruguay (la polémica de las 4 estrellas)",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Uruguay tiene cuatro campeonatos mundiales",
+  "visual": "Mujer hablando con auriculares y micrófono en un estudio de podcast, con texto en pantalla resaltado.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Instala de entrada un debate futbolero picante y controversial que genera resistencia inmediata en los hinchas de otros países."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Plantea la afirmación polémica sobre los cuatro mundiales de Uruguay."
+  },
+  {
+   "seg": 2,
+   "funcion": "escalada",
+   "que_pasa": "Preguntan y debaten sobre la diferencia entre mundiales oficiales de FIFA y torneos olímpicos."
+  },
+  {
+   "seg": 22,
+   "funcion": "giro",
+   "que_pasa": "Otro participante opina y relativiza si se pondría las cuatro estrellas o no."
+  },
+  {
+   "seg": 43,
+   "funcion": "remate",
+   "que_pasa": "Concluyen que campeonatos mundiales son cuatro pero Copas del Mundo de FIFA son dos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 54,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, rápida, informal y entre risas"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto grande en pantalla con comillas",
+  "escudo de Uruguay"
+ ],
+ "tono": "Debate informal, amiguero y picante sobre fútbol",
+ "remate": "Pero campeonatos mundiales son cuatro.",
+ "que_comentan": "Los usuarios discuten con memes y argumentos sobre si los JJOO cuentan como mundiales, chicanear a Uruguay por sumar estrellas olímpicas y comparar con Argentina y Brasil.",
+ "formula": "afirmación polémica inicial + debate cruzado con panelistas + diferenciación técnica reglamentaria",
+ "por_que_funciono": "Toca un tema ultra sensible para los hinchas sudamericanos (las estrellas en la camiseta), genera debate cruzado inmediato y apela a la rivalidad futbolera clásica.",
+ "chicanas": [
+  {
+   "texto": "Yo en eso concuerdo, no me bordaría las 4",
+   "autor": "Participante masculino",
+   "blanco": "La postura uruguaya de usar cuatro estrellas",
+   "minuto": "0:23",
+   "contexto": "Hablando de si usarían las cuatro estrellas en la camiseta",
+   "tipo": "ironia",
+   "por_que_funciona": "Baja el tono a la postura defendida por la conductora con complicidad y humor."
+  },
+  {
+   "texto": "El 24 y el 28 eran juegos olímpicos, están contemplados como mundiales por la FIFA",
+   "autor": "Participante masculino",
+   "blanco": "Los escépticos de los títulos uruguayos",
+   "minuto": "0:31",
+   "contexto": "Explicando la validez de los torneos antiguos",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Aporta un argumento reglamentario para validar la postura de los cuatro títulos."
+  }
+ ],
+ "transcripcion": "[0:00] Campeonatos mundiales tiene cuatro. ¿Cuántos mundiales tiene Uruguay? [0:03] Yo te puedo dar mi opinión pero hay algo que dice la FIFA que va más allá de la opinión, porque los mundiales de Uruguay no lo inventó Alaska o el uruguayo. [0:12] ¿Mundiales o campeonatos mundiales? [0:13] Mundiales. [0:14] Mundiales tiene dos, campeonatos mundiales tiene cuatro. [0:17] Okay. ¿Cuántas veces fue campeón del mundo Uruguay? [0:20] ¿Campeón del mundo? Cuatro. [0:22] Yo en eso coincido, no me bordaría las cuatro pero entiendo que ustedes se las rebordearían, amigo. [0:27] Obvio que sí. [0:30] El 24 y el 28 eran juegos olímpicos, están contemplados como mundiales por la FIFA. [0:34] Por la FIFA. Que la creación de 1930, en realidad en el 29, la creación de ese título ya es como que lo saca de eje. Esos dos títulos. [0:43] Claro. [0:44] Bueno, pero la FIFA le da ese reconocimiento no de mundial, de campeonato mundial, por eso yo le preguntaba a Gastón, si me decís mundiales sí son dos, el del 30 y el del 50, pero campeonatos mundiales son cuatro.",
+ "publico": {
+  "que_dispara": "La afirmación de que Uruguay tiene cuatro mundiales en lugar de dos.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas argentinos y de otros países",
+    "que_los_enoja": "Que sumen torneos olímpicos antiguos como campeonatos mundiales para tener cuatro estrellas.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Recuerdan que los JJOO son otra cosa y que la FIFA reconoce solo 2 Copas del Mundo para Uruguay.",
+  "pelea": "Si las estrellas olímpicas cuentan como mundiales y si es válido usarlas en el escudo.",
+  "palabras_del_publico": [
+   "dos mundiales y dos monedas",
+   "juegos olímpicos",
+   "se las re bordarian",
+   "estrella",
+   "verguenza ajena",
+   "ratonero"
+  ],
+  "que_se_compartte": "El debate sobre las estrellas en el escudo de Uruguay y la chicana sobre cuántas copas tienen realmente.",
+  "humor": "Ironizar con sumar cualquier torneo amistoso o inventar estrellas para tener más que los rivales."
+ },
+ "miniatura": {
+  "texto": "URUGUAY tiene cuatro campeonatos mundiales",
+  "palabras": 5,
+  "cara": "Mujer con expresión de sorpresa o discusión mirando hacia un costado con auriculares puestos",
+  "encuadre": "Primer plano centrado con micrófono",
+  "colores": "Blanco, negro y dorado",
+  "recursos": [
+   "texto grande en pantalla",
+   "comillas"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad inmediata por una frase controversial sobre fútbol que desafía el conocimiento popular."
+ },
+ "id": "CkVMiE6o85E",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "¿POR QUÉ URUGUAY TIENE CUATRO ESTRELLAS?",
+ "fecha": "2026-11-20T22:00:05Z",
+ "vistas": 114539,
+ "likes": 1505,
+ "comentarios": 416,
+ "dur": 55,
+ "formato": "corto",
+ "x": 2.47,
+ "x_debate": 14.74,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=CkVMiE6o85E",
+ "analizado": "2026-12-13T00:22:59-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

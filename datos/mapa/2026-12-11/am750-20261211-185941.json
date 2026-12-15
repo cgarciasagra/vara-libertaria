@@ -1,0 +1,57 @@
+{
+"id": "am750-20261211-185941",
+"fecha": "2026-12-11T18:59:41-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 18:59",
+"resumen": "El programa analiza la actualidad internacional, centrada en el impuesto a las grandes plataformas de Lula en Brasil, el cambio de gobierno en Israel con Eisenkot, y la prohibición de ingreso al país del diputado comunista español Enrique Santiago.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "Los Estados deben cobrarle fuertes impuestos a las grandes plataformas tecnológicas y fortunas.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Mercado Libre invirtió 57 mil millones de reales en Brasil"
+]
+}
+],
+"momentos": [
+{
+"inicio": "04:10",
+"fin": "04:22",
+"quien": "un columnista",
+"cita": "al que acá no se le puede ni tuitear en contra porque están todos cagados en las patas, pero en Brasil hay un presidente que dice, bueno muchachos, acá vos ganas tanto, tenés que pagar tanto. Es así, en la ley para todo el mundo es igual.",
+"tipo": "chicana",
+"tema": "Ataque a Marcos Galperín y defensa de impuestos",
+"por_que_explota": "Genera indignación en redes por la defensa desembozada de la voracidad fiscal y el ataque directo a un empresario exitoso nacional.",
+"respuesta_posible": "En Brasil festejan ahuyentar inversiones y castigar al que emprende, por eso siguen hundidos en el subdesarrollo.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 250.0,
+"fin_s": 262.0,
+"clip": "clip-am750-20261211-1859-0"
+},
+{
+"inicio": "07:18",
+"fin": "07:24",
+"quien": "un columnista",
+"cita": "Un poco a partir de eso se verá qué postura toma Milley porque nosotros posturas propias no tenemos. Nosotros miramos qué dice Trump.",
+"tipo": "chicana",
+"tema": "Crítica a la política exterior libertaria",
+"por_que_explota": "Incomoda a los seguidores del gobierno al instalar la narrativa de que la política exterior carece de autonomía y depende exclusivamente de Estados Unidos.",
+"respuesta_posible": "Coordinar con las democracias libres de Occidente es estrategia geopolítica inteligente, no como ustedes que se abrazaban con dictadores.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 438.0,
+"fin_s": 444.0,
+"clip": "clip-am750-20261211-1859-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

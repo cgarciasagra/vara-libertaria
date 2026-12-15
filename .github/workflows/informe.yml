@@ -1,0 +1,58 @@
+name: Informe de prueba
+# Arma un informe con material real y la voz del canal. NO publica nada: queda en datos/pruebas/.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/informe_g20.py"]
+concurrency: { group: "informe", cancel-in-progress: true }
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    # (14/12: el apt de GitHub a veces se cuelga: tope por paso)
+    permissions:
+      contents: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar
+        timeout-minutes: 8
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+          git config user.name "prueba"
+          git config user.email "prueba@users.noreply.github.com"
+      - name: Armar
+        timeout-minutes: 30
+        run: python tools/informe_g20.py
+      - name: Subir el video como artifact (no va al repositorio)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe
+          path: |
+            datos/pruebas/*.mp4
+            datos/pruebas/*.jpg
+            datos/pruebas/payaso/
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Guardar
+        if: always()
+        run: |
+          git add datos/pruebas/voces/ datos/sala/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Informe de prueba $(date -u '+%F %H:%M')"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          exit 1

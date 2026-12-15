@@ -1,0 +1,35 @@
+name: Qué se viraliza
+# Mide qué tipo de momento rinde más en los videos de los referentes. Corre cada domingo y a mano.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 9 * * 0"
+  push:
+    branches: [main]
+    paths: ["tools/que_viraliza.py"]
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_ESTUDIO: ${{ secrets.GEMINI_API_KEY_ESTUDIO }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests numpy pillow
+      - run: python tools/que_viraliza.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "viraliza"; git config user.email "viraliza@users.noreply.github.com"
+          git add datos/biblioteca/que_viraliza.json || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Qué se viraliza $(date -u '+%F')"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs && git push && exit 0; sleep $((i*8)); done

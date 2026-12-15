@@ -1,0 +1,109 @@
+{
+ "es_informe": true,
+ "tema": "Pelea mediática y judicial entre Leila Gianni y Esteban Trebucq",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del conflicto entre Leila Gianni y Esteban Trebucq."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Exposición de las declaraciones cruzadas y antecedentes."
+  },
+  {
+   "t": 29,
+   "tramo": "escalada",
+   "que_pasa": "El informe recrea el cruce con el humor visual clásico del programa."
+  },
+  {
+   "t": 509,
+   "tramo": "remate",
+   "que_pasa": "Conclusión del informe y devolución del panel en el piso."
+  }
+ ],
+ "apertura": "Arranca con imágenes caóticas de tránsito y la presentación del programa, anticipando un choque fuerte entre dos figuras mediáticas.",
+ "cierre": "Termina con la cortina musical y el debate del panel analizando si la pelea fue genuina o parte del show.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 3,
+   "disparador": "Leila Gianni hablando sobre tener frío.",
+   "preparacion": "Se repite la misma imagen en pantalla triplicada con un tono irónico.",
+   "recursos": [
+    "repetir",
+    "filtro_color",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "¡SE PUDRIÓ TODO ENTRE LEILA Y TREBUCQ!",
+   "repeticions": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La repetición en bucle de un comentario banal genera contraste con el título escandaloso.",
+   "intensidad": 3
+  },
+  {
+   "t": 18,
+   "dur": 4,
+   "disparador": "Leila Gianni diciendo 'si querés ver goma'.",
+   "preparacion": "Se congela y se repite el gesto con un acercamiento en los ojos.",
+   "recursos": [
+    "repetir",
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sorpresa",
+   "texto_pantalla": "SI QUERÉS VER GOMA",
+   "repeticions": 3,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Destaca una frase desubicada de la funcionaria llevándola al absurdo visual.",
+   "intensidad": 4
+  },
+  {
+   "t": 29,
+   "dur": 21,
+   "disparador": "Locución en off presentando el informe con muñecos y escenografía.",
+   "preparacion": "Maqueta miniatura con recortes de caras de los protagonistas simulando un combate.",
+   "recursos": [
+    "voz_en_off",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "Maqueta artesanal",
+   "sonido": "Música de circo y efectos de golpes",
+   "texto_pantalla": "LA MAFIA DE LAS GÓNDOLAS",
+   "repeticions": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Reduce un conflicto político a una pelea de juguetes de jardín.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión al inicio que cambia a cumbia y ritmos festivos durante el desarrollo del informe.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos, acelerándose hacia los momentos de mayor tensión.",
+ "patrones": [
+  "Repetición en bucle de fragmentos cortos",
+  "Uso de maquetas con recortes de rostros",
+  "Contraste entre declaraciones serias y música festiva"
+ ],
+ "lo_mejor": "La maqueta en miniatura donde mueven los recortes de las caras de Gianni y Trebucq como si fuera una pelea de Playmobil.",
+ "traslado": [
+  {
+   "recurso": "repetir + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor negando la inflación en loop tres veces con zoom a la cara.",
+   "con_un_afin": "Usar la declaración de un economista afín destacando aciertos con placas limpias y sin burlas."
+  }
+ ],
+ "id": "r6mMsnSX-dk",
+ "canal": "Bendita",
+ "titulo": "Se dijeron de todo | #Bendita Informe - El nueve",
+ "fecha": "2026-10-01T13:00:33Z",
+ "vistas": 26557,
+ "likes": 131,
+ "comentarios": 6,
+ "dur": 494,
+ "url": "https://www.youtube.com/watch?v=r6mMsnSX-dk",
+ "analizado": "2026-12-13T22:21:46-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

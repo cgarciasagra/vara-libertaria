@@ -1,0 +1,93 @@
+{
+ "es_informe": false,
+ "tema": "Panelistas discuten anécdota de fiesta y colados",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Nancy Pazos discute con Beto Casella al iniciar el programa."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Beto Casella interrumpe y bromea sobre listas y prohibición de colados."
+  },
+  {
+   "t": 20,
+   "tramo": "escalada",
+   "que_pasa": "Nancy explica la intransferibilidad de las invitaciones y Tamara Garzón acota."
+  },
+  {
+   "t": 35,
+   "tramo": "remate",
+   "que_pasa": "Analizan el accionar de Sabrina Afronto y la reacción de otros panelistas."
+  },
+  {
+   "t": 42,
+   "tramo": "cierre",
+   "que_pasa": "Explicación detallada de la anécdota y cierre del debate con risas."
+  }
+ ],
+ "apertura": "Arranca con un cruce directo y picante entre Nancy Pazos y Beto Casella, lo cual genera atención inmediata en el espectador por la tensión cómica.",
+ "cierre": "Termina con las risas y la conclusión del debate en el panel, manteniendo el tono distendido y humorístico.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 2,
+   "disparador": "Beto Casella dice 'Te pido perdón'",
+   "preparacion": "Gesto de falsa contrición del conductor",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "murmullos del estudio",
+   "texto_pantalla": "TE PIDO PERDÓN",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Contrasta la falsa disculpa con la discusión previa.",
+   "intensidad": 3
+  },
+  {
+   "t": 42,
+   "dur": 5,
+   "disparador": "Daniel Amato reacciona exageradamente a la anécdota",
+   "preparacion": "Gestos teatrales de desmayo",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de caída",
+   "texto_pantalla": "TE PODES DESMAYAR DANIEL",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La sobreactuación del panelista ridiculiza la situación relatada.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y de fondo estilo magazine televisivo durante todo el intercambio.",
+ "ritmo": "Dinámico con cambios frecuentes de plano y reacciones rápidas.",
+ "patrones": [
+  "Interrupciones cruzadas",
+  "Exageración de reacciones",
+  "Contraste entre versiones de los panelistas"
+ ],
+ "lo_mejor": "La teatralización del desmayo por parte de Daniel Amato ante la anécdota.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y subtitulo_ironico",
+   "en_nuestro_formato": "Se usa para remarcar la contradicción de un dirigente opositor que antes decía una cosa y ahora hace otra, sumando música irónica.",
+   "con_un_afin": "Se utiliza para destacar un acierto económico del gobierno de Milei con gráficos y subtítulos elogiosos."
+  }
+ ],
+ "id": "tv0TiPmZTGk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Era sólo un cubierto más🍴",
+ "fecha": "2026-10-27T01:08:24Z",
+ "vistas": 2464,
+ "likes": 82,
+ "comentarios": 7,
+ "dur": 98,
+ "url": "https://www.youtube.com/watch?v=tv0TiPmZTGk",
+ "analizado": "2026-12-14T04:12:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

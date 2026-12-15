@@ -1,0 +1,100 @@
+{
+ "habla": true,
+ "contexto": "Máximo Kirchner en una charla política el 25/02/2023, criticando la gestión económica y la oposición",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 6,
+   "dur": 13,
+   "texto": "poner en valor ese tipo de defensa de los intereses de nuestro país tiene que ver con parte de la construcción de un futuro mejor",
+   "tema": "defensa de intereses del país",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Permite contrastar con la situación económica actual bajo el gobierno libertario",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 36,
+   "dur": 11,
+   "texto": "tenemos que trabajar más y comprometernos más con esa realidad que tenemos",
+   "tema": "compromiso político",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Contrasta con la crisis y el ajuste posterior",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 141,
+   "dur": 9,
+   "texto": "aquel discurso de Cristina el 9 de diciembre de 2015 marca las claras lo que viene",
+   "tema": "discurso de Cristina 2015",
+   "tipo": "referencia",
+   "dato": null,
+   "por_que_sirve": "Muestra la lectura kirchnerista de la transición y la herencia",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 154,
+   "dur": 15,
+   "texto": "hoy miraba que Ucrania le solicitaba al Fondo Monetario 15.000 millones de dólares",
+   "tema": "préstamo del FMI a Ucrania",
+   "tipo": "dato",
+   "dato": "15.000 millones de dólares",
+   "por_que_sirve": "Ejemplo internacional usado para criticar el endeudamiento argentino",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 211,
+   "dur": 9,
+   "texto": "a Argentina le dieron 45.000, en realidad eran 57 y se llegó hasta 45.000",
+   "tema": "préstamo del FMI a Argentina",
+   "tipo": "dato",
+   "dato": "45.000 millones de dólares",
+   "por_que_sirve": "Cifra recurrente en el relato kirchnerista sobre la deuda con el FMI",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 336,
+   "dur": 15,
+   "texto": "el día martes vamos a estar en el Congreso de la Nación con la esperanza de tener quórum",
+   "tema": "quórum en el Congreso",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Muestra la dinámica parlamentaria previa al cambio de gobierno",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 680,
+   "dur": 20,
+   "texto": "la Corte Suprema Justicia de la Nación le pide para ver cómo estaba investigando la causa el juzgado Clarián le saca dos tapas",
+   "tema": "crítica a la Corte Suprema",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Ataque directo al Poder Judicial y los medios concentrados",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "id": "36HQcQ06Jc4",
+ "persona": "maximo-kirchner",
+ "titulo": "Explosivo discurso de Máximo Kirchner contra el albertismo y los medios",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-02-25",
+ "vistas": 30036,
+ "dur": 548,
+ "url": "https://www.youtube.com/watch?v=36HQcQ06Jc4",
+ "analizado": "2026-12-13T23:53:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

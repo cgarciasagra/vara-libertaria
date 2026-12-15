@@ -1,0 +1,99 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Leandro Santoro en C5N (Minuto Uno, con Gustavo Sylvestre y panelistas) en campaña a Jefe de Gobierno porteño, 3 de agosto de 2023.",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 27,
+   "dur": 20,
+   "texto": "Sé que es imposible alquilar, sé que el gobierno de la ciudad le pasa la pelota al gobierno nacional y no hace nada para resolver el problema de las inquilinas y los inquilinos.",
+   "tema": "alquileres",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Demuestra que la oposición culpaba al gobierno porteño por la crisis de alquileres, ignorando el impacto de la Ley de Alquileres nacional impulsada por su propio espacio.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 115,
+   "dur": 13,
+   "texto": "Hoy estamos pasando un veranito que nos parece simpático, pero estas temperaturas en pleno invierno hablan de la necesidad de tener una agenda del siglo XXI.",
+   "tema": "cambio climatico",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Atribuye temperaturas templadas en invierno al cambio climático con tono alarmista, útil para contrastar con la realidad económica de ese momento.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 307,
+   "dur": 15,
+   "texto": "La policía de la ciudad de Buenos Aires no tiene un sindicato y hay que escuchar a los policías de la ciudad. Hay un lugar en el organismo que es el ombudsman de la gente de la policía.",
+   "tema": "policia",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Propone sindicalizar o dar un ombudsman a la policía porteña, algo inusual para el kirchnerismo que suele tener tensiones con las fuerzas de seguridad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 504,
+   "dur": 10,
+   "texto": "En nuestro programa de gobierno... hablamos de la creación de una brigada especial para luchar contra los motochorros.",
+   "tema": "inseguridad",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete una brigada especial contra motochorros, promesa clásica de campaña que contrasta con la inacción en materia de seguridad a nivel nacional.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 1111,
+   "dur": 12,
+   "texto": "La actual alcaldesa, con la cual estuve reunida hace 6 meses atrás, Ada Colau, proviene del movimiento de inquilinos...",
+   "tema": "vivienda",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Le cambia el género a Ada Colau (la alcaldesa) diciendo 'reunida', un furcio menor pero divertido en plena exposición.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 1935,
+   "dur": 18,
+   "texto": "A mí no me van a comprar. Yo no estoy a la venta. Pueden comprar jueces, pueden comprar periodistas, pueden comprar punteros y pueden comprar encuestas.",
+   "tema": "independencia politica",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Frase efectista y dramática contra los medios y la justicia, típica retórica kirchnerista sobre la corrupción.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "leandro-santoro",
+   "t": 1111,
+   "dur": 5,
+   "tipo": "furcio",
+   "que_pasa": "Santoro dice 'estuve reunida' refiriéndose a la exalcaldesa Ada Colau.",
+   "por_que_da_gracia": "Un pequeño lapsus gramatical de género en medio de un discurso técnico sobre Barcelona.",
+   "fuerza": 3
+  }
+ ],
+ "id": "LTbTSedUT1E",
+ "persona": "leandro-santoro",
+ "titulo": "LEANDRO SANTORO visitó el ciclo \"CANDIDATOS\" en MINUTO UNO",
+ "canal": "C5N",
+ "fecha": "2023-08-03",
+ "vistas": 21513,
+ "dur": 1243,
+ "url": "https://www.youtube.com/watch?v=LTbTSedUT1E",
+ "analizado": "2026-12-14T09:28:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

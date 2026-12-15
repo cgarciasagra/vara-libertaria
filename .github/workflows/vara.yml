@@ -1,0 +1,169 @@
+name: Vara Libertaria
+on:
+  schedule:
+    - cron: "40 9,13,18,21 * * *"     # 06:40 10:40 15:40 18:40 Argentina · radar de noticias
+    - cron: "15 10,20,23 * * *"       # 07:15 17:15 20:15 · producir (para 08:30, 18:30 y 21:30)
+    - cron: "45 14,17 * * *"          # 11:45 14:45 · producir (para 13:00 y 16:00)
+    - cron: "32 11,21,0 * * *"        # 08:32 18:32 21:32 · publicar
+    - cron: "2 16,19 * * *"           # 13:02 16:02 · publicar
+    - cron: "2 12,22,1 * * *"         # repaso 30 min después (por si GitHub se atrasó)
+    - cron: "32 16,19 * * *"          # repaso de las 13:00 y 16:00
+    - cron: "30 12 * * *"             # 09:30 · producir placa (sale 10:30)
+    - cron: "0 22 * * *"              # 19:00 · producir placa (sale 20:00)
+    - cron: "32 13 * * *"             # 10:32 · publicar placa
+    - cron: "2 23 * * *"              # 20:02 · publicar placa
+    - cron: "13 6 * * *"              # 03:13 · medir y aprender
+    - cron: "50 12,15,18,21,0,2 * * *" # 09:50 12:50 15:50 18:50 21:50 23:50 · responder comentarios
+    - cron: "0 23 * * 0"              # domingo 20:00 · resumen semanal
+    - cron: "5,35 * * * *"            # cada 30 min, intercalado con la red de seguridad · respuestas rápidas a comentarios
+    - cron: "20,50 * * * *"           # cada 30 min · red de seguridad: publica lo pendiente y produce si un horario quedó sin reel
+    - cron: "25 10 * * *"             # una vez por día · buscar tomas de video nuevas (las aprobás vos)
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "¿Qué hacer?"
+        type: choice
+        options: [diagnostico, placa-turro, revision, stock-turro, rebatir, corregir, placa-muestra, escenas, stock, pulso, auditar-fotos, tomas, autorizar-youtube, autorizar-youtube-codigo, auto, comentarios-rapido, muestra, radar, estudio, ola, semanal, termometro, producir, producir-ahora, placa, publicar, medir, comentarios, fotos, borrar, clips]
+        default: diagnostico
+      objetivo:
+        description: "Para 'borrar': número de issue o id · Para 'autorizar-youtube-codigo': la dirección que dejó Google (oauthplayground/?code=...)"
+        required: false
+        default: ""
+# autorizar YouTube y el diagnóstico no hacen fila detrás de un reel (el código de Google vence en minutos)
+concurrency: { group: "${{ (startsWith(github.event.inputs.tarea || '', 'autorizar') || github.event.inputs.tarea == 'diagnostico') && 'vara-autorizar' || 'vara' }}", cancel-in-progress: false }
+jobs:
+  tarea:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55   # 13/12: una muestra con imágenes lentas se cortó a los 40 min sin terminar el reel
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_ESTUDIO: ${{ secrets.GEMINI_API_KEY_ESTUDIO }}   # v2: el estudio de referentes usa su propio proyecto
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+      META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Elegir tarea
+        id: t
+        run: |
+          T="${{ github.event.inputs.tarea }}"
+          case "${{ github.event.schedule }}" in
+            "40 9,13,18,21 * * *") T=radar ;;
+            "15 10,20,23 * * *"|"45 14,17 * * *") T=producir ;;
+            "32 11,21,0 * * *"|"2 16,19 * * *"|"2 12,22,1 * * *"|"32 16,19 * * *") T=publicar ;;
+            "30 12 * * *"|"0 22 * * *") T=placa ;;
+            "32 13 * * *"|"2 23 * * *") T=publicar ;;
+            "13 6 * * *") T=medir ;;
+            "50 12,15,18,21,0,2 * * *") T=comentarios ;;
+            "0 23 * * 0") T=semanal ;;
+            "20,50 * * * *") T=auto ;;
+            "25 10 * * *") T=tomas ;;
+            "5,35 * * * *") T=comentarios-rapido ;;
+          esac
+          echo "tarea=$T" >> $GITHUB_OUTPUT
+          echo "Tarea: $T"
+      - name: Instalar herramientas
+        run: |
+          case "${{ steps.t.outputs.tarea }}" in
+            producir*|placa|placa-turro|placa-muestra|muestra|corregir|diagnostico|fotos|clips|semanal|revision|tomas|stock|stock-turro)
+              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+              pip install -q -r requirements.txt ;;
+            publicar|comentarios-rapido)   # publican: la portada al principio del video necesita ffmpeg
+              sudo apt-get install -y -qq ffmpeg > /dev/null || true
+              pip install -q requests cryptography pillow ;;
+            *) pip install -q requests cryptography pillow ;;
+          esac
+      - name: Ejecutar
+        env:
+          OBJ: ${{ github.event.inputs.objetivo }}
+        run: |
+          case "${{ steps.t.outputs.tarea }}" in
+            radar)          (python -m vl.estudio || true) && (python -m vl.pulso || true) && (timeout 300 python -m fx.rebatir || true) && (python -m vl.clips rendimiento || true) && python -m vl.noticias && python -m vl.fotos informe ;;
+            pulso)          python -m vl.pulso ;;   # qué gusta y qué indigna en NUESTROS comentarios (también corre con el radar)
+            rebatir)        timeout 600 python -m fx.rebatir; python -m fx.rebatir estado ;;   # 12/12: respuestas con fuente web a lo que dice el rival (fx/rebatir.py)
+            estudio)        python -m vl.estudio forzar ;;
+            escenas)        python -m fx.escenas aplicar; python -m fx.escenas bajar ;;
+            stock)          python -m fx.stock aplicar; python -m fx.stock bajar; VL_FOTOS_SEG=1500 python -m vl.fotos preparar ;;   # stock de caras: fotos libres para que el dueño las revise   # biblioteca de escenas: fotos libres para que el dueño las revise
+            fotos)          VL_FOTOS_SEG=1800 python -m vl.fotos preparar ;;
+            clips)          python -m vl.clips buscar ;;
+            tomas)          python -m vl.tomas buscar; (python -m fx.stock turro-aplicar && VL_FOTOS_SEG=900 python -m vl.fotos preparar) || true ;;   # 12/12: + las fotos de la Turro list que eligió el dueño
+            stock-turro)    python -m fx.stock turro; VL_FOTOS_SEG=900 python -m vl.fotos preparar ;;   # 12/12: aplica lo que el dueño ya eligió, baja más fotos actuales de rivales y pide elegirlas
+            auditar-fotos)  VL_AUDITAR_MAX=250 VL_AUDITAR_SEG=1700 python -m vl.auditar ;;
+            termometro)     python -m vl.termometro ;;
+            producir)       (python -m fx.producir || python -m vl.producir) && python -m vl.publicar subir ;;
+            producir-ahora) (python -m fx.producir ahora || python -m vl.producir ahora) && python -m vl.publicar subir ;;
+            muestra)        python -m vl.placas muestra; python -m fx.producir muestra && python -m vl.publicar subir ;;
+            borrar)         VL_OBJETIVO="${{ github.event.inputs.objetivo }}" python -m vl.borrar ;;
+            corregir)       VL_OBJETIVO="$OBJ" python -m vl.corregir ;;   # 12/12: corrige portada y título de un reel ya publicado (datos/correcciones/<id>.json)
+            autorizar-youtube)        python -m vl.autorizar ;;
+            autorizar-youtube-codigo) echo "::add-mask::$OBJ"; VL_OBJETIVO="$OBJ" python -m vl.autorizar codigo ;;
+            placa-muestra)  python -m vl.placas muestra ;;   # 11/12: solo una placa de muestra (no se publica, no gasta voz)
+            placa)          python -m vl.placas producir ;;
+            placa-turro)    python -m vl.placas turro-ya ;;   # 12/12: la Turro list de esta semana ya (sale en 10 minutos con su aviso)
+            publicar)       python -m vl.publicar publicar; python -m vl.placas publicar; python -m vl.comentarios || true ;;
+            ola)            python -m vl.ola ;;   # 13/12: la ola automática ahora corre cada 30 min en lider.yml (vl/urgente.py)
+            auto)           python -m vl.publicar publicar; python -m vl.placas publicar; python -m vl.medir etapas || true   # 13/12: el aprendizaje acredita cada reel apenas vence su etapa
+                            python -m vl.tomas leer || true
+                            VL_COMENT_HORAS=8 python -m vl.comentarios || true
+                            if python -m vl.agenda; then
+                              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+                              pip install -q -r requirements.txt && (python -m fx.producir || python -m vl.producir) && python -m vl.publicar subir
+                            fi
+                            if python -m vl.agenda placa; then
+                              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+                              pip install -q -r requirements.txt && python -m vl.placas producir
+                            fi
+                            if python -m vl.publicar portadas; then   # 12/12: portada rechazada en el aviso → se rehace y se manda de nuevo
+                              sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+                              pip install -q -r requirements.txt && (python -m vl.corregir portadas || true)
+                            fi ;;
+            semanal)        python -m vl.semanal; python -m vl.revision ;;   # domingo: resumen en video + revisión con reglas propuestas (vl/revision.py)
+            revision)       python -m vl.revision forzar ;;
+            medir)          python -m vl.medir; python -m vl.placas medir; python -m vl.salud || true ;;   # 12/12: salud de todas las cuentas, cada mañana
+            comentarios)    python -m vl.comentarios; python -m vl.medir; python -m vl.placas medir ;;
+            # GitHub cancela la tarea que estaba ESPERANDO turno cuando llega otra al mismo grupo: si esta pasada rápida
+            # canceló una publicación de las :32/:02, la hace ella misma (si no hay nada para publicar, tarda segundos)
+            comentarios-rapido) python -m vl.publicar publicar || true; python -m vl.placas publicar || true
+                            VL_COMENT_HORAS=24 python -m vl.comentarios ;;
+            *)              python -m vl.diagnostico ;;
+          esac
+      - name: Avisar si algo falló
+        if: failure()
+        run: python -c "from vl import github; github.avisar_o_sumar('⚠️ Falló la tarea ${{ steps.t.outputs.tarea }}', 'Mirá el detalle en ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}')" || true
+      - name: Guardar memoria del sistema
+        if: always()
+        run: |
+          git config user.name "vara-libertaria"
+          git config user.email "vara-libertaria@users.noreply.github.com"
+          git add datos/ || true
+          for p in fotos/ clips/_auto/ tomas/ escenas/ stock/; do [ -e "$p" ] && git add "$p" || true; done   # cada ruta por separado: si una no existe, las demás igual se guardan
+          python -m vl.fusionar || true; for p in clips/_auto/; do [ -e "$p" ] && git add "$p" || true; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Memoria $(date -u '+%F %H:%M')"
+          # varias tareas guardan a la vez (reels, radio, episodio largo): se reintenta hasta 6 veces antes de rendirse
+          for i in 1 2 3 4 5 6; do
+            python -m vl.fusionar || true; git add clips/_auto/ 2>/dev/null || true; git diff --cached --quiet || git commit -q -m "Catálogo unido" || true
+            if git pull --rebase --autostash -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          echo "No pude guardar la memoria después de 6 intentos"; exit 1

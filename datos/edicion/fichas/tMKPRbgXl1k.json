@@ -1,0 +1,101 @@
+{
+ "es_informe": false,
+ "tema": "Discusión en el panel de Bendita sobre la costumbre de tomar mate en público",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista arranca hablando del mate como dress code."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discuten si queda bien o mal tomar mate o café al aire."
+  },
+  {
+   "t": 47,
+   "tramo": "remate",
+   "que_pasa": "Burlas cruzadas entre los panelistas sobre anécdotas en la radio."
+  }
+ ],
+ "apertura": "Arranca directo en el panel con un tema insólito y cotidiano para enganchar al espectador desde el debate absurdo.",
+ "cierre": "Termina con una reflexión humorística sobre los cambios en la radio y el streaming.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 4,
+   "disparador": "Ayornerse",
+   "preparacion": "Panelista intenta usar una palabra y le sale mal.",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "AYORNERSE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El furcio verbal en vivo.",
+   "intensidad": 3
+  },
+  {
+   "t": 20,
+   "dur": 8,
+   "disparador": "¿Pero si no lo viste a Messi?",
+   "preparacion": "Muestran imagen de jugador tomando mate.",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "MESSI",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Comparar un hábito cotidiano con una estrella de fútbol.",
+   "intensidad": 3
+  },
+  {
+   "t": 53,
+   "dur": 5,
+   "disparador": "Imitación de llanto",
+   "preparacion": "Panelista imita a colega llorando por el mate.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La exageración dramática en cámara.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos de fondo.",
+ "ritmo": "Cambios de plano rápidos cada 3 o 5 segundos.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "furcios en vivo",
+  "burla entre panelistas"
+ ],
+ "lo_mejor": "El momento en que imitan al colega y cortan a la reacción de risa.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo algo hace un año y contrastarlo con lo opuesto hoy.",
+   "con_un_afin": "Mostrar a un funcionario oficialista ratificando el rumbo económico con firmeza."
+  }
+ ],
+ "id": "tMKPRbgXl1k",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Pilchas gauchas🧉",
+ "fecha": "2026-07-30T01:04:07Z",
+ "vistas": 2831,
+ "likes": 58,
+ "comentarios": 5,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=tMKPRbgXl1k",
+ "analizado": "2026-12-14T02:02:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

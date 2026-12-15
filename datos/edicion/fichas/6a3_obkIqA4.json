@@ -1,0 +1,88 @@
+{
+ "es_informe": false,
+ "tema": "debate de panelistas sobre perimetral de famosos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten acaloradamente sobre restricciones perimetrales y denuncias."
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "Cruce de opiniones sobre la justicia y los testimonios de mujeres."
+  },
+  {
+   "t": 56,
+   "tramo": "remate",
+   "que_pasa": "Intervenciones cruzadas y defensa de posturas sobre la ley."
+  },
+  {
+   "t": 119,
+   "tramo": "cierre",
+   "que_pasa": "Publicación de fotos de archivo y cierre del debate en el panel."
+  }
+ ],
+ "apertura": "Arranca con un primer plano de una panelista hablando con mucha gestualidad y enojo, lo que genera atención inmediata por la intensidad del debate en curso.",
+ "cierre": "Termina con la visualización de historias de Instagram de la involucrada y una última reflexión del panel sobre la seriedad del caso.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 3,
+   "disparador": "Aparición inesperada de un perro con remera a rayas que parece escuchar atento.",
+   "preparacion": "El panelista discute seriamente sobre la perimetral.",
+   "recursos": [
+    "corte_a_reaccion",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "murmullo de estudio",
+   "texto_pantalla": "SE QUIEREN VER COMO DICE 'PUCHI'",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El corte abrupto a un perro reaccionando como si entendiera la discusión política absurda.",
+   "intensidad": 4
+  },
+  {
+   "t": 19,
+   "dur": 2,
+   "disparador": "Segundo corte a otro perro (un pincher) sacando la lengua con cara alegre.",
+   "preparacion": "El panelista sigue discutiendo sobre denuncias falsas.",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "SÍ CANDELA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad formal del debate con la expresión graciosa de un perro.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música típica de programa de espectáculos de fondo con tensión leve.",
+ "ritmo": "Cambios de plano constantes cada 3 a 5 segundos con inserción de zócalos con subtítulos dinámicos.",
+ "patrones": [
+  "Uso de zócalos con subtítulos en colores llamativos destacando frases clave",
+  "Cortes rápidos de reacción a animales para ironizar sobre el debate"
+ ],
+ "lo_mejor": "La inclusión repentina de los perros reaccionando a los argumentos legales del panel.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion con animal o archivo absurdo",
+   "en_nuestro_formato": "Cuando un dirigente opositor dice que la inflación está bajando pero es culpa del modelo, cortamos a un gráfico de archivo de 2023 con una cara de desconcierto total.",
+   "con_un_afin": "Cuando un economista afín explica las ventajas del superávit fiscal, usamos su imagen con placas de aprobación y música épica de fondo."
+  }
+ ],
+ "id": "6a3_obkIqA4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Hacemos un dibujito✏️",
+ "fecha": "2026-09-18T00:46:58Z",
+ "vistas": 7325,
+ "likes": 130,
+ "comentarios": 5,
+ "dur": 99,
+ "url": "https://www.youtube.com/watch?v=6a3_obkIqA4",
+ "analizado": "2026-12-13T22:36:01-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

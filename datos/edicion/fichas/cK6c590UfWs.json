@@ -1,0 +1,92 @@
+{
+ "es_informe": false,
+ "tema": "Panelistas discuten sobre parejas famosas y ex parejas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre relaciones y exparejas famosas."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre las exparejas de Mariano Martínez y sus declaraciones."
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "Discusión sobre si es normal que las exparejas hablen mal o bien."
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "Reflexión final sobre la exposición de las parejas en la farándula."
+  },
+  {
+   "t": 125,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del debate con saludos y comentarios finales."
+  }
+ ],
+ "apertura": "Arranca con un panelista gesticulando y discutiendo animadamente, enganchando por el tono de confrontación inmediata en el estudio.",
+ "cierre": "Termina con un saludo a los involucrados y un cierre abrupto del tema en el panel.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "Panelista gesticula y habla sobre exparejas que no combinan.",
+   "preparacion": "Primer plano del panelista explicando con los dedos.",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Voz de los panelistas discutiendo.",
+   "texto_pantalla": "VISTE QUE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración en la gesticulación y el tono enfático.",
+   "intensidad": 3
+  },
+  {
+   "t": 48,
+   "dur": 3,
+   "disparador": "Panelista se toca la cabeza frustrado por el debate.",
+   "preparacion": "Plano medio gesticulando y luego plano corto tocándose el pelo.",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Murmullo de estudio.",
+   "texto_pantalla": "TODO EL TIEMPO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El gesto de desesperación frente a la discusión absurda.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de fondo genérica de programa de televisión de espectáculos, sin cambios marcados.",
+ "ritmo": "Cambios de plano constantes entre los panelistas cada pocos segundos.",
+ "patrones": [
+  "Alternancia de planos cortos entre los panelistas",
+  "Uso de subtitulado de palabras clave en pantalla"
+ ],
+ "lo_mejor": "El cruce de opiniones cruzadas con gestos exagerados en el estudio.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtitulado de palabras clave",
+   "en_nuestro_formato": "Aplicarlo a un dirigente opositor contradiciéndose en cámara para remarcar su incoherencia política.",
+   "con_un_afin": "Usarlo con un funcionario oficialista para destacar un logro o una frase contundente sin burlas."
+  }
+ ],
+ "id": "cK6c590UfWs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Cuando hay dos personas que se maquillan...⭐️⭐️",
+ "fecha": "2026-09-04T01:01:24Z",
+ "vistas": 5401,
+ "likes": 125,
+ "comentarios": 2,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=cK6c590UfWs",
+ "analizado": "2026-12-13T22:52:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

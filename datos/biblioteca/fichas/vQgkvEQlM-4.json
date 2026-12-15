@@ -1,0 +1,105 @@
+{
+ "tema": "Pelea a golpes entre un colectivero y un pasajero o vendedor ambulante dentro de un colectivo en Argentina",
+ "es_politico": false,
+ "gancho": {
+  "texto": "No hay texto hablado al inicio, la acción arranca directamente con los pasajeros en el colectivo y la tensión subiendo [0:00]",
+  "visual": "Vista desde la parte trasera del colectivo enfocando los asientos rojos y al fondo la zona del chofer y pasajeros discutiendo intensamente",
+  "tipo": "conflicto",
+  "por_que_engancha": "La violencia física repentina y el caos dentro de un espacio cerrado y cotidiano como un colectivo generan una tensión inmediata que atrapa al espectador sin necesidad de introducción."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se muestra el interior del colectivo con gritos y tensión entre el chofer y pasajeros/vendedores."
+  },
+  {
+   "seg": 10,
+   "funcion": "escalada",
+   "que_pasa": "El chofer se levanta y se traba en discusión directa y empujones con un pasajero con gorra."
+  },
+  {
+   "seg": 25,
+   "funcion": "giro",
+   "que_pasa": "Intervienen otros pasajeros e intentan separar mientras se van a los golpes y empujones en el pasillo."
+  },
+  {
+   "seg": 50,
+   "funcion": "remate",
+   "que_pasa": "La pelea continúa con agarrones y forcejeos intensos hasta que logran calmar la situación parcial o finaliza la secuencia."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 52,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "No aplica (ruido ambiente, gritos, insultos y alboroto general de pasajeros)"
+ },
+ "recursos": [
+  "toma en movimiento desde el fondo del colectivo",
+  "cámara en mano",
+  "ruido ambiente y gritos cruzados"
+ ],
+ "tono": "violento, caótico, de tensión urbana cotidiana",
+ "remate": "La gresca se disipa levemente mientras los involucrados siguen insultándose y forcejeando en el pasillo estrecho del colectivo.",
+ "que_comentan": "Los usuarios debaten sobre el rol del colectivero, la prohibición de venta ambulante, el civismo, la decadencia social y el humor ante el bailecito del chofer.",
+ "formula": "conflicto en transporte público + violencia física repentina + debate de los pasajeros",
+ "por_que_funciono": [
+  "Muestra una situación de violencia urbana cotidiana y reconocible en el transporte público",
+  "Genera debate inmediato sobre las reglas de convivencia y la autoridad del colectivero",
+  "La acción es directa y caótica desde el primer segundo"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] [gritos y alboroto general en el colectivo] [0:10] ¡Dale, dale! ¡Bajate! [0:15] ¡Bajate, la concha de tu madre! [0:25] ¡Sacalo, sacalo! [0:35] ¡Escupió! [0:45] ¡Bajate, hdp! [1:00] ¡Sacalo, sacalo! [1:20] ¡Tomá tu boleto! [1:45] [gritos finales y separación de los pasajeros]",
+ "publico": {
+  "que_dispara": "La pelea dentro del colectivo entre el personal y un pasajero/vendedor ambulante",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Pasajeros y usuarios en comentarios",
+    "que_los_enoja": "La falta de respeto, la venta ambulante no regulada, la prepotencia y la degradación social",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten entre quienes defienden al chofer por hacer cumplir las reglas y quienes critican la violencia o la falta de educación",
+  "pelea": "Si el chofer hizo bien en frenar al pasajero/vendedor o si se excedió, y la situación de los vendedores ambulantes en el transporte",
+  "palabras_del_publico": [
+   "Peronia avanza!!",
+   "Virgolandia a full",
+   "Expresiones peronistas",
+   "Eso no es pelea es conventiyo",
+   "El nuevo estilo de pelea"
+  ],
+  "que_se_compartte": "El momento de los forcejeos y los gestos del chofer",
+  "humor": "Chistes sobre el 'bailecito' del chofer, comparaciones con peleadores de MMA y memes sobre la situación caótica cotidiana"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Dos hombres cara a cara discutiendo y empujándose",
+  "encuadre": "Plano medio dentro del colectivo",
+  "colores": "Rojo de los asientos, amarillo de los caños y azul de las camisetas",
+  "recursos": [
+   "logo del medio en la esquina superior derecha"
+  ],
+  "por_que_hace_tocar": "Muestra el momento exacto del enfrentamiento físico cara a cara generando intriga por saber cómo termina la pelea"
+ },
+ "id": "vQgkvEQlM-4",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴UN CHOFER DE COLECTIVO SE PELEÓ CON UN VENDEDOR AMBULANTE",
+ "fecha": "2026-12-03T11:15:33Z",
+ "vistas": 44791,
+ "likes": 860,
+ "comentarios": 91,
+ "dur": 114,
+ "formato": "corto",
+ "x": 4.52,
+ "x_debate": 1.43,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=vQgkvEQlM-4",
+ "analizado": "2026-12-13T08:55:27-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

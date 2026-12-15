@@ -1,0 +1,335 @@
+{
+ "fecha": "2026-12-13T19:50:20-03:00",
+ "modelo": "gemini-3.5-flash",
+ "fuentes": 5,
+ "caracteres_leidos": 11895,
+ "temas": [
+  {
+   "tema": "Modelo económico empleo y promesas de ajuste",
+   "claves": [
+    "Gabriel Sued",
+    "CAME",
+    "Toto Caputo",
+    "Pedro Rebord",
+    "Vaca Muerta"
+   ],
+   "que_paso": "Opositores critican recesión y caída del empleo registrado, mientras defensores valoran el fin de empleos estatales fantasma.",
+   "cuanto_se_hablo": 6,
+   "oposicion": [
+    {
+     "argumento": "El programa de ajuste de Milei fracasó social y productivamente, dejando sólo recesión, caída salarial y desempleo",
+     "quien": "Gabriel Sued",
+     "medio": "El Destape"
+    },
+    {
+     "argumento": "La promoción de la economía informal y subterránea genera estados pobres e incapacidad de inversión social",
+     "quien": "Conductor",
+     "medio": "Del Plata AM 1030"
+    },
+    {
+     "argumento": "El ajuste económico prometido como solución no trajo prosperidad sino mayor pobreza, alargando indefinidamente los plazos de mejora.",
+     "quien": "Pedro Rebord",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "oficialismo": [
+    {
+     "argumento": "Se votó al cambio y se sigue apoyando a pesar de las dificultades porque se eliminaron privilegios de la casta y ñoquis",
+     "quien": "La entrevistada",
+     "medio": "El Destape"
+    }
+   ],
+   "datos_al_aire": [
+    {
+     "dato": "cerraron 32.429 empresas y se perdieron 467.989 empleos en blanco",
+     "quien": "Gabriel Sued (citando supuesta nota de Clarín)",
+     "medio": "El Destape"
+    },
+    {
+     "dato": "las ventas minoristas pyme cayeron 1,2% interanual en noviembre",
+     "quien": "Gabriel Sued (citando a CAME)",
+     "medio": "El Destape"
+    },
+    {
+     "dato": "Hay tres provincias en las que mejoró el salario privado formal desde el 23 para acá: Neuquén, Río Negro y San Juan. En 21 distritos cae",
+     "quien": "Gabriel Sued (citando a Fundación Mediterránea / IERAL)",
+     "medio": "El Destape"
+    },
+    {
+     "dato": "La brecha de los últimos dos años son 35.000 millones de dólares plus que le quedó a la Argentina.",
+     "quien": "Orador",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "contradicciones": [
+    "La oposición afirma que no hay logros productivos, pero sus propios datos admiten mejoras en el salario privado formal en provincias como Neuquén, Río Negro y San Juan."
+   ],
+   "como_rebatir": [
+    "Demostrar con los datos al aire que en provincias con actividad real como Neuquén, Río Negro y San Juan el salario privado formal mejoró, y sostener el corte de privilegios a ñoquis."
+   ],
+   "indigna_a_los_nuestros": "Que la oposición califique de fracaso la eliminación de puestos estatales improductivos y gastos de la casta.",
+   "indigna_a_los_rivales": "La caída de ventas minoristas y el cierre de empresas en blanco reportado por entidades pyme."
+  },
+  {
+   "tema": "Uso de IA en el libro de Milei",
+   "claves": [
+    "Lilia Lemoine",
+    "Javier Milei",
+    "Claude",
+    "Feria del Libro"
+   ],
+   "que_paso": "Lilia Lemoine reveló que el libro del presidente Milei se redactó en una semana mediante la utilización de inteligencia artificial.",
+   "cuanto_se_hablo": 3,
+   "oposicion": [
+    {
+     "argumento": "El libro de Milei carece de valor literario o intelectual y solo sirve como objeto de estudio psiquiátrico/clínico",
+     "quien": "Grupo de mujeres entrevistadas",
+     "medio": "Revolución Popular"
+    },
+    {
+     "argumento": "El estilo agresivo de Milei genera rechazo incluso en personas interesadas en informarse",
+     "quien": "Joven encuestado",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "oficialismo": [
+    {
+     "argumento": "El libro se hizo rápidamente utilizando inteligencia artificial",
+     "quien": "Lemoine",
+     "medio": "Del Plata AM 1030"
+    },
+    {
+     "argumento": "El libro de Milei fue redactado mediante inteligencia artificial en una semana.",
+     "quien": "Lilia Lemoine",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "datos_al_aire": [
+    {
+     "dato": "Estuvimos y una semana. Estuve con un colaborador... entrenamos a agentes de IA de Claude",
+     "quien": "Lemoine",
+     "medio": "Del Plata AM 1030"
+    }
+   ],
+   "contradicciones": [
+    "Los opositores atacan la inteligencia artificial acusando falta de autoría mientras desconocen las metodologías modernas de redacción y síntesis de datos."
+   ],
+   "como_rebatir": [
+    "Explicar que el entrenamiento de agentes de IA como Claude es una herramienta innovadora de trabajo que optimiza el tiempo de redacción e investigación."
+   ],
+   "indigna_a_los_nuestros": "El menosprecio opositor hacia la incorporación de tecnologías de vanguardia como la inteligencia artificial.",
+   "indigna_a_los_rivales": "Que un presidente escriba y publique libros en una semana con asistencia de agentes de IA."
+  },
+  {
+   "tema": "Polémica por cifras de pobreza e indigencia",
+   "claves": [
+    "Javier Milei",
+    "Agustín Salvia",
+    "UCA",
+    "Ernesto Tenembaum"
+   ],
+   "que_paso": "Ernesto Tenembaum cuestionó los cruces de Milei con la UCA, mientras el presidente argumentó una baja sostenida en los datos sociales.",
+   "cuanto_se_hablo": 2,
+   "oposicion": [
+    {
+     "argumento": "El gobierno reacciona de forma autoritaria e histérica desacreditando estadísticas cuando los datos de pobreza no le son favorables.",
+     "quien": "Ernesto Tenembaum",
+     "medio": "Radio Con Vos"
+    }
+   ],
+   "oficialismo": [
+    {
+     "argumento": "La situación social actual es producto de la herencia de los gobiernos anteriores y las cifras de pobreza están mejorando respecto al punto de partida.",
+     "quien": "Javier Milei",
+     "medio": "C5N"
+    }
+   ],
+   "datos_al_aire": [
+    {
+     "dato": "El número que le da al Observatorio de la Deuda Social de la UCA es 43,4%",
+     "quien": "Ernesto Tenembaum sobre datos de Agustín Salvia",
+     "medio": "Radio Con Vos"
+    },
+    {
+     "dato": "La pobreza era 57%, hoy es 32%",
+     "quien": "Javier Milei",
+     "medio": "C5N"
+    },
+    {
+     "dato": "Los indigentes pasaron de 20 a 7,5",
+     "quien": "Javier Milei",
+     "medio": "C5N"
+    }
+   ],
+   "contradicciones": [
+    "La oposición acusa al oficialismo de atacar estadísticas, ocultando que los indicadores heredados arrancaron en 57% de pobreza y 20% de indigencia."
+   ],
+   "como_rebatir": [
+    "Exhibir los datos de la caída de la pobreza del 57% al 32% y de la indigencia del 20% al 7,5% logrados tras desarmar el desastre heredado."
+   ],
+   "indigna_a_los_nuestros": "Que la oposición pretenda ignorar que dejaron un país con 57% de pobreza y 20% de indigencia.",
+   "indigna_a_los_rivales": "Las declaraciones y descalificaciones directas del presidente contra encuestadores y analistas de la UCA."
+  },
+  {
+   "tema": "Retiro de placa en el Banco Central",
+   "claves": [
+    "Javier Milei",
+    "Luis Caputo",
+    "Santiago Bausili",
+    "Federico Sturzenegger",
+    "BCRA"
+   ],
+   "que_paso": "Javier Milei junto a su equipo retiró la placa institucional con el artículo 3 de la carta orgánica en la entrada del BCRA.",
+   "cuanto_se_hablo": 2,
+   "oposicion": [
+    {
+     "argumento": "El gobierno festeja destructivamente mientras el país sufre",
+     "quien": "Canal Revolución Popular y comentarios",
+     "medio": "Revolución Popular"
+    },
+    {
+     "argumento": "El gobierno actual destruye y desmantela las instituciones y símbolos monetarios del país.",
+     "quien": "Medio opositor (Del Plata)",
+     "medio": "Del Plata AM 1030"
+    }
+   ],
+   "oficialismo": [],
+   "datos_al_aire": [
+    {
+     "dato": "Desmantelaron las letras, el cartel correspondiente al artículo 3 de la carta orgánica del Banco Central de la República Argentina",
+     "quien": "Locutor",
+     "medio": "Del Plata AM 1030"
+    }
+   ],
+   "contradicciones": [
+    "Los rivales defienden la 'estabilidad monetaria' de la carta orgánica del BCRA cuando la gestión anterior generó hiperinflación utilizando ese organismo."
+   ],
+   "como_rebatir": [
+    "Recordar que el desmantelamiento simbólico marca el fin de la emisión desenfrenada que arruinó la moneda nacional en los gobiernos previos."
+   ],
+   "indigna_a_los_nuestros": "La hipocresía de la oposición al apelar a la 'estabilidad monetaria' después de destruir el valor del peso.",
+   "indigna_a_los_rivales": "El retiro de la placa del artículo 3 de la carta orgánica del BCRA por parte del gabinete económico."
+  },
+  {
+   "tema": "Polémicas por discursos de la militancia libertaria",
+   "claves": [
+    "Santiago Caputo",
+    "Juventud libertaria",
+    "Gran Rex",
+    "Georgina"
+   ],
+   "que_paso": "La oposición cuestionó un video de simulación de secuestro y expresiones agresivas atribuidas a la militancia del gobierno.",
+   "cuanto_se_hablo": 2,
+   "oposicion": [
+    {
+     "argumento": "El video de la juventud libertaria normaliza y hace apología de la violencia política y los secuestros.",
+     "quien": "Conducción y panel",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "oficialismo": [],
+   "datos_al_aire": [
+    {
+     "dato": "Santiago Caputo ordenó que al peronegro hay que piolarlo",
+     "quien": "Militante con gorra blanca",
+     "medio": "El Destape"
+    },
+    {
+     "dato": "Hicieron una situación similar de secuestro en el show que dieron en el Gran Rex.",
+     "quien": "Panelista",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "contradicciones": [
+    "Se utiliza la actuación teatral de jóvenes o frases sueltas en la calle para acusar al oficialismo de violencia institucional."
+   ],
+   "como_rebatir": [
+    "Aclarar que las dramatizaciones de espacios juveniles o frases de personas aisladas no representan los valores institucionales del gobierno."
+   ],
+   "indigna_a_los_nuestros": "La constante victimización y magnificación mediática de intervenciones performáticas o expresiones individuales.",
+   "indigna_a_los_rivales": "El tono confrontativo y la simulación de secuestros en videos de la juventud militante."
+  },
+  {
+   "tema": "Modelo social y convocatoria en Casa Rosada",
+   "claves": [
+    "Javier Milei",
+    "Guillermo Michel",
+    "Casa Rosada",
+    "Latinoamericanizar"
+   ],
+   "que_paso": "Referentes opositores criticaron el impacto del modelo social y cuestionaron la cantidad de público al saludar desde la Rosada.",
+   "cuanto_se_hablo": 2,
+   "oposicion": [
+    {
+     "argumento": "Lo que está buscando Milei es latinoamericanizar a la Argentina, sacar el piso mínimo de igualdades",
+     "quien": "Guillermo Michel",
+     "medio": "Radio Con Vos"
+    },
+    {
+     "argumento": "El acto convocó a muy poca gente y el presidente salió a saludar a un espacio casi vacío.",
+     "quien": "Cronistas de Revolución Popular",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "oficialismo": [],
+   "datos_al_aire": [
+    {
+     "dato": "Lo que está buscando Milei es latinoamericanizar a la Argentina, sacar el piso mínimo de igualdades",
+     "quien": "Guillermo Michel",
+     "medio": "Radio Con Vos"
+    }
+   ],
+   "contradicciones": [
+    "Tildan de 'latinoamericanizar' a la búsqueda de normalidad económica e hiperbolizan la asistencia a saludos espontáneos en el balcón."
+   ],
+   "como_rebatir": [
+    "Sostener que la búsqueda de equidad fiscal elimina los privilegios que volvieron pobre a la Argentina en beneficio de corporaciones."
+   ],
+   "indigna_a_los_nuestros": "Que se critique la pretensión de convertir a la Argentina en un país normal sin déficit fiscal.",
+   "indigna_a_los_rivales": "La imagen del presidente saludando desde el balcón de la Casa Rosada."
+  },
+  {
+   "tema": "Debate sobre Cristina Kirchner y el peronismo",
+   "claves": [
+    "Juan Grabois",
+    "Baby Etchecopar",
+    "Cristina Kirchner"
+   ],
+   "que_paso": "Juan Grabois y Baby Etchecopar cruzaron argumentos sobre el liderazgo de Cristina Kirchner y el estado actual del peronismo.",
+   "cuanto_se_hablo": 1,
+   "oposicion": [
+    {
+     "argumento": "El peronismo no logra generar un candidato indiscutible y se vota cualquier cosa.",
+     "quien": "Baby Etchecopar",
+     "medio": "Revolución Popular"
+    },
+    {
+     "argumento": "Cristina Kirchner es la mejor opción presidencial actual y los críticos se contradicen sobre la honestidad.",
+     "quien": "Juan Grabois",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "oficialismo": [],
+   "datos_al_aire": [
+    {
+     "dato": "Es la que podría ser la mejor presidenta de la Argentina en este momento.",
+     "quien": "Juan Grabois",
+     "medio": "Revolución Popular"
+    },
+    {
+     "dato": "Hace 8 años que no hace nada.",
+     "quien": "Baby Etchecopar",
+     "medio": "Revolución Popular"
+    }
+   ],
+   "contradicciones": [
+    "Entre los propios opositores admiten la falta de liderazgos claros e inactividad en sus figuras principales."
+   ],
+   "como_rebatir": [
+    "Destacar la falta de renovación opositora al insistir con liderazgos desgastados que no muestran gestión real."
+   ],
+   "indigna_a_los_nuestros": "La reincidencia de dirigentes en postular a Cristina Kirchner como solución a los problemas del país.",
+   "indigna_a_los_rivales": "Las discusiones internas sobre la validez y relevancia política de sus principales referentes."
+  }
+ ]
+}

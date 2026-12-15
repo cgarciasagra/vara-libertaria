@@ -1,0 +1,124 @@
+{
+ "es_informe": false,
+ "tema": "Debate humorístico en panel sobre chats y grupos de WhatsApp pesados",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de los grupos de WhatsApp y el integrante más pesado."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discútense los mensajes innecesarios en la rutina y la reacción de los panelistas."
+  },
+  {
+   "t": 27,
+   "tramo": "escalada",
+   "que_pasa": "Intervención de Pagani que niega participar de grupos y se queja de los mensajes matutinos."
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "Cierre con agradecimientos exagerados a los mensajes y bromas sobre los saludos cordiales."
+  }
+ ],
+ "apertura": "Arranca con un cruce rápido sobre quién es el más pesado del chat grupal, generando identificación inmediata con el espectador.",
+ "cierre": "Termina con risas colectivas en el estudio tras la ironía sobre la insistencia de los mensajes de agradecimiento.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 3,
+   "disparador": "Dice que Guille Barrios es re denso mandando mensajes todo el tiempo.",
+   "preparacion": "Primer plano de la panelista hablando con énfasis sobre los mensajes reiterados.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "ES RE DENSO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Expresa la exageración cotidiana de los chats pesados.",
+   "intensidad": 3
+  },
+  {
+   "t": 27,
+   "dur": 6,
+   "disparador": "Pagani niega participar en grupos y descalifica los mensajes irrelevantes.",
+   "preparacion": "Plano medio de Pagani gesticulando con indignación frente a las preguntas del panel.",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "efecto_sonido",
+   "texto_pantalla": "PAGANI GANA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la queja furiosa de Pagani y la banalidad del tema.",
+   "intensidad": 4
+  },
+  {
+   "t": 38,
+   "dur": 4,
+   "disparador": "Corte a un perro con expresión aburrida que parece escuchar la queja.",
+   "preparacion": "Plano detalle de un perro en el estudio con cara seria y suéter.",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "grillos",
+   "texto_pantalla": "LOS BOLUDOS QUE CUENTAN",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La personificación humorística del animal reaccionando al debate absurdo.",
+   "intensidad": 5
+  },
+  {
+   "t": 102,
+   "dur": 4,
+   "disparador": "Panelista celebra haber aprendido a vaciar la rutina de mensajes.",
+   "preparacion": "Primer plano riendo y agradeciendo con ironía.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "GRACIAS A DIOS",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra el debate con una exagerada celebración sobre la salida de chats.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de fondo ligera de programa de entretenimiento con golpes de efecto cómico puntuales.",
+ "ritmo": "Dinámico, con cortes rápidos de reacción y primeros planos cada pocos segundos.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de quejas",
+  "reacción con animales"
+ ],
+ "lo_mejor": "El corte repentino al perro con cara seria mientras Pagani se indigna con los mensajes de WhatsApp.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + subtitulo_ironico",
+   "en_nuestro_formato": "Zoom brusco a la cara de un dirigente opositor diciendo que 'no hay plata' mientras se muestran imágenes de gastos absurdos del Estado.",
+   "con_un_afin": "Usar el zoom y subtítulos para destacar una frase acertada de un funcionario de nuestro lado, reforzando su argumento con apoyo visual."
+  }
+ ],
+ "id": "3frXyOX_u04",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Hay que ser agradecidos, che😑",
+ "fecha": "2026-09-22T01:14:47Z",
+ "vistas": 10675,
+ "likes": 180,
+ "comentarios": 5,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=3frXyOX_u04",
+ "analizado": "2026-12-13T22:24:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

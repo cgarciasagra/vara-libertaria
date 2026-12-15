@@ -1,0 +1,203 @@
+{
+ "es_informe": true,
+ "tema": "La separación de Martita Fort y el novio",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe con estética de ciudad de juguete y música animada."
+  },
+  {
+   "t": 11,
+   "tramo": "presentacion",
+   "que_pasa": "Muestran a los panelistas de Blender hablando de buscar novio a Martita."
+  },
+  {
+   "t": 53,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre el comunicado de Martita y la sorpresa de su ex Juanma."
+  },
+  {
+   "t": 132,
+   "tramo": "escalada",
+   "que_pasa": "Los programas de chimentos debaten el posteo y las contradicciones."
+  },
+  {
+   "t": 302,
+   "tramo": "remate",
+   "que_pasa": "Cruce de versiones entre el entorno y los panelistas."
+  },
+  {
+   "t": 412,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión humorística con el muñeco animado y los títulos finales."
+  }
+ ],
+ "apertura": "Arranca con una maqueta de ciudad nocturna en miniatura con un cartel gigante de 'Bendita' y música bien arriba, generando un clima de programa de espectáculos clásico que parodia las noticias de farándula.",
+ "cierre": "Termina con la voz en off y un muñeco animado de la escenografía que simula ser el vocero oficial, rematando con ironía la cobertura mediática.",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 4,
+   "disparador": "Le consiguieron novio por un casting.",
+   "preparacion": "Cartel gigante con tipografía de neón sobre la ciudad maqueta.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música de misterio y golpe seco",
+   "texto_pantalla": "LE CONSIGUIERON NOVIO POR UN CASTING",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Presenta un tema menor de farándula con la solemnidad y grandilocuencia de una película de acción.",
+   "intensidad": 3
+  },
+  {
+   "t": 54,
+   "dur": 3,
+   "disparador": "Salió a mostrarlo contenta.",
+   "preparacion": "Cartel luminoso sobre fondo nocturno.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Impacto de sonido bizarro",
+   "texto_pantalla": "SALIÓ A MOSTRARLO CONTENTA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Ironiza sobre la necesidad de mostrar la pareja en redes sociales.",
+   "intensidad": 2
+  },
+  {
+   "t": 127,
+   "dur": 4,
+   "disparador": "Se cansó y lo largó por internet.",
+   "preparacion": "Pantalla con tipografía amarilla brillante sobre la ciudad.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de alerta",
+   "texto_pantalla": "SE CANSÓ Y LO LARGÓ POR INTERNET",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Trata una ruptura de Instagram como si fuera un comunicado presidencial de urgencia.",
+   "intensidad": 3
+  },
+  {
+   "t": 149,
+   "dur": 3,
+   "disparador": "Me acabo de enterar por la historia.",
+   "preparacion": "Captura de chat de WhatsApp en pantalla gigante.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de mensaje",
+   "texto_pantalla": "ME ACABO DE ENTERAR POR LA HISTORIA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Muestra la desorientación absoluta del exnovio enterándose de su propia separación por las redes.",
+   "intensidad": 4
+  },
+  {
+   "t": 207,
+   "dur": 3,
+   "disparador": "Me arruinó la mañana.",
+   "preparacion": "Panelistas discutiendo con gesto dramático en televisión.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Timbre agudo",
+   "texto_pantalla": "ME ARRUINÓ LA MAÑANA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Exagera el impacto de una noticia de farándula en la vida de los panelistas.",
+   "intensidad": 3
+  },
+  {
+   "t": 217,
+   "dur": 4,
+   "disparador": "Mi vida y exposición es mucha información para inseguros.",
+   "preparacion": "Zoom al comunicado oficial en Instagram con faltas o frases pretenciosas.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Suspenso",
+   "texto_pantalla": "ES MUCHA INFORMACIÓN PARA INSEGUROS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone la soberbia del comunicado de separación.",
+   "intensidad": 4
+  },
+  {
+   "t": 246,
+   "dur": 4,
+   "disparador": "A él no le sorprendió el descargo porque sabía que ella expone todo.",
+   "preparacion": "Placa con resumen de la palabra del entorno del exnovio.",
+   "recursos": [
+    "cartel",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco",
+   "texto_pantalla": "A ÉL NO LE SORPRENDIÓ EL DESCARGO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrapone la versión de la famosa con la de su entorno que la deja mal parada.",
+   "intensidad": 3
+  },
+  {
+   "t": 347,
+   "dur": 15,
+   "disparador": "Muñeco animado criticando a la prensa.",
+   "preparacion": "Muñeco de juguete con casco y megáfono en la escenografía.",
+   "recursos": [
+    "voz_modificada",
+    "efecto_sonido"
+   ],
+   "otro": "Uso de muñeco articulado como vocero",
+   "sonido": "Bocinas y ruidos de juguete",
+   "texto_pantalla": "VOCERO OFICIAL",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Un muñeco con voz aguda analiza la cobertura mediática absurda de los canales.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop electrónica alegre y pegadiza al inicio y durante los títulos, alternando con cortinas de tensión y misterio cuando muestran los chats o declaraciones.",
+ "ritmo": "Dinámico y rápido. Cambia de plano, placa o archivo cada 3 o 4 segundos para mantener la atención constante del espectador.",
+ "patrones": [
+  "Uso de carteles en placa negra con letras amarillas para titular cada bloque con ironía",
+  "Contraste entre comunicados solemnes de famosos y comentarios burlones del panel",
+  "Recurso de capturas de chat expuestas en pantalla gigante"
+ ],
+ "lo_mejor": "La intervención del muñeco con megáfono simulando ser el vocero que analiza la cobertura mediática con total desparpajo.",
+ "traslado": [
+  {
+   "recurso": "cartel + chat expuesto",
+   "en_nuevo_formato": "Mostrar un chat interno de referentes opositores filtrado donde se pelean por quién maneja la caja, titulado con tipografía gigante 'SE ARMÓ LA PELEA POR EL CURRO'.",
+   "con_un_afin": "Usar un tuit o declaración de un legislador afín para respaldar con datos duros una medida económica del gobierno, destacando su coherencia frente a las críticas opositoras."
+  }
+ ],
+ "id": "sZ2xLH1iy1w",
+ "canal": "Bendita",
+ "titulo": "Love bombing | #Bendita Informe - El nueve",
+ "fecha": "2026-11-19T13:00:03Z",
+ "vistas": 1574,
+ "likes": 15,
+ "comentarios": 3,
+ "dur": 292,
+ "url": "https://www.youtube.com/watch?v=sZ2xLH1iy1w",
+ "analizado": "2026-12-14T00:19:23-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

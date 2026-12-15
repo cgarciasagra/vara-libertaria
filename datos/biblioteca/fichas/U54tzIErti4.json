@@ -1,0 +1,123 @@
+{
+ "tema": "Crítica en un programa de streaming a los jugadores que acosan mujeres en el GTA",
+ "es_politico": false,
+ "gancho": {
+  "texto": "No tengo problema con el GTA. Tengo problema con los que juegan así al GTA",
+  "visual": "Pantalla dividida con gameplay de GTA arriba y la conductora hablando en el estudio abajo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera división inmediata al cuestionar algo popular y cotidiano como un videojuego masivo"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el conflicto principal sobre cómo algunos juegan al GTA"
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Describe el video de un jugador persiguiendo a una mujer en bikini"
+  },
+  {
+   "seg": 20,
+   "funcion": "escalada",
+   "que_pasa": "Cuestiona por qué a un varón le divierte hacer eso"
+  },
+  {
+   "seg": 34,
+   "funcion": "prueba",
+   "que_pasa": "Menciona otro video de un jugador acumulando cuerpos de mujeres en una camioneta"
+  },
+  {
+   "seg": 45,
+   "funcion": "remate",
+   "que_pasa": "El co-conductor responde analizando que son manifestaciones de misoginia"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, indignada y enfática"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "gameplay de fondo",
+  "zoom en la cara",
+  "subtitulos grandes"
+ ],
+ "tono": "Indignado y crítico",
+ "remate": "O sea si no sale en el GTA, sale en otro, sale en un foro, sale en Reddit",
+ "que_comentan": "La gente se divide entre los que defienden que es solo un juego ficticio y los que señalan la doble moral o el rage bait",
+ "formula": "crítica a comportamiento en videojuego popular + debate sobre misoginia vs ficción + contraargumento del chat",
+ "por_que_funciono": [
+  "Toca un tema de cultura gamer masiva generando debate generacional",
+  "Usa la pantalla dividida mostrando el gameplay literal de lo que critican",
+  "La reacción exagerada del streaming choca con la naturalidad con la que los gamers ven el juego"
+ ],
+ "chicanas": [
+  {
+   "texto": "¿Qué quieres que te diga? No entiendo tu misión, boludo.",
+   "autor": "Nati",
+   "blanco": "El jugador del GTA",
+   "minuto": "0:43",
+   "contexto": "Hablando sobre la lógica absurda de los videos del juego",
+   "tipo": "ironia",
+   "por_que_funciona": "Baja el nivel de la discusión con humor socarrón"
+  }
+ ],
+ "transcripcion": "[0:00] No tengo problema con el GTA. Tengo el problema con los que juegan así al GTA. [0:03] Hay varones que especialmente o menos este ejemplo es uno. Es un chavón que durante cuatro minutos lo único que hace es perseguir a una mujer en bikini [0:10] hasta que la mujer queda acechada en el piso, [0:13] corriendo, asustada de miedo y él se le queda parada al lado por mil minutos. [0:18] Es medio impresionante. [0:20] El problema no es el GTA, sino el por qué un varón le divierte hacer esto jugando al GTA. [0:25] Es algo recontra turbio y horrible. [0:27] Si esto te dan ganas de jugar este juego y dedicarle tiempo a perseguir una mujer, esto es como muy específico. [0:32] Y es una problemática real también. [0:34] Otro video, un chavón que solamente mata mujeres, las pone en la caja de la camioneta, empezó a acumular cuerpos de mujeres, cuerpos de mujeres, cuerpos de mujeres [0:41] y después las tiró al agua. [0:43] ¿Qué quieres que te diga? No entiendo tu misión, boludo. [0:45] O sea, estas son manifestaciones de un sentimiento más profundo que es una profunda misoginia. [0:49] O sea, si no sale en el GTA sale en otro, sale en un foro, sale en Reddit, sale en lo que compartís, lo que consumís.",
+ "publico": {
+  "que_dispara": "La crítica moralista a las acciones dentro de un videojuego sandbox donde todo está permitido",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Gamers y público general",
+    "que_los_enoja": "Que se scandalicen por NPC y mecánicas que existen hace 25 años en un juego de ficción",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Aclaran que en el GTA matan y atropellan a todo el mundo (hombres y NPCs por igual) y que es solo curiosidad técnica o diversión ficticia",
+  "pelea": "Discuten si separar juego y realidad o si refleja la misoginia real de los jugadores",
+  "palabras_del_publico": [
+   "Es un juego dios mio",
+   "Buscate un problema honesto",
+   "NPC",
+   "Doble moral",
+   "Rage bait"
+  ],
+  "que_se_compartte": "El fragmento donde describen la escena del juego como si fuera un crimen real",
+  "humor": "Chistes sobre que la gente se asusta por un jueguito de la Play o comparaciones con matar policías en el San Andreas"
+ },
+ "miniatura": {
+  "texto": "NATI CRITICÓ A LOS VARONES QUE ACOSAN MUJERES EN EL GTA",
+  "palabras": 11,
+  "cara": "Nati seria hablando al micrófono y a la arriba una mujer en bikini en una reposera",
+  "encuadre": "Pantalla dividida vertical",
+  "colores": "Blanco, violeta y negro",
+  "recursos": [
+   "captura de gameplay",
+   "logo del canal",
+   "texto grande en el medio"
+  ],
+  "por_que_hace_tocar": "Contrasta una escena sensual de videojuego con la cara de polémica y debate en el estudio"
+ },
+ "id": "U54tzIErti4",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "NATI NO PUEDE CREER LO QUE HACEN CON EL GTA",
+ "fecha": "2026-11-27T18:00:39Z",
+ "vistas": 212255,
+ "likes": 2807,
+ "comentarios": 842,
+ "dur": 61,
+ "formato": "corto",
+ "x": 4.58,
+ "x_debate": 16.1,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=U54tzIErti4",
+ "analizado": "2026-12-12T08:45:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

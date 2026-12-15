@@ -1,0 +1,98 @@
+{
+ "tema": "Un ciclista alemán realiza un salto mortal cambiando de bicicleta en pleno aire",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Porque en Alemania hizo este atleta un salto mortal en bicicleta nunca antes visto, cambia de bici en el aire",
+  "visual": "Conductor en estudio frente a laptop hablando a cámara",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Promete un récord o hazaña nunca antes vista y totalmente increíble en el primer segundo"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el caso increíble de Alemania con salto mortal y cambio de bici en el aire"
+  },
+  {
+   "seg": 9,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el video del salto y el cambio de bicicleta en pleno vuelo"
+  },
+  {
+   "seg": 15,
+   "funcion": "escalada",
+   "que_pasa": "Repetición del salto desde distintos ángulos con comentarios asombrados"
+  },
+  {
+   "seg": 57,
+   "funcion": "cierre",
+   "que_pasa": "Conclusión del conductor resaltando lo espectacular del récord"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 62,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, con tono de asombro, alta energía y comentarios efusivos"
+ },
+ "recursos": [
+  "repesetición del truco",
+  "cámara lenta",
+  "zócalo con placa verde de noticias",
+  "imagen de miniatura integrada"
+ ],
+ "tono": "Asombro y entretenimiento periodístico",
+ "remate": "Sí, salto mortal pero con cambio de bici en el aire, es espectacular",
+ "que_comentan": "Asombro por la hazaña, chistes comparando con ir al supermercado y preocupación por la integridad física",
+ "formula": "Presentación de récord impactante + repetición en cámara lenta + asombro del conductor",
+ "por_que_funciono": "Visual impactante y absurdo (cambiar de bici en el aire durante un salto mortal) que genera curiosidad inmediata",
+ "chicanas": [],
+ "transcripcion": "[0:00] Porque en Alemania hizo este atleta un salto mortal en bicicleta nunca antes visto, cambia de bici en el aire. [0:09] Mirenlo a Lennox Zimmermann que cambió de bici en el aire. [0:23] Cambio de bici, impresionante. [0:58] Sí, salto mortal pero con cambio de bici en el aire, es espectacular.",
+ "publico": {
+  "que_dispara": "El salto extremo y la dificultad de cambiar de bicicleta en el aire",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "",
+  "palabras_del_publico": [
+   "No quedo imbalido",
+   "F por la otra bici",
+   "eso lo hago yo",
+   "Monstruo",
+   "salio de la matrix"
+  ],
+  "que_se_compartte": "La repetición del salto y el momento del cambio de bicicleta",
+  "humor": "Comparaciones cotidianas como ir al supermercado con bolsas o mandar WhatsApp mientras se hace el truco"
+ },
+ "miniatura": {
+  "texto": "HIZO SALTO MORTAL ¡Y CAMBIÓ DE BICI EN EL AIRE!",
+  "palabras": 10,
+  "cara": "Ciclista en pleno vuelo con cara de sorpresa o concentración",
+  "encuadre": "Plano medio en picada",
+  "colores": "Verde, rojo y blanco",
+  "recursos": [
+   "zócalo de noticias verde",
+   "logo del canal en rojo",
+   "franja de WhatsApp"
+  ],
+  "por_que_hace_tocar": "Muestra el momento exacto y imposible de un ciclista volando sin la bicicleta"
+ },
+ "id": "jZmQN2IHQHs",
+ "canal": "Crónica TV",
+ "canal_id": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+ "bando": "",
+ "titulo": "Sin precedentes: hizo un salto mortal... ¡y cambió de bicicleta en el aire!",
+ "fecha": "2026-12-10T08:21:39Z",
+ "vistas": 34478,
+ "likes": 162,
+ "comentarios": 10,
+ "dur": 65,
+ "formato": "corto",
+ "x": 7.09,
+ "x_debate": 0.28,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 8,
+ "url": "https://www.youtube.com/watch?v=jZmQN2IHQHs",
+ "analizado": "2026-12-13T17:34:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

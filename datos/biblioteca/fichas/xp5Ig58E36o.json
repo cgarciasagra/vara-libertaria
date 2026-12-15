@@ -1,0 +1,151 @@
+{
+ "tema": "Discusión sobre la figura de Santucho, la lucha armada y los homenajes en universidades",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Podrías contar quién fue Santucho?",
+  "visual": "Pantalla dividida con dos entrevistados en recuadros rojos y la imagen en segundo plano de Mario Roberto Santucho",
+  "tipo": "pregunta",
+  "por_que_engancha": "Abre directamente con una pregunta desafiante sobre una figura histórica polémica y divisiva de los años 70."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta inicial sobre quién fue Santucho."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Respuesta definiéndolo como líder del ERP y guerrilla marxista-leninista."
+  },
+  {
+   "seg": 12,
+   "funcion": "giro",
+   "que_pasa": "Crítica a los homenajes universitarios y al pacto fundante de la democracia."
+  },
+  {
+   "seg": 23,
+   "funcion": "prueba",
+   "que_pasa": "Contraposición sobre la teoría de los dos demonios y el prólogo del Nunca Más."
+  },
+  {
+   "seg": 45,
+   "funcion": "remate",
+   "que_pasa": "Reflexión final sobre la deshonestidad intelectual de reivindicar la lucha armada."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 77,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Tono de debate político serio, firme y confrontativo"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "imagen de fondo en blanco y negro",
+  "subtítulos dinámicos",
+  "logo superior"
+ ],
+ "tono": "polémico y confrontativo",
+ "remate": "Reivindicar a Santucho es reivindicar la lucha armada.",
+ "que_comentan": "Genera una intensa polarización entre quienes defienden la autonomía universitaria y la lucha revolucionaria, y quienes condenan la violencia armada de los 70.",
+ "formula": "pregunta picante sobre figura histórica + cuestionamiento a homenaje institucional + rechazo rotundo a la lucha armada",
+ "por_que_funciono": [
+  "Toca un tema ultra sensible de la historia argentina reciente (los 70 y la guerrilla).",
+  "Contrasta visiones sobre la memoria, los homenajes universitarios y el Nunca Más.",
+  "Utiliza un formato de entrevista cruzada con ritmo dinámico y subtítulos destacados."
+ ],
+ "chicanas": [
+  {
+   "texto": "Hay una deshonestidad muy grande. Porque reivindicar a Santucho es reivindicar la lucha armada.",
+   "autor": "Hablante masculino",
+   "blanco": "Sectores que homenajean a Santucho",
+   "minuto": "1:12",
+   "contexto": "Discusión sobre el sentido de los homenajes universitarios",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Cierra la discusión con una sentencia directa que no deja grises sobre el significado político."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Podrías contar quién fue Santucho? Santucho fue el líder del ERP, una guerrilla de origen, digamos, marxista-leninista. Hizo además acciones que tuvieron víctimas civiles que generaron una enorme conmoción. Vos como universidad estás tomando para siempre, o sea, un homenaje dentro del patio de la universidad donde hacés un comunicado ensalzando la figura de una persona que... [0:23] Es el retrato de un héroe. Que fue líder de una organización armada. Y yo creo que parte del pacto fundante de la democracia que viene con Alfonsín y con el juicio a las Juntas, empiezan con la teoría de los dos demonios que no es cierto. Invito a todo el mundo a leer el texto de Sábato, el famoso prólogo, el Nunca Más, en el que hace el informe del CONADEP. Aclara claramente que no son equiparables. Se estableció que ese es un crimen de lesa humanidad porque lo ejerció el Estado. Ahora, para mí, parte del pacto fundante de la democracia también fue nunca más a la violencia y nunca más a la lucha y a las organizaciones armadas. Entonces uno puede mirar y decir bueno, gente que luchaba por sus ideales y demás, bueno, pero tomó las armas, se cometieron muchos atentados que provocaron mucha muerte y mucho dolor. Entonces, ¿qué estás reivindicando hoy cuando reivindicás a las organizaciones armadas en tanto víctimas de la dictadura y la represión ilegal? Además, el comunicado del Consejo... [1:12] Hay una gran deshonestidad en toda la discusión. Hay una deshonestidad muy grande. Porque reivindicar a Santucho es reivindicar la lucha armada.",
+ "afirmaciones": [
+  {
+   "texto": "Santucho fue el líder del ERP, una guerrilla de origen marxista-leninista.",
+   "quien": "Hablante femenina",
+   "minuto": "0:02",
+   "dato": "Liderazgo del ERP",
+   "se_puede_contrastar": true,
+   "con_que": "Registros históricos y biografías del PRT-ERP"
+  },
+  {
+   "texto": "El prólogo del Nunca Más aclara claramente que no son equiparables.",
+   "quien": "Hablante femenina",
+   "minuto": "0:39",
+   "dato": "Texto del Nunca Más",
+   "se_puede_contrastar": true,
+   "con_que": "Prólogo oficial del informe CONADEP"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Reivindicar a Santucho en una universidad rompe el pacto democrático del Nunca Más a la violencia armada.",
+   "quien": "Panelistas",
+   "datos_citados": [
+    "El informe del CONADEP",
+    "Acciones armadas del ERP y víctimas civiles"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El debate sobre si la figura de Santucho y la lucha armada deben ser homenajeadas en el ámbito universitario.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Defensores de la autonomía universitaria y simpatizantes de la izquierda o el peronismo",
+    "que_los_enoja": "La visión de los periodistas tildando de 'deshonestidad' el homenaje y equiparando la lucha revolucionaria con el terrorismo",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que las universidades son autónomas, que existía un contexto histórico de represión previa y que se reivindica la lucha por una sociedad justa y no el terrorismo.",
+  "pelea": "Autonomía universitaria y legitimidad de la lucha armada en los años 70 vs. teoría de los dos demonios y pacto democrático del Nunca Más.",
+  "palabras_del_publico": [
+   "autónomas",
+   "teoría de los dos demonios",
+   "lucha armada",
+   "contexto histórico",
+   "revolución",
+   "hipocresía"
+  ],
+  "que_se_compartte": "El fragmento donde discuten sobre el significado de reivindicar a Santucho y el pacto democrático.",
+  "humor": "Ironías sobre otros próceres históricos como Roca o Sarmiento y comparaciones con homenajes a figuras oligárquicas o militares."
+ },
+ "miniatura": {
+  "texto": "540°",
+  "palabras": 1,
+  "cara": "Los dos entrevistados hablando con gestos serios",
+  "encuadre": "Primer plano de los entrevistados con la cara de Santucho de fondo en blanco y negro",
+  "colores": "Rojo, blanco, negro",
+  "recursos": [
+   "logo del medio",
+   "marco rojo"
+  ],
+  "por_que_hace_tocar": "Combina rostros expresivos de los periodistas con una figura histórica de fondo y un fuerte color rojo que llama la atención."
+ },
+ "id": "xp5Ig58E36o",
+ "canal": "Cenital",
+ "canal_id": "UCxHSIJgKZ8xVXwLGaGZEmKg",
+ "bando": "opositor",
+ "titulo": "SANTUCHO: LA HISTORIA SECRETA - O'Donnell y Tenembaum en 540º",
+ "fecha": "2026-11-25T02:58:34Z",
+ "vistas": 26500,
+ "likes": 314,
+ "comentarios": 135,
+ "dur": 83,
+ "formato": "corto",
+ "x": 4.99,
+ "x_debate": 3.31,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=xp5Ig58E36o",
+ "analizado": "2026-12-12T17:43:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

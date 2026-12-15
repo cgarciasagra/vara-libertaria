@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Dimes y diretes entre panelistas y la acusación de brujerías",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema central sobre acusaciones de brujería y peleas."
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión en el panel sobre quién habla mal de quién y las peleas de los famosos."
+  },
+  {
+   "t": 28,
+   "tramo": "escalada",
+   "que_pasa": "Horacio Pagani se enoja e interrumpe con gritos y gestos exagerados."
+  },
+  {
+   "t": 56,
+   "tramo": "remate",
+   "que_pasa": "El panel analiza las internas y archivos guardados de los protagonistas."
+  },
+  {
+   "t": 134,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe con comentarios sobre los archivos de la TV."
+  }
+ ],
+ "apertura": "Arranca directo con la acusación a Graciela de brujerías y la reacción de asombro del panel, generando intriga rápida.",
+ "cierre": "Termina con una reflexión sobre dónde quedan los archivos de los programas y las escrituras, cerrando con humor la locura del archivo televisivo.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 2,
+   "disparador": "¿Eso solamente?",
+   "preparacion": "Plano de la panelista preguntando con incredulidad.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia sutil",
+   "texto_pantalla": "LO QUE MÁS LE VA A MOLESTAR A GRACIELA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre la gravedad de la acusación y la pregunta ingenua.",
+   "intensidad": 3
+  },
+  {
+   "t": 16,
+   "dur": 3,
+   "disparador": "¡Ay, Horacio!",
+   "preparacion": "Reacción exagerada en el panel ante la postura de Pagani.",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "grito de sorpresa",
+   "texto_pantalla": "¡AY, HORACIO!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La expresión exagerada del panelista burlándose de la reacción de Pagani.",
+   "intensidad": 4
+  },
+  {
+   "t": 37,
+   "dur": 2,
+   "disparador": "Insulto bizarro tapado por censura",
+   "preparacion": "Pagani discute a los gritos y suelta un insulto censurado.",
+   "recursos": [
+    "censura",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "bip de censura",
+   "texto_pantalla": "CON EL P*****",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La incorrección total de Pagani en vivo contrastada con la edición.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los momentos de discusión acalorada.",
+ "ritmo": "Cambios de plano y subtítulos dinámicos cada 2 o 3 segundos para mantener la atención alta.",
+ "patrones": [
+  "Uso constante de subtítulos resaltados con colores corporativos",
+  "Zoom in dramático ante enojos",
+  "Contraposición de opiniones cruzadas en el panel"
+ ],
+ "lo_mejor": "El momento en que Horacio Pagani se enoja y grita interrumpiendo el debate con gestos exagerados.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y censura en discusión",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor se enoja ante una pregunta sobre corrupción y grita, agregando efectos de sonido cómicos.",
+   "con_un_afin": "Si es un diputado de nuestro espacio, se usa cámara lenta y música épica para destacar su firmeza frente a los ataques opositores."
+  }
+ ],
+ "id": "rniWICdf8o0",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Horacio Pagani jura que no habla mal de nadie 😏",
+ "fecha": "2026-12-11T15:00:31Z",
+ "vistas": 1373,
+ "likes": 35,
+ "comentarios": 1,
+ "dur": 98,
+ "url": "https://www.youtube.com/watch?v=rniWICdf8o0",
+ "analizado": "2026-12-14T06:52:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

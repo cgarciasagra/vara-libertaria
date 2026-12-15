@@ -1,0 +1,124 @@
+{
+ "es_informe": true,
+ "tema": "Teorias conspirativas sobre la derrota de la seleccion",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista plantea una teoria conspirativa sobre la arenga de Messi."
+  },
+  {
+   "t": 13,
+   "tramo": "desarrollo",
+   "que_pasa": "Otro panelista interrumpe con otra teoria loca sobre el partido contra Inglaterra."
+  },
+  {
+   "t": 60,
+   "tramo": "escalada",
+   "que_pasa": "El panel discute la energia y si los jugadores se relajaron."
+  },
+  {
+   "t": 114,
+   "tramo": "remate",
+   "que_pasa": "Cierre con debate caotico sobre la presencia de la realeza en el estadio."
+  }
+ ],
+ "apertura": "Arranca con un plano cerrado del panelista principal gesticulando y hablando serio sobre una teoria futbolistica, engancha porque plantea una premisa absurda con tono grave.",
+ "cierre": "Termina con una cacofonia de gritos cruzados en el panel, cerrando el informe con el desconcierto general.",
+ "chistes": [
+  {
+   "t": 13,
+   "dur": 2,
+   "disparador": "Pancho Dotto dice que tiene una teoria",
+   "preparacion": "Sonrisa complice del panelista joven que se dispone a decir una locura",
+   "recursos": [
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risa corta",
+   "texto_pantalla": "PALABRA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste entre la seriedad del conductor y la cara de picardia del panelista",
+   "intensidad": 3
+  },
+  {
+   "t": 33,
+   "dur": 3,
+   "disparador": "Panelista habla de escucharme con lo que paso con Inglaterra",
+   "preparacion": "Gesticulacion exagerada pidiendo atencion",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas grabadas",
+   "texto_pantalla": "ESCUCHENME",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La solemnidad para hablar de una teoria incomprobable",
+   "intensidad": 4
+  },
+  {
+   "t": 48,
+   "dur": 3,
+   "disparador": "Grito exagerado sobre la victoria epica",
+   "preparacion": "El panelista levanta los brazos y grita mirando a la camara",
+   "recursos": [
+    "zoom_brusco",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "musica epica corta",
+   "texto_pantalla": "LO EPICO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La desproporcion entre el tono epico y el analisis futbolero barrial",
+   "intensidad": 5
+  },
+  {
+   "t": 127,
+   "dur": 6,
+   "disparador": "Edith Hermida dice que le parecio raro que estuvieran el rey y la reina",
+   "preparacion": "Paseo por el estudio gesticulando indignada",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "EL REY Y LA REINA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Mezclar la realeza britanica en un analisis de fulbo con total naturalidad",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica de misterio y tension al principio, efectos comicos puntuales en los remates.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos, acelerandose hacia el final.",
+ "patrones": [
+  "Escalada de teorias cada vez mas absurdas",
+  "Contraste entre gestos serios y comentarios delirantes",
+  "Uso de zoom brusco para remarcar frases"
+ ],
+ "lo_mejor": "El momento en que el panelista grita 'lo epico' con musica dramatica y corte abrupto.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel + efecto_sonido",
+   "en_nuestro_formato": "Usarlo cuando un dirigente opositor dice una incoherencia economica: zoom a la cara, cartel gigante 'NO CIERRA' y sonido de chicharra.",
+   "con_un_afin": "Si un legislador nuestro da un dato economico correcto, poner subtitulo de aprobacion y musica triunfal sin cortes burlones."
+  }
+ ],
+ "id": "vmTdzjFukhw",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Es un delirio😵‍💫",
+ "fecha": "2026-07-21T00:16:47Z",
+ "vistas": 13255,
+ "likes": 262,
+ "comentarios": 71,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=vmTdzjFukhw",
+ "analizado": "2026-12-13T22:22:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

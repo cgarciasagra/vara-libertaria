@@ -1,0 +1,146 @@
+{
+ "es_informe": true,
+ "tema": "Caruso Lombardi enojado en vivo",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion con musica y cortina del programa"
+  },
+  {
+   "t": 10,
+   "tramo": "presentacion",
+   "que_pasa": "Aparicion de Caruso Lombardi a los gritos"
+  },
+  {
+   "t": 42,
+   "tramo": "desarrollo",
+   "que_pasa": "Exabruptos y comparaciones insólitas de Caruso"
+  },
+  {
+   "t": 204,
+   "tramo": "escalada",
+   "que_pasa": "Cruce con los Simpson y momentos de furia"
+  },
+  {
+   "t": 432,
+   "tramo": "remate",
+   "que_pasa": "Cierre con conclusiones y risas del panel"
+  }
+ ],
+ "apertura": "Arranca con la cortina musical y el título sobreimpreso, mostrando un popurrí vertiginoso de los gritos de Caruso Lombardi para atrapar al espectador desde el primer segundo.",
+ "cierre": "Termina con un resumen musicalizado y un chiste final que redondea la locura del personaje.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 5,
+   "disparador": "Caruso enojado en vivo",
+   "preparacion": "Placa con título en pantalla",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "golpe",
+   "texto_pantalla": "¡CARUSO ENLOQUECIÓ EN VIVO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la placa seria y el grito desaforado.",
+   "intensidad": 4
+  },
+  {
+   "t": 43,
+   "dur": 6,
+   "disparador": "Grito de Caruso",
+   "preparacion": "Primer plano del DT gesticulando",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina",
+   "texto_pantalla": "PLANETA GOL",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La exageración de la reacción ante algo menor.",
+   "intensidad": 3
+  },
+  {
+   "t": 100,
+   "dur": 5,
+   "disparador": "Comentario sobre la tortuga",
+   "preparacion": "Animación de ciudad con placa",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "grillos",
+   "texto_pantalla": "SE LE ESCAPARÍA LA TORTUGA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La metáfora usada de manera literal.",
+   "intensidad": 3
+  },
+  {
+   "t": 141,
+   "dur": 6,
+   "disparador": "Toma todo",
+   "preparacion": "Gesticulación exagerada",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "golpe",
+   "texto_pantalla": "TOMA TODO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El desborde absoluto del personaje.",
+   "intensidad": 4
+  },
+  {
+   "t": 338,
+   "dur": 5,
+   "disparador": "Termínenla",
+   "preparacion": "Placa con frase destacada",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "TERMINÉNLA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La indignación sin sentido aparente.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y de tensión que acompaña los saltos y gritos de los archivos.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos; se acelera el ritmo hacia el final del informe.",
+ "patrones": [
+  "Uso constante de placas con carteles amarillos",
+  "Interpolación de Los Simpson para graficar la locura",
+  "Contraste entre archivo y reacción del panel"
+ ],
+ "lo_mejor": "El montaje que une los gritos de Caruso con fragmentos de Los Simpson simulando un psiquiátrico.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_in",
+   "en_nuestro_formato": "Cartel gigante titulando una incoherencia de un diputado opositor con zoom a su cara.",
+   "con_un_afin": "Se usa un fragmento de un diputado nuestro para destacar una propuesta seria con música épica y sin burlas."
+  }
+ ],
+ "id": "c3d1G88pPo4",
+ "canal": "Bendita",
+ "titulo": "¡Se pudrió todo! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-06T13:00:08Z",
+ "vistas": 8179,
+ "likes": 42,
+ "comentarios": 2,
+ "dur": 547,
+ "url": "https://www.youtube.com/watch?v=c3d1G88pPo4",
+ "analizado": "2026-12-13T22:35:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

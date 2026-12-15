@@ -1,0 +1,43 @@
+{
+"id": "am750-20261214-183954",
+"fecha": "2026-12-14T18:39:54-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 18:37",
+"resumen": "El programa analiza los actos de campaña de La Libertad Avanza en Córdoba, criticando los cánticos de Karina Milei y los acuerdos políticos de Gabriel Bornoroni, intentando instalar que el oficialismo hace \"la casta\" que criticaba.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"Laura Medina (columnista en exteriores)"
+],
+"argumentos": [
+{
+"tesis": "La Libertad Avanza realiza acuerdos políticos y actos de campaña anticipados pensando en las elecciones.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "16:53",
+"fin": "17:33",
+"quien": "un columnista",
+"cita": "Le quiero decir a todos los dirigentes que en la alianza a la libertad avanza tienen un lugar. Todos los dirigentes incluyen los peronistas que están viendo que Yorra no está haciendo las cosas bien. También tienen un lugar en esta alianza, la libertad avanza.",
+"tipo": "chicana",
+"tema": "alianzas políticas de la libertad avanza",
+"por_que_explota": "Intenta mostrar una contradicción discursiva sobre la incorporación de dirigentes de otros espacios políticos.",
+"respuesta_posible": "Sumar a los buenos dirigentes que quieren sacar adelante el país es gobernar con amplitud, no caer en la vieja política.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1013.0,
+"fin_s": 1053.0,
+"clip": "clip-am750-20261214-1839-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

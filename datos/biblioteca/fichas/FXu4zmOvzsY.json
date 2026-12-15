@@ -1,0 +1,106 @@
+{
+ "tema": "El emotivo encuentro entre Catherine Fulop y María Corina Machado",
+ "es_politico": true,
+ "gancho": {
+  "texto": "No podía hablar",
+  "visual": "Catherine Fulop abrazando emocionada y llorando a María Corina Machado",
+  "tipo": "otro",
+  "por_que_engancha": "Genera empatía inmediata al mostrar a una figura famosa quebrada de emoción genuina ante una líder política."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Abrazo inicial muy emotivo entre Catherine Fulop y María Corina Machado."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Se suman saludos y abrazos con otras personas presentes en la sala."
+  },
+  {
+   "seg": 27,
+   "funcion": "escalada",
+   "que_pasa": "Segundo abrazo aún más profundo con música emotiva de fondo."
+  },
+  {
+   "seg": 36,
+   "funcion": "cierre",
+   "que_pasa": "Cierre musical con imágenes de los abrazos y la emoción del encuentro."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 48,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Emocionada, llorosa y con tono de asombro y admiración"
+ },
+ "recursos": [
+  "música emotiva de fondo",
+  "cámara lenta en abrazos",
+  "títulos en pantalla con zócalo de LN+"
+ ],
+ "tono": "emotivo y de admiración política",
+ "remate": "El abrazo más esperado",
+ "que_comentan": "Polarización entre orgullo nacional por las figuras venezolanas y rechazo geopolítico por alianzas internacionales.",
+ "formula": "emoción genuina de celebridad + encuentro político esperado + música emotiva",
+ "por_que_funciono": [
+  "Humaniza a una figura pública muy conocida conectándola con una líder política de alto impacto",
+  "La fuerte carga emotiva y lágrimas generan alta retención y empatía",
+  "Toca una fibra identitaria fuerte para la diáspora venezolana"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] No, bienvenido a tu país. Qué emoción. [0:05] No podía hablar. Qué emoción tan grande. [0:10] Te conozco tanto, que he oído de ti. [0:28] El abrazo más esperado.",
+ "publico": {
+  "que_dispara": "El encuentro y la admiración hacia María Corina Machado combinada con la figura de Catherine Fulop",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios críticos de la política exterior",
+    "que_los_enoja": "Elogios a figuras asociadas con posturas geopolíticas cuestionadas (como Israel y Benjamin Netanyahu)",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Discusión sobre geopolítica internacional versus orgullo patriótico venezolano",
+  "pelea": "Choque entre quienes celebran el orgullo venezolano y quienes critican las alianzas políticas e internacionales",
+  "palabras_del_publico": [
+   "orgullo",
+   "mujeres talentosas",
+   "venezolanas",
+   "sionista",
+   "niños inocentes"
+  ],
+  "que_se_comparte": "El momento del abrazo y la emoción del encuentro",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "Encuentro. La emoción de Catherine Fulop al conocer a María Corina Machado",
+  "palabras": 11,
+  "cara": "María Corina Machado sonriendo abrazando a un hombre con canas, y Catherine Fulop al lado",
+  "encuadre": "plano medio",
+  "colores": "fondo blanco y rojo con letras negras y logo LN+",
+  "recursos": [
+   "logo del medio (LN+)",
+   "texto en zócalo superior"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad por ver la reacción de una celebridad al conocer a una figura política tan perseguida y mediática"
+ },
+ "id": "FXu4zmOvzsY",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "La emoción de Catherine Fulop al conocer a María Corina Machado",
+ "fecha": "2026-12-08T21:05:48Z",
+ "vistas": 66575,
+ "likes": 148,
+ "comentarios": 5,
+ "dur": 49,
+ "formato": "corto",
+ "x": 8.84,
+ "x_debate": 0.06,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 3,
+ "url": "https://www.youtube.com/watch?v=FXu4zmOvzsY",
+ "analizado": "2026-12-13T11:49:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,64 @@
+{
+"id": "radio10-20261214-084606",
+"fecha": "2026-12-14T08:46:06-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 08:45",
+"resumen": "En el programa de radio opositor, analizan con ironía y debate futbolero las polémicas de la AFA, el rol de los premios, y un falso saludo humorístico imitando a Carlos Pagni para criticar la gestión y la política actual.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"un oyente",
+"Carlos Pagni (imitado)"
+],
+"argumentos": [
+{
+"tesis": "La situación económica y los premios del fútbol reflejan el deterioro general del país.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"500 mil dólares de premio",
+"2 millones de dólares"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:27",
+"fin": "17:21",
+"quien": "Carlos Pagni (imitado)",
+"cita": "Buen día Gato Soy Carlos Pañi Hola Carlitos Este es una edición especial De Odisea Para Mañana Silvestre Sí señor Charlando con mis columnistas Pancho Oliveira y Daniel Pilota en el momento Whisky, decíamos que en esta Argentina de Miley podríamos cambiarle el nombre al programa y llamarlo Odisea, digamos Odistea, digamos Odistea Anoche mientras le sacaba lustre a mi pelada, recordaba que un día como hoy, pero de 1986, River ganó su primera copa intercontinental. La única. El mismo día, pero de dos mil tres, Boca ganó su tercera Copa Intercontinental. Y esto, Gato, me lleva a una primera reflexión, y es la siguiente. ¿Cómo se vino abajo todo? Boca acaba de ganar la Copa Argentina, un torneo doméstico, Y River apenas ganó unos pocos dólares por el torneo clausura.",
+"tipo": "humor",
+"tema": "Imitación de Carlos Pagni y crítica política",
+"por_que_explota": "Usa el humor y la figura de un periodista prestigioso para pegarle al gobierno de Milei con analogías futboleras.",
+"respuesta_posible": "Usan imitaciones porque con argumentos reales no pueden explicar el ordenamiento económico.",
+"nota": 9,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 987.0,
+"fin_s": 1041.0,
+"clip": "clip-radio10-20261214-0846-0"
+},
+{
+"inicio": "14:29",
+"fin": "15:06",
+"quien": "el conductor",
+"cita": "Otamendi que lo critican mucho Porque tiró el cheque Que le dieron, lo revolió Muy bueno lo del cheque Lo revolió, digo en estos tiempos Lo tiró en el piso, pero porque lo miró Muchos dicen, mirá, le dieron 500 mil dólares Que es poco, esto es una realidad Pero bueno, la AFA Le está reclamando a las empresas Muchos de las empresas Que critican el poco premio que le dan Que duplique o triplique El derecho televisivo Entonces el premio podr pasar de 500 mil a 2 millones de d Lo que yo le en la red era que como que lo destrat a Tapia no lo miró en ningún momento, no lo saludó, le dio la espalda y revolió.",
+"tipo": "chicana",
+"tema": "Premio de la AFA y Otamendi",
+"por_que_explota": "Genera indignación contra la conducción de la AFA y el manejo de dinero en el fútbol asociado al poder.",
+"respuesta_posible": "Los premios son acordes a la gestión privada y el mérito deportivo, dejen de buscar fantasmas.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 869.0,
+"fin_s": 906.0,
+"clip": "clip-radio10-20261214-0846-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

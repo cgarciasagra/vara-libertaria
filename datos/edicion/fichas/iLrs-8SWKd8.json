@@ -1,0 +1,123 @@
+{
+ "es_informe": true,
+ "tema": "critica a Mirtha Legrand y su posible descanso",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentan el tema de Mirtha Legrand y su posible descanso"
+  },
+  {
+   "t": 19,
+   "tramo": "desarrollo",
+   "que_pasa": "discuten si va a viajar y si hara programas especiales"
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "el panel debate sobre si la panelista es pajara de mal aguero"
+  },
+  {
+   "t": 105,
+   "tramo": "remate",
+   "que_pasa": "bromean con la ausencia de Juanita y el cansancio de los famosos"
+  }
+ ],
+ "apertura": "Arranca con un paneo rapido del panel y la presentacion del tema con carteles grandes en pantalla y zoom brusco para atrapar al espectador.",
+ "cierre": "Termina con risas generales del panel y un chiste sobre la produccion y los graf, cerrando con musica arriba.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "Por fin nene, tenes que ver television",
+   "preparacion": "Zoom a la cara del invitado con gesto serio",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "musica de programa de espectaculos",
+   "texto_pantalla": "POR FIN NENE",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El contraste entre la queja del invitado y la imagen de Mirtha",
+   "intensidad": 3
+  },
+  {
+   "t": 14,
+   "dur": 3,
+   "disparador": "Deberia haber numero 12",
+   "preparacion": "Primer plano del invitado haciendo chiste",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "QUE PESADO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La ocurrencia rapida y acida del panelista",
+   "intensidad": 4
+  },
+  {
+   "t": 47,
+   "dur": 4,
+   "disparador": "Yo no dije eso para mal, chicos",
+   "preparacion": "La panelista se defiende mientras el resto la acusa",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "murmullo del panel",
+   "texto_pantalla": "ESTEFI",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "La incomodidad de la panelista intentando arreglar lo que dijo",
+   "intensidad": 4
+  },
+  {
+   "t": 95,
+   "dur": 4,
+   "disparador": "Uno lo hacia en misa a la Patagonia",
+   "preparacion": "Comentario cruzado entre panelistas",
+   "recursos": [
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "EL CANSANCIO AJENO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La ironia sobre el cansancio de los famosos frente al laburo comun",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica pop electronica de television de espectaculos de fondo, sin cambios bruscos salvo efectos puntuales.",
+ "ritmo": "Cambios de plano y carteles cada 3 a 5 segundos, dinamico y constante.",
+ "patrones": [
+  "carteles con subtitulos de lo que dicen",
+  "cortes de reaccion entre panelistas",
+  "zoom in sobre expresiones marcadas"
+ ],
+ "lo_mejor": "El ida y vuelta entre la panelista que acusa y el resto del panel diciendo que es pajara de mal aguero.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_brusco",
+   "en_nuestro_formato": "Se usa para remarcar una contradiccion de un dirigente opositor que decia una cosa en 2023 y hace lo contrario ahora, con cartel gigante y efecto de sonido.",
+   "con_un_afin": "Cuando habla un legislador oficialista defendiendo la ley, se usa zoom limpio y cartel de apoyo sin efectos de burla para darle entidad y razon."
+  }
+ ],
+ "id": "iLrs-8SWKd8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | En tres semanas pueden pasar tantas cosas🫣",
+ "fecha": "2026-12-01T15:00:30Z",
+ "vistas": 1495,
+ "likes": 40,
+ "comentarios": 0,
+ "dur": 102,
+ "url": "https://www.youtube.com/watch?v=iLrs-8SWKd8",
+ "analizado": "2026-12-14T06:48:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

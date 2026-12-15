@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "debate sobre comentarios desubicados y generacionales en TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentación del debate sobre falta de respeto y chistes desubicados"
+  },
+  {
+   "t": 14,
+   "tramo": "desarrollo",
+   "que_pasa": "anécdota en el estudio sobre comentarios sobre el cuerpo"
+  },
+  {
+   "t": 53,
+   "tramo": "escalada",
+   "que_pasa": "reacción exagerada de la panelista y risas del estudio"
+  },
+  {
+   "t": 113,
+   "tramo": "remate",
+   "que_pasa": "cierre irónico sobre opiniones no solicitadas en televisión"
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "sonrisa final y cierre de la escena"
+  }
+ ],
+ "apertura": "Arranca con un corte directo a un invitado discutiendo con vehemencia, acompañado de un gráfico superior en la cabeza, generando atención inmediata.",
+ "cierre": "Termina con una carcajada generalizada y un zoom sobre la cara de un panelista que sintetiza la incomodidad y el humor.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "Discusión sobre la falta de respeto y chistes previos en televisión",
+   "preparacion": "Plano medio corto del invitado hablando gesticulando",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "música de tensión de fondo",
+   "texto_pantalla": "HAY UNA DIFERENCIA",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El contraste entre la seriedad del tema y el sticker absurdo en la cabeza.",
+   "intensidad": 3
+  },
+  {
+   "t": 14,
+   "dur": 4,
+   "disparador": "Imágenes de archivo con biblioteca de fondo y edición rápida",
+   "preparacion": "Corte abrupto a recurso de archivo para ilustrar la situación",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de transición",
+   "texto_pantalla": "BDT 026 TV",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Rompe el ritmo de la charla en piso con un archivo insólito.",
+   "intensidad": 3
+  },
+  {
+   "t": 53,
+   "dur": 3,
+   "disparador": "Reacción exagerada ante un comentario sobre el físico",
+   "preparacion": "Gesto teatral de la panelista llevándose las manos al pecho",
+   "recursos": [
+    "efecto_sonido",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de sonido cómico",
+   "texto_pantalla": "¡NO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La indignación desmedida frente a una anécdota cotidiana.",
+   "intensidad": 4
+  },
+  {
+   "t": 113,
+   "dur": 6,
+   "disparador": "Reflexión final sobre la opinión ajena en televisión",
+   "preparacion": "Plano general del panel con reacciones cruzadas",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "música irónica",
+   "texto_pantalla": "¿QUÉ CARAJO ME IMPORTA?",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Sintetiza el pensamiento del espectador con total sinceridad y tosquedad.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de fondo constante de programa de espectáculos con tensión ligera, que sube en los remates.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos para mantener la atención dinámica.",
+ "patrones": [
+  "alternancia entre charla de panel y archivo",
+  "uso de gráficos sobre la cabeza de los panelistas",
+  "remates con zoom brusco en reacciones exageradas"
+ ],
+ "lo_mejor": "El momento en que la panelista cuenta la anécdota del restaurante y la edición acompaña con cortes precisos a las caras de incredulidad del panel.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + cartel + archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo una incoherencia económica actual, congelar la imagen, hacer zoom brusco a su cara y poner un cartel que diga 'Plan platita 2.0', seguido de un archivo de él mismo votando lo contrario en 2015.",
+   "con_un_afin": "Cuando habla un legislador oficialista o un periodista afín explicando un dato positivo, usar música épica de fondo y un contador de inflación a la baja para reforzar su postura sin burlarse."
+  }
+ ],
+ "id": "SCUMXtjjcXs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Hay que desconstruirse🫶",
+ "fecha": "2026-07-21T14:00:19Z",
+ "vistas": 1321,
+ "likes": 44,
+ "comentarios": 2,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=SCUMXtjjcXs",
+ "analizado": "2026-12-14T06:53:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

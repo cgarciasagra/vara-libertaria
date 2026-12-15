@@ -1,0 +1,132 @@
+{
+ "es_informe": true,
+ "tema": "Franco Colapinto en la Fórmula 1 y los debates del panel",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Discusión sobre si Colapinto debería hacer stand-up por salir sexto."
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "Elogios al carisma de Colapinto y bromas sobre el equipaje de los viajeros."
+  },
+  {
+   "t": 24,
+   "tramo": "escalada",
+   "que_pasa": "La panelista imita a alguien haciendo kite con arnés y barrilete."
+  },
+  {
+   "t": 44,
+   "tramo": "remate",
+   "que_pasa": "Dimes y diretes sobre si viaja en primera o en vuelo privado."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Retoma el argumento inicial sobre el sexto puesto y el podio."
+  }
+ ],
+ "apertura": "Arranca con un corte directo a una panelista indignada negando que Colapinto deba hacer stand-up, generando tensión humorística inmediata.",
+ "cierre": "Termina volviendo al inicio con la misma frase y gesto, cerrando el ciclo argumentativo con ironía.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 5,
+   "disparador": "No tiene que ponerse a hacer stand-up porque salió sexto.",
+   "preparacion": "Primer plano de la panelista gesticulando seria.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto de chiste corto",
+   "texto_pantalla": "NO TIENE QUE PONERSE A HACER STAND-UP",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Descalifica una broma con seriedad absoluta.",
+   "intensidad": 3
+  },
+  {
+   "t": 24,
+   "dur": 10,
+   "disparador": "Explicación exagerada de cómo viaja con el arnés y el barrilete.",
+   "preparacion": "Gestos exagerados con los brazos simulando vuelo y equipaje extremo.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Zumbido de viento y efecto de madera",
+   "texto_pantalla": "DOS CAMPERAS / EL ARNÉS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La corporalidad y la intensidad al describir algo absurdo.",
+   "intensidad": 4
+  },
+  {
+   "t": 53,
+   "dur": 7,
+   "disparador": "Dudas sobre si viaja en primera o no.",
+   "preparacion": "Intercambio rápido de miradas entre panelistas.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Silencio breve",
+   "texto_pantalla": "ESTÁ VIAJANDO EN TURISMO",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "El debate absurdo sobre el estatus económico del piloto.",
+   "intensidad": 2
+  },
+  {
+   "t": 120,
+   "dur": 15,
+   "disparador": "Repetición del argumento del sexto puesto y el podio.",
+   "preparacion": "Retome de la postura inicial de la panelista con gestos de enojo.",
+   "recursos": [
+    "callback",
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Efecto final de cierre",
+   "texto_pantalla": "DISCULPAME / NO TIENE QUE PONERSE A HACER STAND-UP",
+   "repeticiones": 2,
+   "funcion": "remate",
+   "por_que_da_gracia": "Cierra el ciclo argumentativo volviendo al punto de partida exacto.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de fondo estilo talk show cómico que sube de volumen en los remates.",
+ "ritmo": "Cambios visuales cada 3 a 5 segundos con apoyo de subtítulos dinámicos.",
+ "patrones": [
+  "Contraste entre seriedad y absurdidad",
+  "Callback al principio al final del informe",
+  "Uso de subtítulos resaltados para marcar palabras clave"
+ ],
+ "lo_mejor": "La sincronización entre la explicación gestual del arnés y los carteles en pantalla.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor diciendo que 'la economía va mal' con subtítulo irónico: 'EXPERTO EN DÉFICIT'.",
+   "con_un_afin": "Se usa un plano de un funcionario propio explicando datos claros con música de fondo seria para respaldar su gestión."
+  }
+ ],
+ "id": "epbUIUyVZUk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Colapinto, ¿piloto o comediante?😜",
+ "fecha": "2026-11-27T15:00:08Z",
+ "vistas": 3115,
+ "likes": 89,
+ "comentarios": 10,
+ "dur": 99,
+ "url": "https://www.youtube.com/watch?v=epbUIUyVZUk",
+ "analizado": "2026-12-14T02:01:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

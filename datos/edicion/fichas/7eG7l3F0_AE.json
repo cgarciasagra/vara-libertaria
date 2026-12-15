@@ -1,0 +1,147 @@
+{
+ "es_informe": true,
+ "tema": "Locutora de Georgina Barbarossa cae en chiste picarón",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe con cortina musical y estética de Bendita."
+  },
+  {
+   "t": 28,
+   "tramo": "desarrollo",
+   "que_pasa": "Muestra el tuit de un espectador leído al aire en el programa de Georgina."
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Se lee el chiste en doble sentido con la complicidad y risa del médico invitado."
+  },
+  {
+   "t": 118,
+   "tramo": "remate",
+   "que_pasa": "Recorrido por otros furcios similares de falsos oyentes en la tele."
+  },
+  {
+   "t": 240,
+   "tramo": "cierre",
+   "que_pasa": "Retorno al piso con devolución de los panelistas entre risas."
+  }
+ ],
+ "apertura": "Arranca con un muñeco animado de la estética del programa y la cortina clásica, generando inmediata complicidad con el espectador.",
+ "cierre": "Cierra con la vuelta al estudio principal, donde los panelistas debaten quién fue el responsable de filtrar el chiste al aire.",
+ "chistes": [
+  {
+   "t": 32,
+   "dur": 5,
+   "disparador": "La locutora lee un tuit al aire con un nombre de usuario dudoso",
+   "preparacion": "Primer plano a la conductora y panelistas atentos",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas y música de tensión",
+   "texto_pantalla": "Peluca @simonfranco",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La inocencia con la que se lee el tuit sin advertir el doble sentido.",
+   "intensidad": 3
+  },
+  {
+   "t": 50,
+   "dur": 8,
+   "disparador": "La mención de un remedio inventado con alta carga humorística",
+   "preparacion": "Zoom a la placa de Twitter y gráfico resaltando la palabra",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso",
+    "rebobinar"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rebobinado",
+   "texto_pantalla": "TENTRAMITROZON",
+   "repeticiones": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La repetición insistente de la frase para remarcar el doble sentido evidente.",
+   "intensidad": 5
+  },
+  {
+   "t": 122,
+   "dur": 6,
+   "disparador": "Conductor de noticiero menciona al aire a un supuesto espectador",
+   "preparacion": "Plano general del estudio serio de noticias",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "ELBER GALARGA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La seriedad absoluta del noticiero contrastada con el nombre humorístico.",
+   "intensidad": 4
+  },
+  {
+   "t": 153,
+   "dur": 5,
+   "disparador": "Productor radial leyendo otro mensaje con doble sentido",
+   "preparacion": "Primer plano del conductor intentando mantener la compostura",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco",
+   "texto_pantalla": "EL VAGINON",
+   "repeticiones": 1,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La naturalidad con la que se pronuncia un insulto grotesco al aire.",
+   "intensidad": 4
+  },
+  {
+   "t": 202,
+   "dur": 4,
+   "disparador": "Mención de otro nombre falso clásico en redes",
+   "preparacion": "Acercamiento a la pantalla con los datos del tuit",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Aplausos",
+   "texto_pantalla": "LARRY KAPIHJA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El juego fonético evidente que cae por su propio peso.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y picaresca durante todo el informe, con subidas de volumen en los momentos de remate.",
+ "ritmo": "Dinámico, con cambios de plano y recursos visuales cada 3 a 5 segundos para mantener la atención.",
+ "patrones": [
+  "Regla de tres con la repetición de los furcios de nombres falsos",
+  "Contraste entre la seriedad del conductor y el contenido humorístico",
+  "Uso de rebobinados para enfatizar el chiste"
+ ],
+ "lo_mejor": "El momento en que repiten el nombre del remedio con zoom y rebobinado, obligando al espectador a notar el chiste.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + cartel + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo una incoherencia económica, rebobinar la frase tres veces con un cartel gigante resaltando el furcio y cerrando con risas en placa.",
+   "con_un_afin": "Mostrar a un funcionario oficialista explicando con solidez una medida, sin cortes ni burlas, usando su testimonio como palabra autorizada para contrastar con el error opositor."
+  }
+ ],
+ "id": "7eG7l3F0_AE",
+ "canal": "Bendita",
+ "titulo": "Volvió el Dr. Tangalanga | #Bendita Informe - El nueve",
+ "fecha": "2026-07-12T15:00:19Z",
+ "vistas": 2430,
+ "likes": 36,
+ "comentarios": 2,
+ "dur": 258,
+ "url": "https://www.youtube.com/watch?v=7eG7l3F0_AE",
+ "analizado": "2026-12-14T00:16:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

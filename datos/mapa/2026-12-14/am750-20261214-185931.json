@@ -1,0 +1,61 @@
+{
+"id": "am750-20261214-185931",
+"fecha": "2026-12-14T18:59:31-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 18:56",
+"resumen": "En este tramo de la tarde de AM 750 se analiza la actualidad política, el rol opositor frente al gobierno de Milei y se comparten humorísticamente supuestas guías y chistes para lidiar con 'parientes libertarios' en la cena de Navidad.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Milei aplica un ajuste que deteriora la vida cotidiana y no tiene un plan económico real.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"12 millones de pobres"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:42",
+"fin": "14:10",
+"quien": "el conductor",
+"cita": "vamos a llamarlo al tío Rubén le ponemos el tío Rubén tiene nombre el tío Rubén cuando te dice el tío Rubén en la cena te dice no hay plata hay que ajustar el gasto ok tío este año el regalo de navidad lo liberamos el mercado te tocó este par de media con rombo muy bien",
+"tipo": "humor",
+"tema": "Burlas sobre la Navidad libertaria",
+"por_que_explota": "Genera indignación en los seguidores del gobierno porque ridiculiza las medidas de ajuste y las ideas liberales llevándolas al terreno familiar con burla constante.",
+"respuesta_posible": "El ajuste ordenó las cuentas que ustedes rompieron durante años para mantener su fiesta populista.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 822.0,
+"fin_s": 850.0,
+"clip": "clip-am750-20261214-1859-0"
+},
+{
+"inicio": "14:21",
+"fin": "14:35",
+"quien": "el conductor",
+"cita": "cuando te tira el mercado se regula solo si se regula solo hasta que te ponen el pan dulce con frutas abrillantadas y a nadie le toca una se regula solo hay que llevarlo siempre para el lado de la comida",
+"tipo": "humor",
+"tema": "Chicana sobre el libre mercado",
+"por_que_explota": "Ataca conceptos económicos básicos del liberalismo usando lugares comunes navideños para rebajar la discusión a un nivel chabacano.",
+"respuesta_posible": "El mercado libre llena las góndolas que el control de precios de ustedes vació.",
+"nota": 7,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 861.0,
+"fin_s": 875.0,
+"clip": "clip-am750-20261214-1859-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

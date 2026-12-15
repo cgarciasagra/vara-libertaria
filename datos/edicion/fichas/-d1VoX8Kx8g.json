@@ -1,0 +1,124 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico sobre el significado de turro y su evolucion",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del debate sobre el concepto de turro en los realities"
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusion en el panel sobre la diferencia entre turro y gran hermano"
+  },
+  {
+   "t": 31,
+   "tramo": "escalada",
+   "que_pasa": "Analisis generacional sobre como cambio el significado de la palabra"
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "Broma sobre los jovenes y el idioma actual"
+  }
+ ],
+ "apertura": "Arranca con un plano general del estudio y la conductora hablando directo a camara, engancha con una comparacion absurda entre aerolineas low cost y realities.",
+ "cierre": "Termina con una frase ironica del panelista mayor sobre el significado de gran hermano y la evolucion del lenguaje.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 3,
+   "disparador": "La conductora dice perdon perdon tampoco los de gran hermano",
+   "preparacion": "Corte brusco al panel y acercamiento a la panelista de rojo",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "murmullo del panel",
+   "texto_pantalla": "PERDÓN PERDÓN TAMPOCO LOS DE GRAN HERMANO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Interrupcion tajante que contradice la idea anterior de golpe.",
+   "intensidad": 3
+  },
+  {
+   "t": 31,
+   "dur": 4,
+   "disparador": "El panelista con lentes verdes hace un gesto de negacion",
+   "preparacion": "Plano medio corto del panelista teorizando sobre el RKT",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas en estudio",
+   "texto_pantalla": "RKT SE ACTUALIZÓ",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre su aspecto formal y su intento de explicar jerga marginal.",
+   "intensidad": 3
+  },
+  {
+   "t": 53,
+   "dur": 4,
+   "disparador": "El panelista dice los giles cambian el idioma",
+   "preparacion": "Gesticulacion exagerada con lapicera en mano",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "bocina comica",
+   "texto_pantalla": "LOS GILES CAMBIAN EL IDIOMA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Insulto al pasar dicho con total naturalidad en television.",
+   "intensidad": 4
+  },
+  {
+   "t": 124,
+   "dur": 5,
+   "disparador": "Disputa cruzada entre el panelista mayor y el joven sobre quien dijo viejo",
+   "preparacion": "Cortes rapidos entre ambos discutiendo",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de confusion",
+   "texto_pantalla": "¿VOS ME DIJISTE VIEJO?",
+   "repeticiones": 0,
+   "funcion": "contradicion",
+   "por_que_da_gracia": "Pelea infantil en vivo sobre quien dijo que palabra.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica alegre de fondo estilo magazine que sube y baja segun el tono de la discusion.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con enfasis en las reacciones de los panelistas.",
+ "patrones": [
+  "Contraste generacional",
+  "escalada de gritos y chicanas entre panelistas",
+  "definiciones absurdas de terminos populares"
+ ],
+ "lo_mejor": "El momento en que el panelista mayor discute con el joven sobre la evolucion del lenguaje y terminan a los gritos.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco",
+   "in_nuestro_formato": "Zoom brusco a la cara de un dirigente opositor cuando dice una contradiccion economica evidente, sumando un texto ironico gigante.",
+   "con_un_afin": "Usar el zoom suave y con musica a favor para destacar una frase acertada de un diputado propio respaldando las medidas del gobierno."
+  }
+ ],
+ "id": "-d1VoX8Kx8g",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Ser turro, la nueva moda😗",
+ "fecha": "2026-09-08T15:00:24Z",
+ "vistas": 1862,
+ "likes": 25,
+ "comentarios": 0,
+ "dur": 103,
+ "url": "https://www.youtube.com/watch?v=-d1VoX8Kx8g",
+ "analizado": "2026-12-14T04:24:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

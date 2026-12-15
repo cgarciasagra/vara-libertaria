@@ -1,0 +1,88 @@
+{
+ "habla": true,
+ "contexto": "Axel Kicillof en una sesión de la Legislatura provincial (YTPH humorístico con recortes y efectos de video).",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 30,
+   "dur": 7,
+   "texto": "Para nosotros, gobernar es errar porque el mundo parece leel.",
+   "tema": "Gobernar y errar",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "Permite recortar la frase confesando que 'gobernar es errar' y que 'el mundo parece leer' de forma extraña.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 35,
+   "dur": 13,
+   "texto": "Este año el empleo el perdón el desempleo presentó un incremento acumulado del 4200,3% que alcanzó a pymes y mi y mi piquito",
+   "tema": "Aumento del desempleo",
+   "tipo": "furcio",
+   "dato": "Incremento acumulado del 4200,3%",
+   "por_que_sirve": "La cifra exagerada del 4200% y el tropiezo final con la palabra pymes y 'mi piquito' resultan absurdos y humorísticos.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 49,
+   "dur": 8,
+   "texto": "Hoy temprano antes de venir para acá se consiguió escuchen bien un ahorro de 38 pesos",
+   "tema": "Ahorro económico ridículo",
+   "tipo": "dato",
+   "dato": "Ahorro de 38 pesos",
+   "por_que_sirve": "Anunciar un ahorro fiscal de solo 38 pesos como gran logro contrasta fuertemente con la solemnidad del discurso.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 105,
+   "dur": 15,
+   "texto": "Para eso creamos una escuela de ton con dosentes sin finalizar el jardín de infantes para que todos y todas puedan terminar los estudios sin aprobar las materias",
+   "tema": "Escuelas sin finalizar",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "El recorte armado hace parecer que promueven estudiar sin terminar el jardín ni aprobar materias, útil para la crítica educativa.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 132,
+   "dur": 13,
+   "texto": "El gobierno pasado generó un desastre eso se acabó en nuestra gestión hubo 500 perdón no hubo 5000 días de paro increíble",
+   "tema": "Crítica al gobierno anterior",
+   "tipo": "acusacion",
+   "dato": "5000 días de paro",
+   "por_que_sirve": "Mencionar '5000 días de paro' en pocos años es una cifra disparatada producto del recorte del video.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 230,
+   "dur": 4,
+   "texto": "Recordemos que todos los días hay que ir al baño",
+   "tema": "Consejo cotidiano elemental",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "Un consejo insólito e irrelevante en medio de un discurso de apertura de sesiones legislativas.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "id": "EaUtMq61K9s",
+ "persona": "axel-kicillof",
+ "titulo": "[YTPH] Axel Kicillof no sabe leer",
+ "canal": "VIDEOCHROMA",
+ "fecha": "2023-06-30",
+ "vistas": 137300,
+ "dur": 181,
+ "url": "https://www.youtube.com/watch?v=EaUtMq61K9s",
+ "analizado": "2026-12-13T23:44:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

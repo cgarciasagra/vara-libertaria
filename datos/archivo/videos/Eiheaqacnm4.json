@@ -1,0 +1,53 @@
+{
+ "habla": true,
+ "contexto": "Plenario de la militancia kirchnerista en el Club Ferro (CABA), abril de 2023, en medio de la crisis económica y el renunciamiento de Alberto Fernández.",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 0,
+   "dur": 7,
+   "texto": "Esta ciudad, hermosa ciudad de Buenos Aires, también tendrá dentro de unos pocos meses la capacidad de poder ofrecer a sus ciudadanas y ciudadanos una opción superadora",
+   "tema": "elecciones en CABA",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Prometen una opción superadora en la Ciudad pero históricamente pierden las elecciones locales contra el PRO.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 146,
+   "dur": 12,
+   "texto": "Este Fondo Monetario Internacional que financió la campaña de Macri, con 45.000 millones de dólares, le prestó según el mismo presidente Macri la plata a la Argentina porque había una sequía.",
+   "tema": "deuda externa y FMI",
+   "tipo": "acusacion",
+   "dato": "45000 millones de dólares",
+   "por_que_sirve": "El relato K sobre la deuda ignorando los propios compromisos asumidos y renovados por su propio gobierno.",
+   "fuerza": 4,
+   "se_ve": false
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 322,
+   "dur": 28,
+   "texto": "Despido, que no aflojen, que no se desilusionen, que si algo no nos sale bien, no es porque estemos no pensando en la gente, sino porque a veces no todo sale como queremos.",
+   "tema": "gestión y errores",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Justificación de los pésimos resultados de gestión como meros tropiezos bienintencionados.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "Eiheaqacnm4",
+ "persona": "maximo-kirchner",
+ "titulo": "Máximo Kirchner cerró el plenario de la militancia “La Ciudad con Cristina”",
+ "canal": "Canal Siete Noticias",
+ "fecha": "2023-04-22",
+ "vistas": 18292,
+ "dur": 426,
+ "url": "https://www.youtube.com/watch?v=Eiheaqacnm4",
+ "analizado": "2026-12-14T00:24:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

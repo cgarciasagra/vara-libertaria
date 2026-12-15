@@ -1,0 +1,89 @@
+{
+ "es_informe": false,
+ "tema": "debate sobre taxiboys y lo mediatico en programa de tv",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentan tema de lo mediatico y taxiboys"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "discuten sobre si existen o no los taxiboys y los costos"
+  },
+  {
+   "t": 45,
+   "tramo": "escalada",
+   "que_pasa": "analizan el concepto y el significado de taxiboy"
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "bromas finales sobre contrataciones y cambio de sillas"
+  }
+ ],
+ "apertura": "arranca con pregunta directa sobre lo mediatico que engancha con un debate picaro",
+ "cierre": "termina entre risas y bromas de los panelistas sobre cambiarse de silla",
+ "chistes": [
+  {
+   "t": 18,
+   "dur": 5,
+   "disparador": "musica inesperada",
+   "preparacion": "corte musical festivo",
+   "recursos": [
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "cancion festiva",
+   "texto_pantalla": "",
+   "repeticiones": 1,
+   "funcion": "remate",
+   "por_que_da_gracia": "rompe el clima serio de repente con musica alegre",
+   "intensidad": 3
+  },
+  {
+   "t": 104,
+   "dur": 6,
+   "disparador": "discuten sobre cuanto pagan un ratito",
+   "preparacion": "gestos exagerados de sorpresa",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "risas del estudio",
+   "texto_pantalla": "pagan 200 lucas",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "el monto mencionado genera comicidad por lo especifico",
+   "intensidad": 4
+  }
+ ],
+ "musica": "musica de fondo de programa de tv y efectos puntuales",
+ "ritmo": "cambios rapidos cada pocos segundos con dialogos cruzados y risas",
+ "patrones": [
+  "interrupciones constantes",
+  "remates comicos entre panelistas",
+  "ironia"
+ ],
+ "lo_mejor": "el momento en que suena la musica festiva de sorpresa",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulado ironico",
+   "en_nuestro_formato": "usarlo con un dirigente opositor diciendo contradicciones economicas",
+   "con_un_afin": "destacar un acierto economico de nuestro lado con musica triunfal"
+  }
+ ],
+ "id": "D6JWAi7-zaA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Sin dirección🚖",
+ "fecha": "2026-10-02T01:13:56Z",
+ "vistas": 3184,
+ "likes": 70,
+ "comentarios": 1,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=D6JWAi7-zaA",
+ "analizado": "2026-12-14T02:00:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

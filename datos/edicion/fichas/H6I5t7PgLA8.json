@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "Debate televisivo sobre escotes y pezones en redes",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la ropa en televisión y redes"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión en el panel sobre el nivel de censura de las fotos"
+  },
+  {
+   "t": 23,
+   "tramo": "escalada",
+   "que_pasa": "Búsqueda desesperada del famoso pezón en la pantalla"
+  },
+  {
+   "t": 41,
+   "tramo": "remate",
+   "que_pasa": "Evelyn muestra su ropa interior para comparar"
+  },
+  {
+   "t": 60,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión sobre la libertad individual en el vestuario"
+  }
+ ],
+ "apertura": "Arranca directo con la conductora indignada por la censura a un pezón, marcando el tono absurdo del debate.",
+ "cierre": "Termina con una humorada entre las panelistas levantándose la ropa para mostrar corpiños, cerrando el informe con un gag visual.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 2,
+   "disparador": "Un panelista dice algo subido de tono y la conductora lo frena.",
+   "preparacion": "Plano medio del panelista hablando muy serio.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de comedia",
+   "texto_pantalla": "LA BOCA QUERIDO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la seriedad del tema y el reto al panelista.",
+   "intensidad": 3
+  },
+  {
+   "t": 24,
+   "dur": 5,
+   "disparador": "El panelista dice que no ve el pezón en la pantalla gigante.",
+   "preparacion": "Señalan la pantalla con una foto y nadie encuentra el detalle.",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Música de misterio baja",
+   "texto_pantalla": "PERO ¿DÓNDE ESTÁ?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La exageración de buscar un detalle microscópico en televisión abierta.",
+   "intensidad": 4
+  },
+  {
+   "t": 37,
+   "dur": 3,
+   "disparador": "Acercan la cámara a la pantalla para mostrar el punto exacto.",
+   "preparacion": "Señalando con el dedo la imagen pixelada de la foto de redes.",
+   "recursos": [
+    "zoom_brusco",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Zumbido de aumento",
+   "texto_pantalla": "EN LAS REDES",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Llevar el análisis periodístico al nivel de peritaje forense por un pezón.",
+   "intensidad": 4
+  },
+  {
+   "t": 128,
+   "dur": 5,
+   "disparador": "Evelyn se levanta el buzo en vivo para mostrar su remera.",
+   "preparacion": "Discuten si se trasluce o no la ropa interior.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de tensión",
+   "texto_pantalla": "AHORA SÍ",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El pase de comedia donde la panelista se arremanga en vivo para desmentir.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que acelera en los momentos de discusión.",
+ "ritmo": "Cambios de plano y gráficos cada 4 o 5 segundos, con aceleración hacia el final del informe.",
+ "patrones": [
+  "Escalada desde una charla seria hasta el absurdo total",
+  "Uso de zoom brusco para remarcar caras de desconcierto",
+  "Texto en pantalla sincronizado con los gritos del panel"
+ ],
+ "lo_mejor": "Cuando buscan con lupa el pezón en la pantalla gigante como si fuera un caso policial.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + texto_pantalla + grafico_sobreimpreso",
+   "en_nuestro_formato": "Un dirigente opositor dice 'nosotros bajamos la inflación' y se le hace un zoom brusco a la cara con contador de inflación acumulada.",
+   "con_un_afin": "Un diputado oficialista explica un proyecto y se usan subtítulos claros para remarcar su acierto económico."
+  }
+ ],
+ "id": "H6I5t7PgLA8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Lo que genera un pezón😝",
+ "fecha": "2026-07-08T14:00:00Z",
+ "vistas": 351,
+ "likes": 10,
+ "comentarios": 0,
+ "dur": 102,
+ "url": "https://www.youtube.com/watch?v=H6I5t7PgLA8",
+ "analizado": "2026-12-14T09:01:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,59 @@
+{
+"id": "observador-20261210-153413",
+"fecha": "2026-12-10T15:34:13-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 10/12 a las 15:33",
+"resumen": "En este tramo del programa se conversa informalmente sobre juguetes, juegos de mesa tradicionales y la dificultad de coordinar juntadas de fin de año con amigos y familia. Hacia el final, se leen mensajes de oyentes y se repasan los principales títulos informativos de la tarde.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una oyente",
+"un oyente"
+],
+"argumentos": [
+{
+"tesis": "La industria local de juegos de mesa en Argentina tiene un nivel de producción destacado a pesar de la coyuntura.",
+"quien": "un columnista",
+"postura": "neutral",
+"datos_citados": [
+"El Uno se produce en Argentina a través de la fábrica Ruibal"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:21",
+"fin": "16:57",
+"quien": "el conductor",
+"cita": "Creo que a Majul le mandé el año pasado. Pero solo de compromiso. Cero corazón.",
+"tipo": "chicana",
+"tema": "mensajes navideños de compromiso",
+"por_que_explota": "Genera gracia y complicidad por la sinceridad brutal y la chicana directa hacia la figura de Luis Majul.",
+"respuesta_posible": "¡El sincericidio de fin de año que todos pensamos pero nadie se anima a decir al aire!",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 981.0,
+"fin_s": 1017.0,
+"clip": "clip-observador-20261210-1534-0"
+},
+{
+"inicio": "15:21",
+"fin": "15:51",
+"quien": "un oyente",
+"cita": "yo tengo ganas de juntarme con mis amigos y hay uno que siempre va de la casa y hijo nos juntamos pero nosotros cuatro nomás el resto hace dos años no aparece y se joda tu casa, tus reglas",
+"tipo": "dato",
+"tema": "organización de juntadas y filtros de amigos",
+"por_que_explota": "Identifica a cualquiera que esté sufriendo para armar una cena de fin de año y expone la regla de oro: 'tu casa, tus reglas'.",
+"respuesta_posible": "Claro que sí, fin de año se pasa solo con los que bancan todo el año.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 921.0,
+"fin_s": 951.0,
+"clip": "clip-observador-20261210-1534-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

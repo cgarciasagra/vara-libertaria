@@ -1,0 +1,134 @@
+{
+ "habla": true,
+ "contexto": "Programa El Destape Sin Fin, con Roberto Navarro y panelistas en estudio, analizando el discurso de Cristina Kirchner",
+ "dichos": [
+  {
+   "persona": "roberto-navarro",
+   "t": 28,
+   "dur": 15,
+   "texto": "A mí me resultó muy emotivo lo que pasó en el CCK, porque las cosas que han dicho el resto de los líderes sobre Cristina, merecida",
+   "tema": "Discurso en el CCK",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra la devoción oficialista hacia Cristina Kirchner",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 2898,
+   "dur": 33,
+   "texto": "La estigmatización también tiene y esta persecución también tiene otro objetivo. No es solamente el de volver a imponer volver a imponer un modelo económico",
+   "tema": "Objetivo de la persecución judicial",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Instala la idea de persecución política",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 2933,
+   "dur": 26,
+   "texto": "¿Quién se va a animar otra vez a, por ejemplo, tareas como la de recuperar Aerolíneas Argentinas, o recuperar YPF",
+   "tema": "Gestión de empresas públicas",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Reivindica estatizaciones pasadas frente a causas judiciales",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 2984,
+   "dur": 25,
+   "texto": "Esto no es tarea de una persona. Esto es tarea de una sociedad y de fuerzas populares nacionales y democráticas",
+   "tema": "Responsabilidad política colectiva",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Busca diluir responsabilidades personales en un colectivo",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 3016,
+   "dur": 24,
+   "texto": "Esas cosas no las hizo solas. Había habido antes una creación de pueblo que la apoyaba, ¿no?",
+   "tema": "Apoyo popular",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Apela a la mística militante",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 3295,
+   "dur": 28,
+   "texto": "Nos enfrentamos a la corrupción en el extranjero, lo que socaba la seguridad, permite las organizaciones criminales transnacionales y genera desventajas",
+   "tema": "Corrupción en el extranjero",
+   "tipo": "cita",
+   "dato": "",
+   "por_que_sirve": "Cita documentos oficiales de Estados Unidos para argumentar doble moral",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 3400,
+   "dur": 30,
+   "texto": "La corrupción subvierte los mercados abiertos e impide la capacidad de las compañías estadounidenses para competir",
+   "tema": "Estrategia de seguridad nacional EEUU",
+   "tipo": "cita",
+   "dato": "",
+   "por_que_sirve": "Utiliza documentos norteamericanos para sostener su teoría de la persecución",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 4016,
+   "dur": 35,
+   "texto": "La decisión de poner a Alberto presidente fue una decisión condicionada, por esa misma situación",
+   "tema": "Condicionamientos políticos",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Reconoce condicionamientos políticos en la fórmula de 2019",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "roberto-navarro",
+   "t": 13,
+   "dur": 3,
+   "texto": "Risa socarrona y asentimiento durante el pase",
+   "tipo": "gesto",
+   "que_pasa": "Sonríe y asiente con complicidad en el estudio",
+   "por_que_da_gracia": "Muestra complicidad automática ante consignas partidarias",
+   "fuerza": 3
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 2849,
+   "dur": 6,
+   "texto": "Frunce los labios y hace un gesto ampuloso diciendo 'hermano'",
+   "tipo": "gesto",
+   "que_pasa": "Exclama 'hermano' con tono indignado y teatral",
+   "por_que_da_gracia": "El acting exagerado parece sacado de una obra dramática",
+   "fuerza": 4
+  }
+ ],
+ "id": "Tm5Eex2p8zQ",
+ "persona": "roberto-navarro",
+ "titulo": "Lo que dejó el discurso de Cristina en el CCK | El pase Navarro Caballero",
+ "canal": "El Destape",
+ "fecha": "2023-03-22",
+ "vistas": 21366,
+ "dur": 2562,
+ "url": "https://www.youtube.com/watch?v=Tm5Eex2p8zQ",
+ "analizado": "2026-12-15T12:30:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

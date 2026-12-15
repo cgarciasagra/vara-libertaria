@@ -1,0 +1,132 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Juan Cabandié en el Colegio Nacional de Buenos Aires (CNBA) sobre su historia y su paso al peronismo (2023).",
+ "dichos": [
+  {
+   "persona": "juan-cabandie",
+   "t": 914,
+   "dur": 8,
+   "texto": "Yo era peronista, ah, ¿eras peronista? Sí, desde sexto grado. Era peronista, sí, no sé por qué.",
+   "tema": "Peronismo desde sexto grado",
+   "tipo": "defensa",
+   "dato": "Era peronista desde sexto grado",
+   "por_que_sirve": "Demuestra una adhesión dogmática e inexplicable desde la infancia, ideal para chicanas sobre el relato.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 1419,
+   "dur": 8,
+   "texto": "Me enteré de que mi viejo trabajaba en Defensa 143, ¿no? Tremendo, acá a la vuelta. Sí, el Telintel",
+   "tema": "El viejo en Telintel",
+   "tipo": "dato",
+   "dato": "Trabajaba en Defensa 143",
+   "por_que_sirve": "Conexión rebuscada entre su historia familiar y la empresa estatal, típica narrativa militante.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 2231,
+   "dur": 8,
+   "texto": "Yo puedo decir que en Cuba me volví el peronismo. Es una anécdota personal, linda.",
+   "tema": "Volverse peronista en Cuba",
+   "tipo": "defensa",
+   "dato": "Se hizo peronista en Cuba",
+   "por_que_sirve": "La contradicción de volverse peronista en una dictadura comunista es perfecta para los trolls.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 4019,
+   "dur": 10,
+   "texto": "Yo te garantizo que si gano vas a cobrar en dólares.",
+   "tema": "Garantía de cobrar en dólares",
+   "tipo": "promesa",
+   "dato": "Garantizaba cobrar en dólares si ganaba",
+   "por_que_sirve": "Promesas incumplibles de campaña que el archivo destruye con la realidad económica.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 4310,
+   "dur": 7,
+   "texto": "Las mejores ideas son las que se llevan a cabo. Y para llevar a cabo las ideas, necesitas juntar muchas voluntades",
+   "tema": "Juntar voluntades para las ideas",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Frase de manual de autoayuda política vacía de contenido, ideal para recortar y burlarse.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 4646,
+   "dur": 7,
+   "texto": "Los sentimientos son mucho más que las emociones. Las emociones son efímeras y los sentimientos son para toda la vida.",
+   "tema": "Sentimientos versus emociones",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Se pone filosófico y termina diciendo una obviedad incomprobable, perfecta para memes.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 5357,
+   "dur": 7,
+   "texto": "El que gana, conduce; el que pierde, acompaña, ¿no? Entonces yo dije, bueno, hay que acercarse a Menem.",
+   "tema": "Acercarse a Menem",
+   "tipo": "chicana",
+   "dato": "Había que acercarse a Menem porque ganó",
+   "por_que_sirve": "Pragmatismo puro y oportunismo político contado sin filtro, ideal para exponer la especulación.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 7323,
+   "dur": 10,
+   "texto": "Yo trabajaba en Telefónica, Telefónica Argentina, calle Defensa 143, sede de Telefónica Argentina. Después de muchos años me enteré de que mi viejo trabajaba en Defensa 143.",
+   "tema": "Coincidencia laboral con el padre",
+   "tipo": "dato",
+   "dato": "Trabajaba en la misma dirección que su padre",
+   "por_que_sirve": "Relato novelesco y casualidades forzadas que parecen armadas para la tribuna.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "juan-cabandie",
+   "t": 2217,
+   "dur": 5,
+   "tipo": "frase_absurda",
+   "que_pasa": "Cabandié dice 'un cubano me hizo peronista' con total seriedad y gestos ampulosos.",
+   "por_que_da_gracia": "Es el título del video y la máxima contradicción ideológica explicada con naturalidad.",
+   "fuerza": 5
+  },
+  {
+   "persona": "juan-cabandie",
+   "t": 4220,
+   "dur": 6,
+   "tipo": "gestos",
+   "que_pasa": "Dice 'yo te garantizo que si gano vas a cobrar en dólares' señalando a cámara con convicción.",
+   "por_que_da_gracia": "La seguridad con la que promete algo imposible es oro puro para el archivo opositor.",
+   "fuerza": 5
+  }
+ ],
+ "id": "vZWmGMvhAxI",
+ "persona": "juan-cabandie",
+ "titulo": "\"Un cubano me hizo peronista\": entrevista a JUAN CABANDIÉ en el CNBA",
+ "canal": "Oligarcas de la Nada",
+ "fecha": "2023-04-27",
+ "vistas": 371,
+ "dur": 5143,
+ "url": "https://www.youtube.com/watch?v=vZWmGMvhAxI",
+ "analizado": "2026-12-15T00:20:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

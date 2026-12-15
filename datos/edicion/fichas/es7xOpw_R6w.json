@@ -1,0 +1,129 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico sobre MasterChef en la television",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Comentario inicial sobre figuras sumisas en la television."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusion en el panel sobre chupamedias y trato al jurado."
+  },
+  {
+   "t": 23,
+   "tramo": "escalada",
+   "que_pasa": "Comentarios cruzados sobre el programa y los platos."
+  },
+  {
+   "t": 48,
+   "tramo": "remate",
+   "que_pasa": "Debate sobre sabor de platos y emplatado con humor."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Cierre de la discusion con humor sobre la cocinera"
+  }
+ ],
+ "apertura": "Arranca con un paneo del panel y una frase polemica de la conductora sobre las figuras sumisas, generando atencion inmediata.",
+ "cierre": "Termina con risas generales del panel rematando la discusion sobre el rol de los cocineros y jurados.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "Grandes figuras de repente son sumisas tratando de chuparle las medias al jurado",
+   "preparacion": "Primer plano de la conductora hablando con expresion exagerada",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "efecto risas",
+   "texto_pantalla": "SON SUMISAS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la grandeza de las figuras con su actitud servil descrita de forma comica",
+   "intensidad": 3
+  },
+  {
+   "t": 8,
+   "dur": 4,
+   "disparador": "Al jurado... si si es verdad obvio",
+   "preparacion": "Corte rapido entre panelistas respondiendo",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "AL JURADO",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La afirmacion rotunda y rapida genera comedia en grupo",
+   "intensidad": 2
+  },
+  {
+   "t": 23,
+   "dur": 5,
+   "disparador": "Vi todo el programa por primera vez en mi vida",
+   "preparacion": "Panelista gesticulando con enfasis sobre su sacrificio",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto comico",
+   "texto_pantalla": "VI TODO EL PROGRAMA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Exagera el esfuerzo hecho para ver un programa de television",
+   "intensidad": 4
+  },
+  {
+   "t": 104,
+   "dur": 3,
+   "disparador": "Tiene buen lomo Migliori que decia",
+   "preparacion": "Panelista interrumpiendo con gesto ampuloso",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "TIENE BUEN LOMO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Cambia de tema de manera absurda hacia el fisico del cocinero",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica de fondo tipo magazine televisivo con golpes de efecto puntuales en los remates.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con enfasis en reacciones del panel.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de interrupciones",
+  "reaccion exagerada del panel"
+ ],
+ "lo_mejor": "El momento en que el panelista confiesa haber visto todo el programa por primera vez con tono epico.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Zoom brusco a un opositor diciendo que 'ahora si importa la inflacion' con subtitulo ironico gigante resaltando su contradiccion temporal",
+   "con_un_afin": "Usarlo con un legislador propio resaltando un logro economico con musica triunfal y subtitulo aprobatorio"
+  }
+ ],
+ "id": "es7xOpw_R6w",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Servilleta al cuello🤤",
+ "fecha": "2026-09-30T00:13:31Z",
+ "vistas": 2233,
+ "likes": 33,
+ "comentarios": 0,
+ "dur": 94,
+ "url": "https://www.youtube.com/watch?v=es7xOpw_R6w",
+ "analizado": "2026-12-14T04:21:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

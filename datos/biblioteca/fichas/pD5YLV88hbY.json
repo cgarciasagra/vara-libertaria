@@ -1,0 +1,103 @@
+{
+ "tema": "El encendido del árbol de Navidad y pesebre en la Plaza de San Pedro, Vaticano.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "EL VATICANO ENCENDIÓ SU ÁRBOL Y PESERBE PARA CELEBRAR LA NAVIDAD",
+  "visual": "Vista nocturna de la Basílica de San Pedro y el obelisco iluminado.",
+  "tipo": "otro",
+  "por_que_engancha": "Muestra el inicio festivo de la Navidad en el Vaticano con tomas nocturnas impactantes."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Vista panorámica del Vaticano con texto explicativo inicial."
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Operarios desvelan las figuras a escala real del pesebre."
+  },
+  {
+   "seg": 28,
+   "funcion": "escalada",
+   "que_pasa": "Encendido de la estrella y las luces azules del árbol navideño."
+  },
+  {
+   "seg": 43,
+   "funcion": "cierre",
+   "que_pasa": "Plano aéreo general de la Plaza de San Pedro con la multitud y el árbol iluminado."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 51,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Sin voz narrativa; ambientado con música instrumental navideña."
+ },
+ "recursos": [
+  "Música instrumental de fondo",
+  "Tomas aéreas nocturnas",
+  "Revelado en vivo de figuras del pesebre",
+  "Texto explicativo en los primeros segundos"
+ ],
+ "tono": "Solemne, emotivo y festivo.",
+ "remate": "Plano aéreo del pino de Navidad iluminado en San Pedro.",
+ "que_comentan": "Devotos enviando bendiciones frente a críticos que cuestionan la opulencia o el origen pagano del árbol.",
+ "formula": "Tomas solemnes de eventos navideños + música emotiva sin voz en off.",
+ "por_que_funciono": "Aprovecha el espíritu festivo global y despierta debates religiosos o de gasto institucional.",
+ "chicanas": [],
+ "transcripcion": "[0:00] [Música instrumental navideña sin diálogo ni voz hablada hasta el final 0:51]",
+ "publico": {
+  "que_dispara": "El contraste entre la tradición religiosa, la decoración suntuosa y los símbolos navideños.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Críticos de la Iglesia y creyentes puristas",
+    "que_los_enoja": "El costo decorativo frente a la pobreza, o el uso de símbolos considerados paganos",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Expresan oraciones, bendiciones y devoción al Niño Jesús.",
+  "pelea": "El origen pagano o cristiano del árbol de Navidad y el gasto en ornamentación.",
+  "palabras_del_publico": [
+   "Amén",
+   "Pagano",
+   "Cínicos",
+   "Bendiciones",
+   "Pesebre del terror"
+  ],
+  "que_se_comparte": "La imagen del árbol encendido y la devoción navideña.",
+  "humor": "Comentarios irónicos sobre la apariencia del pesebre."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Ninguna",
+  "encuadre": "Plano medio de la cima del árbol con la estrella encendida",
+  "colores": "Fondo negro nocturno con luces azules brillante y logo rojo de A24",
+  "recursos": [
+   "Logo A24",
+   "Crédito de Reuters"
+  ],
+  "por_que_hace_tocar": "Destaca la brillante estrella navideña en contraste con el fondo nocturno."
+ },
+ "id": "pD5YLV88hbY",
+ "canal": "A24",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "🎄✨EL VATICANO ENCENDIÓ SU ÁRBOL Y PESEBRE PARA CELEBRAR LA NAVIDAD",
+ "fecha": "2026-12-08T13:00:59Z",
+ "vistas": 18012,
+ "likes": 743,
+ "comentarios": 41,
+ "dur": 52,
+ "formato": "corto",
+ "x": 2.59,
+ "x_debate": 1.64,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 26,
+ "url": "https://www.youtube.com/watch?v=pD5YLV88hbY",
+ "analizado": "2026-12-13T06:42:27-03:00",
+ "modelo": "gemini-3.5-flash"
+}

@@ -1,0 +1,87 @@
+{
+"id": "mitre-20261214-090428",
+"fecha": "2026-12-14T09:04:28-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 14/12 a las 09:04",
+"resumen": "En el programa se analizan temas financieros y de mercados internacionales, la coyuntura política de la provincia de Buenos Aires y el peronismo con el analista Daniel Bilota, además de repasar títulos judiciales e internacionales.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"María (columnista)",
+"Daniel Bilota (entrevistado)",
+"Gaby (columnista)",
+"Juan (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El peronismo no irá a internas y definirá sus candidaturas por acuerdo debido a la suspensión de las PASO.",
+"quien": "Daniel Bilota",
+"postura": "neutral",
+"datos_citados": [
+"suspensión de las PASO"
+]
+},
+{
+"tesis": "Axel Kicillof es un antagonista ideal para Javier Milei pero tiene un techo muy alto de rechazo en el voto no peronista.",
+"quien": "Daniel Bilota",
+"postura": "neutral",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "06:48",
+"fin": "07:09",
+"quien": "Daniel Bilota",
+"cita": "El que ponga el candidato porque no va a haber interno va a ser el que conduzca el peronismo. O sea, para vos no va a haber interna en el peronismo? No, yo creo que el peronismo esto lo tiene más o menos claro desde febrero cuando también estaba claro que el gobierno iba a poder suspender las PASO, algo que seguramente ocurrirá esta semana, y están discutiendo, creo que va a ser en una mesa de acuerdo, no va a haber interno.",
+"tipo": "dato",
+"tema": "Suspensión de las PASO y armados electorales del peronismo",
+"por_que_explota": "Muestra cómo la oposición opera por acuerdos de cúpula y da por sentada la suspensión de las PASO, confirmando la debilidad de sus internas.",
+"respuesta_posible": "Se alinean entre gallos y medianoche porque no tienen volumen democrático para competir en libertad.",
+"nota": 8,
+"linea": 8,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 408.0,
+"fin_s": 429.0,
+"clip": "clip-mitre-20261214-0904-0"
+},
+{
+"inicio": "07:33",
+"fin": "07:51",
+"quien": "Daniel Bilota",
+"cita": "Yo creo que es un antagonista ideal para Milley precisamente por las ideas que Axel defiende Y me parece que vos para ganarle a mi ley tenés que traer una porción del voto no peronista a alguien tan ideologizado como Kicillof. Eso me parece que lo tiene muy difícil.",
+"tipo": "analisis",
+"tema": "Incapacidad electoral de Kicillof frente a Milei",
+"por_que_explota": "Explica con claridad por qué el kirchnerismo duro con Kicillof a la cabeza tiene techo electoral y no puede seducir al votante moderado.",
+"respuesta_posible": "Kicillof espanta al votante independiente con su modelo empobrecedor.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 453.0,
+"fin_s": 471.0,
+"clip": "clip-mitre-20261214-0904-1"
+},
+{
+"inicio": "08:35",
+"fin": "08:46",
+"quien": "Daniel Bilota",
+"cita": "Para mí la fórmula que el peronismo podría enarbolar para tener alguna posibilidad de ganarle a mi ley es con Natalia de la Sota y Juan Manuel Olmos.",
+"tipo": "anuncio",
+"tema": "Especulación sobre fórmula presidencial opositora",
+"por_que_explota": "Propone una fórmula presidencial alternativa del peronismo no K/dialoguista que sorprende a la mesa por lo inusual.",
+"respuesta_posible": "Buscan disfrazarse de moderados pero son la misma casta de siempre con Olmos atrás.",
+"nota": 7,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 515.0,
+"fin_s": 526.0,
+"clip": "clip-mitre-20261214-0904-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,88 @@
+{
+ "habla": true,
+ "contexto": "Honorable Cámara de Diputados de la Nación, sesión informativa del 29 de marzo de 2023, discurso del diputado oficialista Carlos Heller respondiendo al jefe de Gabinete Agustín Rossi.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 31,
+   "dur": 7,
+   "texto": "No estoy de acuerdo que el discurso del odio empezó en el 2008.",
+   "tema": "Discurso del odio en Argentina",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Minimiza la violencia política aludiendo a episodios históricos personales para relativizar discursos actuales.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 220,
+   "dur": 15,
+   "texto": "La emisión monetaria entre febrero de este año y febrero del año pasado fue 39,76, bastante menos que la mitad de la inflación.",
+   "tema": "Emisión monetaria e inflación",
+   "tipo": "dato",
+   "dato": "39.76% de emisión interanual",
+   "por_que_sirve": "Contrasta con la explosión inflacionaria posterior y la visión monetarista clásica de que la emisión genera inflación.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 250,
+   "dur": 10,
+   "texto": "Y el ilegal, porque eso de blue, perdónenme, yo no lo uso porque ese es un esfuerzo que hacen los que generan los mercados ilegales.",
+   "tema": "Dólar blue e ilegalidad",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Muestra el rechazo oficial al término 'blue' mientras la brecha cambiaria y la inflación escalaban sin control.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 680,
+   "dur": 14,
+   "texto": "Más del 50% del costo previsional es cubierto con impuestos, es decir con la solidaridad social que hace que de lo que toda la ciudadanía aporta...",
+   "tema": "Sustentabilidad del sistema previsional",
+   "tipo": "definicion",
+   "dato": "Más del 50% cubierto por impuestos",
+   "por_que_sirve": "Admite que el sistema previsional es financieramente inviable por sí mismo y depende de la recaudación general.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 904,
+   "dur": 15,
+   "texto": "Muchos de ellos no pagaron impuesto, pero ganaron a la Argentina. La Argentina parece un muy buen país para ganar, pero no para tenerla.",
+   "tema": "Capitales y ganancia en Argentina",
+   "tipo": "acusacion",
+   "dato": "400 mil millones de dólares fuera del sistema",
+   "por_que_sirve": "Critica a los capitales externos y nacionales mientras el gobierno sufría una escasez extrema de reservas en el Banco Central.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "carlos-heller",
+   "t": 252,
+   "dur": 7,
+   "tipo": "enojo",
+   "texto": "",
+   "que_pasa": "Heller se indigna con la denominación del dólar blue y pide perdón con una sonrisa irónica.",
+   "por_que_da_gracia": "Su tono sermoneador y despectivo sobre el dólar paralelo choca con la realidad cambiaria del país.",
+   "fuerza": 3
+  }
+ ],
+ "id": "SYGN5ooJbBE",
+ "persona": "carlos-heller",
+ "titulo": "Diputado Heller, Carlos - Sesión Informativa 29-03-2023",
+ "canal": "Honorable Cámara de Diputados de la Nación",
+ "fecha": "2023-03-29",
+ "vistas": 3631,
+ "dur": 609,
+ "url": "https://www.youtube.com/watch?v=SYGN5ooJbBE",
+ "analizado": "2026-12-14T21:56:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

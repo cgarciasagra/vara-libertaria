@@ -1,0 +1,112 @@
+{
+ "tema": "Baja convocatoria en un acto político de Javier Milei en Rosario",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¡¡MILEI HIZO UN ACTO EN ROSARIO Y NO FUE NI EL LORO!!",
+  "visual": "Vista cenital en blanco y negro de un grupo muy reducido de personas reunidas en una esquina y calles con poco movimiento.",
+  "tipo": "humor",
+  "por_que_engancha": "Usa una frase coloquial exagerada ('no fue ni el loro') combinada con una imagen aérea contundente que ridiculiza la convocatoria de una figura política relevante."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Logo del canal y entrada con placa de texto en pantalla y audio burlón."
+  },
+  {
+   "seg": 3,
+   "funcion": "prueba",
+   "que_pasa": "Muestra video cenital en blanco y negro de un grupo escaso de personas en la calle."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 58,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "narrador burlón y socarrón"
+ },
+ "recursos": [
+  "video cenital",
+  "filtro blanco y negro",
+  "título inferior en placa brillante",
+  "efecto de sonido humorístico"
+ ],
+ "tono": "burlesco, irónico, crítico",
+ "remate": "REVOLUCIÓN POPULAR",
+ "que_comentan": "Los seguidores del canal celebran la baja convocatoria y critican duramente a Milei, mientras que simpatizantes opositores cuestionan la veracidad del video.",
+ "formula": "titulo exagerado y burlón + video aéreo corto mostrando poca gente + cierre con marca de agua partidaria",
+ "por_que_funciono": "Aprovecha la debilidad visual del adversario (poca gente reunida), usa un tono humorístico directo y apela a la validación rápida mediante una toma cenital.",
+ "chicanas": [
+  {
+   "texto": "¡¡MILEI HIZO UN ACTO EN ROSARIO Y NO FUE NI EL LORO!!",
+   "autor": "Canal Revolución Popular",
+   "blanco": "Javier Milei",
+   "minuto": "0:03",
+   "contexto": "Cobertura de un acto político en Rosario",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa una expresión popular para ridiculizar el tamaño del público presente."
+  }
+ ],
+ "transcripcion": "[0:03] ¡¡Milei hizo un acto en Rosario y no fue ni el loro!!",
+ "afirmaciones": [
+  {
+   "texto": "Milei hizo un acto en Rosario y no fue nadie.",
+   "quien": "Revolución Popular",
+   "minuto": "0:03",
+   "dato": "Afluencia mínima de personas en la vía pública",
+   "se_puede_contrastar": true,
+   "con_que": "Registros oficiales del evento, transmisiones completas o cobertura de otros medios sobre la misma convocatoria."
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El acto político de Javier Milei en Rosario tuvo una convocatoria extremadamente baja.",
+   "quien": "Revolución Popular",
+   "datos_citados": [
+    "Imágenes cenitales de la manifestación"
+   ]
+  }
+ ],
+ "id": "y0tmRqBlY30",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "¡¡Milei hizo un acto en Rosario y no fue ni el loro!!",
+ "fecha": "2026-12-06T00:06:57Z",
+ "vistas": 130099,
+ "likes": 1970,
+ "comentarios": 662,
+ "dur": 61,
+ "formato": "corto",
+ "x": 15.14,
+ "x_debate": 1.87,
+ "url": "https://www.youtube.com/watch?v=y0tmRqBlY30",
+ "analizado": "2026-12-11T00:16:53-03:00",
+ "modelo": "gemini-3.5-flash-lite",
+ "comentarios_leidos": 40,
+ "publico": {
+  "que_dispara": "La baja convocatoria y la poca gente presente en el acto político de Javier Milei en Rosario.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores y ciudadanos afectados por la crisis económica",
+    "que_los_enoja": "Las medidas económicas del gobierno, el ajuste, el aumento de la pobreza, la caída del poder adquisitivo, la falta de servicios básicos y la supuesta entrega de oro a los ingleses.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan de la baja asistencia, afirman que llevaron gente en micros pagos con dinero del Estado y mencionan que el acto estuvo prácticamente vacío.",
+  "pelea": "Discuten sobre la cantidad real de asistentes al acto, si la gente fue pagada con colectivos o si se trató de un fracaso total de convocatoria.",
+  "palabras_del_publico": [
+   "farsante",
+   "miseria",
+   "DESPIERTE ARGENTINA",
+   "MAL ADMINISTRADOR",
+   "LIBERMANTENIDOS",
+   "Cinco gatos locos",
+   "gobierno nefasto",
+   "la nuestra"
+  ],
+  "que_se_comparte": "La burla sobre la soledad del presidente en el evento y la comparación con la falta de apoyo popular.",
+  "humor": "Chistes ironizando con que 'no fue ni el loro', comparaciones escatológicas ('soretes en el inodoro', 'estreñimiento'), y burlas sobre la ausencia de personajes como Trump o el payaso Plim Plim."
+ }
+}

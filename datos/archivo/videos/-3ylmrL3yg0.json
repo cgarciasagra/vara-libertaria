@@ -1,0 +1,64 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en Senado TV el 1 de marzo de 2023, día de la apertura de sesiones ordinarias.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 9,
+   "dur": 21,
+   "texto": "A mí me pareció un discurso excelente, completo, como corresponde al informe del Estado de la Nación, porque uno a veces pierde la perspectiva, pero este es un evento institucional, yo diría de los más importantes que tiene la vida política de una nación.",
+   "tema": "Balance del discurso presidencial",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Elogia desmedidamente un informe de gestión en plena crisis económica e inflacionaria.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 137,
+   "dur": 11,
+   "texto": "Estamos celebrando 40 años de democracia, pero tenemos que construir igualdad, y construir igualdad requiere, entre otras cosas, leyes que defiendan a aquellos que necesitan de la protección del Estado.",
+   "tema": "Democracia e igualdad",
+   "tipo": "defesa",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Discurso repetitivo sobre la igualdad mientras crecía la pobreza.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 232,
+   "dur": 26,
+   "texto": "Para eso hace falta más universidades, para eso hace falta más escuelas, para eso hace falta mejores caminos, para eso hace falta más agua potable, para eso hace falta más gas, para eso hace falta todo lo que hoy se estuvo reseñando.",
+   "tema": "Obras y necesidades públicas",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Enumera una larga lista de necesidades básicas insatisfechas prometiendo un Estado presente que nunca cumplió.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "carlos-heller",
+   "t": 104,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Heller interrumpe la idea para mirar un libro y hojearlo en cámara de forma un poco torpe.",
+   "por_que_da_gracia": "El momento de pausa buscando el libro en plena entrevista parece un sketch cómico.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "id": "-3ylmrL3yg0",
+ "persona": "carlos-heller",
+ "titulo": "2023 03 01 - Carlos Heller en Senado TV - Apertura de Sesiones Ordinarias del Parlamento",
+ "canal": "Carlos Heller",
+ "fecha": "2023-03-13",
+ "vistas": 54,
+ "dur": 194,
+ "url": "https://www.youtube.com/watch?v=-3ylmrL3yg0",
+ "analizado": "2026-12-14T22:07:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

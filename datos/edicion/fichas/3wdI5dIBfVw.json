@@ -1,0 +1,90 @@
+{
+ "es_informe": false,
+ "tema": "Debate en panel de TV sobre despido en programa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre un despido por un error en vivo."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Cruce intenso entre panelistas sobre la responsabilidad de los conductores."
+  },
+  {
+   "t": 60,
+   "tramo": "escalada",
+   "que_pasa": "Aumenta la tensión y los gritos cruzados en la mesa."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión del debate con opiniones encontradas sobre la ética periodística."
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido y comentarios cruzados sobre una noticia de actualidad, generando intriga inmediata.",
+ "cierre": "Termina con una reflexión final de un panelista veterano que sintetiza la postura general del programa.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "Gestos exagerados de la panelista contando el chisme",
+   "preparacion": "Plano medio de la panelista gesticulando con energía",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "murmullo de estudio",
+   "texto_pantalla": "EL MENSAJE AL GRUPO DE WHATSAPP",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Resalta la dramatización excesiva de una situación cotidiana de trabajo.",
+   "intensidad": 3
+  },
+  {
+   "t": 18,
+   "dur": 4,
+   "disparador": "Defensa apasionada sobre la empatía de los conductores",
+   "preparacion": "Primer plano de la panelista hablando a cámara de forma directa",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "ninguno",
+   "texto_pantalla": "NICO OCCHIATO SE LAVÓ LAS MANOS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad del tema con la metáfora informal de lavarse las manos.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión de fondo tipo magazine televisivo que sube de volumen en los momentos de discusión.",
+ "ritmo": "Dinámico, con cortes rápidos entre los distintos panelistas cada 3 a 5 segundos.",
+ "patrones": [
+  "cruce de opiniones cruzadas",
+  "defensa y ataque constante entre panelistas",
+  "primeros planos exagerados para marcar reacciones"
+ ],
+ "lo_mejor": "El momento en que la panelista gesticula fuertemente defendiendo al conductor, capturando perfectamente el clima de debate de programa de espectáculos.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Hacer zoom a un dirigente opositor diciendo una contradicción económica con un texto irónico gigante en pantalla.",
+   "con_un_afin": "Mostrar a un diputado oficialista explicando con claridad un proyecto, usando el recurso para remarcar su acierto frente a la oposición."
+  }
+ ],
+ "id": "3wdI5dIBfVw",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El juicio del siglo👨‍⚖️",
+ "fecha": "2026-06-23T00:58:35Z",
+ "vistas": 15294,
+ "likes": 402,
+ "comentarios": 50,
+ "dur": 100,
+ "url": "https://www.youtube.com/watch?v=3wdI5dIBfVw",
+ "analizado": "2026-12-13T22:22:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,77 @@
+{
+ "es_informe": false,
+ "tema": "Debate humorístico en panel sobre declaraciones de personaje",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista discute con tono exaltado sobre declaraciones polémicas."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Intervenciones cruzadas de distintos panelistas debatiendo el tema."
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Aumenta la tensión y los chistes internos en la mesa."
+  },
+  {
+   "t": 50,
+   "tramo": "remate",
+   "que_pasa": "Conclusión humorística del debate con intercambio de opiniones."
+  },
+  {
+   "t": 100,
+   "tramo": "cierre",
+   "que_pasa": "Cierre de la discusión con ironía y risas generales."
+  }
+ ],
+ "apertura": "Arranca con un primer plano cerrado a un panelista gesticulando de forma intensa y cómica, generando enganche inmediato por la exageración.",
+ "cierre": "Termina con risas generales en el estudio tras un comentario irónico que sintetiza el tono humorístico del debate.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "Gestos exagerados y tono elevado del panelista.",
+   "preparacion": "Plano medio con subtitulado rápido remarcando cada palabra.",
+   "recursos": [
+    "zoom_brusco",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "NO SEAS TAN LARGUERO Y PESADO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La combinación de gestos teatrales con subtitulados grandes.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música alegre y ligera de fondo, con subidas de volumen en momentos clave de discusión.",
+ "ritmo": "Cambios visuales y cortes de cámara cada 3 a 5 segundos, acelerando hacia los remates.",
+ "patrones": [
+  "Contraste entre tono serio y situación absurda",
+  "Uso de primeros planos para enfatizar reacciones"
+ ],
+ "lo_mejor": "El momento de la discusión cruzada donde los gestos corporales exagerados se combinan con subtitulado dinámico.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y subtitulo_ironico",
+   "en_nuestro_formato": "Se usa para remarcar una contradicción insólita de un dirigente opositor en televisión, congelando su gesto y agregando un título irónico.",
+   "con_un_afin": "Si habla un funcionario de nuestro lado, se usa el mismo zoom pero acompañado de música épica para resaltar un logro de gestión."
+  }
+ ],
+ "id": "WKjIOTavbDc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¡Qué suspiro!😍",
+ "fecha": "2026-11-26T00:54:34Z",
+ "vistas": 3437,
+ "likes": 81,
+ "comentarios": 9,
+ "dur": 119,
+ "url": "https://www.youtube.com/watch?v=WKjIOTavbDc",
+ "analizado": "2026-12-14T02:00:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

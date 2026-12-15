@@ -1,0 +1,94 @@
+{
+ "es_informe": false,
+ "tema": "Panelistas bailan imitando a Tini",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre Susana y Tini"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Muestran imagen de Susana de fondo y conductora habla de Tini"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Invitado baila y hace pasos de Tini"
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "Panelistas aplauden el baile del invitado"
+  },
+  {
+   "t": 125,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con festejo en el piso"
+  }
+ ],
+ "apertura": "Arranca con un panelista indignado hablando de Susana y se arma el debate en el estudio",
+ "cierre": "Termina con los panelistas bailando y aplaudiendo en el estudio",
+ "chistes": [
+  {
+   "t": 33,
+   "dur": 5,
+   "disparador": "Dice que no conoce a Tini",
+   "preparacion": "Placa de fondo con Susana",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "TINI TINI TINI",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre su edad y el baile juvenil",
+   "intensidad": 3
+  },
+  {
+   "t": 53,
+   "dur": 8,
+   "disparador": "Empieza a bailar enérgicamente",
+   "preparacion": "La conductora lo anima a bailar",
+   "recursos": [
+    "zoom_brusco",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "Música pop bailable",
+   "texto_pantalla": "TINI TINI TINI",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La energía desmedida del invitado bailando",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop bailable hacia el final del segmento",
+ "ritmo": "Cambios rápidos de plano y acercamientos cada 5 segundos",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de baile"
+ ],
+ "lo_mejor": "El momento en que el invitado se anima a bailar el paso de Tini con total intensidad",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco con repetir",
+   "en_nuestro_formato": "Se usa para congelar y repetir el momento exacto en que un dirigente opositor se contradice en televisión.",
+   "con_un_afin": "Se usa para repetir el acierto de un funcionario de nuestro gobierno mostrando su aplomo."
+  }
+ ],
+ "id": "MwkipcOhrRg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Que los envidiosos se vayan pa'l carajo😏",
+ "fecha": "2026-07-28T00:56:52Z",
+ "vistas": 1384,
+ "likes": 32,
+ "comentarios": 11,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=MwkipcOhrRg",
+ "analizado": "2026-12-14T06:52:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

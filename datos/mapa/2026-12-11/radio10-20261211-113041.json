@@ -1,0 +1,60 @@
+{
+"id": "radio10-20261211-113041",
+"fecha": "2026-12-11T11:30:41-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 11:29",
+"resumen": "El programa aborda la denuncia y posterior suicidio de Maximiliano Kruger, funcionario del PAMI en Santa Cruz vinculado a La Libertad Avanza, criticando duramente al oficialismo y leyendo un comunicado del espacio político. Luego, en un tono más distendido, analizan los costos y la composición de una mesa navideña familiar con un notero en vivo.",
+"hablantes": [
+"El conductor (Pablo Dugan)",
+"Un columnista",
+"Rubén Lazaño (Periodista y director de OPI Santa Cruz, entrevistado)",
+"Gustavo Romero (Cronista en supermercado)"
+],
+"argumentos": [
+{
+"tesis": "El suicidio del funcionario del PAMI en Santa Cruz demuestra su culpabilidad en hechos de corrupción",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"le hallan a la casa le secuestran el celular",
+"Maximiliano Kruger a las 4 de la mañana es llevado por su hermano"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:05",
+"fin": "09:21",
+"quien": "el conductor",
+"cita": "en medio de este dolor creemos necesario reflexionar sobre las presiones y el hostigamiento y sobre la importancia de recordar que más allá de cualquier diferencia las personas merecen respeto, dice esta carta de la libertad que chanzas que hijos de puta la verdad",
+"tipo": "pelea",
+"tema": "Lectura e insulto a comunicado libertario",
+"por_que_explota": "El conductor insulta al aire un comunicado oficial de La Libertad Avanza, generando un momento de máxima tensión y agresión verbal.",
+"respuesta_posible": "El insulto al aire reemplaza al argumento y desnuda el nerviosismo del relato opositor frente a la realidad.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 545.0,
+"fin_s": 561.0,
+"clip": "clip-radio10-20261211-1130-0"
+},
+{
+"inicio": "08:16",
+"fin": "08:55",
+"quien": "el conductor",
+"cita": "yo aclaro conozco muy bien el tema porque lo estudié mucho con el tema Nisman nadie nadie cuando le secuestran el celular y lo acusan de algo se suicida si no es culpable por una simple razón vos te quedas a defenderte",
+"tipo": "contradiccion",
+"tema": "Suicidio de funcionario y culpabilidad",
+"por_que_explota": "Invalida de manera absoluta la presunción de inocencia y genera rechazo en votantes libertarios al usar paralelismos forzados.",
+"respuesta_posible": "Utilizar tragedias personales con fines políticos y operativos partidarios muestra la bajeza editorial del medio.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 496.0,
+"fin_s": 535.0,
+"clip": "clip-radio10-20261211-1130-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

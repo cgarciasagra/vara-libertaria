@@ -1,0 +1,119 @@
+{
+ "tema": "Relato radial del segundo gol de Rosario Central a Boca con análisis crítico de la derrota",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Guarda que llega el segundo para Central, guarda que lo agarraron dormido a Boca",
+  "visual": "Dos hombres sonrientes en un estudio con marco violeta y onda de audio debajo, junto al marcador 2-0",
+  "tipo": "conflicto",
+  "por_que_engancha": "Arranca directo en el momento de tensión del gol y la jugada en vivo, generando vértigo inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Narración acelerada del ataque de Central."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Gol de Pizarro y relato de la jugada."
+  },
+  {
+   "seg": 21,
+   "funcion": "escalada",
+   "que_pasa": "Crítica furiosa a la defensa de Boca y al planteo táctico."
+  },
+  {
+   "seg": 51,
+   "funcion": "remate",
+   "que_pasa": "Lamento por la derrota 2 a 0."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 74,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Relato deportivo rápido, exaltado, con bronca y tono de radio."
+ },
+ "recursos": [
+  "onda de audio en movimiento",
+  "marcador de partido en pantalla",
+  "relato radial superpuesto"
+ ],
+ "tono": "Indignación futbolera y relato pasional",
+ "remate": "Se me escume te la cocha, pierde Boca por dos a cero.",
+ "que_comentan": "Los hinchas debaten sobre el nivel de los jugadores y el planteo del técnico.",
+ "formula": "Relato de gol en contra + análisis caliente de la derrota + bronca por el rendimiento",
+ "por_que_funciono": "Combina la emoción del gol en contra con el descargo pasional del relator partidario que expresa el enojo del hincha.",
+ "chicanas": [
+  {
+   "texto": "Lo agarraron dormido a Boca",
+   "autor": "Relator",
+   "blanco": "Defensa de Boca",
+   "minuto": "0:02",
+   "contexto": "Inicio de la jugada del segundo gol",
+   "tipo": "ironia",
+   "por_que_funciona": "Grafica la pasividad defensiva del equipo."
+  },
+  {
+   "texto": "Se me escumete la cocha",
+   "autor": "Relator",
+   "blanco": "Boca Juniors",
+   "minuto": "0:50",
+   "contexto": "Reacción al segundo gol recibido",
+   "tipo": "otra",
+   "por_que_funciona": "Muestra la desesperación e incredulidad ante el resultado."
+  }
+ ],
+ "transcripcion": "[0:00] Guarda que llega el segundo para central, guarda que lo agarraron dormido a boca. Puede venir el segundo para central, la viene buscando por allí... [0:08] Copetti, le puede pegar, le jugaron una izquierda para que le agarre Alan Rodríguez, el centro que viene, la termina rechazando. [0:15] ¡Ayrton! Gol de central. [0:17] Le dije que puede venir el gol de central y vino el gol de central. [0:21] Lo hizo el número 20, Pizarro. [0:24] Me pegó desde afuera, lo agarraron dormido defensivamente a boca. [0:28] No se puede creer el gol que se acaba de comer boca... [0:32] donde fallaron todos, desde el rechazo de Ayrton... [0:35] Es que no lo siente esto de jugar de marcador de punta, o se le olvidó... [0:39] y metió un cabezazo para que genere el rebote de ellos. [0:43] Hasta el remate, me parece que se tiró en cámara lenta Montero, que no tiene una tarde noche feliz. [0:49] ¡Se me escumete la cocha! ¡Llamamelo a Bubi! [0:52] Llamamelo a Bubi, se me escumete la cocha, pierde boca por dos a cero. [0:57] ¡Se me escumete la cocha! [1:02] El centro... la pelota le queda a Pizarro, rechazó mal y pone el dos a cero... [1:08] de un partido que sigo diciendo, lo voy a decir hasta que termine el partido, es rarísimo. [1:13] Central llegó a los dos minutos en el primer tiempo con la jugada del penal y ahora a los cinco minutos mete este zapatazo y pone el dos a cero. [1:21] Increíble que boca esté perdiendo dos a cero este partido cuando tenía que estar empatándolo o por lo menos ganándolo en situaciones que tuvo en el primer tiempo. [1:31] Una jugada mala defensivamente de boca, que está perdido en el segundo tiempo, que no está con plenitud física algunos jugadores y que... [1:44] erró en el rechazo Ayrton... nunca al medio Ayrton, le fue al jugador de central, gol de central... [1:52] ¡Puesta arriba esto ahora!",
+ "publico": {
+  "que_dispara": "El gol en contra y el mal rendimiento del equipo en el segundo tiempo",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Hinchas de Boca",
+    "que_los_enoja": "Los cambios del técnico y el nivel de los jugadores",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Burlas por la derrota",
+  "pelea": "Discusión sobre la responsabilidad de los jugadores y el planteo del DT",
+  "palabras_del_publico": [
+   "Se cagaron",
+   "nivel para jugar boca",
+   "Pechos"
+  ],
+  "que_se_compartes": "El audio del relator sufriendo el segundo gol",
+  "humor": "Ironía sobre la tristeza del equipo"
+ },
+ "miniatura": {
+  "texto": "GOL DE PIZARRO",
+  "palabras": 3,
+  "cara": "Jugador festejando haciendo un corazón con las manos, con sonrisa",
+  "encuadre": "Primer plano en recuadro",
+  "colores": "Azul, amarillo y violeta",
+  "recursos": [
+   "logo del medio",
+   "recuadro con borde"
+  ],
+  "por_que_hace_tocar": "Muestra el festejo del gol que definió el partido"
+ },
+ "id": "68ZgdEhbEMs",
+ "canal": "Splendid AM 990",
+ "canal_id": "UC8_LjUd3lB3pr64NDs8o4tA",
+ "bando": "",
+ "titulo": "¡GOL DE ROSARIO CENTRAL Y BOCA TIEMBLA!",
+ "fecha": "2026-12-07T03:21:47Z",
+ "vistas": 5289,
+ "likes": 34,
+ "comentarios": 4,
+ "dur": 115,
+ "formato": "corto",
+ "x": 5.26,
+ "x_debate": 0.68,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 4,
+ "url": "https://www.youtube.com/watch?v=68ZgdEhbEMs",
+ "analizado": "2026-12-12T14:36:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

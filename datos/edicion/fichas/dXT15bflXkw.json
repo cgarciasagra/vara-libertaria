@@ -1,0 +1,138 @@
+{
+ "es_informe": true,
+ "tema": "Elina Costantini y su conexión con los extraterrestres",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre Elina Costantini y los extraterrestres con cortina musical y estética espacial."
+  },
+  {
+   "t": 10,
+   "tramo": "presentacion",
+   "que_pasa": "Fragmentos de Elina en PH hablando de su don y su conexión con seres de otro planeta."
+  },
+  {
+   "t": 37,
+   "tramo": "desarrollo",
+   "que_pasa": "Reacciones del panel y archivos delirantes mezclados con las declaraciones de Elina."
+  },
+  {
+   "t": 110,
+   "tramo": "escalada",
+   "que_pasa": "El debate en el piso sobre amenazas, juicios y el mito del agua de tanga."
+  },
+  {
+   "t": 811,
+   "tramo": "remate",
+   "que_pasa": "El cierre con el panel dividido entre los que le creen y los que se burlan."
+  },
+  {
+   "t": 951,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical con un sketch de cierre de informe."
+  }
+ ],
+ "apertura": "Arranca con la cortina clásica del programa y un título en placa roja que parodia una teoría conspirativa bizarra, enganchando por lo insólito de la afirmación.",
+ "cierre": "Termina con un debate cruzado entre los panelistas sobre si creerle o no, coronado por un chiste de cierre de la conductora.",
+ "chistes": [
+  {
+   "t": 20,
+   "dur": 4,
+   "disparador": "Dios, Jesús, la Virgen, los santos y también los extraterrestres",
+   "preparacion": "Elina enumera a los seres divinos con total naturalidad en la mesa de PH.",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de edición",
+   "text_pantalla": "FUERTE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Pone al mismo nivel a la Virgen y a los extraterrestres.",
+   "intensidad": 4
+  },
+  {
+   "t": 33,
+   "dur": 4,
+   "disparador": "Imágenes de un extraterrestre boxeando y bailando en una fiesta",
+   "preparacion": "Corte rápido a videos absurdos de aliens en situaciones cotidianas de boliche.",
+   "recursos": [
+    "cartel",
+    "musica_contraste",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música electrónica bizarra",
+   "text_pantalla": "¿ELINA, PARA ESTO QUERÍAS EL APELLIDO?!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta el relato místico con un alien bailando en una fiesta.",
+   "intensidad": 5
+  },
+  {
+   "t": 234,
+   "dur": 6,
+   "disparador": "El mito del agua de tanga",
+   "preparacion": "Los panelistas debaten sobre las técnicas de seducción y mencionan el 'agua de tanga'.",
+   "recursos": [
+    "rebobinar",
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Rayón de disco",
+   "text_pantalla": "EL MITO DEL 'AGUA DE TANGA'",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Lleva una charla mística a un terreno totalmente bizarro y vulgar.",
+   "intensidad": 4
+  },
+  {
+   "t": 633,
+   "dur": 5,
+   "disparador": "El planeta que se llama Utmal",
+   "preparacion": "Elina explica de qué planeta viene su extraterrestre y deletrea el nombre.",
+   "recursos": [
+    "cartel",
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido espacial",
+   "text_pantalla": "UPMAL",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Inventar un nombre de planeta con tanta seriedad resulta desopilante.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de misterio y ciencia ficción al inicio, cortinas pop durante el debate y música humorística para los informes.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos; se acelera hacia el final con los remates cruzados del panel.",
+ "patrones": [
+  "Contraste entre el relato solemne del invitado y el archivo absurdo",
+  "Uso de placas rojas irónicas",
+  "Rebobinados para remarcar frases insólitas"
+ ],
+ "lo_mejor": "El momento en que cruzan las declaraciones de Elina sobre los extraterrestres con clips de aliens bailando en fiestas.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + cartel irónico",
+   "en_nuestro_formato": "Rebobinar tres veces una promesa de campaña incumplida de un dirigente opositor mientras cae un placa con la leyenda 'Fácil decirlo, imposible hacerlo'.",
+   "con_un_afin": "Tomar un fragmento de un diputado oficialista explicando un logro económico y usar subtítulos en pantalla que resalten los datos positivos para darle fuerza al mensaje."
+  }
+ ],
+ "id": "dXT15bflXkw",
+ "canal": "Bendita",
+ "titulo": "¿Tiene línea directa? | #Bendita Informe - El nueve",
+ "fecha": "2026-10-27T13:00:25Z",
+ "vistas": 2998,
+ "likes": 20,
+ "comentarios": 3,
+ "dur": 602,
+ "url": "https://www.youtube.com/watch?v=dXT15bflXkw",
+ "analizado": "2026-12-14T00:15:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,88 @@
+{
+ "es_informe": true,
+ "tema": "Panelistas discuten sobre infidelidad en TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación de la panelista hablando sobre infidelidades con música de fondo"
+  },
+  {
+   "t": 16,
+   "tramo": "desarrollo",
+   "que_pasa": "Horacio interviene y aclara sus dichos sobre la infidelidad"
+  },
+  {
+   "t": 31,
+   "tramo": "remate",
+   "que_pasa": "Horacio susurra un comentario violento en secreto a la conductora"
+  },
+  {
+   "t": 46,
+   "tramo": "cierre",
+   "que_pasa": "Horacio corrige su frase ante la justicia con tono irónico"
+  }
+ ],
+ "apertura": "Arranca con un zoom rápido y carteles en pantalla para captar la atención de inmediato sobre el tema picante que se debate.",
+ "cierre": "Termina con una frase institucional y graciosa de Horacio sobre la justicia, cerrando el gag con una sonrisa cómplice del panel.",
+ "chistes": [
+  {
+   "t": 31,
+   "dur": 5,
+   "disparador": "Horacio le dice un secreto al oído a la conductora",
+   "preparacion": "La conductora se acerca para que Horacio le diga su opinión sin filtro",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "murmullos y risas de fondo",
+   "texto_pantalla": "LA TIENEN QUE CAGAR BIEN A TROMPADAS",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Contrasta la seriedad del programa con una sugerencia totalmente desubicada y violenta dicha al oído.",
+   "intensidad": 5
+  },
+  {
+   "t": 46,
+   "dur": 3,
+   "disparador": "Horacio cambia su postura y menciona a la justicia",
+   "preparacion": "Pide que hable más bajito y luego se pone serio para dar un veredicto formal",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "risas en el estudio",
+   "texto_pantalla": "QUÉ LO QUE TIENE QUE DECIDIR ES LA JUSTICIA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El remate institucional y formal tras un comentario desubicado genera un giro humorístico perfecto.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música típica de programa de espectáculos y debate, con golpes de efecto ante cada frase graciosa.",
+ "ritmo": "Cambios de plano y acercamientos cada 3 o 4 segundos para mantener el interés alto.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de tensión cómica"
+ ],
+ "lo_mejor": "El momento en que Horacio le susurra la barbaridad a la conductora al oído y se pone subtítulo en pantalla.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtítulo irónico",
+   "en_nuestro_formato": "Se usa para mostrar cuando un dirigente opositor dice una contradicción flagrante sobre la economía.",
+   "con_un_afin": "Se usa para destacar una frase de un funcionario de nuestro lado que marca la dirección correcta y firme del gobierno."
+  }
+ ],
+ "id": "zB31poXLGVY",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Horacio quería opinar🥰#BenditoAmor📺http://elnueve.com.ar",
+ "fecha": "2026-04-18T00:07:59Z",
+ "vistas": 15525,
+ "likes": 239,
+ "comentarios": 11,
+ "dur": 50,
+ "url": "https://www.youtube.com/watch?v=zB31poXLGVY",
+ "analizado": "2026-12-13T22:18:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

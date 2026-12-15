@@ -1,0 +1,161 @@
+{
+ "fecha": "2026-12-13T08:07:14-03:00",
+ "brief": {
+  "reglas": [
+   "Texto de miniatura ultra grande en negrita (máximo 3 a 5 palabras) con tipografía pesada en blanco o amarillo.",
+   "Expresiones faciales de alta intensidad emocional: risas eufóricas, tensión dramática, shock o gestos de conspiración.",
+   "Composición de 2 personajes clave (o grupo sonriente en la base) interactuando con elementos icónicos/históricos detrás.",
+   "Fondos saturados con fuego, texturas grunge o resplandor de neón azul/rojo para separar al sujeto del fondo.",
+   "Uso de marcas de contraste visual: sombras paralelas oscuras, trazo grueso o recuadros de texto para máxima legibilidad.",
+   "Adaptar el encuadre al formato 16:9 completo sin recortes de videos verticales ni bordes negros.",
+   "Combinación de caras populares de la política/medios con títulos provocativos o en formato 'Tierlist/Ranking'."
+  ],
+  "palabras_max": 5,
+  "color_texto": "#FFFFFF",
+  "color_resalte": "#FFD700",
+  "color_caja": "#000000",
+  "fondo": "#E61C5C",
+  "fondo2": "#0B0E14",
+  "emocion": "risa eufórica o tensión dramática",
+  "layout": "versus",
+  "ejemplos_texto": [
+   "EXPLOTA LA INTERNA",
+   "LA VERDADERA HISTORIA",
+   "¿SE LES ACABÓ EL CURRO?",
+   "TIERLIST DEFINITIVA"
+  ],
+  "evitar": [
+   "Usar recortes de Shorts verticales con franjas negras en los costados.",
+   "Expresiones faciales neutras o corporativas tipo conferencia.",
+   "Gráficos planos estilo noticiero tradicional con tipografías finas y poco contraste."
+  ]
+ },
+ "muestras": [
+  {
+   "tipo": "TOP",
+   "x": 15.76,
+   "canal": "Blender",
+   "titulo": "LA JOAQUI con MARTA FORT: \"Me siento juzgada, pero también hago cosas juzgables\" | Fort Night Show",
+   "url": "https://youtu.be/l_sMpuydcHM"
+  },
+  {
+   "tipo": "TOP",
+   "x": 13.12,
+   "canal": "Blender",
+   "titulo": "CLAN PUCCIO: Lo que las series no contaron y por qué nadie cumplió perpetua | Confesiones de Bar",
+   "url": "https://youtu.be/3yxNrqezBqE"
+  },
+  {
+   "tipo": "TOP",
+   "x": 6.42,
+   "canal": "La Derecha Diario TV",
+   "titulo": "🚨🇵🇪ANDREI SERBIN ANALIZA CÓMO LOS NUEVOS F-16 DE PERÚ CAMBIAN EL ESCENARIO MILITAR REGIONAL",
+   "url": "https://youtu.be/2vcwBYERVwA"
+  },
+  {
+   "tipo": "TOP",
+   "x": 6.36,
+   "canal": "Carajo",
+   "titulo": "🚨 MISA FINAL 🚨 JENSEN HUANG, JUANPI TORRICO Y FINAL DE LA TIERLIST | La Misa",
+   "url": "https://youtu.be/whmB84loMfw"
+  },
+  {
+   "tipo": "TOP",
+   "x": 6.15,
+   "canal": "La Derecha Diario",
+   "titulo": "MILEI: \"La inflacion va a caer como un piano\" entrevista con Trebucq 07/03/2024",
+   "url": "https://youtu.be/yHXoPdPvMQM"
+  },
+  {
+   "tipo": "TOP",
+   "x": 5.85,
+   "canal": "Gelatina",
+   "titulo": "TINELLI y la REVOLUCIÓN del HUMOR en la TV | Adrián LAKERMAN con Pedro ROSEMBLAT",
+   "url": "https://youtu.be/6GNzp2p5BuA"
+  },
+  {
+   "tipo": "TOP",
+   "x": 5.51,
+   "canal": "El Destape",
+   "titulo": "TENSIÓN: Agredieron a Milei en Pilar",
+   "url": "https://youtu.be/yvu3wuTx5BM"
+  },
+  {
+   "tipo": "TOP",
+   "x": 5.3,
+   "canal": "Carajo",
+   "titulo": "🚨 FINAL DE LA TIERLIST DE VILLANOS DE OCCIDENTE 🚨 La Misa",
+   "url": "https://youtu.be/YubP5tSx3XI"
+  },
+  {
+   "tipo": "TOP",
+   "x": 4.38,
+   "canal": "Neura",
+   "titulo": "Sebastián Sosa y Germán Tinari en ArgenData: Julieta Tarrés y Malena de los Ríos - 11/12",
+   "url": "https://youtu.be/uDLWaO3iv_A"
+  },
+  {
+   "tipo": "TOP",
+   "x": 4.16,
+   "canal": "Blender",
+   "titulo": "COCINA MACHISTA con FELICITAS PIZARRO en un CLÁSICO | GASTRONOMÍA SIN GILADA",
+   "url": "https://youtu.be/K39Rm81aCCg"
+  },
+  {
+   "tipo": "TOP",
+   "x": 3.22,
+   "canal": "La Derecha Diario TV",
+   "titulo": "🔥🇦🇷MARIANO PÉREZ CUESTIONA EL ROL DEL PERIODISMO EN UN INTENSO DEBATE EN INFOBAE",
+   "url": "https://youtu.be/K_VcY7Z0hSw"
+  },
+  {
+   "tipo": "TOP",
+   "x": 3.14,
+   "canal": "Neura",
+   "titulo": "Congreso de LLA en Pilar con Dani Mollo, elecciones en Independiente, Boca | Multiverso Neura",
+   "url": "https://youtu.be/BRqqdG8dHig"
+  },
+  {
+   "tipo": "FLOP",
+   "x": 0.0,
+   "canal": "Neura",
+   "titulo": "After Market: Julián Yosovitch",
+   "url": "https://youtu.be/94BiO7BKpOU"
+  },
+  {
+   "tipo": "FLOP",
+   "x": 0.07,
+   "canal": "Gelatina",
+   "titulo": "Regalos inesperados",
+   "url": "https://youtu.be/WYw-Ix9qPMg"
+  },
+  {
+   "tipo": "FLOP",
+   "x": 0.1,
+   "canal": "Blender",
+   "titulo": "La primera víctima del Clan Puccio #ConfesionesDeBar #MauroSzeta",
+   "url": "https://youtu.be/VWJqjGx7xQU"
+  },
+  {
+   "tipo": "FLOP",
+   "x": 0.12,
+   "canal": "Blender",
+   "titulo": "Es hora de contarle al viejo #BasadoEnViajesReales #Blender",
+   "url": "https://youtu.be/sEejvdItmI8"
+  },
+  {
+   "tipo": "FLOP",
+   "x": 0.14,
+   "canal": "Gelatina",
+   "titulo": "NO NOS OLVIDEMOS",
+   "url": "https://youtu.be/uCgDKxQPE6o"
+  },
+  {
+   "tipo": "FLOP",
+   "x": 0.2,
+   "canal": "Carajo",
+   "titulo": "🚨 LA NUEVA DERECHA EUROPEA: MELONI, LE PEN Y ABASCAL SE REÚNEN EN ROMA | RUCKAUF",
+   "url": "https://youtu.be/uQ5BOqeyPGo"
+  }
+ ]
+}

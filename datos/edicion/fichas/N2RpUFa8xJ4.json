@@ -1,0 +1,86 @@
+{
+ "es_informe": true,
+ "tema": "panelistas opinan sobre posteos de soltería",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentación del tema de la mujer que no quiere novio"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "debate en la mesa con el panelista mayor y los demás"
+  },
+  {
+   "t": 35,
+   "tramo": "remate",
+   "que_pasa": "remate del panelista mayor sobre haber nacido 40 años tarde"
+  }
+ ],
+ "apertura": "arranca con la conductora en el centro del estudio hablando con energía, y de fondo una placa gigante con la foto de la mujer en cuestión, generando contraste visual inmediato.",
+ "cierre": "termina con el chiste del panelista mayor diciendo que estaría preso, risas generales en la mesa y cierre abrupto con la pantalla estallada de risa.",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 3,
+   "disparador": "el panelista mayor dice que él tiene su mujer casada",
+   "preparacion": "primer plano de su cara con anteojos llamativos",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "música de tensión cómica",
+   "texto_pantalla": "YO TENGO MI MUJER",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "la cara de desconcierto total ante el tema moderno",
+   "intensidad": 3
+  },
+  {
+   "t": 43,
+   "dur": 15,
+   "disparador": "el panelista mayor dice que estaría preso hoy en día",
+   "preparacion": "silencio de la mesa y primeros planos a las panelistas que no lo pueden creer",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "redoble de tambor y risas grabadas",
+   "texto_pantalla": "YO ESTARÍA PRESO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "la sinceridad descolocada y brutal que genera carcajada general",
+   "intensidad": 5
+  }
+ ],
+ "musica": "música de programa de espectáculos al ritmo de la charla, sube de volumen en los remates",
+ "ritmo": "cambios de plano cada 3 a 5 segundos, acelerando hacia el final con el remate del panelista",
+ "patrones": [
+  "contraste dicho/hecho",
+  "reacción exagerada de panelistas",
+  "primer plano cómico"
+ ],
+ "lo_mejor": "el remate del panelista mayor sobre haber nacido 40 años tarde y estar preso, con la reacción de risa de toda la mesa.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "cuando un dirigente opositor dice que la economía va mal mientras se cruza de brazos con cara de enojo, hacer zoom a la cara y poner subtítulo irónico: 'NO SE INNOTA QUE ES KUKA'.",
+   "con_un_afin": "cuando un legislador de nuestro lado explica un logro económico, usar el plano general con gráficos limpios y música optimista para respaldar su postura."
+  }
+ ],
+ "id": "N2RpUFa8xJ4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Candidatos repórtense🫡",
+ "fecha": "2026-10-17T15:00:12Z",
+ "vistas": 34250,
+ "likes": 135,
+ "comentarios": 10,
+ "dur": 60,
+ "url": "https://www.youtube.com/watch?v=N2RpUFa8xJ4",
+ "analizado": "2026-12-13T22:12:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

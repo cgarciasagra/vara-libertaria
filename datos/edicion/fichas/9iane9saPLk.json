@@ -1,0 +1,154 @@
+{
+ "es_informe": true,
+ "tema": "El partido de fútbol de Argentina contra Inglaterra",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre el partido de fútbol y las tensiones históricas"
+  },
+  {
+   "t": 32,
+   "tramo": "presentacion",
+   "que_pasa": "Opiniones cruzadas de periodistas y famosos sobre el significado del partido"
+  },
+  {
+   "t": 100,
+   "tramo": "desarrollo",
+   "que_pasa": "Recuerdos del mundial 86 y el gol de Maradona con la mano de dios"
+  },
+  {
+   "t": 134,
+   "tramo": "escalada",
+   "que_pasa": "Comparación entre la guerra de Malvinas y un partido de fútbol"
+  },
+  {
+   "t": 237,
+   "tramo": "remate",
+   "que_pasa": "Montaje musical sobre la cuarta estrella y los recuerdos del mundial"
+  },
+  {
+   "t": 321,
+   "tramo": "cierre",
+   "que_pasa": "Testimonios de la gente en la calle y cierre del debate en el piso"
+  }
+ ],
+ "apertura": "Arranca con una cortina musical épica y la imagen de Scaloni en blanco y negro, creando contraste entre la solemnidad de una conferencia de prensa y la locura de un partido de fútbol.",
+ "cierre": "Termina con una discusión de panel sobre los límites del fanatismo futbolero y la memoria de Malvinas, cerrando con un chiste sobre los shorts cortos.",
+ "chistes": [
+  {
+   "t": 33,
+   "dur": 4,
+   "disparador": "Imagen de los muñecos Playmobil representando a Argentina e Inglaterra con caras de Messi y Kane",
+   "preparacion": "Se muestran fotos de juguetes y elementos decorativos con estética exagerada",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música circense de fondo",
+   "texto_pantalla": "¡Es solo un partido de fútbol?!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la seriedad geopolítica con juguetes infantiles",
+   "intensidad": 3
+  },
+  {
+   "t": 104,
+   "dur": 3,
+   "disparador": "Bandera de Inglaterra quemándose en animación de Los Simpsons",
+   "preparacion": "Se enumeran las peores tragedias históricas de forma absurda",
+   "recursos": [
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Explosión y gritos",
+   "texto_pantalla": "¿Qué te parece eso?",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva el fanatismo futbolero al extremo bélico animado",
+   "intensidad": 4
+  },
+  {
+   "t": 237,
+   "dur": 8,
+   "disparador": "Canción sobre robarle un gol al ladrón como el Diego y el Narigón",
+   "preparacion": "Pantalla dividida en tres con festejos populares y la Copa del Mundo",
+   "recursos": [
+    "pantalla_dividida",
+    "cartel",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Canción de cancha pegadiza",
+   "texto_pantalla": "QUIERO VOLVER A ROBARLE UN GOL AL LADRÓN",
+   "repeticiones": 3,
+   "funcion": "remate",
+   "por_que_da_gracia": "La triple pantalla sincronizada con la letra genera un efecto videoclip humorístico",
+   "intensidad": 5
+  },
+  {
+   "t": 348,
+   "dur": 6,
+   "disparador": "Conductor muestra foto trucada de Mirtha Legrand y la Reina Isabel peleando",
+   "preparacion": "Se discute quién le gana a quién en la longevidad y el poder",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y golpe seco",
+   "texto_pantalla": "SEMIFINAL: MIRTHA VS ISABEL",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Mezcla la cultura pop argentina de almuerzos con la realeza británica en un montaje bizarro",
+   "intensidad": 5
+  },
+  {
+   "t": 898,
+   "dur": 6,
+   "disparador": "Liam Gallagher cantando Wonderwall con una camiseta de la selección argentina",
+   "preparacion": "Se debate el amor contradictorio del músico británico por Argentina",
+   "recursos": [
+    "pantalla_dividida",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Guitarra acústica desafinada",
+   "texto_pantalla": "FUE ASÍ, MUY ESPONTÁNEO",
+   "repeticiones": 3,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Muestra a un icono del rock británico cantando en español de forma bizarra y triple",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música electrónica de misterio al inicio, luego cumbias, marchas militares paródicas y temas de cancha según el segmento.",
+ "ritmo": "Muy dinámico, cambia de plano o recurso cada 3 a 5 segundos, acelerando hacia los tramos de mayor voltaje político y futbolero.",
+ "patrones": [
+  "Contraste entre archivo histórico solemne y reacción bizarra en piso",
+  "Uso de pantalla triple en momentos musicales",
+  "Superposición de gráficos y carteles con tipografía catástrofe",
+  "Contradicción entre declaraciones de políticos/famosos y la realidad"
+ ],
+ "lo_mejor": "El momento de la pelea fotomontaje entre Mirtha Legrand y la Reina Isabel con zócalos de 'Semifinal', por el timing cómico y la creatividad absurda.",
+ "traslado": [
+  {
+   "recurso": "pantalla_dividida con repetición y subtítulo irónico",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que 'la economía va a explotar' en triple pantalla con música de circo y un contador de veces que lo dijo.",
+   "con_un_afin": "Usar el fragmento de un legislador propio explicando con datos claros, sumando gráficos limpios y música épica para destacar la gestión."
+  }
+ ],
+ "id": "9iane9saPLk",
+ "canal": "Bendita",
+ "titulo": "Es solo un partido | #Bendita Informe - El nueve",
+ "fecha": "2026-07-21T14:21:57Z",
+ "vistas": 530,
+ "likes": 11,
+ "comentarios": 0,
+ "dur": 852,
+ "url": "https://www.youtube.com/watch?v=9iane9saPLk",
+ "analizado": "2026-12-14T00:22:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

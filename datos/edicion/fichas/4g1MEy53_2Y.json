@@ -1,0 +1,167 @@
+{
+ "es_informer": true,
+ "es_informe": true,
+ "tema": "Emanuel Ortega: escándalo, ruptura y desmentidas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema con animacion y titulo"
+  },
+  {
+   "t": 34,
+   "tramo": "desarrollo",
+   "que_pasa": "Cronica de la ruptura de Emanuel Ortega y Ana Paula Dutil"
+  },
+  {
+   "t": 126,
+   "tramo": "escalada",
+   "que_pasa": "Rumores y desmentidas sobre un supuesto trio con las hermanas"
+  },
+  {
+   "t": 341,
+   "tramo": "remate",
+   "que_pasa": "El panel analiza el descargo de Emanuel Ortega y se arman debate y risas"
+  },
+  {
+   "t": 527,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del informe comparando a Ortega con un santo"
+  }
+ ],
+ "apertura": "Arranca con animacion de maqueta urbana, placa titulo y musica de suspenso, enganchando rapido con la ironia sobre el descargo del protagonista.",
+ "cierre": "Termina con chistes del panel y la imagen final de Ortega santificado, cerrando el informe con humor.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 14,
+   "disparador": "Emanuel Ortega reaparecio despues de su ruptura",
+   "preparacion": "Se muestra la maqueta con fotos de la pareja y graficos",
+   "recursos": [
+    "animacion",
+    "musica_contraste",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "musica de misterio y efectos",
+   "texto_pantalla": "EMANUEL ORTEGA, ¿FIESTERO O SANTITO?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la imagen angelical con la idea de chismes ocultos.",
+   "intensidad": 3
+  },
+  {
+   "t": 50,
+   "dur": 4,
+   "disparador": "Lectura del comunicado de Emanuel Ortega",
+   "preparacion": "Zapping de la lectura en radio con fondo musical",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "bocinazo",
+   "texto_pantalla": "SE TERMINO",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Remarca la solemnidad exagerada del comunicado con un efecto comico.",
+   "intensidad": 4
+  },
+  {
+   "t": 154,
+   "dur": 4,
+   "disparador": "Mencion a la toxicidad del ambiente mediatico",
+   "preparacion": "Corte a grafico de toxicidad y archivo",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "grito de sorpresa",
+   "texto_pantalla": "TOXICIDAD",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Usa un grafico absurdo para ilustrar el clima de la noticia.",
+   "intensidad": 3
+  },
+  {
+   "t": 211,
+   "dur": 4,
+   "disparador": "Panelista pregunta con que se maquilla el protagonista",
+   "preparacion": "Corte al estudio y panelista hablando serio",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "risas",
+   "texto_pantalla": "EMANUEL ORTEGA, ¿FIESTERO O SANTITO?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Descoloca con una pregunta superficial en medio de un tema tragico.",
+   "intensidad": 4
+  },
+  {
+   "t": 297,
+   "dur": 4,
+   "disparador": "Rumores sobre un trio con las hermanas",
+   "preparacion": "Placa en pantalla grande con el rumor y movilero",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de tension",
+   "texto_pantalla": "UN TRIO",
+   "repeticiones": 2,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Gigantifica un rumor bizarro con placas llamativas.",
+   "intensidad": 5
+  },
+  {
+   "t": 527,
+   "dur": 10,
+   "disparador": "Comparacion final entre el artista y una figura sacra",
+   "preparacion": "Muestra de imagenes modificadas con aureola",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "musica_contraste",
+    "remate"
+   ],
+   "otro": "",
+   "sonido": "coro angelical",
+   "texto_pantalla": "¡PALITO NO GANA PARA SUSTOS!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Eleva al protagonista a la categoria de santo ironicamente.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica instrumental de misterio al inicio, pasa a pop upbeat en los moviles y cierra con coros epicos/angelicales.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos; se acelera hacia el final con cruces rapidos en el estudio.",
+ "patrones": [
+  "escalada de rumores",
+  "contraste entre imagen seria y graficos absurdos",
+  "uso de placas gigantes para destacar palabras clave",
+  "callback al chiste del santo al cierre"
+ ],
+ "lo_mejor": "El momento en que debaten sobre el supuesto trio y el conductor discute gesticulando con los brazos cruzados en el estudio.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_brusco + subtitulo_ironico",
+   "en_nuestro_formato": "Poner en pantalla un fragmento de un discurso de un referente opositor con un cartel gigante que diga 'AJUSTE' o 'CONTradiccion' con zoom brusco a la cara.",
+   "con_un_afin": "Tomar una frase de un funcionario propio y usar subtitulo ironico para destacar un logro economico o un dato positivo sin burlarse."
+  }
+ ],
+ "id": "4g1MEy53_2Y",
+ "canal": "Bendita",
+ "titulo": "¡Qué gato! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-28T13:00:33Z",
+ "vistas": 4524,
+ "likes": 25,
+ "comentarios": 2,
+ "dur": 486,
+ "url": "https://www.youtube.com/watch?v=4g1MEy53_2Y",
+ "analizado": "2026-12-13T22:54:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

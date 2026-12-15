@@ -1,0 +1,45 @@
+{
+"id": "radio10-20261214-094527",
+"fecha": "2026-12-14T09:45:27-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 09:45",
+"resumen": "En este tramo de Radio 10, el programa se centra en la charla informal sobre el clima, la medición casera de lluvia, y un repaso de las bajas mediciones de rating de la televisión del fin de semana, incluyendo una mención burlona al bajo rating del programa de Pedro Rosemblat (Rebord).",
+"hablantes": [
+"el conductor",
+"la columnista"
+],
+"argumentos": [
+{
+"tesis": "Los programas de la noche del domingo tuvieron muy bajo encendido y rating.",
+"quien": "el conductor",
+"postura": "neutral",
+"datos_citados": [
+"10.3 para Masterchef",
+"0-6 para Rebord"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:27",
+"fin": "19:04",
+"quien": "el conductor",
+"cita": "¿Cuánto midió el programa de Rebor? El programa de Rebor. Ay, a ver, te lo voy a sacar ya. ¿A la noche estuvo? Sí, a la noche. Los domingos a la noche de 22 a 23, 23.10. Salgo la ropa ya, hay un 01, 02, 03. Ay, está complicado. A ver, te lo voy a sacar, no tenemos planilla. Pero la verdad que anoche estuvo complejo. Como te digo, muy bajo también los números. Del fin de semana. Con solamente 10.3 para Masterchef. Como comentábamos recién, mira, Rebord ayer hizo 0-6. 0-6. Digamos que mantuvo el número del domingo pasado. Está flojito, está muy bajo.",
+"tipo": "chicana",
+"tema": "Bajo rating del programa de Rebord",
+"por_que_explota": "Se burla explícitamente del bajo rating de una figura identificada con el kirchnerismo/progresismo, generando satisfacción en la audiencia opositora al gobierno actual o en este caso riéndose de un espacio afín al relato kirchnerista.",
+"respuesta_posible": "El streaming y las nuevas audiencias no miden en la tele tradicional, pero les duele ver que no traccionan.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1107.0,
+"fin_s": 1144.0,
+"clip": "clip-radio10-20261214-0945-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

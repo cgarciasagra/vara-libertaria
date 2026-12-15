@@ -1,0 +1,109 @@
+{
+ "tema": "Un hombre en situación de calle confiesa que rompió un vidrio a propósito para que lo metan preso y tener dónde comer y vivir",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Yo voy a romper el vidrio, yo me quiero ir en cana, pa",
+  "visual": "Un hombre de pie en la vereda hablando con otro que lo grava en la calle",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto inmediato porque la persona confiesa abiertamente y sin tapujos que cometió un delito deliberadamente para ir a la cárcel."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El hombre dice que rompió el vidrio para ir preso."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "El comerciante le reclama y le cuestiona por qué le tiró una piedra a su negocio."
+  },
+  {
+   "seg": 15,
+   "funcion": "escalada",
+   "que_pasa": "El hombre en situación de calle explica que no tiene cómo subsistir ni comer."
+  },
+  {
+   "seg": 30,
+   "funcion": "giro",
+   "que_pasa": "El comerciante señala que está grabado y le reprocha su accionar, mientras el otro se justifica."
+  },
+  {
+   "seg": 100,
+   "funcion": "remate",
+   "que_pasa": "El hombre se acomoda la mochila y se queda junto a la pared esperando a la policía."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 91,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Conversación calma pero tensa, tono de resignación por parte del hombre en la calle."
+ },
+ "recursos": [
+  "plano secuencia",
+  "cámara en mano",
+  "registro directo"
+ ],
+ "tono": "Triste, crudo, de fuerte impacto social",
+ "remate": "El hombre se pone la mochila al hombro y se queda apoyado contra la pared esperando.",
+ "que_comentan": "Genera profunda tristeza, debate sobre la salud mental, la situación económica, la pobreza y la paradoja de que la cárcel sea vista como un refugio.",
+ "formula": "Confesión extrema de delito en la vía pública + diálogo crudo sobre la supervivencia + reacción de empatía y tristeza del público",
+ "por_que_funciono": [
+  "Muestra una realidad social extrema y cruda que conmueve al instante.",
+  "La frialdad y honestidad con la que el protagonista admite que prefiere la cárcel para sobrevivir.",
+  "La templanza y respeto del comerciante agredido al grabar y dialogar con él."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Yo voy a romper el vidrio, yo me quiero ir en cana, pa.\n[0:04] Llamá a la policía. Yo me quiero ir en cana, pa.\n[0:09] No me podés hacer pelota el negocio como me lo hiciste, no me podés tirar una piedra como me tiraste.\n[0:15] Yo ya tengo el negocio, no lo tengo para que vos hagas eso.\n[0:19] Aún pidiéndome que me pida en cana, no podías hacer lo que hiciste.\n[0:24] Yo me quiero ir en cana, pa. Qué querés que le haga? No tengo ni dónde vivir, ni dónde comer.\n[0:30] Está bien, pero no por eso no me, no por eso me podés pasar y romperme como me rompes el vidrio. Está grabado en las cámaras, macho.\n[0:39] No por eso me podés venir y romper como me hiciste, tirarme un pedazo de vidrio.\n[0:43] Yo me quiero ir en cana, pa. Pero porque vos querés ir en cana cometiste un delito?\n[0:50] Ah, sí? Sí. Bueno. Sabe por qué?\n[0:53] No, no, porque no me queda otra.\n[0:56] No tengo cómo subsistir, no tenemos cómo vivir.\n[1:05] Tirar un piedrazo no es la solución, mirá si vos vayas a hacer como un patrullero y le decís...\n[1:10] O entrar y pedir laburo, pero no me puedes romper el negocio.\n[1:13] Laburo no hay para nadie.\n[1:18] Yo me quiero ir en cana, pa. Voy a romper un vidrio.\n[1:27] Qué querés que le haga?",
+ "publico": {
+  "que_dispara": "La crudeza de la situación y la desesperación del hombre prefiriendo ir preso para comer.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios en general",
+    "que_los_enoja": "La situación de abandono social, la pobreza extrema y la falta de salud mental.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten entre si es una falla de políticas de los gobiernos o un problema individual de adicciones y falta de voluntad.",
+  "pelea": "Si la culpa es de la política económica del país o de las adicciones personales del individuo.",
+  "palabras_del_publico": [
+   "Pobre hombre que tristeza",
+   "Salud mental urgente en argentina",
+   "Laburo no hay para nadie",
+   "Que triste postal de mi país"
+  ],
+  "que_se_compartte": "La reflexión sobre la pérdida total de libertad a cambio de un plato de comida y techo.",
+  "humor": "Si queres ir en cana, ponete a vender paltas en la calle y te llevan de toque"
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Hombre de pie frente a una pared con pintadas y cortinas metálicas cerradas",
+  "encuadre": "Plano entero",
+  "colores": "Gris, blanco, marrón y detalles rosados",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Muestra la tensión de la confrontación en la calle antes de reproducir el video."
+ },
+ "id": "7l-_228kkB8",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 ROMPIÓ UNA VIDRIERA PARA IR PRESO Y TENER DONDE DORMIR",
+ "fecha": "2026-12-03T11:11:56Z",
+ "vistas": 69701,
+ "likes": 1584,
+ "comentarios": 372,
+ "dur": 93,
+ "formato": "corto",
+ "x": 5.93,
+ "x_debate": 3.78,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=7l-_228kkB8",
+ "analizado": "2026-12-12T08:45:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

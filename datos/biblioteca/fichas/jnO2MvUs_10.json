@@ -1,0 +1,114 @@
+{
+ "tema": "Explicación histórica, religiosa y legal del feriado del 8 de diciembre en Argentina",
+ "es_politico": false,
+ "gancho": {
+  "texto": "8 de diciembre, feriado nacional. ¿Qué se celebra, y por qué no se mueve del calendario?",
+  "visual": "Calendario antiguo con la fecha 8 DIC rodeada de estrellas y una luna",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea una duda cotidiana sobre una fecha patria/feriado que todos viven pero pocos conocen en profundidad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta la fecha y las dos preguntas clave."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Explica que es el Día de la Inmaculada Concepción y aclara la confusión con la concepción de Jesús."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Desarrolla la doctrina católica de la preservación del pecado original."
+  },
+  {
+   "seg": 27,
+   "funcion": "contexto",
+   "que_pasa": "Recorrido histórico de la creencia desde Oriente hasta su proclamación como dogma en 1854."
+  },
+  {
+   "seg": 100,
+   "funcion": "contexto",
+   "que_pasa": "Explica el origen legal del feriado inamovible en Argentina."
+  },
+  {
+   "seg": 121,
+   "funcion": "contexto",
+   "que_pasa": "Vincula la fecha con la Virgen de Luján y las costumbres de armar el arbolito."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 124,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Locución profesional de radio, tono didáctico, claro y pausado."
+ },
+ "recursos": [
+  "tarjetas postales animadas",
+  "efectos de sonido",
+  "fotografías históricas",
+  "primeros planos de texto resaltado"
+ ],
+ "tono": "educativo y divulgativo",
+ "remate": "Y ahora, con su historia.",
+ "que_comentan": "Devoción religiosa de los fieles expresada en jaculatorias y una minoría escéptica con comentarios críticos.",
+ "formula": "pregunta cotidiana sobre un feriado + recorrido histórico y teológico + datos curiosos locales",
+ "por_que_funciono": [
+  "Responde a una pregunta universal que la gente se hace justo antes de la fecha",
+  "Ritmo visual dinámico con formato de postal antigua",
+  "Conecta la historia global con costumbres locales muy arraigadas como el arbolito"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] 8 de diciembre, feriado nacional. ¿Qué se celebra, y por qué no se mueve del calendario? [0:07] Es el Día de la Inmaculada Concepción de María. [0:10] Y ojo con la confusión más común: no se refiere a la concepción de Jesús. [0:15] Según la doctrina católica, María fue preservada del pecado original desde el primer instante de su propia concepción. [0:27] La creencia es muy antigua. La fiesta nació en Oriente hace más de mil años. [0:42] Hasta que el 8 de diciembre de 1854, en la Basílica de San Pedro, el papa Pío IX la proclamó dogma. [1:01] ¿Y por qué es feriado en la Argentina? [1:03] Antes, el 8 de diciembre era día no laborable. Una ley sancionada a fines de 1994 lo convirtió en feriado nacional. [1:13] Y en 2017, otra ley lo dejó entre los feriados inamovibles. [1:21] La fecha, además, tiene un lazo muy argentino. La Virgen de Luján, patrona del país, es una imagen de la Inmaculada Concepción. [1:44] Y acá, es el día en que muchas familias arman el arbolito por tradición, no por obligación. [2:00] Y ahora, con su historia.",
+ "publico": {
+  "que_dispara": "El motivo religioso del feriado y la fecha patria",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Usuarios seculares",
+    "que_los_enoja": "Consideran que la festividad y el feriado son una paparruchada sin sentido",
+    "nivel": 2
+   }
+  ],
+  "que_contestan_los_rivales": "Mensajes de devoción y alabanza a la Virgen",
+  "pelea": "Fe religiosa versus escepticismo sobre feriados religiosos",
+  "palabras_del_publico": [
+   "Ave Maria",
+   "Viva la Virgen",
+   "paparruchada enorme"
+  ],
+  "que_se_compartte": "La explicación del origen del feriado",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "QUÉ SE CELEBRA EL 8 DE DICIEMBRE Y POR QUÉ ES FERIADO EN ARGENTINA",
+  "palabras": 12,
+  "cara": "Imagen de la Virgen María con manto azul y dorado, expresión serena",
+  "encuadre": "primer plano",
+  "colores": "azul, blanco, dorado y naranja",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "La imponente imagen de la Virgen y la promesa de responder una duda cultural generalizada"
+ },
+ "id": "jnO2MvUs_10",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Qué se celebra el 8 de diciembre y por qué es feriado nacional en Argentina",
+ "fecha": "2026-12-08T12:01:54Z",
+ "vistas": 17932,
+ "likes": 98,
+ "comentarios": 4,
+ "dur": 128,
+ "formato": "corto",
+ "x": 8.32,
+ "x_debate": 0.26,
+ "tipo_medio": "",
+ "comentarios_leidos": 4,
+ "url": "https://www.youtube.com/watch?v=jnO2MvUs_10",
+ "analizado": "2026-12-12T17:43:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

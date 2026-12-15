@@ -1,0 +1,113 @@
+{
+ "tema": "Detención policial de un limpiavidrios informal en la vía pública de la Ciudad de Buenos Aires",
+ "es_politico": true,
+ "gancho": {
+  "texto": "\"SI SOS TRAPITO, VAS PRESO\"",
+  "visual": "Un limpiavidrios en la calle gesticulando hacia la cámara de una moto en movimiento",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto inmediato al mostrar una acción directa de la policía contra una figura molesta del espacio público."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El motociclista se cruza con un limpiavidrios en la calle."
+  },
+  {
+   "seg": 6,
+   "funcion": "prueba",
+   "que_pasa": "La policía interroga al joven sentado en la vereda pidiendo su DNI."
+  },
+  {
+   "seg": 17,
+   "funcion": "escalada",
+   "que_pasa": "El joven admite que es de Banfield y los policías le reclaman que no puede estar haciendo eso en la Ciudad."
+  },
+  {
+   "seg": 21,
+   "funcion": "cierre",
+   "que_pasa": "Lo esposan y lo suben al patrullero para llevárselo detenido."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 29,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversación real de la calle, directa y tensa."
+ },
+ "recursos": [
+  "cámara subjetiva en moto",
+  "rótulo con título en grande",
+  "logo de medio de comunicación",
+  "pixelado de rostros"
+ ],
+ "tono": "firme y punitivo",
+ "remate": "El patrullero se aleja con las balizas encendidas tras llevarse detenido al sujeto.",
+ "que_comentan": "Dividido entre quienes aplauden la medida por orden y seguridad contra los molestos de la calle, y quienes reclaman que deberían ir presos los políticos corruptos o los narcos.",
+ "formula": "acción policial directa en la calle + infracción infraganti + detención en patrullero",
+ "por_que_funciono": "Toca un problema cotidiano y molesto para los automovilistas y comerciantes, mostrando una respuesta de la autoridad que genera satisfacción en un sector del público.",
+ "chicanas": [
+  {
+   "texto": "-¿De dónde sos? -De Banfield. -Bueno, a Banfield, acá no.",
+   "autor": "Policía de la Ciudad",
+   "blanco": "El limpiavidrios",
+   "minuto": "0:13",
+   "contexto": "El policía le cuestiona estar ejerciendo de limpiavidrios en CABA siendo de la provincia.",
+   "tipo": "ironia",
+   "por_que_funciona": "Marca territorio con tono despectivo hacia el conurbano."
+  }
+ ],
+ "transcripcion": "[0:00] -Cuidado coche, si yo los vi. [0:06] -Dame tu DNI. No lo tengo. [0:09] -Y no te doy. [0:10] -Ya sabes que no puedes estar oficiando de cuidacoche acá en la ciudad. [0:13] -¿De dónde sos? -De Banfield. [0:15] -Bueno, a Banfield, acá no. [0:17] -La gente se viene a enchufar de ustedes. [0:20] -Soy el único con remera de Argentina. No te falta que se te repitan las cosas.",
+ "publico": {
+  "que_dispara": "La detención del limpiavidrios en la vereda.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos críticos",
+    "que_los_enoja": "Que se persiga a gente menor mientras los políticos corruptos o los narcos siguen libres.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Celebran la medida como orden y cumplimiento de la ley.",
+  "pelea": "Discusión sobre si priorizar la seguridad en las calles con trapitos y limpiavidrios o apuntar primero a los políticos corruptos y narcos.",
+  "palabras_del_publico": [
+   "trapito",
+   "limpiavidrios",
+   "políticos corruptos",
+   "Banfield",
+   "conurbano"
+  ],
+  "que_se_compartes": "La escena de la requisa policial y la frase de expulsión a la provincia.",
+  "humor": "Burlas sobre la procedencia del joven y la camiseta de Argentina o Boca."
+ },
+ "miniatura": {
+  "texto": "SI SOS TRAPITO, VAS PRESO",
+  "palabras": 5,
+  "cara": "Policía y civil de espaldas/perfil con rostros pixelados",
+  "encuadre": "plano medio en la vereda",
+  "colores": "blanco, rojo, negro y gris",
+  "recursos": [
+   "logo del medio arriba a la derecha",
+   "caja de texto inferior con subtítulo"
+  ],
+  "por_que_hace_tocar": "Plantea una premisa tajante y atractiva sobre una detención urbana muy discutida."
+ },
+ "id": "mDzxCestL8Q",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴  “SI SOS TRAPITO, VAS PRESO”: POLICÍA DETUVO A CUIDACOCHE",
+ "fecha": "2026-11-25T14:33:46Z",
+ "vistas": 76097,
+ "likes": 1674,
+ "comentarios": 106,
+ "dur": 30,
+ "formato": "corto",
+ "x": 6.48,
+ "x_debate": 0.99,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=mDzxCestL8Q",
+ "analizado": "2026-12-12T14:36:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

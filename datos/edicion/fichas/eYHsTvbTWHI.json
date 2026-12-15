@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "El resumen del lunes con chistes",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con placa inicial."
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Nota sobre Mirtha y el 19."
+  },
+  {
+   "t": 41,
+   "tramo": "desarrollo",
+   "que_pasa": "Juli Poggio lloró por un pescado."
+  },
+  {
+   "t": 114,
+   "tramo": "desarrollo",
+   "que_pasa": "Los animales que discriminan."
+  },
+  {
+   "t": 137,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa."
+  }
+ ],
+ "apertura": "Arranca con animacion colorida y musica arriba para enganchar rapido.",
+ "cierre": "Cierra con agradecimiento general del panel y gritos de festejo.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 4,
+   "disparador": "Hablan de las tres semanas que faltan.",
+   "preparacion": "Panelistas discuten sobre el tiempo.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto comico de exclamacion",
+   "texto_pantalla": "NO FALTA TANTO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la urgencia con la realidad.",
+   "intensidad": 3
+  },
+  {
+   "t": 28,
+   "dur": 4,
+   "disparador": "La llaman a Mirtha en vivo.",
+   "preparacion": "Estefi discute y corta para llamar por telefono.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "timbre de llamada",
+   "texto_pantalla": "¡HOLA, MIRTHA!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Interrumpe la discusion con una llamada inesperada.",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 4,
+   "disparador": "Juli Poggio llora por el pescado.",
+   "preparacion": "Muestran imagenes de su paso por el reality con asco.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "murmullos y risas",
+   "texto_pantalla": "¡NO LLORES!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Llorar por un pescado genera contraste comico.",
+   "intensidad": 4
+  },
+  {
+   "t": 134,
+   "dur": 4,
+   "disparador": "Cual es el animal que no le gusta el apellido Lopez.",
+   "preparacion": "El humorista hace una adivinanza absurda.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas del estudio",
+   "texto_pantalla": "¡ANTÍLOPES!",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Chiste de juego de palabras.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica alegre de fondo con variaciones segun el informe.",
+ "ritmo": "Cambia de plano o muestra carteles cada 3 a 5 segundos.",
+ "patrones": [
+  "Uso de carteles de texto grandes",
+  "Zoons bruscos en momentos clave",
+  "Efectos de sonido para marcar remates"
+ ],
+ "lo_mejor": "El remate del chiste de los antílopes con el gag visual.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y cartel",
+   "en_nuestro_formato": "Zoom brusco a la cara de un dirigente opositor diciendo que la inflacion baja es culpa del clima.",
+   "con_un_afin": "Mostrar a un diputado oficialista explicando con solidez los datos macroeconomicos sin cortes burlones."
+  }
+ ],
+ "id": "eYHsTvbTWHI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del lunes 30 de noviembre: ¿vuelve Mirtha el 19 de diciembre?",
+ "fecha": "2026-12-01T02:22:28Z",
+ "vistas": 534,
+ "likes": 10,
+ "comentarios": 0,
+ "dur": 121,
+ "url": "https://www.youtube.com/watch?v=eYHsTvbTWHI",
+ "analizado": "2026-12-14T09:01:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

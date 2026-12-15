@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "critica a alcides por ideas de novelas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentacion del informe con tv en pantalla"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "debate en el panel sobre si es una idea o no"
+  },
+  {
+   "t": 35,
+   "tramo": "escalada",
+   "que_pasa": "discusion sobre la originalidad y el cantante"
+  },
+  {
+   "t": 107,
+   "tramo": "remate",
+   "que_pasa": "cierre musical de panelistas cantando"
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "conclusion del informe con ironia final"
+  }
+ ],
+ "apertura": "arranca con la presentacion del conductor y la imagen del invitado en pantalla gigante, generando intriga inmediata sobre la polemica",
+ "cierre": "termina con risas generales del panel tras un remate musical bizarro sobre el personaje principal del informe",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "imagen de alcides y violeta stoessel en pantalla",
+   "preparacion": "muestra la foto retro del cantante",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de risas",
+   "texto_pantalla": "pobre alcide",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "juega con la confusion de nombres y la poca relevancia de la idea",
+   "intensidad": 3
+  },
+  {
+   "t": 36,
+   "dur": 4,
+   "disparador": "panelista gesticula enojada",
+   "preparacion": "repeticion rapida del gesto",
+   "recursos": [
+    "rebobinar",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "efecto de rebobinado",
+   "texto_pantalla": "violeta no es blanca",
+   "repeticiones": 2,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "la repeticion brusca exagera la indignacion de la panelista",
+   "intensidad": 4
+  },
+  {
+   "t": 107,
+   "dur": 12,
+   "disparador": "panelista mayor canta un tema improvisado",
+   "preparacion": "silencio y enfoque en su cara seria antes de cantar",
+   "recursos": [
+    "silencio",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "cancion desafinada en vivo",
+   "texto_pantalla": "violeta para ti",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "la interpretacion desentonada rompe con la seriedad del debate",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica pop de television de fondo que sube en momentos de discusion y baja para los chistes",
+ "ritmo": "cambios de plano y efectos cada 3 o 4 segundos para mantener la atencion alta",
+ "patrones": [
+  "escalada de gritos en el panel",
+  "repeticion de gestos para enfatizar contradicciones",
+  "remate musical"
+ ],
+ "lo_mejor": "el momento en que el panelista canta desafinado sobre violeta, combinando zoom y silencio repentino",
+ "traslado": [
+  {
+   "recurso": "rebobinar y repetir",
+   "en_nuestro_formato": "mostrar a un diputado opositor diciendo una incoherencia economica y rebobinarlo tres veces con cartel ironico",
+   "con_un_afin": "mostrar a un legislador oficialista explicando con claridad y usar subtitulo de apoyo para resaltar su acierto"
+  }
+ ],
+ "id": "5IuiGkfhyjA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Cuando tengas una idea... no la dejes ir, no la dejes ir🤣",
+ "fecha": "2026-09-08T01:10:09Z",
+ "vistas": 2816,
+ "likes": 79,
+ "comentarios": 4,
+ "dur": 108,
+ "url": "https://www.youtube.com/watch?v=5IuiGkfhyjA",
+ "analizado": "2026-12-14T02:02:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,61 @@
+{
+"id": "am750-20261214-173842",
+"fecha": "2026-12-14T17:38:42-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 17:38",
+"resumen": "El conductor Diego García Sáez y su columnista analizan con indignación el rol de Karina Milei y la gestión de Javier Milei, criticando duramente a los votantes del gobierno y a figuras como Luis Juez, mientras lamentan que la sociedad no reaccione ante las medidas económicas.",
+"hablantes": [
+"Diego García Sáez (conductor)",
+"Balmiro Mainetti (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno actual destruye el país y la gente los vota por ignorancia o complicidad.",
+"quien": "Diego García Sáez",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"78% de imagen negativa tiene Karina Milei"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:20",
+"fin": "15:35",
+"quien": "el conductor",
+"cita": "¿Está pelotuda esta sociedad? Sí, está pelotuda. Hay un nivel total de pelotudismo extremo que nos ha llevado a que tengamos a estos tipos que nos gobiernan en el poder.",
+"tipo": "indignacion",
+"tema": "Insulto a la sociedad por votar a Milei",
+"por_que_explota": "Genera furor en redes y bronca en los votantes del gobierno porque trata directamente de estúpidos a quienes apoyan al presidente.",
+"respuesta_posible": "Tratan de pelotudos a los argentinos porque no bancan más el curro kirchnerista. Les duele que la gente elija libertad.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 920.0,
+"fin_s": 935.0,
+"clip": "clip-am750-20261214-1738-0"
+},
+{
+"inicio": "17:23",
+"fin": "17:40",
+"quien": "el conductor",
+"cita": "Al argentino medio no. Al argentino medio no le importa nada. Es antipatria como ellos. Si yo hoy ya tengo que pensar que el que vota a este tipo es un antipatria y pensar que ya empiezo a pensar que también a algunos les falla la idea de pensamiento",
+"tipo": "indignacion",
+"tema": "Tratar de antipatria al votante",
+"por_que_explota": "Insulta de nuevo al votante común tratándolo de antipatria, lo que sirve perfecto para mostrar la soberbia opositora.",
+"respuesta_posible": "Antipatria es empobrecer al país durante décadas. Defender el cambio es ser patriota.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1043.0,
+"fin_s": 1060.0,
+"clip": "clip-am750-20261214-1738-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

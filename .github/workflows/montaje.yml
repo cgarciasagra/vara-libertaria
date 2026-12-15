@@ -1,0 +1,63 @@
+name: Montaje desde la escaleta
+# Cuando la sala de guionistas termina, el editor arma el video desde la escaleta final. NO publica: queda en datos/pruebas/.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Sala de guionistas"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["fx/montaje.py"]
+concurrency: { group: "montaje", cancel-in-progress: false }
+jobs:
+  montaje:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar
+        timeout-minutes: 8
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+          git config user.name "montaje"
+          git config user.email "montaje@users.noreply.github.com"
+      - name: Armar
+        timeout-minutes: 35
+        run: python -m fx.montaje ultima
+      - name: Subir el video como artifact (no va al repositorio)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: montaje
+          path: |
+            datos/pruebas/*.mp4
+            datos/pruebas/*.jpg
+            datos/pruebas/payaso/
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Guardar
+        if: always()
+        run: |
+          git add datos/pruebas/voces/ datos/sala/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Montaje desde la escaleta $(date -u '+%F %H:%M')"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          exit 1

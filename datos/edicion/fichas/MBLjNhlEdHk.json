@@ -1,0 +1,48 @@
+{
+ "es_informe": false,
+ "tema": "Debate en panel sobre caso policial y farandulero",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre un caso de actualidad y diferencias de edad"
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre la responsabilidad legal y moral"
+  },
+  {
+   "t": 50,
+   "tramo": "cierre",
+   "que_pasa": "Aportan nuevos datos sobre detenciones y traslados"
+  }
+ ],
+ "apertura": "Arranca con un plano cerrado de panelistas discutiendo sobre un tema complejo de género y edad con música de fondo.",
+ "cierre": "Termina con información de último momento aportada por una panelista sobre detenciones policiales.",
+ "chistes": [],
+ "musica": "Música típica de magazine televisivo de debate.",
+ "ritmo": "Cambios de plano por cortes de cámara según quién habla.",
+ "patrones": [
+  "Intercambio de opiniones entre panelistas sin edición de humor"
+ ],
+ "lo_mejor": "No aplica por tratarse de un debate en piso sin montaje de humor.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "en_nuestro_formato": "Mostrar la cara de un dirigente opositor contradiciéndose con algo que dijo hace un mes sobre economía.",
+   "con_un_afin": "Cortar a un funcionario nuestro asintiendo o explicando con claridad para respaldar el argumento."
+  }
+ ],
+ "id": "MBLjNhlEdHk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¡Tremendo bolonqui!🫣",
+ "fecha": "2026-08-05T00:27:52Z",
+ "vistas": 3972,
+ "likes": 130,
+ "comentarios": 10,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=MBLjNhlEdHk",
+ "analizado": "2026-12-13T22:56:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

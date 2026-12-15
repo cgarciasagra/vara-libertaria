@@ -1,0 +1,58 @@
+{
+"id": "observador-20261211-150551",
+"fecha": "2026-12-11T15:05:51-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 11/12 a las 15:05",
+"resumen": "El conductor entrevista a la médica cardióloga y especialista en nutrición Paola Harwitz sobre la obesidad, el sobrepeso, los tratamientos con fármacos inyectables como los agonistas GLP-1 y el impacto en los hábitos alimentarios.",
+"hablantes": [
+"el conductor",
+"Paola Harwitz"
+],
+"argumentos": [
+{
+"tesis": "La obesidad es una enfermedad crónica que debe ser tratada por médicos especialistas con un enfoque integral y farmacológico si es necesario.",
+"quien": "Paola Harwitz",
+"postura": "neutral",
+"datos_citados": [
+"7 de cada 10 personas con sobrepeso u obesidad en Argentina",
+"la obesidad se asocia a más de 206 enfermedades"
+]
+}
+],
+"momentos": [
+{
+"inicio": "11:17",
+"fin": "11:23",
+"quien": "Paola Harwitz",
+"cita": "No se trata de la voluntad, hay un entorno neurobiológico que hace que vos decidas mal, que vos tengas más apetito",
+"tipo": "confesion",
+"tema": "mitos sobre la obesidad y la voluntad",
+"por_que_explota": "Desmitifica la creencia popular de que el sobrepeso es solo falta de fuerza de voluntad, exculpando al paciente.",
+"respuesta_posible": "Totalmente de acuerdo, la neurobiología y el estrés moderno juegan un papel central.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 677.0,
+"fin_s": 683.0,
+"clip": "clip-observador-20261211-1505-0"
+},
+{
+"inicio": "03:11",
+"fin": "03:16",
+"quien": "Paola Harwitz",
+"cita": "Argentina tiene 7 de cada 10 personas con sobrepeso u obesidad.",
+"tipo": "dato",
+"tema": "estadísticas de sobrepeso en Argentina",
+"por_que_explota": "Impacta por lo alto de la cifra, mostrando que afecta a una gran mayoría de la población.",
+"respuesta_posible": "Es el resultado de décadas de malas políticas alimentarias y pérdida del poder adquisitivo de alimentos saludables.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 191.0,
+"fin_s": 196.0,
+"clip": "clip-observador-20261211-1505-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,95 @@
+{
+ "tema": "Proyección y crecimiento de YPF en la producción de petróleo y gas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Argentina pasa de ser un país con petróleo a un país petrolero.",
+  "visual": "Dos interlocutores en estudio y gráfico de YPF abajo.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Promete un cambio histórico y positivo para el país con un eslogan contundente."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Afirma el cambio de estatus petrolero de Argentina."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Presenta la declaración como un análisis gráfico."
+  },
+  {
+   "seg": 15,
+   "funcion": "prueba",
+   "que_pasa": "Explica la curva azul del gráfico de producción."
+  },
+  {
+   "seg": 122,
+   "funcion": "remate",
+   "que_pasa": "Reafirma que Argentina pasa a ser un país petrolero."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 154,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, explicativa, firme y segura."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "gráfico en pantalla",
+  "apunte con el dedo"
+ ],
+ "tono": "Técnico pero pasional y triunfalista",
+ "remate": "Argentina pasa de ser un país con petróleo a un país petrolero.",
+ "que_comentan": "Alaban la gestión del CEO, discuten el precio de las acciones y el rol del peronismo.",
+ "formula": "gancho optimista + gráfico analizado en detalle + conclusión de cambio de era",
+ "por_que_funciono": "Combina datos duros en un gráfico claro con una narrativa de éxito nacional que apela al orgullo.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Argentina pasa de ser un país con petróleo a un país petrolero. [0:05] Para, cuando entrevistaba deportistas, siempre estaba bueno mostrar una jugada...",
+ "publico": {
+  "que_dispara": "El gráfico de crecimiento y las proyecciones de YPF",
+  "indignacion": [],
+  "que_contestan_los_rivales": "Cuestionan por qué bajan las acciones.",
+  "pelea": "Entre logros de la gestión actual vs caídas bursátiles y herencia peronista.",
+  "palabras_del_publico": [
+   "Espectacular",
+   "Este tipo sabe de verdad",
+   "VLLC"
+  ],
+  "que_se_comparte": "El tramo donde muestra la proyección de Vaca Muerta y el gasoducto VEMOS",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "PRODUCCIÓN TOTAL YPF OPERADOR PRODUCCIÓN TOTAL PROYECTADA",
+  "palabras": 7,
+  "cara": "Hombre con auriculares mirando serio",
+  "encuadre": "Pantalla dividida con gráfico abajo",
+  "colores": "Azul y blanco",
+  "recursos": [
+   "gráfico",
+   "logo del medio",
+   "flechas"
+  ],
+  "por_que_hace_tocar": "Muestra un gráfico de crecimiento exponencial que genera curiosidad sobre el futuro económico."
+ },
+ "id": "zWTG1HFnzoA",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "El CEO de YPF anticipó un salto histórico para la industria petrolera argentina 🛢️",
+ "fecha": "2026-11-17T03:52:38Z",
+ "vistas": 12846,
+ "likes": 442,
+ "comentarios": 30,
+ "dur": 154,
+ "formato": "corto",
+ "x": 6.61,
+ "x_debate": 1.52,
+ "tipo_medio": "",
+ "comentarios_leidos": 7,
+ "url": "https://www.youtube.com/watch?v=zWTG1HFnzoA",
+ "analizado": "2026-12-12T17:44:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,76 @@
+{
+ "es_informe": false,
+ "tema": "Panel de televisión debatiendo sobre una anécdota de boliche",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten acaloradamente sobre un cruce en una fiesta."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Una panelista narra su anécdota y los demás opinan sobre los modales."
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Intervenciones cruzadas y risas sobre los estereotipos de 'milipilis'."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Un panelista mayor cuestiona el sentido del debate y genera complicidad."
+  },
+  {
+   "t": 138,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con réplicas cruzadas entre los panelistas."
+  }
+ ],
+ "apertura": "Arranca con imágenes dinámicas del estudio y gritos cruzados, generando un clima de caos y discusión inmediata.",
+ "cierre": "Termina con una reflexión irónica del panelista mayor sobre la liviandad del debate, cerrando con risas.",
+ "chistes": [
+  {
+   "t": 36,
+   "dur": 3,
+   "disparador": "Gestos exagerados imitando un choque en la fiesta",
+   "preparacion": "Se discute la intensidad de los encontronazos en los boliches",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "Tampoco es tanto",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración corporal contrasta con la situación absurda.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música pop de fondo constante de programa nocturno.",
+ "ritmo": "Dinámico, con cortes rápidos entre los distintos panelistas.",
+ "patrones": [
+  "Contraste entre anécdota banal y análisis exagerado"
+ ],
+ "lo_mejor": "La intervención del panelista mayor cuestionando el eje de la discusión.",
+ "traslado": [
+  {
+   "recurso": "zoom_in",
+   "en_nuestro_formato": "Zoom brusco a la cara de un dirigente opositor cuando se contradice.",
+   "con_un_afin": "Usarlo en un funcionario afín para destacar un logro o una respuesta firme."
+  }
+ ],
+ "id": "R-L2rg3ZDyQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La venganza de las Milipilis😮",
+ "fecha": "2026-09-12T01:14:58Z",
+ "vistas": 2343,
+ "likes": 43,
+ "comentarios": 0,
+ "dur": 107,
+ "url": "https://www.youtube.com/watch?v=R-L2rg3ZDyQ",
+ "analizado": "2026-12-14T04:19:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,118 @@
+{
+ "tema": "Exaltación y despliegue conjunto de las Fuerzas Armadas argentinas bajo el gobierno actual",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Tres fuerzas, una sola defensa",
+  "visual": "Un oficial de alto rango uniformado hablando frente a la cámara en una pista con aviones de combate de fondo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina una frase contundente y marcial con imágenes de poder militar y la autoridad de una figura castrense en el primer segundo, captando la atención de inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Oficial declara 'Tres fuerzas, una sola defensa' frente a cazas."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Muestra tropas, vehículos blindados y helicópteros en acción conjunta."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "El ministro/oficial afirma que Argentina está mejor preparada."
+  },
+  {
+   "seg": 9,
+   "funcion": "escalada",
+   "que_pasa": "Secuencia rápida de disparos, asaltos a edificios, desembarcos y despliegue aéreo."
+  },
+  {
+   "seg": 30,
+   "funcion": "giro",
+   "que_pasa": "Operativos anfibios y desembarcos en playas con humo de colores y fuego real."
+  },
+  {
+   "seg": 40,
+   "funcion": "remate",
+   "que_pasa": "Sobrevuelo de aviones Hércules y cazas con ejercicios tácticos masivos."
+  },
+  {
+   "seg": 58,
+   "funcion": "cierre",
+   "que_pasa": "Últimas descargas de artillería, infantería avanzando y cierre con logotipo de La Derecha Diario."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 72,
+  "cortes_por_10s": 8,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Firme, autoritaria y solemne con tono institucional"
+ },
+ "recursos": [
+  "transiciones rápidas al ritmo de la música militar",
+  "texto grande centrado en pantalla con tipografía pesada",
+  "tomas de acción con efectos de sonido de combate",
+  "logos de redes sociales flotantes"
+ ],
+ "tono": "Patriótico, nacionalista, desafiante y de orgullo militar",
+ "remate": "Tres fuerzas, una sola defensa",
+ "que_comentan": "Provoca un fuerte orgullo nacional, muestras de apoyo incondicional al gobierno de Milei, reivindicación de los militares y deseos de que Argentina recupere su poderío militar y económico. Todo impulsado por el sector oficialista/liberal.",
+ "formula": "frase solemne de autoridad + montaje cinematográfico de alto impacto bélico + llamado al orgullo nacional y al gobierno actual",
+ "por_que_funciono": "Apela directamente a la emoción patriótica y al orgullo reprimido por años de abandono de las fuerzas armadas, utilizando un formato visual dinámico tipo superproducción que engancha al espectador de derecha o nacionalista.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Tres fuerzas, una sola defensa. [0:03] Cuando el Ejército, la Armada y la Fuerza Aérea se integran, la Argentina está mejor preparada para defenderse.",
+ "publico": {
+  "que_dispara": "El despliegue operativo combinado de las tres fuerzas armadas y las declaraciones sobre la defensa nacional",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay presencia significativa de comentarios opositores en este video, predomina el bloque oficialista.",
+  "pelea": "No hay discusiones relevantes entre bandos en los comentarios recopilados.",
+  "palabras_del_publico": [
+   "Viva la patria carajo",
+   "Ministro de defensa de lujo",
+   "En 10 años Argentina será potencia económica y militar",
+   "Viva Milei",
+   "Nuestras fuerzas armadas vuelven a la Gloria"
+  ],
+  "que_se_comparte": "El orgullo por el nuevo rol de las Fuerzas Armadas y la figura del Ministro de Defensa y del Presidente Milei",
+  "humor": "Comparaciones con videojuegos ('Se ve realista como en call of duty')"
+ },
+ "miniatura": {
+  "texto": "¡TRES FUERZAS, UNA BANDERA!",
+  "palabras": 4,
+  "cara": "Un oficial de alto rango con lentes de sol y gesto firme en primer plano",
+  "encuadre": "Plano medio con soldados armados a los costados y aviones/helicópteros en el cielo de fondo",
+  "colores": [
+   "azul",
+   "blanco",
+   "dorado",
+   "verde militar"
+  ],
+  "recursos": [
+   "logo del medio La Derecha Diario",
+   "bandera argentina en el uniforme",
+   "efecto de cielo épico al atardecer"
+  ],
+  "por_que_hace_tocar": "Genera un fuerte impacto visual de poder militar combinando la autoridad del comandante con aeronaves y tropas en formación bajo un cielo épico"
+ },
+ "id": "Rfq92Duy0J8",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🇦🇷🪖¡PREPARACIÓN Y PODER MILITAR! Carlos Presti destacó el trabajo conjunto de las fuerzas",
+ "fecha": "2026-11-27T20:30:19Z",
+ "vistas": 11041,
+ "likes": 1529,
+ "comentarios": 114,
+ "dur": 79,
+ "formato": "corto",
+ "x": 2.55,
+ "x_debate": 1.75,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Rfq92Duy0J8",
+ "analizado": "2026-12-12T14:38:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

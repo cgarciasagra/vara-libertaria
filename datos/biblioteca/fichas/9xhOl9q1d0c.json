@@ -1,0 +1,122 @@
+{
+ "tema": "Alerta mundial en la India por el virus Nipah y sospechas sobre posibles restricciones",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Alerta mundial por lo que está pasando en la India",
+  "visual": "Pantalla dividida con video de noticias arriba y el conductor hablando abajo frente a un micrófono",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Utiliza una alerta global sobre salud que recuerda inmediatamente a la pandemia y genera miedo o desconfianza."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Alerta mundial por lo que está pasando en la India: cuarentena, hospitales en alerta y virus Nipah."
+  },
+  {
+   "seg": 12,
+   "funcion": "prueba",
+   "que_pasa": "Se muestra un informe de noticiero explicando el origen del virus Nipah y los murciélagos frugívoros."
+  },
+  {
+   "seg": 31,
+   "funcion": "giro",
+   "que_pasa": "El conductor ironiza sobre los nuevos virus y las excusas sanitarias vinculadas a alimentos o animales."
+  },
+  {
+   "seg": 38,
+   "funcion": "escalada",
+   "que_pasa": "Explica los síntomas del virus y cómo se transmite de persona a persona."
+  },
+  {
+   "seg": 55,
+   "funcion": "remate",
+   "que_pasa": "El conductor cierra advirtiendo que esto es lo que van a querer sacar para volver a encerrarnos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, rápida, con tono irónico y crítico hacia los medios y las restricciones"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "videos de archivo de noticias",
+  "micrófono de estudio"
+ ],
+ "tono": "Irónico, escéptico y crítico",
+ "remate": "Bueno, esto es lo que van a querer sacar ahora para encerrarnos, no sé.",
+ "que_comentan": "La audiencia reacciona mayoritariamente con rechazo a una nueva cuarentena, incredulidad ante las alertas sanitarias ('otra vez el murciélago') y críticas a las condiciones de higiene en la India.",
+ "formula": "alerta sanitaria internacional + informe de noticiero + ironía del conductor sobre cierres y cuarentenas",
+ "por_que_funciono": [
+  "Toca un tema ultrasensible como las restricciones sanitarias y las pandemias que activa el escepticismo de la audiencia.",
+  "Combina fragmentos de un noticiero real con la reacción en vivo y en directo del creador.",
+  "Usa un tono humorístico e irónico que conecta rápidamente con el rechazo a los medios oficiales."
+ ],
+ "chicanas": [
+  {
+   "texto": "Como si no hubiéramos tenido suficiente con lo de China la otra vez, bueno, ahora con la India tenemos el tema alimento por comer cualquier cosa",
+   "autor": "Conductor",
+   "blanco": "Medios y organismos internacionales",
+   "minuto": "0:32",
+   "contexto": "Tras mostrar un informe sobre el virus Nipah en la India",
+   "tipo": "ironia",
+   "por_que_funciona": "Compara la situación actual con la pandemia de COVID-19 con tono de resignación y burla."
+  }
+ ],
+ "transcripcion": "[0:00] Alerta mundial por lo que está pasando en la India. Cuarentena, hospitales en alerta, la venta de una bebida comercial suspendida, dos muertes confirmadas y todavía no existe una vacuna aprobada contra este virus. Se llama Nipah y acaba de encender las alarmas en el sur de la India. Pero lo que están investigando los médicos es cómo comenzaron estos contagios. Una de las sospechas apunta al consumo de una bebida elaborada con savia de palma. Y es que los murciélagos frugívoros pueden portar este virus sin enfermarse y contaminar los alimentos con su saliva u orina. [0:32] Como si no hubiéramos tenido suficiente con lo de China la otra vez, bueno, ahora con la India tenemos el tema alimento por comer cualquier cosa. Pero el virus también puede transmitirse de una persona a otra mediante el contacto estrecho. Los primeros síntomas pueden confundirse con los de otras enfermedades: fiebre, dolor de cabeza y tos. Sin embargo, en los casos más graves puede provocar dificultades para respirar e inflamación del cerebro. [0:55] Bueno, esto es lo que van a querer sacar ahora para encender las alarmas, encerrarnos...",
+ "publico": {
+  "que_dispara": "El anuncio de una nueva alerta sanitaria y la mención a posibles restricciones o virus transmitidos por animales.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores escépticos",
+    "que_los_enoja": "Que intenten instalar una nueva plandemia o cuarentena con excusas sobre animales o alimentos.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia significativa de usuarios que defiendan las restricciones; predominan las críticas a la ONU, OMS y medios.",
+  "pelea": "Discusión entre atribuir los brotes a la falta de higiene cultural en la India versus teorías sobre virus creados en laboratorio para control poblacional.",
+  "palabras_del_publico": [
+   "circo",
+   "plandemia",
+   "otra vez el murciélago",
+   "cerrar la OMS",
+   "mentiras"
+  ],
+  "que_se_compartes": "El escepticismo generalizado hacia las alertas de salud global.",
+  "humor": "Burlas recurrentes sobre los murciélagos como chivo expiatorio de cualquier crisis sanitaria y la falta de higiene en la India."
+ },
+ "miniatura": {
+  "texto": "Carlos Moreno CONDUCTOR",
+  "palabras": 3,
+  "cara": "Carlos Moreno con expresión seria y gesto de incredulidad",
+  "encuadre": "Pantalla dividida con plano medio superior del conductor arriba y abajo",
+  "colores": "Azul, blanco y rojo",
+  "recursos": [
+   "pantalla dividida",
+   "zócalo de noticias"
+  ],
+  "por_que_hace_tocar": "Muestra a una figura periodística seria en un formato de noticiero, generando expectativa sobre una noticia de impacto global."
+ },
+ "id": "9xhOl9q1d0c",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Alerta mundial por enfermedad viral en la India llamada Nipah",
+ "fecha": "2026-12-10T02:40:22Z",
+ "vistas": 248243,
+ "likes": 8422,
+ "comentarios": 1015,
+ "dur": 60,
+ "formato": "corto",
+ "x": 11.98,
+ "x_debate": 1.02,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=9xhOl9q1d0c",
+ "analizado": "2026-12-13T08:54:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

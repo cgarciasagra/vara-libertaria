@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Debate presidencial de ballotage 2023 frente a Javier Milei en la Facultad de Derecho de la UBA",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 401,
+   "dur": 60,
+   "texto": "Hoy es una de las noches más importantes de nuestros 40 años de democracia... Hoy y el domingo 19 de noviembre vamos a decidir quién de los dos va a ser el presidente de los argentinos... Vengo a plantear un gran cambio para la Argentina, que es la construcción de un gran acuerdo con políticas de Estado",
+   "tema": "Presentación y llamado a acuerdos",
+   "tipo": "promesa",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Habla de unidad y acuerdos cuando su espacio gobernó polarizando sistemáticamente",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 915,
+   "dur": 30,
+   "texto": "Javier, por sí o por no te quiero preguntar: ¿Dijiste en el programa de Fayman que vas a eliminar los subsidios? ¿Los vas a eliminar sí o no? ¿Por sí o por no, vas a privatizar Vaca Muerta...?",
+   "tema": "Interrogatorio a Milei por sí o por no",
+   "tipo": "chicana",
+   "dato": null,
+   "por_que_sirve": "Instaló la muletilla 'por sí o por no' que luego se volvió meme nacional",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 1702,
+   "dur": 57,
+   "texto": "La dolarización que propone la tiene Zimbabwe, por ejemplo. Y la eliminación del banco central la tiene Micronesia... La salida de Argentina no es... haciendo una apropiación del ahorro de la gente en nombre de la dolarización. La salida de Argentina es con aumento de exportaciones",
+   "tema": "Crítica a la dolarización",
+   "tipo": "argumento",
+   "dato": "Zimbabue y Micronesia",
+   "por_que_sirve": "Compara economías en un chiste recurrente sobre países exóticos",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 1955,
+   "dur": 61,
+   "texto": "La Argentina tiene la responsabilidad en un mundo absolutamente convulsivo... de pensar su política exterior en defensa del interés argentino. Lo primero que tenemos que tener claro es la multipolaridad",
+   "tema": "Política exterior y multipolaridad",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Define su visión internacional en contraste con los alineamientos automáticos",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 3533,
+   "dur": 59,
+   "texto": "Hace algunas semanas en un encuentro con trabajadores y trabajadores planteé claramente que uno de mis grandes desafíos y de mis grandes sueños es ser el presidente del trabajo. Me he propuesto crear dos nuevos millones de puestos de trabajo",
+   "tema": "Creación de 2 millones de empleos",
+   "tipo": "promesa",
+   "dato": "2 millones de puestos de trabajo",
+   "por_que_sirve": "Promesa grandilocuente de empleo en medio de crisis inflacionaria",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 940,
+   "dur": 6,
+   "tipo": "gesto",
+   "que_pasa": "Massa repite insistentemente 'por sí o por no' mirando fijamente a su rival",
+   "por_que_da_gracia": "Se convirtió en el formato de interrogatorio más parodiado de las redes",
+   "fuerza": 5
+  }
+ ],
+ "id": "rbzcK19r_EE",
+ "persona": "sergio-massa",
+ "titulo": "Tercer Debate Presidencial: BALLOTTAGE SERGIO MASSA - JAVIER MILEI | Emisión completa (12/11/2023)",
+ "canal": "A24com",
+ "fecha": "2023-11-13",
+ "vistas": 632922,
+ "dur": 6784,
+ "url": "https://www.youtube.com/watch?v=rbzcK19r_EE",
+ "analizado": "2026-12-14T02:31:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

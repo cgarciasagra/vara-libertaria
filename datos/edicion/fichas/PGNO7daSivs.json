@@ -1,0 +1,110 @@
+{
+ "es_informe": true,
+ "tema": "El llanto de Andrea del Boca en Gran Hermano",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del informe sobre Andrea del Boca."
+  },
+  {
+   "t": 32,
+   "tramo": "desarrollo",
+   "que_pasa": "Noticia sobre su llanto desconsolado."
+  },
+  {
+   "t": 38,
+   "tramo": "escalada",
+   "que_pasa": "Andrea llora recordando a su padre."
+  },
+  {
+   "t": 234,
+   "tramo": "remate",
+   "que_pasa": "Imagen exagerada en chaleco de fuerza."
+  },
+  {
+   "t": 2841,
+   "tramo": "cierre",
+   "que_pasa": "Cierre en el piso con debate sobre el paso de Andrea."
+  }
+ ],
+ "apertura": "Arranca con un videoclip de animacion de la cortina del programa para enganchar rapido con el tono humoristico.",
+ "cierre": "Termina con la conductora y panelistas debatiendo la veracidad del llanto de Andrea del Boca con chistes.",
+ "chistes": [
+  {
+   "t": 38,
+   "dur": 4,
+   "disparador": "Papá...",
+   "preparacion": "Andrea llora y grita recordando a su padre en Gran Hermano.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito exagerado",
+   "texto_pantalla": "Papá",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta el drama televisivo con la situacion bizarra del reality.",
+   "intensidad": 4
+  },
+  {
+   "t": 104,
+   "dur": 4,
+   "disparador": "Y no lo pude...",
+   "preparacion": "Llanto y golpes contra la pared del set.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Llanto",
+   "texto_pantalla": "Y no lo pude",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El acting exagerado parece sacado de una telenovela mala.",
+   "intensidad": 4
+  },
+  {
+   "t": 234,
+   "dur": 4,
+   "disparador": "Chaleco de fuerza",
+   "preparacion": "Parodia de Andrea internada en un neuropsiquiatrico.",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Musica tragica",
+   "texto_pantalla": "Andrea del Boca en chaleco",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Lleva la exageracion del llanto al extremo literal.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica y depenso en los informes, cambiando a cumbia y temas alegres en el piso.",
+ "ritmo": "Cambia de plano cada 3 a 5 segundos con aceleracion en los momentos de mayor drama.",
+ "patrones": [
+  "Contraste entre el llanto patetico del archivo y las caras de risa en el panel."
+ ],
+ "lo_mejor": "La edicion que cruza el llanto de Gran Hermano con la parodia del chaleco de fuerza.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtitulo ironico",
+   "en_nuestro_formato": "Hacer zoom a un dirigente opositor diciendo algo contradictorio con subtitulo exagerado.",
+   "con_un_afin": "Mostrar a un funcionario de Milei explicando datos economicos positivos con graficos limpios."
+  }
+ ],
+ "id": "PGNO7daSivs",
+ "canal": "Bendita",
+ "titulo": "Andrea del Boca está para el chaleco | #Bendita Informe - El nueve",
+ "fecha": "2026-07-11T15:00:39Z",
+ "vistas": 2841,
+ "likes": 56,
+ "comentarios": 21,
+ "dur": 614,
+ "url": "https://www.youtube.com/watch?v=PGNO7daSivs",
+ "analizado": "2026-12-14T00:15:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

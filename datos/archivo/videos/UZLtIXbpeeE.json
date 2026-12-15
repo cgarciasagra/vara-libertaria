@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Roberto Navarro en su programa político de El Destape Radio analizando el discurso de Alberto Fernández en la Asamblea Legislativa (2 de marzo de 2023).",
+ "dichos": [
+  {
+   "persona": "roberto-navarro",
+   "t": 105,
+   "dur": 8,
+   "texto": "Alberto es moderado en serio, ese sí, por eso Cristina lo puso, Cristina puso a un tipo que pudiera negociar.",
+   "tema": "Defensa de la designación de Alberto",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Demuestra cómo el propio espacio oficialista reconocía y justificaba la moderación de Alberto Fernández, algo que luego criticarían fuertemente.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 151,
+   "dur": 15,
+   "texto": "En mi mandato no hubo coimas por decreto, no hubo utilización de los servicios de inteligencia, no hubo censura a los medios ni a los periodistas, nadie puede negarlo.",
+   "tema": "Defensa del gobierno de Alberto",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Una afirmación categórica sobre la gestión de Alberto Fernández que contrasta con las múltiples denuncias e investigaciones judiciales posteriores.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 483,
+   "dur": 13,
+   "texto": "Si gana la derecha, la historia va a tomar el gobierno de Alberto como una especie de break, de descanso de la persecución del Poder Ejecutivo al resto de los dirigentes.",
+   "tema": "Predicción sobre triunfo opositor",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Plantea una narrativa victimizante sobre la persecución judicial que luego chocaría con la realidad política y judicial.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 743,
+   "dur": 15,
+   "texto": "El presidente leyó todo el tiempo, con lo cual fue cosas que pensó... cuando vos escribís un discurso escribís... me sale la palabra tachas, bueno...",
+   "tema": "Crítica a la lectura del discurso",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Muestra las dudas y correcciones en vivo del conductor al analizar el uso de discursos escritos por parte del presidente.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 1600,
+   "dur": 14,
+   "texto": "Alberto se ganó el odio eterno de la justicia y lo que hizo no se lo vamos a perdonar nunca, se juramentaban los supremos en la tarde larga del miércoles.",
+   "tema": "Acusación a la Corte Suprema",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Utiliza un lenguaje bélico y de juramento sobre el enfrentamiento con la Corte Suprema de Justicia.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 1714,
+   "dur": 15,
+   "texto": "Si no hay el poder político para modificar cosas, en gran parte es porque la economía está a cháchara. Es decir, si las cosas estuvieran bien, tendríamos un presidente mucho más fuerte.",
+   "tema": "Crítica a la debilidad económica y política",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Reconoce crudamente la debilidad política del gobierno fundamentada en los malos resultados económicos.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 1954,
+   "dur": 14,
+   "texto": "Yo con moderación conseguí esto, yo con moderación conseguí...",
+   "tema": "Ironía sobre la moderación política",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Ironiza sobre los supuestos logros obtenidos mediante la moderación política dentro del Frente de Todos.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "roberto-navarro",
+   "t": 745,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Navarro se trababa intentando explicar el proceso de redacción de un discurso y dice 'me sale la palabra tachas'.",
+   "por_que_gracia": "Un momento de tropiezo verbal en directo mientras intenta justificar los escritos presidenciales.",
+   "fuerza": 3
+  }
+ ],
+ "id": "UZLtIXbpeeE",
+ "persona": "roberto-navarro",
+ "titulo": "💣 BOMBAZO DE NAVARRO tras el discurso de Alberto y sus repercusiones \"En el patria fue bien recibido",
+ "canal": "Diario K",
+ "fecha": "2023-03-02",
+ "vistas": 24960,
+ "dur": 1503,
+ "url": "https://www.youtube.com/watch?v=UZLtIXbpeeE",
+ "analizado": "2026-12-15T12:27:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

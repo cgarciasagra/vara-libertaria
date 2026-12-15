@@ -1,0 +1,103 @@
+{
+ "tema": "Colaboración militar secreta entre China e Irán para reconstruir planta de misiles y drones",
+ "es_politico": true,
+ "gancho": {
+  "texto": "directamente hablar de China y de Irán porque hay una colaboración entre ambos países",
+  "visual": "Dos conductores en estudio de televisión frente a una pantalla roja con logo '26 Resumen'",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una alianza geopolítica peligrosa entre dos potencias enemigas de Occidente."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentadores anuncian la colaboración militar entre China e Irán."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Imágenes de desfile militar en China y gráficos sobre la alianza."
+  },
+  {
+   "seg": 46,
+   "funcion": "prueba",
+   "que_pasa": "Detalles de la reconstrucción de la fábrica iraní con ingenieros chinos."
+  },
+  {
+   "seg": 144,
+   "funcion": "cierre",
+   "que_pasa": "Refuerza la preocupación de Washington ante el eje antioccidental."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 152,
+  "cortes_por_10s": 2,
+  "texto_in_pantalla": true,
+  "subtitulos": false,
+  "voz": "Locutores de noticiero con tono serio, formal e informativo"
+ },
+ "recursos": [
+  "placa zócalo inferior con titular",
+  "imágenes de desfile militar y misiles",
+  "fotografías de Xi Jinping en reuniones oficiales"
+ ],
+ "tono": "Serio, geopolítico, de alerta internacional",
+ "remate": "Irán continúa trabajando para reconstruir y fortalecer su capacidad militar en medio de las tensiones con Occidente.",
+ "que_comentan": "Apoyo a la alianza entre China, Rusia e Irán frente a Estados Unidos, discusiones sobre el rol de Washington y celebración de las naciones libres de la hegemonía occidental.",
+ "formula": "alza geopolítica de potencias rivales + prueba de rearme militar + impacto en la tensión con EEUU",
+ "por_que_funciono": "Toca un tema de alta tensión global (Eje China-Rusia-Irán vs EEUU) que genera fuertes bandos en la audiencia entre prooccidentales y antiimperialistas.",
+ "chicanas": [],
+ "transcripcion": "[0:00] directamente hablar de China y de Irán porque hay una colaboración entre ambos países [0:05] entre lo que es la fabricación de drones y de misiles también. [0:11] Así es y bueno como sabemos ambas potencias siempre han estado de alguna manera unidas y dándose la mano en cuanto a Oriente Medio respecta... [1:44] El episodio refuerza las preocupaciones de Washington sobre la creciente cooperación entre Beijing y el régimen iraní...",
+ "publico": {
+  "que_dispara": "La alianza militar entre China, Rusia e Irán y el desafío a Estados Unidos",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Partidarios de la multipolaridad y antiestadounidenses",
+    "que_los_enoja": "Que se use el término 'régimen' para referirse al gobierno iraní, considerándolo propaganda de Washington",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Advierten sobre la pérdida de libertad y derechos bajo un futuro sistema dominado por China, Irán y Corea del Norte",
+  "pelea": "Discusión sobre si la alianza representa la libertad de los pueblos o la pérdida global de libertades y la caída de la democracia",
+  "palabras_del_publico": [
+   "Que bien que china apoye a iran",
+   "no caigan en la propaganda del regimen terrorista de washinton",
+   "Irán jamás caerá",
+   "el dragón y Russia no lo permitirán",
+   "Viva china",
+   "Viva Irán"
+  ],
+  "que_se_compartte": "La constatación del fortalecimiento militar de Irán y el respaldo de potencias asiáticas",
+  "humor": "Comentarios irónicos sobre la situación geopolítica y menciones descolgadas a los presentadores del estudio"
+ },
+ "miniatura": {
+  "texto": "CHINA RECONSTRUYE PLANTA CLAVE DE MISILES EN IRÁN",
+  "palabras": 8,
+  "cara": "ninguna",
+  "encuadre": "plano general de misiles en desfile militar",
+  "colores": "rojo, blanco, verde militar",
+  "recursos": [
+   "franja roja superior e inferior",
+   "logo de Canal 26"
+  ],
+  "por_que_hace_tocar": "Muestra armamento pesado y secreto militar expuesto, despertando curiosidad sobre el conflicto internacional"
+ },
+ "id": "EuISQEmrzxk",
+ "canal": "Canal 26",
+ "canal_id": "UCrpMfcQNog595v5gAS-oUsQ",
+ "bando": "",
+ "titulo": "🇨🇳 APOYO CHINO A IRÁN | Reconstruyeron una planta clave para fabricar misiles y drones",
+ "fecha": "2026-12-09T05:24:29Z",
+ "vistas": 36758,
+ "likes": 235,
+ "comentarios": 47,
+ "dur": 134,
+ "formato": "corto",
+ "x": 14.07,
+ "x_debate": 1.44,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 23,
+ "url": "https://www.youtube.com/watch?v=EuISQEmrzxk",
+ "analizado": "2026-12-13T14:37:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

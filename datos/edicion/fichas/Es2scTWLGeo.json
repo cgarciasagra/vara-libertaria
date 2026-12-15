@@ -1,0 +1,69 @@
+{
+ "es_informe": false,
+ "tema": "Entrevista musical a la banda Un Poco de Ruido",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Corte de animacion al estudio con musica y banda en vivo"
+  },
+  {
+   "t": 19,
+   "tramo": "presentacion",
+   "que_pasa": "Presentacion del conductor y los musicos invitado"
+  },
+  {
+   "t": 114,
+   "tramo": "desarrollo",
+   "que_pasa": "Charla y ejecucion de temas musicales"
+  },
+  {
+   "t": 416,
+   "tramo": "escalada",
+   "que_pasa": "Ancdotas sobre participaciones con famosos"
+  },
+  {
+   "t": 841,
+   "tramo": "remate",
+   "que_pasa": "Preguntas sobre redes y streaming"
+  },
+  {
+   "t": 1218,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa y de la banda"
+  }
+ ],
+ "apertura": "Arranca con un clip animado de autos y puente que conecta directo con el estudio iluminado y la banda tocando.",
+ "cierre": "Termina con la banda tocando el ultimo tema, aplausos y saludos de despedida en el estudio.",
+ "chistes": [],
+ "musica": "Cumbia en vivo durante todo el programa con temas interpretados por la banda.",
+ "ritmo": "Ritmo sostenido propio de programa de TV en vivo con transiciones entre notas y canciones.",
+ "patrones": [
+  "intercalacion de canciones y charla distendida",
+  "invitacion constante a las palmas del publico"
+ ],
+ "lo_mejor": "La interpretacion en vivo y la interaccion espontanea entre musicos, panel y conductor.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco",
+   "en_nuestro_formato": "Zoom brusco a la cara de un opositor diciendo algo contradictorio.",
+   "con_un_afin": "Zoom a un funcionario nuestro explicando una medida con claridad."
+  },
+  {
+   "recurso": "cartel",
+   "en_nuestro_formato": "Cartel ironico con frases de archivo del kirchnerismo.",
+   "con_un_afin": "Cartel destacando logros economicos con datos oficiales."
+  }
+ ],
+ "id": "Es2scTWLGeo",
+ "canal": "Bendita",
+ "titulo": "Un poco de ruido | #Bendita",
+ "fecha": "2025-05-09T16:55:01Z",
+ "vistas": 29086,
+ "likes": 490,
+ "comentarios": 27,
+ "dur": 912,
+ "url": "https://www.youtube.com/watch?v=Es2scTWLGeo",
+ "analizado": "2026-12-13T22:21:29-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

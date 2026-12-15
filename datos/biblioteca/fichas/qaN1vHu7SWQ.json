@@ -1,0 +1,154 @@
+{
+ "tema": "Critica a la gestion economica del gobierno y a las promesas de campana incumplidas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¡DÓNDE ESTÁN LOS 18 MEJORES MESES QUE PROMETIÓ CAPUTO?",
+  "visual": "Primer plano del conductor con auriculares, lentes y gesto serio, con un recuadro rojo y blanco que resalta una pregunta en mayusculas.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Ataca directamente a una figura oficialista clave con una pregunta provocadora sobre una promesa economica concreta."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se plantea la pregunta en placa y voz sobre las promesas de Luis Caputo."
+  },
+  {
+   "seg": 3,
+   "funcion": "contexto",
+   "que_pasa": "Se argumenta que las promesas y datos oficiales sobre pobreza son mentiras insostenibles."
+  },
+  {
+   "seg": 30,
+   "funcion": "escalada",
+   "que_pasa": "Se enumeran contradicciones sobre el crecimiento economico y el empleo informal."
+  },
+  {
+   "seg": 70,
+   "funcion": "remate",
+   "que_pasa": "Se cierra cuestionando la recesion y la contradiccion con los plazos prometidos por el ministro."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 75,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Veloz, indignada, con tono ironico y enfatico."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto destacado en placa roja",
+  "auriculares y microfono de estudio",
+  "ademanes continuos con las manos"
+ ],
+ "tono": "Indignado y polemico",
+ "remate": "Ya la Argentina estaba entrando en recesion.",
+ "que_comentan": "Los usuarios discuten sobre la parcialidad de los medios y la corrupcion politica.",
+ "formula": "pregunta provocadora al rival + listado de mentiras oficiales + remate con la realidad economica",
+ "por_que_funciono": [
+  "Apunta a una figura economica oficialista muy nombrada.",
+  "Utiliza un tono de indignacion directa que genera identificacion con el descontento.",
+  "El texto grande en la miniatura y en el inicio capta la atencion de inmediato."
+ ],
+ "chicanas": [
+  {
+   "texto": "¿Dónde están los 18 mejores meses que prometió Caputo?",
+   "autor": "Conductor",
+   "blanco": "Luis Caputo",
+   "minuto": "0:01",
+   "contexto": "Critica a los anuncios economicos del gobierno",
+   "tipo": "ironia",
+   "por_que_funciona": "Usa una promesa temporal incumplida como arma retorica."
+  },
+  {
+   "texto": "No nos podemos dejar boludear en la cara por un presidente que miente en las cifras de pobreza.",
+   "autor": "Conductor",
+   "blanco": "Presidente",
+   "minuto": "0:21",
+   "contexto": "Cuestionamiento a las estadisticas oficiales",
+   "tipo": "exageracion",
+   "por_que_funciona": "Lleva el enfrentamiento verbal a un plano coloquial y confrontativo."
+  }
+ ],
+ "transcripcion": "[0:00] Pasan los años y sigue diciendo las mismas mentiras, porque esta idea que el 95% de los peritos son corruptos es sobrado, insostenible, no lo puede comprobar, no hay una sola denuncia penal al respecto, nunca pasó nada [0:13]. Son solamente cosas de un presidente que no tolera que los que tenemos que ejercer este laburo no nos podemos dejar boludear en la cara por un presidente que miente en las cifras de pobreza [0:23], que sigue vendiendo humo respecto al crecimiento de la economía, que sigue vendiendo que sacó 12 millones de personas de la pobreza, que sigue diciendo cosas tales incomprehensibles como que hay una economía que está creciendo subterráneamente y nadie la ve [0:37], que sigue diciendo que es bueno que haya más trabajo informal y que se rompan puestos de trabajo en blanco [0:46]. Son cosas que van contra el sentido común, no solamente no tienen que ver necesariamente con ser pro Milei o anti Milei, van contra el sentido común [0:55], son mentiras o retorcimientos de ideas que van contra el sentido común y que es nuestra obligación decir oiga, esto es contradictorio [1:06]. Es incluso contradictorio con las cosas las propias cosas que él prometía, ¿dónde están los 18 mejores meses de la Argentina que prometió el ministro Toto Caputo si inmediatamente cuando lo estaba diciendo ya la Argentina estaba entrando en recesión [1:16]?",
+ "afirmaciones": [
+  {
+   "texto": "No hay una sola denuncia penal al respecto",
+   "quien": "Conductor",
+   "minuto": "0:08",
+   "dato": "Cero denuncias penales",
+   "se_puede_contrastar": true,
+   "con_que": "Registros judiciales"
+  },
+  {
+   "texto": "El ministro Toto Caputo prometió 18 mejores meses",
+   "quien": "Conductor",
+   "minuto": "1:08",
+   "dato": "Promesa de 18 meses",
+   "se_puede_contrastar": true,
+   "con_que": "Archivos de declaraciones del ministro"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno miente con los datos economicos y las cifras de pobreza.",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Cifras de pobreza",
+    "Crecimiento economico subterraneo",
+    "Trabajo informal"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El cuestionamiento directo a la gestion economica actual y las promesas oficiales.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores",
+    "que_los_enoja": "El manejo de los medios y la situacion economica general",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Se señala la parcialidad de los medios y los negociados historicos.",
+  "pelea": "Discusión sobre la veracidad de los datos y el rol de los medios de comunicacion.",
+  "palabras_del_publico": [
+   "medios",
+   "vendieron",
+   "mejor postor",
+   "evidente"
+  ],
+  "que_se_comparte": "La pregunta inicial sobre las promesas de Caputo.",
+  "humor": "Comentarios ironicos sobre los medios y la politica."
+ },
+ "miniatura": {
+  "texto": "¿DÓNDE ESTÁN LOS 18 MEJORES MESES QUE PROMETIÓ CAPUTO?",
+  "palabras": 9,
+  "cara": "Conductor con lentes, auriculares puestos y expresion seria gesticulando con las manos.",
+  "encuadre": "Primer plano",
+  "colores": "Azul marino de fondo, recuadro rojo y blanco, letras blancas y amarillas.",
+  "recursos": [
+   "logo de Radio Del Plata",
+   "recuadro destacado"
+  ],
+  "por_que_hace_tocar": "Plantea un interrogante punzante hacia un ministro actual, generando expectativa sobre la critica en el video."
+ },
+ "id": "qaN1vHu7SWQ",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "EL RELATO DE LA ECONOMÍA \"SUBTERRÁNEA\"",
+ "fecha": "2026-12-08T13:45:25Z",
+ "vistas": 1423,
+ "likes": 62,
+ "comentarios": 2,
+ "dur": 78,
+ "formato": "corto",
+ "x": 5.56,
+ "x_debate": 1405.48,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=qaN1vHu7SWQ",
+ "analizado": "2026-12-13T03:47:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

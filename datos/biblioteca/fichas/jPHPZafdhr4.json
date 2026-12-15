@@ -1,0 +1,158 @@
+{
+ "tema": "Entrevista donde un director de cine discute enojado con una respuesta generada por inteligencia artificial sobre sus películas",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Hay alguna discusión alrededor de la inteligencia artificial que te parezca interesante?",
+  "visual": "Conductor hablando a cámara en primer plano con micrófono y fondo azul",
+  "tipo": "pregunta",
+  "por_que_engancha": "Abre con un tema de actualidad global (la inteligencia artificial) que genera curiosidad sobre la postura del invitado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentador pregunta sobre discusiones en torno a la inteligencia artificial."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Invitado (Mariano Llinás) comenta que usa la IA y le piden que simule una pregunta."
+  },
+  {
+   "seg": 14,
+   "funcion": "prueba",
+   "que_pasa": "Le leen lo que supuestamente responde la IA sobre sus películas largas y a contramano."
+  },
+  {
+   "seg": 21,
+   "funcion": "escalada",
+   "que_pasa": "El invitado reacciona con risas burlonas y enojo creciente ante la crítica de la IA."
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "El invitado contesta defendiendo su éxito presencial en el MALBA frente a la inteligencia artificial."
+  },
+  {
+   "seg": 51,
+   "funcion": "cierre",
+   "que_pasa": "Risas del equipo y el conductor preguntándole con quién se está peleando."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida, con cambios abruptos entre el tono calmo de la entrevista y el estallido de furia e ironía del invitado."
+ },
+ "recursos": [
+  "subtitulos destacados palabra por palabra",
+  "zoom in en la cara del invitado",
+  "risas de fondo del equipo",
+  "primer plano de reacciones"
+ ],
+ "tono": "Humorístico, irónico y confrontativo",
+ "remate": "¿Con quién te estás peleando, Mariano?",
+ "que_comentan": "Muchos se ríen de que el invitado se pelee en serio con una IA y discuten sobre si las películas largas son infumables o si la IA solo recopila opiniones de gente que no se banca un documental.",
+ "formula": "Pregunta actual + simulación de crítica automatizada + reacción de furia e ironía del entrevistado contra la máquina",
+ "por_que_funciono": [
+  "Genera una situación absurda y sumamente graciosa: un director de cine peleándose y ofendiéndose con una inteligencia artificial.",
+  "El nivel de enojo y la oratoria del invitado resultan teatrales y muy entretenidos para el espectador.",
+  "Toca un debate cultural actual (la duración de las obras vs. la impaciencia de la gente y las respuestas promedio de internet)."
+ ],
+ "chicanas": [
+  {
+   "texto": "Jodete, es así... pero sabé qué? El Malba lleno hoy... cinco horas sobre Borges, lleno el Malba, llena Cacodelphia",
+   "autor": "Mariano Llinás",
+   "blanco": "La Inteligencia Artificial",
+   "minuto": "0:30",
+   "contexto": "Respuesta a la crítica de la IA sobre que sus películas son larguísimas.",
+   "tipo": "ironia",
+   "por_que_funciona": "Contrasta la crítica fría de la máquina con un llenazo de público real y presencial."
+  },
+  {
+   "texto": "Cuando hagas vos una película inteligencia artificial y la lleves al malba a ver cuánta gente va a ver tu película hecha artificialmente",
+   "autor": "Mariano Llinás",
+   "blanco": "La Inteligencia Artificial",
+   "minuto": "0:46",
+   "contexto": "Desafía directamente a la IA a competir en taquilla en el circuito cultural.",
+   "tipo": "ironia",
+   "por_que_funciona": "Persona a un ente tecnológico como si tuviera ego y rivalidad artística real."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Hay alguna discusión alrededor de la inteligencia artificial que te parezca interesante? [0:03] ¿Ustedes usan mucho? Yo uso bastante. [0:04] ¿Cómo hacés, ponele? ¿Qué preguntas le harías a Llinás? [0:08] Y no, para nada, no eso, pero algo así, ponele. [0:12] ¿Querés que le preguntemos a ver qué te preguntaría? [0:14] Me dice: sobre el cine y el presente, tus películas parecen ir deliberadamente a contramano de la época, son larguísimas. [0:20] Se toman su tiempo, se desvían, cuenta la historia dentro de otra historia. [0:25] Qué malhumorada la inteligencia artificial, viste, bueno, ¿sabes qué? Jodete, es así. [0:31] Sí, pero ¿sabes qué? El Malba lleno hoy... o sea... ¿sabes qué? Inteligencia artificial, cinco horas sobre Borges, lleno el Malba, llena Cacodelphia. [0:37] Así que bueno, inteligencia, lo siento mucho, otra vez será. [0:46] Cuando hagas vos una película, inteligencia artificial, y la lleves al Malba, a ver cuánta gente va a ver tu película hecha artificialmente. [0:52] ¿Con quién te estás peleando, Mariano? [0:54] ¡Con la inteligencia artificial! [0:55] Que me agrede, dice: son demasiado largas. [0:58] Bueno, hermano.",
+ "afirmaciones": [
+  {
+   "texto": "El Malba lleno hoy, cinco horas sobre Borges",
+   "quien": "Mariano Llinás",
+   "minuto": "0:33",
+   "dato": "Llenó el Malba con una proyección de cinco horas",
+   "se_puede_contrastar": true,
+   "con_que": "Registros de boletería y capacidad de sala del Malba en la fecha indicada"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "Las obras largas y complejas tienen su público real frente a las críticas de consumo rápido o automatizado.",
+   "quien": "Mariano Llinás",
+   "datos_citados": [
+    "El Malba lleno",
+    "Cacodelphia lleno"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La reacción enojada e irónica del invitado al ser criticado por una IA.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores defensores del cine de autor",
+    "que_los_enoja": "La gente que no se banca ver una película o documental largo y prefiere contenido rápido o consume respuestas de IA.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Comentan que la IA solo recopila opiniones de gente con la cabeza quemada que no puede estar dos horas sin mirar el celular.",
+  "pelea": "Sobre si las películas extensas son un valor artístico a contramano de la época o simplemente bajones infumables.",
+  "palabras_del_publico": [
+   "humor",
+   "ironía",
+   "sarcasmo",
+   "cabeza quemada",
+   "Malba",
+   "inteligencia artificial",
+   "soberbio"
+  ],
+  "que_se_compartte": "El fragmento donde se enoja con la inteligencia artificial y la desafía con el éxito de sus proyecciones.",
+  "humor": "Las bromas recurrentes sobre pelearse con ChatGPT y que la IA 'lo va a dejar sin laburo en 3 años'."
+ },
+ "miniatura": {
+  "texto": "SE DESVÍAN,",
+  "palabras": 2,
+  "cara": "Invitado riéndose a carcajadas con los ojos cerrados",
+  "encuadre": "Primer plano vertical",
+  "colores": "Azul de fondo, negro de la remera, subtítulos blancos",
+  "recursos": [
+   "subtítulos grandes en pantalla",
+   "expresión exagerada de risa"
+  ],
+  "por_que_hace_tocar": "Muestra una reacción de máxima expresión (carcajada desatada) que despierta curiosidad por saber de qué se ríe de esa manera."
+ },
+ "id": "jPHPZafdhr4",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "Mariano Llinas y la IA en El Puente",
+ "fecha": "2026-11-20T03:00:05Z",
+ "vistas": 86424,
+ "likes": 1926,
+ "comentarios": 61,
+ "dur": 61,
+ "formato": "corto",
+ "x": 10.5,
+ "x_debate": 0.63,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=jPHPZafdhr4",
+ "analizado": "2026-12-13T03:44:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

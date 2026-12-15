@@ -1,0 +1,168 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita con Ivo Cutzarida",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación rápida con placas y separadores del programa."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre la anécdota de Ivo Cutzarida y Sandra Bullock."
+  },
+  {
+   "t": 45,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre la supuesta boda de Tini y Rodrigo de Paul."
+  },
+  {
+   "t": 105,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre la tintura de pelo de Marcelo Tinelli."
+  },
+  {
+   "t": 119,
+   "tramo": "escalada",
+   "que_pasa": "Informe humorístico sobre el perro echado del jardín."
+  },
+  {
+   "t": 143,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del panel en el piso con saludos y energía."
+  }
+ ],
+ "apertura": "Arranca con cortina musical enérgica, títulos animados con diseño de revista y placa central de 'Resumen de Bendita', enganchando rápido al espectador con los temas del día.",
+ "cierre": "Cierra con la conductora en el estudio saludando a cámara y despidiendo el programa al grito de '¡Aguante Bendita!', generando clima festivo.",
+ "chistes": [
+  {
+   "t": 11,
+   "dur": 4,
+   "disparador": "Contaba el cuento de que una megaestrella de Hollywood se había enamorado de vos.",
+   "preparacion": "Primer plano del panelista gesticulando con énfasis antes de la exageración.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de golpes y risas",
+   "texto_pantalla": "ESTRELLA DE HOLLYWOOD",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre el relato fantástico y la incredulidad del panel.",
+   "intensidad": 4
+  },
+  {
+   "t": 17,
+   "dur": 3,
+   "disparador": "Sí, creo que fue Sandra Bullock. ¡Andá!",
+   "preparacion": "Imitación humorística del protagonista con cara de incredulidad.",
+   "recursos": [
+    "rebobinar",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "sonido de rebobinado y grito",
+   "texto_pantalla": "SANDRA BULLOCK, ¡ANDÁ!",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La repetición en reversa exagera la incredulidad ante una anécdota inverosímil.",
+   "intensidad": 5
+  },
+  {
+   "t": 31,
+   "dur": 3,
+   "disparador": "Mamita, ¡qué fiesta!",
+   "preparacion": "Panelista con auriculares riéndose a carcajadas con gráfico sobreimpreso.",
+   "recursos": [
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "risas en estudio",
+   "texto_pantalla": "¡QUÉ FIESTA!",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "La reacción desmedida del panelista festeja el remate bizarro de la historia.",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 4,
+   "disparador": "Que hay un dress code y no sé qué otras cosas...",
+   "preparacion": "Panelista contando los puntos con los dedos con tono de chisme farandulero.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de misterio",
+   "texto_pantalla": "BOMBAZO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La seriedad con la que analizan un rumor de casamiento inventado.",
+   "intensidad": 3
+  },
+  {
+   "t": 107,
+   "dur": 5,
+   "disparador": "¿Tengo que esperar un tiempo? Y hay que esperar que se vaya lavando...",
+   "preparacion": "Imitación humorística de Tinelli con peluca gris y anteojos en estudio de TV.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "música cómica",
+   "texto_pantalla": "La tintura de Tinelli",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La parodia de la charla sobre tinturas capilares llevada al absurdo.",
+   "intensidad": 4
+  },
+  {
+   "t": 121,
+   "dur": 3,
+   "disparador": "Cuando tu perro lo echan del jardín.",
+   "preparacion": "Streamers hablando tentados de risa en un estudio de radio/streaming.",
+   "recursos": [
+    "cartel",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "timbre de escuela",
+   "texto_pantalla": "¡EXPULSADO!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Tratar a un perro como si fuera un alumno expulsado del colegio.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música pop alegre de cortina al inicio y al final, con efectos musicales cortos y humorísticos para marcar los remates.",
+ "ritmo": "Cambios de plano y recursos gráficos cada 3 a 5 segundos, manteniendo alta atención.",
+ "patrones": [
+  "Uso constante de carteles en pantalla con tipografía de revista.",
+  "Rebobinados rápidos para enfatizar frases insólitas.",
+  "Alternancia entre informes de TV y reacciones en piso."
+ ],
+ "lo_mejor": "El momento en que Ivo Cutzarida cuenta su anécdota con estrellas de Hollywood y la edición lo cruza con reacciones desopilantes de los panelistas y efectos de sonido.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + cartel + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo 'Nunca dijimos de aumentar impuestos' y hacer un rebobinado brusco con zoom a la boca mientras cae un cartel gigante que dice 'AUMENTAZO'.",
+   "con_un_afin": "Usar un archivo de un ministro o legislador libertario explicando con claridad una baja de impuestos, sumando gráficos verdes y aplausos para validar su gestión."
+  }
+ ],
+ "id": "RzRmhV81xME",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del miércoles 2 de diciembre: Ivo y Sandra Bullock",
+ "fecha": "2026-12-03T03:07:48Z",
+ "vistas": 327,
+ "likes": 4,
+ "comentarios": 0,
+ "dur": 117,
+ "url": "https://www.youtube.com/watch?v=RzRmhV81xME",
+ "analizado": "2026-12-14T09:02:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

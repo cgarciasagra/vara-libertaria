@@ -1,0 +1,107 @@
+{
+ "es_informe": true,
+ "tema": "El debate sobre panelistas y exfutbolistas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate con fragmentos cruzados"
+  },
+  {
+   "t": 19,
+   "tramo": "desarrollo",
+   "que_pasa": "Crítica a la presencia de exfutbolistas en TV"
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Discusión sobre la profesionalización de periodistas vs futbolistas"
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "Cierre con burla sobre contratos millonarios y viajes al mundial"
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido y declaraciones cruzadas en blanco y negro, generando tensión inmediata para enganchar al espectador.",
+ "cierre": "Termina con un remate irónico de los panelistas sobre los viajes al mundial y la falta de contratos reales.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 2,
+   "disparador": "Gestos exagerados del panelista hablando de estadísticas",
+   "preparacion": "Plano medio con filtro dramático",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco",
+   "texto_pantalla": "TIENE UNA ESTATUA",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El zoom repentino acentúa la ridiculez del argumento.",
+   "intensidad": 3
+  },
+  {
+   "t": 40,
+   "dur": 3,
+   "disparador": "Negativa rotunda de un panelista a la propuesta",
+   "preparacion": "Primer plano fijo gesticulando",
+   "recursos": [
+    "rebobinar",
+    "repeticir"
+   ],
+   "otro": "",
+   "sonido": "Rayón de disco",
+   "texto_pantalla": "NO NO NO",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La repetición del 'no' infantiliza la discusión.",
+   "intensidad": 4
+  },
+  {
+   "t": 136,
+   "dur": 4,
+   "disparador": "Grito desaforado pidiendo orden en la mesa",
+   "preparacion": "Plano general mostrando el caos del estudio",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Bocina",
+   "texto_pantalla": "PARÁ, NO JUEGAN MÁS",
+   "repeticiones": 1,
+   "funcion": "remate",
+   "por_que_da_gracia": "Contrasta la seriedad del fútbol con la locura de la televisión.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de tensión al inicio y cortinas cómicas tipo slapstick durante los cruces del panel.",
+ "ritmo": "Dinámico, con cambios de plano y recursos gráficos cada 4 o 5 segundos, acelerando hacia el final.",
+ "patrones": [
+  "Contraste dicho/hecho",
+  "Repetición de palabras clave",
+  "Zoom in sobre expresiones exageradas"
+ ],
+ "lo_mejor": "El uso del rebobinar sincronizado con el 'no no no' para ridiculizar la postura del panelista.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + rebobinar",
+   "en_nuestro_formato": "Usarlo con un dirigente opositor que dice 'no hay cepo' y rebobinarlo tres veces mientras la pantalla se llena de gráficos de inflación.",
+   "con_un_afin": "Si es un funcionario propio, usar un zoom suave y música épica para destacar un logro económico."
+  }
+ ],
+ "id": "j7Xic5T2lQY",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Ahora cualquiera es panelista y periodista🤌",
+ "fecha": "2026-05-31T19:15:37Z",
+ "vistas": 3979,
+ "likes": 158,
+ "comentarios": 7,
+ "dur": 180,
+ "url": "https://www.youtube.com/watch?v=j7Xic5T2lQY",
+ "analizado": "2026-12-13T22:56:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

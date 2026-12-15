@@ -1,0 +1,106 @@
+{
+ "es_informe": true,
+ "tema": "Anécdota de cita fallida y bochornosa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "El protagonista arranca contando una cita incómoda."
+  },
+  {
+   "t": 8,
+   "tramo": "desarrollo",
+   "que_pasa": "Muestra las reacciones de la mesa y cómo se sumaron invitados no deseados."
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Se debate la intencionalidad y se suman más detalles bizarros."
+  },
+  {
+   "t": 121,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con música y gráfica institucional de Bendito Stream."
+  }
+ ],
+ "apertura": "Arranca con un primer plano cerrado del invitado gesticulando y hablando directamente, generando intriga sobre una situación cotidiana bizarra.",
+ "cierre": "Cierra con una placa institucional animada del stream y música alegre de fondo.",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 4,
+   "disparador": "La conductora se ríe a carcajadas tras la pregunta sobre quién apareció.",
+   "preparacion": "Silencio breve y corte a reacción de risa explosiva.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Amplifica la sorpresa y el ridículo de la anécdota.",
+   "intensidad": 4
+  },
+  {
+   "t": 25,
+   "dur": 4,
+   "disparador": "La descripción de cómo Horacio le separaba la mesa.",
+   "preparacion": "Gestos corporales exagerados y comentarios cruzados.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Pinta una escena plástica y desopilante de sabotaje amoroso.",
+   "intensidad": 4
+  },
+  {
+   "t": 121,
+   "dur": 5,
+   "disparador": "Fin del relato y transición al cierre.",
+   "preparacion": "Cortina musical característica.",
+   "recursos": [
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de cierre",
+   "texto_pantalla": "BENDITO STREAM",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Da un cierre dinámico y profesional al bloque.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música de fondo alegre y dinámica propia de streaming de entretenimiento.",
+ "ritmo": "Dinámico, con cambios constantes de plano entre los participantes según quién habla.",
+ "patrones": [
+  "Cortes rápidos a reacciones de risa",
+  "Zoom in para remarcar gestos",
+  "Contraste entre el relato serio y la situación absurda"
+ ],
+ "lo_mejor": "La reacción de la conductora estallando de risa en el segundo 8, que contagia el clima de complicidad y bajeza de la anécdota.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion y zoom_in",
+   "en_nuestro_formato": "Usarlo cuando un dirigente opositor promete austeridad pero se filma gastando en lujos, mostrando la risa de indignación del panel.",
+   "con_un_afin": "Usarlo con un diputado oficialista defendiendo las cuentas fiscales para respaldar su solidez con gráficos y sonrisas de aprobación."
+  }
+ ],
+ "id": "D6zjCaR7cvc",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | Cita fallida 💔",
+ "fecha": "2025-07-21T15:28:17Z",
+ "vistas": 14068,
+ "likes": 411,
+ "comentarios": 19,
+ "dur": 88,
+ "url": "https://www.youtube.com/watch?v=D6zjCaR7cvc",
+ "analizado": "2026-12-13T22:20:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

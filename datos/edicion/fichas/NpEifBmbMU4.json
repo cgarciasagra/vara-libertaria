@@ -1,0 +1,106 @@
+{
+ "es_informe": false,
+ "tema": "Debate de panelistas sobre relaciones y separaciones",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la situación de una expareja."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Intercambio de opiniones sobre el duelo y las formas de superar rupturas."
+  },
+  {
+   "t": 60,
+   "tramo": "escalada",
+   "que_pasa": "Discusión sube de tono entre los panelistas."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión de la conductora apoyando a su amiga."
+  }
+ ],
+ "apertura": "Arranca con un panelista hablando en blanco y negro y pasando bruscamente a color, generando atención inmediata por el cambio visual.",
+ "cierre": "Termina con un mensaje de apoyo enfático de la conductora hacia su amiga, cerrando el debate con una frase contundente.",
+ "chistes": [
+  {
+   "t": 37,
+   "dur": 7,
+   "disparador": "El hombre dice que la mujer despechada es lo peor del mundo.",
+   "preparacion": "Primer plano del panelista hablando muy serio sobre las exparejas.",
+   "recursos": [
+    "rebobinar",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rebobinado de cinta",
+   "texto_pantalla": "QUE LA MUJER CUANDO ESTÁ DESPECHADA",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Se repite la frase exacta para remarcar lo exagerado del comentario.",
+   "intensidad": 3
+  },
+  {
+   "t": 124,
+   "dur": 4,
+   "disparador": "Corte a la cara de un perro mirando sorprendido.",
+   "preparacion": "Discusión acalorada en el estudio sobre el amor y los hijos.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Sonido de sorpresa o silencio repentino",
+   "texto_pantalla": "BIEN IVO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El corte inesperado a un animal con cara de asombro contrasta con la pelea dialéctica.",
+   "intensidad": 5
+  },
+  {
+   "t": 131,
+   "dur": 4,
+   "disparador": "Segundo corte a otro perro con cara seria en el estudio.",
+   "preparacion": "El panelista sigue discutiendo sobre el odio.",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Silencio breve",
+   "texto_pantalla": "ODIO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Equiparar la discusión de los panelistas con la reacción de perros crea un remate humorístico absurdo.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música ambiental de programa de espectáculos que sube de volumen en los momentos de discusión.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con inserciones de reacciones de animales para mantener la dinámica.",
+ "patrones": [
+  "Contraste entre discusiones intensas de adultos y reacciones de animales",
+  "Rebobinado de frases polémicas",
+  "Uso de primeros planos para remarcar exageraciones"
+ ],
+ "lo_mejor": "La inclusión repentina de los perros reaccionando a las barbaridades que dicen los panelistas en el estudio.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que 'la economía va a explotar' y cortar inmediatamente a la cara de un perro o un meme de confusión total.",
+   "con_un_afin": "Mostrar a un economista oficialista explicando datos claros y cortar a un gráfico festivo o una reacción positiva para avalar su postura."
+  }
+ ],
+ "id": "NpEifBmbMU4",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El amor todo lo arruina 💔",
+ "fecha": "2026-05-29T13:50:11Z",
+ "vistas": 1990,
+ "likes": 91,
+ "comentarios": 2,
+ "dur": 119,
+ "url": "https://www.youtube.com/watch?v=NpEifBmbMU4",
+ "analizado": "2026-12-14T04:23:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

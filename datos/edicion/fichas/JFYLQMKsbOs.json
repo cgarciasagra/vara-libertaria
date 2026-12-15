@@ -1,0 +1,124 @@
+{
+ "es_informe": true,
+ "tema": "critica humoristica a cronistas de TV hablando del frio",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentan el tema de los noteros cubriendo el frio extremo"
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "el panel discute la poca originalidad de cubrir el frio"
+  },
+  {
+   "t": 53,
+   "tramo": "escalada",
+   "que_pasa": "juegan con los nombres exagerados que le ponen al clima"
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "asocian la 'bomba polar' con una banda de heavy metal y cierran con risas"
+  }
+ ],
+ "apertura": "arranca con el panel en el estudio viendo un clip de archivo de Lenny Kravitz abrigado, introduciendo el debate con humor y ironia sobre la cobertura periodistica",
+ "cierre": "termina con una broma colectiva sobre la 'bomba polar' y un gesto de rock, rematando el informe con musica y risas generalizadas",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "el invitado dice que si se va a congelar quiere nieve",
+   "preparacion": "imagen en blanco y negro con zoom en su cara",
+   "recursos": [
+    "zoom_in",
+    "filtro_color"
+   ],
+   "otro": "",
+   "sonido": "musica de fondo tipo programa de TV",
+   "texto_pantalla": "SI ME VOY A CONGELAR POR LO MENOS QUIERO NIEVE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "la queja absurda sobre las condiciones climaticas",
+   "intensidad": 3
+  },
+  {
+   "t": 17,
+   "dur": 6,
+   "disparador": "imitacion de la orden del productor al cronista",
+   "preparacion": "el invitado gesticula imitando al jefe de noticias",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "ANDA A HACER FRIO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "expone el absurdo de mandar a alguien a pasar frio solo para la tele",
+   "intensidad": 4
+  },
+  {
+   "t": 53,
+   "dur": 4,
+   "disparador": "repeticion del chiste sobre congelarse y la nieve",
+   "preparacion": "vuelven a poner el fragmento del invitado quejandose",
+   "recursos": [
+    "rebobinar",
+    "repetir"
+   ],
+   "otro": "",
+   "sonido": "efecto de rebobinado",
+   "texto_pantalla": "SI ME VOY A CONGELAR",
+   "repeticiones": 1,
+   "funcion": "callback",
+   "por_que_da_gracia": "refuerza el remate anterior volviendo sobre el gag",
+   "intensidad": 3
+  },
+  {
+   "t": 111,
+   "dur": 15,
+   "disparador": "la conductora menciona el termino 'bomba polar'",
+   "preparacion": "la panelista bromea con nombres exagerados del clima comparandolo con una banda de rock",
+   "recursos": [
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "musica rockera festiva al final",
+   "texto_pantalla": "BOMBA POLAR",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "convierte un parte meteorologico aburrido en un show de heavy metal",
+   "intensidad": 5
+  }
+ ],
+ "musica": "musica de programa de entretenimientos de fondo, sube el volumen en los remates y se acelera al final",
+ "ritmo": "cambios visuales cada 5 a 10 segundos con subtitulos dinamicos y zooms rapidos",
+ "patrones": [
+  "repeticion de fragmentos de archivo",
+  "zoom sobre caras de panelistas",
+  "subtitulos en pantalla resaltando palabras clave"
+ ],
+ "lo_mejor": "el momento en que comparan la 'bomba polar' con una banda de heavy metal y el invitado hace cuernitos con las manos",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "zoom brusco a la cara de un dirigente opositor prometiendo inflacion cero o diciendo que la culpa es de la herencia, con subtitulo ironico gigante que contradice sus datos",
+   "con_un_afin": "para un aliado politico, usar el zoom para mostrar una sonrisa de satisfaccion mientras anuncia un logro economico de la gestion de Milei"
+  }
+ ],
+ "id": "JFYLQMKsbOs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | No veo fallas en su lógica 🥶",
+ "fecha": "2026-07-03T18:17:07Z",
+ "vistas": 1403,
+ "likes": 40,
+ "comentarios": 1,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=JFYLQMKsbOs",
+ "analizado": "2026-12-14T06:51:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

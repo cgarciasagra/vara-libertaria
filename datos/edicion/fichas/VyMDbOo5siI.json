@@ -1,0 +1,128 @@
+{
+ "es_informe": true,
+ "tema": "Darío Lopilato declara que es virgen a los 40 años",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del programa con cortina musical y placa."
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "El Papa Francisco con un portacarpeta y Darío Lopilato hablando de religión."
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Recorrido por diferentes entrevistas donde Lopilato confiesa su virginidad."
+  },
+  {
+   "t": 60,
+   "tramo": "escalada",
+   "que_pasa": "Reacciones de los panelistas y fragmentos de la película Virgen a los 40."
+  },
+  {
+   "t": 120,
+   "tramo": "remate",
+   "que_pasa": "Cierre con risas del panel y música de festejo."
+  }
+ ],
+ "apertura": "Arranca con la cortina clásica del programa y una intro rápida que muestra al Papa dando el pie, seguida de la confesión insólita de Darío Lopilato, generando curiosidad inmediata.",
+ "cierre": "Termina con el panel riéndose a carcajadas de la situación y la música alta coronando el informe.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "El Papa Francisco sostiene la claqueta y dice 'acción'.",
+   "preparacion": "Se muestra al Papa en un entorno natural conduciendo una escena.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe seco de claqueta",
+   "texto_pantalla": "¡LOPILATO VIRGEN A LOS 40!",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Usa una imagen descolocada del Papa para presentar un tema bizarro.",
+   "intensidad": 3
+  },
+  {
+   "t": 10,
+   "dur": 3,
+   "disparador": "Darío Lopilato dice 'Yo creo mucho en Dios'.",
+   "preparacion": "El conductor le pregunta si es muy religioso y él responde con énfasis.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "YO CREO MUCHO EN DIOS",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Destaca una frase obvia con placa en pantalla para darle solemnidad humorística.",
+   "intensidad": 2
+  },
+  {
+   "t": 56,
+   "dur": 4,
+   "disparador": "Darío repite que va directo al creador.",
+   "preparacion": "Discusión en el piso sobre cómo le reza a los santos.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "VOY DIRECTO AL CREADOR",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva la postura religiosa al extremo con un título gigante.",
+   "intensidad": 3
+  },
+  {
+   "t": 111,
+   "dur": 3,
+   "disparador": "Darío confiesa 'Yo soy virgen'.",
+   "preparacion": "El panel lo acorrala preguntándole sobre su vida amorosa y sexual.",
+   "recursos": [
+    "cartel",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio",
+   "texto_pantalla": "YO SOY VIRGEN",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La revelación inesperada descoloca a todo el estudio.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop alegre al inicio y bases rítmicas de tensión durante las entrevistas.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos con apoyo de zócalos humorísticos.",
+ "patrones": [
+  "Contraste entre declaraciones místicas y la revelación de virginidad",
+  "Uso de fragmentos de cine ('Virgen a los 40') para ilustrar la situación"
+ ],
+ "lo_mejor": "El momento en que Lopilato confiesa su virginidad y el panel reacciona descolocado.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo una incoherencia económica y congelar con placa gigante.",
+   "con_un_afin": "Usar a un diputado de nuestro espacio dando un dato sólido con música épica de fondo para contrastar."
+  }
+ ],
+ "id": "VyMDbOo5siI",
+ "canal": "Bendita",
+ "titulo": "Virgen a los 40 | #Bendita Informe - El nueve",
+ "fecha": "2026-11-20T13:00:17Z",
+ "vistas": 1209,
+ "likes": 14,
+ "comentarios": 2,
+ "dur": 147,
+ "url": "https://www.youtube.com/watch?v=VyMDbOo5siI",
+ "analizado": "2026-12-14T00:20:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

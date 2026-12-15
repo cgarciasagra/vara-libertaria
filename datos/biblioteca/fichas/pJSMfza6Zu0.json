@@ -1,0 +1,94 @@
+{
+ "tema": "El fin de los okupas en España y la nueva ley de desalojo en 48 horas",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Es el fin de los okupas en España",
+  "visual": "Pantalla dividida con Cayetana Álvarez de Toledo hablando en la parte superior y Mate con Mote reaccionando abajo.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Ataca directamente una problemática social muy sensible y genera una fuerte expectativa de resolución inmediata con una medida drástica."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se introduce el tema del fin de los okupas en España con la reacción del conductor."
+  },
+  {
+   "seg": 2,
+   "funcion": "prueba",
+   "que_pasa": "Se muestra el video de Cayetana Álvarez de Toledo anunciando la ley para echar a los okupas en 48 horas."
+  },
+  {
+   "seg": 12,
+   "funcion": "remate",
+   "que_pasa": "El conductor celebra la noticia y destaca que España despertó."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 14,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, firme y de celebración"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "texto grande en pantalla",
+  "logo de YouTube",
+  "micrófono destacado"
+ ],
+ "tono": "Celebratorio y de reivindicación",
+ "remate": "Despertó España, excelente noticia",
+ "que_comentan": "La gente celebra masivamente la medida, destacando el valor de la propiedad privada, el fin de la impunidad para los okupas y comparando la situación con otros países como Argentina o Chile.",
+ "formula": "título fuerte sobre un problema social + clip de político firme anunciando solución + celebración del conductor",
+ "por_que_funciono": "Toca un problema que genera indignación cotidiana, muestra una solución rápida y contundente, y apela al sentimiento de justicia y orden.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Es el fin de los okupas en España. [0:02] Vamos a aprobar una ley para echar a los okupas en 48 horas. [0:07] ¡Fuera! La propiedad privada es sagrada. [0:12] Despertó España, excelente noticia.",
+ "publico": {
+  "que_dispara": "El anuncio de desalojar okupas en 48 horas y la defensa de la propiedad privada.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "No hay presencia de debate opositor relevante en los comentarios más votados, prima el apoyo unánime.",
+  "pelea": "No hay confrontación directa entre bandos en los comentarios destacados.",
+  "palabras_del_publico": [
+   "A trabajar, a luchar, a estudiar",
+   "La propiedad privada es sagrada",
+   "Españoles de bien",
+   "Excelente noticia",
+   "Viva la libertad"
+  ],
+  "que_se_comparte": "El anuncio de Cayetana Álvarez de Toledo y la frase de que la propiedad privada es sagrada.",
+  "humor": "No hay chistes destacados, los comentarios son de apoyo serio y emocionado."
+ },
+ "miniatura": {
+  "texto": "FIN OKUPAS ESPAÑA",
+  "palabras": 3,
+  "cara": "El conductor con expresión seria y apuntando con el dedo hacia arriba",
+  "encuadre": "Pantalla dividida con clip político a la izquierda y presentador abajo",
+  "colores": "Rojo, blanco, negro y azul",
+  "recursos": [
+   "captura de video político",
+   "franja roja con texto en blanco",
+   "micrófono"
+  ],
+  "por_que_hace_tocar": "Promete el fin definitivo de un conflicto social muy polémico con una solución rápida, generando curiosidad y alivio en los propietarios."
+ },
+ "id": "pJSMfza6Zu0",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Okupas afuera en 48 horas España despertó",
+ "fecha": "2026-12-01T10:46:16Z",
+ "vistas": 622947,
+ "likes": 27134,
+ "comentarios": 1783,
+ "dur": 15,
+ "formato": "corto",
+ "x": 24.85,
+ "x_debate": 0.75,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=pJSMfza6Zu0",
+ "analizado": "2026-12-11T15:00:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

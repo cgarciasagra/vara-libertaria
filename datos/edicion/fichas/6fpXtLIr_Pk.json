@@ -1,0 +1,106 @@
+{
+ "es_informe": false,
+ "tema": "Panel de Bendita discute sobre Hernán Casciari",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la empatía y aportes a proyectos."
+  },
+  {
+   "t": 19,
+   "tramo": "desarrollo",
+   "que_pasa": "Debaten sobre las intenciones de la inversión en Casciari."
+  },
+  {
+   "t": 53,
+   "tramo": "desarrollo",
+   "que_pasa": "Analizan contratos y denuncias sobre el caso."
+  },
+  {
+   "t": 124,
+   "tramo": "cierre",
+   "que_pasa": "Mencionan problemas personales pasados y cierran el debate."
+  }
+ ],
+ "apertura": "Arranca directo con la panelista hablando con énfasis sobre empatía e inversiones, enganchando al espectador con la discusión encendida en el panel.",
+ "cierre": "Termina con cruces sobre mezclar temas personales y profesionales, dejando abierta la polémica.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 4,
+   "disparador": "Yo no tengo empatía por la gente que aporta en un proyecto así.",
+   "preparacion": "La panelista se expresa con firmeza ante el panel.",
+   "recursos": [
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Voces de fondo del panel",
+   "texto_pantalla": "POR LA GENTE QUE APORTA EN UN PROYECTO ASÍ",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La franqueza absoluta y sin filtro genera sorpresa.",
+   "intensidad": 3
+  },
+  {
+   "t": 19,
+   "dur": 8,
+   "disparador": "El tipo se lo dio pensando vamos a apoyar a Casciari.",
+   "preparacion": "El panelista gesticula intentando explicar la lógica del inversor.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "SE LO DIO PENSANDO VAMOS A APOYAR A CASCIARI",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Justifica una inversión fallida como un acto de caridad inocente.",
+   "intensidad": 3
+  },
+  {
+   "t": 59,
+   "dur": 3,
+   "disparador": "No hay contrato",
+   "preparacion": "Aparece una imagen de archivo en pantalla de un hombre con un bolso de dinero.",
+   "recursos": [
+    "corte_a_archivo",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "NO HAY CONTRATO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El contraste gráfico del bolso lleno de dinero con la frase 'no hay contrato'.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música típica de programa de espectáculos y debate, con tensión leve en los momentos de discusión.",
+ "ritmo": "Dinámico, con cortes de plano frecuentes y subtitulado constante en pantalla cada pocos segundos.",
+ "patrones": [
+  "Interrupciones cruzadas entre panelistas",
+  "Uso de placas de archivo con humor visual",
+  "Subtitulado palabra por palabra con énfasis"
+ ],
+ "lo_mejor": "La aparición de la placa con el hombre cargando un bolso de dinero mientras discuten la falta de contratos.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo 'hay que cuidar el bolsillo de los argentinos' cortando inmediatamente a archivo de él mismo votando un aumento de impuestos.",
+   "con_un_afin": "Usar un archivo de un funcionario oficialista promoviendo una baja de impuestos para respaldar la medida con consistencia."
+  }
+ ],
+ "id": "6fpXtLIr_Pk",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Generación Casciari💸",
+ "fecha": "2026-10-20T01:11:08Z",
+ "vistas": 6128,
+ "likes": 63,
+ "comentarios": 2,
+ "dur": 100,
+ "url": "https://www.youtube.com/watch?v=6fpXtLIr_Pk",
+ "analizado": "2026-12-13T22:36:59-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

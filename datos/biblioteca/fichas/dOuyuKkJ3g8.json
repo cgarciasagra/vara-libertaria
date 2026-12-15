@@ -1,0 +1,115 @@
+{
+ "tema": "Operativo de la Policía Federal Argentina contra una banda de asaltantes de bancos mediante túneles",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Construyeron un túnel de 150 metros para robar un banco",
+  "visual": "Ministra hablando a cámara en primer plano con la bandera de fondo y texto grande centrado",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera intriga inmediata con una cifra concreta y una actividad criminal de película (túnel de 150 metros)."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el dato impactante del túnel y el robo frustrado"
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Muestra imágenes reales del interior del túnel y planos de investigación"
+  },
+  {
+   "seg": 24,
+   "funcion": "escalada",
+   "que_pasa": "Explica la expansión de la investigación a otros robos y allanamientos"
+  },
+  {
+   "seg": 44,
+   "funcion": "giro",
+   "que_pasa": "Muestra los allanamientos y detenciones de los sospechosos"
+  },
+  {
+   "seg": 54,
+   "funcion": "cierre",
+   "que_pasa": "Mensaje contundente de la funcionaria reafirmando ley y orden"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 63,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Firme, institucional, con tono de anuncio oficial y énfasis en los logros"
+ },
+ "recursos": [
+  "texto grande en pantalla con fondo de contraste",
+  "material de archivo de operativos policiales",
+  "planos y croquis investigativos",
+  "primer plano de funcionaria hablando a cámara",
+  "bandera institucional de fondo"
+ ],
+ "tono": "Firme, triunfalista y de seguridad institucional",
+ "remate": "No retrocedemos frente a las organizaciones criminales. En Argentina, ley y orden.",
+ "que_comentan": "Apoyo masivo a la ministra de seguridad, reclamos de mano dura y pedidos de investigar a más sectores políticos y corruptos",
+ "formula": "Dato shock criminal + evidencia del operativo policial + declaración de firmeza institucional del funcionario",
+ "por_que_funciono": [
+  "Combina una narrativa de policial con imágenes reales de operativos y túneles",
+  "Cuenta con una figura oficial de peso (Ministra) dando la cara y comunicando resultados concretos",
+  "El ritmo es dinámico con apoyo constante de subtítulos llamativos y material de archivo"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Construyeron un túnel de 150 metros para robar un banco y eso solo era una parte del plan. El túnel fue descubierto en San Isidro y el robo quedó frustrado. [0:12] En el 2025, con nuestra Policía Federal Argentina, descubrimos que la misma banda preparaba otros dos robos bancarios, en Recoleta y en la localidad de Chivilcoy. [0:24] La PFA logró frustrar el golpe en Recoleta, pero la investigación no terminó ahí. [0:30] Identificamos a los financistas y organizadores de la banda que utilizaban identidades falsas, tenían conexiones internacionales y también estaban vinculados con robos a viviendas de lujo. [0:44] Finalmente, nuestra Policía Federal realizó 19 allanamientos y detuvo a tres personas, entre ellas el presunto jefe de la banda. [0:54] No retrocedemos frente a las organizaciones criminales. En Argentina, ley y orden.",
+ "publico": {
+  "que_dispara": "El éxito policial contra la delincuencia organizada y la declaración de mano firme",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y simpatizantes oficialistas",
+    "que_los_enoja": "La posible complicidad judicial y la existencia de mafias y otros grupos políticos corruptos",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia destacada de detractores en los comentarios principales, predomina el apoyo absoluto",
+  "pelea": "Debate sobre si los jueces liberarán a los delincuentes y a qué otros grupos políticos o sindicales se debería investigar",
+  "palabras_del_publico": [
+   "Ley y orden",
+   "Ministra",
+   "Mafia",
+   "A no aflojar",
+   "Fuerzas de seguridad"
+  ],
+  "que_se_compartte": "El mensaje final de firmeza institucional y los detalles del operativo del túnel",
+  "humor": "Menciones irónicas sobre que el túnel parecía una película o referencias al robo del siglo"
+ },
+ "miniatura": {
+  "texto": "UN TÚNEL SECRETO PARA ROBAR UN BANCO",
+  "palabras": 7,
+  "cara": "Ministra en el centro con expresión seria",
+  "encuadre": "Composición de montaje con plano medio de la funcionaria superpuesto sobre una escena recreada de excavación de túnel y banco",
+  "colores": "Azul marino oscuro, marrón tierra y letras blancas con detalles en rojo",
+  "recursos": [
+   "montaje fotográfico",
+   "texto grande en mayúsculas",
+   "logo del medio superior derecho",
+   "representación de túnel y cámara de seguridad"
+  ],
+  "por_que_hace_tocar": "Combina la curiosidad de un robo de película con la promesa de una revelación oficial por parte de una autoridad"
+ },
+ "id": "dOuyuKkJ3g8",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "💥 ¡LES FRUSTRARON EL ROBO DEL SIGLO! El increíble túnel que construyeron en San Isidro",
+ "fecha": "2026-11-14T01:00:03Z",
+ "vistas": 15455,
+ "likes": 1872,
+ "comentarios": 94,
+ "dur": 71,
+ "formato": "corto",
+ "x": 3.57,
+ "x_debate": 1.03,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=dOuyuKkJ3g8",
+ "analizado": "2026-12-11T20:39:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

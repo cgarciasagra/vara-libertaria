@@ -1,0 +1,107 @@
+{
+ "tema": "Luis Caputo confirma el inicio de obras viales y de infraestructura en Argentina",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Ministro, ¡Caputo lo confirmó! Las obras ya arrancaron",
+  "visual": "Primer plano de Luis Caputo rodeado de periodistas y cámaras de televisión",
+  "tipo": "promesa",
+  "por_que_engancha": "Genera expectativa inmediata sobre un tema de alto interés público y económico con un titular directo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Se anuncia que Caputo confirmó el inicio de las obras."
+  },
+  {
+   "seg": 3,
+   "funcion": "prueba",
+   "que_pasa": "Caputo explica los detalles de la licitación y el inicio de las etapas."
+  },
+  {
+   "seg": 41,
+   "funcion": "escalada",
+   "que_pasa": "Menciona el impacto en trenes, infraestructura y la reducción de costos logísticos."
+  },
+  {
+   "seg": 131,
+   "funcion": "remate",
+   "que_pasa": "Se reafirma la intención de revertir la situación del país con un modelo federal."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 133,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Habla con tono calmo, explicativo y seguro."
+ },
+ "recursos": [
+  "subtitulos dinámicos palabra por palabra",
+  "logos institucionales del medio",
+  "primer plano del funcionario"
+ ],
+ "tono": "Informativo y optimista",
+ "remate": "Y eso nosotros estamos tratando de revertir.",
+ "que_comentan": "Apoyo total al gobierno de Milei y a Caputo, junto con algunos comentarios escépticos.",
+ "formula": "Anuncio de alto impacto institucional + explicación de gestión + promesa de mejora federal",
+ "por_que_funciono": [
+  "Toca un tema de infraestructura muy sensible para la economía y la conectividad.",
+  "La presencia de un ministro clave genera credibilidad en la audiencia afín.",
+  "El formato vertical con subtítulos dinámicos mantiene la retención."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Ministro, ¡Caputo lo confirmó! Las obras ya arrancaron. [0:03] Ya está, ya está, digamos, ya se han licitado los 9.000, la etapa 1 ya está prácticamente terminada. [0:13] Las etapas 2 y 3 empezaron la construcción ahora, o sea que ustedes lo van a estar viendo, bueno, en el caso de algunas ya lo están viendo, como el de las autopistas, pero van a estar viéndolos ahora porque son todas construcciones que arrancaron en fin de octubre las últimas. [0:35] Así que nada, en poco tiempo, como digo, en poco tiempo, digamos, en el caso de las concesiones viales en un año, pero si miramos todo lo que es los trenes Belgrano Cargas y demás, va a haber un cambio en infraestructura en la Argentina enorme en los próximos dos años. [0:52] La ley de cabotaje va a ser extremadamente importante, en particular para Corrientes, como digo, eso implica una baja del costo del flete lo que es en el embarque a puerto del 29%, lo que es la ida o el regreso a Buenos Aires del 22%. [1:10] Entonces son todas, claro, sí, ¿cómo no? ¿Cómo no? Es lo que estamos haciendo y es lo que hace lo que me ha encargado este presidente, un modelo, digamos, que sea mucho más federal. Eso creo que también nos lo debíamos como país. [1:25] Ha habido un reclamo constante y con razón de las provincias y eso nosotros estamos tratando de revertir.",
+ "publico": {
+  "que_dispara": "El anuncio de obras de infraestructura y conectividad económica",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Opositores y críticos",
+    "que_los_enoja": "Consideran que es mentira o humo",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "Tildan la noticia de mentira o humo.",
+  "pelea": "Entre usuarios que defienden fervientemente la gestión económica y quienes dudan de las obras.",
+  "palabras_del_publico": [
+   "Viva mi excelentísimo presidente Milei",
+   "Toto presidente",
+   "Vamos argentina carajo",
+   "Humo",
+   "El Messi de las finanzas"
+  ],
+  "que_se_comparte": "La confirmación de las obras viales y logísticas.",
+  "humor": "Apodos favorables como 'Toto presidente' o 'El Messi de las finanzas'."
+ },
+ "miniatura": {
+  "texto": "¡CAPUTO LO CONFIRMÓ! LAS OBRAS YA ARRANCARON",
+  "palabras": 7,
+  "cara": "Luis Caputo sonriendo en primer plano",
+  "encuadre": "Primer plano del ministro con fondo de ruta y maquinaria vial",
+  "colores": "Azul, blanco y amarillo",
+  "recursos": [
+   "logo del medio",
+   "maquinaria vial de fondo",
+   "carretera despejada"
+  ],
+  "por_que_hace_tocar": "Combina la imagen sonriente de una figura clave con una promesa fuerte de gestión económica."
+ },
+ "id": "UvQ-hW-R7Ug",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🚨🚧 ¡LA ETAPA 1 YA ESTÁ TERMINADA! Caputo explicó cómo siguen las concesiones viales",
+ "fecha": "2026-11-27T17:05:44Z",
+ "vistas": 10061,
+ "likes": 920,
+ "comentarios": 64,
+ "dur": 101,
+ "formato": "corto",
+ "x": 2.33,
+ "x_debate": 1.08,
+ "tipo_medio": "",
+ "comentarios_leidos": 34,
+ "url": "https://www.youtube.com/watch?v=UvQ-hW-R7Ug",
+ "analizado": "2026-12-13T06:22:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

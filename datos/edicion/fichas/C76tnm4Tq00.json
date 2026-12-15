@@ -1,0 +1,108 @@
+{
+ "es_informe": true,
+ "tema": "Wanda Nara y la China Suárez",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de Wanda Nara y la China Suárez en el panel"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre si filmar a escondidas es de 'vigilante' o no"
+  },
+  {
+   "t": 52,
+   "tramo": "escalada",
+   "que_pasa": "Evelyn propone mandar a todos a la cárcel hasta que se pongan de acuerdo"
+  },
+  {
+   "t": 116,
+   "tramo": "remate",
+   "que_pasa": "Conclusión cómica sobre la pelea y las denuncias"
+  }
+ ],
+ "apertura": "Arranca directo con una panelista debatiendo con energía sobre la violencia y el tono cínico, engancha rápido poniendo en tensión la postura de Wanda frente a la China Suárez.",
+ "cierre": "Termina con un resumen irónico de las posturas extremas del panel sobre quién debería ir preso por la pelea.",
+ "chistes": [
+  {
+   "t": 32,
+   "dur": 4,
+   "disparador": "La panelista dice que filmar desde el propio celular es de 'vigilante'",
+   "preparacion": "Plano medio de la panelista gesticulando con indignación",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de chiste rápido",
+   "texto_pantalla": "Y ESO ES DE VIGILANTE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Califica una grabación casual de villana televisiva con tono hiperbólico.",
+   "intensidad": 3
+  },
+  {
+   "t": 48,
+   "dur": 3,
+   "disparador": "La panelista exclama '¡Ay pero qué violenta sos!'",
+   "preparacion": "Se cruzan las miradas en el panel entre risas",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "¡AY PERO QUÉ VIOLENTA SOS!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la falsa indignación con la comedia del momento.",
+   "intensidad": 4
+  },
+  {
+   "t": 103,
+   "dur": 4,
+   "disparador": "Evelyn dice que tienen que ir en cana todos hasta que se pongan de acuerdo",
+   "preparacion": "Gesticula con los brazos abiertos en el centro del estudio",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de bocina o golpe cómico",
+   "texto_pantalla": "TIENEN QUE IR EN CANA TODOS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Propone una solución totalmente desmedida para un chisme de farándula.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música típica de programa de espectáculos al comienzo, con golpes de efecto en los remates.",
+ "ritmo": "Cambios de plano y zoom cada 3 a 5 segundos para mantener el dinamismo.",
+ "patrones": [
+  "zoom_brusco en frases clave",
+  "carteles con tipografía de programa de espectáculos",
+  "contrastes entre panelistas"
+ ],
+ "lo_mejor": "El momento en que Evelyn propone meter presos a todos los involucrados en el conflicto de farándula.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y cartel con frase textual",
+   "en_nuestro_formato": "Usarlo cuando un diputado opositor dice una contradicción insólita sobre la economía, haciendo zoom a su cara y congelando con un cartel irónico.",
+   "con_un_afin": "Si es un diputado oficialista, usar el zoom para destacar una propuesta seria y contrastarla con las críticas vacías de la oposición."
+  }
+ ],
+ "id": "C76tnm4Tq00",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Nadie pone una mano😒",
+ "fecha": "2026-11-14T00:27:17Z",
+ "vistas": 30298,
+ "likes": 560,
+ "comentarios": 52,
+ "dur": 88,
+ "url": "https://www.youtube.com/watch?v=C76tnm4Tq00",
+ "analizado": "2026-12-13T22:13:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

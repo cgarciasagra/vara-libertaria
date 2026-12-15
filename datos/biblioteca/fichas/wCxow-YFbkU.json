@@ -1,0 +1,108 @@
+{
+ "tema": "Resultados preliminares de la autopsia de Romina Lescano en El Calafate",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Se conocieron los resultados preliminares de la autopsia de Romina Lescano, la turista hallada sin vida en El Calafate",
+  "visual": "Foto de la turista con una gorra rosa y anteojos, de fondo una montaña nevada con un glaciar",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera intriga y alivio al revelar que la muerte fue instantánea, disipando teorías de sufrimiento prolongado."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el caso y la confirmación de muerte instantánea."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Detalla el hallazgo en el cerro Calafate y la investigación judicial."
+  },
+  {
+   "seg": 21,
+   "funcion": "prueba",
+   "que_pasa": "Revela los datos de la autopsia: caída de 35 metros y fracturas de cráneo."
+  },
+  {
+   "seg": 44,
+   "funcion": "cierre",
+   "que_pasa": "Explica que la investigación sigue abierta y despide con llamado a la web."
+  },
+  {
+   "seg": 57,
+   "funcion": "bucle",
+   "que_pasa": "Cierra con placa de Radio Mitre invitando a leer la nota completa."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 67,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Voz en off seria, firme, periodística y pausada."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "placa con números grandes (35 metros)",
+  "citas textuales resaltadas",
+  "marca de agua institucional"
+ ],
+ "tono": "periodístico, informativo y solemne",
+ "remate": "La causa sigue bajo investigación judicial para determinar las circunstancias del trágico suceso.",
+ "que_comentan": "Alivio por el hecho de que no sufrió, debate sobre la falta de señalización, la irresponsabilidad de ir sin guía y la relación con la naturaleza.",
+ "formula": "caso policial trágico + dato preciso del peritaje + llamado a la investigación",
+ "por_que_funciono": "Aporta una resolución rápida a una duda angustiante (si sufrió o no), maneja datos precisos y aborda un tema de alto interés nacional.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Se conocieron los resultados preliminares de la autopsia de Romina Lescano, la turista hallada sin vida en El Calafate. [0:07] La justicia investiga el fallecimiento de la mujer de 38 años, quien fue encontrada en el cerro Calafate. [0:14] Los peritos forenses confirmaron que el deceso ocurrió de manera instantánea tras una caída desde una altura considerable. [0:22] La autopsia determinó que la víctima sufrió graves lesiones al desplomarse desde una altura de 35 metros, provocándole fracturas de cráneo que causaron su muerte en el acto. [0:33] El examen forense determinó que murió de manera instantánea como consecuencia de las graves lesiones que sufrió al caer desde una altura estimada de entre 30 y 35 metros. [0:44] La investigación continúa para esclarecer las circunstancias exactas del accidente en la zona montañosa. [0:57] La causa sigue bajo investigación judicial para determinar las circunstancias del trágico suceso.",
+ "publico": {
+  "que_dispara": "El dato de que la muerte fue instantánea y las circunstancias de la caída.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Lectores y turistas",
+    "que_los_enoja": "La falta de señalización y cartelería en lugares turísticos",
+    "nivel": 6
+   }
+  ],
+  "que_contestans_los_rivales": "",
+  "pelea": "Discusión sobre si fue una irresponsabilidad de la turista por ir sin guía o un accidente inevitable.",
+  "palabras_del_publico": [
+   "Que alivio",
+   "no sufrió",
+   "irresponsabilidad",
+   "sin guía",
+   "QEPD"
+  ],
+  "que_se_compartte": "La noticia sobre los resultados de la autopsia y el alivio de que no haya sufrido.",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "SALIERON A LA LUZ LOS RESULTADOS DE LA AUTOPSIA DE ROMINA LESCANO, LA TURISTA QUE ENCONTRARON MUERTA EN EL CALAFATE: 'EN EL ACTO'",
+  "palabras": 22,
+  "cara": "Mujer joven con anteojos y gorro, gesto neutro/sonrisa leve",
+  "encuadre": "primer plano",
+  "colores": "Fondo rojo, letras blancas con recuadro naranja",
+  "recursos": [
+   "foto de la víctima",
+   "logo de Mitre"
+  ],
+  "por_que_hace_tocar": "Apela a la curiosidad sobre un caso policial reciente y resonante, destacando el dramático resultado de la autopsia."
+ },
+ "id": "wCxow-YFbkU",
+ "canal": "radiomitre",
+ "canal_id": "UCYvINPByAdCcpA0sWrF3I_w",
+ "bando": "",
+ "titulo": "Salieron a la luz los resultados de la autopsia de Romina Lescano: “En el acto”",
+ "fecha": "2026-12-09T20:38:54Z",
+ "vistas": 30416,
+ "likes": 319,
+ "comentarios": 46,
+ "dur": 70,
+ "formato": "corto",
+ "x": 19.84,
+ "x_debate": 1.95,
+ "tipo_medio": "",
+ "comentarios_leidos": 26,
+ "url": "https://www.youtube.com/watch?v=wCxow-YFbkU",
+ "analizado": "2026-12-13T08:54:48-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

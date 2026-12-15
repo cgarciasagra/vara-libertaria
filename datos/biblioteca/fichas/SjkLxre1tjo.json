@@ -1,0 +1,103 @@
+{
+ "tema": "Un hombre le da una cachetada a una figura pública en un pasillo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Un hombre se acerca a saludar y recibe un fuerte golpe en la cara",
+  "visual": "Un hombre de cabello blanco caminando por un pasillo y recibiendo una cachetada sorpresiva",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto visual inmediato y curiosidad por saber el motivo de la agresión física inesperada."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Un hombre de traje recibe una cachetada en plena cara al caminar por un pasillo."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "El hombre agredido sigue caminando apurado rodeado de custodia policial."
+  },
+  {
+   "seg": 5,
+   "funcion": "escalada",
+   "que_pasa": "La custodia interviene y se cruza con las cámaras y las personas presentes."
+  },
+  {
+   "seg": 9,
+   "funcion": "cierre",
+   "que_pasa": "El hombre ingresa a una puerta de vidrio y se aleja de la escena."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 15,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Sin voz en off, sonido ambiente y gritos del lugar"
+ },
+ "recursos": [
+  "cámara en mano",
+  "zoom en la cara",
+  "sonido ambiente fuerte"
+ ],
+ "tono": "impactante",
+ "remate": "El hombre logra entrar por la puerta mientras la custodia intenta bloquear a los gritos.",
+ "que_comentan": "La gente celebra masivamente la agresión relacionándola con la corrupción de los políticos y la situación económica de los países.",
+ "formula": "agresión inesperada a figura de poder + reacción de la custodia + festejo del público en comentarios",
+ "por_que_funciono": "Apela a la indignación social contra los políticos y figuras corruptas, generando un sentimiento de justicia por mano propia que el público celebra.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Ah, oh [0:04] C'est un peu fort [0:05] C'est un peu fort [0:10] Merci de bien vouloir retenir la porte",
+ "publico": {
+  "que_dispara": "La cachetada en público a una figura de poder o presunto corrupto",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos cansados de la clase política",
+    "que_los_enoja": "La impunidad de los corruptos y ladrones del Estado",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Algunos pocos señalan que nadie tiene derecho a golpear a otros ni fomentar la violencia.",
+  "pelea": "Discusión entre justificar la violencia contra corruptos o promover el respeto a las leyes y la no violencia.",
+  "palabras_del_publico": [
+   "Cómo quisiera que pase lo mismo con los políticos",
+   "Corruptos y ladrones",
+   "Bien merecido",
+   "La custodia actualizando el currículum",
+   "Hermoso... Era con el puño cerrado"
+  ],
+  "que_se_compartte": "El momento exacto de la cachetada y la reacción de sorpresa",
+  "humor": "Chistes sobre la inutilidad de la custodia y el deseo de aplicar la misma técnica a políticos locales."
+ },
+ "miniatura": {
+  "texto": "CACHETADA EN PRIMER PLANO",
+  "palabras": 4,
+  "cara": "Hombre de cabello blanco recibiendo el golpe con gesto de dolor y sorpresa",
+  "encuadre": "primer plano",
+  "colores": "Rojo, blanco, negro",
+  "recursos": [
+   "logo del medio",
+   "recuadro rojo vertical",
+   "texto en caja blanca"
+  ],
+  "por_que_hace_tocar": "Muestra la expresión exacta del momento de la cachetada de forma hiper nítida, generando curiosidad por ver el video completo."
+ },
+ "id": "SjkLxre1tjo",
+ "canal": "todonoticias",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "\"¡Usted es un ladrón!\": un hombre le pegó una cachetada al multimillonario francés Vincent Bolloré",
+ "fecha": "2026-12-08T16:49:32Z",
+ "vistas": 103956,
+ "likes": 1081,
+ "comentarios": 199,
+ "dur": 16,
+ "formato": "corto",
+ "x": 22.6,
+ "x_debate": 1.19,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=SjkLxre1tjo",
+ "analizado": "2026-12-13T08:54:58-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

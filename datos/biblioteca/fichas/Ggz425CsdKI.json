@@ -1,0 +1,107 @@
+{
+ "tema": "El Papa Francisco elogiando y aconsejando a Agustín Salvia (UCA) sobre sus estadísticas de pobreza, en medio de tensiones con el gobierno de Milei",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Mirá, Salvia, vos estás haciendo bien y en menos.",
+  "visual": "Primer plano del Papa Francisco hablándole directamente a Agustín Salvia en un encuentro oficial.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera intriga inmediata al mostrar al Papa validando públicamente a una figura cuestionada por el oficialismo actual en plena tensión económica."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "El Papa Francisco elogia directamente a Agustín Salvia por su metodología."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Francisco destaca que nadie puede refutar sus estadísticas y le pide que siga así."
+  },
+  {
+   "seg": 16,
+   "funcion": "escalada",
+   "que_pasa": "El Papa advierte que le van a ofrecer cosas para que baje los números y le pide que no se deje comprar."
+  },
+  {
+   "seg": 27,
+   "funcion": "cierre",
+   "que_pasa": "Salvia agradece, expresa su admiración y Francisco le manda saludos a su equipo destacando que 'hoy la patria los necesita'."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 42,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, tono cercano, paternal y confidencial por parte del Papa."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "subtitulos automáticos destacados",
+  "logo del medio en pantalla superior derecha"
+ ],
+ "tono": "Polémico / Institucional",
+ "remate": "Hoy la patria los necesita.",
+ "que_comentan": "Los usuarios discuten fuertemente sobre la veracidad y el sesgo político de las estadísticas de pobreza de la UCA, dividiéndose entre quienes acusan a la institución de responder al peronismo/kirchnerismo y quienes defienden su labor técnica.",
+ "formula": "Figura de máxima autoridad moral (Papa) validando a un medidor clave de pobreza + advertencia sobre presiones políticas + cruce con la tensión del gobierno actual",
+ "por_que_funciono": [
+  "Involucra a una figura internacional y religiosa de peso máximo (el Papa Francisco) opinando sobre un tema caliente de la política económica argentina actual.",
+  "El contenido del diálogo parece una advertencia velada o 'consejo' sobre presiones políticas que alimenta las teorías de operaciones y operaciones berretas.",
+  "Genera un fuerte debate partidario en los comentarios entre oficialistas y opositores."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Mirá, Salvia, vos estás haciendo bien y en menos. Porque vos tenés una metodología de estudio que nadie te la puede refutar. O sea, cuando vos das una estadística o das algo, todo el mundo tiene que callarse la boca. Seguir así. \n[0:16] Y te van a venir a ofrecer cualquier cosa para que bajes un poco... no te dejes comprar. Porque ese es tu honor, ¿viste? Tu santidad. Yo te admiro mucho, siempre te seguí. Y yo leo tus estadísticas siempre. \n[0:32] ¡Muchas gracias! ¡Dios te bendiga, seguí adelante! Dale saludos a todos los que te ayudan. Y que no aflojen, eh. Hoy la patria los necesita.",
+ "publico": {
+  "que_dispara": "El respaldo del Papa Francisco a Agustín Salvia y sus estadísticas de pobreza de la UCA.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes del oficialismo (liberales/libertarios)",
+    "que_los_enoja": "Consideran que la UCA está operando políticamente contra el gobierno de Milei y que las estadísticas de pobreza están sesgadas o mal muestreadas.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Recuerdan mediciones anteriores y defienden el prestigio metodológico de la institución frente a los ataques del poder político.",
+  "pelea": "Discuten sobre la imparcialidad técnica de la UCA, la validez de las muestras estadísticas y la afinidad política del Papa y de Salvia con el peronismo o el kirchnerismo.",
+  "palabras_del_publico": [
+   "operación berreta",
+   "peroncho",
+   "UCA kuka",
+   "sesgo",
+   "bots",
+   "dibujitos"
+  ],
+  "que_se_compartte": "El consejo del Papa de 'no dejarse comprar' y los elogios a la metodología frente a las críticas del gobierno.",
+  "humor": "Ironías sobre las caras de los presentes de fondo y menciones humorísticas al Papa León."
+ },
+ "miniatura": {
+  "texto": "Porque ese es tu honor ¿viste? tu santidad.",
+  "palabras": 8,
+  "cara": "El Papa Francisco hablando de perfil con expresión seria y cercana",
+  "encuadre": "Primer plano",
+  "colores": "Azul marino, blanco y amarillo",
+  "recursos": [
+   "logo del medio",
+   "subtitulos en amarillo"
+  ],
+  "por_que_hace_tocar": "Muestra una frase controversial y directa en un diálogo exclusivo entre el Papa y un medidor de pobreza en plena tensión con el gobierno."
+ },
+ "id": "Ggz425CsdKI",
+ "canal": "LN+",
+ "canal_id": "UCba3hpU7EFBSk817y9qZkiA",
+ "bando": "",
+ "titulo": "Con Francisco y Prevost: el video que se viralizó en medio de la disputa entre Milei y la UCA",
+ "fecha": "2026-12-08T12:41:05Z",
+ "vistas": 44889,
+ "likes": 720,
+ "comentarios": 176,
+ "dur": 44,
+ "formato": "corto",
+ "x": 5.96,
+ "x_debate": 3.01,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Ggz425CsdKI",
+ "analizado": "2026-12-13T14:37:48-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

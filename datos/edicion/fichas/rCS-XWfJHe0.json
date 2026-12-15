@@ -1,0 +1,65 @@
+{
+ "es_informe": false,
+ "tema": "Pato Benegas canta tango con invitados en Bendita",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del cantante Pato Benegas y su banda"
+  },
+  {
+   "t": 12,
+   "tramo": "presentacion",
+   "que_pasa": "Betular presenta las redes y conversa con el panel"
+  },
+  {
+   "t": 118,
+   "tramo": "desarrollo",
+   "que_pasa": "Pato Benegas canta el primer tango"
+  },
+  {
+   "t": 400,
+   "tramo": "escalada",
+   "que_pasa": "Llegan los humoristas invitados para los chistes musicales"
+  },
+  {
+   "t": 546,
+   "tramo": "remate",
+   "que_pasa": "Segundo tema musical de Pato Benegas en vivo"
+  },
+  {
+   "t": 812,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa y cierre con música"
+  }
+ ],
+ "apertura": "Arranca con toma general del estudio con autos retro y música de banda en vivo, mostrando al conductor y músicos para generar clima festivo.",
+ "cierre": "Termina con la banda tocando un tango final mientras el conductor saluda a cámara y sobrevuelan zócalos de cierre.",
+ "chistes": [],
+ "musica": "Música en vivo permanente de bandoneón y guitarras interpretando tangos, con breves colchones musicales de fondo.",
+ "ritmo": "Cambios de plano moderados cada 3 a 5 segundos, acelerando el ritmo durante los bloques musicales y las intervenciones humorísticas de los invitados.",
+ "patrones": [
+  "intercalación entre charla de panelistas y ejecución musical en vivo",
+  "uso de personajes de utilería en la mesa de conducción",
+  "chistes musicales improvisados con invitados en el cierre"
+ ],
+ "lo_mejor": "La interacción entre el cantante de tango y los humoristas con cascos de 'Chistes Ya', combinando música tanguera con remates de chistes cortos.",
+ "traslado": [
+  {
+   "recurso": "rebobinar",
+   "en_nuestro_formato": "Rebobinar una declaración de un dirigente opositor que hoy dice lo contrario de lo que votó el año pasado.",
+   "con_un_afin": "Repetir el fragmento de un funcionario propio defendiendo con claridad un logro de gestión para remarcarlo."
+  }
+ ],
+ "id": "rCS-XWfJHe0",
+ "canal": "Bendita",
+ "titulo": "Pato cierra la semana | #Bendita",
+ "fecha": "2025-03-31T19:40:37Z",
+ "vistas": 1655,
+ "likes": 29,
+ "comentarios": 3,
+ "dur": 499,
+ "url": "https://www.youtube.com/watch?v=rCS-XWfJHe0",
+ "analizado": "2026-12-14T04:26:26-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

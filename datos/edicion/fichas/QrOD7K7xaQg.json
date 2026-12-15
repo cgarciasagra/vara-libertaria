@@ -1,0 +1,123 @@
+{
+ "es_informe": true,
+ "tema": "Panelistas debaten sobre el Pity Álvarez con Moria",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del informe de Bendita con subtitulos sincronizados."
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas discuten sobre la salud mental y la responsabilidad legal."
+  },
+  {
+   "t": 29,
+   "tramo": "escalada",
+   "que_pasa": "Cruce de opiniones sobre la figura artistica y sus adicciones."
+  },
+  {
+   "t": 44,
+   "tramo": "remate",
+   "que_pasa": "Conclusion picante del panel sobre el divan con Moria."
+  }
+ ],
+ "apertura": "Arranca directo con la voz de la panelista subtitulada palabra por palabra al ritmo de la musica, generando dinamismo inmediato.",
+ "cierre": "Termina con un corte abrupto de la discusion en el piso dejando la duda planteada sobre el invitado.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "Yo le diria a Moria que largue la tele",
+   "preparacion": "La panelista gesticula en el estudio mientras de fondo se ve la pantalla gigante con Moria.",
+   "recursos": [
+    "subtitulo_ironico",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Musica de programa de espectaculos",
+   "texto_pantalla": "QUE LARGUE LA TELE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Da gracia la sugerencia desmedida a una figura como Moria.",
+   "intensidad": 3
+  },
+  {
+   "t": 12,
+   "dur": 5,
+   "disparador": "Estamos hablando del 2018 de un homicidio",
+   "preparacion": "Panelista con anteojos marca la gravedad del asunto con los dedos.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "DEL 2018 HOMICIDIO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta el tono alegre del programa con un hecho policial pesado.",
+   "intensidad": 3
+  },
+  {
+   "t": 32,
+   "dur": 5,
+   "disparador": "Pity Alvarez debe ser de las mentes mas brillantes",
+   "preparacion": "Plano medio de panelista con aros de morron rojo hablando con conviccion.",
+   "recursos": [
+    "subtitulo_ironico",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "MAS BRILLANTES",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Elogiar desmedidamente a alguien con causas penales graves.",
+   "intensidad": 4
+  },
+  {
+   "t": 53,
+   "dur": 7,
+   "disparador": "Una persona que no puede valerse por si misma",
+   "preparacion": "Gesticulacion amplia de las manos marcando dramatismo.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "NO PUEDE VALERSE",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva el debate medico a un terreno de comedia involuntaria.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica electronica pop de fondo tipica de programa de entretenimientos.",
+ "ritmo": "Cambio de plano o subtitulo cada 2 o 3 segundos para mantener la atencion alta.",
+ "patrones": [
+  "Subtitulado automatico palabra por palabra",
+  "Intercalacion entre plano general del piso y pantalla gigante de fondo"
+ ],
+ "lo_mejor": "El contraste visual entre los movimientos en el piso y las reacciones de Moria en la pantalla gigante.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico",
+   "en_nuestro_formato": "Usar subtitulos grandes resaltando contradicciones de politicos opositores cuando dicen una cosa y hacen la opuesta.",
+   "con_un_afin": "Para nuestros dirigentes, usar subtitulos que remarquen aciertos de gestion o frases contundentes para darles autoridad."
+  }
+ ],
+ "id": "QrOD7K7xaQg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Al diván con Moria🧠",
+ "fecha": "2026-09-30T00:42:01Z",
+ "vistas": 16747,
+ "likes": 321,
+ "comentarios": 17,
+ "dur": 95,
+ "url": "https://www.youtube.com/watch?v=QrOD7K7xaQg",
+ "analizado": "2026-12-13T22:22:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

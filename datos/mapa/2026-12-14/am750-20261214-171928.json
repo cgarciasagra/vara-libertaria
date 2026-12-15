@@ -1,0 +1,79 @@
+{
+"id": "am750-20261214-171928",
+"fecha": "2026-12-14T17:19:28-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 17:19",
+"resumen": "El conductor Diego García Sáez analiza con frustración cómo el votante de clase media sostiene el apoyo al modelo de Milei a pesar del ajuste, reconociendo que el presidente conecta con su electorado al mostrarse confrontativo.",
+"hablantes": [
+"Diego García Sáez (conductor)",
+"Flor Alcorta (columnista)",
+"Chiqui de Mateo (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El modelo de Milei se sostiene porque la sociedad valora el orden macroeconómico por encima del sufrimiento individual.",
+"quien": "Diego García Sáez",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"35% de gente que todavía piensa en este señor"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:20",
+"fin": "14:50",
+"quien": "Diego García Sáez",
+"cita": "Yo la verdad lo que siento es que a algunos les viene bien que digamos todo el tiempo que el tipo es un mamarracho. Por eso a partir de ahora me parece que no lo voy a decir más. Porque me parece que le hago un favor, porque donde vos pegás y donde decís ah no, pero es un mamarracho... nada, te la dan vuelta y hay gente que le encanta ver a este presidente así.",
+"tipo": "confesion",
+"tema": "El rechazo a los insultos opositores que benefician a Milei",
+"por_que_explota": "Un periodista opositor admite al aire que atacar e insultar a Milei le termina jugando a favor y genera más adhesión en la gente.",
+"respuesta_posible": "Exacto, sigan insultándonos que cada vez sumamos más votos.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 860.0,
+"fin_s": 890.0,
+"clip": "clip-am750-20261214-1719-0"
+},
+{
+"inicio": "12:56",
+"fin": "13:21",
+"quien": "Diego García Sáez",
+"cita": "El que la está pasando realmente mal te dice, y bueno, sí, está bien, pero ¿sabés qué? Vino a ordenar las cosas. Esto del orden, ¿no? El ordenar las cosas para que a vos te vaya peor, eso es, por ejemplo, algo significativo.",
+"tipo": "indignacion",
+"tema": "El orden económico que defiende la sociedad",
+"por_que_explota": "Muestra la desesperación de un opositor al admitir que la gente prefiere el orden fiscal aunque le cueste, reconociendo el éxito cultural del gobierno.",
+"respuesta_posible": "El orden no es para que nos vaya peor, es para terminar con la fiesta de ustedes. Vinimos a ordenar el desastre que dejaron.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 776.0,
+"fin_s": 801.0,
+"clip": "clip-am750-20261214-1719-1"
+},
+{
+"inicio": "16:20",
+"fin": "16:41",
+"quien": "Diego García Sáez",
+"cita": "A vos no te importa que haya fábricas que cierran, que ya no produzcamos más heladeras, no le importa a la gente. Por eso, yo no sé, a veces sí, esto de ir tanto de cerraron tantas empresas, echaron 500 mil personas. Bueno, ¿qué tiene que pasar? ¿Te tienen que echar a vos también para que entres en juego a pensar...?",
+"tipo": "indignacion",
+"tema": "Indiferencia de la clase media ante la crisis",
+"por_que_explota": "Expone con enojo la desconexión de la clase media con el relato catastrofista sindical, priorizando la estabilidad general por sobre los despidos estatales.",
+"respuesta_posible": "La gente prioriza su libertad y el fin de la inflación por sobre las empresas fantasma que vivían del Estado.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 980.0,
+"fin_s": 1001.0,
+"clip": "clip-am750-20261214-1719-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

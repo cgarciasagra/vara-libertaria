@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Exposición de Agustín Rossi en el Senado de la Nación (11/05/2023), durante la presidencia provisional de Cristina Fernández de Kirchner",
+ "dichos": [
+  {
+   "persona": "agustin-rossi",
+   "t": 11,
+   "dur": 17,
+   "texto": "Le pedimos además en ese momento que retengan el teléfono. Nos dicen que no. Tardan 40 días en retener el teléfono. Cuando llegan los teléfonos, los teléfonos están reseteados.",
+   "tema": "Vaciamiento de pruebas de Milman",
+   "tipo": "acusacion",
+   "dato": "40 días para incautar teléfonos",
+   "por_que_sirve": "Acusa a la justicia y colaboradores por demoras en peritajes, un libreto que repiten para victimizarse.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 247,
+   "dur": 18,
+   "texto": "¿Qué es el partido judicial? El partido judicial es una serie de fiscales y jueces que han cooptado gran parte del funcionamiento del Poder Judicial en la Argentina y que actúan como partido.",
+   "tema": "Definición del Partido Judicial",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "La clásica muletilla K para deslegitimar a la justicia cuando los fallos no les gustan.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 487,
+   "dur": 13,
+   "texto": "El fallo de en primera instancia contra Cristina en la causa vialidad es proscriptivo.",
+   "tema": "Causa Vialidad y proscripción",
+   "tipo": "prediccion",
+   "dato": null,
+   "por_que_sirve": "Instalan la falacia de la proscripción a pesar de que Cristina era candidatable y nunca renunció.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 717,
+   "dur": 14,
+   "texto": "El día martes, el presidente de la Corte nos dijo que la emisión monetaria podía llegar a ser inconstitucional.",
+   "tema": "Inconstitucionalidad de la emisión monetaria",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Se queja de que la Corte hable de economía cuando su gobierno fundió el peso con emisión récord.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 1104,
+   "dur": 18,
+   "texto": "Había habido elecciones el día miércoles, no le había ido bien a los partidos opositores, salvo en la provincia de Jujuy. El día lunes el ex presidente Macri habló de provincias feudales",
+   "tema": "Elecciones provinciales y dichos de Macri",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Menciona resultados electorales intentando minimizar los triunfos opositores en las provincias.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 1341,
+   "dur": 6,
+   "texto": "¿Cuántos argentinos creen que vieron la servilleta de Corach?",
+   "tema": "La servilleta de Corach",
+   "tipo": "dato",
+   "dato": "1 servilleta famosa",
+   "por_que_sirve": "Trae recuerdos de los 90 para embarrar la cancha con los negociados judiciales.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 1475,
+   "dur": 33,
+   "texto": "Esas elecciones de fuerte violencia política llevó a la entonces presidenta de la Cámara de Diputados, Nancy Pelosi, a aumentar el presupuesto de custodia y de guardia personal a aquellos legisladores que sobre todo iban por la reelección.",
+   "tema": "Violencia política en EE.UU.",
+   "tipo": "dato",
+   "dato": "Presupuesto de custodia en EE.UU.",
+   "por_que_sirve": "Compara fantasiosamente la política argentina con el Congreso de Estados Unidos para justificar el relato K.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 1988,
+   "dur": 32,
+   "texto": "El desafío o uno de los desafíos de la democracia argentina en el futuro es desarmar este sistema de poder faccioso que no tiene legitimidad democrática pero que toma acciones que determinan y comprometen el funcionamiento de la democracia.",
+   "tema": "Desarmar el Poder Judicial",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Amenaza abiertamente con 'desarmar' la justicia, la hoja de ruta autoritaria del kirchnerismo explícita.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 506,
+   "dur": 7,
+   "tipo": "gesto",
+   "que_pasa": "Cristina agarra la botella de agua y se sirve con desinterés total.",
+   "por_que_da_gracia": "Demuestra la total apatía de la jefa mientras Rossi blande teorías conspirativas.",
+   "fuerza": 3
+  }
+ ],
+ "id": "QXo5dM8iP8g",
+ "persona": "agustin-rossi",
+ "titulo": "💥 ROSSI EXPLOTÓ Y CRISTINA no pudo ocultar sus reacciones cuando le pegaba a La Corte y a Bullrich",
+ "canal": "Diario K",
+ "fecha": "2023-05-11",
+ "vistas": 174376,
+ "dur": 1304,
+ "url": "https://www.youtube.com/watch?v=QXo5dM8iP8g",
+ "analizado": "2026-12-14T13:23:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

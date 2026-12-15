@@ -1,0 +1,108 @@
+{
+ "tema": "Análisis y reacción a declaraciones de Santiago Abascal sobre inmigración en España",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Se viene una remigración a España",
+  "visual": "Pantalla dividida con video de Abascal arriba y el creador abajo con cartel rojo que dice 'AFUERA ILEGALES'",
+  "tipo": "cita_del_rival",
+  "por_que_engancha": "Introduce inmediatamente un tema polarizante y de alto impacto sobre inmigración, generando expectativa sobre una medida drástica."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Anuncia la remigración en España con declaraciones de Abascal."
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Muestra el fragmento de video de Santiago Abascal hablando de prioridades nacionales."
+  },
+  {
+   "seg": 26,
+   "funcion": "escalada",
+   "que_pasa": "El creador comenta la necesidad de desregular y bajar el gasto estatal."
+  },
+  {
+   "seg": 46,
+   "funcion": "remate",
+   "que_pasa": "Destaca la frase final sobre que se vayan los que no saben estar y valida el mensaje."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 62,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, rápida, con énfasis en los puntos clave y tono de opinión firme."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "carteles destacados en pantalla",
+  "zoom en la cara",
+  "gesticulación expresiva"
+ ],
+ "tono": "Crítico, de apoyo a la postura conservadora, directo y opinativo.",
+ "remate": "Me parece que es el mensaje correcto",
+ "que_comentan": "Apoyo masivo a las medidas de deportación y cierre de fronteras, críticas a la izquierda y exigencias de justicia contra políticos corruptos.",
+ "formula": "cita de líder político + pantalla dividida + validación del creador destacando la frase más fuerte",
+ "por_que_funciono": [
+  "Toca un tema de alta sensibilidad social y política como la inmigración y la seguridad.",
+  "Utiliza un fragmento directo de un político con alta tracción mediática.",
+  "El creador sintetiza el mensaje en una frase contundente que resuena con su audiencia."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Se viene una remigración a España. Abascal acaba de confirmar afuera los ilegales.\n[0:08] Nuestro programa de mínimos que todos los españoles han escuchado, que es la prioridad nacional, es decir, los intereses nacionales primero. Los españoles primero ante la administración española.\n[0:21] Lo lógico en cualquier país. La desregulación de nuestra economía.\n[0:33] Las bajadas fiscales y, por supuesto, la remigración, porque España necesita que a España vuelvan los que nunca tuvieron que irse y que se vayan los que no saben estar.\n[0:46] Muy bien esto. Y hay que resaltar una parte que dijo al final, que se vayan los que no saben estar. O sea, los delincuentes, los criminales, porque también la izquierda te vendía que no, ahora a los inmigrantes los van a echar a todos y si está legalmente es una cosa, acá está hablando de los que no saben estar. Me parece que es el mensaje correcto.",
+ "publico": {
+  "que_dispara": "El anuncio de medidas estrictas contra la inmigración ilegal y la promesa de expulsar a quienes no respeten las normas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes de la derecha y votantes de Vox",
+    "que_los_enoja": "La situación económica dejada por el PSOE y la inseguridad",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Apelan a la legalidad y defienden la convivencia multicultural, aunque en los comentarios predominan fuertemente los simpatizantes de la postura de Abascal.",
+  "pelea": "Discusión sobre quiénes deben permanecer en el país y las consecuencias económicas de la gestión anterior.",
+  "palabras_del_publico": [
+   "REMIGRACIÓN",
+   "AFUERA",
+   "SÁNCHEZ A PRISIÓN",
+   "Felicidades España",
+   "paguitas"
+  ],
+  "que_se_compartes": "La frase 'que se vayan los que no saben estar' y el llamado a deportaciones masivas.",
+  "humor": "Ironías sobre la situación de los políticos corruptos y la gestión económica del gobierno saliente."
+ },
+ "miniatura": {
+  "texto": "necesita que se vayan los que no saben estar",
+  "palabras": 9,
+  "cara": "Santiago Abascal con expresión seria en el video superior, y el creador con cara de asombro y atención abajo",
+  "encuadre": "pantalla dividida con captura de video y creador en primer plano con micrófono",
+  "colores": "blanco, verde, negro y rojo",
+  "recursos": [
+   "captura de video de político",
+   "interfaz de reproductor",
+   "marco rojo"
+  ],
+  "por_que_hace_tocar": "Combina la figura de un político polémico con una frase fuerte entrecomillada que genera curiosidad e indignación inmediata."
+ },
+ "id": "49qe29uFdE4",
+ "canal": "Mate con Mote",
+ "canal_id": "UCtl0vf1nMI55vq5g-hZHxaw",
+ "bando": "afin",
+ "titulo": "Abascal vs ilegales Prioridad nacional, bajadas fiscales y remigración",
+ "fecha": "2026-11-30T16:04:11Z",
+ "vistas": 364170,
+ "likes": 15615,
+ "comentarios": 1024,
+ "dur": 68,
+ "formato": "corto",
+ "x": 14.52,
+ "x_debate": 0.74,
+ "tipo_medio": "creador",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=49qe29uFdE4",
+ "analizado": "2026-12-13T03:46:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

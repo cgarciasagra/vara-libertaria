@@ -1,0 +1,93 @@
+{
+ "es_informe": false,
+ "tema": "Entrevista musical a un tributista de Ricardo Arjona",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del invitado en el estudio y chistes del conductor"
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "El invitado cuenta sus fechas y shows"
+  },
+  {
+   "t": 43,
+   "tramo": "escalada",
+   "que_pasa": "El tributista canta un tema en vivo con el panel bailando"
+  },
+  {
+   "t": 211,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del invitado y cierre del programa"
+  }
+ ],
+ "apertura": "Arranca con un chiste del conductor sobre la similitud del invitado con Arjona y risas del panel, generando clima inmediato de comedia.",
+ "cierre": "Termina con todo el estudio bailando y aplaudiendo al ritmo de la musica del invitado, cerrando con aplausos y saludos.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "El conductor dice que se quedo como Susana en la llorona",
+   "preparacion": "Plano general del estudio con risas sobrepuestas",
+   "recursos": [
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas grabadas",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Remate inesperado a una charla previa",
+   "intensidad": 3
+  },
+  {
+   "t": 43,
+   "dur": 165,
+   "disparador": "El invitado empieza a cantar su repertorio de Arjona",
+   "preparacion": "El panel se levanta a bailar y cantar con alegria exagerada",
+   "recursos": [
+    "musica_contraste",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Musica en vivo y coros del panel",
+   "texto_pantalla": "EL ARJONA REMISERO EN BENDITA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El contraste entre la seriedad de una cancion romantica y la exagerada fiesta del panel",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica en vivo interpretada por el invitado durante toda la segunda mitad del programa.",
+ "ritmo": "Cambios de plano cada 3 a 5 segundos durante la performance musical para mostrar las reacciones del panel y camarógrafos.",
+ "patrones": [
+  "contraste entre la performance seria y la parodia del panel",
+  "interaccion constante con el público y camarógrafos"
+ ],
+ "lo_mejor": "Cuando el camarógrafo baila y hace gestos a la cámara mientras el invitado canta.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo algo hace un año y contrastarlo de golpe con lo opuesto que dice hoy sobre la economia.",
+   "con_un_afin": "Mostrar a un funcionario de nuestro lado sosteniendo la misma postura coherente en el tiempo."
+  },
+  {
+   "recurso": "musica_contraste",
+   "en_nuestro_formato": "Poner musica tragica o de circo mientras habla un sindicalista opositor sobre inflacion.",
+   "con_un_afin": "Poner musica épica o triunfal cuando un funcionario nuestro anuncia superávit fiscal."
+  }
+ ],
+ "id": "MpZNlWTQ-ck",
+ "canal": "Bendita",
+ "titulo": "El Arjona remisero | #Bendita",
+ "fecha": "2025-02-28T17:54:22Z",
+ "vistas": 2049,
+ "likes": 33,
+ "comentarios": 4,
+ "dur": 309,
+ "url": "https://www.youtube.com/watch?v=MpZNlWTQ-ck",
+ "analizado": "2026-12-14T04:22:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

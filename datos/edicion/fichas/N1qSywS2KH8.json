@@ -1,0 +1,66 @@
+{
+ "es_informe": false,
+ "tema": "Debate sobre relaciones con diferencia de edad",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista discute sobre relaciones con diferencia de edad"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión sobre la validez de relaciones de 18 y 40 años"
+  },
+  {
+   "t": 38,
+   "tramo": "remate",
+   "que_pasa": "Revelación y anécdota sobre el pasado"
+  }
+ ],
+ "apertura": "Arranca directo con la postura firme del panelista sobre las relaciones con diferencia de edad, generando contraste con el estudio.",
+ "cierre": "Termina con risas del panel tras la anécdota de los 15 años.",
+ "chistes": [
+  {
+   "t": 35,
+   "dur": 5,
+   "disparador": "La conductora se ríe tras la discusión",
+   "preparacion": "Se muestra la reacción exagerada",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Risas del panel",
+   "texto_pantalla": "PERDISTE",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Remata la discusión con humor sobre la derrota dialéctica.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de tensión y suspenso durante el debate, cambia a música alegre en el remate.",
+ "ritmo": "Cambios de plano y acercamientos cada 5 a 10 segundos.",
+ "patrones": [
+  "Contraste entre posturas serias y reacciones cómicas del panel"
+ ],
+ "lo_mejor": "El momento en que se revela la anécdota de los 15 años con el zoom y la reacción de la conductora.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y cartel",
+   "en_nuestro_formato": "Hacer zoom a la cara de un dirigente opositor cuando se contradice con un video de archivo",
+   "con_un_afin": "Usar el zoom en un funcionario oficialista para resaltar la firmeza de sus declaraciones contra la oposición"
+  }
+ ],
+ "id": "N1qSywS2KH8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Quince primaveras💐",
+ "fecha": "2026-11-27T00:45:10Z",
+ "vistas": 4988,
+ "likes": 100,
+ "comentarios": 10,
+ "dur": 110,
+ "url": "https://www.youtube.com/watch?v=N1qSywS2KH8",
+ "analizado": "2026-12-13T22:53:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

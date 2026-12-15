@@ -1,0 +1,45 @@
+{
+"id": "mitre-20261215-082236",
+"fecha": "2026-12-15T08:22:36-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 15/12 a las 08:19",
+"resumen": "Eduardo Feinmann entrevista a César Avellaneda, miembro del Consejo de Administración del Hospital Garrahan, sobre un presunto sabotaje con vasos tapando los inodoros para inundar el pasillo durante la entrada de nuevas camas de terapia intensiva y tomas en la dirección médica.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"César Avellaneda (miembro del Consejo de Administración del Hospital Garrahan)"
+],
+"argumentos": [
+{
+"tesis": "Hubo un sabotaje intencional en el Hospital Garrahan para entorpecer la gestión y la llegada de nuevas camas de terapia intensiva en medio de conflictos gremiales.",
+"quien": "César Avellaneda",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"encontraron vasos que tapaban los inodoros para inundar el pasillo",
+"entraban 30 camas más nuevas para la terapia intensiva"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:34",
+"fin": "19:26",
+"quien": "el conductor",
+"cita": "¿Detectaron sabotaje en el hospital? La verdad que estamos investigando unos hechos que nos llaman mucho la atención porque dar a casualidad que es justo cuando saben estas sanciones como son los públicos conocimientos que vió con la toma de la dirección médica en donde se alteró el funcionamiento del hospital y justo estaban entrando 30 camas más nuevas para la terapia intensiva y se inundó el pasillo y cuando va rápidamente el personal de mantenimiento a verificar eso, bueno, encontraron vasos que tapaban los inodoro, pero no tienen que ver con un normal funcionamiento de los desagotes y de las camiarias.",
+"tipo": "dato",
+"tema": "Presunto sabotaje sindical en el Hospital Garrahan",
+"por_que_explota": "Indigna a la opinión pública ver cómo sectores opositores o sindicales sabotean un hospital de niños públicos y tiran abajo la llegada de nuevas camas de terapia intensiva.",
+"respuesta_posible": "Los sindicalistas prefieren romper hospitales y perjudicar a los niños antes de perder sus privilegios.",
+"nota": 10,
+"linea": 10,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1114.0,
+"fin_s": 1166.0,
+"clip": "clip-mitre-20261215-0822-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

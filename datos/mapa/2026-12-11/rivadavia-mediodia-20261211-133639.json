@@ -1,0 +1,44 @@
+{
+"id": "rivadavia-mediodia-20261211-133639",
+"fecha": "2026-12-11T13:36:39-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 11/12 a las 13:36",
+"resumen": "En este tramo de Radio Rivadavia se debate sobre el declive de la homeopatía en Europa y Gran Bretaña con el doctor Claudio Zin, se repasan noticias generales y se incluye un audio de Javier Milei anunciando la transformación de un centro del INJUVE en Devoto al que calificó como 'ratonera kirchnerista llena de ñoquis'.",
+"hablantes": [
+"el conductor",
+"el doctor Claudio Zin",
+"una columnista",
+"Javier Milei (entrevistado/audio)"
+],
+"argumentos": [
+{
+"tesis": "El Estado debe reconvertir estructuras militantes en centros de capacitación laboral reales.",
+"quien": "Javier Milei",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"inaugurar un centro de formación del Ministerio de Capital Humano en el barrio de Devoto"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:02",
+"fin": "15:45",
+"quien": "Javier Milei",
+"cita": "Muy pronto vamos a abrir el tercer centro en Devoto, donde estaba ubicado el INJUE, el INJUVE, que no era más que una ratonera quesionista llena de ñoquis y que ahora va a formar argentinos para trabajar.",
+"tipo": "anuncio",
+"tema": "Cierre de organismo y centro de formación",
+"por_que_explota": "Genera alto impacto porque usa un término durísimo ('ratonera kirchnerista llena de ñoquis') para justificar el cierre y reconversión de un organismo estatal en un centro de capacitación.",
+"respuesta_posible": "Menos privilegios para la política, más capacitación real para el mercado de trabajo.",
+"nota": 10,
+"se_entiende_solo": true,
+"inicio_s": 902.0,
+"fin_s": 945.0,
+"clip": "clip-rivadavia-mediodia-20261211-1336-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

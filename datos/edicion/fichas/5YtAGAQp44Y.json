@@ -1,0 +1,114 @@
+{
+ "es_informe": true,
+ "tema": "La polémica con los enanos de jardín de Cormillot",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre los enanos de Cormillot"
+  },
+  {
+   "t": 46,
+   "tramo": "desarrollo",
+   "que_pasa": "Cormillot habla de sus enanos de jardín y la locura en casa"
+  },
+  {
+   "t": 121,
+   "tramo": "escalada",
+   "que_pasa": "Los panelistas debaten sobre los enanos y la parafilia"
+  },
+  {
+   "t": 326,
+   "tramo": "remate",
+   "que_pasa": "Cierre sobre si los enanos se mueven solos"
+  },
+  {
+   "t": 507,
+   "tramo": "cierre",
+   "que_pasa": "El panel se divide entre creyentes y escépticos"
+  }
+ ],
+ "apertura": "Arranca con cortina musical de misterio y gráficos de enanos de jardín, engancha con una temática insólita sobre el doctor Cormillot.",
+ "cierre": "Termina con risas del panel y la duda sobre si los enanos cobran vida.",
+ "chistes": [
+  {
+   "t": 47,
+   "dur": 3,
+   "disparador": "Imágenes de archivo de un hombre con sobrepeso en el baño",
+   "preparacion": "Cormillot habla de pesarse siempre",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Grito exagerado",
+   "texto_pantalla": "¡A ESTEFANO!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contasta la charla seria con una situación absurda de archivo",
+   "intensidad": 4
+  },
+  {
+   "t": 121,
+   "dur": 4,
+   "disparador": "Una mujer asustada en la calle por un maniquí",
+   "preparacion": "Discusión sobre maniquíes y estatuas",
+   "recursos": [
+    "rebobinar",
+    "efecto_sonido",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Grito de susto",
+   "texto_pantalla": "¡TAL CUAL!",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Rebobina la reacción exagerada de la transeúnte",
+   "intensidad": 4
+  },
+  {
+   "t": 218,
+   "dur": 5,
+   "disparador": "Primer plano de un enano de jardín sonriente",
+   "preparacion": "Cormillot cuenta la historia familiar de los enanos",
+   "recursos": [
+    "zoom_in",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música tétrica de suspenso",
+   "texto_pantalla": "¿QUÉ ESCONDE DETRÁS?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Trata a un simple adorno de jardín como si fuera una película de terror",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de misterio y suspenso en los informes, música alegre del programa en el estudio.",
+ "ritmo": "Cambios de plano y efectos cada 3 o 4 segundos, acelerando el ritmo en el debate del panel.",
+ "patrones": [
+  "contraste entre archivo bizarro y el panel",
+  "rebobinados en momentos de tensión",
+  "uso de música de terror para objetos inofensivos"
+ ],
+ "lo_mejor": "El montaje que musicaliza la historia de los enanos de jardín como si fuera un film de terror de clase B.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con música tétrica + archivo bizarro",
+   "en_nuestro_formato": "Mostrar un archivo de un dirigente opositor explicando una medida económica insólita con música de película de terror y zoom a sus caras.",
+   "con_un_afin": "Usar un archivo de un legislador de nuestro espacio dando un discurso impecable con música épica para reforzar su argumento."
+  }
+ ],
+ "id": "5YtAGAQp44Y",
+ "canal": "Bendita",
+ "titulo": "¡Duendemanía total! | #Bendita Informe - El nueve",
+ "fecha": "2026-10-07T13:00:18Z",
+ "vistas": 1646,
+ "likes": 15,
+ "comentarios": 1,
+ "dur": 469,
+ "url": "https://www.youtube.com/watch?v=5YtAGAQp44Y",
+ "analizado": "2026-12-14T00:19:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,86 @@
+{
+ "es_informe": true,
+ "tema": "Parecidos razonables de famosos y personajes animados",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten a quién se parecen entre risas"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Comparan al panelista con distintos personajes absurdos"
+  },
+  {
+   "t": 119,
+   "tramo": "remate",
+   "que_pasa": "Remate final comparándolo con el Abuelo Simpson enojado"
+  }
+ ],
+ "apertura": "Arranca con una panelista contando que la confundían con Cameron Díaz, generando risas inmediatas y el tono humorístico general.",
+ "cierre": "Termina con la comparación definitiva del panelista con el Abuelo Simpson haciendo gestos, acompañado de efectos y música.",
+ "chistes": [
+  {
+   "t": 31,
+   "dur": 8,
+   "disparador": "El panelista dice no conocer a John Wayne",
+   "preparacion": "Se asombran en el panel y repiten el nombre para burlarse de su desconocimiento",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Risas y golpes de fondo",
+   "texto_pantalla": "JOHN WAYNE",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Exhibe la ignorancia insólita de un panelista de televisión sobre una estrella clásica",
+   "intensidad": 4
+  },
+  {
+   "t": 119,
+   "dur": 21,
+   "disparador": "Muestran la imagen del Abuelo Simpson gritando",
+   "preparacion": "Construyen la tensión diciendo que es idéntico a un personaje animado enojado",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música tensa y efectos de dibujos animados",
+   "texto_pantalla": "ABRAHAM EL ABUELO",
+   "repeticiones": 3,
+   "funcion": "remate",
+   "por_que_da_gracia": "La semejanza física exacta con el gesto de enojo del dibujo animado es perfecta",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de programa de entretenimientos alegre y dinámica que sube de volumen en los remates.",
+ "ritmo": "Cambios visuales cada 5 a 10 segundos, acelerándose notablemente hacia el final con los remates gráficos.",
+ "patrones": [
+  "Escalada de comparaciones cada vez más absurdas",
+  "Contraste entre lo que dice el panelista y la realidad mostrada"
+ ],
+ "lo_mejor": "El cierre comparando al panelista con el Abuelo Simpson mientras imita el gesto en vivo.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtitulo_ironico y grafico_sobreimpreso",
+   "en_nuestro_formato": "Hacer zoom a un ministro opositor diciendo que 'la inflación está bajando' con un contador en cero y efectos de sonido de grillos.",
+   "con_un_afin": "Mostrar a un legislador oficialista explicando con solidez un proyecto económico con gráficos limpios y música inspiradora para respaldar su gestión."
+  }
+ ],
+ "id": "ZiYH0jMUCZQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Parecidos razonables...🤌",
+ "fecha": "2026-09-25T18:00:03Z",
+ "vistas": 3782,
+ "likes": 149,
+ "comentarios": 9,
+ "dur": 101,
+ "url": "https://www.youtube.com/watch?v=ZiYH0jMUCZQ",
+ "analizado": "2026-12-13T22:57:00-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

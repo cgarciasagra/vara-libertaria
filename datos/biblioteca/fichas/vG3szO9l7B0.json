@@ -1,0 +1,133 @@
+{
+ "tema": "Crítica al festejo de Javier Milei y su equipo en el Banco Central",
+ "es_politico": true,
+ "gancho": {
+  "texto": "HASTA A FEINMANN LE PARECIÓ MUCHO: \"ES LA IMAGEN DEL DÍA\"",
+  "visual": "Pantalla dividida con panelistas serios analizando imágenes y de fondo el festejo de Milei",
+  "tipo": "indignacion",
+  "por_que_engancha": "Usa a un periodista de un medio tradicional (Feinmann) sorprendido negativamente para validar la indignación del público opositor desde el segundo cero."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Panelistas discuten y anticipan que van a bajar algo del Banco Central."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "Muestran la entrada del Banco Central y cómo sacan o modifican letras."
+  },
+  {
+   "seg": 14,
+   "funcion": "escalada",
+   "que_pasa": "Milei, Caputo y Bausili saltan y se abrazan efusivamente."
+  },
+  {
+   "seg": 20,
+   "funcion": "contexto",
+   "que_pasa": "Audio superpuesto leyendo los objetivos oficiales del Banco Central."
+  },
+  {
+   "seg": 30,
+   "funcion": "remate",
+   "que_pasa": "Abrazo final en grupo y cierre con risas de los funcionarios."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 39,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Comentaristas de TV en tono irónico y burlón, mezclados con audio ambiente de festejo."
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zooms en los abrazos",
+  "cámara lenta en el salto",
+  "placa con texto destacado permanente abajo",
+  "audio superpuesto con lectura institucional"
+ ],
+ "tono": "Indignado, irónico y burlón hacia el gobierno",
+ "remate": "Seguidamente...",
+ "que_comentan": "Provoca rechazo total, insultos, acusaciones de corrupción, payasadas y comparaciones con dictadores o situaciones trágicas, principalmente en votantes opositores.",
+ "formula": "validación de periodista mainstream + imágenes insólitas del oficialismo + contraste con la crisis económica",
+ "por_que_funciono": [
+  "Muestra una escena insólita y bizarra (funcionarios de alto rango saltando abrazados) que genera rechazo visceral.",
+  "El uso de un conductor conocido (Feinmann) diciendo que 'fue mucho' le da credibilidad al sesgo de indignación.",
+  "El contraste directo entre el festejo festivo y la situación económica desesperante de la gente."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Ah, lo van a cambiar, mirá. [0:01] Ah, lo van a cambiar, es que lo van a bajar. [0:03] Ah, lo van a bajar, esperá, esperá, esperá, porque esto es... [0:06] Este es la imagen del día, me parece a mí. [0:08] Sí, sí, poné la plena, poné la plena. [0:10] Ah, le sacan las letras, mirá, le sacan las letras. [0:13] Lo que decía antes era... [0:19] El presidente de la nación junto a... [0:21] Promover la estabilidad monetaria, la estabilidad financiera, el empleo y el desarrollo económico con equidad social. [0:28] El cartel correspondiente al artículo 3 de la carta orgánica... [0:38] Seguidamente...",
+ "afirmaciones": [
+  {
+   "texto": "El Banco Central tiene por fin promover la estabilidad monetaria, la estabilidad financiera, el empleo y el desarrollo económico con equidad social",
+   "quien": "Locución superpuesta",
+   "minuto": "0:20",
+   "dato": "Artículo 3 de la carta orgánica del BCRA",
+   "se_puede_contrastar": true,
+   "con_que": "Carta orgánica oficial del Banco Central de la República Argentina"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno festeja destructivamente mientras el país sufre",
+   "quien": "Canal Revolución Popular y comentarios",
+   "datos_citados": [
+    "Acciones de Caputo y Bausili en el Banco Central"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El festejo desaforado de Milei, Caputo y Bausili en el Banco Central.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores y kirchneristas",
+    "que_los_enoja": "La actitud infantil, el festejo de medidas económicas perjudiciales y la falta de empatía con la pobreza.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay presencia de defensores del gobierno en los comentarios más votados, predomina la cámara de eco opositora.",
+  "pelea": "Crítica unánime a la gestión económica y burla a los funcionarios.",
+  "palabras_del_publico": [
+   "tránfugas",
+   "locura máxima",
+   "loquero",
+   "chorros",
+   "payasos",
+   "banda de desquiciados"
+  ],
+  "que_se_compartte": "La imagen del abrazo y el salto en la entrada del Banco Central.",
+  "humor": "Comparaciones con Gabi, Fofo y Miliki, o chistes sobre robar oro y guantes blancos."
+ },
+ "miniatura": {
+  "texto": "HASTA A FEINMANN LE PARECIÓ MUCHO: \"ES LA IMAGEN DEL DÍA\"",
+  "palabras": 10,
+  "cara": "Javier Milei abrazando a Luis Caputo de espaldas/perfil riendo",
+  "encuadre": "Plano medio en pasillo institucional",
+  "colores": "Azul institucional, blanco y dorado",
+  "recursos": [
+   "logo del medio (RP)",
+   "recuadro inferior con texto destacado en placa de TV"
+  ],
+  "por_que_hace_tocar": "Muestra a los principales líderes políticos en una situación afectiva y descontracturada inusual, generando intriga sobre qué festejan."
+ },
+ "id": "vG3szO9l7B0",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "HASTA A FEINMANN LE PARECIÓ MUCHO",
+ "fecha": "2026-12-10T00:34:17Z",
+ "vistas": 68194,
+ "likes": 606,
+ "comentarios": 469,
+ "dur": 40,
+ "formato": "corto",
+ "x": 7.57,
+ "x_debate": 2.7,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=vG3szO9l7B0",
+ "analizado": "2026-12-13T17:34:22-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

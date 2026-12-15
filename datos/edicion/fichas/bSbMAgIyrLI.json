@@ -1,0 +1,89 @@
+{
+ "es_informe": false,
+ "tema": "debate en panel televisivo sobre errores de aire",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista debate sobre la dificultad de hablar con audio abierto."
+  },
+  {
+   "t": 17,
+   "tramo": "desarrollo",
+   "que_pasa": "Incorporación de Horacio Pagani a la charla."
+  },
+  {
+   "t": 53,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre los enojos de Pagani con los comentarios del panel."
+  },
+  {
+   "t": 115,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con análisis de errores técnicos y gráficos de fondo."
+  }
+ ],
+ "apertura": "Arranca in media res con un panelista discutiendo efusivamente sobre errores de aire y cucarachas abiertas, capturando la atención inmediata por el tono de discusión.",
+ "cierre": "Termina con una reflexión sobre los errores técnicos de producción y gráficos, cerrando el debate distendido.",
+ "chistes": [
+  {
+   "t": 19,
+   "dur": 3,
+   "disparador": "Pagani responde con una frase inesperada",
+   "preparacion": "La conductora le pregunta la opinión a Pagani y se genera silencio expectante",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas grabadas y bocina",
+   "texto_pantalla": "QUE ME PARECIÓ TODO MUY LINDO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Contasta con extrema dulzura e inocencia ante una pregunta picante.",
+   "intensidad": 4
+  },
+  {
+   "t": 41,
+   "dur": 2,
+   "disparador": "Gesto de risa exagerada de Pagani",
+   "preparacion": "Discusión cruzada entre conductora y panelista",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas",
+   "texto_pantalla": "",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La reacción desmedida y teatral de Pagani ante la crítica.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos de fondo, sin cambios drásticos.",
+ "ritmo": "Cambios de plano dinámicos cada 3 a 5 segundos entre los integrantes del panel.",
+ "patrones": [
+  "Contraste entre explicaciones técnicas serias y reacciones humorísticas de los panelistas",
+  "Zoom in repentino a expresiones faciales"
+ ],
+ "lo_mejor": "El momento en que Horacio Pagani responde con total candidez 'que me pareció todo muy lindo' generando la risa generalizada.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco + efecto_sonido",
+   "en_nuestro_formato": "Se usa zoom brusco sobre la cara de un dirigente opositor justo cuando se contradice con una medida económica anterior, sumando un efecto de sonido de papel picado o chiste.",
+   "con_un_afin": "Si el fragmento es de un funcionario de nuestro lado, se usa un zoom suave y música inspiradora para realzar su acierto de gestión."
+  }
+ ],
+ "id": "bSbMAgIyrLI",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Problemas técnicos📺",
+ "fecha": "2026-09-26T16:00:09Z",
+ "vistas": 2285,
+ "likes": 58,
+ "comentarios": 1,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=bSbMAgIyrLI",
+ "analizado": "2026-12-14T04:20:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

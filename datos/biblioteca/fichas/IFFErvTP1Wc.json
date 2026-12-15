@@ -1,0 +1,98 @@
+{
+ "tema": "El hincha de Boca y su deseo de una final con River",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿El hincha de Boca quiere una final con River o prefiere que pase Independiente?",
+  "visual": "Pantalla dividida con conductor en radio y abajo imagen de DT y festejo de Boca",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea un dilema clásico y pasional de fútbol que divide aguas inmediatamente entre hinchas."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta directa sobre el deseo del hincha de Boca frente a River o Independiente."
+  },
+  {
+   "seg": 5,
+   "funcion": "contexto",
+   "que_pasa": "Explica la confianza del hincha de Boca en su equipo y grupo."
+  },
+  {
+   "seg": 24,
+   "funcion": "giro",
+   "que_pasa": "Se discuten antecedentes de River pidiendo postergar partidos."
+  },
+  {
+   "seg": 46,
+   "funcion": "remate",
+   "que_pasa": "Elogio final al rendimiento de Boca en instancias decisivas."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 58,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, enérgica, típica de programa deportivo de radio en streaming"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "logo de radio en la esquina",
+  "corte de plano entre panelistas"
+ ],
+ "tono": "Apasionado, radial, debate futbolero",
+ "remate": "Este Boca es admirable",
+ "que_comentan": "Hincha de River reconociendo que a Boca le encantaría una final con ellos, pero advirtiendo sobre el nivel de los equipos.",
+ "formula": "Pregunta inicial polémica + análisis de confianza del hincha + cierre con chicana futbolera",
+ "por_que_funciono": "Toca una fibra ultra sensible del fútbol argentino (Superclásico), genera debate inmediato y usa opiniones cruzadas en formato dinámico.",
+ "chicanas": [],
+ "transcripcion": "[0:00] El hincha de Boca, ¿quiere una final con River o prefiere que pase Independiente? [0:05] No, quiere una final con River. [0:07] El hincha de Boca tiene mucha confianza y fe a este equipo, a estos jugadores, este grupo, y quiere jugar frente a River. Obviamente tiene que ganar a Central, hace una batalla futbolística en Rosario. El domingo a las 22, River le tiene que ganar a Independiente. [0:20] Pero bueno, viste, River ganó un partido y se cree que es el Manchester City. [0:24] Pero claro que la AFA es bostera, eh. [0:26] River pidió postergar Sarmiento-Independiente porque tenía jugadores lesionados, no quiso jugar. Un mes después, Boca pidió jugar el lunes y le dijeron que no. [0:33] Y Belloso quiere respetar lo que se habló, pero cuando le dieron una copa arriba de la combi, la aceptó, cosa que no estaba hablada, ¿no? [0:40] Escúchame, ¿sabes cómo la agarró Juanfer? [0:42] Quieren bajar a Boca. No quieren que Boca llegue cansado. [0:46] Pero Boca, este grupo muchacho, mañana va a dejar la vida, el domingo va a dejar la vida. Si hay una final del torneo clausura va a dejar la vida. [0:57] Este Boca es admirable.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "El debate sobre si Boca prefiere a River o Independiente y la rivalidad clásica.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "Reconocen que a Boca le encantaría una final con River, al igual que a River con Boca.",
+  "pelea": "Discusión sobre el nivel futbolístico de cada equipo y ayudas arbitrales o de AFA.",
+  "palabras_del_publico": [
+   "hincha de river",
+   "boca",
+   "final",
+   "jugadores"
+  ],
+  "que_se_compartte": "La pregunta inicial sobre el rival deseado en la final.",
+  "humor": "Ironías sobre la ayuda de AFA y la confianza exagerada de los hinchas."
+ },
+ "miniatura": {
+  "texto": "HINCHA DE BOCA QUIERE JUGAR UNA FINAL CON RIVER",
+  "palabras": 10,
+  "cara": "DT sonriente de traje con brazos cruzados y jugadores festejando abrazados",
+  "encuadre": "Collage con fotos de archivo y conductor arriba",
+  "colores": "Azul, amarillo, blanco y negro",
+  "recursos": [
+   "escudo de Boca",
+   "logo de radio Del Plata",
+   "bandera con letras CABJ"
+  ],
+  "por_que_hace_tocar": "Apela al deseo latente de todo hincha de ver un Superclásico definitorio por un título."
+ },
+ "id": "IFFErvTP1Wc",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "🔵🟡 \"EL HINCHA DE BOCA QUIERE JUGAR UNA FINAL CON RIVER\": TATO AGUILERA",
+ "fecha": "2026-12-02T03:06:01Z",
+ "vistas": 392,
+ "likes": 4,
+ "comentarios": 1,
+ "dur": 59,
+ "formato": "corto",
+ "x": 1.53,
+ "x_debate": 2551.02,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 1,
+ "url": "https://www.youtube.com/watch?v=IFFErvTP1Wc",
+ "analizado": "2026-12-13T00:23:21-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

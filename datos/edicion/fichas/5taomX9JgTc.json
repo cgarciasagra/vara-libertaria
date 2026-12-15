@@ -1,0 +1,98 @@
+{
+ "es_informe": true,
+ "tema": "panelista insulta en vivo por error de vestuario",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentan a Candela y su viaje a Medellín"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "muestran imágenes de Candela en Colombia"
+  },
+  {
+   "t": 16,
+   "tramo": "escalada",
+   "que_pasa": "panelista se indigna y dice grosería al aire"
+  },
+  {
+   "t": 24,
+   "tramo": "remate",
+   "que_pasa": "rebobinan y descubren mancha en la camisa"
+  },
+  {
+   "t": 48,
+   "tramo": "cierre",
+   "que_pasa": "ironizan sobre el furcio y cambian de tema"
+  }
+ ],
+ "apertura": "Arranca con la conductora presentando el informe en el estudio y pasando rápido a las imágenes de la chica del momento, generando expectativa.",
+ "cierre": "Cierra con otro panelista hablando de mecanismos de defensa, volviendo al estudio con ironía.",
+ "chistes": [
+  {
+   "t": 16,
+   "dur": 6,
+   "disparador": "Panelista dice improperio tras chiste de las piernas",
+   "preparacion": "Plano de perfil del panelista con gesto serio que estalla de repente",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "grito censurado con sonido de rayón de disco",
+   "texto_pantalla": "LA CONCH4 DE LA LORA",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre el tono serio del panelista y el insulto inesperado al aire",
+   "intensidad": 5
+  },
+  {
+   "t": 32,
+   "dur": 10,
+   "disparador": "Descubren mancha en la camisa del panelista tras su insulto",
+   "preparacion": "Rebobinan la escena y hacen zoom en la ropa",
+   "recursos": [
+    "rebobinar",
+    "zoom_in",
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de agua y risas",
+   "texto_pantalla": "TODO CHORREADO",
+   "repeticiones": 2,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Justifican el enojo del panelista con una humorada sobre su propia desprolijidad",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos al inicio, luego efectos puntuales de sonido cómico y tensión.",
+ "ritmo": "Cambios de plano y recursos cada 3 a 5 segundos, acelerando en el momento del insulto y la repetición.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "rebobinado para buscar el detalle culposo",
+  "zoom in dramático sobre el furcio"
+ ],
+ "lo_mejor": "El rebobinado en cámara lenta sobre la mancha en la camisa del panelista mientras explican su enojo.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + zoom_in + subtitulo_ironico",
+   "en_nuestro_formato": "Rebobinar el discurso de un diputado opositor negando la inflación anterior, con zoom en su cara y un título que diga 'NO SE HACE CARGO'.",
+   "con_un_afin": "Usar el fragmento de un economista libertario explicando un dato con claridad, sin ediciones burlonas, sumando gráficos positivos para respaldarlo."
+  }
+ ],
+ "id": "5taomX9JgTc",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Alegría, alegría💦",
+ "fecha": "2026-08-07T00:19:46Z",
+ "vistas": 1903,
+ "likes": 66,
+ "comentarios": 4,
+ "dur": 98,
+ "url": "https://www.youtube.com/watch?v=5taomX9JgTc",
+ "analizado": "2026-12-14T04:24:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

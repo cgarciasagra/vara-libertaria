@@ -1,0 +1,66 @@
+{
+ "es_informe": false,
+ "tema": "Panel de Bendita discute sobre acentos y cantar",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de Nico Vázquez y el acento al cantar."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate entre los panelistas sobre la forma de cantar y actuar."
+  },
+  {
+   "t": 109,
+   "tramo": "remate",
+   "que_pasa": "Discusión sobre la pronunciación de 'Pop Stars'."
+  }
+ ],
+ "apertura": "Arranca con un graph y material de archivo que el panel comienza a debatir en tono humorístico.",
+ "cierre": "Cierra con una humorada sobre la edad y los roles en las novelas.",
+ "chistes": [
+  {
+   "t": 7,
+   "dur": 2,
+   "disparador": "Imágenes de un perro mirando fijo.",
+   "preparacion": "Paganey dice que el perro es el mejor coach de inglés.",
+   "recursos": [
+    "corte_a_reaccion"
+   ],
+   "otro": "",
+   "sonido": "Ninguno especial",
+   "texto_pantalla": "ES VERDAD",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Asocia la cara del perro con un coach de inglés de forma absurda.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música alegre de cortina de estudio de televisión y efectos puntuales.",
+ "ritmo": "Cambios de plano dinámicos cada 3 a 5 segundos con el intercambio del panel.",
+ "patrones": [
+  "Contraste entre lo serio y la broma absurda",
+  "Reacciones rápidas del panelista con gráficos y subtítulos."
+ ],
+ "lo_mejor": "El uso del corte al perro como 'coach de inglés' por la similitud de expresión.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "en_nuestro_formato": "Corte a una cara de asombro de un dirigente opositor cuando se muestran datos de inflación a la baja.",
+   "con_un_afin": "Cortar a la reacción seria y aprobatoria de un funcionario oficialista para destacar un logro económico."
+  }
+ ],
+ "id": "bcnfGPsbLnE",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Una que sepamos todos🎶",
+ "fecha": "2026-09-02T15:00:38Z",
+ "vistas": 685,
+ "likes": 26,
+ "comentarios": 0,
+ "dur": 120,
+ "url": "https://www.youtube.com/watch?v=bcnfGPsbLnE",
+ "analizado": "2026-12-14T06:57:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

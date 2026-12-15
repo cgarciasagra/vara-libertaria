@@ -1,0 +1,114 @@
+{
+ "tema": "Entrevista a una figura del espectáculo sobre su vínculo con Moria Casán y la dinámica del programa.",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Cómo estamos viviendo esta tarde en un homenaje que ya sabemos que tiene gran...?",
+  "visual": "Mujer sonriendo en primer plano con micrófono de Bondi Live y texto grande en pantalla.",
+  "tipo": "pregunta",
+  "por_que_engancha": "Genera expectativa inmediata sobre el evento y la figura homenajeada, captando la atención con una pregunta directa."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta de apertura al entrevistado sobre el homenaje a Moria Casán."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "La entrevistada habla de su relación laboral y de compañerismo con Moria Casán."
+  },
+  {
+   "seg": 28,
+   "funcion": "escalada",
+   "que_pasa": "El entrevistador presiona sobre su rol combativo en el programa."
+  },
+  {
+   "seg": 118,
+   "funcion": "giro",
+   "que_pasa": "Cambio de tema hacia el conflicto mediático de Wanda e Icardi."
+  },
+  {
+   "seg": 144,
+   "funcion": "remate",
+   "que_pasa": "Cierre reflexivo sobre la diversidad de opiniones y el valor del disenso."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 150,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida, expresiva y enérgica."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "micrófono con logo",
+  "subtítulos dinámicos de colores"
+ ],
+ "tono": "Celebratorio, frontal y opinativo.",
+ "remate": "Sería muy aburrido que pensemos todos iguales.",
+ "que_comentan": "Los comentarios dividen aguas entre críticas a la actitud de la entrevistada ('mala onda', 'gato cascoteado') y apoyo de sus seguidores ('Hermosa La Callejon').",
+ "formula": "Pregunta directa sobre un tema picante + opinión sin filtro + defensa del propio rol en el programa",
+ "por_que_funciono": "Combina la devoción hacia una figura central como Moria con declaraciones picantes sobre otros famosos y una actitud frontal de la entrevistada.",
+ "chicanas": [
+  {
+   "texto": "No soy una feminista radicalizada, amo a los hombres.",
+   "autor": "Entrevistada",
+   "blanco": "Feminismo radical",
+   "minuto": "2:11",
+   "contexto": "Hablando de su postura sobre los conflictos de pareja y los varones.",
+   "tipo": "otra",
+   "por_que_funciona": "Genera contraste directo con posturas extremas y busca generar repercusión."
+  }
+ ],
+ "transcripcion": "[0:00] ¿Cómo estamos viviendo esta tarde en un homenaje que ya sabemos que tiene gran... Muy contenta, muy contenta, muy feliz por ella, por Moria... [1:19] No puedo evitar no preguntarte por el tema del lío entre Wanda e Icardi. ¿Seguís sosteniendo lo que dijiste de Icardi? [1:47] Sería muy aburrido que pensemos todos iguales.",
+ "publico": {
+  "que_dispara": "Las declaraciones filosas sobre famosos y la actitud de la entrevistada.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores críticos",
+    "que_los_enoja": "La actitud y los dichos de la entrevistada en el programa.",
+    "nivel": 6
+   }
+  ],
+  "que_contestan_los_rivales": "Defienden a la entrevistada o atacan su personalidad con insultos directos.",
+  "pelea": "Críticas a la personalidad de la entrevistada frente a los seguidores que la halagan.",
+  "palabras_del_publico": [
+   "mala onda",
+   "gato cascoteado",
+   "Hermosa La Callejon"
+  ],
+  "que_se_compartte": "Los momentos donde opina sobre la vida ajena o figuras del espectáculo.",
+  "humor": "Comentarios irónicos sobre su estado de ánimo y su relación con los temas de farándula."
+ },
+ "miniatura": {
+  "texto": "BQUE GENERAR",
+  "palabras": 2,
+  "cara": "Entrevistada sonriendo",
+  "encuadre": "Primer plano",
+  "colores": "Blanco, negro y turquesa",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "El gesto expresivo de la entrevistada y la frase cortada generan intriga sobre qué está respondiendo."
+ },
+ "id": "cA8Q9ZUueA8",
+ "canal": "Bondi Live",
+ "canal_id": "UCnZidingmuqNkaT9Wm64Xxg",
+ "bando": "afin",
+ "titulo": "FERNANDA CALLEJÓN EN EL RECONOCIMIENTO A MORIA: \"ES UNA GRAN LÍDER\"",
+ "fecha": "2026-11-18T12:35:07Z",
+ "vistas": 74549,
+ "likes": 61,
+ "comentarios": 6,
+ "dur": 112,
+ "formato": "corto",
+ "x": 11.46,
+ "x_debate": 0.1,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 5,
+ "url": "https://www.youtube.com/watch?v=cA8Q9ZUueA8",
+ "analizado": "2026-12-12T11:48:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

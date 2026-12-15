@@ -1,0 +1,108 @@
+{
+ "habla": false,
+ "contexto": "Archivo de discursos y apariciones de opositores en diversos medios y actos en los últimos años",
+ "dichos": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 218,
+   "dur": 7,
+   "texto": "Viene la próxima formación y nos lleva puestos.",
+   "tema": "proxima formacion",
+   "tipo": "prediccion",
+   "dato": null,
+   "por_que_sirve": "La advertencia sobre el futuro político contrasta con el desenlace del gobierno del Frente de Todos.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 651,
+   "dur": 9,
+   "texto": "Si queremos hacer las cosas de una manera diferente hace falta en serio dejar el marketing, dejar las campañas.",
+   "tema": "marketing y campañas",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Critica las campañas políticas mientras él mismo inicia una precampaña presidencial con fuerte aparato de marketing.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 702,
+   "dur": 13,
+   "texto": "Y el próximo gobierno se va a tener que sentar en serio con trabajadores, industriales, con los dueños de los medios a ver cómo resolvemos los problemas estructurales.",
+   "tema": "dialogo con sectores",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Propone sentarse con los dueños de los medios a pesar de las constantes críticas y ataques del kirchnerismo a la prensa.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 732,
+   "dur": 13,
+   "texto": "Son las dos cosas, son las dos cosas, me parece que el nivel de concentración mediática que hay en Argentina hace que la libertad de expresión se vea cada vez más condicionada.",
+   "tema": "concentracion mediatica",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Acusa a los medios de condicionar la libertad de expresión cuando su espacio político busca regularla.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1330,
+   "dur": 7,
+   "texto": "Yo puedo estar dos años con el mismo buzo.",
+   "tema": "ropa repetida",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Intento de mostrar austeridad en su spot de campaña que luego fue objeto de burlas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1391,
+   "dur": 15,
+   "texto": "Yo soy muy básico, muy simple, no me gusta perder el tiempo en eso, uso los zapatos hasta que no dan más y a otra cosa.",
+   "tema": "austeridad personal",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Mensaje de sencillez personal enmarcado en una producción de marketing político.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 1330,
+   "dur": 5,
+   "tipo": "frase_absurda",
+   "que_pasa": "Wado de Pedro en su spot dice 'Yo puedo estar dos años con el mismo buzo' mientras se muestran imágenes suyas.",
+   "por_que_da_gracia": "Pretende mostrar austeridad de una manera tan forzada que resulta inverosímil.",
+   "fuerza": 4
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1391,
+   "dur": 6,
+   "tipo": "frase_absurda",
+   "que_pasa": "Afirma con seriedad que usa los zapatos hasta que no dan más en un intento de empatía popular.",
+   "por_que_da_gracia": "El contraste entre la superproducción del spot y el relato de austeridad genera incredulidad.",
+   "fuerza": 4
+  }
+ ],
+ "id": "lBMOEtie_3Q",
+ "persona": "alberto-fernandez",
+ "titulo": "Laura Alonso: \"Alberto Fernández no va a poder caminar por la calle\"",
+ "canal": "LA NACION",
+ "fecha": "2023-05-31",
+ "vistas": 96791,
+ "dur": 1309,
+ "url": "https://www.youtube.com/watch?v=lBMOEtie_3Q",
+ "analizado": "2026-12-14T02:34:50-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Conferencia de prensa de Leandro Santoro en C5N analizando los resultados electorales, 22 de octubre de 2023.",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 0,
+   "dur": 10,
+   "texto": "Vamos a trabajar para que la consolidación definitiva de la democracia se dé en el marco de lo que Sergio dijo, un gran gobierno de unidad nacional que en el caso de la ciudad de Buenos Aires también aspiramos a construir.",
+   "tema": "Gobierno de unidad nacional",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Habla de unidad nacional y gobierno con Sergio Massa, meses antes de la derrota y del nuevo mapa político.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 13,
+   "dur": 13,
+   "texto": "En la elección a jefe de gobierno de la ciudad se dio un voto en blanco mucho mayor que la elección de presidente de la nación. Yo creo que eso tiene que ver sin lugar a duda con la confusión que se prestó en el cuarto oscuro con las dos boletas.",
+   "tema": "Voto en blanco y boletas",
+   "tipo": "acusacion",
+   "dato": "Voto en blanco mayor en CABA",
+   "por_que_sirve": "Atribuye el resultado opositor o el voto en blanco a una confusión operativa y no a un rechazo político.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 56,
+   "dur": 15,
+   "texto": "Agradecerle a todas las porteñas y los porteños que confiaron en nuestra propuesta, decirles que vamos a seguir trabajando por la agenda que tratamos de instalar en la ciudad",
+   "tema": "Agradecimiento y continuidad",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete seguir una agenda local kirchnerista/peronista en CABA a pesar de no ganar.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 135,
+   "dur": 13,
+   "texto": "Esta pelea que empezamos con Bárbara hace algunos meses ya va a continuar sea cual sea el resultado, porque entendemos que la ciudad de Buenos Aires necesita una alternativa.",
+   "tema": "Continuidad del espacio político",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Asegura la continuidad de su espacio político en la Ciudad de Buenos Aires.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 201,
+   "dur": 17,
+   "texto": "Para evitar que esta derecha fanática que tiene lamentablemente discursos de odio, de intolerancia y de ira, podríamos decir, no sea mayoritaria.",
+   "tema": "Critica a la derecha",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Califica a la oposición de derecha fanática con discursos de odio, antes de la asunción de Milei.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "leandro-santoro",
+   "t": 135,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Santoro le toca el hombro a su compañera mientras habla.",
+   "por_que_daria_gracia": "El gesto adusto contrasta con el tono dramático de la derrota.",
+   "fuerza": 2
+  }
+ ],
+ "id": "G4XUBNQWheg",
+ "persona": "leandro-santoro",
+ "titulo": "Leandro Santoro dejó llorando a los macristas con un tremendo discurso político",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-10-23",
+ "vistas": 10096,
+ "dur": 189,
+ "url": "https://www.youtube.com/watch?v=G4XUBNQWheg",
+ "analizado": "2026-12-14T09:40:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

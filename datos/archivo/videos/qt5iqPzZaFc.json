@@ -1,0 +1,64 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Oscar Parrilli en Conecta2 por CNN en Español, 2023.",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 11,
+   "dur": 8,
+   "texto": "si vos me decís qué nos gustaría hacer ahora como como hecho político, y bueno, lograr que los jóvenes que vinieron después que nosotros, que se incorporaron a la política",
+   "tema": "Traspaso generacional político",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Habla de renovación política pero llevan décadas ocupando cargos estatales.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 48,
+   "dur": 13,
+   "texto": "¿La imagina como presidente en el futuro? Sí, claro, no lo descarto, no sé si ahora o más adelante, pero es un, es un joven muy preparado",
+   "tema": "Máximo Kirchner presidencia",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "El título del video y la predicción sobre Máximo como candidato a presidente.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 2901,
+   "dur": 8,
+   "texto": "lo que quiero decirles es que nosotros sí tuvimos diferencias, Cristina las hizo públicas además, contó que tuvo 19 reuniones",
+   "tema": "Diferencias internas en el peronismo",
+   "tipo": "defensa",
+   "dato": "19 reuniones",
+   "por_que_sirve": "Expone las internas feroces dentro del propio gobierno peronista.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 1228,
+   "dur": 6,
+   "tipo": "gesto",
+   "texto": "",
+   "que_pasa": "Parrilli gesticula mientras habla con los brazos abiertos en el estudio de CNN.",
+   "por_que_da_gracia": "Gesticulación exagerada y pasional sobre temas judiciales.",
+   "fuerza": 3
+  }
+ ],
+ "id": "qt5iqPzZaFc",
+ "persona": "oscar-parrilli",
+ "titulo": "Oscar Parrilli: \"No descarto a Máximo Kirchner como presidente\"",
+ "canal": "CNN en Español",
+ "fecha": "2023-05-21",
+ "vistas": 9563,
+ "dur": 1930,
+ "url": "https://www.youtube.com/watch?v=qt5iqPzZaFc",
+ "analizado": "2026-12-14T18:44:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

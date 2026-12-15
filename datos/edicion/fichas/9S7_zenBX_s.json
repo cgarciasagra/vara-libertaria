@@ -1,0 +1,129 @@
+{
+ "es_informe": true,
+ "tema": "Panelistas discuten si un niño ve noticieros",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate con panelistas opinando."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión cruzada en el panel sobre la veracidad del noticiero."
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "Argumentos exagerados sobre superhéroes y noticieros."
+  },
+  {
+   "t": 80,
+   "tramo": "remate",
+   "que_pasa": "Recuerdos de la infancia y figuras históricas de la tele."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con humor y complicidad en el panel."
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido y un comentario fuerte sobre la incredulidad de los panelistas, generando gancho inmediato.",
+ "cierre": "Termina con risas generales y una broma sobre la edad de los panelistas y su fanatismo histórico.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 4,
+   "disparador": "Es mentira que un niño mira el noticiero",
+   "preparacion": "Plano cerrado de la panelista negando rotundamente.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Golpe de efecto cómico",
+   "texto_pantalla": "ES MENTIRA",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contraste exagerado entre la negación y la inocencia infantil.",
+   "intensidad": 3
+  },
+  {
+   "t": 15,
+   "dur": 3,
+   "disparador": "Los niños nunca mienten",
+   "preparacion": "Exclamación teatral de la panelista llevándose las manos a la cabeza.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de sorpresa",
+   "texto_pantalla": "NUNCA MIENTEN",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Absurdidad de generalizar la honestidad infantil en la TV.",
+   "intensidad": 4
+  },
+  {
+   "t": 35,
+   "dur": 5,
+   "disparador": "Estamos hablando de un niño en particular",
+   "preparacion": "Panelista gesticulando enfáticamente con los dedos.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "UN NIÑO EN PARTICULAR",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "Seriedad desmedida para un tema trivial.",
+   "intensidad": 3
+  },
+  {
+   "t": 80,
+   "dur": 4,
+   "disparador": "Yo de chiquita era fanática de día D",
+   "preparacion": "Panelista confesando su pasado televisivo con gracia.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "FANÁTICA DE DÍA D",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Revelación bizarra de consumo televisivo infantil.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos que sube de volumen en los remates.",
+ "ritmo": "Dinámico, cortes cada 3 o 4 segundos con apoyo de textos en pantalla.",
+ "patrones": [
+  "Contraposición de opiniones absurdas",
+  "Zoom in sobre expresiones exageradas",
+  "Uso de zócalos con frases textuales"
+ ],
+ "lo_mejor": "El momento en que discuten si los chicos miran noticieros o superhéroes con total seriedad.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor diciendo que 'la economía va bien' mientras se intercalan datos de inflación.",
+   "con_un_afin": "Usar el fragmento de un funcionario afín para respaldar un logro económico con gráficos claros."
+  }
+ ],
+ "id": "9S7_zenBX_s",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Es puro chamuyo🤌",
+ "fecha": "2026-07-08T01:20:33Z",
+ "vistas": 1336,
+ "likes": 37,
+ "comentarios": 2,
+ "dur": 105,
+ "url": "https://www.youtube.com/watch?v=9S7_zenBX_s",
+ "analizado": "2026-12-14T06:52:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,84 @@
+{
+ "habla": true,
+ "contexto": "Mayra Mendoza discute en vivo por teléfono con un periodista de Crónica TV durante las inundaciones en Quilmes, transmitido en radio con Yanina Latorre y panelistas (diciembre 2023).",
+ "dichos": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 415,
+   "dur": 18,
+   "texto": "No pueden hacer esto, porque lo que hacés es desinformar por completo. Si a vos te importa la gente, decí los centros de evacuados.",
+   "tema": "Desinformación y centros de evacuados",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Demuestra la reacción defensiva e impositiva de la intendente ante la cobertura periodística crítica de una catástrofe climática.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 436,
+   "dur": 9,
+   "texto": "Yo simplemente necesitaba llamar, o sea, hay gente que está diciendo que no llegue... hay gente...",
+   "tema": "Justificación del llamado al canal",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Intenta justificar su llamado enojado en plena transmisión en vivo por la cobertura de los reclamos vecinales.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 507,
+   "dur": 7,
+   "texto": "Pero la gente es a la que vos le ponés un micrófono y van a putear, porque yo tengo la culpa de que haya una sudestada de 3 metros...",
+   "tema": "Culpa por la sudestada e inundación",
+   "tipo": "furcio",
+   "dato": "sudestada de 3 metros",
+   "por_que_sirve": "Admite irónicamente que la gente insulta a su gestión por las inundaciones, responsabilizando a la naturaleza de manera exagerada.",
+   "fuerza": 5,
+   "se_ve": false
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 526,
+   "dur": 6,
+   "texto": "Y hasta el último minuto de que baje el agua vamos a estar limpiando las bocas.",
+   "tema": "Trabajos durante la inundación",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesa típica de gestión en emergencia que contrasta con el enojo y los insultos previos al periodista.",
+   "fuerza": 2,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 412,
+   "dur": 4,
+   "tipo": "enojo",
+   "que_pasa": "Se escucha la voz de Mayra Mendoza visiblemente alterada y quejándose por el tono de la entrevista en vivo.",
+   "por_que_da_gracia": "Muestra el tono confrontativo de una funcionaria increpando a un periodista al aire.",
+   "fuerza": 4
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 507,
+   "dur": 6,
+   "tipo": "enojo",
+   "que_pasa": "Audio donde Mayra Mendoza estalla diciendo que la gente putea porque le ponen el micrófono.",
+   "por_que_da_gracia": "El sincericidio enojado de la intendente quejándose de los testimonios de los vecinos afectados.",
+   "fuerza": 5
+  }
+ ],
+ "id": "YKEOlf57i94",
+ "persona": "mayra-mendoza",
+ "titulo": "💥YANINA LATORRE ESTALLÓ EN CONTRA DE MAYRA MENDOZA POR SU LLAMADO A CRONICA TV💥\"QUIEN SOS\"💥",
+ "canal": "IN NEWS",
+ "fecha": "2023-12-19",
+ "vistas": 116575,
+ "dur": 413,
+ "url": "https://www.youtube.com/watch?v=YKEOlf57i94",
+ "analizado": "2026-12-14T04:42:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

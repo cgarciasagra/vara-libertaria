@@ -1,0 +1,107 @@
+{
+ "es_informe": true,
+ "tema": "El enfrentamiento mediático entre Graciela Alfano y Susana Giménez",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la pelea entre las divas con placas y archivo."
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "Declaraciones cruzadas de Alfano contra Susana."
+  },
+  {
+   "t": 46,
+   "tramo": "desarrollo",
+   "que_pasa": "Reacciones en piso y archivos históricos de Sergio Denis como tercero en discordia."
+  },
+  {
+   "t": 347,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión en el piso del programa sobre el conflicto entre las rubias."
+  }
+ ],
+ "apertura": "Arranca con un sketch animado de las divas con armas y música rápida, capturando la atención de inmediato mediante la parodia.",
+ "cierre": "Termina con los panelistas debatiendo en el estudio entre risas y chicanas sobre el verdadero motivo del enojo.",
+ "chistes": [
+  {
+   "t": 7,
+   "dur": 5,
+   "disparador": "Explicación bizarra sobre por qué Alfano se enciende.",
+   "preparacion": "Graciela Alfano hablando indignada.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "efecto de risas",
+   "texto_pantalla": "UNA VIEJA DE MIERDA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la solemnidad con un insulto directo y desmedido.",
+   "intensidad": 4
+  },
+  {
+   "t": 56,
+   "dur": 4,
+   "disparador": "Alfano diciendo que le da vergüenza que Susana sea argentina.",
+   "preparacion": "Primer plano de Alfano gesticulando.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "efecto de golpe",
+   "texto_pantalla": "ME DA VERGÜENZA QUE LA SEÑORA GIMÉNEZ SEA ARGENTINA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva la enemistad a un plano patriótico ridículo.",
+   "intensidad": 5
+  },
+  {
+   "t": 107,
+   "dur": 5,
+   "disparador": "Susana diciendo que no tomaría un café con Alfano.",
+   "preparacion": "Susana esquivando micrófonos en la calle.",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "rayón de disco",
+   "texto_pantalla": "NI TOMARÍA UN CAFÉ CON ELLA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Muestra el desprecio absoluto de manera tajante.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y de tensión que cambia según el tono del archivo presentado.",
+ "ritmo": "Cambios de plano y efectos cada 3 a 5 segundos, acelerando hacia los momentos más picantes.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "escalada de insultos",
+  "callback a archivos antiguos"
+ ],
+ "lo_mejor": "La edición rápida cruzando declaraciones cruzadas de ambas divas con zócalos exagerados.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que 'la economía va bien' con un subtítulo gigante que diga 'FANTASÍA 2024'.",
+   "con_un_afin": "Usar al diputado afín explicando con datos claros y subtítulos de apoyo que destaquen su acierto."
+  }
+ ],
+ "id": "xMGo3NRyQxQ",
+ "canal": "Bendita",
+ "titulo": "Furia total | #Bendita Informe - El nueve",
+ "fecha": "2026-09-23T13:00:09Z",
+ "vistas": 2282,
+ "likes": 15,
+ "comentarios": 1,
+ "dur": 545,
+ "url": "https://www.youtube.com/watch?v=xMGo3NRyQxQ",
+ "analizado": "2026-12-14T00:16:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

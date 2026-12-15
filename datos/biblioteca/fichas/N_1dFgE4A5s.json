@@ -1,0 +1,115 @@
+{
+ "tema": "Inseguridad y robos de autos en la provincia de Buenos Aires",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Dani, vení Alicia, vení",
+  "visual": "Mujer desesperada gritando frente a una casa mientras delincuentes roban un auto",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera impacto inmediato por la desesperación genuina y el peligro explícito desde el primer segundo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Gritos desesperados pidiendo ayuda por un robo en curso."
+  },
+  {
+   "seg": 4,
+   "funcion": "contexto",
+   "que_pasa": "Se observa el auto robado y la reacción de los vecinos."
+  },
+  {
+   "seg": 12,
+   "funcion": "escalada",
+   "que_pasa": "Gritos pidiendo ayuda a los gritos mientras huyen los delincuentes."
+  },
+  {
+   "seg": 20,
+   "funcion": "prueba",
+   "que_pasa": "Los vehículos de los ladrones escapan a los tiros."
+  },
+  {
+   "seg": 35,
+   "funcion": "cierre",
+   "que_pasa": "Reflexión del locutor sobre la inseguridad cotidiana en la provincia."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 65,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Locutor serio, institucional y preocupado"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "cámara en movimiento",
+  "audio ambiente crudo",
+  "títulos de placa roja"
+ ],
+ "tono": "indignante y dramático",
+ "remate": "Esto pasó en Merlo.",
+ "que_comentan": "Los usuarios debaten entre la bronca contra el gobierno provincial, la falta de seguridad y críticas a la reacción de la vecina.",
+ "formula": "gritos de desesperación en vivo + robo a plena luz del día + reflexión sobre la inseguridad",
+ "por_que_funciono": [
+  "Muestra crudeza real de la inseguridad sin filtros",
+  "Genera empatía inmediata con la víctima",
+  "Dispara fuerte debate político sobre la gestión provincial"
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Dani, vení. [0:04] Dani, Alicia, vení. [0:07] Cruzate. [0:10] ¡Le están robando el auto a la vecina de en frente! [0:12] ¡Ayuda! [0:14] ¡Ayuda! [0:16] ¡Le están robando el auto a Alicia! [0:20] Guarda, Dani, que están disparando, tienen armas. [0:22] Dani, vení. [0:35] Más allá del hecho en sí, así viven los vecinos. [0:39] Antes era a determinada hora del día o en algún momento te tocaba, ahora es moneda corriente. [0:46] Vivir con un celular tratando de grabar, las cámaras de seguridad, mataron todas las medidas de seguridad que toman los vecinos, [0:54] pero a la vez con el corazón en la boca, sin saber qué hacés en ese momento, salvarse ellos mismos, pedir ayuda a los gritos y quedar a merced de los delincuentes. [1:04] Esto pasó en Merlo.",
+ "publico": {
+  "que_dispara": "La impotencia ante el robo a plena luz del día y la situación de inseguridad en la provincia de Buenos Aires.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Ciudadanos y votantes opositores",
+    "que_los_enoja": "La impunidad de los delincuentes y la inacción del gobierno provincial",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Señalan la responsabilidad de los votantes locales y la gestión provincial.",
+  "pelea": "Discusión sobre si la culpa es de los votantes, del gobernador o de la falta de intervención federal.",
+  "palabras_del_publico": [
+   "Intervención en la provincia",
+   "Tierra de nadie",
+   "Método Bukele",
+   "Votaron Kicillof ahora jodanse"
+  ],
+  "que_se_compartte": "El momento de los gritos y la huida de los delincuentes a los tiros.",
+  "humor": "Ironías sobre la inutilidad de filmar en lugar de llamar a la policía."
+ },
+ "miniatura": {
+  "texto": "Merlo La desesperada reacción de una mujer que vio cómo le robaron el auto a su vecina",
+  "palabras": 16,
+  "cara": "Ninguna",
+  "encuadre": "Plano medio de la calle con rejas",
+  "colores": [
+   "rojo",
+   "blanco",
+   "negro"
+  ],
+  "recursos": [
+   "logo del medio",
+   "franja roja vertical"
+  ],
+  "por_que_hace_tocar": "Promete ver una situación límite de inseguridad real en la vía pública."
+ },
+ "id": "N_1dFgE4A5s",
+ "canal": "TN",
+ "canal_id": "UCj6PcyLvpnIRT_2W_mwa9Aw",
+ "bando": "",
+ "titulo": "“¡VENÍ, ALICIA! ¡AYUDA! ¡LE ESTÁN ROBANDO EL AUTO! ¡ESTÁN DISPARANDO!” I Violento robo en Merlo",
+ "fecha": "2026-12-07T14:05:21Z",
+ "vistas": 87958,
+ "likes": 1496,
+ "comentarios": 285,
+ "dur": 66,
+ "formato": "corto",
+ "x": 19.46,
+ "x_debate": 1.92,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=N_1dFgE4A5s",
+ "analizado": "2026-12-13T03:48:30-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

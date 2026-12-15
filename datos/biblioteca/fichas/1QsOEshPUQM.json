@@ -1,0 +1,103 @@
+{
+ "tema": "El piloto argentino de Fórmula 1 Franco Colapinto viajando en clase económica tras el GP de Las Vegas",
+ "es_politico": false,
+ "gancho": {
+  "texto": "First in my bloodline to fly economy next to Franco Colapinto",
+  "visual": "Una pasajera emocionada filmando dentro del avión mientras de fondo se ve a Franco Colapinto acomodándose en su asiento de clase económica con su casco.",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Genera sorpresa inmediata ver a una figura de élite mundial como un piloto de Fórmula 1 viajando en clase turista como cualquier persona común."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "La pasajera muestra su asombro en la entrada del avión."
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Se ve a Colapinto caminando por el pasillo del avión cargando su casco."
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Colapinto se acomoda en su asiento en clase económica."
+  },
+  {
+   "seg": 7,
+   "funcion": "remate",
+   "que_pasa": "La pasajera reacciona con incredulidad y emoción frente a su asiento contiguo."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 11,
+  "cortes_por_10s": 4,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Musicalizado con efectos de sonido de sorpresa sin voz en off hablada"
+ },
+ "recursos": [
+  "texto superpuesto en inglés",
+  "zocalo institucional con titular en español",
+  "efecto de sonido humorístico",
+  "cámara subjetiva"
+ ],
+ "tono": "Sorprendido, informal y divertido",
+ "remate": "This is awesome",
+ "que_comentan": "Los usuarios debaten entre la humildad del piloto, bromas sobre su presupuesto y críticas por su rendimiento o por invadir su privacidad.",
+ "formula": "Personaje famoso en situación cotidiana + reacción de fan sorprendido + asombro generalizado",
+ "por_que_funciono": "Combina la cercanía y humildad de un ídolo popular con la viralidad espontánea de un encuentro casual en un vuelo comercial.",
+ "chicanas": [],
+ "transcripcion": "[0:00] First in my bloodline to fly economy next to Franco Colapinto [0:10]",
+ "publico": {
+  "que_dispara": "El contraste entre la fama de Colapinto en la Fórmula 1 y el hecho de viajar en clase económica como cualquier pasajero.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Haters o críticos del piloto",
+    "que_los_enoja": "Que se critique que no viaje en primera clase por falta de presupuesto o choques, y algunos cuestionan que se invada su privacidad filmándolo.",
+    "nivel": 4
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan diciendo que no ha ganado nada, que es un invento o que Alpine está en modo ahorro.",
+  "pelea": "Discuten sobre si su actitud es humildad genuina o falta de presupuesto, y si está bien o mal acosarlo con cámaras en su espacio personal.",
+  "palabras_del_publico": [
+   "Un grande",
+   "La humildad de un buen muchacho",
+   "El famoso rompe autos",
+   "Que miseria che",
+   "Colapinto es pura publicidad"
+  ],
+  "que_se_compartes": "La naturalidad con la que viaja con su casco en la mano y la cara de sorpresa de la pasajera.",
+  "humor": "Chistes sobre que los demás pilotos viajan en la bodega, que está en modo ahorro o bromas sobre sus choques."
+ },
+ "miniatura": {
+  "texto": "First in my bloodline to fly economy next to Franco Colapinto",
+  "palabras": 11,
+  "cara": "Franco Colapinto de espaldas acomodándose en el pasillo del avión con su bolso y casco",
+  "encuadre": "Plano medio vertical del pasillo del avión",
+  "colores": "Azul oscuro, gris y blanco",
+  "recursos": [
+   "texto superpuesto",
+   "letrero de salida de emergencia"
+  ],
+  "por_que_hace_tocar": "Muestra al protagonista en un entorno inesperado (clase turista) generando curiosidad inmediata."
+ },
+ "id": "1QsOEshPUQM",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🏎️🇦🇷 ¡COLAPINTO VIAJÓ EN CLASE ECONÓMICA Y HASTA CON EL CASCO EN LA MANO!",
+ "fecha": "2026-11-23T12:54:08Z",
+ "vistas": 77453,
+ "likes": 1164,
+ "comentarios": 53,
+ "dur": 12,
+ "formato": "corto",
+ "x": 6.59,
+ "x_debate": 0.49,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 34,
+ "url": "https://www.youtube.com/watch?v=1QsOEshPUQM",
+ "analizado": "2026-12-12T17:43:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

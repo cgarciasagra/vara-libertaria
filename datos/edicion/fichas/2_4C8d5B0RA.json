@@ -1,0 +1,98 @@
+{
+ "es_informe": true,
+ "tema": "famosas que se tatuaron el nombre de su pareja",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentan el tema de los tatuajes de parejas en la mesa"
+  },
+  {
+   "t": 18,
+   "tramo": "desarrollo",
+   "que_pasa": "analizan el tatuaje en la zona baja de la espalda"
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "rebobinan y repiten el fragmento para burlarse"
+  },
+  {
+   "t": 105,
+   "tramo": "remate",
+   "que_pasa": "chistes finales sobre el tatuaje y los ex"
+  },
+  {
+   "t": 154,
+   "tramo": "cierre",
+   "que_pasa": "cierre de debate con humor sobre anillos y tatuajes"
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido y un comentario picante sobre los tatuajes, enganchando con la sorpresa de los panelistas.",
+ "cierre": "Termina con risas generales y un remate sobre las peores decisiones amorosas.",
+ "chistes": [
+  {
+   "t": 40,
+   "dur": 15,
+   "disparador": "la conductora repite la frase sobre el tatuaje",
+   "preparacion": "se congela la imagen en un gesto gracioso y se prepara el rebobinado",
+   "recursos": [
+    "rebobinar",
+    "repetir",
+    "efecto_sonido",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto de rebobinado de cinta con risas",
+   "texto_pantalla": "EL MISMO LUGAR",
+   "repeticions": 3,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "la repetición insistente de un detalle absurdo genera comedia",
+   "intensidad": 5
+  },
+  {
+   "t": 105,
+   "dur": 10,
+   "disparador": "comentarios cruzados sobre el texto del tatuaje",
+   "preparacion": "zoom brusco a la cara de los panelistas asombrados",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "bocina cómica",
+   "texto_pantalla": "CUIDADO",
+   "repeticions": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "exagera la reacción del panel ante un chisme menor",
+   "intensidad": 4
+  }
+ ],
+ "musica": "música alegre de programa de espectáculos con golpes de efecto en los momentos clave",
+ "ritmo": "cambios de plano y recursos cada 5 o 10 segundos, acelerando hacia los remates",
+ "patrones": [
+  "rebobinado múltiple para remarcar una frase",
+  "zoom brusco en momentos de sorpresa",
+  "carteles con texto enfatizando el chiste"
+ ],
+ "lo_mejor": "el bloque de rebobinados donde repiten tres veces la misma frase con efectos de sonido para burlarse de la situación",
+ "traslado": [
+  {
+   "recurso": "rebobinar y repetir",
+   "en_nuestro_formato": "rebobinar tres veces la promesa de campaña de un dirigente opositor para mostrar cómo se desdice",
+   "con_un_afin": "usar un fragmento de un funcionario de nuestro lado para validar con datos duros lo que se afirma"
+  }
+ ],
+ "id": "2_4C8d5B0RA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Me vuelve loco tu tattoo🍑",
+ "fecha": "2026-06-05T00:50:05Z",
+ "vistas": 1204,
+ "likes": 38,
+ "comentarios": 6,
+ "dur": 121,
+ "url": "https://www.youtube.com/watch?v=2_4C8d5B0RA",
+ "analizado": "2026-12-14T06:54:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

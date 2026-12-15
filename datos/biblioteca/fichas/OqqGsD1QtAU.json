@@ -1,0 +1,138 @@
+{
+ "tema": "Crítica económica al gobierno actual sobre el supuesto saqueo de recursos y Vaca Muerta",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¡Hola! Vengo a contarte cómo están haciendo el saqueo más grande de la Argentina.",
+  "visual": "Primer plano del rostro del orador hablando directo a cámara con expresión seria",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Utiliza una afirmación extrema y alarmista ('el saqueo más grande de la Argentina') desde el primer segundo para capturar la atención."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Introduce el tema con una afirmación de un supuesto saqueo histórico."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Repasa antecedentes nombrando a Cristina, Macri, Alberto Fernández y Milei."
+  },
+  {
+   "seg": 26,
+   "funcion": "prueba",
+   "que_pasa": "Da supuestas cifras sobre la brecha de exportación e importación y energía."
+  },
+  {
+   "seg": 58,
+   "funcion": "escalada",
+   "que_pasa": "Explica la tasa de interés en dólares y arremete contra el sistema financiero."
+  },
+  {
+   "seg": 119,
+   "funcion": "remate",
+   "que_pasa": "Concluye que los amigos del poder se llevan la plata de Vaca Muerta y pide compartir el video."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 120,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Habla rápido, con tono indignado, constante y con matices irónicos"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "placa de texto inferior fija con subtítulos llamativos",
+  "apodo (Toto Caputo)",
+  "repetición de cifras"
+ ],
+ "tono": "Indignado, opositor y confrontativo",
+ "remate": "Si esto te indigna, déjamelo saber en los comentarios y compartí este video a todos los argentinos para que se enteren cómo nos están choreando.",
+ "que_comentan": "Genera profunda indignación en votantes opositores, acusaciones de traición a la patria, pedidos de cárcel común para los gobernantes y críticas al sistema judicial.",
+ "formula": "gancho alarmista + recorrido histórico de gestiones + dato económico cuestionado + remate con llamado a la acción",
+ "por_que_funciono": "Conecta con la sensibilidad económica del público opositor, utiliza un tono de urgencia y explica conceptos complejos con un relato sencillo y directo.",
+ "chicanas": [
+  {
+   "texto": "Lo que pasa es que Toto Caputo le da a sus amigos, al sistema financiero, una tasa de interés del 30, del 35, del 40% en pesos.",
+   "autor": "Orador",
+   "blanco": "Toto Caputo",
+   "minuto": "0:58",
+   "contexto": "Explicando las supuestas ganancias financieras",
+   "tipo": "ironia",
+   "por_que_funciona": "Personaliza la crítica en un funcionario clave del gabinete económico."
+  }
+ ],
+ "transcripcion": "[0:00] Hola, vengo a contarte cómo están haciendo el saqueo más grande de la Argentina. Nunca le robaron tanta plata, nunca saquearon a la Argentina como la están saqueando ahora. [0:10] Escuchá: con Vaca Muerta exportando petróleo, que eso lo empezó Cristina, lo siguió Macri, lo siguió Alberto Fernández, lo siguió Milei, todos los gobiernos sabían que eso es una mina de oro, no para de generar guita. [0:26] Ni la minería, nada. Acá lo que está haciendo plata es Vaca Muerta. [0:58] Lo que pasa es que Toto Caputo le da a sus amigos, al sistema financiero, una tasa de interés del 30, del 35, del 40% en pesos, pero el dólar está fijo. [1:19] Por lo tanto, cada vez que se arma un quilombitó, se están llevando la torta de guita que está dejando Vaca Muerta. [1:54] Si esto te indigna, déjamelo saber en los comentarios y compartí este video a todos los argentinos.",
+ "afirmaciones": [
+  {
+   "texto": "La brecha de los últimos dos años son 35.000 millones de dólares plus que le quedó a la Argentina.",
+   "quien": "Orador",
+   "minuto": "0:30",
+   "dato": "35 mil millones de dólares",
+   "se_puede_contrastar": true,
+   "con_que": "Balanza comercial del INDEC"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El gobierno actual beneficia al sector financiero mientras los recursos del país se van.",
+   "quien": "Orador",
+   "datos_citados": [
+    "Tasa de interés en pesos del 30-40%",
+    "Dólar fijo"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La denuncia sobre el supuesto saqueo de los recursos energéticos y financieros.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores",
+    "que_los_enoja": "La situación económica, el manejo de Vaca Muerta y los préstamos del FMI",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "No hay comentarios de defensa visibles destacados en la muestra.",
+  "pelea": "Discusión general sobre la corrupción de la clase política y la complicidad de la justicia.",
+  "palabras_del_publico": [
+   "vende patria",
+   "saqueo",
+   "cárcel",
+   "vacamuerta",
+   "chorros"
+  ],
+  "que_se_compartte": "La explicación sobre Vaca Muerta y la tasa en dólares.",
+  "humor": "Ninguno, predomina el enojo y la frustración."
+ },
+ "miniatura": {
+  "texto": "¿MÁS CLARO? ECHALE AGUA... SI ES QUE TODAVÍA NO LA VENDIERON...",
+  "palabras": 11,
+  "cara": "Hombre con barba mirando serio a cámara",
+  "encuadre": "Primer plano",
+  "colores": "Azul, blanco y tonos naturales de fondo",
+  "recursos": [
+   "logo del medio (RP)",
+   "recuadro de texto inferior con bordes azules"
+  ],
+  "por_que_hace_tocar": "Plantea una frase hecha desafiante y una acusación directa que genera curiosidad por saber de qué se habla."
+ },
+ "id": "OqqGsD1QtAU",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "¿MÁS CLARO? ECHALE AGUA... SI ES QUE TODAVÍA NO LA VENDIERON...",
+ "fecha": "2026-12-07T20:20:00Z",
+ "vistas": 39816,
+ "likes": 2318,
+ "comentarios": 245,
+ "dur": 121,
+ "formato": "corto",
+ "x": 5.2,
+ "x_debate": 2.21,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=OqqGsD1QtAU",
+ "analizado": "2026-12-13T06:27:58-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

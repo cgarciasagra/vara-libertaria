@@ -1,0 +1,124 @@
+{
+ "tema": "Venta de 60 mil hectáreas en Santa Cruz a empresa británica durante el kirchnerismo a precio vil",
+ "es_politico": true,
+ "gancho": {
+  "texto": "¿Sabías que durante el gobierno de Cristina Kirchner se vendieron casi 60.000 hectáreas a una empresa británica a razón de apenas 54 dólares por hectárea?",
+  "visual": "Pantalla dividida con la conductora hablando en un estudio y abajo Cristina Kirchner con una bandera británica de fondo",
+  "tipo": "dato_shock",
+  "por_que_engancha": "Combina una figura política muy polarizante con una cifra escandalosa (60 mil hectáreas por 54 dólares) y un giro anti-soberanía que genera indignación inmediata"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta de shock sobre venta de tierras a británicos en el kirchnerismo"
+  },
+  {
+   "seg": 9,
+   "funcion": "contexto",
+   "que_pasa": "Contraste con la postura actual del kirchnerismo hablando de soberanía"
+  },
+  {
+   "seg": 14,
+   "funcion": "prueba",
+   "que_pasa": "Se detalla la compra de estancias por Patagonia Gold en Santa Cruz"
+  },
+  {
+   "seg": 44,
+   "funcion": "remate",
+   "que_pasa": "Suma de hectáreas y promedio de 54 dólares por hectárea"
+  },
+  {
+   "seg": 55,
+   "funcion": "cierre",
+   "que_pasa": "Llamado a compartir el video a kirchneristas que hablen de soberanía"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 5,
+  "texto_in_pantalla": true,
+  "subtitulos": true,
+  "voz": "Ágil, firme, tono acusatorio e irónico"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "mapas animados de Argentina y Santa Cruz",
+  "flechas rojas de ubicación",
+  "cifras gigantes resaltadas en rojo y verde",
+  "fotos de archivo con filtro B/N y bandera británica",
+  "zoom rápido en palabras clave"
+ ],
+ "tono": "Denuncia política / indignación / confrontativo",
+ "remate": "Así que cuando un kirchnerista te hable de soberanía, mándale este video.",
+ "que_comentan": "Indignación contra el kirchnerismo, acusaciones de traición a la patria, pedidos de expropiación y debates sobre si las tierras eran del Estado o de privados",
+ "formula": "Dato shock sobre el pasado del rival + contraste con su discurso actual + prueba documental/geográfica + llamado a exponerlos",
+ "por_que_funciono": "1. Usa una contradicción directa entre el discurso K de defensa de la soberanía y una venta real a extranjeros. 2. El ritmo visual con mapas y números grandes retiene la atención. 3. Toca un tema nacionalista sensible (Malvinas/Gran Bretaña).",
+ "chicanas": [
+  {
+   "texto": "Así como hoy ves al kirchnerismo rasgándose las vestiduras hablando de soberanía, fue durante el gobierno de Cristina Kirchner que la empresa Patagonia Gold [...] compró estancias",
+   "autor": "Conductora",
+   "texto_autor": "La Derecha Diario",
+   "blanco": "Cristina Kirchner / Kirchnerismo",
+   "minuto": "0:09",
+   "contexto": "Hipocresía entre el discurso nacionalista y las ventas de tierras pasadas",
+   "tipo": "ironia",
+   "por_que_funciona": "Expone una supuesta doble moral usando la misma retórica del rival"
+  }
+ ],
+ "transcripcion": "[0:00] ¿Sabías que durante el gobierno de Cristina Kirchner se vendieron casi 60.000 hectáreas a una empresa británica a razón de apenas 54 dólares por hectárea? [0:09] Ajá. Así como hoy ves al kirchnerismo rasgándose las vestiduras hablando de soberanía, [0:14] fue durante el gobierno de Cristina Kirchner que la empresa Patagonia Gold, entonces británica, compró estancias en Santa Cruz vinculadas a proyectos mineros de oro y plata. [0:24] Una de las estancias, La Bajada, de 36.534 hectáreas, fue adquirida en 2008 por apenas 950.000 dólares, incluyendo tierras, galpones, viviendas e infraestructura. [0:36] La otra estancia, El Tranquilo, de 20.000 hectáreas, fue adquirida en diciembre de 2011 por 2,1 millones de dólares. [0:44] Sumando un total de 56.544 hectáreas por unos 3,5 millones de dólares, lo que da un promedio de aproximadamente 54 dólares por hectárea. [0:55] Así que cuando un kirchnerista te hable de soberanía, mándale este video.",
+ "publico": {
+  "que_dispara": "La venta de tierras patagónicas a una empresa británica a bajo precio bajo el gobierno de Cristina Kirchner",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores liberales / anti-K",
+    "que_los_enoja": "La hipocresía de hablar de soberanía mientras regalaban tierras a los británicos",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten si las tierras eran fiscales o de dueños privados, y algunos acusan de desinformación",
+  "pelea": "Entre quienes exigen expropiación y repudio por traición a la patria, y quienes cuestionan si la titularidad era estatal o privada",
+  "palabras_del_publico": [
+   "ENTREGA PATRIA",
+   "Traición a la patria",
+   "Vende patria",
+   "Memoria",
+   "Expropiar"
+  ],
+  "que_se_compartte": "El dato de los 54 dólares la hectárea y la comparación con el discurso soberanista",
+  "humor": "Ironías sobre que Cristina es inglesa o que la plata fue directo al bolsillo de los 'khorros'"
+ },
+ "miniatura": {
+  "texto": "SOLO 54 DÓLARES POR HECTÁREA",
+  "palabras": 5,
+  "cara": "Cristina Kirchner tocándose la cabeza con gesto de preocupación y la conductora hablando seria al micrófono",
+  "encuadre": "Composición de varias capas con bandera británica, documentos, mapa y paisaje minero de fondo",
+  "colores": "Rojo dominante, blanco, azul y dorado",
+  "recursos": [
+   "bandera británica",
+   "documentos y pluma",
+   "mapa con límites",
+   "maquinaria minera",
+   "logo de La Derecha Diario"
+  ],
+  "por_que_hace_tocar": "Mezcla una cifra escandalosa en rojo, una figura política en aparente problema y elementos visuales de riqueza natural en disputa (minería y bandera británica)"
+ },
+ "id": "c1zC3PpJsFE",
+ "canal": "La Derecha Diario TV",
+ "canal_id": "UCicmqOz0mgEUY_NqgEbWy1A",
+ "bando": "afin",
+ "titulo": "🔥 Kalina expuso cómo Patagonia Gold adquirió 56.544 hectáreas durante el kirchnerismo",
+ "fecha": "2026-11-16T19:19:58Z",
+ "vistas": 10625,
+ "likes": 1195,
+ "comentarios": 75,
+ "dur": 63,
+ "formato": "corto",
+ "x": 2.46,
+ "x_debate": 1.2,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=c1zC3PpJsFE",
+ "analizado": "2026-12-13T00:24:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,123 @@
+{
+ "es_informe": false,
+ "tema": "Panelistas discuten sobre supuesto romance famoso",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas debaten sobre un rumor de romance lanzado por Yanina Latorre."
+  },
+  {
+   "t": 24,
+   "tramo": "desarrollo",
+   "que_pasa": "Cuestionan si a la gente le importa o si es un circo mediático."
+  },
+  {
+   "t": 50,
+   "tramo": "escalada",
+   "que_pasa": "Interrumpen con llamadas y bromas sobre pistas del exjugador de fútbol."
+  },
+  {
+   "t": 111,
+   "tramo": "remate",
+   "que_pasa": "Desesperación del conductor y cierre de debate con chistes sobre casados."
+  }
+ ],
+ "apertura": "Arranca con un paneo general del estudio y una pregunta en pantalla que genera intriga sobre un romance oculto.",
+ "cierre": "Termina con risas colectivas en el panel y un chiste rápido sobre hombres casados.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 4,
+   "disparador": "El conductor dice que no hace nombres públicos.",
+   "preparacion": "Gestos de misterio exagerados del panelista principal.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de programa de TV",
+   "texto_pantalla": "YO DECIA EL MONO BURGOS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta el secreto ridículo con la espontaneidad del panel.",
+   "intensidad": 3
+  },
+  {
+   "t": 27,
+   "dur": 4,
+   "disparador": "El conductor dice que no va a poder dormir pensando en el chisme.",
+   "preparacion": "Primer plano del panelista con cara de profunda preocupación falsa.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Silencio breve antes del remate",
+   "texto_pantalla": "NO SE SI VOY A PODER DORMIR ESTA NOCHE",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Ironiza sobre la importancia real que tiene el chisme de farándula.",
+   "intensidad": 4
+  },
+  {
+   "t": 59,
+   "dur": 6,
+   "disparador": "Panelista atiende el teléfono fingiendo hablar con Viviana Canosa.",
+   "preparacion": "Saca el teléfono y arma un sketch en vivo sobre las llamadas cruzadas.",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Efecto de llamada telefónica",
+   "texto_pantalla": "¿YA ENTRASTE AL CANAL?",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Rompe la dinámica del debate con una actuación improvisada dentro del estudio.",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 4,
+   "disparador": "El conductor se toma la cabeza desesperado.",
+   "preparacion": "Acumulación de discusiones cruzadas sobre quién es el famoso.",
+   "recursos": [
+    "zoom_in",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Murmullo general del panel",
+   "texto_pantalla": "ESTAMOS JUGANDO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Muestra el hartazgo cómico del conductor frente al caos del panel.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música instrumental de fondo estilo magazine nocturno, sin cambios abruptos.",
+ "ritmo": "Dinámico, con cambios de plano constantes y carteles de texto cada pocos segundos.",
+ "patrones": [
+  "Contraste entre la seriedad fingida y el absurdo del chisme",
+  "Uso de carteles con subtítulos en momentos clave de los diálogos"
+ ],
+ "lo_mejor": "El momento en que fingen una llamada telefónica en vivo para seguir el chisme con humor.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y cartel",
+   "en_nuestro_formato": "Se usa sobre un dirigente opositor diciendo una contradicción económica evidente, con un cartel grande remarcando la frase absurda.",
+   "con_un_afin": "Se usa sobre un funcionario propio mostrando datos positivos con música triunfal para respaldar su gestión."
+  }
+ ],
+ "id": "h7Ei5vVIKfA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La botinera menos esperada⚽️",
+ "fecha": "2026-09-25T01:18:42Z",
+ "vistas": 4313,
+ "likes": 104,
+ "comentarios": 2,
+ "dur": 91,
+ "url": "https://www.youtube.com/watch?v=h7Ei5vVIKfA",
+ "analizado": "2026-12-13T22:54:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,94 @@
+{
+ "es_informe": false,
+ "tema": "Panel de TV discutiendo sobre viajes y jet lag",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la pelea internacional."
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre reconocer errores al volver de viaje."
+  },
+  {
+   "t": 32,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión sobre la buena fe y el vocero del Papa."
+  },
+  {
+   "t": 48,
+   "tramo": "desarrollo",
+   "que_pasa": "Análisis sobre dar declaraciones recién bajado del avión."
+  },
+  {
+   "t": 120,
+   "tramo": "remate",
+   "que_pasa": "Cierre con el chiste sobre el 'tufo de viaje'."
+  }
+ ],
+ "apertura": "Arranca directamente con una panelista hablando con mucha expresividad sobre una pelea internacional, enganchando por el tono de chisme picante.",
+ "cierre": "Termina con un remate humorístico sobre el concepto de jet lag y el 'tufo de viaje', generando risas en todo el panel.",
+ "chistes": [
+  {
+   "t": 32,
+   "dur": 15,
+   "disparador": "Se discute si el protagonista habló de buena fe y si era el vocero del Papa.",
+   "preparacion": "El panelista gesticula intentando explicar la ingenuidad del protagonista.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "SE NOTA QUE LO DICE DE BUENA FE",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contrasta la defensa ingenua con la realidad del personaje.",
+   "intensidad": 3
+  },
+  {
+   "t": 120,
+   "dur": 15,
+   "disparador": "¿Qué es el jet lag?",
+   "preparacion": "El panelista mayor responde con total seriedad inventando un término coloquial.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de bocina o risa final",
+   "texto_pantalla": "TUFO DE VIAJE",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Rompe la seriedad técnica del término médico con una expresión popular desopilante.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de fondo ligera de programa de espectáculos que acompaña el ritmo de la charla.",
+ "ritmo": "Dinámico, alternando planos cortos de los distintos panelistas según quién toma la palabra.",
+ "patrones": [
+  "Contraposición de opiniones entre los panelistas",
+  "Uso de zoom in para remarcar reacciones"
+ ],
+ "lo_mejor": "El remate final con el 'tufo de viaje' que genera la risa genuina de todo el estudio.",
+ "traslado": [
+  {
+   "recurso": "zoom_in",
+   "en_nuestro_formato": "Hacer un zoom brusco a la cara de un dirigente opositor justo cuando se contradice hablando de ajuste.",
+   "con_un_afin": "Usar el zoom en un diputado oficialista explicando con claridad la baja de la inflación para validar su gestión."
+  }
+ ],
+ "id": "-98g3otRHII",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Tufo de viaje✈️",
+ "fecha": "2026-11-20T01:10:22Z",
+ "vistas": 5364,
+ "likes": 120,
+ "comentarios": 6,
+ "dur": 93,
+ "url": "https://www.youtube.com/watch?v=-98g3otRHII",
+ "analizado": "2026-12-13T22:52:45-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

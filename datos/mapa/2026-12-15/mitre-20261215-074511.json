@@ -1,0 +1,46 @@
+{
+"id": "mitre-20261215-074511",
+"fecha": "2026-12-15T07:45:11-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 15/12 a las 07:40",
+"resumen": "En el programa se repasa la actualidad económica y política, incluyendo la reunión de Caputo en EE.UU., un informe sobre deudas de familias con fintechs, y un cruce sobre declaraciones opositoras contra el Gobierno.",
+"hablantes": [
+"el conductor (Eduardo Feinmann)",
+"un columnista",
+"el entrevistado (Sebastián Menescaldi, economista)"
+],
+"argumentos": [
+{
+"tesis": "El endeudamiento con fintechs refleja problemas de acceso al crédito tradicional en las provincias del norte.",
+"quien": "Sebastián Menescaldi",
+"postura": "neutral",
+"datos_citados": [
+"las familias ya deben el 40% del salario a billeteras y fintech",
+"el préstamo por medio con el crédito no financiero es de 1,2 millones de pesos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:01",
+"fin": "19:21",
+"quien": "el conductor",
+"cita": "el titular de ante Rodolfo Aguiarno hace mucho dijo tenemos que voltear a mi ley y quiero que mi ley se vaya antes el titular de ante Rodolfo puedes hacer 5 minutos de silencio 5 minutos en el memoria de quien no de nadie para que te queche el agua con rato y te des y tanta bolude",
+"tipo": "chicana",
+"tema": "Repudio a declaraciones golpistas de ATE",
+"por_que_explota": "Genera indignación contra los sindicalistas que amenazan la estabilidad institucional y avala la postura firme del oficialismo.",
+"respuesta_posible": "El sindicalismo K sigue operando contra la democracia porque perdieron los curros.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1141.0,
+"fin_s": 1161.0,
+"clip": "clip-mitre-20261215-0745-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

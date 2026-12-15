@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Verónica Magario en C5N en el programa conducido por Gustavo Sylvestre",
+ "dichos": [
+  {
+   "persona": "veronica-magario",
+   "t": 15,
+   "dur": 12,
+   "texto": "lo que se manifestó un poco ayer fue eso, el compromiso que hemos tenido de trabajar junto a Axel para para el pueblo bonaerense.",
+   "tema": "compromiso con el pueblo",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Demuestra la narrativa oficial sobre su gestión en la provincia",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 33,
+   "dur": 26,
+   "texto": "pero el abandono realmente que había en salud, en educación, en vivienda era absoluto.",
+   "tema": "abandono de la gestión anterior",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Apunta contra la gestión previa de Juntos por el Cambio",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 201,
+   "dur": 13,
+   "texto": "en nuestra sociedad nos pide que tengamos un gobierno estable, un gobierno que les dé posibilidades. Había mucho miedo a Milei.",
+   "tema": "miedo a Milei",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "La estrategia de campaña basada en el miedo",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 435,
+   "dur": 7,
+   "texto": "en la provincia de Buenos Aires el 70% de los chicos van a escuela pública.",
+   "tema": "educacion publica",
+   "dato": "70% de los chicos van a escuela publica",
+   "por_que_sirve": "Dato oficial utilizado para justificar la necesidad del Estado",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 1010,
+   "dur": 16,
+   "texto": "en la provincia de Buenos Aires nosotros hemos armado centros universitarios, 24 centros universitarios en distintas ciudades.",
+   "tema": "centros universitarios",
+   "dato": "24 centros universitarios",
+   "por_que_sirve": "Defensa de la gestión educativa y universitaria",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "H3bektq9PuY",
+ "persona": "veronica-magario",
+ "titulo": "Entrevista a Verónica Magario en C5N",
+ "canal": "Veronica Magario",
+ "fecha": "2023-10-24",
+ "vistas": 719,
+ "dur": 755,
+ "url": "https://www.youtube.com/watch?v=H3bektq9PuY",
+ "analizado": "2026-12-14T11:49:13-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

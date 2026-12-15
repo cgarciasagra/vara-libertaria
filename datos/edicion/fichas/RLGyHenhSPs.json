@@ -1,0 +1,68 @@
+{
+ "es_informe": true,
+ "tema": "critica a panelista por opinar de todo",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "panelista arranca indignada hablando de otra persona"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "intercalan primer plano de la panelista con un perro"
+  },
+  {
+   "t": 16,
+   "tramo": "remate",
+   "que_pasa": "otro panelista suma comentarios y culmina la discusion de estudio"
+  }
+ ],
+ "apertura": "Arranca directo con la panelista en primer plano gesticulando con mucha bronca y subtitulo gigante, engancha por el tono de pelea.",
+ "cierre": "Termina con una frase seria sobre la justicia tras el humor absurdo, cerrando el ciclo del segmento.",
+ "chistes": [
+  {
+   "t": 10,
+   "dur": 2,
+   "disparador": "La panelista dice que la otra persona bailo en bolas en el congreso y hace todo tipo de boludeces",
+   "preparacion": "Discurso indignado sobre las actitudes de un personaje mediatico",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "musica de fondo de panel",
+   "texto_pantalla": "ASÍ COMO BAILÓ EN CULO EN EL CONGRESO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Cortan de golpe a la cara de un perro mirando fijo tras la frase fuerte, contrastando la seriedad y el insulto con la inocencia animal.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica instrumental de programa de TV de espectaculos de fondo que sube y baja segun el tono de discusion.",
+ "ritmo": "Cambios de plano cada 2 a 4 segundos, acelerando cuando interviene otro panelista.",
+ "patrones": [
+  "contraste dicho/hecho",
+  "corte inesperado a animal",
+  "escalada de insultos"
+ ],
+ "lo_mejor": "El corte abrupto al perro justo despues de la frase sobre bailar desnuda en el congreso, generando un remate absurdo y descolocado.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion",
+   "in_nuestro_formato": "Usar la cara de desconcierto de un animal o un meme cuando un diputado opositor dice una incoherencia economica en el recinto.",
+   "con_un_afin": "Si el fragmento es de un legislador oficialista explicando con claridad, se corta a la cara de satisfaccion de la gente o equipo tecnico asintiendo con aprobacion."
+  }
+ ],
+ "id": "RLGyHenhSPs",
+ "canal": "Bendita",
+ "titulo": "#Bendita | La reacción de todos🐶",
+ "fecha": "2026-04-15T00:23:07Z",
+ "vistas": 15216,
+ "likes": 298,
+ "comentarios": 58,
+ "dur": 45,
+ "url": "https://www.youtube.com/watch?v=RLGyHenhSPs",
+ "analizado": "2026-12-13T22:19:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

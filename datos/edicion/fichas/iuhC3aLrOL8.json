@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Diferencia de edad en parejas famosas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate sobre la edad en las parejas"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusión sobre la edad de las madres y los novios"
+  },
+  {
+   "t": 18,
+   "tramo": "escalada",
+   "que_pasa": "Exabrupto de Beto Casella y risas en el estudio"
+  },
+  {
+   "t": 36,
+   "tramo": "remate",
+   "que_pasa": "Opinión de Edith Hermida sobre los informes"
+  },
+  {
+   "t": 121,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con foto de archivo y humor tiktoker"
+  }
+ ],
+ "apertura": "Arranca con Beto Casella gesticulando exaltado negando una situación cotidiana, engancha directo con el choque generacional y el tono de debate de panel.",
+ "cierre": "Termina con una foto de archivo descolocada que sorprende al panel y genera risas colectivas con música festiva.",
+ "chistes": [
+  {
+   "t": 17,
+   "dur": 3,
+   "disparador": "Beto dice 'me gustaría a vos de puta'",
+   "preparacion": "Gestos de fastidio y tono elevado de Beto",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "Efecto de risas de estudio",
+   "sonido": "Risas y golpe de sonido",
+   "texto_pantalla": "ME GUSTARÍA VOS DE PUTA",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El insulto inesperado a una compañera en vivo descoloca a todos.",
+   "intensidad": 5
+  },
+  {
+   "t": 36,
+   "dur": 8,
+   "disparador": "Edith Hermida dice 'Perdón, hoy no anduvo este informe'",
+   "preparacion": "Plano medio de Edith cuestionando el trabajo de producción",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música irónica de fondo",
+   "texto_pantalla": "PERDÓN, HOY NO ANDUVO ESTE INFORME",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Una panelista critica el informe al aire rompiendo la cuarta pared.",
+   "intensidad": 4
+  },
+  {
+   "t": 121,
+   "dur": 4,
+   "disparador": "Muestran foto retro insólita",
+   "preparacion": "Charla seria sobre la edad y corte abrupto a foto vieja",
+   "recursos": [
+    "corte_a_archivo",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sorpresa",
+   "texto_pantalla": "NUESTROS AMIGOS TIKTOKERS",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "La foto de archivo no tiene nada que ver y fulmina el argumento anterior.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música típica de programa de espectáculos, sube en los remates y baja durante las charlas.",
+ "ritmo": "Cambios de plano y subtítulos cada 3 a 5 segundos, acelerando en las discusiones cruzadas.",
+ "patrones": [
+  "Zoom in en caras exaltadas",
+  "Subtítulos resaltados palabra por palabra",
+  "Cortes abruptos a archivo"
+ ],
+ "lo_mejor": "El momento en que Edith Hermida bardecha el informe al aire y Beto se caga de risa.",
+ "traslado": [
+  {
+   "recurso": "zoom_in y subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a la cara de un diputado opositor diciendo que la inflación baja por el consumo, con subtítulo gigante 'TE VISTE DE GENIO'.",
+   "con_un_afin": "A un legislador libertario se le hace zoom para destacar una frase técnica perfecta y ponerla en placa con música épica."
+  }
+ ],
+ "id": "iuhC3aLrOL8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Womanizer como Britney💅",
+ "fecha": "2026-08-14T15:00:09Z",
+ "vistas": 14095,
+ "likes": 303,
+ "comentarios": 8,
+ "dur": 86,
+ "url": "https://www.youtube.com/watch?v=iuhC3aLrOL8",
+ "analizado": "2026-12-13T22:20:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

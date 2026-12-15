@@ -1,0 +1,84 @@
+{
+"id": "rivadavia-20261211-165413",
+"fecha": "2026-12-11T16:54:13-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 11/12 a las 16:53",
+"resumen": "En este tramo de Pan y Circo (Radio Rivadavia), Jonatan Viale y su equipo repasan noticias de economía y política, destacan la inversión de una empresa saudita en Córdoba, y se meten de lleno en la polémica futbolística por el estadio de la final, los manejos de la AFA con Chiqui Tapia y las críticas de Juan Sebastián Verón.",
+"hablantes": [
+"Jonatan Viale (el conductor)",
+"Un columnista (Lucas Morando)",
+"Un columnista de deportes (Daniel Avellaneda)",
+"Juan Sebastián Verón (entrevistado/declaraciones)"
+],
+"argumentos": [
+{
+"tesis": "Las decisiones sobre las sedes de los partidos responden a acuerdos y caprichos políticos entre la AFA y los gobernadores.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"se invirtieron mil millones de pesos",
+"el gobierno de la provincia de Buenos Aires se queda con el 30% de lo recaudado en recitales"
+]
+},
+{
+"tesis": "Hay una inversión extranjera importante en el interior productivo que potencia las exportaciones del país.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"una empresa de Arabia Saudita invertirá 60 millones de dólares en la provincia de Córdoba",
+"la planta tendrá una capacidad para exportar hasta 100.000 toneladas de alfalfa por año"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:12",
+"fin": "14:27",
+"quien": "el conductor",
+"cita": "El tema es que Tapia dijo que estaba al 40% La cancha, es un capricho No la hagas ahí, papito Pero es un tema Con el gobernador de la provincia de Buenos Aires El acuerdo que tiene Es un acuerdo político",
+"tipo": "chicana",
+"tema": "El capricho político por la cancha",
+"por_que_explota": "Expone sin filtro los chanchullos políticos y negociados entre la AFA de Chiqui Tapia y el gobernador provincial, indignando a los hinchas y ciudadanos por el uso discrecional de fondos.",
+"respuesta_posible": "El Estado y la casta futbolera usan la plata de la gente para sus arreglos políticos en lugar de gestionar con seriedad.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 852.0,
+"fin_s": 867.0,
+"clip": "clip-rivadavia-20261211-1654-0"
+},
+{
+"inicio": "16:51",
+"fin": "16:56",
+"quien": "Juan Sebastián Verón",
+"cita": "Yo acá me dicen que hay que respetar los reglamentos y me los cambian. Un palito de verón, otro a tapia.",
+"tipo": "contradiccion",
+"tema": "Verón expone la desregulación en la AFA",
+"por_que_explota": "Genera bronca contra la conducción del fútbol argentino que exige normas a algunos pero cambia las reglas por capricho.",
+"respuesta_posible": "Impunidad total en la AFA: aplican las reglas según quién sea el amigo del poder.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 1011.0,
+"fin_s": 1016.0,
+"clip": "clip-rivadavia-20261211-1654-1"
+},
+{
+"inicio": "15:45",
+"fin": "15:56",
+"quien": "el conductor",
+"cita": "¿Sabés quién está enojado hablando de Tapia? Verón. ¿A Bruja? ¿A Verón? Porque te contaban en el inicio del programa que se postergó el inicio de la recopa de campeones, no? Este torneo que inventaron que se iba a jugar en enero.",
+"tipo": "pelea",
+"tema": "Guerra abierta entre Verón y Tapia",
+"por_que_explota": "Muestra la interna feroz en el fútbol argentino y cómo la AFA improvisa torneos que después suspende a último momento.",
+"respuesta_posible": "La AFA es un viva la pepa que arma y deshace torneos a medida sin importarle los clubes.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 945.0,
+"fin_s": 956.0,
+"clip": "clip-rivadavia-20261211-1654-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

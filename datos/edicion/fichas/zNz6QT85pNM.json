@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Disputa sobre educación y privilegios de famosos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación de la panelista hablando sobre educar a los pibes con ironía."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Cruce en el panel sobre si los hijos son más caros que las carteras y la responsabilidad de los padres."
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Se discute sobre regalar autos y vivir en countries, aumentando la tensión cómica."
+  },
+  {
+   "t": 50,
+   "tramo": "remate",
+   "que_pasa": "Aparición de un perro con cara seria y discusión sobre si Lola es una nena o una mujer joven."
+  },
+  {
+   "t": 60,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del debate con opiniones cruzadas sobre la infantilización y defensa de Lola."
+  }
+ ],
+ "apertura": "Arranca con un primer plano en blanco y negro y la panelista gesticulando con fuerza, lo que genera contraste y atención inmediata.",
+ "cierre": "Termina con un plano general del panel discutiendo acaloradamente, dejando la duda en el aire con un remate visual rápido.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "Explica la diferencia entre dos personas según hayan tenido ESI o no.",
+   "preparacion": "Gestos exagerados con las manos y primeros planos.",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "UNA TUVO ESI Y LA OTRA NO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Simplifica un debate complejo a un latiguillo absurdo.",
+   "intensidad": 3
+  },
+  {
+   "t": 14,
+   "dur": 8,
+   "disparador": "Comentario sobre que a una le gusta tener hijos y a la otra carteras.",
+   "preparacion": "Corte rápido entre la panelista que habla y la que responde con sarcasmo.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Efecto de bocina suave",
+   "texto_pantalla": "LOS HIJOS SON MÁS CAROS QUE LAS CARTERAS",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Convierte una discusión moral en una comparación materialista superficial.",
+   "intensidad": 4
+  },
+  {
+   "t": 50,
+   "dur": 3,
+   "disparador": "Aparición inesperada de un perro con ropa a rayas mirando fijo.",
+   "preparacion": "Corte abrupto tras hablar de countries y autos.",
+   "recursos": [
+    "corte_a_reaccion",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sorpresa",
+   "texto_pantalla": "ESTÁ BÁRBARO",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El plano del perro opina en silencio sobre el debate humano.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de programa de espectáculos al principio, que se vuelve más rítmica y ligera durante las discusiones.",
+ "ritmo": "Cambios de plano cada 2 o 3 segundos, acelerándose cuando hay interrupciones cruzadas.",
+ "patrones": [
+  "Contraste entre plano en blanco y negro y color",
+  "Uso de cortes de reacción para marcar contradicciones",
+  "Subtitulación dinámica resaltando palabras clave"
+ ],
+ "lo_mejor": "La inclusión repentina del perro mirando fijo a la cámara como si entendiera todo el debate sobre educación.",
+ "traslado": [
+  {
+   "recurso": "corte_a_reaccion + zoom_in",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor hablando de austeridad y cortar inmediatamente a un plano cerrado de su reloj de lujo o auto importado.",
+   "con_un_afin": "Usar la declaración de un legislador afín para respaldar con datos duros un proyecto económico, sin burla, contrastándolo con las contradicciones de la oposición."
+  }
+ ],
+ "id": "zNz6QT85pNM",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Consíganse un problema honesto🤌",
+ "fecha": "2026-05-30T01:21:16Z",
+ "vistas": 14413,
+ "likes": 264,
+ "comentarios": 9,
+ "dur": 72,
+ "url": "https://www.youtube.com/watch?v=zNz6QT85pNM",
+ "analizado": "2026-12-13T22:20:08-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

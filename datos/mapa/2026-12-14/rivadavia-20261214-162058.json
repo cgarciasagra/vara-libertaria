@@ -1,0 +1,78 @@
+{
+"id": "rivadavia-20261214-162058",
+"fecha": "2026-12-14T16:20:58-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 14/12 a las 16:20",
+"resumen": "Jonatan Viale entrevista a Carolina Amoroso desde Miami sobre la cumbre del G20, el rol de Javier Milei, su sintonía con Donald Trump y la designación de organizaciones terroristas.",
+"hablantes": [
+"Jonatan Viale (conductor)",
+"Carolina Amoroso (periodista / columnista)"
+],
+"argumentos": [
+{
+"tesis": "La política de desregulación y el alineamiento internacional de Milei reubican a la Argentina con un rol protagónico.",
+"quien": "Carolina Amoroso",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Argentina incluye como organizaciones terroristas a cárteles y comandos regionales en sintonía con EE.UU."
+]
+}
+],
+"momentos": [
+{
+"inicio": "11:58",
+"fin": "12:17",
+"quien": "Carolina Amoroso",
+"cita": "Milley aprovechó para hacer de la desregulación una bandera, dijo desregular es devolver la racionalidad económica y hacer justicia, habló del político como quien tiene el vicio de demonizar la ganancia en una sociedad libre, dijo un empresario exitoso es un benefactor social",
+"tipo": "dato",
+"tema": "Milei en el G20 y desregulación",
+"por_que_explota": "Muestra el discurso liberal de Milei ante los líderes mundiales, reivindicando al empresario como benefactor social, lo que genera adhesión en la base oficialista.",
+"respuesta_posible": "El mundo empieza a entender que el ajuste y la libertad económica son el único camino.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 718.0,
+"fin_s": 737.0,
+"clip": "clip-rivadavia-20261214-1620-0"
+},
+{
+"inicio": "16:26",
+"fin": "17:12",
+"quien": "Carolina Amoroso",
+"cita": "Fíjate que se confirma casi en simultáneo... con el momento en que comunicaba Pablo Kirchner que la Argentina incluye como organizaciones terroristas a toda una lista también consideradas organizaciones terroristas por los Estados Unidos",
+"tipo": "dato",
+"tema": "Alianza con EE.UU. contra el terrorismo",
+"por_que_explota": "Evidencia la fuerte alineación geopolítica del gobierno de Milei con Estados Unidos en materia de seguridad y combate al crimen organizado.",
+"respuesta_posible": "alineamiento estratégico total con el mundo libre contra el terrorismo.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 986.0,
+"fin_s": 1032.0,
+"clip": "clip-rivadavia-20261214-1621-1"
+},
+{
+"inicio": "12:58",
+"fin": "13:08",
+"quien": "Jonatan Viale",
+"cita": "La foto que consigue, en mi ley, no sé si es protocolar, pero justo queda atrás de Trump y de Xi Jinping, o tuvo mucha suerte, o lo ubicaron muy bien, ¿no?",
+"tipo": "dato",
+"tema": "Ubicación clave de Milei en la foto",
+"por_que_explota": "Destaca el protagonismo internacional de Milei y su excelente relación diplomática con las principales potencias.",
+"respuesta_posible": "No es suerte, es respeto internacional y liderazgo geopolítico.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 778.0,
+"fin_s": 788.0,
+"clip": "clip-rivadavia-20261214-1621-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

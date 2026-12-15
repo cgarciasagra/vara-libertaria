@@ -1,0 +1,44 @@
+{
+"id": "radio10-20261214-074648",
+"fecha": "2026-12-14T07:46:48-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 07:46",
+"resumen": "En este tramo de Radio 10, el programa repasa efemérides económicas del 2001 para generar clima de crisis, realiza entrevistas telefónicas internacionales con fallas técnicas y un oyente o participante critica fuertemente los gastos y la gestión del actual gobierno.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"un oyente",
+"Ofer Kasif (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "Los viajes presidenciales y las medidas del gobierno actual son cuestionables y demuestran falta de austeridad real.",
+"quien": "un oyente",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "14:48",
+"fin": "15:10",
+"quien": "un oyente",
+"cita": "¿Cuánto lleva gastado este señor que está en la presidencia con todos los viajes que hizo y despu quiere hacer el austero que renuncia no s a qué Lo que renuncia es a ser pobre porque ya est hecho Estaba escuchando de que le hicieron una contravenci a este de la motosierra una contravención le hicieron nada más.",
+"tipo": "indignacion",
+"tema": "Crítica a los viajes presidenciales y austeridad",
+"por_que_explota": "Genera indignación en los seguidores del gobierno porque repite el relato opositor clásico sobre los viajes y busca instalar una imagen negativa del presidente usando un tono despectivo.",
+"respuesta_posible": "Se le puede responder recordando el ahorro fiscal histórico que hizo este gobierno recortando privilegios de la casta política.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 888.0,
+"fin_s": 910.0,
+"clip": "clip-radio10-20261214-0746-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

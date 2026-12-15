@@ -1,0 +1,110 @@
+{
+ "tema": "Javier Milei saluda a sus militantes desde el balcón de la Casa Rosada y genera polémica por la escasa concurrencia",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Se asoma Milei al balcón a saludar a los militantes",
+  "visual": "Milei y su hermana Karina saludando desde el balcón de la Casa Rosada con vista a la Plaza de Mayo y la multitud abajo",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra al presidente en un momento de culto a la personalidad con fuerte división entre sus seguidores y críticos"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Milei sale al balcón de Balcarce 50 a saludar a la militancia autodenominada 'las fuerzas del cielo'."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "El movilero explica que la concentración fue convocada por redes a las 5 de la tarde."
+  },
+  {
+   "seg": 36,
+   "funcion": "prueba",
+   "que_pasa": "Pantalla dividida: arriba el balcón con Milei y Karina, abajo la plaza con poca gente y bengalas rojas."
+  },
+  {
+   "seg": 1,
+   "funcion": "giro",
+   "que_pasa": "Muestran los estandartes con cabezas de león y consignas libertarias."
+  },
+  {
+   "seg": 2,
+   "funcion": "remate",
+   "que_pasa": "El presidente sigue saludando mientras el movilero remarca que no estaba previsto pero decidieron salir."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 158,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitles": false,
+  "voz": "Periodista con tono descriptivo y cronista en vivo, serio pero señalando contradicciones menores"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "toma aérea de la plaza",
+  "texto en placa"
+ ],
+ "tono": "crítico-descriptivo",
+ "remate": "Esta imagen del jefe de Estado que se mueve, el presidente de la nación, sigue saludando.",
+ "que_comentan": "Divide aguas violentamente: los libertarios celebran con vivas y leones, mientras la oposición y críticos se burlan de la poca gente y tildan de lunáticos a los manifestantes",
+ "formula": "figura política en el balcón + pantalla dividida con plano general de la plaza vacía + contraste de relato",
+ "por_que_funciono": "Expone visualmente la brecha entre el relato oficial de una movilización masiva y la realidad de una plaza con poca concurrencia",
+ "chicanas": [],
+ "transcripcion": "[0:00] Se asoma Milei al balcón a saludar a los militantes, Cristian. [0:05] Así es, ¿qué tal, buenas tardes Pablo, lo vemos ahí al presidente de la nación Javier Milei asomado aquí en el balcón de Balcarce 50 frente a la militancia del oficialismo, en este caso la militancia de 'las fuerzas del cielo'. [0:19] La concentración era a las 5 de la tarde a través de las redes sociales para movilizarse desde aquí hasta el Banco Central.",
+ "publico": {
+  "que_dispara": "La presencia de Milei en el balcón y la comparación visual de cuánta gente había",
+  "indignacion": [
+   {
+    "quien_se_enoja": "opositores y críticos",
+    "que_los_enoja": "que el presidente pierda tiempo saludando a cuatro gatos locos mientras hay crisis",
+    "nivel": 7
+   }
+  ],
+  "que_contestan_los_rivales": "Se burlan de que eran pocos, los cuentan y dicen que son 4 gatos locos o lunáticos soberbios",
+  "pelea": "Discusión sobre si son militantes genuinos o fanáticos sectarios, y cuánta gente había en la plaza",
+  "palabras_del_publico": [
+   "libertarados",
+   "fuerzas del cielo",
+   "viva la libertad carajo",
+   "el loco suelto",
+   "cuatro gatos",
+   "reptilianos"
+  ],
+  "que_se_compartte": "La imagen dividida de la plaza con poca gente",
+  "humor": "Chistes sobre contar la cantidad exacta de asistentes y pedir un psiquiatra"
+ },
+ "miniatura": {
+  "texto": "MILEI SALIÓ A SALUDAR A \"LAS FUERZAS DEL CIELO\"",
+  "palabras": 8,
+  "cara": "Javier Milei sonriente saludando con la mano",
+  "encuadre": "pantalla dividida en tres (arriba balcón, centro multitudes abajo, laterales gente filmando)",
+  "colores": "rojo, blanco, negro",
+  "recursos": [
+   "logo del medio A24",
+   "franja de título en negro",
+   "pantalla dividida"
+  ],
+  "por_que_hace_tocar": "Promete ver el contraste entre el festejo oficial y la protesta o movilización en la calle"
+ },
+ "id": "1eVg8Ani0Ik",
+ "canal": "A24com",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "MILEI SALIÓ A SALUDAR A “LAS FUERZAS DEL CIELO”",
+ "fecha": "2026-12-09T20:36:23Z",
+ "vistas": 12477,
+ "likes": 484,
+ "comentarios": 125,
+ "dur": 179,
+ "formato": "corto",
+ "x": 2.15,
+ "x_debate": 8.14,
+ "tipo_medio": "",
+ "comentarios_leidos": 39,
+ "url": "https://www.youtube.com/watch?v=1eVg8Ani0Ik",
+ "analizado": "2026-12-13T17:35:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

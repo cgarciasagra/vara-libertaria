@@ -1,0 +1,121 @@
+{
+ "es_informe": true,
+ "tema": "cruce picante en panel televisivo",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "presentación rápida del conflicto entre panelistas"
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "ataque verbal con insultos y descalificaciones"
+  },
+  {
+   "t": 11,
+   "tramo": "remate",
+   "que_pasa": "reacción irónica y brindis final con agua"
+  }
+ ],
+ "apertura": "Arranca directo en el medio de la discusión con una frase fuerte sobre credibilidad, engancha por el tono confrontativo inmediato.",
+ "cierre": "Termina con un gesto soberbio y un brindis con vaso de agua, cerrando la pelea con humor y distanciamiento.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "acusación de haber perdido credibilidad",
+   "preparacion": "primer plano cerrado gesticulando con énfasis",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de tensión aguda",
+   "texto_pantalla": "CREDIBILIDAD",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "expone la contradicción con un zoom dramático y subtitulado gigante",
+   "intensidad": 4
+  },
+  {
+   "t": 7,
+   "dur": 3,
+   "disparador": "calificativos fuertes hacia el oponente",
+   "preparacion": "primer plano del orador apuntando con dureza",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "golpe seco",
+   "texto_pantalla": "SINVERGÜENZA DESAGRADECIDA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "la acumulacion de insultos en camara lenta relativa genera contraste cómico",
+   "intensidad": 5
+  },
+  {
+   "t": 13,
+   "dur": 2,
+   "disparador": "comentario cruzado sobre asistencias al programa",
+   "preparacion": "corte rápido a archivo del invitado mencionado",
+   "recursos": [
+    "corte_a_archivo",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "NO VINO NUNCA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "desmiente al instante con material de archivo y subtitulado categórico",
+   "intensidad": 4
+  },
+  {
+   "t": 44,
+   "dur": 3,
+   "disparador": "levantar el vaso de agua para brindar",
+   "preparacion": "plano general de la mesa y zoom posterior a la sonrisa cómplice",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "sonido de brindis o tintineo",
+   "texto_pantalla": "VASITO DE AGUA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "la actitud sobradora de tomar agua mientras el otro se enoja",
+   "intensidad": 4
+  }
+ ],
+ "musica": "música de tensión televisiva de fondo que sube en los momentos de mayor griterío",
+ "ritmo": "cambios de plano cada 2 o 3 segundos, dinámico y acelerado hacia los remates",
+ "patrones": [
+  "zoom in en palabras clave",
+  "carteles con tipografía grande y centrada",
+  "corte a archivo para desmentir en el acto"
+ ],
+ "lo_mejor": "El momento en que se usa un corte a archivo inmediato para refutar un comentario del panelista con subtítulo gigante.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + cartel con subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor diciendo 'nosotros defendemos al trabajador' con cartel gigante 'Sueldo de 5 millones'",
+   "con_un_afin": "Si es un diputado afín al oficialismo, usar el zoom y cartel para destacar una frase sólida sin música burlona, sumando aplausos"
+  }
+ ],
+ "id": "35p85Oc3pTg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Perdona pero no olvida 🥳",
+ "fecha": "2026-05-12T19:26:45Z",
+ "vistas": 24250,
+ "likes": 409,
+ "comentarios": 24,
+ "dur": 48,
+ "url": "https://www.youtube.com/watch?v=35p85Oc3pTg",
+ "analizado": "2026-12-13T22:17:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,62 @@
+{
+"id": "observador-20261211-160001",
+"fecha": "2026-12-11T16:00:01-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 11/12 a las 15:59",
+"resumen": "En el programa de Luis Majul en El Observador 107.9, el equipo de la tarde hace un repaso distendido sobre las vacaciones, los hijos que terminan la escuela y la situación de la policía bonaerense con críticas a Kicillof.",
+"hablantes": [
+"Luis Majul (Conductor)",
+"Franco (Columnista / Integrante de la mesa)",
+"Maru (Columnista / Integrante de la mesa)",
+"Vani (Columnista / Integrante de la mesa)",
+"Tommy (Columnista / Integrante de la mesa)",
+"Ulises (Columnista / Integrante de la mesa)"
+],
+"argumentos": [
+{
+"tesis": "La gestión provincial de seguridad protege a las cúpulas y deja desprotegidos a los agentes de menor rango.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"de las cabecillas no hay nadie sancionado",
+"son todos subalternos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:21",
+"fin": "10:41",
+"quien": "el conductor",
+"cita": "Estuvo Kicillof hoy recibiendo a los nuevos agentes de la policía, ¿viste? Ah, sí. Estuvo ahí el día de la policía. No dijo nada. Sí, dijo que quiere felicitar a la policía porque fue la propia institución la que sancionó en las últimas horas a quienes lucraban con sus subalternos. No, mentira, de las cabecillas no hay nadie sancionado. No, no, no. Son todos subalternos. Pero bueno, le dio la bienvenida a la pobreza.",
+"tipo": "indignacion",
+"tema": "Crítica a la policía de Kicillof",
+"por_que_explota": "Genera bronca porque expone cómo la cúpula política y policial zafa mientras los subalternos cobran poco y asumen todos los riesgos.",
+"respuesta_posible": "El relato K de la seguridad: cuidar a los jefes y dejar a los laburantes a la buena de Dios.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 621.0,
+"fin_s": 641.0,
+"clip": "clip-observador-20261211-1600-0"
+},
+{
+"inicio": "11:15",
+"fin": "11:35",
+"quien": "un columnista",
+"cita": "Ulises fue cuidar al perro de nuevo, no? Desde que tiene cachorrito deja todo. Desde que es mamá luchona. Mamá perruna. Mamá luchona. Va a perder el laburo. Ya fue. Va a perder el laburo. No es un escracho la producción de este programa. La verdad, todos se echaron. Guido está de vacaciones, Vini está rindiendo un examen, así no se puede, chicas",
+"tipo": "chicana",
+"tema": "Desorden laboral en la producción",
+"por_que_explota": "Muestra el caos interno del equipo y cómo se cargan al aire entre ellos por faltar o tomarse vacaciones todo el tiempo.",
+"respuesta_posible": "Trabajan menos que empleados públicos con licencia gremial.",
+"nota": 7,
+"se_entiende_solo": true,
+"inicio_s": 675.0,
+"fin_s": 695.0,
+"clip": "clip-observador-20261211-1600-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

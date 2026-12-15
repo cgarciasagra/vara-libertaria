@@ -1,0 +1,149 @@
+{
+ "tema": "Crítica a la represión policial de la Ciudad de Buenos Aires por desalojar una mesa donde había menores consumiendo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Mirá lo que es este momento de un policía sacándole un jugo a una nena para desalojar una calle de la Ciudad de Buenos Aires",
+  "visual": "Pantalla dividida con video de un policía llevándose un vaso de jugo de una mesa con una nena y una mujer, y abajo el conductor hablando a cámara",
+  "tipo": "indignacion",
+  "por_que_engancha": "Expone una situación absurda y repudiable desde el segundo cero, generando inmediata empatía con la víctima y rechazo hacia la autoridad."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presenta el video del policía sacándole el jugo a la nena."
+  },
+  {
+   "seg": 11,
+   "funcion": "prueba",
+   "que_pasa": "Califica el hecho con ironía como un 'peligroso jugo' y cuestiona el uso de la violencia del Estado."
+  },
+  {
+   "seg": 22,
+   "funcion": "contexto",
+   "que_pasa": "Interviene la co-conductora señalando que había muchos policías para esa situación."
+  },
+  {
+   "seg": 26,
+   "funcion": "escalada",
+   "que_pasa": "El conductor ironiza sobre la 'peligrosidad' de la nena para justificar sarcásticamente el operativo."
+  },
+  {
+   "seg": 31,
+   "funcion": "giro",
+   "que_pasa": "Muestran otro fragmento donde se llevan un café que la gente acababa de pagar."
+  },
+  {
+   "seg": 36,
+   "funcion": "remate",
+   "que_pasa": "Cierre cuestionando la gestión de Jorge Macri y el sentido de la medida."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 40,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Dinámica, rápida, con fuerte carga de ironía y sarcasmo"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zoom en la cara",
+  "subtítulos dinámicos de palabras destacadas",
+  "ironía",
+  "repetición de imágenes"
+ ],
+ "tono": "Indignado, irónico y crítico",
+ "remate": "No sé bien a qué está jugando Jorge Macri, pero está perdiendo.",
+ "que_comentan": "Los usuarios se indignan con el accionar policial, tildan a la policía de facha, relacionan el hecho con el modelo político de CABA ('es lo que votaron') y comparan la represión con dictaduras o abusos de poder.",
+ "formula": "video absurdo o indignante + ironía del conductor + crítica a la gestión política del rival",
+ "por_que_funciono": [
+  "Usa un hecho visualmente insólito y bizarro (un policía incautando un jugo a una nena).",
+  "Emplea un tono irónico muy marcado que conecta con el humor y la bronca de su audiencia.",
+  "Apela a la indignación colectiva contra las fuerzas de seguridad y el gobierno de la Ciudad."
+ ],
+ "chicanas": [
+  {
+   "texto": "No sé bien a qué está jugando Jorge Macri, pero está perdiendo",
+   "autor": "Conductor",
+   "blanco": "Jorge Macri",
+   "minuto": "0:36",
+   "contexto": "Al cerrar la crítica sobre el operativo policial en CABA",
+   "tipo": "ironia",
+   "por_que_funciona": "Personaliza la crítica política en la figura del jefe de gobierno utilizando un tono despectivo y coloquial."
+  }
+ ],
+ "transcripcion": "[0:00] Mirá lo que es este momento de un policía sacándole un jugo a una nena para desalojar una calle de la Ciudad de Buenos Aires. [0:11] Un peligroso jugo de una peligrosa nena. Decime si esto no es el ejemplo del Estado usado de la peor manera, la violencia usada de la manera más estúpida posible. [0:22] Había como 15 policías ahí. [0:24] Ah, bueno, pero porque vos, Sofi, nunca te enfrentaste a esta nena. Vos no sabés lo que es esta nena. Si no la frenás ahora, no sabés el peligro que lleva este jugo. [0:31] Se lleva el café. ¡No, no! ¡Te estás llevando el café! ¡Lo acabo de pagar! [0:36] Qué estúpido todo, ¿no? No sé bien a qué está jugando Jorge Macri, pero está perdiendo.",
+ "afirmaciones": [
+  {
+   "texto": "Un policía sacándole un jugo a una nena para desalojar una calle de la Ciudad de Buenos Aires",
+   "quien": "Conductor",
+   "minuto": "0:00",
+   "dato": "Policías desalojando una mesa con menores en CABA",
+   "se_puede_contrastar": true,
+   "con_que": "Videos completos del operativo o comunicados oficiales de la Policía de la Ciudad"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El Estado utiliza la violencia de manera absurda y estúpida a través de operativos policiales desmedidos contra civiles.",
+   "quien": "Conductor",
+   "datos_citados": [
+    "Había 15 policías para sacar un jugo y un café",
+    "La gente había pagado por lo que consumía"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El abuso de autoridad de la policía sacándole el jugo y el café a gente sentada en una mesa",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores del canal / votantes opositores al PRO",
+    "que_los_enoja": "El maltrato a una nena y a los ciudadanos, el desprecio por la propiedad privada y el accionar represivo",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Algunos justifican el operativo diciendo que la gente estaba arrojando objetos o que se debían despejar mesas",
+  "pelea": "Discuten sobre si el operativo fue un acto de fascismo/robo o si estuvo justificado por desmanes previos en la zona",
+  "palabras_del_publico": [
+   "facho",
+   "bestia",
+   "propiedad privada",
+   "dictadura",
+   "porteños",
+   "robando",
+   "violencia estatal"
+  ],
+  "que_se_compartes": "La imagen del policía llevándose el jugo/café y la reacción de la nena",
+  "humor": "Ironizan sobre la peligrosidad del 'latte macchiato', el exprimido de naranja y la llegada en un Falcon verde"
+ },
+ "miniatura": {
+  "texto": "EL EJEMPLO DE EL ESTADO",
+  "palabras": 5,
+  "cara": "Conductor con expresión seria/explicativa gesticulando con la mano",
+  "encuadre": "Plano medio con micrófono y fondo de la Tierra",
+  "colores": "Blanco, rojo y azul",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Genera intriga al plantear una frase contundente sobre 'el Estado' acompañada de una expresión llamativa del conductor"
+ },
+ "id": "5HGqWrt0x0k",
+ "canal": "Gelatina",
+ "canal_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+ "bando": "opositor",
+ "titulo": "El peligro del jugo",
+ "fecha": "2026-11-25T21:28:30Z",
+ "vistas": 47580,
+ "likes": 1648,
+ "comentarios": 243,
+ "dur": 41,
+ "formato": "corto",
+ "x": 5.89,
+ "x_debate": 4.55,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=5HGqWrt0x0k",
+ "analizado": "2026-12-13T20:30:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

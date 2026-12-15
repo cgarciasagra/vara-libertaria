@@ -1,0 +1,41 @@
+{
+ "habla": true,
+ "contexto": "Programa Duro de Domar (C5N), analizando la gestión y declaraciones de Victoria Tolosa Paz frente a opositores.",
+ "dichos": [
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 43,
+   "dur": 18,
+   "texto": "Se escribe kirchnerismo, se dice corrupción. El kirchnerismo no descansa: todos los días se descubre un nuevo acto de corrupción del peor gobierno de la historia.",
+   "tema": "corrupción kirchnerista",
+   "tipo": "acusacion",
+   "dato": "Gobierno kirchnerista catalogado como el peor de la historia",
+   "por_que_sirve": "La propia Tolosa Paz aparece leyendo o recordando tweets críticos hacia su espacio político dentro de un programa partidario opositor.",
+   "fuerza": 4,
+   "se_ve": false
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 150,
+   "dur": 15,
+   "texto": "Se escribe macrismo, se pronuncia ignorancia y opereta. Pretenden gobernar un país que no conocen.",
+   "tema": "crítica al macrismo",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Muestra la réplica institucional en redes sociales utilizada para responder críticas económicas.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [],
+ "id": "fErAJgrkH5o",
+ "persona": "victoria-tolosa-paz",
+ "titulo": "DURO DE DOMAR | TOLOSA PAZ apuntó contra BULLRICH",
+ "canal": "C5N",
+ "fecha": "2023-09-07",
+ "vistas": 2432,
+ "dur": 185,
+ "url": "https://www.youtube.com/watch?v=fErAJgrkH5o",
+ "analizado": "2026-12-14T19:57:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

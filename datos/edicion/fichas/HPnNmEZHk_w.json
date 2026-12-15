@@ -1,0 +1,103 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico de panel sobre nuevas artistas",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre la seleccion de nuevas artistas y curriculums."
+  },
+  {
+   "t": 33,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre el exito en redes y artistas contemporaneas."
+  },
+  {
+   "t": 55,
+   "tramo": "escalada",
+   "que_pasa": "Risas y confusion general por el significado de la palabra rola."
+  },
+  {
+   "t": 108,
+   "tramo": "remate",
+   "que_pasa": "Aclaracion sobre el significado de rola como droga o cancion."
+  }
+ ],
+ "apertura": "Arranca con un panelista hablando directamente sobre casting de artistas, engancha con la polemica imediata entre los integrantes.",
+ "cierre": "Termina con risas colectivas tras la discusion sobre el significado de la palabra rola en distintos paises.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "Explicacion sobre el proceso de seleccion del casting.",
+   "preparacion": "Primer plano del panelista hablando serio.",
+   "recursos": [
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "DE SER SELECCIONADAS POR CASTING",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El zoom brusco remarca la exageracion en la explicacion.",
+   "intensidad": 2
+  },
+  {
+   "t": 22,
+   "dur": 5,
+   "disparador": "Explicacion de que tener un hit no te hace famoso.",
+   "preparacion": "El panelista gesticula efusivamente.",
+   "recursos": [
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Ninguno",
+   "texto_pantalla": "Y CANTAR CON ALGUN ARTISTA MAS FAMOSO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La seguridad con la que afirma algo obvio genera gracia.",
+   "intensidad": 2
+  },
+  {
+   "t": 55,
+   "dur": 5,
+   "disparador": "Confusion sobre el significado de rola y risas descontroladas.",
+   "preparacion": "Panelista riendose y tapandose la cara.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "Risas en estudio",
+   "sonido": "Risas de fondo",
+   "texto_pantalla": "Y LA VIDA ESTANDO HAY QUE DARLE",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "La reaccion espontanea de risa ante la frase ambigua.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica alegre de fondo durante momentos de discusion.",
+ "ritmo": "Cambios de plano cada 4 a 6 segundos para mantener dinamismo.",
+ "patrones": [
+  "Contraste entre explicacion formal y confusion de terminos"
+ ],
+ "lo_mejor": "El momento de risa generalizada en el panel al no entenderse el termino rola.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco",
+   "en_nuestro_formato": "Se usa zoom brusco sobre la cara de un dirigente opositor cuando se contradice.",
+   "con_un_afin": "Se usa para destacar un logro economico del gobierno con una placa seria."
+  }
+ ],
+ "id": "HPnNmEZHk_w",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Me dejo el sombrero🎩",
+ "fecha": "2026-11-05T00:44:19Z",
+ "vistas": 1605,
+ "likes": 39,
+ "comentarios": 0,
+ "dur": 96,
+ "url": "https://www.youtube.com/watch?v=HPnNmEZHk_w",
+ "analizado": "2026-12-14T04:26:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

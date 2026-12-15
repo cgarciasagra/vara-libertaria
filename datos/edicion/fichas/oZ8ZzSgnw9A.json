@@ -1,0 +1,202 @@
+{
+ "es_informe": true,
+ "tema": "panelistas de Bendita comparten su resumen de Spotify",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "la conductora presenta el tema: qué escuchó el panel en Spotify"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "cada panelista muestra su artista o canción favorita con placas y música"
+  },
+  {
+   "t": 51,
+   "tramo": "escalada",
+   "que_pasa": "la conductora comparte su tema y los panelistas más veteranos cierran con tangos y pop"
+  },
+  {
+   "t": 128,
+   "tramo": "cierre",
+   "que_pasa": "cierre musical de tango con el último panelista"
+  }
+ ],
+ "apertura": "Arranca directo con la conductora hablando a cámara, con graf de título y música de fondo, presentando un tema insólito y cotidiano que genera empatía inmediata.",
+ "cierre": "Termina con un panelista veterano recitando un tango con una placa de Homero Manzi y música instrumental dramática, cerrando con humor y nostalgia.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 6,
+   "disparador": "el panelista muestra con orgullo su tema de Mariah Carey y se pone a cantar emocionado",
+   "preparacion": "muestra el celular a cámara con la carátula del disco",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso",
+    "musica_contraste",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "canción de Mariah Carey y grito de emoción",
+   "texto_pantalla": "Fantasy de Mariah Carey",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "la exageración y el contraste entre el hombre serio y la canción pop melosa",
+   "intensidad": 4
+  },
+  {
+   "t": 12,
+   "dur": 5,
+   "disparador": "la panelista muestra que escucha música cristiana y se queja de que no le contestan los mensajes",
+   "preparacion": "muestra la playlist en el teléfono",
+   "recursos": [
+    "filtro_color",
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "música religiosa de fondo",
+   "texto_pantalla": "música cristiana",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "mezcla santidad con reclamos de WhatsApp al aire",
+   "intensidad": 3
+  },
+  {
+   "t": 19,
+   "dur": 8,
+   "disparador": "la panelista muestra el disco de Soledad y reflexiona sobre que 'todo vale la pena'",
+   "preparacion": "muestra la portada del disco y el teléfono",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "canción de Soledad",
+   "texto_pantalla": "Vale la pena de Soledad",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "pone un tono excesivamente solemne y filosófico para un resumen de Spotify",
+   "intensidad": 3
+  },
+  {
+   "t": 28,
+   "dur": 6,
+   "disparador": "el panelista baila y presenta un tema viral llamado Bam Bam",
+   "preparacion": "muestra la carátula retro del disco con bailes exagerados",
+   "recursos": [
+    "zoom_brusco",
+    "grafico_sobreimpreso",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "ritmo jamaiquino festivo",
+   "texto_pantalla": "Hugel Solto",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "los pasos de baile desatados y la cara de intensidad del panelista",
+   "intensidad": 4
+  },
+  {
+   "t": 34,
+   "dur": 9,
+   "disparador": "otro panelista canta un tema de Soraya y le toca la cara a su compañera",
+   "preparacion": "muestra el celular y se acerca a cantar a los gritos",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "balada romántica",
+   "texto_pantalla": "Soraya",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "la incomodidad y el exceso de confianza con la compañera al cantar",
+   "intensidad": 4
+  },
+  {
+   "t": 43,
+   "dur": 8,
+   "disparador": "la panelista dice que escuchó al Indio Solari por 'obvias razones' y repasó toda su discografía",
+   "preparacion": "gesticula con autoridad señalando a cámara",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "música rockera de fondo",
+   "texto_pantalla": "El Indio Solari",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "la pose de intelectual del rock chabón para justificar su Spotify del año",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 10,
+   "disparador": "la conductora confiesa que está en el 0,8% de los fans de Taylor Swift",
+   "preparacion": "muestra su teléfono con orgullo con la tapa del disco debut",
+   "recursos": [
+    "filtro_color",
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "canción de Taylor Swift",
+   "texto_pantalla": "Picture to Burn de Taylor Swift",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "presumir un porcentaje minúsculo de fanatismo como si fuera un título nobiliario",
+   "intensidad": 3
+  },
+  {
+   "t": 102,
+   "dur": 27,
+   "disparador": "el panelista más grande recita un tango dramático completo mirando a cámara",
+   "preparacion": "se planta serio con saco a cuadros y anteojos colgando",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "bandoneón tanguero",
+   "texto_pantalla": "Poetas del Tango Homero Manzi",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "el contraste absoluto entre un informe de Spotify moderno y un tango bajón y recitado",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y baladas de fondo que cambian abruptamente según el artista que presenta cada panelista, cerrando con tango instrumental.",
+ "ritmo": "Cambios de plano y de personaje cada 6 a 10 segundos, manteniendo la atención alta con placas de discos y efectos.",
+ "patrones": [
+  "presentación de panelista con celular en mano",
+  "placa con la carátula del disco o artista",
+  "reacción exagerada o baile en estudio",
+  "contraste entre la música elegida y la personalidad del panelista"
+ ],
+ "lo_mejor": "El cierre con el panelista mayor recitando el tango de Homero Manzi con total seriedad, contrastando con el tono joven de todo el programa.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + placa de archivo + música de contraste",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo algo en 2019 y hacer zoom brusco a su cara con música circense cuando hoy dice exactamente lo contrario.",
+   "con_un_afin": "Usar el archivo de un diputado libertario defendiendo una ley para respaldar con seriedad y gráficos la medida que el gobierno acaba de anunciar."
+  }
+ ],
+ "id": "oZ8ZzSgnw9A",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Qué escuchó el panel durante todo el año? 🎧🎶",
+ "fecha": "2026-12-04T22:45:19Z",
+ "vistas": 1455,
+ "likes": 51,
+ "comentarios": 9,
+ "dur": 90,
+ "url": "https://www.youtube.com/watch?v=oZ8ZzSgnw9A",
+ "analizado": "2026-12-14T06:50:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

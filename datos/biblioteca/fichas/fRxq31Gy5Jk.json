@@ -1,0 +1,118 @@
+{
+ "tema": "Lemoine afirma que el libro de Milei se hizo con IA en una semana",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Y yo te digo, todo esto está, bueno, te vas a memorizar el vuelto y no oficial",
+  "visual": "Lemoine con anteojos y campera de cuero marrón discutiendo en el estudio",
+  "tipo": "conflicto",
+  "por_que_engancha": "Genera curiosidad y rechazo inmediato al revelar un supuesto secreto de cómo se escribió un libro político en tan poco tiempo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Lemoine habla sobre memorizar un texto no oficial y cómo se incorporan las cosas."
+  },
+  {
+   "seg": 7,
+   "funcion": "contexto",
+   "que_pasa": "Le preguntan cuánto tiempo de trabajo llevó hacer esto."
+  },
+  {
+   "seg": 10,
+   "funcion": "prueba",
+   "que_pasa": "Responde que estuvieron una semana trabajando con un colaborador."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 27,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Rápida, conversacional, con tonos de complicidad y justificación."
+ },
+ "recursos": [
+  "zoom en la cara",
+  "plano medio",
+  "gestos con las manos"
+ ],
+ "tono": "Polémico y revelador",
+ "remate": "Es automatización",
+ "que_comentan": "Indignación total por la confesión de que el libro se hizo en una semana con IA, tildándolos de estafadores.",
+ "formula": "revelación escandalosa + pregunta de duración + respuesta insólita",
+ "por_que_funciono": "Porque expone de boca de una propia protagonista una confesión polémica que el bando contrario usa para desacreditar intelectualmente a la figura política.",
+ "chicanas": [],
+ "transcripcion": "[0:00] Y yo te digo, todo esto está, bueno, te vas a memorizar el vuelto y no oficial. Pero naturalmente vas a ir incorporando todas estas cosas en la cotidiana. [0:07] ¿Cuánto tiempo de trabajo llevó hacer esto? [0:10] Estuvimos y una semana. Estuve con un colaborador, le mando un saludo a Frenchi, de Bahía Blanca, este que se puso con entrenamos a agentes de IA de Claude, [0:20] obviamente siguiendo un criterio y revisando que lo hiciera correctamente. Correcto. [0:24] Es automatización, ¿por qué...",
+ "afirmaciones": [
+  {
+   "texto": "Estuvimos y una semana. Estuve con un colaborador... entrenamos a agentes de IA de Claude",
+   "quien": "Lemoine",
+   "minuto": "0:10",
+   "dato": "1 semana con IA",
+   "se_puede_contrastar": true,
+   "con_que": "Proceso editorial tradicional del libro"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El libro se hizo rápidamente utilizando inteligencia artificial",
+   "quien": "Lemoine",
+   "datos_citados": [
+    "Una semana",
+    "Colaborador",
+    "IA de Claude"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "La confesión de que el libro se armó en una semana usando inteligencia artificial.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Seguidores y opositores",
+    "que_los_enoja": "Que se admita que un libro político se redacte en pocos días con IA sin esfuerzo real",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Acusan estafa y falta de coherencia intelectual.",
+  "pelea": "Discusión sobre la validez del contenido intelectual de la obra y la honestidad de los referentes.",
+  "palabras_del_publico": [
+   "Una semana",
+   "Estafadores",
+   "Desfachatez",
+   "Mentir",
+   "Gato"
+  ],
+  "que_se_compartte": "El fragmento donde dice que tardaron una semana y usaron IA.",
+  "humor": "Ironía sobre la capacidad intelectual para escribir o hablar."
+ },
+ "miniatura": {
+  "texto": "LEMOINE AFIRMÓ QUE EL LIBRO DE MILEI SE HIZO CON IA EN UNA SEMANA",
+  "palabras": 14,
+  "cara": "Lemoine sonriendo con anteojos",
+  "encuadre": "primer plano",
+  "colores": "Azul, blanco y rojo",
+  "recursos": [
+   "logo del medio",
+   "franja de actualidad"
+  ],
+  "por_que_hace_tocar": "Promete una declaración escandalosa y polémica de una figura política relevante."
+ },
+ "id": "fRxq31Gy5Jk",
+ "canal": "Del Plata AM 1030",
+ "canal_id": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
+ "bando": "opositor",
+ "titulo": "LEMOINE AFIRMÓ QUE EL LIBRO DE MILEI SE HIZO CON IA EN UNA SEMANA",
+ "fecha": "2026-12-08T16:14:42Z",
+ "vistas": 1531,
+ "likes": 15,
+ "comentarios": 6,
+ "dur": 28,
+ "formato": "corto",
+ "x": 5.28,
+ "x_debate": 3919.01,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 5,
+ "url": "https://www.youtube.com/watch?v=fRxq31Gy5Jk",
+ "analizado": "2026-12-13T17:36:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

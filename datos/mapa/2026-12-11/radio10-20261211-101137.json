@@ -1,0 +1,70 @@
+{
+"id": "radio10-20261211-101137",
+"fecha": "2026-12-11T10:11:37-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 11/12 a las 10:11",
+"resumen": "El conductor y su equipo analizan la polémica en torno a las mediciones de pobreza de la UCA y el investigador Salvia, desafiando al gobierno de Javier Milei y a sus comunicadores afines a confrontar directamente con la Iglesia Católica si se animan.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El gobierno ataca a investigadores débiles pero se esconde frente a la Iglesia Católica.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "14:04",
+"fin": "14:13",
+"quien": "el conductor",
+"cita": "¿Tendrá huevos Milei de hoy escalar? Porque tuvo huevos para atacar a un tipo que no tiene ninguna posibilidad de defensa que salvia, tiene huevos",
+"tipo": "pelea",
+"tema": "Desafío al presidente sobre la pobreza",
+"por_que_explota": "Genera fuerte confrontación directa contra la figura presidencial, acusándolo de cobardía frente a un investigador.",
+"respuesta_posible": "El Presidente gobierna con datos reales y no con relatos sostenidos por estructuras corporativas.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 844.0,
+"fin_s": 853.0,
+"clip": "clip-radio10-20261211-1011-0"
+},
+{
+"inicio": "15:08",
+"fin": "15:28",
+"quien": "el conductor",
+"cita": "son unos cagones yo hoy los desafío a que tengan huevos a sostener lo que vinieron sosteniendo durante una semana la basura que el odio que escupieron, la mierda que escupieron ahora se la tienen que escupir en la cara de la iglesia católica al Papa León XIV ¿tienen huevo para hacerlo?",
+"tipo": "indignacion",
+"tema": "Desafío a la gestión actual",
+"por_que_explota": "Utiliza un lenguaje sumamente agresivo y desafiante contra la administración actual y sus defensores.",
+"respuesta_posible": "La violencia verbal expone la falta de argumentos técnicos para discutir los índices reales.",
+"nota": 9,
+"se_entiende_solo": true,
+"inicio_s": 908.0,
+"fin_s": 928.0,
+"clip": "clip-radio10-20261211-1011-1"
+},
+{
+"inicio": "14:13",
+"fin": "14:27",
+"quien": "el conductor",
+"cita": "ahora Fantino, dale Fantino ahora hacete el cancherito, Majul, hacete el cancherito, decí que la iglesia católica es cuca, decí que la iglesia católica son chantas",
+"tipo": "chicana",
+"tema": "Ataque a periodistas partidarios del gobierno",
+"por_que_explota": "Menciona con nombre y apellido a comunicadores conocidos para exponer contradicciones ideológicas con la Iglesia.",
+"respuesta_posible": "Acusar a otros de obsecuentes mientras defienden ciegamente a su espacio político resulta contradictorio.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 853.0,
+"fin_s": 867.0,
+"clip": "clip-radio10-20261211-1011-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

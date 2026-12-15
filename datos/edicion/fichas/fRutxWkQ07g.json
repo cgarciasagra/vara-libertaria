@@ -1,0 +1,102 @@
+{
+ "es_informe": true,
+ "tema": "Debate sobre poner límites a los hijos con violencia",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelistas discuten sobre violencia y límites a los hijos en un programa de TV"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Un panelista mayor se enoja y grita que él apoya los tirones de pelo"
+  },
+  {
+   "t": 60,
+   "tramo": "remate",
+   "que_pasa": "Otra panelista se levanta y ejemplifica con gestos la crianza antigua"
+  }
+ ],
+ "apertura": "Arranca con un paneo rápido y un zócalo fuerte que engancha al espectador con un debate picante sobre violencia familiar.",
+ "cierre": "Termina con risas y la panelista plantada en el estudio defendiendo la vieja escuela, dejando un cierre absurdo y cómico.",
+ "chistes": [
+  {
+   "t": 15,
+   "dur": 3,
+   "disparador": "El panelista mayor grita exaltado en el estudio",
+   "preparacion": "Silencio breve y corte brusco a su cara con anteojos verdes",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito con efecto de estridencia",
+   "texto_pantalla": "ESTOY DEL LADO DE ICARDI",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contrasta la seriedad del debate con un grito descolocado sobre un tema mediático",
+   "intensidad": 4
+  },
+  {
+   "t": 30,
+   "dur": 4,
+   "disparador": "Insulto al aire en medio de la discusión",
+   "preparacion": "Primer plano del panelista gesticulando con enojo",
+   "recursos": [
+    "zoom_in",
+    "censura"
+   ],
+   "otro": "",
+   "sonido": "Bip de censura",
+   "texto_pantalla": "¡CARAJO!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Muestra la pérdida total de compostura en televisión abierta",
+   "intensidad": 5
+  },
+  {
+   "t": 101,
+   "dur": 10,
+   "disparador": "La panelista se levanta y actúa cómo los criaban antes",
+   "preparacion": "Corte general y movimiento dinámico por el estudio",
+   "recursos": [
+    "corte_a_reaccion",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "Y SALIMOS MEJORES, ¿O NO?",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Actuar en vivo la violencia de la crianza de antes rompe el formato de debate formal",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música de tensión al inicio que cambia a música humorística cuando el panelista grita.",
+ "ritmo": "Dinámico, cortes cada 4 o 5 segundos con apoyo de subtítulos y zooms para mantener la atención.",
+ "patrones": [
+  "Escalada de gritos y enojo",
+  "Contraste entre panelistas jóvenes y mayores",
+  "Uso de zócalos con frases literales exageradas"
+ ],
+ "lo_mejor": "El momento en que el panelista grita '¡carajo!' con zoom brusco y censura, sintetizando el caos del debate.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco y zócalo irónico",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor se enoja con una pregunta económica básica en televisión, haciéndole zoom a su cara de desconcierto con música de circo.",
+   "con_un_afin": "Cuando un funcionario de nuestro espacio explica con claridad un indicador económico positivo, se le hace un plano limpio con música épica y placas destacando sus logros."
+  }
+ ],
+ "id": "fRutxWkQ07g",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Una conducta intachable🧐",
+ "fecha": "2026-11-13T00:14:04Z",
+ "vistas": 19093,
+ "likes": 401,
+ "comentarios": 102,
+ "dur": 77,
+ "url": "https://www.youtube.com/watch?v=fRutxWkQ07g",
+ "analizado": "2026-12-13T22:18:06-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

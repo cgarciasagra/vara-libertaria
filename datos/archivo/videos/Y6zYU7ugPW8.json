@@ -1,0 +1,117 @@
+{
+ "habla": true,
+ "contexto": "Entrevista callejera a Máximo Kirchner, Martín Insaurralde, Sergio Berni y Juliana Di Tullio, y acto de campaña de Unión por la Patria en Lomas de Zamora (2023).",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 16,
+   "dur": 4,
+   "texto": "Lo que pretendíamos en el 2019 no ha salido todo bien.",
+   "tema": "balance de gestion 2019",
+   "tipo": "defensa",
+   "dato": "admite que no salio todo bien",
+   "por_que_sirve": "reconoce el fracaso de la gestion de Alberto Fernandez y Cristina Kirchner que ellos mismos impulsaron.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 321,
+   "dur": 11,
+   "texto": "Por el acuerdo con el Fondo Monetario Internacional que Macri le dejó como un ancla para el desarrollo y para el progreso a la Argentina.",
+   "tema": "acuerdo con el FMI",
+   "tipo": "acusacion",
+   "dato": "acuerdo FMI como ancla",
+   "por_que_sirve": "omite que el propio gobierno de Alberto y Cristina amplio y renegocio con el FMI con Sergio Massa como ministro.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 348,
+   "dur": 6,
+   "texto": "Que no nos van a vencer ni esos ni ningún problema, porque estamos dispuestos a enfrentarlo.",
+   "tema": "enfrentar los problemas",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "contrasta con la hiperinflacion y el desastre economico que dejaron al final de su mandato en diciembre de 2023.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 509,
+   "dur": 6,
+   "texto": "Un punto de partida más cercano al 2015 para que la Argentina recupere su rumbo.",
+   "tema": "objetivo economico",
+   "tipo": "promesa",
+   "dato": "volver al 2015",
+   "por_que_sirve": "prometen volver a indicadores de 2015 cuando ya gobernaban y terminaron con cepo, inflacion y reservas rojas.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 532,
+   "dur": 5,
+   "texto": "Somos poquitos, 46 millones, pero en el octavo país en extensión del mundo.",
+   "tema": "poblacion de argentina",
+   "tipo": "dato",
+   "dato": "46 millones de habitantes",
+   "por_que_sirve": "dato de color generico para discursos tribuneros.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 714,
+   "dur": 10,
+   "texto": "El tema de por sí es un tema súper sensible y me parece que nada, que tenía un contenido emotivo muy importante el acto en sí.",
+   "tema": "emocion y sensibilidad",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "muestra a Massa intentando justificar el usopolitico de actos emotivos en plena crisis.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "juliana-di-tullio",
+   "t": 144,
+   "dur": 6,
+   "tipo": "tentada",
+   "que_pasa": "Juliana Di Tullio se rie y mira hacia un costado durante una entrevista nocturna en la calle.",
+   "por_que_da_gracia": "su expresion socarrona contrasta con la gravedad de los temas que supuestamente defienden.",
+   "fuerza": 4
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 398,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Máximo Kirchner sonríe de costado con los brazos apoyados en una valla rodeado de micrófonos.",
+   "por_que_da_gracia": "la sonrisa irónica mientras habla de la crisis económica que ellos mismos generaron.",
+   "fuerza": 4
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 708,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Sergio Massa levanta el pulgar desde la ventanilla baja de un auto oscuro mientras lo entrevistan.",
+   "por_que_da_gracia": "el clásico gesto de campaña forzado desde el asiento trasero de una camioneta oficial.",
+   "fuerza": 4
+  }
+ ],
+ "id": "Y6zYU7ugPW8",
+ "persona": "maximo-kirchner",
+ "titulo": "Entrevista para #fueradeagenda con Sergio Massa y Máximo Kirchner",
+ "canal": "Lautaro Maislin",
+ "fecha": "2023-07-02",
+ "vistas": 31,
+ "dur": 462,
+ "url": "https://www.youtube.com/watch?v=Y6zYU7ugPW8",
+ "analizado": "2026-12-14T00:24:54-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

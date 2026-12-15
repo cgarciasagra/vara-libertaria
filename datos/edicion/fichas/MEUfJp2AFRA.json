@@ -1,0 +1,101 @@
+{
+ "es_informe": true,
+ "tema": "El lanzamiento del muñeco de Ken inspirado en Lionel Messi",
+ "estructura": [
+  {
+   "t": 2,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la semana: Messi tiene su muñeco Ken."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Opiniones y críticas sobre el diseño y el parecido del juguete."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Debate sobre el precio internacional y los tatuajes del muñeco."
+  }
+ ],
+ "apertura": "Arranca con un graph llamativo de 'PRONTO' y música cómica para enganchar rápido al espectador con el bizarro tema.",
+ "cierre": "Cierra con una recopilación rápida de las opiniones del panel y un chiste visual final sobre el parecido.",
+ "chistes": [
+  {
+   "t": 8,
+   "dur": 3,
+   "disparador": "Un invitado reacciona sorprendido",
+   "preparacion": "Plano medio con gesto exagerado",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de sorpresa",
+   "texto_pantalla": "¡¿USTED LE VIO EL MUÑECO A MESSI?!",
+   "repeticions": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La reacción es desproporcionada para la noticia.",
+   "intensidad": 3
+  },
+  {
+   "t": 23,
+   "dur": 3,
+   "disparador": "Panelista corrigiendo un tape anterior",
+   "preparacion": "Primer plano hablando a cámara",
+   "recursos": [
+    "zoom_brusco",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "ninguno",
+   "texto_pantalla": "ESE NO ERA",
+   "repeticions": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Se corrige un error propio en vivo con seriedad.",
+   "intensidad": 2
+  },
+  {
+   "t": 53,
+   "dur": 4,
+   "disparador": "Crítica al diseño del muñeco",
+   "preparacion": "Zoom a la foto oficial del juguete con Messi",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "ninguno",
+   "sonido": "ninguno",
+   "texto_pantalla": "NO ESTÁ TAN PARECIDO",
+   "repeticions": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Se contrasta la fama de Messi con un muñeco mal logrado.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música pop alegre y juguetona de fondo, que cambia a tonos de suspenso o comedia en los momentos bizarros.",
+ "ritmo": "Cambios de plano y efectos cada 4 o 6 segundos, acelerándose hacia el final de cada bloque.",
+ "patrones": [
+  "Contraste entre la figura real de Messi y el muñeco feo",
+  "Uso constante de archivos bizarros de TV"
+ ],
+ "lo_mejor": "El momento en que mezclan al muñeco de Messi con sketchs viejos de la televisión argentina.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + zoom_in",
+   "en_nuestro_formato": "Se usa sobre un dirigente opositor que promete austeridad mientras se muestra con lujos: se hace zoom a su reloj o ropa con subtítulo irónico.",
+   "con_un_afin": "Si habla un diputado nuestro, se usa para remarcar la solidez de sus datos sin burlas."
+  }
+ ],
+ "id": "MEUfJp2AFRA",
+ "canal": "Bendita",
+ "titulo": "El Ken del pueblo | #Bendita Informe - El nueve",
+ "fecha": "2026-12-10T13:00:09Z",
+ "vistas": 584,
+ "likes": 13,
+ "comentarios": 0,
+ "dur": 184,
+ "url": "https://www.youtube.com/watch?v=MEUfJp2AFRA",
+ "analizado": "2026-12-14T00:22:00-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,120 @@
+{
+ "es_informe": true,
+ "tema": "La despedida de Messi de la selección argentina",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa y entrada al tema con tono epico y emocional"
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "Messi serio en la cancha y la locura de la gente por su despedida"
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Testimonios de ninos y adultos llorando y exaltados por el ultimo partido"
+  },
+  {
+   "t": 116,
+   "tramo": "escalada",
+   "que_pasa": "El momento de la salida al campo con fuegos artificiales y drones"
+  },
+  {
+   "t": 415,
+   "tramo": "remate",
+   "que_pasa": "Goles de Argentina y la exaltacion maxima del panel y la gente"
+  },
+  {
+   "t": 609,
+   "tramo": "cierre",
+   "que_pasa": "Debate en el piso sobre la magnitud del evento y si fue un exagero"
+  }
+ ],
+ "apertura": "Arranca con la cortina musical caracteristica del programa y titulos en pantalla con estetica de parque de diversiones mezclado con futbol, enganchando por la potencia emotiva del tema central.",
+ "cierre": "Termina con los panelistas discutiendo sobre si la despedida fue demasiado mediatica o un verdadero hito historico, cerrando con humor sobre la exageracion de los homenajes.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 4,
+   "disparador": "Messi con cara seria en la fila antes de cantar el himno",
+   "preparacion": "Plano cerrado al rostro de Messi con musica melodramatica",
+   "recursos": [
+    "zoom_in",
+    "musica_contraste",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Musica melodramatica de telenovela",
+   "texto_pantalla": "¡LA DESPEDIDA DE MESSI, UNA LOCURA!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contasta la seriedad del jugador con el titulo exagerado en pantalla",
+   "intensidad": 4
+  },
+  {
+   "t": 28,
+   "dur": 5,
+   "disparador": "Un nene llorando frente al movil diciendo que ama a Messi y pide perdon a su mama",
+   "preparacion": "El movilero entrevista a ninos exaltados en la calle",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Sonido de llanto exagerado",
+   "texto_pantalla": "¡AMO A MESSI, PERDÓN MAMÁ!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El fanatismo extremo del nene pidiendo perdon a su madre en vivo",
+   "intensidad": 5
+  },
+  {
+   "t": 146,
+   "dur": 3,
+   "disparador": "Nino pequeno llorando desconsoladamente en una silla roja",
+   "preparacion": "Recorte de video viral de nino llorando por futbol",
+   "recursos": [
+    "corte_a_archivo",
+    "efecto_sonido",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Llanto infantil editado",
+   "texto_pantalla": "LA ULTIMA VEZ DE MESSI",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Llevar el drama futbolero al paroxismo con un nino destruido emocionalmente",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica de telenovela, temas emotivos y cortinas pop adaptadas al ritmo comico del informe.",
+ "ritmo": "Cambios de plano y recursos cada 2 a 4 segundos, acelerandose notablemente en los tramos de testimonios callejeros.",
+ "patrones": [
+  "Contraste entre drama exagerado y la realidad cotidiana",
+  "Uso de archivos virales exagerando reacciones",
+  "Graficos sobreimpresos comicos"
+ ],
+ "lo_mejor": "La combinacion de las reacciones callejeras de los ninos llorando con la musica dramatica de fondo.",
+ "traslado": [
+  {
+   "recurso": "zoom_in + subtitulo_ironico",
+   "en_nuestro_formato": "Zoom a un dirigente opositor diciendo que la economia esta destruida mientras se cruza de brazos con cara de pocos amigos.",
+   "con_un_afin": "Mostrar a un funcionario nuestro explicando un logro economico con datos claros y graficos limpios."
+  }
+ ],
+ "id": "WEt9BjJi8b0",
+ "canal": "Bendita",
+ "titulo": "Último baile | #Bendita Informe - El nueve",
+ "fecha": "2026-10-08T13:00:04Z",
+ "vistas": 1571,
+ "likes": 21,
+ "comentarios": 0,
+ "dur": 617,
+ "url": "https://www.youtube.com/watch?v=WEt9BjJi8b0",
+ "analizado": "2026-12-14T00:19:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

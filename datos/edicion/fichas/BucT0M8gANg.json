@@ -1,0 +1,86 @@
+{
+ "es_informe": true,
+ "tema": "Discusión sobre la visita del Papa a Argentina",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del debate en el panel sobre la visita papal y las dudas de Tamara"
+  },
+  {
+   "t": 20,
+   "tramo": "escalada",
+   "que_pasa": "Horacio defiende con enojo la figura del Papa y cruza a Tamara"
+  },
+  {
+   "t": 125,
+   "tramo": "remate",
+   "que_pasa": "Horacio confiesa hace cuánto no va a misa y el panel estalla"
+  }
+ ],
+ "apertura": "Arranca directamente con la frase picante de Tamara y el panel cruzándola, generando intriga inmediata.",
+ "cierre": "Termina con el remate cómico de Horacio confesando su última comunión, dejando al panel en risas.",
+ "chistes": [
+  {
+   "t": 21,
+   "dur": 8,
+   "disparador": "No voy a aceptar la falta de respeto a la presencia del Papa",
+   "preparacion": "Primer plano cerrado de Horacio poniéndose serio y gesticulando con enojo",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Efecto de bocina o golpe bajo",
+   "texto_pantalla": "NO VOY A ACEPTAR LA FALTA DE RESPETO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La indignación desmedida por un tema menor de televisión",
+   "intensidad": 4
+  },
+  {
+   "t": 128,
+   "dur": 5,
+   "disparador": "Fui a misa hace 30 años, me tomé la primera comunión...",
+   "preparacion": "Horacio contando sus antecedentes religiosos con total seriedad ante la risa de todos",
+   "recursos": [
+    "zoom_brusco",
+    "corte_a_reaccion",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas del estudio y música juguetona",
+   "texto_pantalla": "30 AÑOS",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Se pone en defensor intransigente de la Iglesia pero no practica desde hace décadas",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre de programa de espectáculos al inicio, efectos breves de golpe en los remates.",
+ "ritmo": "Cambios de plano y subtitulado rápido cada 3-5 segundos, manteniendo el dinamismo.",
+ "patrones": [
+  "Contraste entre la defensa pomposa y la confesión personal patética",
+  "Escalada de enojo del panelista"
+ ],
+ "lo_mejor": "El momento en que Horacio enumera sus comuniones y casamientos por iglesia con total honestidad brutal.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con subtitulado exagerado y efecto de sonido",
+   "en_nuestro_formato": "Usarlo cuando un dirigente opositor niega la inflación actual, haciendo zoom a su cara mientras dice una frase absurda con un contador de 'mentiras'.",
+   "con_un_afin": "Usarlo con un diputado propio para destacar un proyecto económico aprobado, congelando la imagen en un gesto triunfal con música épica."
+  }
+ ],
+ "id": "BucT0M8gANg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Chicos católicos🛐",
+ "fecha": "2026-10-28T00:46:31Z",
+ "vistas": 3509,
+ "likes": 96,
+ "comentarios": 28,
+ "dur": 112,
+ "url": "https://www.youtube.com/watch?v=BucT0M8gANg",
+ "analizado": "2026-12-14T02:00:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

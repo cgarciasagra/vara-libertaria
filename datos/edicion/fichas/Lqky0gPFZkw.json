@@ -1,0 +1,67 @@
+{
+ "es_informe": true,
+ "tema": "El invitado recuerda su pasado rockero",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "El entrevistado arranca contando anécdotas con Charly García."
+  },
+  {
+   "t": 8,
+   "tramo": "desarrollo",
+   "que_pasa": "Muestra fotos de archivo tocando el piano con Charly."
+  },
+  {
+   "t": 11,
+   "tramo": "remate",
+   "que_pasa": "Sigue enumerando músicos famosos con los que se juntaba."
+  }
+ ],
+ "apertura": "Arranca directo en blanco y negro con el invitado hablando con seriedad y entusiasmo sobre Charly García, generando intriga con las fotos de época.",
+ "cierre": "Cierra con una reflexión sobre su intensa rutina nocturna y diurna, dejando una imagen de eterno bohemio.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 5,
+   "disparador": "Se queda tocándome los Beatles entero...",
+   "preparacion": "Foto de Charly tocando el piano en blanco y negro.",
+   "recursos": [
+    "filtro_color",
+    "corte_a_archivo"
+   ],
+   "otro": "",
+   "sonido": "Música nostálgica de piano",
+   "texto_pantalla": "Me juntaba con Charly",
+   "repeticiones": 0,
+   "funcion": "nostalgia",
+   "por_que_da_gracia": "Ilustra de manera directa la anécdota con una foto de archivo muy representativa.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música suave de fondo tipo charla de late night que sube de volumen en los momentos emotivos.",
+ "ritmo": "Cambios de plano cada 4 o 5 segundos alternando entre el estudio en color y el archivo en blanco y negro.",
+ "patrones": [
+  "Contraste entre el relato actual y la foto de archivo",
+  "Listado de famosos en escalada"
+ ],
+ "lo_mejor": "El paso fluido del relato en estudio a la foto de archivo en blanco y negro de Charly García tocando el piano.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo + filtro_color",
+   "en_nuestro_formato": "Mostrar a un ministro opositor diciendo hoy una cosa y cruzarlo con un archivo en blanco y negro de hace dos años diciendo exactamente lo opuesto.",
+   "con_un_afin": "Usar el archivo de un diputado oficialista votando una ley clave para contrastar con la incoherencia del bloque opositor."
+  }
+ ],
+ "id": "Lqky0gPFZkw",
+ "canal": "Bendita",
+ "titulo": "#BenditoStream | El recuerdo de su relación con el rock 🎸",
+ "fecha": "2025-08-11T19:00:17Z",
+ "vistas": 123571,
+ "likes": 2012,
+ "comentarios": 39,
+ "dur": 59,
+ "url": "https://www.youtube.com/watch?v=Lqky0gPFZkw",
+ "analizado": "2026-12-13T22:12:02-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

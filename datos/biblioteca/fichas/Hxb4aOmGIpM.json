@@ -1,0 +1,127 @@
+{
+ "tema": "Cristina Fernández de Kirchner saluda a la militancia desde su balcón",
+ "es_politico": true,
+ "gancho": {
+  "texto": "Al grito de a volver a volver vamos a volver salió Cristina Fernández de Kirchner al balcón",
+  "visual": "Cristina saludando desde el balcón con camisa morada",
+  "tipo": "otro",
+  "por_que_engancha": "Genera expectativa inmediata sobre la figura política y la reacción de la militancia"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Cristina Kirchner saluda desde el balcón al grito de la militancia."
+  },
+  {
+   "seg": 10,
+   "funcion": "contexto",
+   "que_pasa": "Mencionan la ubicación exacta en San José y Humberto Primo en el Día de la Militancia."
+  },
+  {
+   "seg": 30,
+   "funcion": "prueba",
+   "que_pasa": "Toma abierta de la calle colmada de militantes con banderas argentinas y carteles."
+  },
+  {
+   "seg": 50,
+   "funcion": "cierre",
+   "que_pasa": "Cristina continúa saludando efusivamente a ambos lados de la calle."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 60,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "narración periodística en off, firme y descriptiva"
+ },
+ "recursos": [
+  "zócalo institucional C5N",
+  "toma desde la calle hacia el balcón",
+  "bandera argentina colgada en el balcón"
+ ],
+ "tono": "periodístico y militante",
+ "remate": "Mientras una multitud canta tanto y aplaude la ovación tanto por la calle San José como así también por la calle Humberto Primo",
+ "que_comentan": "Apoyo incondicional a Cristina, pedidos de retorno, reclamos por la situación económica y cuestionamientos a la justicia.",
+ "formula": "figura política convocante + movilización popular + cobertura periodística en vivo",
+ "por_que_funciono": [
+  "El carisma y la figura de Cristina Kirchner generan alto interés.",
+  "La movilización masiva en el Día de la Militancia moviliza emociones.",
+  "El contraste con la cobertura habitual de medios opositores."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Al grito de a volver a volver vamos a volver, salió Cristina Fernández de Kirchner al balcón de San José 1111, saluda a la militancia, canta con la militancia aquí en San José y Humberto Primo. [0:17] Desde esta tarde se están concentrando en la esquina de San José y Alsina, en el barrio porteño de Constitución, hoy 17 de noviembre, día de la militancia. [0:28] Se recuerda el regreso del expresidente Juan Domingo Perón ya por 1972, que fue recibido por Ruchi en Ezeiza. [0:37] Y va a haber un acto en la Federación Argentina de Box, hoy 17 de noviembre, día de la militancia, allí en la calle Castro Barros y Rivadavia. [0:46] La expresidenta saluda con ambos brazos mientras una multitud canta tanto y aplaude la ovación tanto por la calle San José como así también por la calle Humberto Primo. [1:08] Hace unos cinco minutos aproximadamente o algo más que la expresidenta está saludando desde el balcón ubicado en la esquina. [1:16] La gente emocionada, la mira, la saluda, las miradas están, se intercambian entre la militancia y la gente.",
+ "afirmaciones": [
+  {
+   "texto": "Cristina Fernández de Kirchner salió al balcón de San José 1111",
+   "quien": "Cronista de C5N",
+   "minuto": "0:06",
+   "dato": "San José 1111",
+   "se_puede_contrastar": true,
+   "con_que": "registros de la dirección del domicilio"
+  },
+  {
+   "texto": "Hoy 17 de noviembre es el día de la militancia y se recuerda el regreso de Juan Domingo Perón en 1972",
+   "quien": "Cronista de C5N",
+   "minuto": "0:25",
+   "dato": "17 de noviembre de 1972",
+   "se_puede_contrastar": true,
+   "con_que": "archivos históricos nacionales"
+  }
+ ],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "La reaparición pública de Cristina Kirchner en su balcón saludando a los militantes.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes y votantes opositores o críticos",
+    "que_los_enoja": "La situación económica actual y el apoyo a figuras cuestionadas judicialmente",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Cuestionan la corrupción y contraponen la situación económica con gestiones anteriores.",
+  "pelea": "Discusión sobre la honestidad, la situación socioeconómica y las causas judiciales de la expresidenta.",
+  "palabras_del_publico": [
+   "Volvé Cristina",
+   "tenemos Hambre",
+   "Cristina libre",
+   "Cristina inocente",
+   "viva perón",
+   "Todos con vos Reina",
+   "mi jefa me robó mi corazón"
+  ],
+  "que_se_comparte": "El saludo desde el balcón y las muestras de afecto de la militancia.",
+  "humor": "Ironías sobre la situación judicial y comparaciones con la gestión actual."
+ },
+ "miniatura": {
+  "texto": "Cristina Kirchner saludó a la militancia",
+  "palabras": 5,
+  "cara": "Cristina Kirchner sonriendo",
+  "encuadre": "plano medio desde el balcón",
+  "colores": "morado, blanco y negro",
+  "recursos": [
+   "logo del canal C5N",
+   "zócalo institucional"
+  ],
+  "por_que_hace_tocar": "Genera intriga sobre el estado actual de Cristina Kirchner y la magnitud de la movilización."
+ },
+ "id": "Hxb4aOmGIpM",
+ "canal": "C5N",
+ "canal_id": "UCFgk2Q2mVO1BklRQhSv6p0w",
+ "bando": "opositor",
+ "titulo": "Cristina Kirchner saludó a la militancia",
+ "fecha": "2026-11-17T22:52:20Z",
+ "vistas": 32355,
+ "likes": 1745,
+ "comentarios": 236,
+ "dur": 89,
+ "formato": "corto",
+ "x": 4.97,
+ "x_debate": 3.78,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=Hxb4aOmGIpM",
+ "analizado": "2026-12-12T03:08:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "Entrevista radial en AM 750 (La mañana con Víctor H. Morales), 15 de marzo de 2023, durante la gestión de Victoria Tolosa Paz como Ministra de Desarrollo Social en el gobierno de Alberto Fernández.",
+ "dichos": [
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 20,
+   "dur": 15,
+   "texto": "Lo importante no es nuestra vida, sino la vida de todos y cada uno de los que necesitan claramente el acompañamiento del Estado y del ministerio para poder salir de la pobreza.",
+   "tema": "Ayuda del Estado",
+   "tipo": "defensa",
+   "dato": "Necesidad de acompañamiento estatal",
+   "por_que_sirve": "Muestra la autopercepción de asistencia permanente que luego fue criticada por el aumento de la pobreza.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 106,
+   "dur": 10,
+   "texto": "El ministerio el 22 de noviembre, Víctor Hugo, estableció un mecanismo para tener certeza sobre la política más importante en materia de inclusión laboral, que es el Potenciar Trabajo.",
+   "tema": "Potenciar Trabajo",
+   "tipo": "dato",
+   "dato": "Mecanismo del 22 de noviembre para Potenciar Trabajo",
+   "por_que_sirve": "Se contrasta con las bajas y auditorías que el programa sufrió posteriormente.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 299,
+   "dur": 15,
+   "texto": "Liquidar el 50% en el mes de febrero a 154,000, y algunos titulares dijeron baja en 154,000. No bajamos esos planes, les liquidamos el 50%.",
+   "tema": "Baja de planes",
+   "tipo": "defensa",
+   "dato": "154.000 planes liquidados al 50%",
+   "por_que_sirve": "Evidencia la discusión sobre la suspensión y validación de identidad en los planes sociales.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 826,
+   "dur": 12,
+   "texto": "No somos un gobierno que busque en este ordenamiento de la política social dejar a nadie afuera a quien le corresponda la asistencia del ministerio.",
+   "tema": "Asistencia social",
+   "tipo": "promesa",
+   "dato": "No dejar afuera a nadie que corresponda",
+   "por_que_sirve": "Contrasta con la masiva baja de beneficiarios que se dio tras las auditorías.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "victoria-tolosa-paz",
+   "t": 200,
+   "dur": 4,
+   "tipo": "trabada",
+   "que_pasa": "La ministra se traba levemente al explicar los pagos y validaciones de identidad.",
+   "por_que_gracia": "Muestra un pequeño titubeo al dar cifras complejas de planes sociales.",
+   "fuerza": 2
+  }
+ ],
+ "id": "j9pIOG8zaYY",
+ "persona": "victoria-tolosa-paz",
+ "titulo": "todo acerca de la quita de planes (VHM , entrevista a Victoria Tolosa Paz)",
+ "canal": "depredador de cipayos",
+ "fecha": "2023-03-15",
+ "vistas": 281,
+ "dur": 723,
+ "url": "https://www.youtube.com/watch?v=j9pIOG8zaYY",
+ "analizado": "2026-12-14T20:01:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

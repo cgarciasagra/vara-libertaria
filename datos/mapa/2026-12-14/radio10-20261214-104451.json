@@ -1,0 +1,44 @@
+{
+"id": "radio10-20261214-104451",
+"fecha": "2026-12-14T10:44:51-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 10:44",
+"resumen": "En este tramo de Radio 10 se informa sobre el caso de inseguridad y violencia en San Fernando con el niño baleado Ramiro Sosa, y posteriormente se analiza la derrota del sector opositor y macrista en las elecciones del Club Independiente, con el triunfo de Luciano Nakis.",
+"hablantes": [
+"el conductor",
+"la columnista (Norita Costa)",
+"el columnista (Diego Arbili)"
+],
+"argumentos": [
+{
+"tesis": "La derrota en el Club Independiente marca el fin de la influencia macrista en las instituciones.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"ganó Luciano Nacchi"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:09",
+"fin": "19:28",
+"quien": "el conductor",
+"cita": "Ayer pasó algo muy importante en el Club Independiente. Se terminó casi como el último refugio institucional maquerista. se cayó la conducción y se cayó el muñeco de torta que le han puesto los macristas para continuar en poder del club atlético independiente ganó Luciano Nacchi",
+"tipo": "chicana",
+"tema": "Elecciones en el Club Independiente",
+"por_que_explota": "El conductor arremete contra el macrismo usando descalificaciones personales sobre la gestión en Independiente, generando animosidad política en un ámbito deportivo.",
+"respuesta_posible": "Los socios votaron en libertad y eligieron una nueva conducción sin necesidad de partidizar la política nacional.",
+"nota": 6,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1149.0,
+"fin_s": 1168.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

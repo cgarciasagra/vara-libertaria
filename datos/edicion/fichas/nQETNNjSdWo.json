@@ -1,0 +1,84 @@
+{
+ "es_informe": true,
+ "tema": "Opinión sobre adicciones y muertes en TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Invitado habla de su experiencia con adicciones"
+  },
+  {
+   "t": 16,
+   "tramo": "desarrollo",
+   "que_pasa": "Panorámica del estudio y comentarios del invitado"
+  },
+  {
+   "t": 33,
+   "tramo": "remate",
+   "que_pasa": "Interrupción de panelistas sobre la justicia y Maradona"
+  }
+ ],
+ "apertura": "Arranca con un invitado hablando serio sobre adicciones, pero los subtítulos grandes en pantalla y la música de fondo generan contraste humorístico inmediato.",
+ "cierre": "Termina con una discusión cruzada sobre Maradona y la justicia, con chicanas editadas rápido.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "Invitado habla de diez años dedicados a recuperar gente con adicciones",
+   "preparacion": "Primer plano del invitado con logo de Bendita sobre la cabeza",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de fondo",
+   "texto_pantalla": "DEDICO A RECUPERAR GENTE CON ADICCIONES",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El logo animado sobre la cabeza de la persona seria genera contraste absurdo.",
+   "intensidad": 3
+  },
+  {
+   "t": 16,
+   "dur": 4,
+   "disparador": "Invitado menciona la espiral en la que entra el adicto",
+   "preparacion": "Plano general de la mesa y gato chino dorado de la suerte en primer plano",
+   "recursos": [
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "Efecto de sonido breve",
+   "texto_pantalla": "ENTRA EN UNA ESPIRAL",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Aparece un gato de la suerte dorado en la mesa sin venir a cuento.",
+   "intensidad": 2
+  }
+ ],
+ "musica": "Música instrumental de fondo estilo programa de entretenimientos, constante.",
+ "ritmo": "Cambios visuales cada 3 a 5 segundos con subtítulos dinámicos de alto impacto.",
+ "patrones": [
+  "Uso masivo de subtítulos en mayúsculas estilo TikTok",
+  "Inserción de elementos gráficos sobre la mesa",
+  "Cortes de reacción rápida"
+ ],
+ "lo_mejor": "La aparición repentina del gato de la suerte en la mesa mientras se habla de un tema trágico.",
+ "traslado": [
+  {
+   "recurso": "grafico_sobreimpreso",
+   "en_nuestro_formato": "Poner un cartel de 'Lado B' o un sticker de un billete rompiéndose cada vez que un dirigente opositor habla de ajuste.",
+   "con_un_afin": "Si habla un diputado libertario, poner gráficos dorados de aprobación o pulgares arriba para validarlo y destacar su gestión."
+  }
+ ],
+ "id": "nQETNNjSdWo",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Toca bancar 🫡",
+ "fecha": "2026-04-23T15:00:59Z",
+ "vistas": 25007,
+ "likes": 458,
+ "comentarios": 17,
+ "dur": 54,
+ "url": "https://www.youtube.com/watch?v=nQETNNjSdWo",
+ "analizado": "2026-12-13T22:17:01-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

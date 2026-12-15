@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Discusión futbolera y polémica arbitral en el panel",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema de la polémica del superclásico."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Cruce entre los panelistas sobre el arbitraje de Boca y River."
+  },
+  {
+   "t": 25,
+   "tramo": "escalada",
+   "que_pasa": "Intervención de Daniel Gómez Rinaldi defendiendo a Boca."
+  },
+  {
+   "t": 45,
+   "tramo": "remate",
+   "que_pasa": "Chicana final y cierre con monigote animado."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Conclusión humorística del debate futbolero."
+  }
+ ],
+ "apertura": "Arranca con gritos y acusaciones cruzadas sobre el fraude en el partido, usando subtitulado rápido para enganchar al espectador desde el segundo cero.",
+ "cierre": "Termina con una chicana sobre los colores de los equipos y un monigote animado festejando, dejando el remate en boca del panelista más polémico.",
+ "chistes": [
+  {
+   "t": 2,
+   "dur": 3,
+   "disparador": "Acusaciones de fraude y robo arbitral",
+   "preparacion": "Plano cerrado al panelista gesticulando exaltado",
+   "recursos": [
+    "cartel",
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de risas de fondo",
+   "texto_pantalla": "ESTAFARON A RIVER",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "El énfasis exagerado del panelista con música y texto grande resalta la opereta futbolera.",
+   "intensidad": 4
+  },
+  {
+   "t": 23,
+   "dur": 5,
+   "disparador": "Análisis sesgado del periodista",
+   "preparacion": "Aparición de un monigote con anteojos en primer plano",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "muñeco animado superpuesto",
+   "sonido": "sonido de bocina cómica",
+   "texto_pantalla": "ANDY",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La inserción del avatar animado imitando las reacciones del panelista desacredita su análisis con humor.",
+   "intensidad": 5
+  },
+  {
+   "t": 124,
+   "dur": 3,
+   "disparador": "Festejo del monigote hincha de Boca",
+   "preparacion": "Primer plano del muñeco levantando los brazos",
+   "recursos": [
+    "efecto_sonido",
+    "voz_modificada"
+   ],
+   "otro": "ninguno",
+   "sonido": "grito de gol agudo",
+   "texto_pantalla": "¡BOCA!",
+   "repeticiones": 1,
+   "funcion": "remate",
+   "por_que_da_gracia": "El monigote festeja descaradamente desatando la furia del panel.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música alegre y de programa de entretenimientos al inicio, con efectos de sonido puntuales en los remates.",
+ "ritmo": "Cambios de plano y efectos visuales cada 3 a 5 segundos, acelerando hacia los cruces más fuertes.",
+ "patrones": [
+  "Contraste entre la seriedad del análisis y los avatares animados ridiculizando al panelista",
+  "Uso constante de carteles con texto en pantalla para remarcar frases"
+ ],
+ "lo_mejor": "La aparición del monigote animado (Andy) que interrumpe y cuestiona los argumentos del panelista en tiempo real.",
+ "traslado": [
+  {
+   "recurso": "grafico_sobreimpreso y subtitulo_ironico",
+   "en_nuestro_formato": "Superponer un monigote o contador de mentiras cada vez que un dirigente opositor hable sobre la economía.",
+   "con_un_afin": "Usar el gráfico sobreimpreso para aplaudir o sumar datos positivos cuando hable un diputado oficialista afín."
+  }
+ ],
+ "id": "ntfTcqJ5ADQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | El análisis que necesitabas, mi amor⚽️",
+ "fecha": "2026-11-03T01:16:13Z",
+ "vistas": 4818,
+ "likes": 127,
+ "comentarios": 10,
+ "dur": 100,
+ "url": "https://www.youtube.com/watch?v=ntfTcqJ5ADQ",
+ "analizado": "2026-12-13T22:53:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

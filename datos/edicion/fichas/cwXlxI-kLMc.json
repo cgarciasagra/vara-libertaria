@@ -1,0 +1,92 @@
+{
+ "es_informe": true,
+ "tema": "Guerra mediatica de Graciela Alfano contra Susana y Lorna",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del informe sobre las declaraciones de Alfano."
+  },
+  {
+   "t": 23,
+   "tramo": "desarrollo",
+   "que_pasa": "Declaraciones cruzadas de Graciela Alfano y sus criticas."
+  },
+  {
+   "t": 120,
+   "tramo": "escalada",
+   "que_pasa": "Agravamiento de los cruces y menciones a pedidos de disculpas."
+  },
+  {
+   "t": 298,
+   "tramo": "remate",
+   "que_pasa": "Cierre del informe con reflexiones humoristicas sobre los dichos de Alfano."
+  }
+ ],
+ "apertura": "Arranca con musica e imagenes dinamicas del programa y titulos picantes sobre los enfrentamientos de Graciela Alfano.",
+ "cierre": "Termina con una recopilacion de frases ironicas de Alfano y el remate del locutor en off.",
+ "chistes": [
+  {
+   "t": 35,
+   "dur": 15,
+   "disparador": "La comparacion del rifle de Alfano buscando enemigos.",
+   "preparacion": "Se muestra a Alfano rodeada de recortes mientras el locutor relata la busqueda de objetivos.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Disparos y musica de tension",
+   "texto_pantalla": "¡Alfano disparó contra todos!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Convierte una discusion farandulera en una operacion militar.",
+   "intensidad": 4
+  },
+  {
+   "t": 215,
+   "dur": 15,
+   "disparador": "El enfoque en la mira de un francotirador sobre los personajes.",
+   "preparacion": "Mira telescopica apuntando a diferentes figuras televisivas.",
+   "recursos": [
+    "filtro_color",
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de fusil y mira",
+   "texto_pantalla": "A QUIÉN VA A BAJAR ALFANO",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Grafica literal y exageradamente la beligerancia mediatica.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica y incidental de suspenso que varia segun el tono ironico del informe.",
+ "ritmo": "Alto, cambios de plano y recursos visuales cada 5 a 10 segundos.",
+ "patrones": [
+  "Uso de mira de francotirador para ilustrar peleas mediatizas",
+  "Contraste entre archivo antiguo y declaraciones actuales",
+  "Voz en off exagerada y dramatizada"
+ ],
+ "lo_mejor": "La transicion de la mira telescopica apuntando a distintos famosos durante todo el informe.",
+ "traslado": [
+  {
+   "recurso": "Mira telescopica y archivo",
+   "en_nuestro_formato": "Apunta con la mira a un dirigente opositor que cambia de discurso sobre la economia.",
+   "con_un_afin": "Mostrar con un archivo impecable como nuestro ministro acerto en las medidas economicas frente a las criticas."
+  }
+ ],
+ "id": "cwXlxI-kLMc",
+ "canal": "Bendita",
+ "titulo": "No se salva nadie | #Bendita Informe - El nueve",
+ "fecha": "2026-12-08T13:00:21Z",
+ "vistas": 1061,
+ "likes": 8,
+ "comentarios": 0,
+ "dur": 297,
+ "url": "https://www.youtube.com/watch?v=cwXlxI-kLMc",
+ "analizado": "2026-12-14T00:20:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,106 @@
+{
+ "tema": "Javier Milei ironizó sobre el nivel de consumo con videos del fin de semana largo",
+ "es_politico": true,
+ "gancho": {
+  "texto": "En las últimas horas el presidente Javier Milei compartió dos videos en redes sociales respecto al fin de semana",
+  "visual": "Conductora en estudio hablando a cámara con placa inferior sobre el tema",
+  "tipo": "conflicto",
+  "por_que_engancha": "Introduce inmediatamente una polémica directa entre el Presidente y la oposición o los medios sobre la situación económica real."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Presentación del tema: Milei compartió videos sobre el consumo en el fin de semana."
+  },
+  {
+   "seg": 9,
+   "funcion": "prueba",
+   "que_pasa": "Se muestran los videos de Mar del Plata y la apertura de un supermercado en Misiones."
+  },
+  {
+   "seg": 27,
+   "funcion": "contexto",
+   "que_pasa": "Explicación del debate actual sobre el consumo de los argentinos y la falta de datos oficiales."
+  },
+  {
+   "seg": 43,
+   "funcion": "remate",
+   "que_pasa": "Captura del tuit de Milei festejando los videos y cierre sobre la temporada de verano."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 61,
+  "cortes_por_10s": 2,
+  "texto_in_pantalla": true,
+  "subtitulos": false,
+  "voz": "Ágil, periodística, neutra"
+ },
+ "recursos": [
+  "placa inferior con título",
+  "fragmentos de videos de redes",
+  "captura de tuit de Javier Milei",
+  "pantalla dividida"
+ ],
+ "tono": "Informativo y analítico",
+ "remate": "El gobierno festeja estos videos y este movimiento de gente y de consumo de cara a la temporada de verano.",
+ "que_comentan": "Dividido entre quienes defienden que hay consumo y quienes dicen que la gente va por necesidad, ofertas o curiosidad, mencionando ajuste a jubilados y pymes cerradas.",
+ "formula": "video viral del presidente + debate sobre la realidad económica + división de opiniones en el público",
+ "por_que_funciono": "Toca un tema hiper sensible (la economía de bolsillo vs. los números oficiales), utiliza material visual directo de redes del presidente y genera debate inmediato entre optimistas y críticos.",
+ "chicanas": [],
+ "transcripcion": "[0:00] En las últimas horas el presidente Javier Milei compartió dos videos en redes sociales respecto al fin de semana [0:07] en medio de la discusión sobre el nivel de consumo. [0:09] Este video que estamos viendo en pantalla es Mar del Plata, [0:14] y el otro es de Misiones, la apertura de un supermercado mayorista. [0:20] El presidente los compartió y en uno de ellos puso '¿Esto será consumo?' [0:25] Bueno, una ironía por parte del presidente respecto a todo el debate que existe hoy sobre el nivel de consumo de los argentinos en un fin de semana con movimientos muy importantes sobre todo en la costa argentina, Mar del Plata, las playas, [0:39] sobre el que todavía no hay datos oficiales. [0:42] Recién hoy quizás cambie una de las cámaras empresarias [0:46] va a dar a conocer datos sobre cantidad de turistas que se movieron durante el fin de semana largo en el país, [0:52] pero el gobierno festeja estos videos, este movimiento de gente y de consumo de cara a la temporada de verano 2026-2027.",
+ "publico": {
+  "que_dispara": "El debate sobre si hay consumo real o si la gente va a los mayoristas y a la costa por necesidad, ofertas o curiosidad.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Sectores críticos y jubilados",
+    "que_los_enoja": "Que se muestre un sector con plata o una inauguración como si fuera la realidad de todo el país mientras caen las ventas, cierran pymes y sufren los jubilados.",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Argumentan que la gente va a los mayoristas para estirar el sueldo o a las inauguraciones por curiosidad y comida gratis, no por bonanza económica.",
+  "pelea": "Si las imágenes de aglomeraciones reflejan una economía en recuperación o si son solo casos aislados/espejitos de colores frente a la recesión.",
+  "palabras_del_publico": [
+   "consumo",
+   "jubilados",
+   "ofertas",
+   "pymes",
+   "turistas",
+   "mayorista",
+   "mentiroso"
+  ],
+  "que_se_compartte": "La discusión sobre si el consumo en un shopping o supermercado mayorista representa a toda la Argentina.",
+  "humor": "Ironías sobre el relato oficial y comparaciones con gobiernos anteriores haciendo lo mismo."
+ },
+ "miniatura": {
+  "texto": "¡Eslatado! Porque abrió un supermercado mayorista en Misiones y estaba colapsado de gente.",
+  "palabras": 13,
+  "cara": "Javier Milei sonriendo con el puño en alto",
+  "encuadre": "Pantalla dividida con tuit de Milei arriba y video de gente abajo",
+  "colores": "Azul, blanco y negro",
+  "recursos": [
+   "captura de tuit",
+   "logo A24",
+   "imagen de la multitud"
+  ],
+  "por_que_hace_tocar": "Genera contraste inmediato entre la postura desafiante del presidente y la imagen de multitudes en un supermercado."
+ },
+ "id": "kL8qRQ0DIHo",
+ "canal": "A24",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "MILEI IRONIZÓ SOBRE EL CONSUMO CON VIDEOS DEL FIN DE SEMANA",
+ "fecha": "2026-12-08T13:07:29Z",
+ "vistas": 33135,
+ "likes": 768,
+ "comentarios": 201,
+ "dur": 63,
+ "formato": "corto",
+ "x": 4.76,
+ "x_debate": 4.38,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=kL8qRQ0DIHo",
+ "analizado": "2026-12-12T14:38:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

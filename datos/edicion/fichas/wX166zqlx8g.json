@@ -1,0 +1,69 @@
+{
+ "es_informe": true,
+ "tema": "Wanda e Icardi en la mira de la mesa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema sobre Wanda Nara y Mauro Icardi con opiniones cruzadas."
+  },
+  {
+   "t": 30,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate del panel sobre la exposición de los hijos y la responsabilidad de los padres."
+  },
+  {
+   "t": 58,
+   "tramo": "cierre",
+   "que_pasa": "Consejo final sobre terapia familiar y análisis de la situación mediática."
+  }
+ ],
+ "apertura": "Arranca con un primer plano intenso y rápido cambio de interlocutores, enganchando mediante la exageración de la discusión.",
+ "cierre": "Termina con una reflexión seria pero editada con ritmo constante para mantener la atención del espectador.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 3,
+   "disparador": "Opinión sobre la normalidad de Wanda e Icardi",
+   "preparacion": "Primer plano en blanco y negro con subtítulos grandes resaltando la frase",
+   "recursos": [
+    "filtro_color",
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "música de fondo de debate televisivo",
+   "texto_pantalla": "SON PERSONAS MEDIANAMENTE NORMALES",
+   "repeticiones": 0,
+   "funcion": "ironia",
+   "por_que_da_gracia": "Contrasta la calificación de 'normales' con el historial mediático de la pareja.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Música clásica de programas de espectáculos de fondo, manteniendo tensión y ritmo.",
+ "ritmo": "Cambios visuales cada 2 a 4 segundos mediante cortes rápidos y subtitulado dinámico.",
+ "patrones": [
+  "Uso constante de subtítulos resaltados en pantalla",
+  "Alternancia de planos entre panelistas",
+  "Primeros planos cerrados para enfatizar frases"
+ ],
+ "lo_mejor": "El uso del filtro de blanco y negro combinado con subtítulos en momentos clave de la oratoria.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico con filtro_color",
+   "en_nuestro_formato": "Aplicarlo a un discurso económico de un opositor diciendo que 'todo va bien' mientras se muestran datos en contra con subtítulos irónicos.",
+   "con_un_afin": "Usar la misma edición pero con un funcionario oficialista para resaltar un logro de gestión con gráficos limpios y sin filtros burlones."
+  }
+ ],
+ "id": "wX166zqlx8g",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Wanda e Icardi, en la mira de la mesa",
+ "fecha": "2026-11-10T13:30:16Z",
+ "vistas": 3082,
+ "likes": 61,
+ "comentarios": 9,
+ "dur": 109,
+ "url": "https://www.youtube.com/watch?v=wX166zqlx8g",
+ "analizado": "2026-12-14T02:01:32-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

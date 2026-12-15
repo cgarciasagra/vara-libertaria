@@ -1,0 +1,156 @@
+{
+ "tema": "Crítica a Javier Milei por escribir y mostrar libros durante su mandato presidencial",
+ "es_politico": true,
+ "gancho": {
+  "texto": "YA NO SABEN COMO HACER PARA QUE NO SE BROTE, INCREÍBLE QUE ESTE TIPO SEA PRESIDENTE",
+  "visual": "Pantalla dividida con Javier Milei hablando y Ernesto Tenembaum en radio con auriculares",
+  "tipo": "indignacion",
+  "por_que_engancha": "Combina una frase en texto muy agresiva e indignante en el título/banner inferior con la imagen de un referente opositor burlándose en vivo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Tenembaum introduce el tema burlándose de los libros que muestra Milei."
+  },
+  {
+   "seg": 23,
+   "funcion": "contexto",
+   "que_pasa": "Tenembaum relata cómo consiguió los libros y las contradicciones en el tamaño."
+  },
+  {
+   "seg": 67,
+   "funcion": "prueba",
+   "que_pasa": "Muestran el video bizarro del libro tirado en la cama con lomo fino."
+  },
+  {
+   "seg": 110,
+   "funcion": "remate",
+   "que_pasa": "Comentarios irónicos en el estudio sobre si le hicieron los libros con letras gigantes para que parezcan gordos."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 130,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Irónica, burlona, enfática y rápida (Ernesto Tenembaum en radio)"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "zooms",
+  "video insertado de los libros en la cama",
+  "bajada de texto fija abajo",
+  "superposición de conductores en estudio"
+ ],
+ "tono": "Burlón, crítico, indignado",
+ "remate": "Con letra más grande, con letra 24...",
+ "que_comentan": "Indignación total con el presidente por dedicar tiempo a escribir libros en vez de gobernar, comparándolo con un payaso o el diario de Yrigoyen.",
+ "formula": "Banalización del rival + video absurdo + remate sarcástico en estudio",
+ "por_que_funciono": [
+  "Usa un video bizarro (los libros en la cama) que es fácil de ridiculizar.",
+  "El tono de Tenembaum genera complicidad inmediata con el público opositor.",
+  "Apela a la indignación económica y social ('mientras la gente no tiene laburo')."
+ ],
+ "chicanas": [
+  {
+   "texto": "Este otro mamotreto es lo que hicimos en el 25... y este otro mamotreto es lo que llevamos hecho en el 26.",
+   "autor": "Javier Milei",
+   "blanco": "Su propia gestión / producción bibliográfica",
+   "minuto": "0:09",
+   "contexto": "Milei mostrando libros en un acto",
+   "tipo": "exageracion",
+   "por_que_funciona": "Usa una palabra grandilocuente ('mamotreto') que luego es usada en su contra por los críticos."
+  },
+  {
+   "texto": "Es muy finito el lomo... no tiene nada que ver con el lomo que mostraba él.",
+   "autor": "Ernesto Tenembaum",
+   "blanco": "Javier Milei",
+   "minuto": "1:13",
+   "contexto": "Comparando el libro real con el que mostró Milei en público",
+   "tipo": "dato_letal",
+   "por_que_funciona": "Expone una supuesta inconsistencia visual o montaje de forma humorística."
+  },
+  {
+   "texto": "Parece que le hicieron unos libros con letras más grandes, con letra 24.",
+   "autor": "Panelista en estudio",
+   "blanco": "Javier Milei",
+   "minuto": "1:24",
+   "contexto": "Hablando de la edición de los libros",
+   "tipo": "ironia",
+   "por_que_funciona": "Reduce la obra del presidente a un chiste escolar sobre tamaño de letra para aparentar contenido."
+  }
+ ],
+ "transcripcion": "[0:00] este mamotreto de 1094 hojas, por ejemplo, es lo que hicimos durante el 2023 y el 2024. Este otro mamotreto es lo que hicimos en el 25 y este otro mamotreto es lo que llevamos hecho en el 26. [0:24] Bueno, y ahí dice que si lo pones uno al lado del otro mide 60 metros y eso demuestra que es el mejor gobierno de la historia... [1:07] Ahí está el video tirado en la cama a Lu y a Noe. Escuchá... No, no tiene audio. Pero se ven los libros. Mira, ¿ves que es finito? Es muy finito el lomo. No tiene nada que ver con el lomo que mostraba él. Y entonces, no sé si le hicieron a él unos libros para que él tenga con letra más grande, con letra 24.",
+ "afirmaciones": [
+  {
+   "texto": "Hicimos un mamotreto de 1094 hojas en el 2023 y 2024",
+   "quien": "Javier Milei",
+   "minuto": "0:01",
+   "dato": "1094 hojas",
+   "se_puede_contrastar": true,
+   "con_que": "Registro oficial de publicaciones del Ejecutivo"
+  }
+ ],
+ "argumentos": [
+  {
+   "tesis": "El presidente pierde el tiempo escribiendo y mostrando libros en vez de gobernar o solucionar los problemas reales.",
+   "quien": "Ernesto Tenembaum",
+   "datos_citados": [
+    "El grosor real de los libros recibidos versus los mostrados en escena"
+   ]
+  }
+ ],
+ "publico": {
+  "que_dispara": "El momento en que muestran el libro fino tirado en la cama comparado con el gran volumen que exhibía Milei.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Votantes opositores y críticos del gobierno",
+    "que_los_enoja": "Que el presidente gaste tiempo escribiendo o inventando libros mientras hay pobreza y crisis.",
+    "nivel": 10
+   }
+  ],
+  "que_contestan_los_rivales": "Burlas generalizadas sobre la autenticidad de los libros, comparaciones con el 'diario de Yrigoyen' y descalificaciones personales.",
+  "pelea": "Crítica a la gestión económica y social versus la defensa de los seguidores del gobierno.",
+  "palabras_del_publico": [
+   "impresentable",
+   "mamotreto",
+   "diario de Yrigoyen",
+   "payaso",
+   "pesadilla",
+   "pobreza"
+  ],
+  "que_se_compartte": "La parte donde se ve el libro fino en la cama y los comentarios sarcásticos sobre el tamaño de la letra.",
+  "humor": "Chistes recurrentes sobre el 'libro gordo de Petete', letras tamaño 24 y libros aptos solo para el baño."
+ },
+ "miniatura": {
+  "texto": "YA NO SABEN COMO HACER PARA QUE NO SE BROTE, INCREÍBLE QUE ESTE TIPO SEA PRESIDENTE",
+  "palabras": 14,
+  "cara": "Ernesto Tenembaum con auriculares gesticulando con la mano, y Javier Milei serio en atril",
+  "encuadre": "dos caras enfrentadas en pantalla dividida",
+  "colores": "Azul, blanco, negro",
+  "recursos": [
+   "logo de canal RP",
+   "recuadro inferior con texto destacado en placa de noticias"
+  ],
+  "por_que_hace_tocar": "Contrasta la figura seria y polémica de Milei con la expresión de incredulidad y burla de un periodista conocido, anticipando un contenido picante."
+ },
+ "id": "pAXXkZD64Dk",
+ "canal": "Revolución Popular",
+ "canal_id": "UCY4SCn6o-5Oc1SRk2J-i1Gg",
+ "bando": "opositor",
+ "titulo": "Ya no saben como hacer para que no se brote, increíble que este tipo sea presidente",
+ "fecha": "2026-12-05T15:00:06Z",
+ "vistas": 54555,
+ "likes": 1263,
+ "comentarios": 189,
+ "dur": 87,
+ "formato": "corto",
+ "x": 7.12,
+ "x_debate": 1.24,
+ "tipo_medio": "",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=pAXXkZD64Dk",
+ "analizado": "2026-12-12T00:08:33-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

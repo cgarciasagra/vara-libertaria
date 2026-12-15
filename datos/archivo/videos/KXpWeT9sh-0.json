@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Wado de Pedro en un programa de radio, sobre las diferencias con Alberto Fernández en 2023.",
+ "dichos": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 1205,
+   "dur": 11,
+   "texto": "Es como el día y la noche. En términos de conducción es como el día y la noche.",
+   "tema": "Diferencia entre Cristina y Alberto",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Muestra la interna brutal del Frente de Todos.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "wado-de-pedro",
+   "t": 1215,
+   "dur": 86,
+   "texto": "Cristina tenía un modo de gobernar donde todos los días analizaba los números, la información de cada uno de los ministerios, se ponía encima de cada uno de los detalles.",
+   "tema": "Modo de gobernar de Cristina",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la gestión de Alberto.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "wado-de-pedro",
+   "t": 1205,
+   "dur": 8,
+   "tipo": "frase_absurda",
+   "que_pasa": "Wado dice que Cristina y Alberto son el día y la noche.",
+   "por_que_da_gracia": "Define la destrucción interna del gobierno en una metáfora simple.",
+   "fuerza": 5
+  }
+ ],
+ "id": "KXpWeT9sh-0",
+ "persona": "wado-de-pedro",
+ "titulo": "Wado De Pedro: \"Cristina y Alberto son el día y la noche\"",
+ "canal": "LA NACION",
+ "fecha": "2023-05-22",
+ "vistas": 16831,
+ "dur": 1471,
+ "url": "https://www.youtube.com/watch?v=KXpWeT9sh-0",
+ "analizado": "2026-12-14T04:48:52-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

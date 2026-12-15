@@ -1,0 +1,81 @@
+{
+"id": "mitre-20261211-083120",
+"fecha": "2026-12-11T08:31:20-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 11/12 a las 08:31",
+"resumen": "En el programa se analiza un informe de la Asociación Civil por la Igualdad y la Justicia (ACIJ) sobre la lentitud de las causas por corrupción en Comodoro Py, con entrevistas a su co-directora. También hay momentos de humor con la lectura de una carta a Papá Noel y, finalmente, un análisis económico a cargo de un columnista sobre los desafíos pendientes del gobierno tras tres años.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"María (columnista)",
+"Gaby (columnista)",
+"Celeste Fernández (entrevistada, co-directora ejecutiva de ACIJ)",
+"Martín Redrado (columnista / analista invitado)"
+],
+"argumentos": [
+{
+"tesis": "La reforma de la Carta Orgánica del Banco Central y el equilibrio fiscal son pilares fundamentales, pero falta una segunda etapa de crecimiento con baja de impuestos y crédito.",
+"quien": "Martín Redrado",
+"postura": "neutral",
+"datos_citados": [
+"tres años de gobierno de Javier Milei"
+]
+},
+{
+"tesis": "El Poder Judicial en Comodoro Py tiene demoras estructurales graves y falta de transparencia en la etapa de instrucción.",
+"quien": "Celeste Fernández",
+"postura": "neutral",
+"datos_citados": [
+"2164 causas analizadas",
+"243 causas en etapa de instrucción con un promedio de 8,7 años"
+]
+}
+],
+"momentos": [
+{
+"inicio": "11:51",
+"fin": "12:07",
+"quien": "Celeste Fernández",
+"cita": "hay 243 que es el 11,2% del total que sigue en etapa de instrucción y esas tienen un promedio de duración de 8,7 años esto quiere decir que hay más del 50% de las pocas que está en ese estado hace 9 años o más",
+"tipo": "dato",
+"tema": "Demoras escandalosas en causas judiciales",
+"por_que_explota": "Genera indignación ciudadana contra la impunidad y la lentitud eterna de la justicia en los casos de corrupción política.",
+"respuesta_posible": "La justicia lenta no es justicia; necesitamos una reforma profunda de Comodoro Py.",
+"note": 9,
+"se_entiende_solo": true,
+"inicio_s": 711.0,
+"fin_s": 727.0
+},
+{
+"inicio": "13:01",
+"fin": "13:06",
+"quien": "el conductor",
+"cita": "Y entre los más investigados están Julio De Vido, Cristina y Mauricio Macri. Exactamente, Julio Vido tiene 59 causas, Cristina 52, Macri 39",
+"tipo": "dato",
+"tema": "Políticos con más causas judiciales",
+"por_que_explota": "Expone directamente a los principales referentes políticos del país y sus múltiples expedientes abiertos acumulados.",
+"respuesta_posible": "La casta política usa los fueros y los tiempos judiciales para eternizar su impunidad.",
+"note": 9,
+"se_entiende_solo": true,
+"inicio_s": 781.0,
+"fin_s": 786.0
+},
+{
+"inicio": "17:08",
+"fin": "17:19",
+"quien": "el conductor",
+"cita": "Eduardo, vos sabés que le escribí una carta a Papá Noel, le puse Querido Papá Noel, esta Navidad te pido un cuerpo delgado y una billetera gorda, Pero por favor no te confundas como el año pasado Ah, al revés",
+"tipo": "humor",
+"tema": "Chiste navideño sobre el físico y el dinero",
+"por_que_explota": "Es un remate humorístico clásico y rápido que genera simpatía inmediata en el oyente.",
+"respuesta_posible": "¡Imposible pedirle eso a Papá Noel con la crisis!",
+"note": 7,
+"se_entiende_solo": true,
+"inicio_s": 1028.0,
+"fin_s": 1039.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

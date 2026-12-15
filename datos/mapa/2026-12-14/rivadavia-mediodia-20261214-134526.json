@@ -1,0 +1,42 @@
+{
+"id": "rivadavia-mediodia-20261214-134526",
+"fecha": "2026-12-14T13:45:26-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 14/12 a las 13:44",
+"resumen": "En el programa se debate sobre un sketch humorístico de Saturday Night Live protagonizado por Robert De Niro y Mick Jagger sobre el nacimiento de Jesús, generando una discusión sobre los límites del humor y la burla hacia la religión católica en comparación con otras.",
+"hablantes": [
+"la conductora Cristina Pérez",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El humor sobre figuras y dogmas católicos tiene una permisividad mediática que no ocurre con otras religiones.",
+"quien": "la conductora Cristina Pérez",
+"postura": "neutral",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "18:36",
+"fin": "19:58",
+"quien": "la conductora",
+"cita": "¿Y a vos no te gustó? No, a mí no es que no me gustó. Me pareció que es en la única religión con la que podés burlar y hacer cosas así, ¿entendés? esa sensación medio, no lo tomé como chiste, los judíos también en Nueva York se ríen de sí mismos...",
+"tipo": "indignacion",
+"tema": "humor sobre la religión católica",
+"por_que_explota": "Genera debate sobre la doble vara en el humor internacional respecto a la religión católica frente a otras creencias intocables.",
+"respuesta_posible": "Siempre se miden con distinta vara las expresiones artísticas según la religión; con el catolicismo hay permisividad que no se tolera con otras.",
+"nota": 7,
+"linea": 4,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1116.0,
+"fin_s": 1198.0,
+"clip": "clip-rivadavia-mediodia-20261214-1345-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

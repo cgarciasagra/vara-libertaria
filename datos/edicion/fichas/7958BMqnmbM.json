@@ -1,0 +1,61 @@
+{
+ "es_informe": false,
+ "tema": "panelistas opinan sobre la desaparición de un gato",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "la conductora abre el tema de la desaparición del gato con tono irónico"
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "los panelistas debaten sobre religión umbanda y la culpabilidad del secuestrador"
+  },
+  {
+   "t": 100,
+   "tramo": "remate",
+   "que_pasa": "leen leyes y mensajes de redes sobre la búsqueda de capitán"
+  }
+ ],
+ "apertura": "arranca con la conductora de pie en el estudio preguntando por el gato capitán frente a una pantalla con dibujos animados",
+ "cierre": "termina con el panel pidiendo que aparezca capitán y sumándose a la causa",
+ "chistes": [
+  {
+   "t": 20,
+   "dur": 2,
+   "disparador": "una panelista grita en desacuerdo",
+   "preparacion": "la cámara la toma gesticulando exaltada",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "grito amplificado",
+   "sonido": "efecto de estruendo",
+   "texto_pantalla": "¡QUE ES EN SERIO!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "el grito desmedido y el zoom brusco contrastan con la seriedad del debate",
+   "intensidad": 4
+  }
+ ],
+ "musica": "música de tensión y misterio de fondo durante todo el debate televisivo",
+ "ritmo": "cambios de plano rápidos cada pocos segundos entre los panelistas",
+ "patrones": [
+  "interrupciones cruzadas",
+  "exageración de posturas"
+ ],
+ "lo_mejor": "el zoom brusco sobre la panelista gritando en el minuto 20",
+ "traslado": [],
+ "id": "7958BMqnmbM",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¡Qué aparezca Capitán!✊🐱",
+ "fecha": "2026-10-03T01:16:14Z",
+ "vistas": 3040,
+ "likes": 72,
+ "comentarios": 4,
+ "dur": 117,
+ "url": "https://www.youtube.com/watch?v=7958BMqnmbM",
+ "analizado": "2026-12-14T02:01:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

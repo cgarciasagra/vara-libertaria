@@ -1,0 +1,106 @@
+{
+ "es_informe": false,
+ "tema": "Debate sobre tradiciones familiares y pollo a la sal",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema de tradiciones familiares"
+  },
+  {
+   "t": 11,
+   "tramo": "desarrollo",
+   "que_pasa": "Discursion sobre la tradicion del pollo a la sal"
+  },
+  {
+   "t": 60,
+   "tramo": "remate",
+   "que_pasa": "Cierre comico sobre MasterChef y el pollo a la sal"
+  },
+  {
+   "t": 127,
+   "tramo": "cierre",
+   "que_pasa": "Conclusion y risas finales del panel"
+  }
+ ],
+ "apertura": "Arranca con un cruce directo en el panel donde se introduce el tema de las tradiciones familiares, enganchando con la sorpresa de la conductora ante la respuesta insólita.",
+ "cierre": "Termina con risas generalizadas del panel y una humorada final sobre llevar el pollo a la sal a MasterChef, cerrando el debate con complicidad.",
+ "chistes": [
+  {
+   "t": 14,
+   "dur": 8,
+   "disparador": "Que yo meto un pollo a la sal ahí y le doy con el pollo a la sal.",
+   "preparacion": "El invitado explica su extraña tradicion familiar de cocinar pollo enterrado en sal.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto risas",
+   "texto_pantalla": "Y DALE CON EL POLLO A LA SAL",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta una tradicion culinaria supuestamente emotiva con un metodo absurdo.",
+   "intensidad": 4
+  },
+  {
+   "t": 51,
+   "dur": 12,
+   "disparador": "Hacia pollo a la sal, en una fuente asi llenaba de sal gruesa.",
+   "preparacion": "El invitado detalla los pasos exagerados de su receta con total seriedad.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto boing",
+   "texto_pantalla": "EL POLLO A LA SAL",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La descripcion hiperbolica de la cantidad de sal genera desconcierto y humor.",
+   "intensidad": 4
+  },
+  {
+   "t": 105,
+   "dur": 10,
+   "disparador": "¿Y vos decís que tenía gusto a sal?",
+   "preparacion": "Los compañeros cuestionan el sabor real del pollo tras semejante proceso.",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto risas",
+   "texto_pantalla": "¿Y VOS DECIS QUE TENIA GUSTO A SAL?",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "El remate ironico de si realmente tenia gusto a sal fulmina la receta.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica de fondo alegre de programa de TV que acompaña el ritmo de charla de panel.",
+ "ritmo": "Cambios de plano cada 4 o 5 segundos alternando entre los panelistas y la conductora.",
+ "patrones": [
+  "escalada en la discusion sobre el plato",
+  "contraste entre la emocion familiar y el absurdo culinario"
+ ],
+ "lo_mejor": "El momento en que el invitado defiende con pasion mistica una receta de pollo envuelta en sal.",
+ "traslado": [
+  {
+   "recurso": "zoom_in con efecto de sonido",
+   "en_nuestro_formato": "Se usa para remarcar la cara de un dirigente opositor cuando contradice una medida economica anterior.",
+   "con_un_afin": "Se usa para destacar la firmeza y seguridad de un funcionario oficialista ante una chicana opositora."
+  }
+ ],
+ "id": "yNjuMhgCtGg",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Anote, señora📝",
+ "fecha": "2026-10-14T00:44:05Z",
+ "vistas": 6908,
+ "likes": 98,
+ "comentarios": 2,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=yNjuMhgCtGg",
+ "analizado": "2026-12-13T22:36:11-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

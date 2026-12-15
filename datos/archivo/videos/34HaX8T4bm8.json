@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Eduardo Aliverti en radio y televisión (2009).",
+ "dichos": [
+  {
+   "persona": "eduardo-aliverti",
+   "t": 4690,
+   "dur": 11,
+   "texto": "Yo hace 27 años que veraneo acá. Hace 15 que nos compramos este terreno y hace 15 que nos hicimos la casa.",
+   "tema": "su casa en la sierra",
+   "tipo": "dato",
+   "dato": "15 años de construcción",
+   "por_que_sirve": "Muestra contradicción de clase o estilo de vida que suele criticar",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "eduardo-aliverti",
+   "t": 6806,
+   "dur": 8,
+   "texto": "Comenzó a trabajar en Buenos Aires en las noches de Radio Continental, y antes en el L8 de Rosario.",
+   "tema": "sus inicios en radio",
+   "tipo": "dato",
+   "dato": "Radio Continental y L8",
+   "por_que_sirve": "Perfil biográfico para contraponer con su discurso posterior",
+   "fuerza": 1,
+   "se_ve": false
+  },
+  {
+   "persona": "eduardo-aliverti",
+   "t": 11093,
+   "dur": 11,
+   "texto": "A los 20 años yo en el año 70, yo nací en el 50, en el 70 tuve ese primer laburo, único laburo en mi vida, no me salí más de la radio.",
+   "tema": "trayectoria laboral",
+   "tipo": "dato",
+   "dato": "40 años en radio",
+   "por_que_sirve": "Muestra estabilidad y privilegio profesional",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "eduardo-aliverti",
+   "t": 20206,
+   "dur": 9,
+   "texto": "La mentira de la estabilidad ya está totalmente descubierta como una mentira. Como que la que estabilidad que hubo fue la de los salarios.",
+   "tema": "critica a la estabilidad economica",
+   "tipo": "definicion",
+   "dato": "ninguno",
+   "por_que_sirve": "Contradice la inflación y crisis posteriores de gobiernos kirchneristas",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "eduardo-aliverti",
+   "t": 37466,
+   "dur": 8,
+   "texto": "Yo soy un profesor de filosofía que vive rodeado de una impresionante mediocridad y un progresivo embrutecimiento.",
+   "tema": "critica a la sociedad",
+   "tipo": "acusacion",
+   "dato": "ninguno",
+   "por_que_sirve": "Frase elitista y despectiva hacia la sociedad",
+   "fuerza": 5,
+   "se_ve": false
+  },
+  {
+   "persona": "eduardo-aliverti",
+   "t": 46526,
+   "dur": 6,
+   "texto": "En realidad, vivo un poco en cuanto a las opiniones, vivo una especie de esquizofrenia.",
+   "tema": "su estado mental",
+   "tipo": "definicion",
+   "dato": "ninguno",
+   "por_que_sirve": "Autodefinición irónica para usar en recortes de humor político",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "eduardo-aliverti",
+   "t": 47206,
+   "dur": 8,
+   "texto": "Estoy seguro de que estamos perdidos, todos, como sociedad, que esto no tiene arreglo, Eduardo.",
+   "tema": "pesimismo social",
+   "tipo": "prediccion",
+   "dato": "ninguno",
+   "por_que_sirve": "Muestra una mirada catastrofista sobre el país",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "eduardo-aliverti",
+   "t": 7160,
+   "dur": 6,
+   "tipo": "furcio",
+   "que_pasa": "Aliverti canta la cortina de su programa con voz desafinada.",
+   "por_que_da_gracia": "El contraste entre el tono intelectual y el canto amateur.",
+   "fuerza": 3
+  }
+ ],
+ "id": "34HaX8T4bm8",
+ "persona": "eduardo-aliverti",
+ "titulo": "Quique Pesoa con Eduardo Aliverti - 2009",
+ "canal": "De la radio",
+ "fecha": "2023-12-28",
+ "vistas": 1356,
+ "dur": 3100,
+ "url": "https://www.youtube.com/watch?v=34HaX8T4bm8",
+ "analizado": "2026-12-15T10:06:57-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

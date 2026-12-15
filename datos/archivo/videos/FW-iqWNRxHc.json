@@ -1,0 +1,76 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Axel Kicillof en el programa 'Segurola y Habana' de Futurock FM conducido por Julia Mengolini, a 5 días de las elecciones generales de 2023.",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 4810,
+   "dur": 12,
+   "texto": "el dólar va a estar entre 8 y 16, cuanto más cerca de 8 esté, mejor",
+   "tema": "Precio del dólar futuro",
+   "tipo": "prediccion",
+   "dato": "Entre 8 y 16 pesos",
+   "por_que_sirve": "Falló completamente en la proyección del valor futuro del dólar frente a la alta inflación y devaluaciones posteriores.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 5857,
+   "dur": 6,
+   "texto": "si hacemos las cosas bien va a estar más cerca de 9",
+   "tema": "Valor objetivo del dólar",
+   "tipo": "prediccion",
+   "dato": "Cerca de 9 pesos",
+   "por_que_sirve": "Contrasta fuertemente con la realidad cambiaria y la depreciación acumulada de la moneda argentina.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 41011,
+   "dur": 4,
+   "texto": "crecimiento con inclusión será recuperar la industria nacional",
+   "tema": "Modelo económico con inclusión",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Expresa la visión económica clásica del kirchnerismo basada en el mercado interno, cuestionada en contextos de crisis e inflación.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 45116,
+   "dur": 6,
+   "texto": "inflación cero y vas a ganar en dólares y bueno, es una especie de paraíso deseado",
+   "tema": "Crítica a promesas antiinflacionarias",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Ironiza sobre las propuestas de estabilización rápida y dolarización, desestimando la viabilidad de lograr inflación cero.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 55171,
+   "dur": 6,
+   "texto": "el voto a Milei, porque lo que ocurrió, la adhesión a Milei no es privativa únicamente de los jóvenes",
+   "tema": "Análisis del voto a Milei",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Reflexiona sobre el fenómeno político y electoral de Javier Milei reconociendo su transversalidad generacional y social.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "id": "FW-iqWNRxHc",
+ "persona": "axel-kicillof",
+ "titulo": "Axel Kicillof | Bios Militantes con Julia Mengolini en #Segurola",
+ "canal": "Futurock FM",
+ "fecha": "2023-10-17",
+ "vistas": 88814,
+ "dur": 5099,
+ "url": "https://www.youtube.com/watch?v=FW-iqWNRxHc",
+ "analizado": "2026-12-13T23:45:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

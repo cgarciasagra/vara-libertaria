@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Leandro Santoro habla en el cierre de campaña en el Luna Park (Unión por la Patria, 18/10/2023).",
+ "dichos": [
+  {
+   "persona": "leandro-santoro",
+   "t": 1,
+   "dur": 5,
+   "texto": "Porque entendemos que lo que no hicieron en 16 años ya no lo van a poder hacer más adelante. Se le acabaron las ideas.",
+   "tema": "critica a la gestion opositora",
+   "tipo": "acusacion",
+   "dato": "16 años de gestion",
+   "por_que_sirve": "Se puede usar para contrastar con promesas de transformacion o los resultados de su propia gestion posterior.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 38,
+   "dur": 6,
+   "texto": "Lo positivo de esta ciudad... tiene mucho que ver con el empuje del sector privado. Y todo lo negativo tiene que ver con la ausencia del Estado.",
+   "tema": "rol del estado y sector privado",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Permite contrastar con discursos estatistas o criticas al sector privado de su propio espacio politico.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 111,
+   "dur": 6,
+   "texto": "Nosotros venimos a sumarle a la capacidad emprendedora, a la capacidad productiva, pero también venimos a corregir esas deudas éticas.",
+   "tema": "propuesta economica y social",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Util para confrontar con el aumento de la pobreza y la inflacion bajo administraciones kirchneristas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 332,
+   "dur": 6,
+   "texto": "Buenos Aires tiene la misma cantidad de gente hace 70 años. Sin embargo, hoy podemos decir que en los últimos 10 años se han construido más de 11 millones de metros cuadrados.",
+   "tema": "datos urbanisticos de caba",
+   "dato": "11 millones de metros cuadrados construidos",
+   "tipo": "dato",
+   "por_que_sirve": "Sirve para discutir el modelo de desarrollo urbano frente a la realidad habitacional y los precios de alquiler.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "leandro-santoro",
+   "t": 419,
+   "dur": 5,
+   "texto": "Poner el Estado al servicio de la acumulación privada. Le dejaron al libre mercado todo.",
+   "tema": "critica al libre mercado",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Ideal para contrastar con la defensa de la intervencion estatal frente a los resultados macroeconomicos.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "b9tfvf96_q8",
+ "persona": "leandro-santoro",
+ "titulo": "Leandro Santoro dejó llorando a los macristas con un tremendo discurso político",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-10-18",
+ "vistas": 7411,
+ "dur": 310,
+ "url": "https://www.youtube.com/watch?v=b9tfvf96_q8",
+ "analizado": "2026-12-14T11:45:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,96 @@
+{
+ "tema": "Los cumpleaños de Lionel Messi en las concentraciones de la Selección Argentina",
+ "es_politico": false,
+ "gancho": {
+  "texto": "¿Vos sabés la cantidad de veces que Messi se pasó el cumpleaños en la concentración de la Selección?",
+  "visual": "Foto antigua de Messi con torta de cumpleaños sobrepuesta",
+  "tipo": "pregunta",
+  "por_que_engancha": "Plantea una curiosidad sobre un ícono popular que genera interés inmediato."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pregunta cuántos cumpleaños pasó Messi en la selección."
+  },
+  {
+   "seg": 5,
+   "funcion": "prueba",
+   "que_pasa": "Da la cifra de 23 cumpleaños y repasa torneos y compañeros."
+  },
+  {
+   "seg": 40,
+   "funcion": "giro",
+   "que_pasa": "Introduce el video viral de la concentración durante la pandemia."
+  },
+  {
+   "seg": 122,
+   "funcion": "cierre",
+   "que_pasa": "Cierra mostrando los títulos conseguidos y a Messi feliz."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 128,
+  "cortes_por_10s": 5,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Conversacional, fluida y con tono de anécdota periodística."
+ },
+ "recursos": [
+  "fotos de archivo",
+  "videos caseros de concentración",
+  "texto resaltado en pantalla",
+  "música de fondo de podcast"
+ ],
+ "tono": "Cercano, nostálgico y celebratorio",
+ "remate": "Y que se lo ve contento hoy dentro de la cancha en Estados Unidos.",
+ "que_comentan": "Correcciones sobre datos y confusión de personajes históricos.",
+ "formula": "Pregunta de gancho + compilación de archivo + anécdota emotiva de camaradería",
+ "por_que_funciono": "Apela a la fibra íntima de la Selección y de Messi con material inédito y tono cálido.",
+ "chicanas": [],
+ "transcripcion": "[0:00] ¿Vos sabés la cantidad de veces que Messi se pasó el cumpleaños en la concentración de la Selección? De los últimos 23, es decir, desde que cumplió 17, pasó la gran mayoría vinculado de alguna manera a un seleccionado... [0:23] ...Antonia Farías que es la cocinera... [0:40] Hay un video que circula desde esa Copa América en plena pandemia... [1:22] ...que se lo ve contento hoy dentro de la cancha en Estados Unidos.",
+ "afirmaciones": [],
+ "argumentos": [],
+ "publico": {
+  "que_dispara": "La mención a la cocinera y la edad de Messi en los videos de archivo.",
+  "indignacion": [],
+  "que_contestan_los_rivales": "",
+  "pelea": "Discusión sobre quién es el cocinero y la edad de Messi.",
+  "palabras_del_publico": [
+   "Es el cocinero, Diego",
+   "Ameeeeee ya messi con 39"
+  ],
+  "que_se_comparte": "El video de los regalos en la concentración.",
+  "humor": ""
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Messi sonriente sosteniendo bolsa de regalo",
+  "encuadre": "Plano medio",
+  "colores": "Rojo, blanco, negro",
+  "recursos": [
+   "logo de posta podcast",
+   "marca de agua cenital"
+  ],
+  "por_que_hace_tocar": "Muestra a Messi en un momento íntimo y descontracturado de concentración."
+ },
+ "id": "ZmJ1xv3ydxc",
+ "canal": "Cenital",
+ "canal_id": "UCxHSIJgKZ8xVXwLGaGZEmKg",
+ "bando": "opositor",
+ "titulo": "Los cumpleaños de Messi con la selección",
+ "fecha": "2026-06-24T14:14:13Z",
+ "vistas": 31490,
+ "likes": 141,
+ "comentarios": 2,
+ "dur": 91,
+ "formato": "corto",
+ "x": 5.93,
+ "x_debate": 0.04,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 2,
+ "url": "https://www.youtube.com/watch?v=ZmJ1xv3ydxc",
+ "analizado": "2026-12-13T00:23:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Carlos Heller en el programa de Felicitas Bonavitta (Somos Radio AM 530), enero de 2023.",
+ "dichos": [
+  {
+   "persona": "carlos-heller",
+   "t": 6,
+   "dur": 4,
+   "texto": "Buen día, ¿qué tal? ¿Cómo le va a ustedes? Muy bien.",
+   "tema": "Saludo inicial",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Saludo protocolar sin relevancia política ni contradicciones.",
+   "fuerza": 1,
+   "se_ve": false
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 619,
+   "dur": 11,
+   "texto": "Yo no, a mí no me gusta decir la justicia, porque uno diría que la justicia siempre funciona bien, lo que no funciona bien es el sistema judicial en todo caso.",
+   "tema": "Funcionamiento de la justicia",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Da título a la nota y permite contraponer la teoría ideal de la justicia con las críticas al funcionamiento real de los tribunales.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 648,
+   "dur": 22,
+   "texto": "Fíjense que yo decía el otro día hablando con alguna gente, mirá, yo cada equis tiempo, cada dos años o tres años, tengo que someterme a un análisis para ver si puedo seguir manejando un automóvil.",
+   "tema": "Renovación de registro y controles",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Usa una analogía personal y doméstica sobre la aptitud para conducir para justificar la revisión de cargos públicos, lo cual resulta informal y pintoresco.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 802,
+   "dur": 30,
+   "texto": "Los miembros, el presidente de la Nación o los diputados y los senadores que tienen que ser elegidos, pueden en algún caso, como el presidente o los miembros del Poder Ejecutivo o vice o los gobernadores, pueden ser reelegidos una vez y luego tienen que ser reemplazados.",
+   "tema": "Reelección de funcionarios y legisladores",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Explica la alternancia democrática contrastando con la inamovilidad de los jueces, argumento central de su postura frente al sistema judicial.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "carlos-heller",
+   "t": 1429,
+   "dur": 22,
+   "texto": "El primero de marzo del año pasado, en la Asamblea Legislativa, delante de los miembros de la Corte Suprema, el presidente de la Nación les reclamó esto.",
+   "tema": "Discurso presidencial ante la Corte",
+   "tipo": "dato",
+   "dato": "1 de marzo del año anterior",
+   "por_que_sirve": "Recuerda el momento de tensión institucional en el Congreso con los jueces presentes, útil para contrastar con la falta de respuestas que menciona después.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [],
+ "id": "kat9ea_463w",
+ "persona": "carlos-heller",
+ "titulo": "Carlos Heller: \"La justicia funciona bien, lo que no funciona es el sistema judicial\"",
+ "canal": "Somos Radio AM 530 - EN VIVO",
+ "fecha": "2023-01-31",
+ "vistas": 150,
+ "dur": 977,
+ "url": "https://www.youtube.com/watch?v=kat9ea_463w",
+ "analizado": "2026-12-14T22:07:00-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

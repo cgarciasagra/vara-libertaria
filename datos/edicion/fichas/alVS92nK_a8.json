@@ -1,0 +1,113 @@
+{
+ "es_informe": true,
+ "tema": "Debate bizarro sobre olores en Gran Hermano",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema de los olores en el debate"
+  },
+  {
+   "t": 15,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas discuten sobre la prima que llevo la camiseta con chivo"
+  },
+  {
+   "t": 40,
+   "tramo": "escalada",
+   "que_pasa": "Estefi Berardi reacciona asqueada al relato"
+  },
+  {
+   "t": 70,
+   "tramo": "remate",
+   "que_pasa": "Burlas sobre la logica de oler la ropa de un familiar"
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Conclusion ironica de todo el panel"
+  }
+ ],
+ "apertura": "Arranca con un zoom y subtitulo gigante sobre los olores corporales para atrapar al espectador de inmediato con un tema bizarro.",
+ "cierre": "Termina con risas generales del panel y un cierre abrupto sobre la locura del debate.",
+ "chistes": [
+  {
+   "t": 1,
+   "dur": 3,
+   "disparador": "Hablar de olores corporales en television",
+   "preparacion": "Primer plano a la panelista hablando seria",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de risas",
+   "texto_pantalla": "CON LOS OLORES CORPORALES",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Contasta la seriedad con un tema asqueroso",
+   "intensidad": 3
+  },
+  {
+   "t": 33,
+   "dur": 5,
+   "disparador": "Aparece el spray desodorante en mano",
+   "preparacion": "La panelista se levanta y muestra un producto",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "ninguno",
+   "sonido": "bocina comica",
+   "texto_pantalla": "SAPVIRUS",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Aparece un chivo publicitario en medio de la charla bizarra",
+   "intensidad": 4
+  },
+  {
+   "t": 40,
+   "dur": 5,
+   "disparador": "Estefi se revuelve la panza",
+   "preparacion": "Plano medio a la panelista tocandose el pecho con cara de asco",
+   "recursos": [
+    "zoom_in",
+    "corte_a_reaccion"
+   ],
+   "otro": "ninguno",
+   "sonido": "musica de suspenso",
+   "texto_pantalla": "SE ME REVOLVIO LA PANZA",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Exagera la repugnancia ante las declaraciones ajenas",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Musica de programa de entretenimientos con golpes de efecto constante",
+ "ritmo": "Cambia de plano o recurso cada 3 segundos, rapido y dinamico",
+ "patrones": [
+  "Uso constante de zoom sobre la cara de los panelistas",
+  "Carteles gigantes con frases clave de lo que dicen"
+ ],
+ "lo_mejor": "Cuando la conductora levanta el desodorante como si fuera un chiste grafico en vivo",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco con subtitulo ironico",
+   "en_nuestro_formato": "Zoom a la cara de un dirigente opositor diciendo que 'ahora la plata alcanza' con subtitulo gigante 'CINE'",
+   "con_un_afin": "Zoom a un ministro nuestro anunciando superavit con grafica de festejo y musica epica"
+  }
+ ],
+ "id": "alVS92nK_a8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Ese aroma tenía DNI propio 🤨",
+ "fecha": "2026-07-03T18:13:49Z",
+ "vistas": 1327,
+ "likes": 36,
+ "comentarios": 7,
+ "dur": 106,
+ "url": "https://www.youtube.com/watch?v=alVS92nK_a8",
+ "analizado": "2026-12-14T06:52:47-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

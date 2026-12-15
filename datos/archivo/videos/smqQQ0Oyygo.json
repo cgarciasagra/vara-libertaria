@@ -1,0 +1,52 @@
+{
+ "habla": true,
+ "contexto": "C5N, entrevista a Axel Kicillof sobre el asesinato del colectivero en La Matanza (abril de 2023).",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 19,
+   "dur": 7,
+   "texto": "Si era un delito vinculado a robo es tiene elementos muy dudosos, muy sospechosos.",
+   "tema": "Crimen del colectivero",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Minimizaba un crimen brutal adjudicándolo a un supuesto montaje o dudas operativas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 28,
+   "dur": 15,
+   "texto": "Ir a robar un colectivo a las 4 de la mañana en un barrio popular donde qué botín vas a encontrar... con un operativo donde evidentemente hay más de dos personas, tres personas.",
+   "tema": "Dudas sobre el asalto",
+   "tipo": "dato",
+   "dato": "Robo a las 4 de la mañana con más de 3 implicados",
+   "por_que_sirve": "Instalaba dudas sobre la inseguridad cotidiana para desviar la responsabilidad política.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 100,
+   "dur": 7,
+   "texto": "Yo no sé, hoy si vos mirás el hecho, creo que es insólito para el resultado que tuvo.",
+   "tema": "Caracterización del crimen",
+   "tipo": "definicion",
+   "dato": null,
+   "por_que_sirve": "Calificó de 'insólito' un asesinato tremendo, generando indignación en los familiares y votantes.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "id": "smqQQ0Oyygo",
+ "persona": "axel-kicillof",
+ "titulo": "Axel Kicillof dijo que el asesinato del colectivero fue \"insólito\".",
+ "canal": "LA NACION",
+ "fecha": "2023-04-05",
+ "vistas": 80308,
+ "dur": 1444,
+ "url": "https://www.youtube.com/watch?v=smqQQ0Oyygo",
+ "analizado": "2026-12-13T23:49:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

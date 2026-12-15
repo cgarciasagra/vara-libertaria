@@ -1,0 +1,84 @@
+{
+ "es_informe": true,
+ "tema": "La charla de Edith Ermida con Román",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Edith intenta llamar a Román en el programa."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discuten sobre quién debe llamarlo o mandarle audio."
+  },
+  {
+   "t": 60,
+   "tramo": "remate",
+   "que_pasa": "Vuelven a mostrar el llamado con el remate editado."
+  }
+ ],
+ "apertura": "Arranca con un llamado telefónico en tono de humor y la confusión del panel, logrando inmediata atención.",
+ "cierre": "Termina con la repetición del llamado y la reacción del panel cerrando el gag.",
+ "chistes": [
+  {
+   "t": 0,
+   "dur": 5,
+   "disparador": "Edith habla por teléfono con Román",
+   "preparacion": "Se muestra a Edith llamando en tono informal",
+   "recursos": [
+    "rebobinar",
+    "filtro_color"
+   ],
+   "otro": "",
+   "sonido": "murmullos",
+   "texto_pantalla": "HOLA ROMÁN",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la seriedad y la situación informal.",
+   "intensidad": 3
+  },
+  {
+   "t": 60,
+   "dur": 10,
+   "disparador": "Edith repite el llamado a Román",
+   "preparacion": "Vuelven a poner la llamada editada",
+   "recursos": [
+    "repetir",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "risas de fondo",
+   "texto_pantalla": "HOLA ROMÁN ¿CÓMO ESTÁS?",
+   "repeticiones": 2,
+   "funcion": "callback",
+   "por_que_da_gracia": "Cierra el gag repitiendo el inicio de forma calcada.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre de estudio que acompaña el ritmo del panel.",
+ "ritmo": "Cambios visuales cada 5 a 10 segundos para mantener la atención.",
+ "patrones": [
+  "repetición de llamadas",
+  "contraste entre panelistas"
+ ],
+ "lo_mejor": "La repetición del llamado a Román al final como cierre perfecto.",
+ "traslado": [
+  {
+   "recurso": "repetir",
+   "en_nuestro_formato": "Se repite un furcio de un dirigente opositor para remarcar su contradicción.",
+   "con_un_afin": "Se repite la frase de un ministro nuestro para reforzar un logro de gestión."
+  }
+ ],
+ "id": "TbgtAgatQp0",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Y si te llama Román?📞",
+ "fecha": "2026-08-14T18:00:01Z",
+ "vistas": 30770,
+ "likes": 448,
+ "comentarios": 11,
+ "dur": 84,
+ "url": "https://www.youtube.com/watch?v=TbgtAgatQp0",
+ "analizado": "2026-12-13T22:13:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

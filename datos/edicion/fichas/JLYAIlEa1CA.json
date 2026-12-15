@@ -1,0 +1,112 @@
+{
+ "es_informe": true,
+ "tema": "Debates televisivos sobre hablar de cuerpos ajenos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del tema con cruce de panelistas sobre comentarios de cuerpos."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Intervención desde el estudio analizando los dichos."
+  },
+  {
+   "t": 20,
+   "tramo": "escalada",
+   "que_pasa": "Repetición del momento incómodo con énfasis en la burla."
+  },
+  {
+   "t": 43,
+   "tramo": "remate",
+   "que_pasa": "Cierre con reflexión humorística del panel."
+  }
+ ],
+ "apertura": "Arranca con un cruce picante y recortado con filtro blanco y negro, creando clima de archivo y tensión cómica inmediata.",
+ "cierre": "Termina con una frase lapidaria del panelista mayor y risas generales, cerrando el remate del informe.",
+ "chistes": [
+  {
+   "t": 3,
+   "dur": 3,
+   "disparador": "La panelista dice que llegó más gordita y el conductor se ríe incómodo.",
+   "preparacion": "Silencio y acercamiento a la cara del conductor.",
+   "recursos": [
+    "rebobinar",
+    "repetir",
+    "zoom_in",
+    "filtro_color",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y efecto de rebobinado de cinta",
+   "texto_pantalla": "VOS ME DIJISTE",
+   "repeticiones": 2,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Expone la incomodidad en loop del conductor ante su propio comentario.",
+   "intensidad": 4
+  },
+  {
+   "t": 23,
+   "dur": 7,
+   "disparador": "Insistencia en la frase desafortunada del conductor en el programa.",
+   "preparacion": "Rebobinado rápido y primer plano de la reacción de la panelista.",
+   "recursos": [
+    "rebobinar",
+    "repetir",
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efecto de rebobinado analógico con risas superpuestas",
+   "texto_pantalla": "CUANDO LLEGUÉ MÁS GORDITA",
+   "repeticiones": 3,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La repetición machacona convierte un furcio menor en un papelón insostenible.",
+   "intensidad": 5
+  },
+  {
+   "t": 47,
+   "dur": 6,
+   "disparador": "El panelista mayor interviene señalando con el dedo.",
+   "preparacion": "Zoom rápido a los anteojos y la cara seria.",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Redoblante cómico",
+   "texto_pantalla": "POR EJEMPLO ASÍ EMBAZADA",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Apunta con total seriedad a una obviedad generando contraste humorístico.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música de programa de espectáculos con tensión ascendente y golpes de efecto en cada loop.",
+ "ritmo": "Cambios visuales constantes cada 2 a 4 segundos, acelerando en los momentos de repetición de los furcios.",
+ "patrones": [
+  "repetición en loop del momento incómodo",
+  "contraste entre la frase desafortunada y la reacción en estudio",
+  "zoom brusco en caras de sorpresa"
+ ],
+ "lo_mejor": "El loop rebobinado de la confesión del conductor con la risa de la panelista de fondo.",
+ "traslado": [
+  {
+   "recurso": "rebobinar y repetir loop de un furcio con zoom in",
+   "en_nuestro_formato": "Rebobinar tres veces la frase de un diputado opositor diciendo 'nos gastamos todo el presupuesto' para exponer su contradicción sobre el déficit cero.",
+   "con_un_afin": "Usar el archivo de un funcionario propio explicando con precisión técnica para validar la medida económica y dejar en evidencia el error del opositor."
+  }
+ ],
+ "id": "JLYAIlEa1CA",
+ "canal": "Bendita",
+ "titulo": "#Bendita | No se habla de cuerpos ajenos🤫",
+ "fecha": "2026-11-13T16:00:29Z",
+ "vistas": 23047,
+ "likes": 317,
+ "comentarios": 1,
+ "dur": 52,
+ "url": "https://www.youtube.com/watch?v=JLYAIlEa1CA",
+ "analizado": "2026-12-13T22:17:40-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

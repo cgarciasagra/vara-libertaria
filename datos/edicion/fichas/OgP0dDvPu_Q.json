@@ -1,0 +1,151 @@
+{
+ "es_informe": true,
+ "tema": "Un notero intenta hacer ejercicio y fracasa",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina animada de Bendita."
+  },
+  {
+   "t": 5,
+   "tramo": "presentacion",
+   "que_pasa": "Presentación del notero haciendo nota en la calle."
+  },
+  {
+   "t": 22,
+   "tramo": "desarrollo",
+   "que_pasa": "El notero va a un parque a entrenar los jueves."
+  },
+  {
+   "t": 104,
+   "tramo": "escalada",
+   "que_pasa": "Intenta hacer ejercicios con una pelota medicinal y flexiones."
+  },
+  {
+   "t": 216,
+   "tramo": "remate",
+   "que_pasa": "Vuelve al piso y le reclaman su falta de estado físico."
+  },
+  {
+   "t": 233,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con gráfica del programa y risas del panel."
+  }
+ ],
+ "apertura": "Arranca con una animación frenética estilo videojuego y un título llamativo sobre un notero que se pone a entrenar.",
+ "cierre": "Cierra con el panel en el estudio cargando al notero y riéndose de su falta de aptitud física.",
+ "chistes": [
+  {
+   "t": 7,
+   "dur": 4,
+   "disparador": "Una mujer canta 'Pio pio pio' en una nota callejera.",
+   "preparacion": "Se muestra la entrevista en la calle con música de fondo.",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Efectos de audio cómicos",
+   "texto_pantalla": "PIO PIO PIO",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contasta la seriedad de la nota con un remate absurdo.",
+   "intensidad": 3
+  },
+  {
+   "t": 23,
+   "dur": 5,
+   "disparador": "El notero camina por la calle con su ropa de abrigo.",
+   "preparacion": "Se presenta al notero en modo 'todo terreno'.",
+   "recursos": [
+    "musica_contraste",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "Música épica de acción",
+   "texto_pantalla": "¡FERRARA, UN NOTERO TODO TERRENO!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Pone música de película de acción a una caminata común.",
+   "intensidad": 3
+  },
+  {
+   "t": 40,
+   "dur": 5,
+   "disparador": "El notero explica que los jueves no se hace deporte.",
+   "preparacion": "Muestra al notero en el parque hablando a cámara.",
+   "recursos": [
+    "zoom_in",
+    "grafico_sobreimpreso"
+   ],
+   "otro": "",
+   "sonido": "",
+   "texto_pantalla": "¿LOS JUEVES SE ENTRENA?",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Dice que no se entrena mientras está rodeado de gente entrenando.",
+   "intensidad": 4
+  },
+  {
+   "t": 131,
+   "dur": 5,
+   "disparador": "El entrenador levanta la pelota medicinal con dificultad.",
+   "preparacion": "Plano general del parque con la gente haciendo ejercicios.",
+   "recursos": [
+    "zoom_brusco",
+    "contador"
+   ],
+   "otro": "",
+   "sonido": "Efecto de esfuerzo",
+   "texto_pantalla": "1, 2, 3... ¡VA!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Muestra el esfuerzo desmedido para levantar un peso liviano.",
+   "intensidad": 4
+  },
+  {
+   "t": 196,
+   "dur": 8,
+   "disparador": "El notero intenta hacer una flexión en el piso.",
+   "preparacion": "Se intercalan imágenes de comandos militares entrenando duro.",
+   "recursos": [
+    "pantalla_dividida",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Gritos militares",
+   "texto_pantalla": "¿QUÉ PASÓ?",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta el entrenamiento extremo militar con el pobre intento del notero.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y rock alegre que cambia a épica o de tensión según el gag.",
+ "ritmo": "Cambios constantes de plano cada 3 a 5 segundos, acelerando hacia el final con los remates del estudio.",
+ "patrones": [
+  "Contraste entre lo que dice el notero y la realidad",
+  "Uso de música épica para situaciones cotidianas",
+  "Reacción del piso en pantalla dividida"
+ ],
+ "lo_mejor": "El contraste entre el entrenamiento militar extremo y el notero intentando hacer una flexión en el pasto.",
+ "traslado": [
+  {
+   "recurso": "pantalla_dividida + musica_contraste",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor prometiendo austeridad en campaña (lado A) cruzado con imágenes de gastos faraónicos en viajes oficiales (lado B) con música dramática.",
+   "con_un_afin": "Usar la pantalla dividida para mostrar a un funcionario propio anunciando una medida económica y al lado los gráficos positivos que respaldan el rumbo, reforzando sus dichos."
+  }
+ ],
+ "id": "OgP0dDvPu_Q",
+ "canal": "Bendita",
+ "titulo": "Notero Todoterreno | #Bendita Informe - El nueve",
+ "fecha": "2026-10-23T13:00:07Z",
+ "vistas": 1345,
+ "likes": 12,
+ "comentarios": 0,
+ "dur": 247,
+ "url": "https://www.youtube.com/watch?v=OgP0dDvPu_Q",
+ "analizado": "2026-12-14T00:19:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

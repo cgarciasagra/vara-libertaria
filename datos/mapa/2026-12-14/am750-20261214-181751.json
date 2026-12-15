@@ -1,0 +1,84 @@
+{
+"id": "am750-20261214-181751",
+"fecha": "2026-12-14T18:17:51-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 18:17",
+"resumen": "El conductor Diego García Sáez y su equipo repasan mensajes de oyentes indignados contra el gobierno de Milei, debaten sobre supuestas encuestas favorables al oficialismo y analizan la situación política y económica mientras lamentan que parte de la sociedad apoye las medidas libertarias.",
+"hablantes": [
+"Diego (conductor)",
+"Valmi (locutora / columnista)",
+"Un oyente (reproducido en audio)",
+"Saúl de Virrey del Pino (oyente)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Milei trabaja para los grandes poderes económicos y responde a un 'suprapoder'.",
+"quien": "Saúl de Virrey del Pino",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+},
+{
+"tesis": "La recuperación de la imagen de Milei en las encuestas es producto de operaciones mediáticas.",
+"quien": "Diego",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "03:22",
+"fin": "03:59",
+"quien": "Diego",
+"cita": "A mí me encanta ver cómo le cagan en la cara a Macri, se cagan y le orinan a la propia Bullrich. Me encanta igual que les pase eso, porque no puedo creer que hayan entregado así un partido, que hayan entregado así el poder.",
+"tipo": "indignacion",
+"tema": "Pelea interna opositora y Juntos por el Cambio",
+"por_que_explota": "El conductor se descontrola al aire y ventila con bronca la derrota de Juntos por el Cambio frente a la avanzada libertaria.",
+"respuesta_posible": "Se desgarran las vestiduras porque el votante los abandonó por tibios y entregadores.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 202.0,
+"fin_s": 239.0,
+"clip": "clip-am750-20261214-1817-0"
+},
+{
+"inicio": "17:09",
+"fin": "17:42",
+"quien": "Saúl de Virrey del Pino",
+"cita": "Yo pienso que los Milei trabajan para Macri. [...] Trabajan para la misma gente que trabaja Macri. La mano de Milei. Para el poder supremo. El suprapoder. Si fuera solo Macri sería más fácil.",
+"tipo": "exageracion",
+"tema": "Teoría conspirativa sobre Milei y Macri",
+"por_que_explota": "Muestra el nivel de delirio y desconcierto de los oyentes opositores, que ya no saben cómo justificar el éxito del gobierno y recurren a teorías conspirativas sobre un 'suprapoder'.",
+"respuesta_posible": "Les duele tanto que Milei gobierne solos que ahora inventan que responde a un 'suprapoder' internacional.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1029.0,
+"fin_s": 1062.0,
+"clip": "clip-am750-20261214-1817-1"
+},
+{
+"inicio": "01:57",
+"fin": "02:39",
+"quien": "Diego",
+"cita": "Sí, y con eso te sumo, hubo durante el fin de semana, está bien que están operadas porque están saliendo a operar todo esto. Encuestas que ya hablaban de un Milei que se recompone en su imagen.",
+"tipo": "contradiccion",
+"tema": "Encuestas favorables a Javier Milei",
+"por_que_explota": "Admiten al aire que las encuestas dan bien para Milei pero intentan desacreditarlas tratándolas de 'operetas' para calmar a su audiencia.",
+"respuesta_posible": "No saben cómo ocultar que la imagen del Presidente se recupera y la gente los deja atrás.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 117.0,
+"fin_s": 159.0,
+"clip": "clip-am750-20261214-1818-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

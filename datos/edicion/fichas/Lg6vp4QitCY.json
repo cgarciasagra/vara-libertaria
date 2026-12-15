@@ -1,0 +1,135 @@
+{
+ "es_informe": true,
+ "tema": "Periodista con cambios de voz y dichos insólitos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina musical y presentación del programa con animación 3D."
+  },
+  {
+   "t": 4,
+   "tramo": "presentacion",
+   "que_pasa": "Bailes y presentación del informe sobre Feinmann y su amiga trans."
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "Entrevistas de archivo cruzadas con audios radiales y llamadas."
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Repetición de audios con acentuación en la voz cambiada."
+  },
+  {
+   "t": 113,
+   "tramo": "remate",
+   "que_pasa": "Opiniones cruzadas en radio y televisión con los panelistas."
+  },
+  {
+   "t": 233,
+   "tramo": "cierre",
+   "que_pasa": "Bailes finales de los conductores y cierre del bloque."
+  }
+ ],
+ "apertura": "Arranca con animación 3D de la ciudad y música bailable con placas coloridas, engancha mostrando a los conductores bailando de manera descontracturada y divertida.",
+ "cierre": "Termina con los conductores bailando con anteojos de estrella y sacándose la ropa en el estudio, cerrando con humor absurdo.",
+ "chistes": [
+  {
+   "t": 5,
+   "dur": 3,
+   "disparador": "¡Feinmann tiene una amiga trans!",
+   "preparacion": "Placa con título en pantalla y música festiva",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Música alegre de apertura",
+   "texto_pantalla": "¡FEINMANN TIENE UNA AMIGA TRANS!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Genera expectativa con un título exagerado y bizarro.",
+   "intensidad": 3
+  },
+  {
+   "t": 11,
+   "dur": 3,
+   "disparador": "Qué porno pasa ahí",
+   "preparacion": "Carlos Bilardo hablando con los medios de forma extraña",
+   "recursos": [
+    "zoom_in",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "Voces de periodistas de fondo",
+   "texto_pantalla": "CUESTIÓN DE INTELIGENCIA ARTIFICIAL",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La frase descolocada de Bilardo frente a los micrófonos.",
+   "intensidad": 4
+  },
+  {
+   "t": 48,
+   "dur": 4,
+   "disparador": "Soy María Pía",
+   "preparacion": "Llamada telefónica con voz distorsionada",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Tono de llamada",
+   "texto_pantalla": "SOY MARÍA PÍA",
+   "repeticiones": 1,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "La voz extraña y el nombre que no coincide con la persona.",
+   "intensidad": 4
+  },
+  {
+   "t": 199,
+   "dur": 4,
+   "disparador": "Parecés traniela",
+   "preparacion": "Diálogo entre conductor y panelista en radio",
+   "recursos": [
+    "repetir",
+    "rebobinar",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y rayón de disco",
+   "texto_pantalla": "PARECÉS TRANIELA",
+   "repeticiones": 2,
+   "funcion": "callback",
+   "por_que_da_gracia": "La repetición del furcio y el remate con risas de fondo.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música electrónica y pop bailable durante todo el informe, cambiando a tonos más dramáticos en momentos de entrevista seria.",
+ "ritmo": "Cambia cada 3 o 4 segundos con cortes rápidos, zooms y carteles en pantalla.",
+ "patrones": [
+  "Repetición de fragmentos de audio confusos",
+  "Zoom brusco a las reacciones de los panelistas",
+  "Uso de placas con títulos exagerados"
+ ],
+ "lo_mejor": "El momento en que repiten el audio con la voz cambiada ('Parecés traniela') y hacen zoom a la cara de los conductores riéndose.",
+ "traslado": [
+  {
+   "recurso": "repetir + subtitulo_ironico",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo una incoherencia económica, repetir el fragmento tres veces con un zoom en su cara y un subtítulo que exagere el furcio.",
+   "con_un_afin": "Mostrar a un funcionario de nuestro gobierno explicando un logro económico y usar música épica para destacar su acierto."
+  }
+ ],
+ "id": "Lg6vp4QitCY",
+ "canal": "Bendita",
+ "titulo": "¿Y esa voz? | #Bendita Informe - El nueve",
+ "fecha": "2026-10-29T13:00:11Z",
+ "vistas": 1328,
+ "likes": 8,
+ "comentarios": 0,
+ "dur": 231,
+ "url": "https://www.youtube.com/watch?v=Lg6vp4QitCY",
+ "analizado": "2026-12-14T00:20:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

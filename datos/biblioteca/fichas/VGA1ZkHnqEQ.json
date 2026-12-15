@@ -1,0 +1,122 @@
+{
+ "tema": "El análisis del Riesgo País de Argentina, su subida a 1096 puntos y los factores externos e internos que lo explican",
+ "es_politico": true,
+ "gancho": {
+  "texto": "mes difícil, y digo que es mes difícil, simplemente en este en este aspecto, no hay consenso entre los economistas barras",
+  "visual": "Una mujer con gafas y top marrón hablando seria frente al micrófono en un estudio con fondo azul y marca Neura",
+  "tipo": "conflicto",
+  "por_que_engancha": "Plantea de entrada un desacuerdo entre expertos sobre un tema económico sensible, generando curiosidad sobre quién tiene la razón"
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Introduce la falta de consenso entre economistas sobre las causas del riesgo país."
+  },
+  {
+   "seg": 15,
+   "funcion": "contexto",
+   "que_pasa": "Menciona las diferentes interpretaciones de especialistas como Julieta más sobre tasas altas y factores externos."
+  },
+  {
+   "seg": 29,
+   "funcion": "prueba",
+   "que_pasa": "Plantea la pregunta clave sobre si Argentina necesita tomar crédito o refinanciarse hoy."
+  },
+  {
+   "seg": 41,
+   "funcion": "escalada",
+   "que_pasa": "Aparece otra panelista con una placa gráfica analizando los componentes internos y externos del riesgo país."
+  },
+  {
+   "seg": 104,
+   "funcion": "remate",
+   "que_pasa": "Concluye con la paradoja de que el mercado argentino estaba cerrado y no pasó nada de un día para el otro, cuestionando la lógica del índice."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 87,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Dinámica, explicativa, profesional y con tono firme de debate periodístico"
+ },
+ "recursos": [
+  "pantalla dividida",
+  "placa gráfica con datos",
+  "micrófonos de estudio con logo",
+  "zoom in en la cara"
+ ],
+ "tono": "Analítico, económico, político y confrontativo",
+ "remate": "Y qué cambió del viernes al lunes que acá fue feriado? Nada.",
+ "que_comentan": "Genera una intensa polarización entre seguidores del gobierno actual que defienden que el riesgo país es externo o manipulado por el JP Morgan, y críticos opositores que sostienen que el gobierno actual es un fracaso económico, sumando menciones a la gestión anterior.",
+ "formula": "planteo de duda técnica sobre un índice económico + visualización de gráfico de componentes + pregunta retórica final que desarma la lógica del mercado",
+ "por_que_funciono": [
+  "Toca un indicador económico clave (riesgo país) que genera gran ansiedad en la audiencia argentina.",
+  "Utiliza recursos visuales claros como placas y gráficos para respaldar la discusión.",
+  "Presenta un debate fluido entre dos figuras con posturas complementarias pero incisivas."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] mes difícil y digo que es mes difícil simplemente en este en este aspecto no hay consenso entre los economistas barras licencias en finanzas gente del mercado sobre cuáles la única causa de que el IVA le riego país [0:14] No sabían dicho Brasil nosotros hablamos todo el tiempo con con especialistas Julieta más este las tasas altas los mercados emergentes no atractivos el flight to quality el riesgo cuca riesgo político [0:27] A ver hay un montón de interpretaciones Lo importante es lo siguiente que el riesgo país esté en mil noventa y seis Argentina ahora necesita tomar crédito Necesita realmente refinanciarse [0:37] No listo bueno eso es lo eso es lo más importante Estamos de acuerdo no [0:40] Eso es lo más importante tiene un montón de fuentes de financiamiento que no requieren ir al mercado Mira esta placa vos decís cuánto componente es de afuera [0:44] cuánto componente interno Mira esta placa [0:50] que la base del riesgo país hasta el 10 del 7 era el total después subió por qué componentes tres puntos por el componente interno y un punto y medio por el componente externo [1:01] Momento esto fue hasta que llegó 860 dicho esto hoy con esta misma placa en la mano le pregunté a dos analistas financieros respecto a lo que pasó entre el viernes y hoy y me dice ayer [1:12] no solamente no ocurrió nada en la Argentina sino que el mercado acá estaba cerrado [1:17] Explícame Por qué ayer bajó el riesgo país y hoy subió Qué cambió de ayer a hoy [1:22] Nada y que cambió del viernes al lunes que acá fue feriado [1:26] Nada",
+ "publico": {
+  "que_dispara": "El debate sobre si el riesgo país responde a factores económicos reales del gobierno actual, a cuestiones internacionales o a operaciones del JP Morgan.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Opositores y críticos de la gestión",
+    "que_los_enoja": "Que se minimice el impacto del riesgo país alto y que se defienda la gestión económica actual a pesar de las malas métricas.",
+    "nivel": 8
+   },
+   {
+    "quien_se_enoja": "Oficialistas y seguidores del gobierno",
+    "que_los_enoja": "Que se le eche la culpa al gobierno actual ignorando factores externos, el rol del JP Morgan o la especulación política opositora.",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Unos culpan al ajuste perpetuo, las reservas negativas y la falta de confianza en Caputo, mientras que otros argumentan que el índice es una herramienta de presión política y manipulación financiera.",
+  "pelea": "Sobre la validez, causas reales e implicancias del índice de riesgo país y la responsabilidad de los gobiernos de turno.",
+  "palabras_del_publico": [
+   "riesgo pais",
+   "JP Morgan",
+   "reservas negativas",
+   "carry trade",
+   "mentiroso",
+   "estafador",
+   "Kicillof",
+   "Caputo",
+   "FMI",
+   "VLLC"
+  ],
+  "que_se_compartes": "La parte donde analizan el gráfico del riesgo país y el cuestionamiento sobre la lógica de las variaciones diarias del índice.",
+  "humor": "Ironías sobre el fin de semana largo, los mercados cerrados y comparaciones con 'bailar en la cubierta del Titanic'."
+ },
+ "miniatura": {
+  "texto": "",
+  "palabras": 0,
+  "cara": "Mujer con auriculares y camisa a rayas mirando seria y apuntando con el dedo índice hacia el frente",
+  "encuadre": "primer plano",
+  "colores": "Azul, blanco y negro",
+  "recursos": [
+   "micrófono de estudio",
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "La postura corporal de señalamiento directo y la expresión seria generan intriga y sensación de confrontación o revelación."
+ },
+ "id": "VGA1ZkHnqEQ",
+ "canal": "Neura",
+ "canal_id": "UC-40U87JsevMIMn7PMw4jPw",
+ "bando": "afin",
+ "titulo": "El riesgo país y las señales detrás de sus movimientos 📊",
+ "fecha": "2026-11-24T23:41:32Z",
+ "vistas": 11358,
+ "likes": 247,
+ "comentarios": 55,
+ "dur": 88,
+ "formato": "corto",
+ "x": 5.84,
+ "x_debate": 3.15,
+ "tipo_medio": "",
+ "comentarios_leidos": 30,
+ "url": "https://www.youtube.com/watch?v=VGA1ZkHnqEQ",
+ "analizado": "2026-12-13T00:24:12-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

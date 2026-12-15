@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Agustín Rossi en Radio 10 por Revolución Popular Noticias, 24 de junio de 2023.",
+ "dichos": [
+  {
+   "persona": "agustin-rossi",
+   "t": 35,
+   "dur": 13,
+   "texto": "Yo lo venia diciendo, si ustedes se recuerdan cuando me preguntaban paso o lista única o lista de síntesis, decía que siempre había que respetar la dinámica interna propia de la coalición y del peronismo en particular.",
+   "tema": "Dinámica interna del peronismo",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra cómo justificaba la estrategia de internas antes de las PASO definitivas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 131,
+   "dur": 13,
+   "texto": "Nos tocó asumir el gobierno en un momento muy difícil del país, con un endeudamiento enorme que nos había dejado el gobierno anterior.",
+   "tema": "Herencia económica del macrismo",
+   "tipo": "acusacion",
+   "dato": "Endeudamiento enorme del gobierno anterior",
+   "por_que_sirve": "El latiguillo clásico de culpar a la gestión previa por todos los problemas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 314,
+   "dur": 16,
+   "texto": "Bueno eso presupondría que yo no soy kirchnerista, y yo lo digo siempre, en todas las circunstancias y en todo este tiempo me sentí y me definí como un kirchnerista.",
+   "tema": "Identidad política y kirchnerismo",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Intento de blindar su pertenencia kirchnerista frente a los cambios de fórmula.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 630,
+   "dur": 21,
+   "texto": "Es mentira que lo que dicen los dirigentes opositores, que los próximos años van a ser años difíciles. El ciclo económico de la Argentina empieza a cambiar para bien entre noviembre y diciembre.",
+   "tema": "Optimismo económico futuro",
+   "tipo": "prediccion",
+   "dato": "Cambio del ciclo económico a fin de año",
+   "por_que_sirve": "Promesa económica incumplida que contrasta con la crisis posterior y la inflación desbocada.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 810,
+   "dur": 15,
+   "texto": "Masa tiene una cantidad de valores como dirigente político y como potencial presidente de los argentinos ya claramente demostrado, ya fue candidato a presidente.",
+   "tema": "Elogio a la candidatura de Sergio Massa",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Elogia a Massa como candidato tras haber apoyado otras fórmulas, mostrando pragmatismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 1020,
+   "dur": 15,
+   "texto": "Este año en esta segunda mitad del año un ahorro de 2000 millones de dólares y el año que viene un ahorro de 4000 millones de dólares.",
+   "tema": "Ahorros por el gasoducto Kirchner",
+   "tipo": "dato",
+   "dato": "Ahorro de 2000 millones este año y 4000 millones el próximo",
+   "por_que_sirve": "Cifras optimistas sobre el impacto del gasoducto que contrastan con la realidad fiscal.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "agustin-rossi",
+   "t": 1600,
+   "dur": 20,
+   "texto": "Es tomar una cantidad de decisiones, muchas de ellas creativas para recomponer el volumen de reservas que tiene el Banco Central.",
+   "tema": "Recomposición de reservas del Banco Central",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Describe la política cambiaria y de reservas en un contexto de caída constante.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "agustin-rossi",
+   "t": 317,
+   "dur": 4,
+   "tipo": "risas",
+   "que_pasa": "Se ríe después de que le retrucan si era kirchnerista, largando una risita socarrona.",
+   "por_que_da_gracia": "La risa irónica ante una pregunta incómoda sobre su propia identidad política.",
+   "fuerza": 3
+  }
+ ],
+ "id": "aZJNUZK9w2Y",
+ "persona": "agustin-rossi",
+ "titulo": "Urgente:  Agustín Rossi rompe el silencio",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-06-24",
+ "vistas": 48523,
+ "dur": 1172,
+ "url": "https://www.youtube.com/watch?v=aZJNUZK9w2Y",
+ "analizado": "2026-12-14T13:24:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

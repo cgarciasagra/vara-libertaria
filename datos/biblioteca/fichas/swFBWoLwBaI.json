@@ -1,0 +1,98 @@
+{
+ "tema": "Accidente aéreo de un helicóptero en una ruta en Brasil",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Mirá y escuchá este video de Radio Rivadavia",
+  "visual": "Un auto en una ruta cortada con conos y un helicóptero volando muy bajo.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra un peligro inminente y una situación insólita en desarrollo que culmina en accidente aéreo en vivo."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Helicóptero vuela bajo sobre la ruta frente a vehículos detenidos."
+  },
+  {
+   "seg": 10,
+   "funcion": "giro",
+   "que_pasa": "El helicóptero pierde altura y se estrella contra el suelo."
+  },
+  {
+   "seg": 18,
+   "funcion": "remate",
+   "que_pasa": "Gritos, desesperación y gente bajando a ver el impacto."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 31,
+  "cortes_por_10s": 0,
+  "texto_en_pantalla": false,
+  "subtitulos": false,
+  "voz": "Exclamativa, sorprendida, insultos en portugués."
+ },
+ "recursos": [
+  "cámara subjetiva desde auto",
+  "audio ambiente real con insultos",
+  "logo del medio"
+ ],
+ "tono": "Impactante, alarmante",
+ "remate": "Que caralho!",
+ "que_comentan": "La gente se indigna con los automovilistas que filman en lugar de ayudar a las víctimas, y mencionan la frecuencia de accidentes aéreos en Brasil.",
+ "formula": "Accidente inminente grabado por testigo + sorpresa y shock + reacción tardía de los presentes",
+ "por_que_funciono": [
+  "Captura una tragedia real en tiempo real desde una perspectiva cercana.",
+  "Genera fuerte morbo e indignación por la reacción de los mirones.",
+  "Alto impacto visual y sonoro sin filtros."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Olá rapaz... [0:02] Olha o que esses caras estão a prontonar aqui meu deus... [0:12] Vê se caiu... [0:20] Olha o helicóptero caiu! [0:22] Tá porra bicho! [0:30] Que caralho!",
+ "publico": {
+  "que_dispara": "La insensibilidad de grabar con el celular en lugar de llamar a emergencias o asistir a las víctimas.",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Los usuarios en general",
+    "que_los_enoja": "Que se preocupen más por hacer un video de una desgracia que por ayudar",
+    "nivel": 9
+   }
+  ],
+  "que_contestan_los_rivales": "Discusión sobre si se puede o no asistir inmediatamente a un helicóptero accidentado.",
+  "pelea": "Crítica a la priorización de las redes sociales frente a la vida humana.",
+  "palabras_del_publico": [
+   "Primero grabar después mirar",
+   "De Brasil no me sorprende nada",
+   "La gente cada vez mas insensata"
+  ],
+  "que_se_compartte": "El momento exacto de la caída del helicóptero frente al auto.",
+  "humor": "Ironías sobre cómo manejan en Brasil y la cantidad de helicópteros que se caen."
+ },
+ "miniatura": {
+  "texto": "BYQ2D35",
+  "palabras": 1,
+  "cara": "ninguna",
+  "encuadre": "primer plano de la patente y parte trasera de un auto Jeep",
+  "colores": "gris oscuro, rojo, blanco",
+  "recursos": [
+   "logo del medio"
+  ],
+  "por_que_hace_tocar": "Genera intriga al mostrar una escena cotidiana de tránsito con un dominio visual cerrado que no anticipa el desastre aéreo."
+ },
+ "id": "swFBWoLwBaI",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 UN HELICÓPTERO CHOCÓ CONTRA CABLES DE ALTA TENSIÓN Y SE INCENDIÓ EN BRASIL",
+ "fecha": "2026-12-07T00:45:04Z",
+ "vistas": 30798,
+ "likes": 427,
+ "comentarios": 17,
+ "dur": 32,
+ "formato": "corto",
+ "x": 3.11,
+ "x_debate": 0.39,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 10,
+ "url": "https://www.youtube.com/watch?v=swFBWoLwBaI",
+ "analizado": "2026-12-13T20:32:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

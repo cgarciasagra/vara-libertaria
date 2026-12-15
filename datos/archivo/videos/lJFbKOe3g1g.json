@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Verónica Magario en la calle tras votar en La Matanza durante las PASO 2023.",
+ "dichos": [
+  {
+   "persona": "veronica-magario",
+   "t": 28,
+   "dur": 9,
+   "texto": "la verdad es que muy contenta con la jornada que nos ha tocado, amaneció muy fría la mañana por lo menos en estos lugares.",
+   "tema": "clima de las elecciones",
+   "tipo": "defensa",
+   "dato": "mañana fría",
+   "por_que_sirve": "Demuestra optimismo oficialista en una jornada electoral clave.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 41,
+   "dur": 13,
+   "texto": "hay un gran afluente de gente votando, lo importante que es que todos puedan ejercer este voto ciudadano, este voto que marca el camino de nuestro país.",
+   "tema": "importancia del voto",
+   "tipo": "definicion",
+   "dato": "gran afluencia",
+   "por_que_sirve": "Discurso repetido sobre la democracia que contrasta con los cuestionamientos posteriores a la gestión.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 113,
+   "dur": 15,
+   "texto": "a 40 años de democracia que nosotros hemos nacido, somos la generación que votamos por primera vez allá en los años 80.",
+   "tema": "40 años de democracia",
+   "tipo": "defensa",
+   "dato": "40 años de democracia",
+   "por_que_sirve": "Apela a la memoria de la vuelta a la democracia para legitimar la participación.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 143,
+   "dur": 15,
+   "texto": "en algunos lugares sabemos que ha sido media lenta la elección, pero realmente lo que se ve en todos lados es que está funcionando muy bien.",
+   "tema": "desarrollo de las elecciones",
+   "tipo": "defensa",
+   "dato": "elección lenta",
+   "por_que_sirve": "Minimiza las demoras y problemas en las escuelas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "veronica-magario",
+   "t": 302,
+   "dur": 16,
+   "texto": "hay un país por delante que nos necesita todos, que necesitamos todos de todos y fundamentalmente una Argentina que tiene que recuperarse con esperanza, con alegría.",
+   "tema": "recuperación del país",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesas de recuperación económica y social que el oficialismo no pudo cumplir en su gestión.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "lJFbKOe3g1g",
+ "persona": "veronica-magario",
+ "titulo": "Verónica Magario: \"Lo más importante es ejercer nuestro voto\" | #Elecciones2023",
+ "canal": "Canal 26",
+ "fecha": "2023-08-13",
+ "vistas": 1736,
+ "dur": 215,
+ "url": "https://www.youtube.com/watch?v=lJFbKOe3g1g",
+ "analizado": "2026-12-14T11:48:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

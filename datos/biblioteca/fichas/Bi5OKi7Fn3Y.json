@@ -1,0 +1,120 @@
+{
+ "tema": "Milei y Lula evitaron saludarse en la foto oficial de la Cumbre del Mercosur",
+ "es_politico": true,
+ "gancho": {
+  "texto": "CUMBRE DEL MERCOSUR: MILEI Y LULA EVITARON SALUDARSE EN LA FOTO OFICIAL",
+  "visual": "Plano general de la cumbre con los presidentes ubicados en el escenario y texto superpuesto en placa negra",
+  "tipo": "conflicto",
+  "por_que_engancha": "Expone una tensión diplomática directa entre dos figuras de máxima relevancia regional, generando morbo e intriga inmediata sobre la pelea política."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Placa con título sobre la tensión entre Milei y Lula en el Mercosur"
+  },
+  {
+   "seg": 4,
+   "funcion": "prueba",
+   "que_pasa": "Primer plano de Milei con carpeta en mano mirando a los costados"
+  },
+  {
+   "seg": 9,
+   "funcion": "prueba",
+   "que_pasa": "Llegada y saludo de otros mandatarios mientras Milei permanece apartado"
+  },
+  {
+   "seg": 14,
+   "funcion": "prueba",
+   "que_pasa": "Primer plano de Lula caminando hacia su posición"
+  },
+  {
+   "seg": 19,
+   "funcion": "contexto",
+   "que_pasa": "Plano general de toda la foto oficial de los presidentes posicionados"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 24,
+  "cortes_por_10s": 2,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "silencioso (video musical o de archivo sin locución)"
+ },
+ "recursos": [
+  "título en placa con fondo negro y letras blancas",
+  "zoom in sobre Milei",
+  "zoom in sobre Lula",
+  "plano general sostenido"
+ ],
+ "tono": "periodístico, observacional y crítico",
+ "remate": "La distancia física y la falta de saludo entre ambos mandatarios durante la foto oficial",
+ "que_comentan": "Divide fuertemente las aguas entre kirchneristas/petistas que defienden a Lula y atacan a Milei, y libertarios que respaldan al presidente argentino tildando a Lula de corrupto.",
+ "formula": "tensión política explícita + evidencia en video sin cortes + polarización asegurada en comentarios",
+ "por_que_funciono": [
+  "Muestra un conflicto real y comentado en la agenda internacional entre dos líderes antagónicos.",
+  "Formato visual directo y sin distracciones que permite apreciar el lenguaje corporal de los mandatarios.",
+  "Toca una fibra ideológica muy sensible para ambas bases de simpatizantes."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] (Música instrumental de fondo sin diálogos ni locución en off) [0:24]",
+ "publico": {
+  "que_dispara": "La fría interacción y la distancia entre Javier Milei y Lula da Silva en la cumbre",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Simpatizantes kirchneristas / centroizquierdistas",
+    "que_los_enoja": "La actitud y presencia de Milei, al que consideran un papelón internacional",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Simpatizantes libertarios",
+    "que_los_enoja": "Los cuestionamientos a Milei y la defensa hacia Lula",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Se acusan mutuamente de papelones internacionales, corrupción y falta de estatura diplomática.",
+  "pelea": "Discuten sobre quién representa mejor a la región, tildando a uno de estadista y a otro de panelista o payaso.",
+  "palabras_del_publico": [
+   "vergüenza ajena",
+   "lumpen",
+   "estadista",
+   "panelista",
+   "payaso",
+   "inpresentable",
+   "corrupto"
+  ],
+  "que_se_comparte": "La evidencia visual de la incomodidad y la falta de saludo entre ambos presidentes",
+  "humor": "Apodos despectivos y chistes sobre la carpeta de Milei y su postura corporal"
+ },
+ "miniatura": {
+  "texto": "Estad Aso 2026",
+  "palabras": 3,
+  "cara": "Lula da Silva con expresión seria",
+  "encuadre": "primer plano con efecto difuminado alrededor",
+  "colores": "azul dominante, blanco y rojo en el logo superior",
+  "recursos": [
+   "logo A24 en la parte superior central",
+   "efecto blur en los bordes",
+   "texto de fondo institucional"
+  ],
+  "por_que_hace_tocar": "Destaca la figura central de Lula en un plano cerrado y formal, generando expectativa sobre su rol en la cumbre."
+ },
+ "id": "Bi5OKi7Fn3Y",
+ "canal": "A24",
+ "canal_id": "UCR9120YBAqMfntqgRTKmkjQ",
+ "bando": "",
+ "titulo": "📢 CUMBRE DEL MERCOSUR: JAVIER MILEI Y LULA DA SILVA EVITARON SALUDARSE EN LA FOTO OFICIAL",
+ "fecha": "2026-12-04T16:41:19Z",
+ "vistas": 19399,
+ "likes": 155,
+ "comentarios": 66,
+ "dur": 25,
+ "formato": "corto",
+ "x": 2.79,
+ "x_debate": 2.46,
+ "tipo_medio": "tv",
+ "comentarios_leidos": 26,
+ "url": "https://www.youtube.com/watch?v=Bi5OKi7Fn3Y",
+ "analizado": "2026-12-13T03:48:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

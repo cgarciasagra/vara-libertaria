@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Oscar Parrilli en El Tribuno Salta, 7 de agosto de 2023, en medio de la campaña electoral previa a las PASO.",
+ "dichos": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 20,
+   "dur": 13,
+   "texto": "Nosotros tenemos el 30% de los argentinos hoy no tiene gas domiciliario. Entonces hicimos el gasoducto Néstor Kirchner, que desde el 2014 estaba el proyecto, Macri no lo hizo.",
+   "tema": "Gasoducto Néstor Kirchner",
+   "tipo": "acusacion",
+   "dato": "30% de argentinos sin gas",
+   "por_que_sirve": "Permite contrastar la promesa kirchnerista de masificación energética con la crisis de suministros y tarifas posteriores.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 35,
+   "dur": 20,
+   "texto": "Trató de hacerlo solo con participación privada, no lo hizo. Nosotros hicimos la primera parte, pero falta mucho más y va a haber que hacer otro gasoducto más para terminar de completar de darle gas a todos los argentinos.",
+   "tema": "Obras de gasoductos",
+   "tipo": "promesa",
+   "dato": "Segundo gasoducto pendiente",
+   "por_que_sirve": "Promesa de obra pública en un contexto donde el gobierno actual frena la obra pública por déficit cero.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 135,
+   "dur": 12,
+   "texto": "Yo, por ejemplo, no estoy de acuerdo con la boleta electrónica. Creo que eso da lugar a fraudes.",
+   "tema": "Boleta electrónica",
+   "tipo": "definicion",
+   "dato": "Rechazo a boleta electrónica",
+   "por_que_sirve": "Contrasta con la defensa de la modernización electoral y el voto electrónico en otras jurisdicciones aliadas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 240,
+   "dur": 16,
+   "texto": "Cuando ella dice 'es todo o nada' y después dice 'una Argentina sin Cristina, vamos a eliminar el kirchnerismo', esas son actitudes propias de las dictaduras militar.",
+   "tema": "Declive de la oposición",
+   "tipo": "acusacion",
+   "dato": "Compara discursos de oposición con dictadura",
+   "por_que_sirve": "Ejemplo clásico de la retórica kirchnerista de tildar de dictatorial cualquier propuesta opositora dura.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "oscar-parrilli",
+   "t": 500,
+   "dur": 15,
+   "texto": "El hermano de Macri blanqueó 37 millones de dólares. Dijo 'yo tengo 37 millones de dólares en negro'. ¿De dónde venía esa plata? Del narcotráfico, del terrorismo, de la corrupción.",
+   "tema": "Blanqueo de capitales de la familia Macri",
+   "tipo": "acusacion",
+   "dato": "37 millones blanqueados",
+   "por_que_sirve": "Acusación directa sobre el clan Macri que sirve para recordar los escándalos de blanqueo en la gestión de Cambiemos.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "oscar-parrilli",
+   "t": 240,
+   "dur": 6,
+   "tipo": "enojo",
+   "que_pasa": "Parrilli gesticula con indignación absoluta hablando de 'actitudes propias de las dictaduras militar'.",
+   "por_que_da_gracia": "La exageración dramática al comparar discursos de campaña con dictaduras.",
+   "fuerza": 3
+  }
+ ],
+ "id": "XG4hYDFPqgI",
+ "persona": "oscar-parrilli",
+ "titulo": "Entrevista al senador nacional Oscar Parrilli - Parte 3",
+ "canal": "El Tribuno Salta",
+ "fecha": "2023-08-07",
+ "vistas": 90,
+ "dur": 412,
+ "url": "https://www.youtube.com/watch?v=XG4hYDFPqgI",
+ "analizado": "2026-12-14T18:47:14-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,146 @@
+{
+ "es_informe": true,
+ "tema": "Entrevista a creadora de OnlyFans en programa de TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentación del informe sobre la reina de OnlyFans"
+  },
+  {
+   "t": 9,
+   "tramo": "desarrollo",
+   "que_pasa": "Entrevista a Camila y Brenda sobre sus ganancias"
+  },
+  {
+   "t": 48,
+   "tramo": "escalada",
+   "que_pasa": "Debate en el piso del programa sobre el contenido para adultos"
+  },
+  {
+   "t": 128,
+   "tramo": "remate",
+   "que_pasa": "Comentarios irónicos y reacciones de los panelistas"
+  },
+  {
+   "t": 331,
+   "tramo": "cierre",
+   "que_pasa": "Cierre musical con imágenes de archivo"
+  }
+ ],
+ "apertura": "Arranca con la cortina musical clásica del programa, efectos visuales y la presentación enérgica del conductor anunciando el informe de la reina de OnlyFans.",
+ "cierre": "Termina con música festiva y un paneo general de los panelistas riéndose, cerrando el informe con un tono de comedia televisiva.",
+ "chistes": [
+  {
+   "t": 19,
+   "dur": 3,
+   "disparador": "La conductora reacciona sorprendida ante las ganancias",
+   "preparacion": "Se muestra la cara de asombro de la conductora cortando con la entrevista",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Grito de sorpresa",
+   "texto_pantalla": "¡CAMILOTA, LA REINA DE ONLY FANS!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageración de la reacción frente a una cifra extravagante.",
+   "intensidad": 3
+  },
+  {
+   "t": 42,
+   "dur": 4,
+   "disparador": "Muestran un recibo con la supuesta facturación",
+   "preparacion": "Plano detalle de un papel escrito con pluma",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Sonido de caja registradora",
+   "texto_pantalla": "300 MIL DÓLARES",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la precariedad de la prueba con la cifra astronómica que mencionan.",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 5,
+   "disparador": "Las entrevistadas se riegan de risa por una anécdota",
+   "preparacion": "Se enfoca el estudio de televisión y luego el estudio de otro programa riéndose en espejo",
+   "recursos": [
+    "pantalla_dividida",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas grabadas",
+   "texto_pantalla": "¡CAMILOTA, LA REINA DE ONLY FANS!",
+   "repeticiones": 0,
+   "funcion": "contrapunto",
+   "por_que_da_gracia": "El montaje cruza carcajadas de distintos programas como si fuera un contagio masivo.",
+   "intensidad": 4
+  },
+  {
+   "t": 226,
+   "dur": 4,
+   "disparador": "Camila revela cuánto sacó en su mejor mes",
+   "preparacion": "Primer plano de la entrevistada dando la cifra en dólares",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "Bocina cómica",
+   "texto_pantalla": "10 MIL DÓLARES",
+   "repeticiones": 0,
+   "funcion": "enfasis",
+   "por_que_da_gracia": "El cartel gigante en pantalla subraya la contradicción con la cifra millonaria anterior.",
+   "intensidad": 4
+  },
+  {
+   "t": 310,
+   "dur": 4,
+   "disparador": "Hablan de los pedidos insólitos de los suscriptores",
+   "preparacion": "Muestran fotos de pies y uñas en pantalla",
+   "recursos": [
+    "subtitulo_ironico",
+    "zoom_in"
+   ],
+   "otro": "",
+   "sonido": "Grito ahogado",
+   "texto_pantalla": "YO PERDÍ CON LOS PIES",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Burlarse de los fetiches extraños de los usuarios con subtítulos exagerados.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música electrónica y pop fiestero de fondo durante todo el informe, que sube de volumen en los remates y cambia a música de tensión en los fragmentos de archivo.",
+ "ritmo": "Cambios de plano y recursos visuales cada 3 a 5 segundos, acelerándose notablemente hacia el final del informe para mantener la atención.",
+ "patrones": [
+  "Contraste entre lo que se dice y la reacción del panel",
+  "Uso de carteles gigantes con cifras impactantes",
+  "Pantallas divididas para cruzar risas de distintos programas"
+ ],
+ "lo_mejor": "El momento en que cruzan las risas de las entrevistadas con las de los conductores de otro canal mediante pantalla dividida y efectos de sonido.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_brusco",
+   "en_nuestro_formato": "Usarlo cuando un dirigente opositor da una cifra económica ridícula, congelando su cara con un cartel gigante que diga 'FANTASÍA K'.",
+   "con_un_afin": "Usarlo para destacar un dato positivo de la economía actual con gráficos limpios y música triunfal."
+  }
+ ],
+ "id": "yyYYxkdC_7k",
+ "canal": "Bendita",
+ "titulo": "Se llenó de fans | #Bendita Informe - El nueve",
+ "fecha": "2026-11-17T13:00:06Z",
+ "vistas": 873,
+ "likes": 7,
+ "comentarios": 0,
+ "dur": 216,
+ "url": "https://www.youtube.com/watch?v=yyYYxkdC_7k",
+ "analizado": "2026-12-14T00:21:03-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

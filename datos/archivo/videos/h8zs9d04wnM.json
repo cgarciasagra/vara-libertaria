@@ -1,0 +1,98 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Máximo Kirchner en Salliqueló durante la inauguración del Gasoducto Néstor Kirchner, 9 de julio de 2023.",
+ "dichos": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 47,
+   "dur": 7,
+   "texto": "un motivo de alegría a veces en un país que todo nos cuesta mucho",
+   "tema": "situación del país y alegría",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra el relato oficial del esfuerzo constante mientras se profundizaba la crisis económica.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 107,
+   "dur": 13,
+   "texto": "gas más barato para nuestra gente, todavía falta aparte que mucha gente le llegue el gas",
+   "tema": "precio y acceso al gas",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesas sobre tarifas y accesibilidad que contrastan con los aumentos tarifarios posteriores.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 311,
+   "dur": 12,
+   "texto": "lo que no era necesario era tomar el crédito y menos en las condiciones que se tomó y menos con la displicencia que el Fondo Monetario lo dio",
+   "tema": "crédito del FMI",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Crítica central al acuerdo con el FMI negociado por el gobierno de Macri, ignorando el propio endeudamiento de su gestión.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 750,
+   "dur": 10,
+   "texto": "no fue un dirigente político el que chocó el país con la deuda con el fondo, fue un empresario",
+   "tema": "origen de la deuda",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Apunta directamente a Mauricio Macri como empresario, separándolo de la política tradicional.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 1210,
+   "dur": 12,
+   "texto": "se han iniciado proyectos que todos los demoró el macrismo como las represas, que significan que la Argentina pueda tener la energía suficiente",
+   "tema": "demora de obras públicas",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Culpa a la gestión anterior por la demora de obras energéticas estratégicas.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "maximo-kirchner",
+   "t": 55,
+   "dur": 3,
+   "tipo": "gesto",
+   "texto": "Se toca la oreja y se acomods el auricular mientras intenta concentrarse.",
+   "que_pasa": "Máximo se toca la oreja pensando una respuesta.",
+   "por_que_da_gracia": "Gesto clásico de incomodidad ante una pregunta difícil.",
+   "fuerza": 2
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 156,
+   "dur": 3,
+   "tipo": "gesto",
+   "texto": "Asiente con la cabeza de forma dubitativa.",
+   "que_pasa": "Máximo asiente mientras escucha la pregunta sobre Cristina.",
+   "por_que_da_gracia": "Expresión de complicidad y duda sobre el rol de Cristina.",
+   "fuerza": 3
+  }
+ ],
+ "id": "h8zs9d04wnM",
+ "persona": "maximo-kirchner",
+ "titulo": "Entrevista a Máximo Kirchner ,en vivo | 🇦🇷 Inauguración del gasoducto Pte Néstor Kirchner",
+ "canal": "cpm-locuras 🇦🇷",
+ "fecha": "2023-07-12",
+ "vistas": 111,
+ "dur": 825,
+ "url": "https://www.youtube.com/watch?v=h8zs9d04wnM",
+ "analizado": "2026-12-14T00:24:35-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

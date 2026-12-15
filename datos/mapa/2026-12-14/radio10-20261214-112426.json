@@ -1,0 +1,45 @@
+{
+"id": "radio10-20261214-112426",
+"fecha": "2026-12-14T11:24:26-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 14/12 a las 11:24",
+"resumen": "En este tramo de Radio 10, Pablo Dugan y su equipo analizan el escándalo mediático en torno a la entrevista de Agustín Cachete Sierra/Crivi al Dibu Martínez, la reunión de Luis Caputo por créditos internacionales y cierran mencionando las declaraciones de Javier Milei a The Economist sobre profundizar el ajuste si es reelecto.",
+"hablantes": [
+"Pablo Dugan (conductor)",
+"Lola Cordero (columnista)",
+"un columnista (voz masculina del equipo)"
+],
+"argumentos": [
+{
+"tesis": "El ajuste de Milei fue histórico pero el propio presidente avisa que si es reelecto será aún mayor y más profundo.",
+"quien": "Pablo Dugan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Entrevista de Javier Milei a The Economist"
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:11",
+"fin": "19:55",
+"quien": "el conductor",
+"cita": "¿Crees que te lea breve lo que dijo, habló Milley En la entrevista que le dio a The Economist El diario británico Sí, sí, la revista económica más importante del mundo En economía No son buenos los títulos para Milley, claro No, y él, lo que dice ahí es algo que él ya había dicho A mediados de noviembre, pero lo reafirma Y lo que le dice al diario británico es Si yo soy reelecto, el ajuste que hice, que fue el más grande en los últimos 100 años de la Argentina, va a ser poco. Va a ser mucho más grande, hay mucho más gasto que recortar y mucho más profundo. El Estado va a quedar chico. Y dijo mucho más impuestos que bajar. Que bajar, que reducir. Si le bajó a los grandes, a los millonarios le redujo un montón, ¿no?",
+"tipo": "dato",
+"tema": "Entrevista de Milei a The Economist",
+"por_que_explota": "Genera indignación en la audiencia opositora de Radio 10 al plantear que Milei promete profundizar el ajuste y recortar aún más el Estado si logra la reelección.",
+"respuesta_posible": "Profundizar el ajuste y achicar el Estado es exactamente lo que votó la mayoría para terminar con el déficit fiscal y bajar impuestos de verdad.",
+"nota": 8,
+"linea": 7,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1151.0,
+"fin_s": 1195.0,
+"clip": "clip-radio10-20261214-1124-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}

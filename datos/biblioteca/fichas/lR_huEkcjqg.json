@@ -1,0 +1,129 @@
+{
+ "tema": "Discusión familiar violenta captada por cámara de seguridad donde un padre le dispara a su hijo con un rifle de aire comprimido",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Discutió con su hijo y le disparó con un rifle de aire comprimido",
+  "visual": "Una pelea a los empujones en un porche entre un hombre mayor, una mujer y un joven, con el texto en un banner inferior.",
+  "tipo": "conflicto",
+  "por_que_engancha": "Muestra una situación de violencia familiar extrema de forma cruda y directa desde el primer segundo sin preámbulos."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Pelea en el porche de una casa y texto explicativo en pantalla."
+  },
+  {
+   "seg": 11,
+   "funcion": "escalada",
+   "que_pasa": "El hijo se aleja insultando y el padre le grita improperios desde el fondo."
+  },
+  {
+   "seg": 32,
+   "funcion": "giro",
+   "que_pasa": "El hijo vuelve a increparlos, se trenzan en lucha con el padre y la madre intenta separarlos."
+  },
+  {
+   "seg": 109,
+   "funcion": "remate",
+   "que_pasa": "El hijo cae herido en el pasto mientras la madre grita desesperada y piden que lo lleven al hospital."
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 126,
+  "cortes_por_10s": 1,
+  "texto_en_pantalla": true,
+  "subtitulos": false,
+  "voz": "Audio ambiente real de la cámara de seguridad con gritos desesperados, insultos y llantos"
+ },
+ "recursos": [
+  "camara de seguridad",
+  "texto en pantalla",
+  "audio ambiente real"
+ ],
+ "tono": "dramático",
+ "remate": "Ándate al hospital, ¡lo pido por favor!",
+ "que_comentan": "Provoca fuerte debate sobre la culpa y el rol de cada integrante: algunos culpan al hijo por vago o mantenido, otros destrozan al padre por violento, y muchos se compadecen de la madre que sufre en el medio.",
+ "formula": "conflicto familiar crudo en video de seguridad + gritos desesperados + debate moral en comentarios",
+ "por_que_funciono": [
+  "Muestra un hecho de violencia familiar real e impactante captado por una cámara de seguridad privada.",
+  "El nivel de los gritos y la desesperación de la madre genera alto impacto emocional.",
+  "Divide las aguas en los comentarios entre quienes defienden al padre harto y quienes culpan al hijo."
+ ],
+ "chicanas": [
+  {
+   "texto": "Andate a la concha de tu madre",
+   "autor": "El padre",
+   "blanco": "El hijo",
+   "minuto": "0:15",
+   "contexto": "Discusión en el jardín",
+   "tipo": "otra",
+   "por_que_funciona": "Muestra el nivel de agresión verbal directo y sin filtros en el núcleo familiar."
+  },
+  {
+   "texto": "Sos un parásito pelotudo",
+   "autor": "El padre",
+   "blanco": "El hijo",
+   "minuto": "0:28",
+   "contexto": "Reproches mutuos en el jardín",
+   "tipo": "insulto",
+   "por_que_funciona": "Evidencia el desprecio del padre hacia el hijo frente a la cámara de seguridad."
+  }
+ ],
+ "transcripcion": "[0:01] Andate a la concha de tu madre... [0:15] Ándate a la concha de tu madre, aire... [0:26] Vos no podés hacer nada, sos un parásito pelotudo... [0:33] ¡Soltame! ¡Soltame la concha de tu madre!... [1:15] ¡Llevame al hospital! ¡Hijo de puta!... [1:42] ¡Llevame a la clínica, por favor!",
+ "publico": {
+  "que_dispara": "La crudeza de la pelea familiar y los gritos desesperados de la madre",
+  "indignacion": [
+   {
+    "quien_se_enoja": "Espectadores indignados con el padre",
+    "que_los_enoja": "El maltrato físico y verbal del padre hacia su propio hijo",
+    "nivel": 9
+   },
+   {
+    "quien_se_enoja": "Espectadores indignados con el hijo",
+    "que_los_enoja": "La actitud soberbia y parasitaria del hijo vago",
+    "nivel": 8
+   }
+  ],
+  "que_contestan_los_rivales": "Discuten si el padre es un loco asesino o si el hijo es un vago que se lo buscaba por no trabajar.",
+  "pelea": "Si la culpa la tiene el padre violento o el hijo malcriado y mantenido",
+  "palabras_del_publico": [
+   "Pobre madre",
+   "El hijo es todo lo que está mal",
+   "Viejo maltratador",
+   "Pobre tipo",
+   "A un hijo se lo respeta"
+  ],
+  "que_se_compartes": "La desesperación de la madre y el momento del disparo/caída",
+  "humor": "Ironías sobre la situación de 'familia bien' o comparaciones con programas de televisión."
+ },
+ "miniatura": {
+  "texto": "Discutió con su hijo y le disparó con un rifle de aire comprimido",
+  "palabras": 12,
+  "cara": "El hijo y el padre forcejeando con rostros de tensión",
+  "encuadre": "plano medio",
+  "colores": "blanco, negro, rojo",
+  "recursos": [
+   "texto en banner"
+  ],
+  "por_que_hace_tocar": "Apunta al morbo de ver una pelea familiar violenta en curso"
+ },
+ "id": "lR_huEkcjqg",
+ "canal": "Radio Rivadavia",
+ "canal_id": "UCLAj5TzCrNbqe3LosSKHLcQ",
+ "bando": "afin",
+ "titulo": "🔴 DISCUTIÓ con su hijo y le DISPARÓ con un rifle de aire comprimido",
+ "fecha": "2026-12-01T10:15:24Z",
+ "vistas": 21035,
+ "likes": 540,
+ "comentarios": 159,
+ "dur": 127,
+ "formato": "corto",
+ "x": 2.12,
+ "x_debate": 5.31,
+ "tipo_medio": "radio",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=lR_huEkcjqg",
+ "analizado": "2026-12-13T17:35:36-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

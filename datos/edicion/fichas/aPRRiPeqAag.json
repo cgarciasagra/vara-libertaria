@@ -1,0 +1,72 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico de panel sobre Wanda e Icardi",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Panelista arranca contando una anecdota confusa sobre Wanda Nara."
+  },
+  {
+   "t": 10,
+   "tramo": "desarrollo",
+   "que_pasa": "Discusion sobre paises, villeros y declaraciones cruzadas."
+  },
+  {
+   "t": 48,
+   "tramo": "remate",
+   "que_pasa": "Cuestionan si Icardi podria haber estado en el mundial."
+  },
+  {
+   "t": 120,
+   "tramo": "cierre",
+   "que_pasa": "Cierre del debate sobre la carrera futbolistica de Icardi."
+  }
+ ],
+ "apertura": "Arranca con un panelista confundido contando una anecdota absurda, engancha por la expresion desconcertada del protagonista.",
+ "cierre": "Termina con un remate sobre la situacion futbolistica de Icardi, cerrando el debate con ironia.",
+ "chistes": [
+  {
+   "t": 7,
+   "dur": 3,
+   "disparador": "El panelista gesticula exageradamente por el nombre repetido",
+   "preparacion": "Primer plano del panelista con lentes llamativos",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "ninguno",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "WANDA",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La reaccion exagerada ante un nombre conocido",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica de programa de television de fondo, sin cambios bruscos.",
+ "ritmo": "Cambios visuales cada 5 a 10 segundos segun las intervenciones del panel.",
+ "patrones": [
+  "contraste dicho hecho",
+  "escalada de confusion"
+ ],
+ "lo_mejor": "El zoom brusco al panelista confundido con lentes verdes por su expresion.",
+ "traslado": [
+  {
+   "recurso": "zoom_in",
+   "en_nuestro_formato": "Zoom a un dirigente opositor diciendo algo contradictorio sobre la economia.",
+   "con_un_afin": "Zoom a un ministro nuestro explicando un logro economico con datos precisos."
+  }
+ ],
+ "id": "aPRRiPeqAag",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Barrida🧹",
+ "fecha": "2026-07-29T01:01:22Z",
+ "vistas": 2362,
+ "likes": 56,
+ "comentarios": 4,
+ "dur": 92,
+ "url": "https://www.youtube.com/watch?v=aPRRiPeqAag",
+ "analizado": "2026-12-14T04:17:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

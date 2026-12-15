@@ -1,0 +1,122 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita con Ortega, Dutil y Mirtha",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con la cortina musical y los panelistas."
+  },
+  {
+   "t": 5,
+   "tramo": "desarrollo",
+   "que_pasa": "Nota de tapa sobre Emanuel Ortega, Ana Paula Dutil y Julieta Prandi."
+  },
+  {
+   "t": 42,
+   "tramo": "escalada",
+   "que_pasa": "Bombazo sobre el regreso de Mirtha Legrand a la TV."
+  },
+  {
+   "t": 58,
+   "tramo": "desarrollo",
+   "que_pasa": "Reto a Wally y debate en el piso."
+  },
+  {
+   "t": 110,
+   "tramo": "remate",
+   "que_pasa": "Pagina de humor con ataques de pajaros a famosos."
+  },
+  {
+   "t": 136,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa y pase al siguiente."
+  }
+ ],
+ "apertura": "Arranca con marquesina brillante, gritos, musica bien arriba y la presentacion de los panelistas clasica del ciclo.",
+ "cierre": "Termina con la conductora Edith Hermida agradeciendo a todo el equipo, saludando efusivamente y pasando a la siguiente programacion.",
+ "chistes": [
+  {
+   "t": 10,
+   "dur": 4,
+   "disparador": "Emanuel Ortega en una hamaca paraguaya con Ana Paula Dutil",
+   "preparacion": "Panelistas opinando sobre la actitud del cantante.",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de golpe y risas",
+   "texto_pantalla": "Es un trapo",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "El contraste entre la foto romántica y la definicion lapidaria de los panelistas.",
+   "intensidad": 3
+  },
+  {
+   "t": 55,
+   "dur": 4,
+   "disparador": "Anuncio de la vuelta de Mirtha Legrand",
+   "preparacion": "Reaccion exagerada de los panelistas festejando el regreso.",
+   "recursos": [
+    "zoom_brusco",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "sonido de impacto",
+   "texto_pantalla": "¡Me estás jodiendo!",
+   "repeticiones": 1,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La exageracion en la sorpresa del panel.",
+   "intensidad": 4
+  },
+  {
+   "t": 111,
+   "dur": 15,
+   "disparador": "Videos de famosos atacados por pajaros",
+   "preparacion": "Compilado rapido de distintas situaciones donde aves atacan a personas.",
+   "recursos": [
+    "rebobinar",
+    "repetir",
+    "censura",
+    "efecto_sonido",
+    "cartel"
+   ],
+   "otro": "",
+   "sonido": "gritos y golpes con censura de insultos",
+   "texto_pantalla": "Pájaro de m*****!",
+   "repeticiones": 2,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "El absurdo de la situacion repetida varias veces con insultos censurados.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica pop televisiva alegre y cortinas de transicion rapidas estilo magazine.",
+ "ritmo": "Muy vertiginoso, cambia de recurso o plano cada 2 a 4 segundos, acelerandose en los compilados de humor.",
+ "patrones": [
+  "uso de graph con tipografia estilo comic en momentos clave",
+  "repeticion de fragmentos cortos con rebobinado",
+  "intercalacion constante entre nota en calle y estudio"
+ ],
+ "lo_mejor": "El compilado de pajaros atacando famosos con repeticiones y rebobinados sincronizados con los insultos.",
+ "traslado": [
+  {
+   "recurso": "rebobinar + cartel + censura",
+   "en_nuestro_formato": "Rebobinar una frase desafortunada de un legislador opositor que niega la inflacion, ponerle un cartel gigante burlon y censurar con pitido una puteada cuando se da cuenta.",
+   "con_un_afin": "Si es un diputado nuestro, se rebobina la misma frase firme para mostrar convicción y se le pone un cartel de 'planta bandera'."
+  }
+ ],
+ "id": "cruaeEzseAE",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del martes 1 de diciembre: Ortega, Dutil y la hamaca",
+ "fecha": "2026-12-02T18:22:02Z",
+ "vistas": 604,
+ "likes": 8,
+ "comentarios": 0,
+ "dur": 120,
+ "url": "https://www.youtube.com/watch?v=cruaeEzseAE",
+ "analizado": "2026-12-14T09:01:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,100 @@
+{
+ "es_informe": true,
+ "tema": "Moria Casán critica casamiento de Lali Espósito",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del informe sobre Lali y Moria Casan"
+  },
+  {
+   "t": 12,
+   "tramo": "desarrollo",
+   "que_pasa": "Muestran perros vestidos de gala en el estudio"
+  },
+  {
+   "t": 16,
+   "tramo": "desarrollo",
+   "que_pasa": "Panelistas debaten dichos de Moria contra el casamiento"
+  },
+  {
+   "t": 32,
+   "tramo": "escalada",
+   "que_pasa": "Discusion cruzada sobre la postura de Moria y el empoderamiento"
+  },
+  {
+   "t": 120,
+   "tramo": "remate",
+   "que_pasa": "Exageracion humoristica de casamiento tradicional con polenta"
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "Cierre con risas del panel y baile colectivo"
+  }
+ ],
+ "apertura": "Arranca con la conductora hablando en el estudio sobre un video de la serie de Lali, y de fondo la pantalla gigante muestra la imagen dividida de Lali y Moria Casan para generar expectativa.",
+ "cierre": "Termina con un paso de comedia donde un panelista canta desaforado describiendo un casamiento tradicional con fideos con tuco, generando la risa generalizada de todo el estudio.",
+ "chistes": [
+  {
+   "t": 12,
+   "dur": 3,
+   "disparador": "Un perro dachshund con suéter marrón mira a cámara con ojos saltones",
+   "preparacion": "La conductora habla de una participacion muy importante en la serie",
+   "recursos": [
+    "zoom_in",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "musica de misterio baja y respiracion de perro",
+   "texto_pantalla": "SI BIEN ES UNA ESCENA PERO ES MUY IMPORTANTE",
+   "repeticiones": 0,
+   "funcion": "sorpresa",
+   "por_que_da_gracia": "Yuxtaposicion absurda entre un debate de espectaculos y un perro vestido de sueter",
+   "intensidad": 3
+  },
+  {
+   "t": 108,
+   "dur": 5,
+   "disparador": "Panelista agita las manos imitando a una abuela gritando",
+   "preparacion": "Discuten si el feminismo y el empoderamiento se contradicen con casarse",
+   "recursos": [
+    "zoom_brusco",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "griterio y risas del estudio",
+   "texto_pantalla": "LALI SE ACABO EL EMPODERAMIENTO",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva el argumento al extremo ridiculo de la amasada de fideos",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Musica electronica de cortina de programa de television que sube de volumen en los momentos de debate caliente.",
+ "ritmo": "Cambios visuales cada 5 segundos alternando entre plano general del estudio, primeros planos de panelistas y placas de archivo.",
+ "patrones": [
+  "Pantalla dividida con protagonistas enfrentadas",
+  "Uso de placas de archivo para desmentir dichos",
+  "Remates exagerados con canciones populares"
+ ],
+ "lo_mejor": "El momento en que un panelista arma un monologo operistico sobre cocinar pollo con arroz y fideos con tuco para un casamiento tradicional.",
+ "traslado": [
+  {
+   "recurso": "zoom_brusco con placa de archivo contrastando contradiccion",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo que 'no hay plata' y cortar abruptamente con archivo de sus gastos faraonicos en viajes al exterior.",
+   "con_un_afin": "Usar el archivo de un diputado libertario explicando con claridad los datos fiscales para validar el argumento del informe contra la oposicion."
+  }
+ ],
+ "id": "5fKTqI2Buq8",
+ "canal": "Bendita",
+ "titulo": "#Bendita | Se enamoró, estúpid@s🥹",
+ "fecha": "2026-08-15T00:21:12Z",
+ "vistas": 3804,
+ "likes": 74,
+ "comentarios": 3,
+ "dur": 99,
+ "url": "https://www.youtube.com/watch?v=5fKTqI2Buq8",
+ "analizado": "2026-12-13T22:56:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

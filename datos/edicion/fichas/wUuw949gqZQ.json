@@ -1,0 +1,151 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita con Milone y la maestra hot",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del resumen con zapping de temas."
+  },
+  {
+   "t": 4,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre Milone y sus declaraciones sobre la prensa."
+  },
+  {
+   "t": 36,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre la detencion de la maestra hot."
+  },
+  {
+   "t": 100,
+   "tramo": "desarrollo",
+   "que_pasa": "Informe sobre el bebe que se le durmio a Fantino en el programa."
+  },
+  {
+   "t": 116,
+   "tramo": "desarrollo",
+   "que_pasa": "Bloque de humor sobre los genes de Repetto."
+  },
+  {
+   "t": 130,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa con conductora y panelistas."
+  }
+ ],
+ "apertura": "Arranca con un conteo rapido de los temas del dia y titulos llamativos para retener la atencion.",
+ "cierre": "Termina con la conductora agitando y despidiendo el programa al grito de ¡Aguante, Bendita!",
+ "chistes": [
+  {
+   "t": 10,
+   "dur": 4,
+   "disparador": "Milone dice que no esta descontrolada.",
+   "preparacion": "Primer plano de Milone gesticulando con subtitulos grandes.",
+   "recursos": [
+    "subtitulo_ironico",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de comedia",
+   "texto_pantalla": "SOY DESCONTROLADA",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Contradice al instante lo que ella misma esta afirmando.",
+   "intensidad": 3
+  },
+  {
+   "t": 26,
+   "dur": 4,
+   "disparador": "Milone dice que la prensa tiene portacion de armas.",
+   "preparacion": "Panelistas sorprendidos escuchando la frase polemica.",
+   "recursos": [
+    "sello",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "golpe de efecto",
+   "texto_pantalla": "PORTACION DE ARMAS",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Lleva una metafora absurda al extremo para burlarse de la declaracion.",
+   "intensidad": 4
+  },
+  {
+   "t": 41,
+   "dur": 4,
+   "disparador": "La conductora dice que llego el dia del disgusto con la maestra hot.",
+   "preparacion": "Imagen de la investigada de fondo y la conductora celebrando.",
+   "recursos": [
+    "sello",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "risas de estudio",
+   "texto_pantalla": "LLEGO",
+   "repeticiones": 0,
+   "funcion": "remate",
+   "por_que_da_gracia": "Juega con la expectativa del papelon de un personaje mediatico.",
+   "intensidad": 3
+  },
+  {
+   "t": 110,
+   "dur": 5,
+   "disparador": "Fantino habla de su hijo dormido en vivo.",
+   "preparacion": "Primer plano del conductor hablando mientras el bebe duerme.",
+   "recursos": [
+    "grafico_sobreimpreso",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "ronquido animado",
+   "texto_pantalla": "¡ZZZ!",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Ilustra con humor la situacion tierna pero bizarra de conducir durmiendo a un hijo.",
+   "intensidad": 3
+  },
+  {
+   "t": 123,
+   "dur": 3,
+   "disparador": "Panelista dice que los genes de Repetto son perfectos.",
+   "preparacion": "Discusión en el piso sobre la genetica de famosos.",
+   "recursos": [
+    "sello",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "campana de logro",
+   "texto_pantalla": "¡PERFECTOS!",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "Exagera la admiracion hacia una pareja famosa de la television.",
+   "intensidad": 3
+  }
+ ],
+ "musica": "Musica alegre de magazine de espectaculos y efectos de sonido puntuales para cada remate.",
+ "ritmo": "Cambios de plano y graficos cada 3 a 5 segundos con aceleracion en los informes principales.",
+ "patrones": [
+  "Uso constante de sellos con texto en momentos clave",
+  "Zoom brusco para remarcar expresiones exageradas",
+  "Contraste entre lo que dice el entrevistado y la reaccion del panel"
+ ],
+ "lo_mejor": "El momento en que Milone habla de la portacion de armas de la prensa y entra un sello con sonido.",
+ "traslado": [
+  {
+   "recurso": "subtitulo_ironico + sello",
+   "en_nuestro_formato": "Usarlo con un diputado opositor diciendo 'nosotros defendemos al trabajador' mientras se muestran datos de inflacion con sello de mentira.",
+   "con_un_afin": "Si es un diputado oficialista, usar el mismo recurso pero con un sello de 'dato chequeado' o 'acierto' para respaldar su gestion sin ironia."
+  }
+ ],
+ "id": "wUuw949gqZQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del miércoles 3 de diciembre: Milone, ¿descontrolada?",
+ "fecha": "2026-12-04T03:20:12Z",
+ "vistas": 328,
+ "likes": 12,
+ "comentarios": 0,
+ "dur": 103,
+ "url": "https://www.youtube.com/watch?v=wUuw949gqZQ",
+ "analizado": "2026-12-14T09:02:16-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

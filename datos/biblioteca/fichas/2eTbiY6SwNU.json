@@ -1,0 +1,100 @@
+{
+ "tema": "Imitación humorística de chistes clásicos en un programa de streaming",
+ "es_politico": false,
+ "gancho": {
+  "texto": "Migue no aguantó los chistes de Eugenio",
+  "visual": "Primer plano de Migue Granados riéndose a carcajadas frente al micrófono con una camiseta de Francia",
+  "tipo": "humor",
+  "por_que_engancha": "Muestra una reacción genuina y descontrolada de risa antes de entender el contexto completo, generando curiosidad por el chiste."
+ },
+ "estructura": [
+  {
+   "seg": 0,
+   "funcion": "gancho",
+   "que_pasa": "Migue ríe descontroladamente y el texto en pantalla anuncia la situación"
+  },
+  {
+   "seg": 2,
+   "funcion": "contexto",
+   "que_pasa": "Aparece Pichu imitando a Eugenio con gafas oscuras y peluca"
+  },
+  {
+   "seg": 8,
+   "funcion": "prueba",
+   "que_pasa": "Pichu cuenta el chiste con su particular estilo y tartamudez simulada"
+  },
+  {
+   "seg": 13,
+   "funcion": "remate",
+   "que_pasa": "Cámara rápida a las reacciones de risa incontenible de Migue y el equipo en el estudio"
+  }
+ ],
+ "ritmo": {
+  "duracion_seg": 46,
+  "cortes_por_10s": 3,
+  "texto_en_pantalla": true,
+  "subtitulos": true,
+  "voz": "Eufórica, exagerada, imitando al humorista clásico"
+ },
+ "recursos": [
+  "zoom en la cara",
+  "texto grande central fijo",
+  "reacción en cadena del estudio",
+  "disfraz y caracterización"
+ ],
+ "tono": "Humorístico y festivo",
+ "remate": "Mamá mamá, me parece que me tragué el altavoz!",
+ "que_comentan": "La gente celebra la imitación de Pichu y destaca la risa contagiosa de Migue, aunque algunos critican la calidad del humor.",
+ "formula": "Personaje imitado conocido + remate absurdo clásico + reacción descontrolada del conductor",
+ "por_que_funciono": [
+  "La excelente y entrañable imitación de un clásico humorista (Eugenio).",
+  "Las reacciones genuinas y exageradas de risa de Migue Granados.",
+  "El ritmo dinámico con cortes rápidos a las caras de todo el panel."
+ ],
+ "chicanas": [],
+ "transcripcion": "[0:00] Migue: Te dio pija, te dio. [0:03] Pichu (como Eugenio): Conocen aquel que dice... o conocen aquel que diiiiice... [0:08] A pesar de mi dislexia, voy a lograr todo lo que me ponga. [0:13] [risas descontroladas] [0:18] Todos los que digan de mi dislexia me entra por un oído y me sale por el orto. [0:25] Conocen aquel que dice... hice doctor... vengo porque no puedo decir la palabra escabeche... [0:31] Pero recien lo dijo: ¡escabeche puedo y escabeche no puedo! [0:38] Es un poco irregular la... [0:40] Mamá, mamá, me parece que me tragué el altavoz!",
+ "publico": {
+  "que_dispara": "La imitación de los chistes clásicos y la risa contagiosa del panel",
+  "indignacion": [],
+  "que_contestan_los_rivales": "Algunos usuarios comentan que es un humor tonto o decadente, pero la gran mayoría festeja con risas y nostalgia.",
+  "pelea": "Discuten sobre si el humor es genial y nostálgico o si ya pasó de moda.",
+  "palabras_del_publico": [
+   "Conoces aquel q diiiiiiiiiiiiuuuuuuuuuuuuu",
+   "Pichu sos lo mejor",
+   "El humor mas tonto es el mejor",
+   "Otra vez la del altavoooooozzzzzz"
+  ],
+  "que_se_compartte": "Los remates de los chistes y las frases célebres imitadas",
+  "humor": "Repetición del latiguillo 'Conocen aquel que diuuu' y las referencias a Eugenio."
+ },
+ "miniatura": {
+  "texto": "Migue no aguantó los chistes de Eugenio",
+  "palabras": 6,
+  "cara": "Migue Granados riéndose con una mano en la boca",
+  "encuadre": "Primer plano vertical",
+  "colores": "Azul oscuro, blanco y rojo",
+  "recursos": [
+   "Texto superpuesto en el centro",
+   "Micrófono en primer plano"
+  ],
+  "por_que_hace_tocar": "Genera curiosidad por ver qué causó esa reacción tan extrema de risa en el conductor."
+ },
+ "id": "2eTbiY6SwNU",
+ "canal": "Olga",
+ "canal_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+ "bando": "",
+ "titulo": "EUGENIO CONTÓ SUS MEJORES CHISTES PARA MIGUE",
+ "fecha": "2026-12-02T14:00:21Z",
+ "vistas": 277971,
+ "likes": 7743,
+ "comentarios": 45,
+ "dur": 47,
+ "formato": "corto",
+ "x": 6.52,
+ "x_debate": 0.68,
+ "tipo_medio": "stream",
+ "comentarios_leidos": 40,
+ "url": "https://www.youtube.com/watch?v=2eTbiY6SwNU",
+ "analizado": "2026-12-13T08:54:42-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

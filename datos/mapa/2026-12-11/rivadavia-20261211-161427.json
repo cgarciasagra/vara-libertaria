@@ -1,0 +1,44 @@
+{
+"id": "rivadavia-20261211-161427",
+"fecha": "2026-12-11T16:14:27-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 11/12 a las 16:14",
+"resumen": "Jonatan Viale conduce su programa entrevistando a Manuel Aglazán, fundador de la confitería Ninina, quien relata su paso de las finanzas y un fondo de private equity a la gastronomía, mencionando anécdotas familiares y sus inicios.",
+"hablantes": [
+"el conductor",
+"el invitado",
+"la productora o columnista"
+],
+"argumentos": [
+{
+"tesis": "Emprender en gastronomía requiere investigación previa, pasión y abandonar la zona de confort corporativa.",
+"quien": "el invitado",
+"postura": "neutral",
+"datos_citados": [
+"Ninina arrancó en el año 2013",
+"Me dediqué un año entero a investigar"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:40",
+"fin": "18:01",
+"quien": "el conductor",
+"cita": "¿Qué es Minina? ¿Ninina? ¿Nos contás un poco? Ninina arrancó en el año 2013 Yo toda mi vida había trabajado en algo nada que ver, en finanzas Había hecho un MBA en Estados Unidos, después trabajé en fusiones y exquisiciones Después de ahí pasé a un fondo de private equity",
+"tipo": "dato",
+"tema": "Cambio radical de carrera profesional",
+"por_que_explota": "Muestra cómo un profesional de finanzas corporativas y fondos de inversión decide tirar todo para abrir una cafetería, algo que inspira y genera debate sobre el emprendedurismo.",
+"respuesta_posible": "El mérito privado y jugársela por un emprendimiento real sin depender del Estado.",
+"nota": 8,
+"se_entiende_solo": true,
+"inicio_s": 1060.0,
+"fin_s": 1081.0,
+"clip": "clip-rivadavia-20261211-1614-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
