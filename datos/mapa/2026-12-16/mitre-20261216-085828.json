@@ -1,0 +1,80 @@
+{
+"id": "mitre-20261216-085828",
+"fecha": "2026-12-16T08:58:28-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 08:55",
+"resumen": "Eduardo Feinmann y su equipo analizan con el presidente de la CAC, Mario Grinman, el agobiante peso del impuesto a los Ingresos Brutos en las provincias y cómo asfixia al comercio, sumado a las críticas contra el gobierno bonaerense por gastar en drones en vez de seguridad.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"un columnista (Willy Gulla)",
+"Mario Grinman (entrevistado, presidente de la CAC)"
+],
+"argumentos": [
+{
+"tesis": "El impuesto a los Ingresos Brutos y las tasas provinciales y municipales son confiscatorios y asfixian al comercio.",
+"quien": "Mario Grinman",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la carga efectiva de ingresos brutos sobre las ventas sin el IVA creció casi 50%",
+"en algunas provincias ingresos brutos representan el 75% de sus presupuestos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "12:52",
+"fin": "13:09",
+"quien": "un columnista",
+"cita": "Eduardo, el gobierno de la provincia de Buenos Aires incorporó drones para reforzar los controles hacia la costa atlántica durante el verano y así emitir las fotomultas y hacer una muy buena caja. Como siempre decimos, la provincia de Buenos Aires más preocupado por los drones que por los ladrones.",
+"tipo": "chicana",
+"tema": "Drones y fotomultas en Buenos Aires",
+"por_que_explota": "Expone la voracidad fiscal de Kicillof en la provincia usando la tecnología para recaudar en vez de combatir la inseguridad.",
+"respuesta_posible": "El kirchnerismo prefiere financiar su aparato con multas mientras liberan la zona a los chorros.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 772.0,
+"fin_s": 789.0,
+"clip": "clip-mitre-20261216-0858-0"
+},
+{
+"inicio": "17:41",
+"fin": "18:06",
+"quien": "Mario Grinman",
+"cita": "Hay provincias que son un poco más... los remulos son mejor, y hay otras provincias que se van de mambo, porque necesitarían hacer estas cosas, bajar el gasto público, que es eso, las recetas tradicionales, pero también tienen que armarse, porque son precios de costas políticos que nadie quiere pagar muchas veces. Y las provincias están asfixiando a las empresas, a las grandes, a las pequeñas, a las medianas, a todas.",
+"tipo": "indignacion",
+"tema": "Gobernadores que asfixian con impuestos",
+"por_que_explota": "Un referente empresario confirma sin anestesia que los gobernadores no quieren achicar el gasto y prefieren reventar a impuestos a las PyMEs.",
+"respuesta_posible": "Los gobernadores feudales cuidan sus curros a costa de arruinar al sector productivo.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1061.0,
+"fin_s": 1086.0,
+"clip": "clip-mitre-20261216-0858-1"
+},
+{
+"inicio": "15:26",
+"fin": "16:11",
+"quien": "el conductor",
+"cita": "Willy Grillo leía un informe de la CAC, que es la Cámara Argentina de Comercio Sí Servicios, muy fuerte porque el informe habla de ingresos brutos. La carga de ingresos brutos sobre el comercio creció 50% entre el 2010 y el 2026. Tremendos números.",
+"tipo": "dato",
+"tema": "Aumento sideral de Ingresos Brutos",
+"por_que_explota": "Muestra con datos duros cómo el Estado provincial castiga y ahoga al sector privado durante años.",
+"respuesta_posible": "Las provincias parásitas necesitan dejar de robarle al que trabaja y bajar el gasto político.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 926.0,
+"fin_s": 971.0,
+"clip": "clip-mitre-20261216-0859-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
