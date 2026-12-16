@@ -1,13 +1,9 @@
-name: Sala de guionistas
-# Varias IAs escriben, se critican entre sí y un editor arma la escaleta final del informe. No publica nada.
+name: Sala de guionistas (APAGADA)
+# 16/12 (dueño): APAGADA. Armaba solo los videos que el dueño calificó de horribles. La reemplaza la hoja de ruta
+# (datos/sala/hoja_de_ruta.md): primero la Etapa 1 (temas por mail, workflow temas.yml) y nada se arma sin que el dueño elija.
+# Para volver a prenderla: restaurar el schedule (41 13 y 41 20) y el push de datos/sala/pedido.json.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "41 13 * * *"   # 10:41 Argentina: informe largo 1
-    - cron: "41 20 * * *"   # 17:41 Argentina: informe largo 2
-  push:
-    branches: [main]
-    paths: ["datos/sala/pedido.json"]
 jobs:
   sala:
     runs-on: ubuntu-latest
