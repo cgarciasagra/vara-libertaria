@@ -1,0 +1,48 @@
+{
+"id": "observador-20261216-141719",
+"fecha": "2026-12-16T14:17:19-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 16/12 a las 14:17",
+"resumen": "El programa transcurre entre mensajes de oyentes con anécdotas de cosas que no saben hacer, comida en el estudio, y un bloque político-deportivo donde discuten sobre Chiqui Tapia, la AFA, sus causas judiciales y su vínculo con el peronismo.",
+"hablantes": [
+"el conductor (Franco Mercuriali)",
+"el columnista de deportes (Cesar)",
+"un oyente (Jesús de Ituzaingó)",
+"una oyente (Mariana)",
+"otra oyente (Clary)"
+],
+"argumentos": [
+{
+"tesis": "Claudio 'Chiqui' Tapia cuenta con encubrimiento político del peronismo ante sus causas judiciales en la AFA",
+"quien": "el columnista de deportes",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"mandato hasta el 2028",
+"causa por supuesta desviación o no pago de tributos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:52",
+"fin": "18:07",
+"quien": "el conductor",
+"cita": "Ah, voy a decir que si en el peronismo lo encubren. Te leí la mente. Pero bueno, ¿te cabe alguna duda? No, no me cabe ninguna duda. Es obvio lo que decís.",
+"tipo": "dato",
+"tema": "Vínculo político entre Chiqui Tapia y el peronismo",
+"por_que_explota": "Expone abiertamente la protección política e institucional que tendría el presidente de la AFA por parte del peronismo frente a sus causas judiciales.",
+"respuesta_posible": "La casta futbolística blindada por la política: mientras investigan a todos, a Chiqui Tapia lo encubren.",
+"nota": 8,
+"linea": 8,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1072.0,
+"fin_s": 1087.0,
+"clip": "clip-observador-20261216-1417-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
