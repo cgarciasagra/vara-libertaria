@@ -1,0 +1,90 @@
+{
+"id": "radio10-20261216-110413",
+"fecha": "2026-12-16T11:04:13-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 10:57",
+"resumen": "En este tramo de Radio 10 conducido por Pablo Dugan, se debate la situación económica del país tras un índice de inflación bajo, la interna en el Congreso con el oficialismo y la fuga de menores en un instituto.",
+"hablantes": [
+"Pablo Dugan (conductor)",
+"Un columnista (Collo)",
+"Diego Arbili (columnista)",
+"Lola Cordero (columnista)",
+"Anita Budiño (locutora/columnista)",
+"Gabriel Sanfilippo (cronista)"
+],
+"argumentos": [
+{
+"tesis": "La baja inflación reportada es mentira y la economía sigue mal",
+"quien": "Pablo Dugan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"inflación 1,5"
+]
+},
+{
+"tesis": "El riesgo país sigue alto y las medidas económicas son un fracaso",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"902 puntos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "03:48",
+"fin": "04:11",
+"quien": "un columnista",
+"cita": "Muy bien, vos sabes que se derrumba el riesgo país. Bueno, no. No, para, para. Guarda que si oye el riesgo país, yo lo dije allá. No baja 400 puntos. Estamos en el horno.",
+"tipo": "contradiccion",
+"tema": "Derrumbe del riesgo país",
+"por_que_explota": "Muestra contradicciones y nerviosismo en la mesa opositora ante la baja del riesgo país.",
+"respuesta_posible": "El riesgo país baja porque los mercados confían en el rumbo fiscal del gobierno.",
+"nota": 9,
+"linea": 9,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 228.0,
+"fin_s": 251.0,
+"clip": "clip-radio10-20261216-1104-0"
+},
+{
+"inicio": "02:56",
+"fin": "03:13",
+"quien": "el conductor",
+"cita": "Eso de la inflación 1,5 es un verso y no siguen, pero metiéndole a cabeza cualquier cosa. Yo cada vez que voy al supermercado, cada vez traigo menos y gasto más. Es una vergüenza como nos engañan.",
+"tipo": "indignacion",
+"tema": "Dudas sobre la inflación oficial",
+"por_que_explota": "Indigna a los oyentes que sufren la suba de precios y ataca directo al relato económico del gobierno.",
+"respuesta_posible": "El supermercado no es el índice general, la inflación bajó porque se ordenó la macroeconomía.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 176.0,
+"fin_s": 193.0,
+"clip": "clip-radio10-20261216-1104-1"
+},
+{
+"inicio": "09:35",
+"fin": "10:14",
+"quien": "el conductor",
+"cita": "El oficialismo llega ya en esas situaciones medio afixiantes en las que se meten los oficialismos a veces, porque se les complica la vida con un muerto, con esto, y sí, está en una estación afixiante, ya, no pueden decir ni a nadie, puede hacer un reportaje coherente.",
+"tipo": "exageracion",
+"tema": "Situación asfixiante del oficialismo",
+"por_que_explota": "Busca instalar que el gobierno está aislado y no puede dar explicaciones públicas.",
+"respuesta_posible": "El gobierno habla con hechos y resultados, no necesita operar en los medios hegemónicos.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 575.0,
+"fin_s": 614.0,
+"clip": "clip-radio10-20261216-1104-2"
+}
+],
+"modelo": "gemini-flash-lite-latest"
+}
