@@ -1,0 +1,81 @@
+{
+"id": "observador-20261216-151611",
+"fecha": "2026-12-16T15:16:11-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 16/12 a las 15:15",
+"resumen": "En el programa se analizan la inseguridad y los motines en institutos de menores en la provincia de Buenos Aires bajo la gestión de Kicillof, remarcando la gravedad de los hechos, para luego pasar a temas de color y entretenimiento.",
+"hablantes": [
+"el conductor",
+"Gustavo Carabajal",
+"una columnista"
+],
+"argumentos": [
+{
+"tesis": "El sistema penal juvenil y la seguridad en la provincia de Buenos Aires están en una crisis total.",
+"quien": "Gustavo Carabajal",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"nueve adolescentes que se escaparon de Pablo Nogués",
+"otra revuelta en el Instituto de Menores de Loma de Zamora",
+"seis policías de la Bonaerense detenidos por robar nafta"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:51",
+"fin": "11:09",
+"quien": "Gustavo Carabajal",
+"cita": "a una de las embarazadas le hicieron sentir el frío del metal de una faca que es una arma blanca casera que la pasaron por el vientre y está embarazada amenazaban con cortarla el daño psicológico para estas asistentes sociales es permanente",
+"tipo": "indignacion",
+"tema": "Rehenes y amenaza a embarazada",
+"por_que_explota": "Genera enorme rechazo e indignación el nivel de violencia salvaje dentro de los institutos de menores y la falta de control.",
+"respuesta_posible": "Esto pasa por defender a los delincuentes y tratarlos con impunidad en lugar de aplicar mano dura.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 651.0,
+"fin_s": 669.0,
+"clip": "clip-observador-20261216-1516-0"
+},
+{
+"inicio": "10:00",
+"fin": "10:16",
+"quien": "Gustavo Carabajal",
+"cita": "En una crisis el sistema penal juvenil de la provincia de Buenos Aires que quedó en evidencia ya la semana pasada cuando hubo otra revuelta en el Instituto de Menores de Loma de Zamora",
+"tipo": "dato",
+"tema": "Crisis en institutos de menores bonaerenses",
+"por_que_explota": "Muestra el colapso total del sistema penitenciario de menores en la provincia de Buenos Aires gobernada por Kicillof.",
+"respuesta_posible": "Kicillof libera a los delincuentes y destruye la provincia mientras la gente sufre la inseguridad.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 600.0,
+"fin_s": 616.0,
+"clip": "clip-observador-20261216-1516-1"
+},
+{
+"inicio": "14:15",
+"fin": "14:30",
+"quien": "el conductor",
+"cita": "Seis policías detenidos, el caso de Ramiro con el balazo en la cabeza y ahora la fuga de menores detenidos. ¿En qué semanita, no?",
+"tipo": "indignacion",
+"tema": "Inseguridad y corrupción policial en provincia",
+"por_que_explota": "Expone la acumulación de escándalos graves de inseguridad y corrupción en la provincia de Buenos Aires en pocos días.",
+"respuesta_posible": "La provincia es tierra de nadie bajo la administración kirchnerista.",
+"nota": 8,
+"linea": 9,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 855.0,
+"fin_s": 870.0,
+"clip": "clip-observador-20261216-1516-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
