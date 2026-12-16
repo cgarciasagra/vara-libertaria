@@ -1,0 +1,56 @@
+name: Referentes · nota → video
+# 16/12 (dueño): formato "Referentes" (datos/sala/formato_referentes.md). Arma el video de una nota de un periodista
+# referente y lo manda por mail (Issue) para aprobar. NO publica. Se dispara al cambiar datos/referentes/pedido.json.
+on:
+  workflow_dispatch:
+  push:
+    branches: [formato-referentes, main]
+    paths: ["datos/referentes/pedido.json"]
+concurrency: { group: "referente", cancel-in-progress: false }
+jobs:
+  referente:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      VL_REFERENTE_TMP: ${{ github.workspace }}/salida_referente
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Instalar
+        timeout-minutes: 10
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core > /dev/null
+          mkdir -p ~/.fonts && cp motor/fuentes/*.ttf ~/.fonts/ && fc-cache -f > /dev/null
+          pip install -q -r requirements.txt
+          pip install -q -U "yt-dlp[default]"
+      - name: Armar el video
+        timeout-minutes: 75
+        run: python tools/montaje_referente/circuito.py datos/referentes/pedido.json
+      - name: Guardar lo armado (artifact, no va al repositorio)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: referente
+          path: |
+            salida_referente/**/video.mp4
+            salida_referente/**/portada.jpg
+            salida_referente/**/guion.json
+            salida_referente/**/planos.json
+            salida_referente/**/registro.txt
+            salida_referente/**/ctrl*.jpg
+          retention-days: 14
+          if-no-files-found: ignore
