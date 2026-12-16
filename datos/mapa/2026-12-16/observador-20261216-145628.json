@@ -1,0 +1,45 @@
+{
+"id": "observador-20261216-145628",
+"fecha": "2026-12-16T14:56:28-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 16/12 a las 14:56",
+"resumen": "En el programa se entrevista a Fernando Sabore, vicepresidente de la Cámara de Almaceneros, quien detalla los precios y el movimiento de las canastas navideñas, destacando que aumentaron por debajo de la inflación y sugiriendo esperar al 23 de diciembre para comprar bebidas y productos de fiesta más baratos.",
+"hablantes": [
+"Franco Mercuriali (conductor)",
+"Fernando Sabore (entrevistado, vicepresidente de la Cámara de Almaceneros)"
+],
+"argumentos": [
+{
+"tesis": "Los aumentos en la canasta navideña y productos de fin de año están por debajo de la inflación.",
+"quien": "Fernando Sabore",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Canasta navideña de la CGA pasó de 7.000 a 9.000 pesos",
+"Las empresas están bastante cautas con el tema de los turrones"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:54",
+"fin": "14:11",
+"quien": "Fernando Sabore",
+"cita": "Che, voy de 23 a comprar. Pero, mirá, querés que te dé un consejo? si vas a comprar ese champán que te gusta la voz andate el 23 que no se va al mercado te lo van a vender a mitad de precio porque se los están masticando y pasa todos los años esto",
+"tipo": "dato",
+"tema": "Consejo de ahorro para las fiestas",
+"por_que_explota": "Genera complicidad con el consumidor al revelar la estrategia de los comercios para liquidar stock a última hora.",
+"respuesta_posible": "El almacenero nos pasa la posta: a esperar al 23 que los mayoristas se quedan con todo y bajan los precios.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 834.0,
+"fin_s": 851.0,
+"clip": "clip-observador-20261216-1456-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
