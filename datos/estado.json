@@ -2693,7 +2693,29 @@
     "avg_ms": 0,
     "_error": "GET 2109068169845576/video_insights: Unsupported get request. Object with ID '2109068169845576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please "
    },
-   "puntaje_72h": 0.4268
+   "puntaje_72h": 0.4268,
+   "metricas_7d": {
+    "reach": 1124,
+    "views": 1431,
+    "saved": 2,
+    "shares": 0,
+    "comments": 2,
+    "likes": 32,
+    "total_interactions": 38,
+    "ig_reels_avg_watch_time": 10916,
+    "reels_skip_rate": 33.7,
+    "respuestas_pagina": 0
+   },
+   "fb_7d": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "avg_ms": 0,
+    "_error": "GET 2109068169845576/video_insights: Unsupported get request. Object with ID '2109068169845576' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please "
+   }
   },
   "20261209-160856-la-defensa-de-cristina-kirchne": {
    "id": "20261209-160856-la-defensa-de-cristina-kirchne",
@@ -2892,16 +2914,16 @@
    "vivo": {
     "ig": {
      "reach": 350,
-     "views": 460,
+     "views": 461,
      "saved": 2,
      "shares": 1,
      "comments": 0,
      "likes": 5,
      "total_interactions": 9,
-     "ig_reels_avg_watch_time": 27687,
-     "reels_skip_rate": 31.3
+     "ig_reels_avg_watch_time": 27619,
+     "reels_skip_rate": 31.5
     },
-    "t": "2026-12-15T19:55:43-03:00",
+    "t": "2026-12-15T22:47:59-03:00",
     "yt": {
      "viewCount": 1331,
      "likeCount": 18,
@@ -2910,13 +2932,13 @@
      "commentCount": 5
     },
     "fb": {
-     "views": 1626,
+     "views": 1627,
      "reach": 0,
      "likes": 81,
      "comments": 75,
      "shares": 27,
      "saved": 0,
-     "avg_ms": 21990,
+     "avg_ms": 21976,
      "_error": null
     }
    },
@@ -3173,15 +3195,15 @@
      "ig_reels_avg_watch_time": 14711,
      "reels_skip_rate": 33.8
     },
-    "t": "2026-12-15T19:55:44-03:00",
+    "t": "2026-12-15T22:48:00-03:00",
     "fb": {
-     "views": 149,
+     "views": 150,
      "reach": 0,
-     "likes": 1,
+     "likes": 2,
      "comments": 0,
      "shares": 1,
      "saved": 0,
-     "avg_ms": 13870,
+     "avg_ms": 13978,
      "_error": null
     }
    },
@@ -5119,7 +5141,7 @@
    "respuestas": 0,
    "vivo": {
     "ig": {},
-    "t": "2026-12-15T19:55:46-03:00",
+    "t": "2026-12-15T22:48:05-03:00",
     "yt": {},
     "fb": {
      "views": 0,
@@ -6328,7 +6350,7 @@
      "ig_reels_avg_watch_time": 22706,
      "reels_skip_rate": 30.9
     },
-    "t": "2026-12-15T19:55:47-03:00",
+    "t": "2026-12-15T22:48:06-03:00",
     "yt": {
      "viewCount": 1279,
      "likeCount": 24,
@@ -6337,13 +6359,13 @@
      "commentCount": 2
     },
     "fb": {
-     "views": 81944,
+     "views": 83721,
      "reach": 0,
-     "likes": 8465,
-     "comments": 537,
-     "shares": 2262,
+     "likes": 8617,
+     "comments": 545,
+     "shares": 2295,
      "saved": 0,
-     "avg_ms": 15702,
+     "avg_ms": 15704,
      "_error": null
     }
    },
@@ -7830,17 +7852,17 @@
    "respuestas": 63,
    "vivo": {
     "ig": {
-     "reach": 7797,
-     "views": 11919,
+     "reach": 7822,
+     "views": 11986,
      "saved": 70,
      "shares": 263,
      "comments": 171,
-     "likes": 855,
-     "total_interactions": 1475,
-     "ig_reels_avg_watch_time": 31072,
+     "likes": 858,
+     "total_interactions": 1478,
+     "ig_reels_avg_watch_time": 30992,
      "reels_skip_rate": 16.9
     },
-    "t": "2026-12-15T19:55:48-03:00",
+    "t": "2026-12-15T22:48:08-03:00",
     "yt": {
      "viewCount": 1570,
      "likeCount": 46,
@@ -7849,13 +7871,13 @@
      "commentCount": 6
     },
     "fb": {
-     "views": 125257,
+     "views": 125464,
      "reach": 0,
-     "likes": 4832,
-     "comments": 920,
-     "shares": 3808,
+     "likes": 4837,
+     "comments": 921,
+     "shares": 3813,
      "saved": 0,
-     "avg_ms": 21198,
+     "avg_ms": 21184,
      "_error": null
     }
    },
@@ -8334,7 +8356,7 @@
      "ig_reels_avg_watch_time": 24259,
      "reels_skip_rate": 28.4
     },
-    "t": "2026-12-15T19:55:49-03:00",
+    "t": "2026-12-15T22:48:09-03:00",
     "yt": {
      "viewCount": 1486,
      "likeCount": 29,
@@ -8343,13 +8365,13 @@
      "commentCount": 1
     },
     "fb": {
-     "views": 3864,
+     "views": 3873,
      "reach": 0,
      "likes": 221,
      "comments": 106,
      "shares": 91,
      "saved": 0,
-     "avg_ms": 19803,
+     "avg_ms": 19771,
      "_error": null
     }
    },
@@ -8867,31 +8889,31 @@
    "vivo": {
     "ig": {
      "reach": 2307,
-     "views": 3077,
+     "views": 3078,
      "saved": 9,
      "shares": 3,
      "comments": 46,
      "likes": 320,
      "total_interactions": 406,
-     "ig_reels_avg_watch_time": 19278,
+     "ig_reels_avg_watch_time": 19271,
      "reels_skip_rate": 24.2
     },
-    "t": "2026-12-15T19:55:50-03:00",
+    "t": "2026-12-15T22:48:13-03:00",
     "yt": {
-     "viewCount": 1387,
+     "viewCount": 1391,
      "likeCount": 45,
      "dislikeCount": 0,
      "favoriteCount": 0,
      "commentCount": 4
     },
     "fb": {
-     "views": 9566,
+     "views": 9636,
      "reach": 0,
-     "likes": 929,
+     "likes": 935,
      "comments": 202,
-     "shares": 292,
+     "shares": 302,
      "saved": 0,
-     "avg_ms": 14683,
+     "avg_ms": 14674,
      "_error": null
     }
    },
@@ -8925,10 +8947,41 @@
     "commentCount": 4
    },
    "puntaje_24h": 0.8432,
-   "puntaje": 0.8432,
+   "puntaje": 0.8238,
    "acreditado": [
-    "24h"
-   ]
+    "24h",
+    "72h"
+   ],
+   "metricas_72h": {
+    "reach": 2307,
+    "views": 3078,
+    "saved": 9,
+    "shares": 3,
+    "comments": 46,
+    "likes": 320,
+    "total_interactions": 406,
+    "ig_reels_avg_watch_time": 19271,
+    "reels_skip_rate": 24.2,
+    "respuestas_pagina": 59
+   },
+   "fb_72h": {
+    "views": 9636,
+    "reach": 0,
+    "likes": 935,
+    "comments": 202,
+    "shares": 302,
+    "saved": 0,
+    "avg_ms": 14674,
+    "_error": null
+   },
+   "youtube_72h": {
+    "viewCount": 1388,
+    "likeCount": 45,
+    "dislikeCount": 0,
+    "favoriteCount": 0,
+    "commentCount": 4
+   },
+   "puntaje_72h": 0.8238
   },
   "20261212-235555-tres-anos-de-gestion-con-dos-d": {
    "id": "20261212-235555-tres-anos-de-gestion-con-dos-d",
@@ -9139,7 +9192,7 @@
    },
    "vivo": {
     "ig": {},
-    "t": "2026-12-15T19:55:52-03:00",
+    "t": "2026-12-15T22:48:16-03:00",
     "fb": {
      "views": 0,
      "reach": 0,
@@ -10915,7 +10968,7 @@
      "ig_reels_avg_watch_time": 14376,
      "reels_skip_rate": 42.6
     },
-    "t": "2026-12-15T19:55:53-03:00",
+    "t": "2026-12-15T22:48:17-03:00",
     "yt": {},
     "fb": {
      "views": 0,
@@ -11438,15 +11491,15 @@
      "ig_reels_avg_watch_time": 24945,
      "reels_skip_rate": 31.9
     },
-    "t": "2026-12-15T19:55:54-03:00",
+    "t": "2026-12-15T22:48:18-03:00",
     "fb": {
-     "views": 663,
+     "views": 665,
      "reach": 0,
      "likes": 40,
      "comments": 14,
      "shares": 20,
      "saved": 0,
-     "avg_ms": 15114,
+     "avg_ms": 15108,
      "_error": null
     }
    },
@@ -11488,8 +11541,8 @@
     "sembrado": true
    },
    "medio": {
-    "ok": 1.344,
-    "mal": 3.8560000000000003,
+    "ok": 1.8383,
+    "mal": 3.9617000000000004,
     "usos": 12,
     "sembrado": true
    },
@@ -11648,8 +11701,8 @@
     "usos": 8
    },
    "21:30": {
-    "ok": 2.3183999999999996,
-    "mal": 1.8816000000000002,
+    "ok": 2.8126999999999995,
+    "mal": 1.9873,
     "usos": 17
    },
    "13:00": {
@@ -11670,8 +11723,8 @@
     "usos": 1
    },
    "gemini:Fenrir": {
-    "ok": 4.438,
-    "mal": 1.762,
+    "ok": 4.9323,
+    "mal": 1.8677,
     "usos": 24
    },
    "gemini:Puck": {
@@ -11831,8 +11884,8 @@
     "usos": 0
    },
    "ironia": {
-    "ok": 0.1686,
-    "mal": 0.0314,
+    "ok": 0.41569999999999996,
+    "mal": 0.0843,
     "usos": 2
    },
    "pregunta_incomoda": {
@@ -11863,8 +11916,8 @@
   },
   "motor": {
    "v2": {
-    "ok": 1.8866,
-    "mal": 3.7134,
+    "ok": 2.1337,
+    "mal": 3.7663,
     "usos": 20
    }
   },
@@ -12230,8 +12283,8 @@
     "sembrado": true
    },
    "choque-de-realidad-bolsillo": {
-    "ok": 3.2019333333333333,
-    "mal": 0.0314,
+    "ok": 3.4490333333333334,
+    "mal": 0.0843,
     "usos": 1,
     "sembrado": true
    },
@@ -12249,8 +12302,8 @@
     "usos": 2
    },
    "medio": {
-    "ok": 0.7442,
-    "mal": 0.8558,
+    "ok": 0.9913,
+    "mal": 0.9087000000000001,
     "usos": 5
    },
    "cierre": {
@@ -12261,8 +12314,8 @@
   },
   "hablante": {
    "figura": {
-    "ok": 1.3367999999999998,
-    "mal": 0.46319999999999995,
+    "ok": 1.5838999999999999,
+    "mal": 0.5161,
     "usos": 3
    },
    "nombre": {
@@ -16054,15 +16107,15 @@
    "respuestas": 40,
    "vivo": {
     "ig": {
-     "reach": 70,
-     "views": 96,
+     "reach": 72,
+     "views": 98,
      "saved": 0,
      "shares": 1,
      "comments": 1,
      "likes": 8,
      "total_interactions": 10
     },
-    "t": "2026-12-15T19:55:57-03:00"
+    "t": "2026-12-15T22:48:22-03:00"
    },
    "metricas_24h": {
     "reach": 37,
