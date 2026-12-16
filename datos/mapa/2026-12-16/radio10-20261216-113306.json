@@ -1,0 +1,80 @@
+{
+"id": "radio10-20261216-113306",
+"fecha": "2026-12-16T11:33:06-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 11:29",
+"resumen": "En Radio 10, los conductores y columnistas critican duramente las medidas económicas del gobierno de Milei y se indignan luego de que el presidente los cruce en redes sociales por difundir datos falsos sobre la economía.",
+"hablantes": [
+"El conductor",
+"La columnista (Rosalía / La Colo)",
+"Guillermo Michel (Diputado nacional)"
+],
+"argumentos": [
+{
+"tesis": "La apertura económica y las medidas del gobierno destruyen la industria local y generan desempleo.",
+"quien": "Guillermo Michel",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"la recaudación de impuesto de IVA local cayó un 10% en términos reales",
+"se perdieron 400.000 puestos de trabajo"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:09",
+"fin": "09:26",
+"quien": "la columnista",
+"cita": "Cuando los números les contradicen el relato, sacan a pasear su ignorancia. Es treméndolo, pésimamente mal que se ponen cuando sale un dato bueno y es que se les cae el relato. Esto es lo que tenemos en frente.",
+"tipo": "indignacion",
+"tema": "Cruce del presidente en redes",
+"por_que_explota": "Muestra la desesperación de los opositores al ser expuestos por el presidente cuando mienten con los datos económicos.",
+"respuesta_posible": "Lloran porque el Presidente los deja en evidencia con la realidad y las mentiras de su relato.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 549.0,
+"fin_s": 566.0,
+"clip": "clip-radio10-20261216-1133-0"
+},
+{
+"inicio": "05:18",
+"fin": "05:37",
+"quien": "Guillermo Michel",
+"cita": "Hoy el mayor problema de la Argentina es el desempleo. Entonces, también tenemos que nosotros, y esto tal vez es un error que yo cometo, de hablar tanto de cifras y de números, sino también pensar las personas que están atrás de esto, las familias que están atrás de esto, que se quedan sin trabajo y sin poder llevar un plato de comida a su casa.",
+"tipo": "indignacion",
+"tema": "Desempleo y discurso opositor",
+"por_que_explota": "Utilizan el drama social intentando culpar al ajuste actual de los problemas estructurales heredados por el kirchnerismo.",
+"respuesta_posible": "Los que dejaron un 50% de pobreza y 4% de indigencia ahora se rasgan las vestiduras hablando de trabajo.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 318.0,
+"fin_s": 337.0,
+"clip": "clip-radio10-20261216-1133-1"
+},
+{
+"inicio": "01:52",
+"fin": "02:10",
+"quien": "Guillermo Michel",
+"cita": "Pero todo mal hacemos. Al mismo tiempo, firmamos una serie de convenios con Estados Unidos que claro, si te ayudan a ganar las elecciones, ¿cómo le va a decir que no la Argentina a lo que le pongan en frente? Quirno lo firma con la domana, sin leerlo lo firma. Pero también es todo en contra de la industria argentina. Yo no entiendo cómo son capaces de entregarse tanto.",
+"tipo": "pelea",
+"tema": "Crítica a la relación con EE.UU.",
+"por_que_explota": "Atacan la política internacional del gobierno buscando generar rechazo sobre la soberanía y la industria nacional.",
+"respuesta_posible": "Se escandalizan por abrirse al mundo mientras ellos regalaron el país a los chinos y a los amigos del poder.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 112.0,
+"fin_s": 130.0,
+"clip": "clip-radio10-20261216-1133-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
