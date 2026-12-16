@@ -1,0 +1,62 @@
+{
+"id": "am750-20261216-161810",
+"fecha": "2026-12-16T16:18:10-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 16:15",
+"resumen": "En el programa de la AM 750, la conductora Nora Beiras entrevista al investigador Fernando Schapachnik sobre un acuerdo tecnológico firmado entre Argentina y Estados Unidos, criticándolo fuertemente por considerarlo perjudicial para el desarrollo soberano y funcional a la geopolítica norteamericana contra China.",
+"hablantes": [
+"Nora Beiras (conductora)",
+"Fernando Schapachnik (entrevistado, doctor en computación e investigador UBA-Conicet)"
+],
+"argumentos": [
+{
+"tesis": "El acuerdo tecnológico firmado con Estados Unidos busca frenar el desarrollo argentino y subordinar la política exterior a los intereses geopolíticos norteamericanos.",
+"quien": "Fernando Schapachnik",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"acuerdo tecnológico con los estados unidos en el marco del G20",
+"resolución sobre normas técnicas de equipos de telecomunicaciones para excluir a China"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:38",
+"fin": "16:49",
+"quien": "el entrevistado",
+"cita": "el impacto es negativo para que no se desarroza esa idea pero que nadie se genere ilusiones ni compren ningún tipo de buzón hay que entender que estos acuerdos que promueve esta administración en los estados unidos lo que buscan es generarle a los países como nuestro todo tipo de anglas para su desarrollo",
+"tipo": "dato",
+"tema": "Impacto negativo del acuerdo tecnológico con EE.UU.",
+"por_que_explota": "Ataca directamente una medida de política exterior y económica del gobierno nacional, presentándola como un acto de sumisión que frena el desarrollo del país.",
+"respuesta_posible": "Es integrarse al mundo libre y tecnológico de vanguardia en vez de depender de potencias no transparentes.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 998.0,
+"fin_s": 1009.0,
+"clip": "clip-am750-20261216-1618-0"
+},
+{
+"inicio": "17:56",
+"fin": "18:04",
+"quien": "el entrevistado",
+"cita": "el rol que este acuerdo le asigna a nuestro país es de aplaudidor de este tipo de iniciativas de acompañante en los foros internacionales",
+"tipo": "chicana",
+"tema": "Crítica a la postura internacional del gobierno",
+"por_que_explota": "Reduce la diplomacia y los acuerdos estratégicos del gobierno a un papel subalterno y de mera complicidad.",
+"respuesta_posible": "Defender la inserción inteligente de Argentina en las alianzas globales de Occidente.",
+"nota": 7,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1076.0,
+"fin_s": 1084.0,
+"clip": "clip-am750-20261216-1618-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
