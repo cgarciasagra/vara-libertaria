@@ -1,0 +1,45 @@
+{
+"id": "rivadavia-mediodia-20261216-145025",
+"fecha": "2026-12-16T14:50:25-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 14:47",
+"resumen": "En el programa se repasan temas de actualidad internacional y local, incluyendo la situación de los medios públicos como la BBC, debates económicos, y la sesión en el Congreso con el número ajustado de votos.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una columnista"
+],
+"argumentos": [
+{
+"tesis": "Los medios públicos internacionales han perdido imparcialidad debido a la influencia de agendas ideológicas.",
+"quien": "un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"cuestionamientos por la cultura woke y sesgos de izquierda"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:14",
+"fin": "17:56",
+"quien": "un columnista",
+"cita": "Sí, igual tanto la BBC como la radio-televisión española han tenido una etapa probablemente de las más cuestionadas en términos de contenidos con el guokismo, con los esgos de izquierda, con la llamada causa palestina hay episodios bastante complejos incluso de antisemitismo y de posible corrupción",
+"tipo": "dato",
+"tema": "Crítica a los sesgos ideológicos de medios públicos",
+"por_que_explota": "Expone cómo los medios públicos internacionales responden a bajadas de línea ideológicas progresistas, generando rechazo en la audiencia conservadora.",
+"respuesta_posible": "Es el claro ejemplo de por qué los medios públicos estatales terminan siendo agencias de propaganda ideológica que hay que privatizar.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1034.0,
+"fin_s": 1076.0,
+"clip": "clip-rivadavia-mediodia-20261216-1450-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
