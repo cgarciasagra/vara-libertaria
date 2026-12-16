@@ -1,0 +1,41 @@
+{
+"id": "radio10-20261216-100221",
+"fecha": "2026-12-16T10:02:21-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 09:57",
+"resumen": "Gustavo Sylvestre en Radio 10 repasa la actualidad matutina, destacando mensajes de oyentes sobre dificultades económicas con un tinte opositor y anticipando indagatorias judiciales contra funcionarios del gobierno anterior.",
+"hablantes": [
+"Gustavo Sylvestre (conductor)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno actual busca destruir la educación pública y los logros científicos nacionales.",
+"quien": "Gustavo Sylvestre",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "03:39",
+"fin": "03:57",
+"quien": "el conductor",
+"cita": "No fíjense a usted la riqueza de nuestro campo médico científico educacional en la Argentina producto de la educación pública que supimos tener conseguir y que este gobierno quiere destruir",
+"tipo": "exageracion",
+"tema": "Crítica a políticas educativas del gobierno",
+"por_que_explota": "Indigna a los oyentes oficialistas porque el conductor acusa directamente al gobierno de destruir la educación pública.",
+"respuesta_posible": "El gobierno financia la educación pero exige auditorías y eficiencia, no destruye nada.",
+"nota": 7,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 219.0,
+"fin_s": 237.0,
+"clip": "clip-radio10-20261216-1002-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
