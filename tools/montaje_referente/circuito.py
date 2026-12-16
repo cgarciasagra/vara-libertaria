@@ -72,6 +72,18 @@ def img_parte(ruta):
     return {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(open(ruta, "rb").read()).decode()}}
 
 
+def es_broll(p):
+    """Planos del programa que pueden ir de imagen en NUESTROS tramos: fotos, lugares, gráficos o videos sin gente de estudio.
+    Nunca el conductor ni panelistas."""
+    if p.get("referente"):
+        return False
+    d = (p.get("describe") or "").lower()
+    if any(x in d for x in ("estudio", "panel", "conductor", "periodista", "mesa")):
+        return False
+    t = p.get("tipo")
+    return t in ("foto", "exterior", "grafico") or (t == "video" and int(p.get("personas") or 0) == 0)
+
+
 def nombre_lindo(slug):
     return " ".join(w.capitalize() for w in slug.split("-"))
 
@@ -319,9 +331,11 @@ def verificar_tramos(info, fuente, referente, carpeta):
     foto = glob.glob(os.path.join(FOTOS, referente + ".*"))[0]
     cuadros = []
     for k, t in enumerate(info["tramos"]):
-        for q in (0.12, 0.5, 0.88):
+        n = max(3, int((t["hasta"] - t["desde"]) / 2.0) + 1)
+        for j in range(n):
+            q = 0.06 + 0.88 * j / max(1, n - 1)
             tt = t["desde"] + (t["hasta"] - t["desde"]) * q
-            f = os.path.join(carpeta, "ver_%02d_%02d.jpg" % (k, int(q * 100)))
+            f = os.path.join(carpeta, "ver_%02d_%02d.jpg" % (k, j))
             sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % tt, "-i", fuente, "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4", f])
             cuadros.append((len(cuadros), k, tt, f))
     res = {}
@@ -340,7 +354,7 @@ def verificar_tramos(info, fuente, referente, carpeta):
         if all(v is None for _, v in vs):
             nuevos.append(t); continue
         si = [(tt, v) for tt, v in vs if v and v.get("referente")]
-        if len(si) < 2:
+        if len(si) < max(2, int(0.75 * len(vs))):
             log("Verificación: descarto el tramo %.1f-%.1f (no se lo ve)" % (t["desde"], t["hasta"])); continue
         t["cajas"] = [[round(tt, 2), v.get("caja"), int(v.get("otros") or 0)] for tt, v in si if v.get("caja")]
         nuevos.append(t)
@@ -431,7 +445,8 @@ Reglas del formato (resumen; el detalle abajo):
   dato no está claro en la transcripción, no lo pongas. Nunca mezcles lugares o hechos entre sí.
 - Víctimas de delitos: tono serio, sin chicana y SIN NOMBRES de víctimas (ni nombre ni apellido). Menores: nunca.
 - Nuestra voz tiene que durar MÁS que los tramos del conductor (él no puede pasar el 45% del video).
-- Cuando aparece por primera vez una persona importante, una placa "quién es" con el rol TAL COMO SE DIJO en la nota.
+- Placa "quién es" SOLO para políticos y funcionarios (nunca periodistas ni panelistas), la primera vez que aparecen, con el
+  rol TAL COMO SE DIJO en la nota.
 - Último bloque: remate corto (máx. 25 palabras). NUNCA decir "Vara Libertaria", "suscribite" ni nada de cierre de canal.
 - Para cada bloque elegí imágenes que acompañen lo que se dice, de esta lista:
   (P) planos del mismo video (por su rango de tiempo; solo los que NO son estudio con gente),
@@ -474,7 +489,7 @@ def huecos_textuales(info):
 def guion(info, pl, referente, pedido):
     nombre = nombre_lindo(referente)
     info["huecos_textuales"] = huecos_textuales(info)
-    planos_br = [p for p in pl if p["tipo"] != "estudio" and not p["referente"]]
+    planos_br = [p for p in pl if es_broll(p)]
     tp = "\n".join("[%.1f-%.1f] %s · %s" % (p["a"], p["b"], p["tipo"], p["describe"]) for p in planos_br) or "(ninguno)"
     tomas = ", ".join("%s (%s)" % (k, "/".join(sorted(set(x.split("-")[0] for x in v)))) for k, v in tomas_disponibles().items())
     txt = PEDIDO_GUION.format(tomas=tomas, tema=pedido.get("tema") or info.get("tema"), nombre=nombre,
@@ -551,7 +566,7 @@ def rect_de(p, otros=0):
     fh, cx = max(0.02, ymax - ymin), (xmin + xmax) / 2
     w = min(0.70, max(0.30, fh * 3.4))
     if otros:
-        w = min(w, max(0.30, fh * 2.6), 0.40)
+        w = min(w, max(0.36, fh * 2.8), 0.42)
     x = min(max(0.0, cx - w / 2), 1 - w)
     y = min(max(0.0, ymin - 0.55 * fh), max(0.0, 0.70 - w))
     return [round(x, 3), round(y, 3), round(w, 3)], (fh < 0.085)
@@ -608,7 +623,7 @@ def bloque_referente(t, pl, fondo_t):
 
 def bloques_montaje(info, g, pl, total):
     random.seed(7)
-    br = [p for p in pl if p["tipo"] != "estudio" and not p["referente"]]
+    br = [p for p in pl if es_broll(p)]
     fondo_t = br[0]["a"] if br else None
     tomas = tomas_disponibles()
     por_tramo = {}
@@ -643,6 +658,9 @@ def bloque_vara(b, br, tomas):
                 cx, cy = (xmin + xmax) / 2, min(0.66, (ymin + ymax) / 2) / 0.72
                 lado = max(ymax - ymin, (xmax - xmin) * 9 / 16)
                 zz = max(1.0, min(2.4, 0.55 / max(0.05, lado)))
+                if p.get("tipo") == "foto":         # placas de otros canales: siempre cerca de la cara, sin sus textos
+                    zz = max(zz, 1.9)
+                    cy = min(cy, 0.5)
                 z0, z1 = (zz, zz * 1.12) if random.random() < 0.5 else (zz * 1.12, zz)
                 x0, x1, y0 = cx - 0.02, cx + 0.02, cy
             vis.append(dict(tipo="mov", desde=p["a"] + 0.1, z0=z0, z1=z1, x0=x0, x1=x1, y0=y0, peso=1, gris=True))
@@ -652,7 +670,15 @@ def bloque_vara(b, br, tomas):
             vis.append(dict(tipo="toma", archivo=arch, z0=1.0, z1=1.18, x0=0.5, x1=0.5, y0=0.4, y1=0.4, peso=1,
                             gris=bool(im.get("gris", per != "javier-milei"))))
     if not vis:
-        vis = [dict(tipo="negro")]
+        per = "kicillof" if "kicillof" in tomas else (sorted(tomas)[0] if tomas else None)
+        for cand in ("javier-milei", "kicillof", "cristina-kirchner"):
+            if cand in tomas and cand.split("-")[-1] in b["voz"].lower():
+                per = cand
+        if per:
+            vis = [dict(tipo="toma", archivo="tomas_hd/%s__%s.mp4" % (per, random.choice(tomas[per])), z0=1.0, z1=1.18,
+                        x0=0.5, x1=0.5, y0=0.4, y1=0.4, peso=1, gris=(per != "javier-milei"))]
+        else:
+            vis = [dict(tipo="negro")]
     d = dict(tipo="vara", voz=b["id"], texto=b["voz"], visual=vis)
     if b.get("placa"):
         pc = b["placa"]
@@ -689,7 +715,7 @@ def portada(fuente, pl, g, referente, destino):
     W_, H_ = 1280, 720
     F = os.path.join(RAIZ, "motor", "fuentes", "anton.ttf")
     p = g.get("portada") or {}
-    br = [q for q in pl if q["tipo"] != "estudio" and not q["referente"]]
+    br = [q for q in pl if es_broll(q)]
     tf = (br[0]["a"] + br[0]["b"]) / 2 if br else 1.0
     fondo_jpg = os.path.join(TRABAJO, "port_fondo.jpg")
     sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % tf, "-i", fuente, "-frames:v", "1", fondo_jpg])
