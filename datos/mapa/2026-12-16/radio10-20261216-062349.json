@@ -1,0 +1,66 @@
+{
+"id": "radio10-20261216-062349",
+"fecha": "2026-12-16T06:23:49-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 06:19",
+"resumen": "En el arranque de Mañana Silvestre por Radio 10, repasan los títulos económicos destacando la baja de la inflación al 1,5% en noviembre pero intentando bajarle el precio con la llegada de fondos del FMI y el swap con EE.UU., mientras repasan el clima y saludan al equipo.",
+"hablantes": [
+"el conductor",
+"Juan Estrasnoy (columnista)",
+"Ariel Sack (columnista)",
+"Cristian Romero (columnista de tránsito)",
+"Carolina (meteoróloga)",
+"Valeria Weiser (columnista)"
+],
+"argumentos": [
+{
+"tesis": "La baja de la inflación es un dato positivo pero se intenta relativizar con la toma de deuda externa.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"La inflación de noviembre cayó al 1,5%",
+"900 millones de dólares al gobierno para pagar vencimientos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:37",
+"fin": "10:10",
+"quien": "el conductor",
+"cita": "La inflación de noviembre cayó al 1,5, el registro más bajo de la era Milei, es una fuerte baja respecto de octubre cuando había sido del 2,2%. Y ayer también se conoció que el fondo... bueno, esto no es buena noticia porque es más deuda para la Argentina, le va a enviar 900 millones de dólares al gobierno para pagar vencimientos.",
+"tipo": "dato",
+"tema": "Inflación baja y nueva deuda del FMI",
+"por_que_explota": "Reconoce el número histórico de la baja de inflación de Milei pero intenta opacarlo inmediatamente remarcando que es 'más deuda'. Indigna a los oyentes libertarios porque buscan minimizar el logro económico.",
+"respuesta_posible": "Les duele el 1,5% y prefieren hablar de deuda mientras bajan los precios y la gente vive mejor.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 577.0,
+"fin_s": 610.0,
+"clip": "clip-radio10-20261216-0623-0"
+},
+{
+"inicio": "16:16",
+"fin": "16:56",
+"quien": "Juan Estrasnoy",
+"cita": "El gobierno salió con algunos anuncios desde Estados Unidos... ratificación por caso la continuidad de este swap de divisas por un año más. Cabe preguntarse qué pasaría si en las elecciones generales de octubre de 2027 no le fuera tan bien como espera el gobierno de los Estados Unidos a Javier Milei.",
+"tipo": "chicana",
+"tema": "Duda opositora sobre la continuidad del swap",
+"por_que_explota": "Intenta instalar fantasmas electorales a futuro sobre el apoyo internacional al gobierno para generar incertidumbre económica.",
+"respuesta_posible": "Pensá en el 2027 sentado ahí mientras el país crece y ustedes siguen perdiendo elecciones.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 976.0,
+"fin_s": 1016.0,
+"clip": "clip-radio10-20261216-0623-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
