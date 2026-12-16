@@ -1,0 +1,44 @@
+{
+"id": "radio10-20261216-094231",
+"fecha": "2026-12-16T09:42:31-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 09:38",
+"resumen": "En este tramo de Radio 10 se abordan las dificultades económicas para llegar a fin de mes a pesar de la baja de la inflación, mediante testimonios de compradores, y se informa sobre la fuga de menores en un instituto de Pablo Nogués.",
+"hablantes": [
+"el conductor",
+"Gabriel Sanfilippo (cronista)"
+],
+"argumentos": [
+{
+"tesis": "A pesar de la baja de la inflación, la gente sigue complicada para llegar a fin de mes y hacer compras.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"1,5 de inflación informada por el INDEC"
+]
+}
+],
+"momentos": [
+{
+"inicio": "12:07",
+"fin": "12:48",
+"quien": "el conductor",
+"cita": "La inflación baja, pero sigue en las complicaciones para llegar a fin de mes. El informe de uno de nuestros cronistas es Gabriel Sanfilippo. Tarjetear o no tarjetear esa es la cuestión, pero lo cierto es que pese al 1,5 de inflación informada por el INDEC en el bolsillo el número se siente como más alto, sobre todo como dicen estas dos compañeras de trabajo cuando tienen que ir a hacer las compras.",
+"tipo": "dato",
+"tema": "Inflación y costo de vida",
+"por_que_explota": "Intenta minimizar el dato de inflación y pone el foco en la queja ciudadana para generar malestar económico.",
+"respuesta_posible": "La inflación interanual está bajando drásticamente gracias al orden fiscal, dejen de buscar el pelo al huevo.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 727.0,
+"fin_s": 768.0,
+"clip": "clip-radio10-20261216-0942-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
