@@ -1,0 +1,83 @@
+{
+"id": "am750-20261216-155906",
+"fecha": "2026-12-16T15:59:06-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 15:55",
+"resumen": "En este tramo de la tarde de AM 750, el programa realiza una fuerte bajada de línea editorial en contra del gobierno de Javier Milei y de las inversiones extranjeras, comparando los acuerdos actuales (como el RIGI y desregulaciones) con los años 90 y el ALCA, calificándolos de entrega de soberanía.",
+"hablantes": [
+"Valeria de Croche (columnista / entrevistada)",
+"el conductor (conductor)",
+"Nora (conductora)",
+"Cufre (columnista / panelista)",
+"un oyente (oyente)"
+],
+"argumentos": [
+{
+"tesis": "Los acuerdos internacionales y el RIGI impulsados por Milei representan una entrega de la soberanía nacional al estilo de los años 90.",
+"quien": "Valeria de Croche",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"el acuerdo de patentes",
+"el acuerdo sobre el espacio aéreo",
+"el proyecto aprobado que incluye a BHP"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:28",
+"fin": "01:54",
+"quien": "Valeria de Croche",
+"cita": "ayer yo miraba el nuevo acuerdo que hicieron sobre el espacio aéreo. Bueno, entregan el territorio, entregan el espacio aéreo. O sea, el nivel de entrega de este gobierno y salvo a ustedes y otros colegas que son capaces de decir, ché, esto está mal. La mayoría del sistema mediático argentino ve esto como el ingreso al mundo.",
+"tipo": "exageracion",
+"tema": "Critica a la apertura y acuerdos internacionales",
+"por_que_explota": "Indigna a los votantes de Milei porque tacha de 'entrega' y 'colonia' una medida normal de integración aerocomercial internacional lograda por el gobierno actual.",
+"respuesta_posible": "Es desregulación y cielos abiertos para que vuele más gente y bajen los precios, no regalar soberanía, comunistas.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 88.0,
+"fin_s": 114.0,
+"clip": "clip-am750-20261216-1559-0"
+},
+{
+"inicio": "02:08",
+"fin": "02:55",
+"quien": "Valeria de Croche",
+"cita": "Hay un proyecto aprobado que incluye a dos mineras que recientemente estuvieron vinculadas al desastre en Minas Gerais y que tuvieron una inhabilitación de por vida en Chile para seguir trabajar, BHP. Y sin embargo, acá nos vienen a decir que, bueno, las inversiones de estas dos mineras extraordinarias... pero no vamos a tener país si decimos a todo que sí.",
+"tipo": "dato",
+"tema": "Critica al RIGI y minería",
+"por_que_explota": "Busca asustar con catástrofes ambientales y descalificar las inversiones mineras amparadas por el RIGI que impulsa el Ejecutivo.",
+"respuesta_posible": "Las inversiones mineras cumplen estrictos controles ambientales y traen los dólares que el kirchnerismo fundió.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 128.0,
+"fin_s": 175.0,
+"clip": "clip-am750-20261216-1559-1"
+},
+{
+"inicio": "05:20",
+"fin": "05:30",
+"quien": "una oyente",
+"cita": "Dios mío, se ponen contentos porque les piden quitar el fondo monetario. Dios mío, ¿cómo van a tener que esperar que vengan los peronitas para poder arreglar todo este desastre que están dejando?",
+"tipo": "indignacion",
+"tema": "Lamentando la gestion economica actual",
+"por_que_explota": "Genera rechazo en el espacio liberal por la clásica chicana kirchnerista de que 'vuelvan los peronistas a arreglar' lo que desestabilizan ellos mismos.",
+"respuesta_posible": "El desastre económico y la fiesta inflacionaria los dejaron ustedes en 2023.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 320.0,
+"fin_s": 330.0,
+"clip": "clip-am750-20261216-1559-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
