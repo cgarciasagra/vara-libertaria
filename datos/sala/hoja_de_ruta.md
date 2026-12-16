@@ -9,6 +9,10 @@ Acá tenés la **hoja de ruta completa y definitiva**, ya integrada con la regla
 > vuelve a hablar en cámara, dice otra cosa → se obra igual → y así hasta terminar todo lo que dijo.
 > **No se miden las palabras**: cada comentario dura lo que haga falta para explicar y pegar (queda sin efecto el límite de
 > 30-50 palabras por bloque y no hay tope de duración). Se recorre el clip COMPLETO del protagonista, no un recorte.
+> **No se corta en cada frase (16/12 09:38):** cada tramo del protagonista dura lo que dura SU ARGUMENTO COMPLETO, con el
+> contexto necesario para entender qué plantea (normalmente varios minutos, no 2 segundos). Se corta recién cuando cerró
+> una idea que se puede apoyar o refutar; ahí entra nuestro comentario sobre ESA idea, y después sigue él con la próxima,
+> hasta que termina el tema. Prohibido picar el clip en pedacitos.
 
 # HOJA DE RUTA DE PRODUCCIÓN — VARA LIBERTARIA (SISTEMA GENÉRICO)
 
