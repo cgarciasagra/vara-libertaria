@@ -1,0 +1,62 @@
+{
+"id": "rivadavia-mediodia-20261216-143226",
+"fecha": "2026-12-16T14:32:26-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 14:27",
+"resumen": "Análisis político sobre el cierre del año legislativo, la estrategia del gobierno para evitar la volatilidad económica y la suspensión de las PASO como herramienta clave de estabilidad.",
+"hablantes": [
+"la conductora",
+"el columnista"
+],
+"argumentos": [
+{
+"tesis": "La suspensión de las PASO y la previsibilidad económica evitan el 'panic attack' financiero en año electoral.",
+"quien": "la conductora",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"inflación núcleo viajando a uno cuatro",
+"eliminación de las PASO"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:17",
+"fin": "06:44",
+"quien": "la conductora",
+"cita": "El peronismo se organiza igual. Si ven que hay chances de poder. Ellos se reconcilian. Los que se odian se dan un beso. Los que se traicionaron se dicen que se perdonan.",
+"tipo": "chicana",
+"tema": "Interna y conveniencia del peronismo",
+"por_que_explota": "Expone con ironía la falta de convicciones ideológicas del peronismo y cómo se unen únicamente por ambición de poder.",
+"respuesta_posible": "Siempre se juntan por el sillón, no por la gente.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 377.0,
+"fin_s": 404.0,
+"clip": "clip-rivadavia-mediodia-20261216-1432-0"
+},
+{
+"inicio": "05:19",
+"fin": "05:43",
+"quien": "la conductora",
+"cita": "Lo que pasa es que hoy se termina de cocinar el objetivo primordial en términos electorales del gobierno... la semana que viene ya fue todo. O sea, la semana que viene ya fue todo.",
+"tipo": "dato",
+"tema": "Cierre de año legislativo y político",
+"por_que_explota": "Marca el ritmo frenético de los logros políticos del gobierno y el cierre anticipado de la agenda parlamentaria.",
+"respuesta_posible": "El gobierno avanza con agenda propia pese a todo.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 319.0,
+"fin_s": 343.0,
+"clip": "clip-rivadavia-mediodia-20261216-1432-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
