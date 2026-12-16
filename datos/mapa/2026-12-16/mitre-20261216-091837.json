@@ -1,0 +1,97 @@
+{
+"id": "mitre-20261216-091837",
+"fecha": "2026-12-16T09:18:37-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 09:15",
+"resumen": "En el programa de Eduardo Feinmann se discuten los abusos fiscales provinciales como Ingresos Brutos, la situación económica general con baja de inflación y superávit, y detalles sobre una banda narco en Rosario que usaba oro robado para sacar créditos.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Mario Grinman (entrevistado)",
+"Willy (columnista)"
+],
+"argumentos": [
+{
+"tesis": "La economía argentina muestra bases sólidas con superávit histórico y desinflación, pese a los problemas estructurales.",
+"quien": "Mario Grinman",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"inflación 1,5",
+"tres años de superávit y de balanza comercial"
+]
+}
+],
+"momentos": [
+{
+"inicio": "02:10",
+"fin": "02:22",
+"quien": "Mario Grinman",
+"cita": "El país, cuando yo veo los números de exportación de superad y de balanza comercial está volando en términos económicos nunca la historia tuvimos tres años de superad y de balanza comercial",
+"tipo": "dato",
+"tema": "Superávit y balanza comercial récord",
+"por_que_explota": "Valida con datos positivos el rumbo macroeconómico actual del gobierno.",
+"respuesta_posible": "Los números demuestran que el plan económico nacional es un éxito rotundo.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 130.0,
+"fin_s": 142.0,
+"clip": "clip-mitre-20261216-0918-0"
+},
+{
+"inicio": "00:09",
+"fin": "00:30",
+"quien": "el conductor",
+"cita": "mario, hay algo venenoso que también me imagino que están reclamando que es que está relacionado con estos ingresos brutos que es el sircrepo, un sistema de de recaudación y control de acreditaciones bancarias que traducido significa que transferencia que le entra un api, al banco capturan para pago a cuenta ingresos brutos que es algo venenoso eso.",
+"tipo": "dato",
+"tema": "Ataque a Ingresos Brutos y Sircreb",
+"por_que_explota": "Expone el agobiante sistema de recaudación anticipada que ahoga a las empresas y comercios.",
+"respuesta_posible": "Las provincias fundan su descontrol fiscal esquilmando al que produce.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 9.0,
+"fin_s": 30.0,
+"clip": "clip-mitre-20261216-0918-1"
+},
+{
+"inicio": "03:48",
+"fin": "04:05",
+"quien": "el conductor",
+"cita": "por lo tanto el fisco se queda con tu guita durante mucho tiempo es nefasto, es un chorizo el caso emblemático es misiones que hacen que sea muchas empresas que dejaron de operar en misiones por ese motivo",
+"tipo": "indignacion",
+"tema": "Avasallamiento fiscal de la provincia de Misiones",
+"por_que_explota": "Califica duramente el accionar fiscal provincial, generando bronca contra los impuestos distorsivos.",
+"respuesta_posible": "El Estado provincial actúa como un socio desleal que ahuyenta la inversión privada.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 228.0,
+"fin_s": 245.0,
+"clip": "clip-mitre-20261216-0918-2"
+},
+{
+"inicio": "05:55",
+"fin": "06:29",
+"quien": "el conductor",
+"cita": "la banda narco de los menores de rosario se financiaba y obtenía liquidez tomando créditos del banco municipal poniendo al ajas de oro en garantía a las ajas de oro que robaba en los distintos procedimientos delito que llevaba a cabo escruche narco etcétera",
+"tipo": "dato",
+"tema": "Banda narco usaba oro robado para créditos",
+"por_que_explota": "Muestra el nivel de sofisticación y la complicidad sistémica que facilita el lavado y financiamiento narco.",
+"respuesta_posible": "Las debilidades institucionales locales facilitan que el delito organizado opere con total impunidad.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 355.0,
+"fin_s": 389.0,
+"clip": "clip-mitre-20261216-0918-3"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
