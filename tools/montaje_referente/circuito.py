@@ -457,6 +457,8 @@ def tomas_disponibles():
 PEDIDO_GUION = """Sos el guionista de Vara Libertaria (humor político oficialista, argentino, voseo, chicana con datos).
 Reglas del formato (resumen; el detalle abajo):
 - Escribimos SOLO los tramos nuestros: lo que pasa entre los tramos del conductor, contado con nuestras palabras.
+- El video EMPIEZA con el conductor hablando: NO hay bloque antes del primer tramo ("antes_del_tramo" siempre >= 1).
+  Si antes del primer tramo pasó algo importante, se cuenta en el primer bloque, después del primer tramo.
 - UN bloque por cada hueco (en orden) y al final el remate. Cada bloque: 2 o 3 frases, 30 a 50 palabras, filoso y
   gracioso: chicana, contraste o ironía, nunca tono de noticiero. Primero se entiende qué dijo el otro (en nuestras
   palabras), después el golpe. Sin insultos.
@@ -678,7 +680,7 @@ def bloques_montaje(info, g, pl, total):
             k = int(b.get("antes_del_tramo"))
         except (TypeError, ValueError):
             k = huecos[j] if j < len(huecos) else n         # sin indicación: en orden; el remate al final
-        por_tramo.setdefault(max(0, min(n, k)), []).append(b)
+        por_tramo.setdefault(max(1, min(n, k)), []).append(b)     # REGLA: el video empieza con el conductor (nunca voz en off antes)
     out = []
     for k in range(n + 1):
         for b in por_tramo.get(k, []):
