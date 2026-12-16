@@ -10,6 +10,10 @@ Orden estricto de prioridad:
      Vía B · Radar de referentes: videos de las últimas 48 hs de los canales de los referentes que superan claramente
              la media del canal (solo política nacional).
 
+16/12 v2 (dueño aprobó): lo que manda es la DEMANDA en YouTube (vistas por hora), que haya CLIP de alguien hablando y que
+tengamos ÁNGULO. Se suma la Vía C (opositores: frases contradecibles) y el radar de demanda (los videos políticos que más
+rápido juntan vistas en Argentina). Los diarios quedan como confirmación. Máximo 5 opciones, cada una con el ángulo de Vara.
+
 FRENO OBLIGATORIO: este programa SOLO manda la lista por mail (Issue con la etiqueta "temas"). No baja, no guiona, no hace
 portadas ni monta nada. Recién cuando el dueño responde con el número sigue el resto (otras etapas).
 """
@@ -34,6 +38,16 @@ CANALES_REFERENTES = {
     "@todonoticias": "TN (Viale)",
     "@NeuraMedia": "Neura (Fantino)",
 }
+# Vía C · opositores (handle → nombre para buscarlo si el @ no existe)
+CANALES_OPOSITORES = {
+    "@c5n": "C5N",
+    "@Argentina12": "Argentina 12",
+    "@pagina12": "Página/12",
+    "@CFKArgentina": "Cristina Fernández de Kirchner",
+    "@Kicillofok": "Axel Kicillof",
+}
+# Radar de demanda: búsquedas de videos políticos que más vistas juntan en Argentina (36 hs)
+BUSQUEDAS_DEMANDA = ["Milei", "Kicillof", "Cristina Kirchner", "kirchnerismo", "peronismo", "Caputo economía"]
 TERMOMETRO = "@AgarraLaPala"                 # canal de referencia: si ya lo hizo y con cuántas vistas
 DIARIOS = {
     "Clarín": ["https://www.clarin.com/rss/politica/"],
@@ -152,32 +166,55 @@ def titulares():
     return out
 
 
-# ------------------------------------------------------------------ Prioridad 2 · Vía B referentes
-RECIENTES_REF = []   # todos los videos de los canales de referentes de las últimas 72 hs (para buscar quién habló de cada tema)
+
+# ------------------------------------------------------------------ Ritmo de un canal (vistas por hora vs. lo normal)
+RECIENTES_REF = []   # videos de referentes de las últimas 72 hs (quién habló de cada tema)
+RECIENTES_OPO = []   # videos de opositores de las últimas 48 hs (frases para desarmar)
 
 
-def via_b():
+def escanear(canales, etiqueta, guardar, horas_guardar):
+    """Videos de las últimas 36 hs que juntan vistas por hora claramente más rápido que lo normal del canal."""
     out = []
-    for handle, quien in CANALES_REFERENTES.items():
+    for handle, quien in canales.items():
         try:
             c = canal(handle)
             if not c:
-                log("Vía B: no encontré el canal", handle); continue
-            vs = subidas(c, 150)
+                log("%s: no encontré el canal %s" % (etiqueta, handle)); continue
+            vs = [v for v in subidas(c, 150) if v["dur"] >= 60]          # dur 0 = vivo en curso: no cuenta
             for v in vs:
-                if v["horas"] <= 72 and v["dur"] >= 60:
-                    RECIENTES_REF.append(dict(v, origen=quien))
-            viejos = [v["vistas"] for v in vs if v["horas"] > 24]
-            media = statistics.median(viejos) if viejos else 0
+                if v["horas"] <= horas_guardar:
+                    guardar.append(dict(v, origen=quien))
+            viejos = [v["vistas"] for v in vs if v["horas"] > 48]
+            normal = (statistics.median(viejos) / 48.0) if viejos else 0      # vistas por hora de un video típico en sus 2 primeros días
+            n = 0
             for v in vs:
-                if v["horas"] <= 48 and media and v["vistas"] >= 2 * media and v["dur"] >= 60:
-                    v.update(origen=quien, media_canal=int(media), veces_media=round(v["vistas"] / media, 1))
-                    out.append(v)
-            log("Vía B: %s · mediana %d vistas · %d videos sobre el doble de la media" % (c["nombre"], media,
-                                                                                          sum(1 for v in out if v["origen"] == quien)))
+                if v["horas"] <= 36 and normal:
+                    vph = v["vistas"] / max(v["horas"], 2.0)
+                    if vph >= 2 * normal:
+                        v.update(origen=quien, vistas_hora=int(vph), veces_ritmo=round(vph / normal, 1)); out.append(v); n += 1
+            log("%s: %s (%s) · ritmo normal %d vistas/h · %d videos que vuelan" % (etiqueta, c["nombre"], handle, normal, n))
         except Exception as e:
-            log("Vía B: %s sin respuesta (%s)" % (handle, str(e)[:100]))
-    return sorted(out, key=lambda v: -v["veces_media"])[:25]
+            log("%s: %s sin respuesta (%s)" % (etiqueta, handle, str(e)[:100]))
+    return sorted(out, key=lambda v: -v["veces_ritmo"])[:25]
+
+
+def demanda():
+    """Los videos políticos de Argentina que más rápido juntan vistas (de cualquier canal): es lo que la gente quiere ver."""
+    desde = (AHORA - dt.timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids = []
+    for q in BUSQUEDAS_DEMANDA:
+        try:
+            j = yt("search", part="snippet", q=q, type="video", order="viewCount", publishedAfter=desde,
+                   regionCode="AR", relevanceLanguage="es", maxResults=15)
+            ids += [it["id"]["videoId"] for it in j.get("items", []) if it.get("id", {}).get("videoId")]
+        except Exception as e:
+            log("Demanda: búsqueda '%s' sin respuesta (%s)" % (q, str(e)[:80]))
+    vs = [v for v in videos(list(dict.fromkeys(ids))) if v["dur"] >= 60]
+    for v in vs:
+        v["vistas_hora"] = int(v["vistas"] / max(v["horas"], 2.0))
+    vs.sort(key=lambda v: -v["vistas_hora"])
+    log("Demanda: %d videos políticos de 36 hs" % len(vs))
+    return vs[:30]
 
 
 def termometro():
@@ -188,59 +225,82 @@ def termometro():
         return []
 
 
+def nuestro_canal():
+    """Qué nos funcionó a nosotros: últimos videos del canal con sus vistas (públicas)."""
+    try:
+        cid = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8")).get("youtube", {}).get("canal_id") or ""
+    except Exception:
+        cid = ""
+    cid = cid or "UC0H9CVJ8AjLQ1AiAsl4iXSA"
+    try:
+        it = yt("channels", part="contentDetails,snippet", id=cid)["items"][0]
+        vs = subidas({"uploads": it["contentDetails"]["relatedPlaylists"]["uploads"]}, 50)
+        log("Nuestro canal: %s · %d videos" % (it["snippet"]["title"], len(vs)))
+        return vs
+    except Exception as e:
+        log("Nuestro canal: sin datos (%s)" % str(e)[:80])
+        return []
+
+
 # ------------------------------------------------------------------ Armar la lista (Gemini)
-PEDIDO = """Sos el editor de Vara Libertaria (canal argentino de humor político oficialista, pro Milei). Hoy es {hoy}.
-Armá la LISTA DE TEMAS para que el dueño elija, siguiendo ESTRICTAMENTE este orden de prioridad:
+PEDIDO = """Sos el editor de Vara Libertaria (canal argentino de humor político oficialista, pro Milei: chicana + datos
+verificables contra el kirchnerismo). Hoy es {hoy}. Armá la LISTA DE TEMAS para que el dueño elija. MÁXIMO 5 OPCIONES.
 
-PRIORIDAD 1 (absoluta): material reciente de JAVIER MILEI HABLANDO (discurso, entrevista, conferencia, acto, declaración)
-en audio o video. Solo videos donde se lo ve/oye a él (no análisis de otros sobre él). Agrupá los que son del mismo evento y
-elegí el mejor video de cada evento (preferí el canal oficial o el más completo).
-PRIORIDAD 2 · Vía A: noticias de POLÍTICA NACIONAL que aparecen en VARIOS diarios a la vez. Agrupá titulares que hablan de
-lo mismo y contá en cuántos diarios distintos aparece (más diarios = más importante).
-PRIORIDAD 2 · Vía B: videos de los canales de referentes que superan claramente la media del canal (solo POLÍTICA NACIONAL;
-nada de policiales sueltos, deportes, espectáculos o internacionales sin relación con Argentina).
+Un tema sirve SOLO si cumple las tres cosas:
+ 1. DEMANDA: hay hambre en YouTube ahora (videos del tema juntando vistas por hora rápido, sobre todo en el radar de demanda
+    y en canales parecidos al nuestro). Que salga en varios diarios es confirmación, no razón suficiente.
+ 2. CLIP: hay un video concreto donde HABLA el protagonista (Milei, un referente, un oficialista o un opositor) que vamos a
+    mostrar en cámara. Sin clip, el tema NO va en la lista.
+ 3. ÁNGULO: tenemos algo propio para decir. El mejor material es un OPOSITOR diciendo algo contradecible (lo que dijo vs.
+    lo que hizo / los datos). Para Milei o un referente: apoyar su punto y sumar el dato que nadie dio.
+ Ventana: solo cosas de las últimas 36 hs. Nada de policiales sueltos, espectáculos, deportes ni temas porteños chicos.
 
-Para cada opción decí quién es el PROTAGONISTA que va a hablar en cámara y si es Milei, referente/oficialista u opositor
-(eso define cómo se arma el video).
-Para CADA opción de la Vía A buscá en "Videos recientes de los canales de referentes" los que tratan ESE MISMO tema (leé
-los títulos con cuidado: mismo hecho, no uno parecido). Elegí el mejor como fuente (preferí uno donde hable un referente
-—Majul, Trebucq, Feinmann, Rossi, Laje, Viale, Fantino— o el protagonista del hecho entrevistado) y poné en "referentes"
-TODOS los que encontraste, con canal, título corto y vistas. Si no hay ninguno, fuente "falta video" y referentes "ninguno".
-Para las opciones de prioridad 1 y Vía B, en "referentes" poné si algún canal de referentes ya trató ese tema, o "ninguno".
-Además, para cada opción, si el canal de referencia (Agarrá la Pala) ya hizo un video del mismo tema, poné cuál y sus vistas.
+Orden (hoja de ruta del dueño): PRIORIDAD 1 = Milei hablando (discurso, entrevista, conferencia, acto); va primero si hay.
+Después PRIORIDAD 2 ordenada por demanda: "2C" opositor contradecible, "2B" referente que vuela, "2A" noticia de diarios con
+clip de un referente. Agrupá videos del mismo hecho y elegí el mejor clip (el protagonista hablando, completo, del canal
+original). Si Agarrá la Pala ya lo hizo y le fue bien, el tema está PROBADO: igual puede ir si tenemos otro ángulo; decilo.
+
+ÁNGULO EN UNA LÍNEA: "dijo: <frase o postura del protagonista, según el título del clip> · dato: <qué dato verificable lo
+contradice o lo refuerza> · remate: <chicana corta>". El dato es una PROPUESTA: si no estás seguro de un número escribí
+"(a verificar)"; nunca lo inventes. Nada de nombres de víctimas ni de menores.
 
 Devolvé SOLO JSON:
-{{"opciones": [{{"n": <1..>, "prioridad": "1" | "2A" | "2B", "tema": "<titular corto>",
+{{"opciones": [{{"n": <1..5>, "prioridad": "1" | "2C" | "2B" | "2A", "tema": "<titular corto>",
   "protagonista": "<quién habla en cámara>", "tipo": "milei" | "referente" | "oficialista" | "opositor",
-  "fuente": "<url del video, o 'falta video'>", "motivo": "<por qué: evento y fecha / en N diarios: cuáles / X veces la media>",
-  "referentes": "<qué referente/canal habló del tema: canal · título corto · vistas, separados por ' / '; o 'ninguno'>",
+  "fuente": "<url del clip>", "angulo": "<dijo · dato · remate>",
+  "demanda": "<por qué ahora: vistas/hora, en qué canales vuela, en cuántos diarios>",
+  "referentes": "<qué referente habló: canal · título corto · vistas, separados por ' / '; o 'ninguno'>",
   "agarra_la_pala": "<título y vistas, o 'no lo hizo'>"}}]}}
-Máximo 10 opciones, primero TODAS las de prioridad 1, después las mejores de prioridad 2.
 
 DATOS
 P1 · Videos de Milei (48 hs): {p1}
-P2-A · Titulares por diario: {via_a}
-P2-B · Videos de referentes sobre su media: {via_b}
-Videos recientes de los canales de referentes (72 hs): {recientes}
-Canal de referencia (Agarrá la Pala, 72 hs): {termo}"""
+Radar de demanda (videos políticos de Argentina, 36 hs, por vistas/hora): {demanda}
+Opositores que vuelan (36 hs, veces su ritmo normal): {opo}
+Todos los videos recientes de opositores (48 hs): {opo_todos}
+Referentes que vuelan (36 hs): {ref}
+Todos los videos recientes de referentes (72 hs): {ref_todos}
+Titulares por diario (confirmación): {via_a}
+Agarrá la Pala (72 hs): {termo}
+Nuestro canal, últimos videos con vistas (qué nos funcionó; dale más peso a temas parecidos a los que anduvieron): {nuestro}"""
 
 
-def armar_lista(p1, via_a, vb, termo):
+def armar_lista(d):
     from vl import portadas
     from vl.comun import cfg
-    corto = lambda vs, extra=(): [{k: v[k] for k in ("titulo", "canal", "url", "vistas", "horas", "dur") + tuple(extra) if k in v} for v in vs]
-    txt = PEDIDO.format(hoy=dt.datetime.now().strftime("%d/%m/%Y %H:%M"),
-                        p1=json.dumps(corto(p1, ("origen",)), ensure_ascii=False),
-                        via_a=json.dumps({d: [t["titulo"] for t in ts] for d, ts in via_a.items()}, ensure_ascii=False),
-                        via_b=json.dumps(corto(vb, ("origen", "veces_media", "media_canal")), ensure_ascii=False),
-                        recientes=json.dumps([{"titulo": v["titulo"], "canal": v["origen"], "url": v["url"], "vistas": v["vistas"],
-                                               "horas": v["horas"]} for v in RECIENTES_REF], ensure_ascii=False),
-                        termo=json.dumps([{"titulo": v["titulo"], "vistas": v["vistas"], "horas": v["horas"]} for v in termo], ensure_ascii=False))
+    c = lambda vs, extra=(): json.dumps([{k: v[k] for k in ("titulo", "canal", "origen", "url", "vistas", "horas") + tuple(extra) if k in v}
+                                         for v in vs], ensure_ascii=False)
+    txt = PEDIDO.format(hoy=dt.datetime.now().strftime("%d/%m/%Y %H:%M"), p1=c(d["p1"]), demanda=c(d["demanda"], ("vistas_hora",)),
+                        opo=c(d["opo"], ("vistas_hora", "veces_ritmo")), opo_todos=c(RECIENTES_OPO),
+                        ref=c(d["ref"], ("vistas_hora", "veces_ritmo")), ref_todos=c(RECIENTES_REF),
+                        via_a=json.dumps({k: [t["titulo"] for t in ts] for k, ts in d["via_a"].items()}, ensure_ascii=False),
+                        termo=json.dumps([{"titulo": v["titulo"], "vistas": v["vistas"], "horas": v["horas"]} for v in d["termo"]], ensure_ascii=False),
+                        nuestro=json.dumps([{"titulo": v["titulo"], "vistas": v["vistas"]} for v in d["nuestro"]], ensure_ascii=False))
     for k in range(3):
         try:
             r = portadas._gemini_vision([{"text": txt}], cfg(), k)
             i = min(x for x in (r.find("{"), r.find("[")) if x >= 0)
-            return json.JSONDecoder().raw_decode(r[i:])[0].get("opciones", [])
+            ops = json.JSONDecoder().raw_decode(r[i:])[0].get("opciones", [])
+            return [o for o in ops if str(o.get("fuente", "")).startswith("http")][:5]
         except Exception as e:
             log("Lista: Gemini intento %d: %s" % (k + 1, str(e)[:150]))
             time.sleep(5)
@@ -251,18 +311,18 @@ def mail(opciones):
     from vl import github
     if not github.activo():
         log("Mail: sin GITHUB_TOKEN"); return None
-    nombre_p = {"1": "🟢 P1 · Milei", "2A": "🔵 P2 · Diarios", "2B": "🟣 P2 · Referentes"}
+    nombre_p = {"1": "🟢 Milei", "2C": "🔴 Opositor", "2B": "🟣 Referente", "2A": "🔵 Diarios"}
     t = ["**Temas para elegir** (%s)" % dt.datetime.now().strftime("%d/%m %H:%M"), "",
-         "Respondé este mail **solo con el número** del tema (por ejemplo: `3`). Hasta que respondas, no se baja ni se arma nada.", "",
-         "| # | Prioridad | Tema | Protagonista | Motivo | Qué referente habló | Agarrá la Pala |", "|---|---|---|---|---|---|---|"]
+         "Respondé este mail **solo con el número** del tema (por ejemplo: `3`). Hasta que respondas, no se baja ni se arma nada.", ""]
     for o in opciones:
-        o = {k: (str(v).replace("|", "–") if isinstance(v, str) else v) for k, v in o.items()}   # una "|" en un título rompe la tabla
-        fuente = o.get("fuente") or ""
-        tema = "[%s](%s)" % (o.get("tema", ""), fuente) if fuente.startswith("http") else "%s (%s)" % (o.get("tema", ""), fuente)
-        t.append("| **%s** | %s | %s | %s (%s) | %s | %s | %s |" % (o.get("n"), nombre_p.get(str(o.get("prioridad")), o.get("prioridad")), tema,
-                                                            o.get("protagonista", ""), o.get("tipo", ""), o.get("motivo", ""),
-                                                            o.get("referentes", "ninguno"), o.get("agarra_la_pala", "")))
-    t += ["", "<details><summary>Registro de la búsqueda</summary>", "", "```"] + LOG[-60:] + ["```", "</details>"]
+        o = {k: (v.replace("|", "–") if isinstance(v, str) else v) for k, v in o.items()}
+        t += ["### %s · %s · [%s](%s)" % (o.get("n"), nombre_p.get(str(o.get("prioridad")), o.get("prioridad")), o.get("tema", ""), o.get("fuente", "")),
+              "- **Protagonista:** %s (%s)" % (o.get("protagonista", ""), o.get("tipo", "")),
+              "- **Ángulo Vara:** %s" % o.get("angulo", ""),
+              "- **Por qué ahora:** %s" % o.get("demanda", ""),
+              "- **Referentes:** %s" % o.get("referentes", "ninguno"),
+              "- **Agarrá la Pala:** %s" % o.get("agarra_la_pala", ""), ""]
+    t += ["<details><summary>Registro de la búsqueda</summary>", "", "```"] + LOG[-60:] + ["```", "</details>"]
     try:
         github._req("POST", "/repos/%s/labels" % github.repo(), json={"name": "temas", "color": "0e8a16"})
     except Exception:
@@ -273,18 +333,19 @@ def mail(opciones):
 
 
 def main():
-    if not _key():
-        log("Falta YOUTUBE_API_KEY: solo se usan los diarios")
-    p1 = prioridad_1() if _key() else []
-    via_a = titulares()
-    vb = via_b() if _key() else []
-    termo = termometro() if _key() else []
-    opciones = armar_lista(p1, via_a, vb, termo)
+    hay = bool(_key())
+    if not hay:
+        log("Falta YOUTUBE_API_KEY: no hay clips, no se puede armar la lista")
+    d = {"p1": prioridad_1() if hay else [], "demanda": demanda() if hay else [],
+         "opo": escanear(CANALES_OPOSITORES, "Vía C", RECIENTES_OPO, 48) if hay else [],
+         "ref": escanear(CANALES_REFERENTES, "Vía B", RECIENTES_REF, 72) if hay else [],
+         "via_a": titulares(), "termo": termometro() if hay else [], "nuestro": nuestro_canal() if hay else []}
+    log("Revisados: %d de referentes · %d de opositores" % (len(RECIENTES_REF), len(RECIENTES_OPO)))
+    opciones = armar_lista(d)
     os.makedirs(SALIDA, exist_ok=True)
     marca = dt.datetime.now().strftime("%Y-%m-%d_%H%M")
-    log("Videos recientes de referentes revisados: %d" % len(RECIENTES_REF))
-    json.dump({"opciones": opciones, "p1": p1, "via_a": via_a, "via_b": vb, "termometro": termo, "registro": LOG},
-              open(os.path.join(SALIDA, "temas_%s.json" % marca), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(dict(d, opciones=opciones, registro=LOG), open(os.path.join(SALIDA, "temas_%s.json" % marca), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
     if not opciones:
         log("No salió ninguna opción: no se manda mail"); return
     iss = mail(opciones)

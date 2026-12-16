@@ -5,8 +5,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "47 10 * * *"   # 07:47 Argentina
-    - cron: "47 15 * * *"   # 12:47 Argentina
-    - cron: "47 20 * * *"   # 17:47 Argentina
+    - cron: "47 19 * * *"   # 16:47 Argentina
   issue_comment:
     types: [created]
 concurrency: { group: "temas", cancel-in-progress: false }
