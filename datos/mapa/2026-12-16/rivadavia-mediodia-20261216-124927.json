@@ -1,0 +1,78 @@
+{
+"id": "rivadavia-mediodia-20261216-124927",
+"fecha": "2026-12-16T12:49:27-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 12:47",
+"resumen": "El conductor analiza el panorama político de la oposición, destacando las condenas a Cristina Kirchner y la inminente decisión de la Corte Suprema sobre la reelección indefinida de Gildo Insfrán en Formosa, calificándola de monarquía absoluta.",
+"hablantes": [
+"el conductor"
+],
+"argumentos": [
+{
+"tesis": "El peronismo representa un pasado arcaico y un modelo feudal sin vocación republicana.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"El 95% del presupuesto de Formosa se paga con la coparticipación nacional",
+"Gildo Insfrán lleva 40 años en el poder de manera ininterrumpida"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:43",
+"fin": "07:02",
+"quien": "el conductor",
+"cita": "El 95% del presupuesto de Formosa, ¿saben quién lo paga? Nosotros, ustedes, yo, todos nosotros, los argentinos. Porque no produce nada y todo lo que recibe de coparticipación alimenta este régimen que vampiriza la democracia.",
+"tipo": "indignacion",
+"tema": "Formosa y la coparticipación nacional",
+"por_que_explota": "Indigna a los contribuyentes de todo el país que sostienen con impuestos una provincia feudal manejada por Gildo Insfrán.",
+"respuesta_posible": "Esencial cortar el grifo a los feudos que viven de la plata de los que laburan en el sector privado.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 403.0,
+"fin_s": 422.0,
+"clip": "clip-rivadavia-mediodia-20261216-1249-0"
+},
+{
+"inicio": "12:15",
+"fin": "12:40",
+"quien": "el conductor",
+"cita": "Y es una de las autoridades del peronismo. Eso está del otro lado de mi ley. un señor que ejerce como autócrata o sea el péndulo no se va levemente a la izquierda el péndulo se va a la Venezuela de Chávez con Insfrán",
+"tipo": "chicana",
+"tema": "El modelo peronista y Formosa",
+"por_que_explota": "Conecta directamente a la cúpula del peronismo nacional con el modelo dictatorial venezolano a través de Gildo Insfrán.",
+"respuesta_posible": "El kirchnerismo nunca fue democracia, siempre quisieron replicar el modelo formoseño o venezolano en todo el país.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 735.0,
+"fin_s": 760.0,
+"clip": "clip-rivadavia-mediodia-20261216-1249-1"
+},
+{
+"inicio": "01:45",
+"fin": "02:00",
+"quien": "el conductor",
+"cita": "Presidenta del partido Cristina Kirchner, una expresidente condenada por corrupción A la que eventualmente le van a llegar otras condenas por lo que estamos viendo en el panorama judicial Imagínense, el peronismo ofrece todo el pasado",
+"tipo": "dato",
+"tema": "Cristina Kirchner y las condenas judiciales",
+"por_que_explota": "Expone con crudeza que la principal referente de la oposición es una condenada por corrupción sin nada nuevo para ofrecer.",
+"respuesta_posible": "El único proyecto del kirchnerismo es garantizar la impunidad de su jefa.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 105.0,
+"fin_s": 120.0,
+"clip": "clip-rivadavia-mediodia-20261216-1249-2"
+}
+],
+"modelo": "gemini-flash-lite-latest"
+}
