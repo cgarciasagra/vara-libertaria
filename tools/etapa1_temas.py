@@ -256,6 +256,7 @@ def mail(opciones):
          "Respondé este mail **solo con el número** del tema (por ejemplo: `3`). Hasta que respondas, no se baja ni se arma nada.", "",
          "| # | Prioridad | Tema | Protagonista | Motivo | Qué referente habló | Agarrá la Pala |", "|---|---|---|---|---|---|---|"]
     for o in opciones:
+        o = {k: (str(v).replace("|", "–") if isinstance(v, str) else v) for k, v in o.items()}   # una "|" en un título rompe la tabla
         fuente = o.get("fuente") or ""
         tema = "[%s](%s)" % (o.get("tema", ""), fuente) if fuente.startswith("http") else "%s (%s)" % (o.get("tema", ""), fuente)
         t.append("| **%s** | %s | %s | %s (%s) | %s | %s | %s |" % (o.get("n"), nombre_p.get(str(o.get("prioridad")), o.get("prioridad")), tema,
