@@ -1,0 +1,84 @@
+{
+ "habla": true,
+ "contexto": "Programa diario de espectáculos (eltrece) analizando escrache a Pablo Echarri y Nancy Dupláa en aeropuerto (2023-08-17)",
+ "dichos": [
+  {
+   "persona": "pablo-echarri",
+   "t": 12,
+   "dur": 5,
+   "texto": "¡Falsos! ¡Falsos! ¡Dejar de vivir de vacaciones!",
+   "tema": "Insulto a opositores en aeropuerto",
+   "tipo": "insulto",
+   "dato": "",
+   "por_que_sirve": "Muestra a famosos kirchneristas insultando a ciudadanos comunes en un aeropuerto mientras se van de vacaciones.",
+   "fuerza": 4,
+   "se_ve": false
+  },
+  {
+   "persona": "nancy-duplaa",
+   "t": 28,
+   "dur": 4,
+   "texto": "Yo soy profesional... vos decís pavadas porque tenés vos...",
+   "tema": "Discusión sobre profesión y sueldos",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Apela a que ella es 'profesional' frente al ciudadano que le reclama por la crisis económica.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 43,
+   "dur": 6,
+   "texto": "¿Por qué no hacés videíto diciendo cuánto está el dólar ahora?",
+   "tema": "Desafío sobre el precio del dólar",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Ironiza sobre la inflación y el dólar, un tema muy sensible para la gestión kirchnerista.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "nancy-duplaa",
+   "t": 11,
+   "dur": 4,
+   "texto": "¿Por qué no hacés videíto?",
+   "tema": "Reclamo al escrachador",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Dupláa responde filmando al ciudadano y pidiéndole que haga videos sobre la economía.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "pablo-echarri",
+   "t": 12,
+   "dur": 4,
+   "tipo": "enojo",
+   "que_pasa": "Pablo Echarri con el celular en alto grita indignado '¡Falsos, falsos, dejar de vivir de vacaciones!'",
+   "por_que_da_gracia": "Ideal para usar como reacción de enojo exagerado en redes ante cualquier crítica menor.",
+   "fuerza": 4
+  },
+  {
+   "persona": "nancy-duplaa",
+   "t": 29,
+   "dur": 3,
+   "tipo": "enojo",
+   "que_pasa": "Nancy Dupláa mirando fijo a cámara con cara de desprecio dice 'yo soy profesional'.",
+   "por_que_da_gracia": "Perfecto para cortar como meme de soberbia o superioridad ante un debate cotidiano.",
+   "fuerza": 4
+  }
+ ],
+ "id": "Wf2caW-_XWs",
+ "persona": "pablo-echarri",
+ "titulo": "Violento escrache a Pablo Echarri y Nancy Dupláa por la grieta política que generó debate",
+ "canal": "eltrece",
+ "fecha": "2023-08-17",
+ "vistas": 72813,
+ "dur": 988,
+ "url": "https://www.youtube.com/watch?v=Wf2caW-_XWs",
+ "analizado": "2026-12-15T23:27:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

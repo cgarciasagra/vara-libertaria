@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Pablo Echarri en la alfombra roja de Star+ (evento 'Ringo: Gloria y muerte'), en el programa Implacables (El Nueve).",
+ "dichos": [
+  {
+   "persona": "pablo-echarri",
+   "t": 6,
+   "dur": 4,
+   "texto": "Yo sé de serie y de pugilato diría algún relator de boxeo.",
+   "tema": "Serie de Ringo Bonavena",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Muestra a Echarri hablando con tono canchero sobre su participación en la serie sobre Ringo Bonavena.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 16,
+   "dur": 12,
+   "texto": "Yo ya soy un hombre de 53 años y que Ringo Bonavena fue una figura importante en mi infancia.",
+   "tema": "Ringo Bonavena en su infancia",
+   "tipo": "definicion",
+   "dato": "53 años",
+   "por_que_sirve": "Refiere a su edad y a su infancia ligada a la figura del boxeador.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 44,
+   "dur": 12,
+   "texto": "Nada, básicamente. No, todavía no hemos tenido la charla de prensa. Trato de ser condescendiente con cómo la plataforma en particular maneja el tema del otorgar información.",
+   "tema": "Hermetismo de la plataforma sobre la serie",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Explica las reglas de marketing de las plataformas de streaming con tono cuidadoso.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 60,
+   "dur": 4,
+   "texto": "Sí, claramente voy a acompañar a la China Suárez.",
+   "tema": "Trabajo conjunto con la China Suárez",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Confirma su participación en un proyecto junto a Eugenia 'China' Suárez.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 121,
+   "dur": 6,
+   "texto": "El lo que está escrito es fantástico, es muy compacto, es polémico, es muy polémico.",
+   "tema": "Guion de la serie",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Anticipa que la ficción generará controversia por su contenido.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 230,
+   "dur": 6,
+   "texto": "Cuando los canales de aire hacen ficción me encanta, me vuelvo loco.",
+   "tema": "Ficción en canales de aire",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Elogia la producción de ficción nacional en la televisión abierta.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 239,
+   "dur": 15,
+   "texto": "Lo que lamento es un poco, un poco lo que sí lamento o si lamento mucho es la falta de competencia o la falta de cantidad de ficción de ficción hecha en el país y para consumo consumo en el país.",
+   "tema": "Falta de ficción nacional",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Señala la escasez de producciones de ficción en la televisión argentina en los últimos años.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 323,
+   "dur": 15,
+   "texto": "En casa tenemos los pies sobre la tierra, ¿no? Sabemos que somos digamos que que siempre hemos transitado un camino privilegiado en este medio.",
+   "tema": "Su situación laboral y familiar",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Reflexiona sobre los privilegios de su trayectoria artística junto a Nancy Dupláa.",
+   "fuerza": 1,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "pablo-echarri",
+   "t": 43,
+   "dur": 3,
+   "tipo": "frase_absurda",
+   "que_pasa": "Echarri responde tajante 'Nada, básicamente' cuando le consultan por la nueva serie.",
+   "por_que_da_gracia": "La contundencia y el gesto cortante para esquivar la pregunta sirven como reacción de desinterés total.",
+   "fuerza": 3
+  }
+ ],
+ "id": "k2jdsjE2j7o",
+ "persona": "pablo-echarri",
+ "titulo": "Pablo Echarri hará una serie con la China Suárez: \"Es un ícono\" | #implacables",
+ "canal": "El Nueve Argentina",
+ "fecha": "2023-04-01",
+ "vistas": 19526,
+ "dur": 246,
+ "url": "https://www.youtube.com/watch?v=k2jdsjE2j7o",
+ "analizado": "2026-12-15T23:28:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

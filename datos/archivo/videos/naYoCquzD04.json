@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Pablo Echarri en un programa de TV",
+ "dichos": [
+  {
+   "persona": "pablo-echarri",
+   "t": 3,
+   "dur": 12,
+   "texto": "Y un sector de la sociedad que expresó, hizo campaña, de hecho, con la desaparición del del sector político que es adversario.",
+   "tema": "acusación de campaña de odio",
+   "tipo": "acusacion",
+   "dato": "acusación sobre desaparición de adversarios",
+   "por_que_sirve": "Muestra el relato K de victimización frente al avance electoral opositor.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 16,
+   "dur": 11,
+   "texto": "Eso generó odio y generó respuestas en la gente. La gente se manifestó de otras formas, se sintió más liberada para desatar ese odio.",
+   "tema": "generación de odio social",
+   "tipo": "acusacion",
+   "dato": "atribución de violencia social al adversario",
+   "por_que_sirve": "Permite contrastar con discursos violentos propios.",
+   "fuerza": 3,
+   "se_ve": false
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 41,
+   "dur": 15,
+   "texto": "Hubo algo que empezó en estos últimos años que tuvo que ver con la persecución del adversario. El adversario político empezó a ser un enemigo político.",
+   "tema": "persecución y enemigos políticos",
+   "tipo": "acusacion",
+   "dato": "denuncia de persecución política",
+   "por_que_sirve": "Contradice la historia de persecuciones judiciales y escraches del kirchnerismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 147,
+   "dur": 7,
+   "texto": "Bueno, lo que pasa que decir lo que uno piensa tiene sus consecuencias, chicos.",
+   "tema": "consecuencias de opinar",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Insinúa que hay censura o represalias, útil para ironizar sobre la libertad de expresión de los artistas K.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 152,
+   "dur": 6,
+   "texto": "El tema es que uno esté dispuesto a pagar el precio. El precio y cada uno tiene la libertad de pagar el precio que sea, eh.",
+   "tema": "pagar el precio de las ideas",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Funciona para reírse de la dramatización de los famosos sobre su militancia remunerada.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "pablo-echarri",
+   "t": 208,
+   "dur": 5,
+   "texto": "Es una herramienta política, política en el en el sentido no partidario.",
+   "tema": "el arte como herramienta política",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Reconoce abiertamente el uso político partidario disfrazado de cultura.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "naYoCquzD04",
+ "persona": "pablo-echarri",
+ "titulo": "Pablo Echarri SALIO A HACER MIL PEDAZOS Milei: \"Generaron odio y persecución\"",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-11-09",
+ "vistas": 16617,
+ "dur": 189,
+ "url": "https://www.youtube.com/watch?v=naYoCquzD04",
+ "analizado": "2026-12-15T23:29:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
