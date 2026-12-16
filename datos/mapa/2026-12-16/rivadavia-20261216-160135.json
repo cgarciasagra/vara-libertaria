@@ -1,0 +1,81 @@
+{
+"id": "rivadavia-20261216-160135",
+"fecha": "2026-12-16T16:01:35-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 16/12 a las 15:56",
+"resumen": "Jonatan Viale y su equipo repasan el cierre del año político, destacando la posible suspensión de las PASO, la baja del riesgo país, la inflación baja y el apoyo financiero de EE.UU., mientras critican al peronismo y a Axel Kicillof.",
+"hablantes": [
+"Jonatan Viale (conductor)",
+"Carly (columnista)",
+"Darío Villarroel (columnista)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno nacional cierra un año sumamente exitoso en lo económico y legislativo.",
+"quien": "Jonatan Viale",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"inflación 1 y medio",
+"riesgo país a 908 puntos",
+"renovación del swap con Estados Unidos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "12:57",
+"fin": "13:20",
+"quien": "el conductor",
+"cita": "inflación 1 y medio, lograron meter un swap, renovar el swap con Estados Unidos, o sea, tenemos el apoyo financiero moral e institucional de los Estados Unidos para toda la campaña, están logrando sacar las pasos, recién me dijeron que tienen 132 votos y te diría que el gobierno cierra un año ya para entrar en una elección que va a ser bastante difícil para el año que viene. Y de postre, bajo el riesgo país, a 908 puntos",
+"tipo": "dato",
+"tema": "Logros económicos y políticos del gobierno",
+"por_que_explota": "Enumera los éxitos económicos y geopolíticos de la gestión actual, generando entusiasmo en los seguidores y bronca en la oposición.",
+"respuesta_posible": "Marcar que los números hablan por sí solos: baja la inflación, baja el riesgo país y hay respaldo internacional.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 777.0,
+"fin_s": 800.0,
+"clip": "clip-rivadavia-20261216-1601-0"
+},
+{
+"inicio": "00:45",
+"fin": "01:03",
+"quien": "el conductor",
+"cita": "Entonces pensemos juntos, el gobernador de la provincia más grande, más poblada del país, no puede organizar un partido. Tiene un motín por semana. Se le escapan los presos. No puede tapar los baches de la ruta seis. Tiene la mitad de la población sin cloacas y tiene el idioma totalmente destrozado.",
+"tipo": "indignacion",
+"tema": "Crítica a la gestión de Kicillof",
+"por_que_explota": "Indigna a los votantes opositores al exponer con dureza y sarcasmo las fallas de seguridad, infraestructura y educación en la Provincia de Buenos Aires.",
+"respuesta_posible": "Reforzar que el modelo kirchnerista en Provincia es un fracaso total de gestión mientras la Nación avanza con orden.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 45.0,
+"fin_s": 63.0,
+"clip": "clip-rivadavia-20261216-1601-1"
+},
+{
+"inicio": "11:39",
+"fin": "12:02",
+"quien": "el conductor",
+"cita": "Que en una hora y media se va a votar la ley de las pasos, que suspende las pasos en la Cámara Diputada. Ella tiene media sanción en la Cámara del Senado y debería ser ratificada en diputados. Si esto llegara a pasar y se diera de esta manera, junto con malvinas y ley de biocombustible y un montón de cosas más, hoy terminaría el año político.",
+"tipo": "anuncio",
+"tema": "Suspensión de las PASO",
+"por_que_explota": "Muestra un logro político clave del oficialismo en el Congreso antes de fin de año, generando debate sobre las reglas electorales.",
+"respuesta_posible": "Destacar que terminar con las PASO es ahorrarle plata a los argentinos y simplificar la política.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 699.0,
+"fin_s": 722.0,
+"clip": "clip-rivadavia-20261216-1601-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
