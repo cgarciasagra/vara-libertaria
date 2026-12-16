@@ -86311,8 +86311,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "mitre-20261216-062146",
   "radio_id": "mitre",
-  "falta_video": true,
-  "aire": "2026-12-16T06:17:25-03:00"
+  "falta_video": false,
+  "aire": "2026-12-16T06:17:25-03:00",
+  "video": "clips/_auto/clip-mitre-20261216-0621-0.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.875,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-16T06:23:37-03:00"
  },
  "clip-mitre-20261216-0621-1": {
   "archivo": "clips/_auto/clip-mitre-20261216-0621-1.mp3",
@@ -86738,8 +86744,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "mitre-20261216-062146",
   "radio_id": "mitre",
-  "falta_video": true,
-  "aire": "2026-12-16T06:14:26-03:00"
+  "falta_video": false,
+  "aire": "2026-12-16T06:14:26-03:00",
+  "video": "clips/_auto/clip-mitre-20261216-0621-1.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.774,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-16T06:24:12-03:00"
  },
  "clip-mitre-20261216-0622-2": {
   "archivo": "clips/_auto/clip-mitre-20261216-0622-2.mp3",
@@ -87035,8 +87047,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "mitre-20261216-062146",
   "radio_id": "mitre",
-  "falta_video": true,
-  "aire": "2026-12-16T06:18:23-03:00"
+  "falta_video": false,
+  "aire": "2026-12-16T06:18:23-03:00",
+  "video": "clips/_auto/clip-mitre-20261216-0622-2.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.895,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-16T06:23:54-03:00"
  },
  "clip-radio10-20261216-0623-0": {
   "archivo": "clips/_auto/clip-radio10-20261216-0623-0.mp3",
@@ -87656,5 +87674,29 @@
   "radio_id": "radio10",
   "falta_video": true,
   "aire": "2026-12-16T06:16:16-03:00"
+ },
+ "clip-el-destape-rv8TfEiV": {
+  "archivo": "clips\\_auto\\clip-el-destape-rv8TfEiV.mp3",
+  "quien": "Danila Saiegh",
+  "entrevistador": "",
+  "canal": "El Destape",
+  "fuente": "El Destape",
+  "tipo_fuente": "stream",
+  "capturas": [],
+  "yt_id": "rv8TfEiVKe8",
+  "bando": "opositor",
+  "titulo": "Danila Saiegh y un dato que Milei no quiere que sepas: \"Las mujeres se endeudan más que los hombres\"",
+  "url": "https://www.youtube.com/watch?v=rv8TfEiVKe8&t=54",
+  "texto": "Es... Es una cosa que nos estamos endeudando para ir al súper y las cosas básicas de la vida y los chabones se están comprando unos autos. Perfecto. ¿Por qué las minas quedamos relegadas a bancos privados, a préstamos más chicos de billeteras virtuales, las mutuales? Bueno, porque la desigualdad de bolsillo se traslada directo al crédito. Venimos hablando hace años desde los feminismos del techo de cristal y acá lo que estamos encontrando es un techo del endeudamiento. ¿Por qué traigo este dato? Porque lo que viene a demostrar es que ganamos menos, vieja. Entonces, como",
+  "tema": "Relato feminista sobre endeudamiento y género",
+  "tipo": "cita_disparatada",
+  "nota": 8,
+  "linea": 8,
+  "cruce": false,
+  "dur": 32.9,
+  "fecha": "2026-12-16T06:31:26-03:00",
+  "licencia": "",
+  "video": "clips\\_auto\\clip-el-destape-rv8TfEiV.mp4",
+  "emitido": "2026-12-16T05:30:01-03:00"
  }
 }
