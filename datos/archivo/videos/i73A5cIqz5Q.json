@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Axel Kicillof abre las sesiones ordinarias en la Legislatura bonaerense en marzo de 2023.",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 0,
+   "dur": 4,
+   "texto": "En términos de ocupación estamos recuperando lo que se llevaron el neoliberalismo y la pandemia.",
+   "tema": "recuperación del empleo",
+   "tipo": "defensa",
+   "dato": "recuperación de ocupación",
+   "por_que_sirve": "Le echa la culpa al neoliberalismo y a la pandemia de los problemas de empleo.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 46,
+   "dur": 4,
+   "texto": "Hemos instalado fábricas en nuestras cárceles.",
+   "tema": "fábricas en cárceles",
+   "tipo": "dato",
+   "dato": "instalación de fábricas en cárceles",
+   "por_que_sirve": "Muestra una medida insólita de gestión penitenciaria.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 100,
+   "dur": 15,
+   "texto": "Una hora más de clase por día equivale a 40 días más de clases por año.",
+   "tema": "horas de clase",
+   "tipo": "dato",
+   "dato": "1 hora más por día son 40 días más por año",
+   "por_que_sirve": "La cuenta matemática suena dudosa y sirve para memes sobre educación.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 143,
+   "dur": 7,
+   "texto": "Dimos por terminada la mayor temporada turística de toda la historia de nuestra provincia.",
+   "tema": "temporada turística récord",
+   "tipo": "defensa",
+   "dato": "más de 16 millones de turistas",
+   "por_que_sirve": "Suele exagerar los logros turísticos de la provincia.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 151,
+   "dur": 5,
+   "texto": "Durante estos años no tuvimos un solo paro por cuestiones provinciales.",
+   "tema": "ausencia de paros docentes",
+   "tipo": "defensa",
+   "dato": "cero paros provinciales",
+   "por_que_sirve": "Una afirmación muy discutible sobre los conflictos gremiales.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 6,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Kicillof se acomoda el pelo y se traba al mencionar el desempleo.",
+   "por_que_da_gracia": "El gesto de acomodarse el peinado mientras se enreda con las cifras resulta gracioso.",
+   "fuerza": 3
+  }
+ ],
+ "id": "i73A5cIqz5Q",
+ "persona": "axel-kicillof",
+ "titulo": "Lo furcios de kicillof",
+ "canal": "Nahuel Dominguez",
+ "fecha": "2023-03-15",
+ "vistas": 2263,
+ "dur": 118,
+ "url": "https://www.youtube.com/watch?v=i73A5cIqz5Q",
+ "analizado": "2026-12-16T07:31:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

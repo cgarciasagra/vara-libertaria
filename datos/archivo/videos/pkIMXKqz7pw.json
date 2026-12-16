@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Entrevista periodística en LN+ (17/10/23) donde Axel Kicillof responde sobre problemas internos de la oposición y su gestión.",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 16,
+   "dur": 18,
+   "texto": "pueden tener problemas. Mi punto es: ni Massa ni Milei te lo van a resolver y te van a decir ¿y ustedes cómo van a hacer? Ni, perdón, ni Bullrich ni Milei te lo van a resolver.",
+   "tema": "Incapacidad de otros candidatos para resolver problemas",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "Se confunde al mencionar a los candidatos opositores (Massa/Milei/Bullrich) en medio de la explicación, evidenciando un furcio cómico y confuso.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 25,
+   "dur": 10,
+   "texto": "Massa está mostrando una respuesta distinta a una respuesta distinta a los problemas que venimos teniendo.",
+   "tema": "Defensa de la respuesta económica de Massa",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Se traba y repite conceptos de forma redundante intentando justificar el rol de su aliado político.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 17,
+   "dur": 7,
+   "tipo": "furcio",
+   "que_pasa": "Kicillof se traba y confunde los nombres de los candidatos opositores entre Massa, Milei y Bullrich.",
+   "por_que_da_gracia": "El enredo mental en vivo genera un momento de confusión muy gracioso y propio para recortar.",
+   "fuerza": 5
+  }
+ ],
+ "id": "pkIMXKqz7pw",
+ "persona": "axel-kicillof",
+ "titulo": "Axel Kicillof y el Furcio en su Discurso",
+ "canal": "intendenciasba",
+ "fecha": "2023-11-01",
+ "vistas": 99,
+ "dur": 84,
+ "url": "https://www.youtube.com/watch?v=pkIMXKqz7pw",
+ "analizado": "2026-12-16T07:32:53-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
