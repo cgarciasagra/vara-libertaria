@@ -1,0 +1,87 @@
+{
+"id": "am750-20261216-175538",
+"fecha": "2026-12-16T17:55:38-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 17:52",
+"resumen": "En el programa se entrevista al contador y asesor financiero Matías Batista, quien analiza la tercera revisión del FMI, criticando el endeudamiento, el manejo del dólar futuro y los supuestos 'riesgos' de la política económica del gobierno de Milei, mientras los conductores agitan la idea de que la situación social es insostenible.",
+"hablantes": [
+"el conductor",
+"Matías Batista (entrevistado, contador público y asesor financiero)"
+],
+"argumentos": [
+{
+"tesis": "El acuerdo y las revisiones del FMI responden a intereses políticos de Estados Unidos y no a la salud real de la economía argentina.",
+"quien": "Matías Batista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"salvavida de 20.000 millones de dólares",
+"principal deudor del FMI"
+]
+},
+{
+"tesis": "La economía se encuentra en una recesión profunda con caída sostenida de la actividad y los salarios.",
+"quien": "Matías Batista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"caída del PBI de 1.3%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:24",
+"fin": "17:59",
+"quien": "Matías Batista",
+"cita": "No, en realidad es así, el fondo monetario lo que le dice al gobierno, se lo dice en el informe en la revisión, le dice, está todo bien pero estás interviniendo demasiado en dólar futuro y estás interviniendo demasiado en dólar link. Metiste 2500 millones de dólar link para que la gente entienda el dólar link que es un seguro de cambio.",
+"tipo": "dato",
+"tema": "Intervención del Banco Central en dólar futuro",
+"por_que_explota": "Intenta exponer supuestas contradicciones técnicas en la política cambiaria del equipo económico.",
+"respuesta_posible": "El Banco Central opera con total transparencia en los mercados financieros para garantizar la estabilidad cambiaria.",
+"nota": 8,
+"linea": 5,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1044.0,
+"fin_s": 1079.0,
+"clip": "clip-am750-20261216-1755-0"
+},
+{
+"inicio": "08:14",
+"fin": "08:44",
+"quien": "Matías Batista",
+"cita": "Hay que tener en cuenta que el Fondo Monetario Internacional es una institución técnica, pero que responde políticamente. Entonces, la respuesta política depende mucho de Washington, tiene un peso específico muy grande en el directorio del FMI de Estados Unidos, y obviamente estuvo en abril del 2025 respaldando la gestión y dándole un salvavida de 20.000 millones de dólares al plan cuando naufragaba.",
+"tipo": "dato",
+"tema": "El FMI y el salvataje político",
+"por_que_explota": "Busca instalar que el apoyo financiero al gobierno no responde a méritos económicos sino a una maniobra geopolítica de Estados Unidos.",
+"respuesta_posible": "El apoyo del FMI y los mercados refleja confianza en el orden fiscal y el fin del déficit crónico que dejó el kirchnerismo.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 494.0,
+"fin_s": 524.0,
+"clip": "clip-am750-20261216-1755-1"
+},
+{
+"inicio": "12:40",
+"fin": "13:11",
+"quien": "Matías Batista",
+"cita": "No, en absoluto, vos estás entrando en una recesión técnica, ya profunda, segundo trimestre consecutivo caída, confirmado ahora por la caída, ya no del EMAE, sino del PBI de 1.3%.",
+"tipo": "dato",
+"tema": "Recesión económica y caída del PBI",
+"por_que_explota": "Genera alarma y descontento al calificar la recesión actual como profunda y estructural.",
+"respuesta_posible": "Es el costo inevitable de sanear una economía destruida por décadas de populismo y emisión descontrolada.",
+"nota": 7,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 760.0,
+"fin_s": 791.0,
+"clip": "clip-am750-20261216-1755-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
