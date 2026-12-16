@@ -1,0 +1,63 @@
+{
+"id": "radio10-20261216-084107",
+"fecha": "2026-12-16T08:41:07-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 08:38",
+"resumen": "Entrevista de Gustavo Sylvestre en Radio 10 a Hernán Lacunza. El ex ministro de economía hace críticas moderadas al programa de Luis Caputo y aboga por el diálogo político, generando la sorpresa y el elogio fingido del conductor por su tono opositor republicano y dialoguista.",
+"hablantes": [
+"el conductor",
+"el entrevistado",
+"una oyente"
+],
+"argumentos": [
+{
+"tesis": "El programa económico actual carece de robustez financiera y depende demasiado de contextos electorales.",
+"quien": "el entrevistado",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"2018-19",
+"2025"
+]
+}
+],
+"momentos": [
+{
+"inicio": "07:44",
+"fin": "08:14",
+"quien": "el entrevistado",
+"cita": "nosotros no podemos todos los años impares de estar dependiendo de que China estos unidos tenemos que saber nadar solos no a ver el guarda vida que tiene salvavidas en los años impares porque tengo lecciones",
+"tipo": "dato",
+"tema": "Crítica a la dependencia financiera externa en años electorales",
+"por_que_explota": "Incomoda al oficialismo porque expone las debilidades del esquema cambiario y la fragilidad ante shocks externos.",
+"respuesta_posible": "El modelo actual tiene superávit fiscal genuino y no depende de salvavidas externos como en la gestión anterior.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 464.0,
+"fin_s": 494.0,
+"clip": "clip-radio10-20261216-0841-0"
+},
+{
+"inicio": "09:27",
+"fin": "09:40",
+"quien": "el conductor",
+"cita": "hernan la cunza la verdad me sorprendió creo que la primera vez que hablamos y con dejando muchos títulos porque marca realmente una postura diferente a la de macro y tondo por ejemplo",
+"tipo": "chicana",
+"tema": "Interna opositora y diferenciación de referentes del PRO",
+"por_que_explota": "Busca cavar grietas dentro de Juntos por the Cambio exponiendo diferencias entre los halcones y supuestos dialoguistas.",
+"respuesta_posible": "La oposición está más unida que nunca defendiendo las ideas de la libertad y el orden fiscal.",
+"nota": 7,
+"linea": 6,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 567.0,
+"fin_s": 580.0,
+"clip": "clip-radio10-20261216-0841-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
