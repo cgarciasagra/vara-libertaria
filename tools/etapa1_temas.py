@@ -323,10 +323,11 @@ def controlar(o, txt):
     if v:
         o["clip"] = "%s · %s vistas en %s hs (%s por hora)" % (v["canal"], format(v["vistas"], ",").replace(",", "."),
                                                                int(v["horas"]), format(int(v["vistas"] / max(v["horas"], 2.0)), ",").replace(",", "."))
-    limpio = re.sub(r"\D", "", txt)
+    norm = lambda n: re.sub(r"\D", "", n).lstrip("0")
+    limpio = {norm(n) for n in re.findall(r"\d[\d.,]*\d|\d", txt)}   # números que SÍ están en los datos
     for campo in ("angulo", "demanda"):
         val = o.get(campo, "")
-        dudosos = [n for n in re.findall(r"\d[\d.,]*", val) if len(re.sub(r"\D", "", n)) >= 2 and re.sub(r"\D", "", n) not in limpio]
+        dudosos = [n.strip(".,") for n in re.findall(r"\d[\d.,]*", val) if len(norm(n)) >= 2 and norm(n) not in limpio]
         if campo == "demanda" and dudosos:
             frases = re.split(r"(?<=[.;])\s+", val)
             val = " ".join(f for f in frases if not any(n in f for n in dudosos)).strip() or "ver números del clip"
