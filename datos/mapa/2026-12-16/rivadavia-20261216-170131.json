@@ -1,0 +1,44 @@
+{
+"id": "rivadavia-20261216-170131",
+"fecha": "2026-12-16T17:01:31-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 16/12 a las 16:59",
+"resumen": "Se repasan temas de actualidad deportiva e institucional, mencionando el viaje de Chiqui Tapia a Qatar mientras está siendo investigado por la justicia, y se anticipa la votación en el Congreso sobre las PASO y la ficha limpia con mención a Gabriel Bornoroni.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "Chiqui Tapia viaja al exterior con autorización judicial mientras está procesado e investigado por fondos de la AFA.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"260 palos de la cuenta de la AFA"
+]
+}
+],
+"momentos": [
+{
+"inicio": "02:18",
+"fin": "02:54",
+"quien": "el conductor",
+"cita": "Bueno, mientras el fútbol argentino está tratando de renegociar derecho de televisión, los dirigentes del ascenso, por ejemplo, piden más guita. Tapia, dónde está? No tengo idea. Tapia está en Qatar, se acaba de sacar una selfie, la publicó. Y autorización de la justicia, de más que no. Sí, sí, pide autorización de la justicia para seguir. Recordemos que... Procesado. Claro que Rafa se está investigando entre otras cosas, como es que se giraron 260 palos de la cuenta de la AFA a otra de Banco Creep, pinculada al quiz de Tapia, no?",
+"tipo": "dato",
+"tema": "Chiqui Tapia en Qatar e investigación judicial",
+"por_que_explota": "Genera indignación en los hinchas y ciudadanos ver a un dirigente futbolístico procesado paseando por el mundo mientras se investigan manejos millonarios turbios.",
+"respuesta_posible": "La casta del fútbol argentino sigue de gira mientras la justicia avanza sobre los manejos opacos de la AFA.",
+"nota": 8,
+"linea": 7,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 138.0,
+"fin_s": 174.0,
+"clip": "clip-rivadavia-20261216-1701-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
