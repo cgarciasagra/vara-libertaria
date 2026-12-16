@@ -76,16 +76,33 @@ def nombre_lindo(slug):
 
 
 # ------------------------------------------------------------------ 1. bajar y transcribir
-def bajar(url, carpeta, desde=None, hasta=None):
+class EsperandoNotebook(Exception):
+    pass
+
+
+def bajar(url, carpeta, desde=None, hasta=None, fuente_repo=None):
+    """La nota la baja la NOTEBOOK (YouTube frena a GitHub): queda en la rama 'fuentes'. Si el pedido todavía no la
+    tiene, se intenta una vez desde acá; si YouTube pide verificación, no se esquiva: se espera a la notebook."""
     os.makedirs(carpeta, exist_ok=True)
     destino = os.path.join(carpeta, "fuente.mp4")
     if os.path.exists(destino):
+        return destino
+    if fuente_repo:
+        sh(["git", "fetch", "--depth", "1", "origin", "+refs/heads/fuentes:refs/remotes/origin/fuentes"], 1800)
+        with open(destino, "wb") as f:
+            f.write(subprocess.run(["git", "show", "origin/fuentes:" + fuente_repo], capture_output=True, check=True).stdout)
+        log("Nota traída de la rama fuentes (la bajó la notebook): %s (%.0f s)" % (fuente_repo, dur(destino)))
         return destino
     args = [sys.executable, "-m", "yt_dlp", "--no-warnings", "-f", "bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
             "-o", os.path.join(carpeta, "fuente.%(ext)s"), url]
     if desde is not None and hasta is not None:
         args[5:5] = ["--download-sections", "*%s-%s" % (desde, hasta), "--force-keyframes-at-cuts"]
-    sh(args, 1500)
+    try:
+        sh(args, 1500)
+    except RuntimeError as e:
+        if "not a bot" in str(e) or "Sign in" in str(e):
+            raise EsperandoNotebook("YouTube no deja bajar desde GitHub: la nota la baja la notebook (bajador_referentes.py)")
+        raise
     if not os.path.exists(destino):
         raise RuntimeError("no se pudo bajar %s" % url)
     log("Bajada: %s (%.0f s)" % (url, dur(destino)))
@@ -675,7 +692,11 @@ def main(ruta_pedido):
     os.makedirs(carpeta, exist_ok=True)
     globals()["TRABAJO"] = carpeta
     montar.TMP = os.path.join(carpeta, "tmp")
-    fuente = bajar(pedido["url"], carpeta, pedido.get("desde"), pedido.get("hasta"))
+    try:
+        fuente = bajar(pedido["url"], carpeta, pedido.get("desde"), pedido.get("hasta"), pedido.get("fuente"))
+    except EsperandoNotebook as e:
+        log("Esperando a la notebook: %s" % e)
+        return None
     total = dur(fuente)
     pal = transcribir(fuente, carpeta)
     fr = frases(pal)
