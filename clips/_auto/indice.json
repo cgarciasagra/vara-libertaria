@@ -63170,11 +63170,11 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261214-183954",
   "radio_id": "am750",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-14T18:34:03-03:00",
-  "video_estado": "buscando",
-  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
-  "video_revisado": "2026-12-15T04:24:50-03:00"
+  "video_estado": "sin_video",
+  "video_motivo": "la radio no subió video de ese horario",
+  "video_revisado": "2026-12-16T03:28:42-03:00"
  },
  "clip-am750-20261214-1859-0": {
   "archivo": "clips/_auto/clip-am750-20261214-1859-0.mp3",
@@ -81381,8 +81381,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "rivadavia-20261215-170006",
   "radio_id": "rivadavia",
-  "falta_video": true,
-  "aire": "2026-12-15T16:48:59-03:00"
+  "falta_video": false,
+  "aire": "2026-12-15T16:48:59-03:00",
+  "video": "clips/_auto/clip-rivadavia-20261215-1700-0.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.922,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-16T03:26:09-03:00"
  },
  "clip-am750-20261215-1702-0": {
   "archivo": "clips/_auto/clip-am750-20261215-1702-0.mp3",
@@ -84425,8 +84431,8 @@
   "aire": "2026-12-15T18:12:37-03:00",
   "video_estado": "buscando",
   "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T02:27:30-03:00",
-  "video_intentos": 2
+  "video_revisado": "2026-12-16T03:25:11-03:00",
+  "video_intentos": 3
  },
  "clip-am750-20261215-1820-2": {
   "archivo": "clips/_auto/clip-am750-20261215-1820-2.mp3",
@@ -84619,10 +84625,10 @@
   "radio_id": "am750",
   "falta_video": true,
   "aire": "2026-12-15T18:11:56-03:00",
-  "video_intentos": 1,
+  "video_intentos": 2,
   "video_estado": "buscando",
   "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T02:28:22-03:00"
+  "video_revisado": "2026-12-16T03:25:43-03:00"
  },
  "clip-am750-20261215-1839-0": {
   "archivo": "clips/_auto/clip-am750-20261215-1839-0.mp3",
