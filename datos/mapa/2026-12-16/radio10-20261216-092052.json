@@ -1,0 +1,65 @@
+{
+"id": "radio10-20261216-092052",
+"fecha": "2026-12-16T09:20:52-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 09:18",
+"resumen": "En el programa de Radio 10, se debate la caída del empleo formal en la era Milei con datos del SIPA y se cuestiona la ley del oficialismo sobre soberanía y financiamiento externo, comparándolo con los pedidos de fondos al FMI.",
+"hablantes": [
+"Gustavo Silvestre (conductor)",
+"Juan (columnista económico)",
+"Ariel (columnista)",
+"Nacho (columnista)",
+"Eduardo de Moreno (oyente)",
+"Llele de Vuedo (oyente)"
+],
+"argumentos": [
+{
+"tesis": "La política económica actual destruye empleo formal de calidad.",
+"quien": "Juan",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"397.700 puestos de trabajo asalariados registrados destruidos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "11:09",
+"fin": "12:23",
+"quien": "Juan",
+"cita": "En lo que va de la era Javier Milay, si acumulamos los asalariados del sector privado, los desplazados del sector público y los asalariados registrados de casas particulares, en conjunto la destrucción de puestos de trabajo ya rosa los 400.000 puestos.",
+"tipo": "dato",
+"tema": "Caída del empleo formal bajo Milei",
+"por_que_explota": "Genera alarma y alimenta el relato opositor sobre el impacto social y laboral de las medidas económicas del gobierno.",
+"respuesta_posible": "Es la purga del empleo militante y estatal innecesario mientras se acomoda la macroeconomía y crece el sector privado real.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 669.0,
+"fin_s": 743.0,
+"clip": "clip-radio10-20261216-0920-0"
+},
+{
+"inicio": "14:41",
+"fin": "15:05",
+"quien": "Gustavo Silvestre",
+"cita": "Tengo una apreciación, lo hace el mismo gobierno que está yendo a pasar la gorra por todo el foro internacional, tal cual. Si eso afecta los intereses de la patria, ¿por qué una cosa sí la otra no?",
+"tipo": "chicana",
+"tema": "Doble vara en financiamiento externo y ley",
+"por_que_explota": "Busca dejar en evidencia una supuesta contradicción del oficialismo entre buscar fondos afuera y criminalizar a ONGs por lo mismo.",
+"respuesta_posible": "Una cosa es un acuerdo financiero de Estado a Estado y otra el financiamiento encubierto de ONGs para desestabilizar política e ideológicamente.",
+"nota": 7,
+"linea": 7,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 881.0,
+"fin_s": 905.0,
+"clip": "clip-radio10-20261216-0921-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
