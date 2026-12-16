@@ -1,0 +1,79 @@
+{
+"id": "rivadavia-mediodia-20261216-135105",
+"fecha": "2026-12-16T13:51:05-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 13:47",
+"resumen": "Cristina Pérez y su columnista analizan con preocupación los ataques e intimidaciones a periodistas opositores, mencionando el caso de Nelson Castro y el extraño allanamiento en el departamento de Jorge Fernández Díaz.",
+"hablantes": [
+"Cristina Pérez (conductora)",
+"Ale (columnista)"
+],
+"argumentos": [
+{
+"tesis": "Existe una escalada intimidatoria y ataques directos contra periodistas críticos como Nelson Castro y Jorge Fernández Díaz.",
+"quien": "Ale",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Santiago Caputo pidiendo que echen a Nelson Castro",
+"El ingreso extraño al departamento de Jorge Fernández Díaz sin robar y dejando un mensaje"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:57",
+"fin": "14:10",
+"quien": "Ale",
+"cita": "Todos vimos al asesor presidencial Santiago Caputo pidiendo que echen a Nelson Castro de esta radio por los comentarios que hizo acá sobre el tema de las islas Malvinas.",
+"tipo": "dato",
+"tema": "Ataque a Nelson Castro",
+"por_que_explota": "Involucra directamente a un asesor clave del gobierno (Santiago Caputo) pidiendo la expulsión de un periodista reconocido.",
+"respuesta_posible": "El periodismo opera como operador y llora censura cuando se le cuestiona su parcialidad y operaciones políticas.",
+"nota": 9,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 837.0,
+"fin_s": 850.0,
+"clip": "clip-rivadavia-mediodia-20261216-1351-0"
+},
+{
+"inicio": "15:27",
+"fin": "15:48",
+"quien": "Ale",
+"cita": "Le dejaron un perejil arriba de la mesa de la cocina, y también vamos a ponerlo en potencia, le habrían dejado también la billetera sobre la mesa de la cocina. Es decir, no te vine a robar.",
+"tipo": "dato",
+"tema": "Intimidación a Jorge Fernández Díaz",
+"por_que_explota": "Revela un mensaje mafioso y oscuro contra un periodista, sembrando sospechas sobre servicios o sectores afines al poder.",
+"respuesta_posible": "Construyen operaciones victimizarse sin pruebas para ensuciar al clima político y a la gestión.",
+"nota": 8,
+"linea": 4,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 927.0,
+"fin_s": 948.0,
+"clip": "clip-rivadavia-mediodia-20261216-1351-1"
+},
+{
+"inicio": "17:11",
+"fin": "17:23",
+"quien": "Ale",
+"cita": "Leí lo que dijo también Jorge, que obviamente él pone la mira en algún servicio, en algún inorgánico, o en la intención de generar algo con eso.",
+"tipo": "dato",
+"tema": "Sospechas de servicios de inteligencia",
+"por_que_explota": "Instala la idea de persecución estatal y operaciones oscuras contra la prensa opositora.",
+"respuesta_posible": "Paranoia opositora y operaciones mediáticas para instalar un relato persecutorio inexistente.",
+"nota": 7,
+"linea": 3,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1031.0,
+"fin_s": 1043.0,
+"clip": "clip-rivadavia-mediodia-20261216-1351-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
