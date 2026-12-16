@@ -1,0 +1,54 @@
+{
+ "es_informe": false,
+ "tema": "Debate humoristico en panel de TV",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del tema sobre una señora que filma autos mal estacionados"
+  },
+  {
+   "t": 7,
+   "tramo": "desarrollo",
+   "que_pasa": "Opinion de los panelistas sobre la situacion"
+  },
+  {
+   "t": 30,
+   "tramo": "escalada",
+   "que_pasa": "Comentarios ironicos y bromas entre los integrantes"
+  },
+  {
+   "t": 57,
+   "tramo": "remate",
+   "que_pasa": "Ancdota personal graciosa de un panelista"
+  },
+  {
+   "t": 110,
+   "tramo": "cierre",
+   "que_pasa": "Cierre de la ancdota con risas generales del panel"
+  }
+ ],
+ "apertura": "Arranca directamente con la conductora hablando en el estudio y apoyandose en imagenes de archivo en pantalla gigante.",
+ "cierre": "Termina con una ancdota humoristica y remate de comedia en el estudio.",
+ "chistes": [],
+ "musica": "Musica de cortina del programa de fondo",
+ "ritmo": "Dinmico, cambio de plano cada 3 a 5 segundos con alternancia entre estudio y material de archivo",
+ "patrones": [
+  "alternancia entre panel y archivo",
+  "remates humoristicos de panelistas",
+  "dialogo cruzado en estudio"
+ ],
+ "lo_mejor": "La dinamica de interaccion entre los panelistas contando anecdotas personales contrastadas con el caso principal.",
+ "traslado": [],
+ "id": "LtBWXRcWFXE",
+ "canal": "Bendita",
+ "titulo": "#Bendita | ¿Y el espíritu navideño?🤔",
+ "fecha": "2026-12-16T15:00:20Z",
+ "vistas": 13,
+ "likes": 0,
+ "comentarios": 0,
+ "dur": 106,
+ "url": "https://www.youtube.com/watch?v=LtBWXRcWFXE",
+ "analizado": "2026-12-16T12:50:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
