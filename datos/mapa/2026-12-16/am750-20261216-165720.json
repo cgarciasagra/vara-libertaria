@@ -1,0 +1,46 @@
+{
+"id": "am750-20261216-165720",
+"fecha": "2026-12-16T16:57:20-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 16:54",
+"resumen": "En este tramo de la tarde en AM 750 se analiza la caída de la actividad económica con datos del INDEC, se debate con ironía sobre el Mundial 2030 y las PASO, y finalmente se informa desde el Congreso sobre la inminente aprobación de la reforma electoral impulsada por el gobierno de Javier Milei.",
+"hablantes": [
+"la conductora (Nora)",
+"un columnista (David Cufre)",
+"otra columnista (Vanessa)",
+"la cronista en el Congreso (Laura Medina)"
+],
+"argumentos": [
+{
+"tesis": "La suspensión de las PASO y la reforma electoral limitan la participación y responden a acuerdos provinciales.",
+"quien": "la cronista en el Congreso y opositores citados",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"suspensión de los pasos para el 2027"
+]
+}
+],
+"momentos": [
+{
+"inicio": "15:28",
+"fin": "15:49",
+"quien": "la cronista en el Congreso",
+"cita": "Así es diría que en menos de 20 minutos y con la presencia de Carina Milay, Lule Menend y Diego Santili en los balcones con un número ajustadísimo, pero el oficialismo va a conseguir esta reforma electoral que incluye, como sabemos, el punto principal para el gobierno nacional, la suspensión de los pasos para el 2027.",
+"tipo": "anuncio",
+"tema": "Aprobación de la reforma electoral y suspensión de las PASO",
+"por_que_explota": "Muestra la efectividad política del oficialismo (con Karina Milei y Lule Menem presentes) logrando una ley clave pese a la resistencia opositora.",
+"respuesta_posible": "¡Chau curro de las PASO! El gobierno cumple y le saca el negocio a la política tradicional.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 928.0,
+"fin_s": 949.0,
+"clip": "clip-am750-20261216-1657-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
