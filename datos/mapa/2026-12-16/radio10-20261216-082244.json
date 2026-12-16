@@ -1,0 +1,47 @@
+{
+"id": "radio10-20261216-082244",
+"fecha": "2026-12-16T08:22:44-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 08:18",
+"resumen": "El conductor Gustavo Sylvestre entrevista al economista y político Hernán Lacunza, quien critica la suspensión de las PASO impulsada por el oficialismo y marca diferencias económicas con la gestión de Milei, señalando estancamiento y recesión.",
+"hablantes": [
+"Gustavo Sylvestre (conductor)",
+"Hernán Lacunza (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "Las PASO son un mecanismo fundamental para que la ciudadanía elija a los candidatos y no la dirigencia.",
+"quien": "Hernán Lacunza",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+},
+{
+"tesis": "La economía argentina se encuentra estancada y en recesión, con caída del empleo a raíz de las medidas del gobierno.",
+"quien": "Hernán Lacunza",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "18:26",
+"fin": "18:46",
+"quien": "el conductor",
+"cita": "Y a los amigos de las 8, decimos que está subiendo y mucho la temperatura ahora ya con 23,7 grados en capital federal, baja la humedad 59%, viento del sudoeste pero apenas a 2 km por hora, el cielo despejado, un sol precioso hoy esperando 30 grados",
+"tipo": "dato",
+"tema": "Estado del tiempo y temperatura",
+"por_que_explota": "No genera interés político relevante para el canal.",
+"respuesta_posible": "Pasar de largo, no sirve.",
+"nota": 2,
+"linea": 1,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1106.0,
+"fin_s": 1126.0
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
