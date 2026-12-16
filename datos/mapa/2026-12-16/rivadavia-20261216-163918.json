@@ -1,0 +1,65 @@
+{
+"id": "rivadavia-20261216-163918",
+"fecha": "2026-12-16T16:39:18-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 16/12 a las 16:36",
+"resumen": "Jonatan Viale entrevista a Federico Furiase, funcionario del Ministerio de Economía, quien detalla la baja de la inflación, la recuperación de los salarios reales y la caída de precios relativos en comparación con diciembre de 2023.",
+"hablantes": [
+"el conductor (Jonatan Viale)",
+"un funcionario (Federico Furiase)"
+],
+"argumentos": [
+{
+"tesis": "La economía se está recuperando y los salarios le ganan a la inflación desde diciembre de 2023.",
+"quien": "un funcionario",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"salarios reales privados registrados 10 por ciento arriba de diciembre 23",
+"privado no registrado 50 por ciento arriba",
+"jubilación 14 por ciento arriba",
+"AUH 110 por ciento arriba",
+"azúcar bajó 67 por ciento en términos reales"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:20",
+"fin": "01:53",
+"quien": "un funcionario",
+"cita": "el punto es lo que hay que entender es que el punto de partida fue muy complejo recibimos una economía totalmente detonada entonces lo que falta es seguir afianzando este modelo que permitió que los salarios reales privados registrados hoy están 10 por ciento arriba de diciembre 23 el privado no registrado 50 por ciento arriba de diciembre 23 la jubilación es 14 por ciento arriba en términos reales versus diciembre 2023 la watch subió 110 por ciento en términos reales",
+"tipo": "dato",
+"tema": "Recuperación de salarios y jubilaciones",
+"por_que_explota": "Muestra con números concretos la mejora frente a la pesada herencia kirchnerista, generando alivio y orgullo en los libertarios y derrumbando el relato opositor.",
+"respuesta_posible": "Los datos matan relato: los salarios y jubilaciones le ganaron a la inflación.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 80.0,
+"fin_s": 113.0,
+"clip": "clip-rivadavia-20261216-1639-0"
+},
+{
+"inicio": "03:41",
+"fin": "04:30",
+"quien": "un funcionario",
+"cita": "hoy el azúcar bajó 67 por ciento en términos reales una notebook que antes representaba el 184 por ciento del salario medio medido por si para por el salario medio hoy una notebook representa el 64 por ciento cuando el 10 términos reales la gente no tiene por qué la gente no tiene por qué saber cuando el términos reales es en comparación con la inflación lo que subió con la inflación pero claro te lo digo más sencillo una notebook representaba el 184 por ciento del salario medio medido por sí pan diciembre 23 hoy representa el 64 por ciento una cubierta un nomático representaba el 42 por ciento del salario medio hoy representa el 10,7 una ladera representaba el 103 por ciento que representa el 29 por ciento un shim el 10,6 por ciento del salario hoy el 3,4 por ciento",
+"tipo": "dato",
+"tema": "Baja de precios en tecnología y electrodomésticos",
+"por_que_explota": "Ejemplifica de forma contundente cómo aumentó el poder de compra en bienes durables gracias a la estabilización macroeconómica.",
+"respuesta_posible": "Comprar tecnología y electrodomésticos hoy es mucho más accesible que con el kirchnerismo.",
+"nota": 8,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 221.0,
+"fin_s": 270.0,
+"clip": "clip-rivadavia-20261216-1639-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
