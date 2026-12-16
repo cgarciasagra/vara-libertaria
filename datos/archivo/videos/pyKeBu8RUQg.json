@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Sergio Massa hablando en un evento institucional junto a Wado de Pedro en 2023",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 0,
+   "dur": 4,
+   "texto": "En esta etapa van a escuchar mucho eslogan fácil, mucho eslogan fácil",
+   "tema": "Eslogan fácil",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Criticaba los eslóganes fáciles en campaña mientras su propio espacio utilizaba muletillas discursivas.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 5,
+   "dur": 4,
+   "texto": "que cuando raspás un poquito y preguntás cómo lo harías, empiezan los tartamudeos",
+   "tema": "Tartamudeos en oposicion",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "La frase hace una alusión indirecta a la condición de Wado de Pedro (quien tartamudea), generando un momento de incomodidad humorística en el panel.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 9,
+   "dur": 8,
+   "tipo": "tentada",
+   "que_pasa": "Sergio Massa se da cuenta del furcio relacionado con tartamudeos, mira a Wado de Pedro, se ríe y lo abraza mientras el público aplaude.",
+   "por_que_da_gracia": "El autogol político en vivo y la reacción de complicidad y risa nerviosa entre ambos dirigentes.",
+   "fuerza": 5
+  }
+ ],
+ "id": "pyKeBu8RUQg",
+ "persona": "sergio-massa",
+ "titulo": "El BLOOPER de SERGIO MASSA junto a WADO DE PEDRO: \"Tartamudeos\".",
+ "canal": "Todo Información",
+ "fecha": "2023-08-01",
+ "vistas": 466,
+ "dur": 24,
+ "url": "https://www.youtube.com/watch?v=pyKeBu8RUQg",
+ "analizado": "2026-12-16T10:02:37-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

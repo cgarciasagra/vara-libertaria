@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Visita a Neuquén, dialogando informalmente con simpatizantes y colaboradores",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 9,
+   "dur": 4,
+   "texto": "¿Me imagino que lo habrás filmado no? Siempre fui arquero.",
+   "tema": "habilidad futbolística y rol político",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Compara su rol político como ministro de Economía atajando 'kilombos' con ser arquero, frase que puede usarse para contrastar con la situación económica posterior.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 12,
+   "dur": 5,
+   "texto": "Escuchame, me pusieron a atajar cada quilombo este último año.",
+   "tema": "gestión económica y crisis",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Reconoce explícitamente la gravedad de la crisis económica ('cada quilombo') durante su gestión como ministro.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 9,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Massa señala a la cámara sonriente diciendo 'Siempre fui arquero'.",
+   "por_que_da_gracia": "La confianza exagerada al autodefinirse como arquero en medio de una crisis.",
+   "fuerza": 3
+  }
+ ],
+ "id": "TYKGXjxXHTc",
+ "persona": "sergio-massa",
+ "titulo": "👀 \"Para Tik Tok\": el viral de Sergio Massa antes de su visita a Neuquén",
+ "canal": "Diario Río Negro",
+ "fecha": "2023-09-26",
+ "vistas": 31386,
+ "dur": 30,
+ "url": "https://www.youtube.com/watch?v=TYKGXjxXHTc",
+ "analizado": "2026-12-16T09:54:34-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

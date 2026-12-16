@@ -1,0 +1,53 @@
+{
+ "habla": true,
+ "contexto": "Búnker de Unión por la Patria tras la derrota en el balotaje presidencial de 2023, discurso de Sergio Massa.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 5,
+   "dur": 4,
+   "texto": "obviamente los resultados no son los que esperábamos",
+   "tema": "reconocimiento de derrota electoral",
+   "tipo": "dato",
+   "dato": "derrota en el balotaje",
+   "por_que_sirve": "Massa admite públicamente la derrota electoral contra Milei en la noche del balotaje.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 10,
+   "dur": 8,
+   "texto": "me he comunicado con Javier Milei para felicitarlo y para desearle suerte porque es el presidente que la mayoría de los argentinos eligió",
+   "tema": "felicitación al ganador",
+   "tipo": "dato",
+   "dato": "llamado a Milei reconociéndolo como presidente electo",
+   "por_que_sirve": "Massa confirma que llamó a Milei para felicitarlo y aceptar el resultado de las urnas.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 35,
+   "dur": 22,
+   "texto": "lo más importante que le tenemos que dejar a los y las argentinas esta noche es el mensaje de que la convivencia, el diálogo y el respeto por la paz frente a tanta violencia y descalificación es el mejor camino que podemos recorrer",
+   "tema": "defensa de la convivencia y la paz",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Apela al diálogo y la convivencia democrática tras una campaña electoral muy polarizada.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "q8SN4EVPfRU",
+ "persona": "sergio-massa",
+ "titulo": "💬 Sergio Massa reconoció la derrota en el balotaje",
+ "canal": "Página12",
+ "fecha": "2023-11-19",
+ "vistas": 17982,
+ "dur": 60,
+ "url": "https://www.youtube.com/watch?v=q8SN4EVPfRU",
+ "analizado": "2026-12-16T09:58:09-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

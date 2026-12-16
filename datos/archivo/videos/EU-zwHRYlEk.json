@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Sergio Massa en C5N, julio de 2023, en plena campaña presidencial.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 16,
+   "dur": 8,
+   "texto": "Todos se quedaron con el video de la botecita del congreso del día que Graciela estaba hablando...",
+   "tema": "Video viral de la botellita",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Menciona su propio video viral y anticipa otro.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 27,
+   "dur": 7,
+   "texto": "...que hay un segundo video de una segunda botecita que también va a aparecer en breve...",
+   "tema": "Segundo video viral",
+   "tipo": "promesa",
+   "dato": null,
+   "por_que_sirve": "Bromea sobre los bloopers virales en televisión.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 3,
+   "dur": 5,
+   "tipo": "tentada",
+   "que_pasa": "Massa se ríe a carcajadas en el estudio al recordar la anécdota de la botellita.",
+   "por_que_da_gracia": "Se tienta visiblemente y le cuesta seguir hablando.",
+   "fuerza": 4
+  }
+ ],
+ "id": "EU-zwHRYlEk",
+ "persona": "sergio-massa",
+ "titulo": "SERGIO MASSA recordó su VIDEO VIRAL tirando una BOTELLITA con \"la mirada\"",
+ "canal": "C5N",
+ "fecha": "2023-07-24",
+ "vistas": 138965,
+ "dur": 41,
+ "url": "https://www.youtube.com/watch?v=EU-zwHRYlEk",
+ "analizado": "2026-12-16T09:41:15-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

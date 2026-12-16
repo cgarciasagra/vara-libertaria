@@ -1,0 +1,120 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Juan Grabois en C5N en el programa Conflicto de Intereses a un año del atentado a Cristina Fernández de Kirchner.",
+ "dichos": [
+  {
+   "persona": "juan-grabois",
+   "t": 27,
+   "dur": 20,
+   "texto": "Yo creo que cambió todo. Creo que ese día se consumó una tríada que determinó el tablero político de la Argentina y la situación de debilidad en la que está el campo popular hoy.",
+   "tema": "Consecuencias políticas del atentado",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Muestra cómo el kirchnerismo intentó capitalizar políticamente el atentado para victimizarse y justificar su derrota posterior.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 269,
+   "dur": 37,
+   "texto": "En la causa donde yo soy querellante, se investigan todos los hechos que circundan el atentado a Cristina, menos el atentado a Cristina. Es decir, una cosa absolutamente ridícula.",
+   "tema": "Crítica a la justicia",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Demuestra la narrativa de persecución judicial y teoría conspirativa que sostienen frente a las investigaciones que no les resultan favorables.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 769,
+   "dur": 30,
+   "texto": "Los Milman son prescindibles, también son fusibles. Terminan siendo fusibles, es decir, son criminales, porque Milman es un criminal, que tarde o temprano lo van a entregar.",
+   "tema": "Acusación a Gerardo Milman",
+   "tipo": "insulto",
+   "dato": "",
+   "por_que_sirve": "Acusaciones directas y descalificaciones personales a opositores políticos sin pruebas concluyentes validadas judicialmente en ese momento.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1037,
+   "dur": 32,
+   "texto": "Hay que empezar a tener miedo, eh. Hay que empezar a tener miedo, porque lo que viene, si esta gente gana, es muy, muy feo.",
+   "tema": "Campaña del miedo",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Ejemplo clásico y explícito de la campaña del miedo impulsada por el oficialismo frente al crecimiento de la oposición.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1419,
+   "dur": 30,
+   "texto": "Milei es un falso profeta, que es como cuando el pueblo de Israel sale del desierto y tenía hambre y estaban en el desierto, se enojaba como Moisés, porque tenía hambre, había salido de la",
+   "tema": "Comparación bíblica de Milei",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Uso de metáforas religiosas bizarras y mesiánicas para descalificar a un candidato opositor con el que competían.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1693,
+   "dur": 32,
+   "texto": "Yo ya lo di al debate. Lo di en las urnas con mis compañeros y compañeras que fuimos una minoría que criticamos el rumbo del gobierno durante tres años y medio.",
+   "tema": "Autocrítica interna de Unión por la Patria",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Evidencia la interna oficialista y cómo intentan despegarse de la gestión económica desastrosa habiendo sido parte de la misma coalición.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1840,
+   "dur": 25,
+   "texto": "La responsabilidad histórica es derrotar a este sector deshumanizado que quiere matar al niño, que quiere matar a nuestro hijo, que quiere matar a nuestro abuelo",
+   "tema": "Dramatización contra la oposición",
+   "tipo": "insulto",
+   "dato": "",
+   "por_que_sirve": "Llevar el discurso político a un nivel de dramatismo extremo y apocalíptico, acusando al rival de querer 'matar niños'.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "juan-grabois",
+   "t": 1039,
+   "dur": 6,
+   "tipo": "frase_absurda",
+   "que_pasa": "Grabois mira fijo a cámara y dice con tono amenazante: 'Hay que empezar a tener miedo, eh'.",
+   "por_que_da_gracia": "Es la admisión literal y descarada de que están haciendo campaña del miedo.",
+   "fuerza": 5
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1437,
+   "dur": 6,
+   "tipo": "frase_absurda",
+   "que_pasa": "Grabois gesticula efusivamente comparando a Milei con el falso profeta y a los israelitas en el desierto.",
+   "por_que_da_gracia": "El salto repentino de la política económica a una clase de catequesis bíblica resulta desopilante.",
+   "fuerza": 4
+  }
+ ],
+ "id": "Zj_dgNnCzk0",
+ "persona": "juan-grabois",
+ "titulo": "Juan Grabois en #ConflictoDeIntereses por @c5n (1/09/2023)",
+ "canal": "Juan Grabois",
+ "fecha": "2023-09-01",
+ "vistas": 45670,
+ "dur": 1478,
+ "url": "https://www.youtube.com/watch?v=Zj_dgNnCzk0",
+ "analizado": "2026-12-16T09:57:53-03:00",
+ "modelo": "gemini-flash-lite-latest"
+}

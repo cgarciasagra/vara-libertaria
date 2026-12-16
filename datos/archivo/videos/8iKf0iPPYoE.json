@@ -1,0 +1,117 @@
+{
+ "habla": true,
+ "contexto": "Juan Grabois hablando en un acto político de Unión por la Patria tras las PASO 2023 en C5N",
+ "dichos": [
+  {
+   "persona": "juan-grabois",
+   "t": 43,
+   "dur": 15,
+   "texto": "creo que a la canción vamos a tener que agregarle a pesar de los atentados y las proscripciones, a pesar de la persecución salvaje",
+   "tema": "persecución y proscripciones políticas",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Demuestra el relato victimista del kirchnerismo sobre supuesta persecución judicial.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 101,
+   "dur": 12,
+   "texto": "de ese gran líder del pueblo argentino que nos dio tantos años de felicidad y a quien quiero mandarle un enorme abrazo desde acá, Cristina Fernández de Kirchner",
+   "tema": "elogio a Cristina Kirchner",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Muestra la subordinación de Grabois al liderazgo de Cristina.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 150,
+   "dur": 5,
+   "texto": "ganamos la provincia de Buenos Aires, loco",
+   "tema": "triunfo en provincia de Buenos Aires",
+   "tipo": "dato",
+   "dato": "Ganaron PBA en las PASO 2023",
+   "por_que_sirve": "Ironía sobre los resultados electorales que luego terminaron consagrando a Milei en octubre/noviembre.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 218,
+   "dur": 25,
+   "texto": "Nunca, en tantos años de militancia, tengo 40, milito desde los 18, nunca vi algo tan miserable, tan canalla como la utilización política y la instrumentalización de la muerte y de la sangre que hizo Grinetti, que hizo Craвец y que hizo Bullrich",
+   "tema": "acusación a la oposición por uso político de la muerte",
+   "tipo": "acusacion",
+   "dato": "Menciona sus 40 años de edad y 22 de militancia",
+   "por_que_sirve": "Ataque directo a opositores acusándolos de lucrar políticamente con tragedias.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 328,
+   "dur": 15,
+   "texto": "que la Argentina cancele el acuerdo espurio y recupere lo fugado durante esa gran estafa de Macri que nos trajo al Fondo Monetario Internacional",
+   "tema": "deuda con el FMI y gobierno de Macri",
+   "tipo": "acusacion",
+   "dato": "Acusa al gobierno de Macri por el préstamo del FMI",
+   "por_que_sirve": "Ejemplo clásico del relato kirchnerista contra el FMI y la gestión macrista.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 405,
+   "dur": 22,
+   "texto": "a la Argentina la asechan los buitres de afuera, que nos quieren cortar la cabeza, y los monstruos de adentro, que nos proponen la destrucción de los elementos básicos del humanismo",
+   "tema": "amenazas externas e internas a Argentina",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Retórica apocalíptica sobre la oposición que contrasta con la llegada de Milei al poder.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "juan-grabois",
+   "t": 17,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Grabois mira serio y cabizbajo mientras cantan la marcha peronista en el acto.",
+   "por_que_da_gracia": "Su cara de incomodidad absoluta en un acto de su propia coalición es perfecta para usar de meme.",
+   "fuerza": 4
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 202,
+   "dur": 4,
+   "tipo": "gesto",
+   "que_pasa": "Grabois se toca la nariz con los papeles en la mano mientras los demás aplauden.",
+   "por_que_da_gracia": "Gestualidad descolocada en medio de un acto solemne.",
+   "fuerza": 3
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 514,
+   "dur": 6,
+   "tipo": "gesto",
+   "que_pasa": "Sostiene un libro grande y pesado de su programa de gobierno y lo agita con fuerza ante el atril.",
+   "por_que_da_gracia": "El tamaño absurdo del libro y la agresividad con la que lo agita da un tono cómico total.",
+   "fuerza": 5
+  }
+ ],
+ "id": "8iKf0iPPYoE",
+ "persona": "juan-grabois",
+ "titulo": "EXPLOSIVO y formidable discurso de campaña de Juan Grabois",
+ "canal": "Revolución Popular Noticias",
+ "fecha": "2023-08-14",
+ "vistas": 16842,
+ "dur": 337,
+ "url": "https://www.youtube.com/watch?v=8iKf0iPPYoE",
+ "analizado": "2026-12-16T09:59:55-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

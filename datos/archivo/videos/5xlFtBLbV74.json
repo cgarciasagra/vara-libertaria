@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "Debate presidencial 2023, Sergio Massa confronta a Javier Milei.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 0,
+   "dur": 9,
+   "texto": "Y ofendiste al jefe de la iglesia. Quiero pedirte que aproveches estos 45 segundos para pedirle perdón al Papa que es el argentino más importante de la historia.",
+   "tema": "Pedido de perdón al Papa",
+   "tipo": "chicana",
+   "dato": null,
+   "por_que_sirve": "Massa intenta acorralar a Milei con el Papa, meses antes de que la relación diera un giro total y Milei terminara visitándolo.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 9,
+   "dur": 19,
+   "texto": "Bueno, mis afirmaciones fueron hechas en un contexto cuando todavía no estaba en política. Y parece que estás poco informado, porque sabés qué? Yo había pedido perdón por eso. Y lo volvería a hacer, porque no tengo problema.",
+   "tema": "Explicación sobre dichos al Papa",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Milei aclara que ya había pedido perdón antes de estar en política.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 28,
+   "dur": 15,
+   "texto": "Otra cosa, además, una de las cosas que dije que si el Papa quería venir a la Argentina, se lo iba a respetar no solo como jefe de Estado, sino como líder de la Iglesia Católica.",
+   "tema": "Visita del Papa a Argentina",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Demuestra la postura institucional de Milei frente a la figura del Papa.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 37,
+   "dur": 6,
+   "texto": "Por lo tanto, dale, deja de chicanear y dedícate a bajar la inflación",
+   "tema": "Ataque a la gestión económica de Massa",
+   "tipo": "chicana",
+   "dato": null,
+   "por_que_sirve": "Cierra con una chicana contundente sobre la inflación apuntando a la gestión de Massa como ministro de Economía.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 43,
+   "dur": 3,
+   "tipo": "silencio_incomodo",
+   "que_pasa": "Massa en primer plano con gesto serio y rostro desencajado tras la respuesta de Milei.",
+   "por_que_da_gracia": "Ideal para usar como reacción de silencio incómodo ante un remate.",
+   "fuerza": 4
+  }
+ ],
+ "id": "5xlFtBLbV74",
+ "persona": "sergio-massa",
+ "titulo": "MILEI DESTROZÓ A  SERGIO MASSA EN EL DEBATE PRESIDENCIAL",
+ "canal": "El Peluca Milei",
+ "fecha": "2023-10-02",
+ "vistas": 9204636,
+ "dur": 45,
+ "url": "https://www.youtube.com/watch?v=5xlFtBLbV74",
+ "analizado": "2026-12-16T09:25:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,111 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Juan Grabois por Jorge Alemán en el programa Punto de Emancipación (Madrid, abril de 2023)",
+ "dichos": [
+  {
+   "persona": "juan-grabois",
+   "t": 41,
+   "dur": 13,
+   "texto": "el alegato es la parte final de un juicio y el alegato es de la acusación y de la defensa, es decir, es el resumen de las posiciones",
+   "tema": "Definición de alegato",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Demuestra que usa un concepto judicial para un libro político, mezclando planos.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1118,
+   "dur": 4,
+   "texto": "el 20% superior de la humanidad, el 30% en el caso argentino, no son sostenibles de la perspectiva ambiental",
+   "tema": "Sostenibilidad del consumo",
+   "tipo": "dato",
+   "dato": "30% en Argentina",
+   "por_que_sirve": "Ataca el nivel de consumo de una parte de la población con datos arbitrarios.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1215,
+   "dur": 9,
+   "texto": "el mono es el padre del hombre del año 2000? no no, el hombre es el padre del mono del año 2000",
+   "tema": "Cita a Silvio Rodríguez y la evolución",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Se enreda citando una canción y dice una frase completamente absurda sobre la evolución.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 1724,
+   "dur": 7,
+   "texto": "los pacientes, que es los que los que padecen, poseerán la tierra, dice, la tierra, no el cielo",
+   "tema": "Interpretación bíblica de los pobres",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Reinterpreta las bienaventuranzas cristianas en clave de lucha por la tierra y propiedad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 2200,
+   "dur": 7,
+   "texto": "el salario mínimo no es de pobreza, es de indigencia... el salario mínimo de trabajador registrado asalariado bajo patrón",
+   "tema": "Crítica al salario mínimo",
+   "tipo": "acusacion",
+   "dato": "Salario mínimo bajo la línea de indigencia",
+   "por_que_sirve": "Critica las condiciones laborales formales bajo gobiernos kirchneristas/peronistas reconociendo la indigencia.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 3407,
+   "dur": 9,
+   "texto": "cada familia puede tener un lote para construir su vivienda y que en cuatro años por lo menos podemos hacer entre 250.000 y 500.000",
+   "tema": "Promesa de lotes y viviendas",
+   "tipo": "promesa",
+   "dato": "250.000 a 500.000 viviendas en 4 años",
+   "por_que_sirve": "Promesa electoral hiperespecífica y millonaria típica de campaña que luego no tiene correlato con la realidad económica.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 3915,
+   "dur": 16,
+   "texto": "yo voy a garantizar un lote para cada familia... la tierra para el que la trabaja... un trabajo mínimo garantizado de media jornada",
+   "tema": "Promesas de campaña presidencial",
+   "tipo": "promesa",
+   "dato": "Lote por familia y trabajo garantizado",
+   "por_que_sirve": "Promete tierra y trabajo estatal masivo desde una precandidatura presidencial.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "juan-grabois",
+   "t": 1215,
+   "dur": 6,
+   "tipo": "furcio",
+   "que_pasa": "Grabois intenta citar una canción de Silvio Rodríguez y se confunde: 'el mono es el padre del hombre... el hombre es el padre del mono'",
+   "por_que_da_gracia": "Se enreda solo intentando citar intelectualmente y dice un disparate absoluto con total seriedad.",
+   "fuerza": 5
+  }
+ ],
+ "id": "pV_wuUW3BK0",
+ "persona": "juan-grabois",
+ "titulo": "Juan Grabois con Jorge Aleman: Alegatos del humanismo cascoteado en Punto de Emancipación",
+ "canal": "Juan Grabois",
+ "fecha": "2023-04-19",
+ "vistas": 3321,
+ "dur": 2386,
+ "url": "https://www.youtube.com/watch?v=pV_wuUW3BK0",
+ "analizado": "2026-12-16T10:03:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

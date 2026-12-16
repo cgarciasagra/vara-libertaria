@@ -1,0 +1,65 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Juan Grabois en 'Ahora dicen' (Futurock), 2 de marzo de 2023",
+ "dichos": [
+  {
+   "persona": "juan-grabois",
+   "t": 29,
+   "dur": 16,
+   "texto": "Yo tengo la sensación de que la mayor parte de la diligencia política vive en un país en el que yo no vivo.",
+   "tema": "Diligencia política desconectada",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Grabois admite la desconexión de la dirigencia de la que formó parte.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 109,
+   "dur": 18,
+   "texto": "En mi país se mueven dos pibes de desnutrición por semana en el Chaco salteño, y eso no le importa a nadie.",
+   "tema": "Desnutrición infantil en Chaco",
+   "tipo": "dato",
+   "dato": "Dos muertes por semana en Chaco",
+   "por_que_sirve": "Dato crudo sobre la pobreza extrema durante el gobierno de su propia coalición.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 407,
+   "dur": 11,
+   "texto": "Tenemos una crisis de deuda que si no la resolvemos la Argentina es inviable.",
+   "tema": "Crisis de deuda inviable",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Señala la inviabilidad de la Argentina por la deuda, problema no resuelto por su espacio.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 506,
+   "dur": 10,
+   "texto": "Vas a cobrar el mínimo y vas a tener un salario de un trabajo de media jornada.",
+   "tema": "Salario mínimo y formalización",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promesas de salarios y formalización laboral que nunca se cumplieron.",
+   "fuerza": 2,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "EwyGOXMUZaQ",
+ "persona": "juan-grabois",
+ "titulo": "🔥 GRABOIS MUY PICANTE CON ALBERTO analiza su discurso de ayer \"En mi país pasan otras cosas\"",
+ "canal": "Diario K",
+ "fecha": "2023-03-03",
+ "vistas": 15365,
+ "dur": 1214,
+ "url": "https://www.youtube.com/watch?v=EwyGOXMUZaQ",
+ "analizado": "2026-12-16T10:02:25-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
