@@ -1,0 +1,79 @@
+{
+"id": "rivadavia-20261216-162145",
+"fecha": "2026-12-16T16:21:45-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 16/12 a las 16:16",
+"resumen": "Jonatan Viale entrevista al secretario de Finanzas, Federico Furiase, quien detalla el impacto positivo del acuerdo con el Tesoro de Estados Unidos, la renovación del swap y cómo esto baja el riesgo país y fortalece la economía para el año electoral.",
+"hablantes": [
+"el conductor",
+"el entrevistado"
+],
+"argumentos": [
+{
+"tesis": "El apoyo financiero internacional y el orden macroeconómico aseguran estabilidad y baja del riesgo país para el año electoral.",
+"quien": "Federico Furiase",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"renovación del swap con Estados Unidos por 20 mil millones de dólares",
+"inflación general de 1,5 por ciento y core de 1,4 por ciento"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:05",
+"fin": "16:19",
+"quien": "el entrevistado",
+"cita": "Bueno, siempre es muy importante ratificar el apoyo de la economía más importante del mundo, como sucedió. Como bien explicó el ministro de Economía, esto es el resultado de un trabajo en equipo que se viene haciendo desde hace mucho tiempo.",
+"tipo": "dato",
+"tema": "Apoyo de Estados Unidos a la economía",
+"por_que_explota": "Valida la gestión económica y el respaldo internacional al gobierno de Milei, generando confianza en los mercados y en los oyentes oficialistas.",
+"respuesta_posible": "El respaldo de la economía global confirma que el rumbo económico es el correcto.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 965.0,
+"fin_s": 979.0,
+"clip": "clip-rivadavia-20261216-1621-0"
+},
+{
+"inicio": "17:21",
+"fin": "17:41",
+"quien": "el conductor",
+"cita": "El punto que esto cómo le pega a la gente, porque para la gente queda algo como en la esfera financiera. No, esto termina bajando el riesgo país y hay que entender que el riesgo país es el primer ladricito que compone el costo de financiamiento de una pime cuando va a sacar el crédito a un banco o de una familia cuando quiere sacarse un crédito para comprarse una casa o un auto.",
+"tipo": "dato",
+"tema": "Impacto del riesgo país en la gente",
+"por_que_explota": "Explica de forma directa y sencilla cómo las medidas financieras benefician el bolsillo de los ciudadanos comunes y el acceso al crédito.",
+"respuesta_posible": "Menos riesgo país significa más crédito y mejores condiciones para la gente.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1041.0,
+"fin_s": 1061.0,
+"clip": "clip-rivadavia-20261216-1621-1"
+},
+{
+"inicio": "19:08",
+"fin": "19:17",
+"quien": "el entrevistado",
+"cita": "Es lo que Milay, una vez le dijo la BASUCA, no? Correcto, para que la gente se quede muy tranquila de que no vamos a tener ningún tipo de ruido ni de volatilidad en el tipo de cambio en el año electoral.",
+"tipo": "dato",
+"tema": "Tranquilidad cambiaria y fortaleza",
+"por_que_explota": "Transmite absoluta seguridad sobre la estabilidad cambiaria para el año electoral utilizando la terminología habitual del espacio oficialista.",
+"respuesta_posible": "Hay espalda financiera de sobra para garantizar la estabilidad.",
+"nota": 8,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1148.0,
+"fin_s": 1157.0,
+"clip": "clip-rivadavia-20261216-1621-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
