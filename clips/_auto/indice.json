@@ -76542,8 +76542,9 @@
   "falta_video": true,
   "aire": "2026-12-15T14:42:46-03:00",
   "video_estado": "buscando",
-  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
-  "video_revisado": "2026-12-15T15:25:02-03:00"
+  "video_motivo": "se acabó el tiempo para este clip; sigo en la próxima pasada",
+  "video_revisado": "2026-12-15T21:37:14-03:00",
+  "video_intentos": 1
  },
  "clip-observador-20261215-1452-1": {
   "archivo": "clips/_auto/clip-observador-20261215-1452-1.mp3",
@@ -76777,8 +76778,9 @@
   "falta_video": true,
   "aire": "2026-12-15T14:44:21-03:00",
   "video_estado": "buscando",
-  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
-  "video_revisado": "2026-12-15T15:26:41-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-15T21:46:42-03:00",
+  "video_intentos": 1
  },
  "clip-observador-20261215-1548-0": {
   "archivo": "clips/_auto/clip-observador-20261215-1548-0.mp3",
@@ -84180,8 +84182,9 @@
   "falta_video": true,
   "aire": "2026-12-15T18:14:27-03:00",
   "video_estado": "buscando",
-  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
-  "video_revisado": "2026-12-15T18:24:35-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-15T21:25:42-03:00",
+  "video_intentos": 1
  },
  "clip-am750-20261215-1820-1": {
   "archivo": "clips/_auto/clip-am750-20261215-1820-1.mp3",
@@ -85661,5 +85664,53 @@
   "video_estado": "listo",
   "video_motivo": "",
   "video_revisado": "2026-12-15T19:25:20-03:00"
+ },
+ "clip-derecha-diario-8h9FmeBg": {
+  "archivo": "clips\\_auto\\clip-derecha-diario-8h9FmeBg.mp3",
+  "quien": "Ruckauf",
+  "entrevistador": "",
+  "canal": "Derecha Diario TV",
+  "fuente": "Derecha Diario TV",
+  "tipo_fuente": "stream",
+  "capturas": [],
+  "yt_id": "8h9FmeBgmSc",
+  "bando": "afin",
+  "titulo": "🚨🌎RUCKAUF ANALIZA EL NUEVO ESCENARIO MUNDIAL TRAS LA CUMBRE DEL G20",
+  "url": "https://www.youtube.com/watch?v=8h9FmeBgmSc&t=210",
+  "texto": "Ahora a un tema que creo que a todos nos ha impactado que es un Vladimir Putin que en la cumbre del G20 habló por Zoom. El no iba a ir a la cumbre, estaba muy enojado con Europa por la desgravación que le llevó su servicio de inteligencia de una conversación entre el primer ministro británico y el presidente de Francia donde hablaban de defender a Ucrania hasta 2029 cuando no estuviera Trump e inclusive de atacar Kaliningrado, un enclave ruso y hablaban del escudo nuclear para darle a Ucrania. Putin estuvo muy duro en una conferencia que hizo que ya contamos en otro pack de noticias y ahora al hablar en el G20 dejó claro que para él",
+  "tema": "El rol clave de Milei para Trump",
+  "tipo": "logro_gestion",
+  "nota": 9,
+  "linea": 10,
+  "cruce": false,
+  "dur": 48.9,
+  "fecha": "2026-12-15T21:48:15-03:00",
+  "licencia": "",
+  "video": "clips\\_auto\\clip-derecha-diario-8h9FmeBg.mp4",
+  "emitido": "2026-12-15T21:40:07-03:00"
+ },
+ "clip-derecha-diario-RXAEpBBY": {
+  "archivo": "clips\\_auto\\clip-derecha-diario-RXAEpBBY.mp3",
+  "quien": "Alejandra Monteoliva",
+  "entrevistador": "",
+  "canal": "Derecha Diario TV",
+  "fuente": "Derecha Diario TV",
+  "tipo_fuente": "stream",
+  "capturas": [],
+  "yt_id": "RXAEpBBY8KY",
+  "bando": "afin",
+  "titulo": "🇦🇷🔥 ¡GOLPE AL NARCOTRÁFICO! Alejandra Monteoliva anunció la destrucción de más de 3.000 kg de droga",
+  "url": "https://www.youtube.com/watch?v=RXAEpBBY8KY&t=0",
+  "texto": "A exterminar 38 millones de dólares del narcotráfico en el juego. Hoy quemamos más de 3 toneladas de droga, entre cocaína, marihuana y drogas sintéticas. También destruimos más de 5500 kg de precursores químicos que los narcos utilizan para fabricar más y más droga. Cada kilo que sacamos de circulación es droga que no llega a nuestros barrios, es droga que no llega a nuestros jóvenes, es más seguridad para todos los argentinos.",
+  "tema": "Destrucción masiva de droga incautada al narcotráfico",
+  "tipo": "logro_gestion",
+  "nota": 8,
+  "linea": 9,
+  "cruce": false,
+  "dur": 31.6,
+  "fecha": "2026-12-15T21:50:09-03:00",
+  "licencia": "",
+  "video": "clips\\_auto\\clip-derecha-diario-RXAEpBBY.mp4",
+  "emitido": "2026-12-15T20:00:24-03:00"
  }
 }
