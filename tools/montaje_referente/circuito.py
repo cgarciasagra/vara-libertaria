@@ -24,6 +24,7 @@ import karaoke         # noqa: E402
 
 TRABAJO = os.environ.get("VL_REFERENTE_TMP", os.path.join(RAIZ, "datos", "pruebas", "referente"))
 FOTOS = os.path.join(RAIZ, "fotos", "referentes")
+TOPE_TRAMO, TOPE_TOTAL = 14, 30        # segundos del conductor: por tramo y en total (él no puede pasar el ~45% del video)
 LOG = []
 
 
@@ -59,8 +60,8 @@ def gemini_json(partes, salto=0, intentos=2):
     for k in range(intentos):
         try:
             txt = gemini(partes, salto + k)
-            m = re.search(r"[\[{].*[\]}]", txt, re.S)
-            return json.loads(m.group(0))
+            i = min([x for x in (txt.find("{"), txt.find("[")) if x >= 0])
+            return json.JSONDecoder().raw_decode(txt[i:])[0]
         except Exception as e:
             err = e
             log("Gemini (intento %d): %s" % (k + 1, str(e)[:200]))
@@ -287,9 +288,9 @@ def elegir_tramos(r, fr, pl, nombre, total):
         if en_cam < 0.45 * (tb - ta):
             log("Mapa: descarto tramo %.1f-%.1f (%s no está en cámara: %.0f%%)" % (ta, tb, nombre, 100 * en_cam / (tb - ta)))
             continue
-        if tb - ta > 24:
-            log("Mapa: tramo %.1f-%.1f muy largo, se corta en 24 s en frase completa" % (ta, tb))
-            while b > a and fr[b]["b"] - fr[a]["a"] > 24:
+        if tb - ta > TOPE_TRAMO:
+            log("Mapa: tramo %.1f-%.1f muy largo, se corta en %d s en frase completa" % (ta, tb, TOPE_TRAMO))
+            while b > a and fr[b]["b"] - fr[a]["a"] > TOPE_TRAMO:
                 b -= 1
             tb = fr[b]["b"] + 0.15
         if tb - ta < 4.5:
@@ -300,7 +301,7 @@ def elegir_tramos(r, fr, pl, nombre, total):
                          "texto": " ".join(f["texto"] for f in fr[a:b + 1]), "por_que": t.get("por_que", "")})
     elegidos.sort(key=lambda t: t["desde"])
     tot = sum(t["hasta"] - t["desde"] for t in elegidos)
-    while len(elegidos) > 1 and tot > 0.5 * total:
+    while len(elegidos) > 1 and (tot > 0.5 * total or tot > TOPE_TOTAL):
         mas = max(elegidos, key=lambda t: t["hasta"] - t["desde"])
         elegidos.remove(mas); tot -= mas["hasta"] - mas["desde"]
     return elegidos
@@ -345,6 +346,60 @@ def verificar_tramos(info, fuente, referente, carpeta):
         nuevos.append(t)
     info["tramos"] = nuevos
     log("Tramos verificados: %s" % ", ".join("%.1f-%.1f" % (t["desde"], t["hasta"]) for t in nuevos))
+    return info
+
+
+PEDIDO_VOZ = """El primer audio es una muestra de la voz de {nombre}. Después vienen audios numerados de un programa de TV.
+Para CADA audio: ¿habla {nombre} (la MISMA voz de la muestra: timbre, tono, forma de hablar)? Si se oyen dos personas y la
+que más habla no es {nombre}, es false. Devolvé SOLO una lista JSON: [{{"i": <n>, "misma_voz": true|false}}]"""
+
+
+def audio_parte(fuente, a, b, destino):
+    sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % a, "-t", "%.2f" % max(0.5, b - a), "-i", fuente, "-vn", "-ac", "1",
+        "-ar", "16000", "-b:a", "48k", destino])
+    return {"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(open(destino, "rb").read()).decode()}}
+
+
+def verificar_voz(info, fuente, referente, carpeta):
+    """Quién HABLA (no solo quién se ve): Gemini escucha cada frase del tramo y la compara con una muestra de la voz del
+    conductor tomada de una frase suya solo en cámara. El tramo se corta en la primera frase que no es él."""
+    fr = info.get("frases", [])
+    solos = [f for f in fr if f.get("cam") == "sí" and 3.0 <= f["b"] - f["a"] <= 12 and
+             any(t["desde"] - 0.3 <= f["a"] and f["b"] <= t["hasta"] + 0.3 for t in info["tramos"])]
+    if not solos or not info["tramos"]:
+        log("Voz: sin muestra del conductor; se sigue sin verificar la voz"); return info
+    ref = max(solos, key=lambda f: f["b"] - f["a"])
+    partes = [audio_parte(fuente, ref["a"], min(ref["b"], ref["a"] + 8), os.path.join(carpeta, "voz_ref.mp3")),
+              {"text": "Muestra de la voz de %s" % nombre_lindo(referente)}]
+    dentro = {}
+    for k, t in enumerate(info["tramos"]):
+        for f in fr:
+            if f["a"] >= t["desde"] - 0.3 and f["b"] <= t["hasta"] + 0.3:
+                dentro.setdefault(k, []).append(f)
+                partes += [{"text": "Audio %d" % f["i"]},
+                           audio_parte(fuente, f["a"], min(f["b"], f["a"] + 10), os.path.join(carpeta, "voz_%03d.mp3" % f["i"]))]
+    partes.append({"text": PEDIDO_VOZ.format(nombre=nombre_lindo(referente))})
+    try:
+        res = {int(x.get("i", -1)): bool(x.get("misma_voz")) for x in gemini_json(partes, salto=2) if isinstance(x, dict)}
+    except Exception as e:
+        log("Voz: sin respuesta (%s); se sigue sin verificar la voz" % str(e)[:120]); return info
+    nuevos = []
+    for k, t in enumerate(info["tramos"]):
+        fs = dentro.get(k, [])
+        ok = []
+        for f in fs:
+            if res.get(f["i"], True):
+                ok.append(f)
+            else:
+                log("Voz: en %.1f-%.1f no habla %s: el tramo se corta ahí" % (f["a"], f["b"], nombre_lindo(referente)))
+                break
+        if not ok or ok[-1]["b"] - ok[0]["a"] < 4.5:
+            log("Voz: descarto el tramo %.1f-%.1f" % (t["desde"], t["hasta"])); continue
+        t["desde"], t["hasta"] = round(ok[0]["a"] - 0.08, 2), round(ok[-1]["b"] + 0.15, 2)
+        t["texto"] = " ".join(f["texto"] for f in ok)
+        nuevos.append(t)
+    info["tramos"] = nuevos
+    log("Tramos con la voz verificada: %s" % ", ".join("%.1f-%.1f" % (t["desde"], t["hasta"]) for t in nuevos))
     return info
 
 
@@ -698,8 +753,9 @@ def portada(fuente, pl, g, referente, destino):
 # ------------------------------------------------------------------ 6. control y mail
 PEDIDO_CONTROL = """Son cuadros de un video de Vara Libertaria, numerados. Reglas: en los tramos con una persona en un estudio
 de TV hablando a cámara tiene que verse SOLO a {nombre} (foto de referencia arriba), nunca a otros panelistas; no se
-tiene que ver el zócalo/franja del canal abajo; las placas de texto no pueden tapar una cara; las caras tienen que verse
-completas. Devolvé SOLO JSON: {{"ok": true|false, "problemas": ["cuadro N: <qué está mal>"]}}"""
+tiene que ver el zócalo/franja ROJA del canal abajo (con su logo o titular); OJO: los subtítulos grandes en letras
+blancas/amarillas con borde negro son NUESTROS y están bien, no los marques; tampoco el logo redondo arriba a la izquierda;
+las placas de texto (recuadro negro con título amarillo) no pueden tapar una cara; las caras tienen que verse completas. Devolvé SOLO JSON: {{"ok": true|false, "problemas": ["cuadro N: <qué está mal>"]}}"""
 
 
 def control(video, referente, carpeta):
@@ -772,6 +828,7 @@ def main(ruta_pedido):
     pl = etiquetar(planos(fuente, carpeta, total), pedido["referente"])
     json.dump(pl, open(os.path.join(carpeta, "planos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     info = tramos(fr, pl, pedido["referente"], total)
+    info = verificar_voz(info, fuente, pedido["referente"], carpeta)
     info = verificar_tramos(info, fuente, pedido["referente"], carpeta)
     if not info["tramos"]:
         raise RuntimeError("no hay tramos del referente en cámara: no se arma")
