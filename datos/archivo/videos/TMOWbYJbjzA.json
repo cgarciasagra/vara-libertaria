@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Mayra Mendoza en C5N (Argenzuela) sobre obras y gestión en Quilmes, con archivo de Cristina Kirchner y Sergio Massa.",
+ "dichos": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 28,
+   "dur": 12,
+   "texto": "estoy en Quilmes Oeste, particularmente en el barrio La Odisea.",
+   "tema": "ubicación móvil Quilmes",
+   "tipo": "dato",
+   "dato": "Barrio La Odisea, Quilmes Oeste",
+   "por_que_sirve": "Muestra a la intendenta recorriendo zonas populares en un día de lluvia.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 133,
+   "dur": 14,
+   "texto": "la gestión te lleva, salvo las horas que descanso la mayoría del tiempo, ¿no?, es trabajo, trabajo y trabajo.",
+   "tema": "ritmo de trabajo intendente",
+   "tipo": "defensa",
+   "dato": "Descansa poco",
+   "por_que_sirve": "Demagogia clásica sobre el sacrificio personal del político.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 206,
+   "dur": 24,
+   "texto": "nacen sus hijos en el hospital municipal de Solano, los kits cunitas, el kit que que reciben a partir de el trabajo y la decisión política de nuestra gobernadora Axel Kicillof",
+   "tema": "asistencia materno infantil",
+   "tipo": "defensa",
+   "dato": "Hospital municipal de Solano y kits cunitas",
+   "por_que_sirve": "Atribuye obras y gestión a Axel Kicillof en un archivo de Cristina, mezcla de nombres en el discurso.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 534,
+   "dur": 18,
+   "texto": "nosotros y nosotras tenemos bien en claro qué modelo de país queremos, ¿no? Entonces esto es lo mismo que que decía respecto al contrapunto",
+   "tema": "modelo de país",
+   "tipo": "definicion",
+   "dato": "Modelo político desde 2019 con Sergio Massa",
+   "por_que_sirve": "Discurso repetido sobre los dos modelos de país en campaña.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "mayra-mendoza",
+   "t": 843,
+   "dur": 16,
+   "texto": "tenemos una aplicación que se llama Mi Alerta Quilmes, que todos los vecinos puedan bajarla y pueden llamar al centro de emergencias",
+   "tema": "seguridad ciudadana Quilmes",
+   "tipo": "defensa",
+   "dato": "1500 cámaras, 170 paradas seguras, app Mi Alerta Quilmes",
+   "por_que_sirve": "Promete medidas de seguridad que los vecinos cuestionan por la realidad de la calle.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "mayra-mendoza",
+   "t": 25,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Mayra Mendoza se saca el auricular del oído mientras habla en vivo con la notera.",
+   "por_que_sirve": "Muestra problemas técnicos en plena salida en vivo.",
+   "fuerza": 3
+  }
+ ],
+ "id": "TMOWbYJbjzA",
+ "persona": "mayra-mendoza",
+ "titulo": "Hablamos en exclusiva con MAYRA MENDOZA, INTENDENTA de QUILMES",
+ "canal": "C5N",
+ "fecha": "2023-07-11",
+ "vistas": 3269,
+ "dur": 1177,
+ "url": "https://www.youtube.com/watch?v=TMOWbYJbjzA",
+ "analizado": "2026-12-16T04:44:10-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
