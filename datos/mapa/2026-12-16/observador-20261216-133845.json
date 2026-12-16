@@ -1,0 +1,72 @@
+{
+"id": "observador-20261216-133845",
+"fecha": "2026-12-16T13:38:45-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 16/12 a las 13:38",
+"resumen": "En el programa de Luis Majul se debate sobre la crisis económica, la baja de la inflación y la crítica de Sturzenegger a los bancos. Luego se analiza con indignación la fuga de menores en institutos de la provincia de Buenos Aires, apuntando contra la gestión de Kicillof y la connivencia de empleados.",
+"hablantes": [
+"Luis Majul (conductor)",
+"Franco Mercuriali (columnista)",
+"El columnista (panelista)",
+"La columnista (panelista)"
+],
+"argumentos": [
+{
+"tesis": "Los bancos usan los fondos estatales para negocio propio en lugar de dar créditos.",
+"quien": "Luis Majul",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Crítica de Federico Sturzenegger sobre los fondos de garantía"
+]
+},
+{
+"tesis": "La fuga de menores en la provincia de Buenos Aires evidencia fallas graves de gestión y posible connivencia.",
+"quien": "Luis Majul",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Quedan nueve menores prófugos",
+"Dos fugas en diez días en institutos de la provincia"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:36",
+"fin": "15:15",
+"quien": "el conductor",
+"cita": "Le están abriendo la puerta a los pibes. ¿Hay connivencia de los empleados con los menores que se escapan o se les escapa la tortuga? Porque hay que escaparse de una cárcel. O sea, no debiera ser algo normal. Y que te pase dos veces en diez días, es raro.",
+"tipo": "indignacion",
+"tema": "Fuga de menores en la provincia",
+"por_que_explota": "Expone el desgobierno y la complicidad estatal en la provincia de Buenos Aires con la delincuencia juvenil.",
+"respuesta_posible": "Zona liberada en la Provincia: Kicillof libera a los delincuentes mientras la gente sufre la inseguridad.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 876.0,
+"fin_s": 915.0,
+"clip": "clip-observador-20261216-1338-0"
+},
+{
+"inicio": "11:36",
+"fin": "11:57",
+"quien": "el conductor",
+"cita": "Lo dijo ayer Sturzenegger, no yo. El ministro de regulación criticó que los bancos utilicen los fondos de garantía de sustentabilidad para tomar la plata más barata, pero no para prestarla a la gente. Entonces dice, ¿cómo? [...] Ah, se están haciendo los boludos. Sí, se están haciendo los distraídos. Ah, mirá que lindo los banqueros.",
+"tipo": "dato",
+"tema": "Crítica de Sturzenegger a los bancos",
+"por_que_explota": "Muestra la complicidad del sistema bancario y genera bronca contra las entidades financieras que no prestan a la gente.",
+"respuesta_posible": "Es hora de que los bancos dejen de especular y empiecen a financiar el crecimiento real de los argentinos.",
+"nota": 8,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 696.0,
+"fin_s": 717.0,
+"clip": "clip-observador-20261216-1339-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
