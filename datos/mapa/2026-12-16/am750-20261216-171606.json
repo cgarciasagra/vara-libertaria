@@ -1,0 +1,64 @@
+{
+"id": "am750-20261216-171606",
+"fecha": "2026-12-16T17:16:06-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 17:13",
+"resumen": "El programa analiza la situación política y económica de la región y el país, criticando fuertemente al gobierno de Javier Milei y la reciente aprobación de la suspensión de las PASO en Diputados, además de repasar la caída de los salarios y la actualidad internacional.",
+"hablantes": [
+"el conductor",
+"Laura Medina",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "La suspensión de las PASO es una medida perversa para beneficiar al oficialismo y romper a la oposición.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"139 votos afirmativos",
+"103 negativos",
+"una abstención"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:08",
+"fin": "18:32",
+"quien": "el conductor",
+"cita": "Nos da asco que una reforma electoral como la que pretendían y en realidad han sacado porque todos estos infames que levantan la mano son los mismos que te están cagando la vida vos.",
+"tipo": "indignacion",
+"tema": "Crítica furiosa a los legisladores oficialistas",
+"por_que_explota": "Muestra un nivel extremo de enojo por parte del conductor frente a la decisión del Congreso.",
+"respuesta_posible": "El enojo opositor demuestra que el Gobierno está tocando los privilegios de la casta política.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1088.0,
+"fin_s": 1112.0,
+"clip": "clip-am750-20261216-1716-0"
+},
+{
+"inicio": "16:46",
+"fin": "17:14",
+"quien": "Laura Medina",
+"cita": "Con Karina Milei, Lule Menem y Diego Santilli en las gradas, el Gobierno Nacional cumplió su objetivo de eliminar las primarias para el 2027. Además, de esta forma no habrá vida electoral ni debate siempre que no haya ballotage.",
+"tipo": "anuncio",
+"tema": "Aprobación de la suspensión de las PASO",
+"por_que_explota": "Informa de manera directa sobre un triunfo legislativo clave del oficialismo que genera fuerte resistencia opositora.",
+"respuesta_posible": "Es un paso fundamental para terminar con el gasto inútil de las PASO y ordenar el sistema político.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1006.0,
+"fin_s": 1034.0,
+"clip": "clip-am750-20261216-1716-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
