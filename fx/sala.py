@@ -299,7 +299,7 @@ FORMATO_ESCALETA = """{
                      "riesgo_legal": "BAJO|MEDIO|ALTO", "frase_textual_intocable": "...", "fuente_al_pie": "..."},
  "cta": "<un CTA del banco §2.4 según formato, en texto fijo al final>",
  "viralidad": {"gancho": <1-5>, "prueba": <1-5>, "compartibilidad": <1-5>},
- "miniatura": {"gancho": ["<línea 1 = EL CHOQUE al estilo Agarrá la Pala pero sintetizado: SUJETO + VERBO FUERTE (explotó, se le vino abajo, quedó en shock, lo desarmaron, se quedó sin argumentos) + objeto; máx. 5 palabras; NUNCA un insulto aunque lo haya dicho el del video>", "<línea 2 opcional: el dato o la consecuencia, máx. 4 palabras (ej. 'EL INDEC LO DESMINTIÓ', '1,5%: MÍNIMO DEL AÑO')>"], "frase": "<SU frase textual entre comillas, 2-4 palabras, sin insultos>",
+ "miniatura": {"texto": "<UNA frase de choque de 3-5 palabras que va en amarillo fuerte ENTRE los dos protagonistas, estilo Agarrá la Pala pero sintetizado: sujeto + verbo fuerte (ej. DUGGAN LLORA POR LA INFLACIÓN). Nunca insultos>", "gancho": ["<la misma frase>"], "fondo": "<lugar u objetos del CONTEXTO para el fondo, SIN personas (ej. góndola de supermercado con carteles de precios)>",
                "dato": "<opcional: un número o dato grande que es la prueba (1,5%), o null>",
                "opositor": {"persona": "<nombre y apellido>", "clip": "<id donde se le ve la cara (si no está en ningún clip del informe, igual poné la persona: se la busca en otros videos)>", "expresion": "<qué expresión buscar: desesperado, indignado, sobrador…>"},
                "realidad": {"persona": "<si es una persona (Milei, un funcionario…), su nombre; si no, null>", "clip": "<id donde se ve la prueba>", "que_se_ve": "<lo que tiene que verse: Milei atrás de Trump en la foto oficial…>"}},

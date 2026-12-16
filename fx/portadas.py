@@ -221,8 +221,8 @@ def elegir_cuadro(video, descripcion, n=8, retrato=False):
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         if retrato:   # placa: foto vertical, la cara arriba al centro con los hombros (en proporciones de un cuadro 16:9)
             bw = (x1 - x0)
-            w = min(1.0, max(0.12, bw * 2.0))
-            h = min(1.0, w * 16 / 9 * 1.3)
+            w = min(1.0, max(0.12, bw * 2.6))
+            h = min(1.0, w * 16 / 9 * 1.35)
             x = max(0.0, min(1 - w, cx - w / 2)); y = max(0.0, min(1 - h, y0 - (y1 - y0) * 0.45))
             return segs[k], (x, y, w, h)
         # se agranda la caja para que entren hombros/contexto, con proporción 4:3 aprox., y se recorta al cuadro
@@ -313,7 +313,10 @@ def portadas_del_video(carpeta, nombre, mini, cat_video, cat=None):
     """Arma las dos portadas desde la escaleta: mini = {"gancho": [l1, l2], "frase": "...",
     "opositor": {"clip", "persona", "expresion"}, "realidad": {"clip", "persona", "que_se_ve"}}. cat_video(cid) → ruta del video.
     Devuelve las rutas (y las de 25% para el test)."""
-    op, re_ = mini.get("opositor") or {}, mini.get("realidad") or {}
+    op, re_ = dict(mini.get("opositor") or {}), dict(mini.get("realidad") or {})
+    limpia = bool(re_.get("persona"))       # dueño 15/12: protagonistas recortados sobre un fondo del contexto
+    if limpia:
+        op["retrato"] = re_["retrato"] = True
     im1 = _cuadro_de(op, "la cara del que habla con la expresión más fuerte", cat, cat_video)
     im2 = _cuadro_de(re_, "la prueba de lo que se cuenta", cat, cat_video)
     if im1 is None or im2 is None:
@@ -322,6 +325,141 @@ def portadas_del_video(carpeta, nombre, mini, cat_video, cat=None):
     g = mini.get("gancho") or [mini.get("titular") or ""]
     dato = mini.get("dato") if mini.get("dato") not in (None, "null", "") else None
     col = bool(op.get("color"))
+    if limpia and im1 is not None and im2 is not None:
+        try:
+            texto = mini.get("texto") or (g[0] if g else "")
+            a = portada_limpia_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, texto,
+                                    fondo_contexto(mini.get("fondo"), 1280, 720), op_gris=not col)
+            b = portada_limpia_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, texto,
+                                    fondo_contexto(mini.get("fondo"), 1080, 1920), op_gris=not col)
+            return [a, b, test_movil(a), test_movil(b)]
+        except Exception as e:
+            import traceback; traceback.print_exc()
+            print("portada limpia: %s (va la de paneles)" % str(e)[:150])
     a = portada_16x9(os.path.join(carpeta, nombre + "-portada-16x9.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato, opositor_color=col)
     b = portada_9x16(os.path.join(carpeta, nombre + "-portada-9x16.jpg"), im1, im2, g, frase=mini.get("frase"), dato=dato, opositor_color=col)
     return [a, b, test_movil(a), test_movil(b)]
+
+
+# =====================================================================================================================
+# PORTADA LIMPIA (dueño 15/12): "solo los protagonistas, eliminado el fondo, con otro que tenga que ver con el contexto,
+# texto en amarillo fuerte entre medio, solo 'DUGGAN LLORA POR LA INFLACIÓN'".
+# =====================================================================================================================
+_SES = {}
+
+
+def recortar_persona(im):
+    """Saca el fondo (rembg, modelo de personas) y deja SOLO la persona principal: la mancha que toca el centro-arriba
+    del recorte (el recorte ya viene centrado en su cara). Devuelve RGBA recortado a la persona."""
+    import numpy as np, cv2
+    from rembg import remove, new_session
+    if "s" not in _SES:
+        _SES["s"] = new_session("u2net_human_seg")
+    rgba = remove(im.convert("RGB"), session=_SES["s"])
+    a = np.array(rgba)[:, :, 3]
+    m = (a > 100).astype("uint8")
+    n, lab, stats, cents = cv2.connectedComponentsWithStats(m, 8)
+    if n > 2:
+        h, w = m.shape
+        cx, cy = w // 2, int(h * 0.35)
+        # la mancha más cercana al lugar de la cara (centro, tercio de arriba) y que sea grande
+        mejor = min(range(1, n), key=lambda i: (abs(cents[i][0] - cx) + abs(cents[i][1] - cy)) / max(1, stats[i][4]) ** 0.5)
+        arr = np.array(rgba)
+        arr[:, :, 3] = np.where(lab == mejor, arr[:, :, 3], 0)
+        rgba = Image.fromarray(arr)
+    bb = rgba.getbbox()
+    return rgba.crop(bb) if bb else rgba
+
+
+def fondo_contexto(desc, W, H):
+    """Fondo del contexto sin personas (Cloudflare FLUX: solo el lugar u objeto). Si no hay, un fondo oscuro con rayos."""
+    import base64, requests, hashlib
+    cuenta, token = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip(), os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+    if desc and cuenta and token:
+        try:
+            from fx.caricaturas import MODELO
+            prompt = (desc + ". Wide background photo of the place or objects only, NO people, no faces, no hands, no text, "
+                      "no logos, dramatic light, shallow depth of field, photorealistic")
+            r = requests.post("https://api.cloudflare.com/client/v4/accounts/%s/ai/run/%s" % (cuenta, MODELO),
+                              headers={"Authorization": "Bearer " + token}, timeout=120,
+                              files={"prompt": (None, prompt), "width": (None, "1024"), "height": (None, "576")})
+            if r.status_code < 400:
+                if r.headers.get("content-type", "").startswith("image/"):
+                    datos = r.content
+                else:
+                    j = r.json(); datos = base64.b64decode((j.get("result") or {}).get("image") or j.get("image"))
+                import io
+                bg = Image.open(io.BytesIO(datos)).convert("RGB")
+                bg = ImageOps.fit(bg, (W, H)).filter(ImageFilter.GaussianBlur(3))
+                return ImageEnhance.Brightness(bg).enhance(0.62)
+            print("fondo: Cloudflare %d" % r.status_code)
+        except Exception as e:
+            print("fondo: %s" % str(e)[:120])
+    import math
+    bg = Image.new("RGB", (W, H), (25, 12, 8)); d = ImageDraw.Draw(bg)
+    cx, cy = W / 2, H * 0.55
+    for k in range(24):
+        a0, a1 = 2 * math.pi * k / 24, 2 * math.pi * (k + 0.5) / 24
+        d.polygon([(cx, cy), (cx + 3000 * math.cos(a0), cy + 3000 * math.sin(a0)), (cx + 3000 * math.cos(a1), cy + 3000 * math.sin(a1))],
+                  fill=(70, 30, 10))
+    return bg.filter(ImageFilter.GaussianBlur(2))
+
+
+def _pegar_persona(lienzo, persona, alto, x_centro, y_pie, gris=False, espejo=False):
+    p = persona
+    if espejo:
+        p = ImageOps.mirror(p)
+    if gris:
+        a = p.split()[3]
+        p = ImageOps.grayscale(p.convert("RGB")).convert("RGBA"); p.putalpha(a)
+    esc = alto / p.height
+    p = p.resize((max(1, int(p.width * esc)), int(alto)), Image.LANCZOS)
+    # contorno blanco fino (el "recorte" que se ve en las portadas de los referentes)
+    a = p.split()[3].filter(ImageFilter.MaxFilter(9))
+    borde = Image.new("RGBA", p.size, (255, 255, 255, 0)); borde.putalpha(a)
+    x = int(x_centro - p.width / 2); y = int(y_pie - p.height)
+    lienzo.paste(borde, (x, y), borde)
+    lienzo.paste(p, (x, y), p)
+
+
+def _texto_central(lienzo, texto, cx, cy, ancho, z0):
+    """Texto amarillo fuerte con borde negro grueso, en 1-2 líneas, centrado en (cx, cy)."""
+    d = ImageDraw.Draw(lienzo)
+    pal = texto.upper().split()
+    if len(pal) > 2:
+        mejor = min(range(1, len(pal)), key=lambda i: abs(len(" ".join(pal[:i])) - len(" ".join(pal[i:]))))
+        lineas = [" ".join(pal[:mejor]), " ".join(pal[mejor:])]
+    else:
+        lineas = [" ".join(pal)]
+    fz = min(_texto_ajustado(d, l, ancho, z0).size for l in lineas)
+    fz = f(fz)
+    alto = len(lineas) * fz.size * 1.02
+    y = cy - alto / 2
+    for l in lineas:
+        tw = d.textlength(l, font=fz)
+        d.text((cx - tw / 2, y), l, font=fz, fill=AMA, stroke_width=max(8, fz.size // 10), stroke_fill=NEG)
+        y += fz.size * 1.02
+
+
+def portada_limpia_16x9(destino, op_img, re_img, texto, fondo, op_gris=True):
+    W, H = 1280, 720
+    lienzo = fondo.copy().convert("RGBA") if fondo else fondo_contexto(None, W, H).convert("RGBA")
+    a = recortar_persona(op_img); b = recortar_persona(re_img)
+    _pegar_persona(lienzo, a, 690, 300, H + 10, gris=op_gris)
+    _pegar_persona(lienzo, b, 690, W - 300, H + 10)
+    _texto_central(lienzo, texto, W / 2, H * 0.72, 760, 120)
+    _poner_logo(lienzo, 96)
+    lienzo.convert("RGB").save(destino, quality=93)
+    return destino
+
+
+def portada_limpia_9x16(destino, op_img, re_img, texto, fondo, op_gris=True):
+    W, H = 1080, 1920
+    lienzo = fondo.copy().convert("RGBA") if fondo else fondo_contexto(None, W, H).convert("RGBA")
+    a = recortar_persona(op_img); b = recortar_persona(re_img)
+    _pegar_persona(lienzo, a, 820, W * 0.40, 1030, gris=op_gris)
+    _pegar_persona(lienzo, b, 820, W * 0.60, 1820)
+    _texto_central(lienzo, texto, W / 2, 1060, W - 80, 150)
+    _poner_logo(lienzo, 170, 30, 24)
+    lienzo.convert("RGB").save(destino, quality=93)
+    return destino

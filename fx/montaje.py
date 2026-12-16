@@ -1011,6 +1011,36 @@ class Montaje:
         return salida
 
 
+def cara_pieza(m, video):
+    """Centro y ancho (en el cuadro 1280x720) de la cara principal de una pieza: detector de caras y, si hay varias o
+    ninguna, Gemini marca la de quien habla (box_2d)."""
+    jpg = video + ".cara.jpg"
+    try:
+        P.sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % (P.dur(video) / 2), "-i", video, "-frames:v", "1", jpg])
+        import cv2
+        im = cv2.imread(jpg, cv2.IMREAD_GRAYSCALE)
+        cc = cv2.CascadeClassifier(os.path.join(cv2.data.haarcascades, "haarcascade_frontalface_default.xml"))
+        caras = cc.detectMultiScale(im, 1.1, 5, minSize=(60, 60))
+        if len(caras) == 1:
+            x, y, w, h = caras[0]
+            return int(x + w / 2), int(y + h / 2), int(w)
+        import base64
+        from fx import ia
+        from vl.comun import cfg
+        j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(jpg, "rb").read()).decode()}},
+                                 {"text": "Cuadro de un video. Marcá la CARA de la persona principal (la que habla o la protagonista) "
+                                          'en box_2d [ymin, xmin, ymax, xmax] normalizado 0-1000. Si no hay personas: {"box_2d": null}. '
+                                          'JSON: {"box_2d": [...]}'}], tipo="texto", temperatura=0.1, timeout=60)
+        if isinstance(j, list):
+            j = j[0]
+        if j.get("box_2d"):
+            y0, x0, y1, x1 = [float(v) / 1000 for v in j["box_2d"]]
+            return int((x0 + x1) / 2 * W), int((y0 + y1) / 2 * H), int((x1 - x0) * W)
+    except Exception as e:
+        print("cara_pieza: %s" % str(e)[:120])
+    return W // 2, int(H * 0.4), 140
+
+
 def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
     """Guía v5.1 §3: vertical 9:16 de 45-75 s, armada para el celular (no el horizontal recortado):
     las piezas se vuelven a armar SIN subtítulos y se componen en 1080x1920: título fijo arriba (el gancho de la portada),
@@ -1049,30 +1079,51 @@ def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
     # composición vertical de cada pieza
     VW, VH = 1080, 1920
     mini = esc.get("miniatura") or {}
-    g = mini.get("gancho") or [mini.get("titular") or ""]
-    titulo = limpio(g[0] if g else "").upper()
-    sub = limpio(g[1] if len(g) > 1 else "").upper()
+    g = [mini["texto"]] if mini.get("texto") else (mini.get("gancho") or [mini.get("titular") or ""])
+    pal_t = limpio(g[0] if g else "").upper().split()
+    if len(g) == 1 and len(pal_t) > 3:     # una sola frase: se parte en dos renglones parejos
+        corte = min(range(1, len(pal_t)), key=lambda i: abs(len(" ".join(pal_t[:i])) - len(" ".join(pal_t[i:]))))
+        titulo, sub = " ".join(pal_t[:corte]), " ".join(pal_t[corte:])
+    else:
+        titulo = " ".join(pal_t)
+        sub = limpio(g[1] if len(g) > 1 else "").upper()
     t1, t2 = P.tf(titulo or " "), P.tf(sub or " ")
     from fx import portadas as PO
     logo_v = os.path.join(m.tmp, "logo_v.png")
     PO.logo_redondo(130).save(logo_v)
     vsegs = []
+    tarjetas = ("placa", "cartel", "cta", "cierre", "logo", "fecha", "texto")
     for i, x in enumerate(segs):
         k = (meta.get(x) or {}).get("kar")
+        tipo = (meta.get(x) or {}).get("tipo") or os.path.basename(x)
         P.W, P.H = VW, VH                      # el karaoke se centra en el ancho del celular
         try:
-            sub_f = original(k[0], k[1], k[2], size=74, y=1440) if k else "null"
+            sub_f = original(k[0], k[1], k[2], size=80, y=1290) if k else "null"
         finally:
             P.W, P.H = W, H
         out = os.path.join(m.tmp, "v%02d.mp4" % i)
         cierre = "cierre" in os.path.basename(x)
-        fc = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:2,eq=brightness=-0.3[bg];"
-              "[b]crop=960:720:160:0,scale=1080:810[fg];[bg][fg]overlay=0:520,"
-              "drawbox=x=0:y=508:w=1080:h=12:color=0xFFD400:t=fill,drawbox=x=0:y=1330:w=1080:h=12:color=0xFFD400:t=fill,"
-              "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=118:fontcolor=0xFFD400:borderw=8:bordercolor=black:x=(w-text_w)/2:y=170,"
-              "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=56:fontcolor=white:borderw=5:bordercolor=black:x=(w-text_w)/2:y=330,"
-              "%s[v1];%s,setsar=1,fps=%d[v]" % (VW, VH, VW, VH, F, t1, F, t2, sub_f,
-                                                 "[v1]null" if cierre else "[v1][1:v]overlay=34:34", FPS))
+        es_tarjeta = any(t in tipo for t in tarjetas) or not (meta.get(x) or {}).get("tipo")
+        titulo_f = ("drawbox=x=0:y=150:w=%d:h=200:color=black@0.55:t=fill,"
+                    "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=96:fontcolor=0xFFD400:borderw=7:bordercolor=black:"
+                    "x=(w-text_w)/2:y=165,"
+                    "drawtext=fontfile=%s:textfile=%s:expansion=none:fontsize=84:fontcolor=0xFFD400:borderw=7:bordercolor=black:"
+                    "x=(w-text_w)/2:y=262" % (VW, F, t1, F, t2))
+        if es_tarjeta:
+            # placas, carteles y cierre: pensados en 16:9 → entran enteros, sobre su propio fondo desenfocado
+            base = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:2,eq=brightness=-0.3[bg];"
+                    "[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2" % (VW, VH, VW, VH))
+            fc = base + ("" if cierre else "," + titulo_f) + ",%s[v1];%s,setsar=1,fps=%d[v]" % (
+                sub_f, "[v1]null" if cierre else "[v1][1:v]overlay=34:34", FPS)
+        else:
+            # dueño 15/12 ("es un mal recorte"): pantalla completa 9:16 centrada en la cara de quien habla, no una ventanita
+            cx, cy, cw = cara_pieza(m, x)
+            ch = int(max(440, min(720, cw * 5.2)))
+            cwid = int(ch * 9 / 16)
+            x0 = int(max(0, min(W - cwid, cx - cwid / 2)))
+            y0 = int(max(0, min(H - ch, cy - ch * 0.40)))
+            fc = ("[0:v]crop=%d:%d:%d:%d,scale=%d:%d:flags=lanczos,eq=contrast=1.04:saturation=1.05,%s,%s[v1];"
+                  "[v1][1:v]overlay=34:34,setsar=1,fps=%d[v]" % (cwid, ch, x0, y0, VW, VH, titulo_f, sub_f, FPS))
         extra = [] if cierre else ["-loop", "1", "-i", logo_v]      # guía v5.2: logo arriba a la izquierda (no en el cierre)
         P.sh(["ffmpeg", "-v", "error", "-y", "-i", x] + extra + ["-filter_complex", fc, "-map", "[v]", "-map", "0:a",
               "-t", "%.3f" % P.dur(x)] + P.ENC + [out])
