@@ -1,0 +1,45 @@
+{
+"id": "mitre-20261216-082005",
+"fecha": "2026-12-16T08:20:05-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 08:16",
+"resumen": "Entrevista al economista Daniel Artana en Alguien tiene que decirlo (Radio Mitre). Se analiza la reunión entre Caputo y Bessent, destacando la disponibilidad de un swap con EE.UU. para defender bandas cambiarias.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Daniel Artana (entrevistado, economista jefe de FIEL)"
+],
+"argumentos": [
+{
+"tesis": "El swap con EE.UU. disponible para el año próximo fortalece la defensa de las bandas cambiarias.",
+"quien": "Daniel Artana",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"SWAP disponible el año que viene",
+"intercambio de moneda entre el Banco Central y EE.UU."
+]
+}
+],
+"momentos": [
+{
+"inicio": "19:07",
+"fin": "19:59",
+"quien": "Daniel Artana",
+"cita": "indica que el SWAP que estuvo disponible el año pasado va a volver a estar disponible el año que viene y eso te ayuda a defender las bandas cambiarias en caso de ser necesario como ocurrió el año pasado",
+"tipo": "dato",
+"tema": "Reunión Caputo-Bessent y disponibilidad de swap",
+"por_que_explota": "Muestra el respaldo financiero internacional y la solidez de las herramientas económicas del gobierno de Milei frente al dólar.",
+"respuesta_posible": "Resaltar que la confianza internacional en el plan económico de Milei y Caputo se traduce en respaldo financiero concreto.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1147.0,
+"fin_s": 1199.0,
+"clip": "clip-mitre-20261216-0820-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
