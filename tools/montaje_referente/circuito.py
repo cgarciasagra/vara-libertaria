@@ -253,7 +253,22 @@ def tramos(fr, pl, referente, total):
     tx = "\n".join("%d [%.1f-%.1f] CAM=%s · %s" % (f["i"], f["a"], f["b"], f["cam"], f["texto"]) for f in fr)
     tp = "\n".join("[%.1f-%.1f] referente=%s solo=%s personas=%d tipo=%s · %s" % (p["a"], p["b"], p["referente"], p["solo"],
                                                                                 p["personas"], p["tipo"], p["describe"]) for p in pl)
-    r = gemini_json([{"text": PEDIDO_TRAMOS.format(nombre=nombre, nombre_mayus=nombre.upper(), frases=tx, planos=tp)}])
+    pedido_txt = PEDIDO_TRAMOS.format(nombre=nombre, nombre_mayus=nombre.upper(), frases=tx, planos=tp)
+    for intento in range(3):
+        r = gemini_json([{"text": pedido_txt}], salto=intento)
+        elegidos = elegir_tramos(r, fr, pl, nombre, total)
+        if len(elegidos) >= 2 or not any(f.get("cam") != "no" for f in fr):
+            break
+        log("Mapa: quedaron %d tramos válidos; se vuelve a pedir (intento %d)" % (len(elegidos), intento + 2))
+        pedido_txt += ("\n\nOJO: la vez anterior elegiste tramos inválidos (muy cortos o con frases CAM=no). Elegí AL MENOS 2 "
+                       "tramos de 5 a 20 segundos, solo con frases CAM=sí o CAM=con otros.")
+    r["tramos"] = elegidos
+    r["frases"] = fr
+    log("Tramos propuestos de %s: %s" % (nombre, ", ".join("%.1f-%.1f" % (t["desde"], t["hasta"]) for t in elegidos)))
+    return r
+
+
+def elegir_tramos(r, fr, pl, nombre, total):
     elegidos = []
     for t in r.get("tramos", []):
         a, b = int(t["desde_frase"]), int(t["hasta_frase"])
@@ -277,17 +292,18 @@ def tramos(fr, pl, referente, total):
             while b > a and fr[b]["b"] - fr[a]["a"] > 24:
                 b -= 1
             tb = fr[b]["b"] + 0.15
+        if tb - ta < 4.5:
+            log("Mapa: descarto tramo %.1f-%.1f (muy corto)" % (ta, tb)); continue
+        if any(not (tb <= e["desde"] or ta >= e["hasta"]) for e in elegidos):
+            continue
         elegidos.append({"desde": round(max(0, ta), 2), "hasta": round(min(total, tb), 2),
                          "texto": " ".join(f["texto"] for f in fr[a:b + 1]), "por_que": t.get("por_que", "")})
     elegidos.sort(key=lambda t: t["desde"])
     tot = sum(t["hasta"] - t["desde"] for t in elegidos)
-    while elegidos and tot > 0.5 * total:
+    while len(elegidos) > 1 and tot > 0.5 * total:
         mas = max(elegidos, key=lambda t: t["hasta"] - t["desde"])
         elegidos.remove(mas); tot -= mas["hasta"] - mas["desde"]
-    r["tramos"] = elegidos
-    r["frases"] = fr
-    log("Tramos propuestos de %s: %s" % (nombre, ", ".join("%.1f-%.1f" % (t["desde"], t["hasta"]) for t in elegidos)))
-    return r
+    return elegidos
 
 
 PEDIDO_VERIFICAR = """La primera imagen es la foto de referencia de {nombre}. Después vienen cuadros numerados de un programa.
@@ -541,10 +557,15 @@ def bloques_montaje(info, g, pl, total):
     fondo_t = br[0]["a"] if br else None
     tomas = tomas_disponibles()
     por_tramo = {}
-    for b in g["bloques"]:
-        por_tramo.setdefault(int(b.get("antes_del_tramo", 0)), []).append(b)
-    out = []
     n = len(info["tramos"])
+    huecos = [h["antes_del_tramo"] for h in info.get("huecos_textuales", [])] or list(range(n + 1))
+    for j, b in enumerate(g["bloques"]):
+        try:
+            k = int(b.get("antes_del_tramo"))
+        except (TypeError, ValueError):
+            k = huecos[j] if j < len(huecos) else n         # sin indicación: en orden; el remate al final
+        por_tramo.setdefault(max(0, min(n, k)), []).append(b)
+    out = []
     for k in range(n + 1):
         for b in por_tramo.get(k, []):
             out.append(bloque_vara(b, br, tomas))
