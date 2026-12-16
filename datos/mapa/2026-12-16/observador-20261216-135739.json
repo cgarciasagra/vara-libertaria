@@ -1,0 +1,62 @@
+{
+"id": "observador-20261216-135739",
+"fecha": "2026-12-16T13:57:39-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 16/12 a las 13:57",
+"resumen": "En el programa se analiza la sesión caliente en el Congreso por la suspensión de las PASO y la ley Malvinas, destacando la importancia estratégica de la medida para el gobierno de Milei. Además, hay un intercambio distendido sobre cosas que da vergüenza no saber hacer.",
+"hablantes": [
+"el conductor",
+"Cami Españolo",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "La suspensión de las PASO es vital para que el oficialismo evite un agosto turbulento y asegure la gobernabilidad.",
+"quien": "el conductor",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"tienen que suspenderse el año anterior al año electoral"
+]
+}
+],
+"momentos": [
+{
+"inicio": "14:10",
+"fin": "14:41",
+"quien": "el conductor",
+"cita": "puso todas las fichas, piensen ustedes que acordó con gobernadores acordó con senadores y supuestamente con los diputados para tener la suspensión de las PASO que el gobierno entiende le allanaría el camino a Milei de poder ganar en primera vuelta electoral",
+"tipo": "dato",
+"tema": "Importancia política de suspender las PASO",
+"por_que_explota": "Muestra la estrategia clave del oficialismo para blindar el escenario electoral y económico, algo que enfurece al kirchnerismo.",
+"respuesta_posible": "Es la jugada maestra para ordenar la economía y evitar incertidumbres. ¡Afuera las PASO!",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 850.0,
+"fin_s": 881.0,
+"clip": "clip-observador-20261216-1357-0"
+},
+{
+"inicio": "16:40",
+"fin": "17:00",
+"quien": "Cami Españolo",
+"cita": "Vergüenza me daría ponerme la camiseta de mi equipo solo cuando sale campeón.",
+"tipo": "chicana",
+"tema": "Chicana futbolera al pasar",
+"por_que_explota": "Deja mudo al conductor con una chicana filosa y muy picante en plena charla informal.",
+"respuesta_posible": "¡Toma mate y guardátela, Cami los dejó a todos pintados!",
+"nota": 8,
+"linea": 5,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 1000.0,
+"fin_s": 1020.0,
+"clip": "clip-observador-20261216-1357-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
