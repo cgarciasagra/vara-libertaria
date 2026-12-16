@@ -1,0 +1,62 @@
+{
+"id": "mitre-20261216-074142",
+"fecha": "2026-12-16T07:41:42-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 07:37",
+"resumen": "Editorial y debate en Radio Mitre sobre el pedido de procesamiento a Carla Vizzotti y Alberto Fernández por el caso de las vacunas y los negociados durante la pandemia, comparando las muertes evitables con tragedias históricas.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"un columnista (periodista de la mesa)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Alberto Fernández demoró deliberadamente la llegada de vacunas como Pfizer para hacer negocios con otros laboratorios, causando miles de muertes evitables.",
+"quien": "Eduardo Feinmann y fiscalía",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Entre 13.000 y 17.000 muertes se podrían haber evitado",
+"Pedido de procesamiento a Carla Vizzotti, Cecilia Nicolini, Hugo Sigman y otros"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:12",
+"fin": "06:51",
+"quien": "el conductor",
+"cita": "El fiscal Carlos Stornelli pide que se amplíe la investigación. El fiscal Carlos Stornelli dice que no se centra solamente en Carla Vizzotti como máxima autoridad... sino que se escale hacia las responsabilidades políticas por arriba de la ministra. Y acá estos delitos implican cárcel, prisión.",
+"tipo": "dato",
+"tema": "Responsabilidad de Alberto Fernández y procesamientos",
+"por_que_explota": "Indigna a la audiencia opositora al kirchnerismo y expone la gravedad de las causas judiciales contra la gestión anterior.",
+"respuesta_posible": "La justicia tiene que llegar hasta el fondo con los responsables de la vacunación VIP y las muertes evitables.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 372.0,
+"fin_s": 411.0,
+"clip": "clip-mitre-20261216-0741-0"
+},
+{
+"inicio": "07:38",
+"fin": "08:08",
+"quien": "el conductor",
+"cita": "Resulta aberrante la sola idea para el fiscal, que el Estado y con la actuación de su máximo funcionarios, que ahí estamos hablando de Alberto Fernández y otros, se hubiera pergeneado negocios ilícito por sobre la vida y la salud de la población. (...) Entre 13.000 y 17.000 muertos. Eso dice el dato mesecedor de Stornelli.",
+"tipo": "dato",
+"tema": "Negociados con vacunas y muertes evitables",
+"por_que_explota": "Genera profunda indignación contra el gobierno de Alberto Fernández al vincular los negocios de las vacunas con miles de muertes.",
+"respuesta_posible": "Jugaron con la vida de los argentinos para hacer negocios espurios.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 458.0,
+"fin_s": 488.0,
+"clip": "clip-mitre-20261216-0741-1"
+}
+],
+"modelo": "gemini-flash-lite-latest"
+}
