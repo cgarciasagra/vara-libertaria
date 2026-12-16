@@ -1,0 +1,80 @@
+{
+"id": "rivadavia-20261216-154211",
+"fecha": "2026-12-16T15:42:11-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 16/12 a las 15:36",
+"resumen": "Jonatan Viale expone con dureza la complicidad y romantización del delito por parte de dirigentes kirchneristas, jueces garantistas y piqueteros, contrastándolo con el sufrimiento de los ciudadanos honestos que cumplen la ley.",
+"hablantes": [
+"Jonatan Viale (conductor)"
+],
+"argumentos": [
+{
+"tesis": "El kirchnerismo y la progresía judicial romantizan la delincuencia y desprotegen a la víctima.",
+"quien": "Jonatan Viale",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Declaraciones de Carlos Bianco",
+"Declaraciones del senador Marcelo Lewandowski",
+"Audio de la jueza Marta Pascual",
+"Confesiones de Luis D'Elía y Juan Grabois"
+]
+}
+],
+"momentos": [
+{
+"inicio": "08:52",
+"fin": "09:17",
+"quien": "el conductor",
+"cita": "O sea, según este muchacho que se llama Carlos Bianco y es la mano derecha del gobernador Axel Kicillof, robar es una picardía. Matar es una travesura. Delinquir es un hobby, es un pasatiempo. Un robo a mano armada es una aventura. Es una aventura. Las pelotueses que hay que escuchar, Dios mío.",
+"tipo": "indignacion",
+"tema": "Romantización del delito por Carlos Bianco",
+"por_que_explota": "Indigna porque expone cómo un funcionario de alto rango minimiza el delito grave tratándolo como una travesura de jóvenes.",
+"respuesta_posible": "El kirchnerismo naturaliza la delincuencia mientras la gente laburante sufre la inseguridad todos los días.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 532.0,
+"fin_s": 557.0,
+"clip": "clip-rivadavia-20261216-1542-0"
+},
+{
+"inicio": "13:21",
+"fin": "14:02",
+"quien": "el conductor",
+"cita": "Hay una enorme mayoría en Argentina que gana una miseria, que tiene un sueldo bajo, que apenas llega fin de mes y que sabe que no roba, no mata, no ponguea, no evade, no viola, cumple la ley. Pero esa mayoría silenciosa no le dan bola, no está representada, no está escuchada en este país por estos tipos, por estos políticos que tenemos.",
+"tipo": "indignacion",
+"tema": "Defensa de la mayoría silenciosa que labura",
+"por_que_explota": "Conecta directamente con el sentimiento del ciudadano común que se esfuerza y siente que la política protege al criminal.",
+"respuesta_posible": "Basta de privilegiar al delincuente; el gobierno defiende al que labura y cumple la ley.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 801.0,
+"fin_s": 842.0,
+"clip": "clip-rivadavia-20261216-1542-1"
+},
+{
+"inicio": "16:36",
+"fin": "17:17",
+"quien": "el conductor",
+"cita": "Esta es jefa del sindicato de Chorros. Perdón, es una jueza. Habremos tenido un relato tan aberrante como este. Yo nunca había escuchado una jueza penal enojada con ella misma, que no se perdona haberle dado una pena tan alta al violador y asesino de su propia beba.",
+"tipo": "indignacion",
+"tema": "Jueza garantista arrepentida de condena",
+"por_que_explota": "Genera furor y repudio absoluto en la audiencia ver a una jueza compadecerse de un asesino y violador de menores.",
+"respuesta_posible": "La justicia garantista liberadora de monstruos se termina con mano firme y leyes duras.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 996.0,
+"fin_s": 1037.0,
+"clip": "clip-rivadavia-20261216-1542-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
