@@ -76539,11 +76539,11 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261215-145202",
   "radio_id": "observador",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-15T14:42:46-03:00",
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T00:35:05-03:00",
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-16T01:26:44-03:00",
   "video_intentos": 4
  },
  "clip-observador-20261215-1452-1": {
@@ -76775,11 +76775,11 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "observador-20261215-145202",
   "radio_id": "observador",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-15T14:44:21-03:00",
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T00:46:58-03:00",
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-16T01:27:16-03:00",
   "video_intentos": 4
  },
  "clip-observador-20261215-1548-0": {
@@ -78644,8 +78644,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261215-162329",
   "radio_id": "am750",
-  "falta_video": true,
-  "aire": "2026-12-15T16:11:33-03:00"
+  "falta_video": false,
+  "aire": "2026-12-15T16:11:33-03:00",
+  "video": "clips/_auto/clip-am750-20261215-1623-1.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.866,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-16T01:30:06-03:00"
  },
  "clip-rivadavia-20261215-1624-0": {
   "archivo": "clips/_auto/clip-rivadavia-20261215-1624-0.mp3",
@@ -82896,8 +82902,14 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261215-172144",
   "radio_id": "am750",
-  "falta_video": true,
-  "aire": "2026-12-15T17:14:39-03:00"
+  "falta_video": false,
+  "aire": "2026-12-15T17:14:39-03:00",
+  "video": "clips/_auto/clip-am750-20261215-1722-2.mp4",
+  "audio_de": "grabacion_pc",
+  "video_r": 0.898,
+  "video_estado": "listo",
+  "video_motivo": "",
+  "video_revisado": "2026-12-16T01:29:40-03:00"
  },
  "clip-am750-20261215-1741-0": {
   "archivo": "clips/_auto/clip-am750-20261215-1741-0.mp3",
@@ -84179,11 +84191,11 @@
   "licencia": "fragmento breve con comentario",
   "mapa": "am750-20261215-182011",
   "radio_id": "am750",
-  "falta_video": true,
+  "falta_video": false,
   "aire": "2026-12-15T18:14:27-03:00",
-  "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T00:26:10-03:00",
+  "video_estado": "sin_video",
+  "video_motivo": "no encontré el momento en el video después de 4 intentos",
+  "video_revisado": "2026-12-16T01:26:26-03:00",
   "video_intentos": 4
  },
  "clip-am750-20261215-1820-1": {
@@ -84388,8 +84400,9 @@
   "falta_video": true,
   "aire": "2026-12-15T18:12:37-03:00",
   "video_estado": "buscando",
-  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
-  "video_revisado": "2026-12-15T19:26:34-03:00"
+  "video_motivo": "el audio no coincidió en ningún video de ese horario",
+  "video_revisado": "2026-12-16T01:29:10-03:00",
+  "video_intentos": 1
  },
  "clip-am750-20261215-1820-2": {
   "archivo": "clips/_auto/clip-am750-20261215-1820-2.mp3",
