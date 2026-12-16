@@ -204,18 +204,23 @@ def etiquetar(pl, referente):
         time.sleep(2)
     n = sum(1 for p in pl if p["referente"])
     log("Mapa: %s en cámara en %d de %d planos" % (nombre, n, len(pl)))
+    for p in pl:
+        log("  plano %5.1f-%5.1f ref=%-5s solo=%-5s n=%d %-8s caja=%s | %s" % (p["a"], p["b"], p["referente"], p["solo"],
+                                                                           p["personas"], p["tipo"], p.get("caja"), p["describe"][:60]))
     return pl
 
 
 PEDIDO_TRAMOS = """Sos editor de Vara Libertaria. Formato: se ve y se oye SOLO a {nombre} (el conductor) cuando dice algo largo e
 importante; todo lo demás (panelistas, invitados, clips, móviles) lo contamos nosotros con voz en off.
 
-Abajo: (A) la transcripción en frases numeradas con tiempos, (B) los planos con quién está en cámara.
+Abajo: (A) la transcripción en frases numeradas con tiempos; cada frase dice si {nombre} está EN CÁMARA mientras se
+dice (CAM=sí / CAM=no / CAM=con otros), (B) los planos con quién está en cámara.
 Tarea: elegí los TRAMOS DE {nombre_mayus} que van en el video. Reglas:
 - Solo frases que dice {nombre}. Usá el contenido para saber quién habla: el que hace preguntas, presenta, da el pase
   ("¿no, Cris?", "¿Me explicás, Damián?") suele ser el conductor; quien responde o es nombrado justo antes es otro.
   Un clip de un político (audio de otro lugar) NUNCA es {nombre}.
-- {nombre} tiene que estar en cámara en ese tramo (planos con referente=true). Si no está en cámara, no va.
+- SOLO podés elegir frases marcadas CAM=sí o CAM=con otros, y consecutivas. Las CAM=no NUNCA (ahí habla un clip,
+  un audio, un móvil u otra persona). Con CAM=con otros, fijate por el contenido que la diga {nombre} y no el de al lado.
 - Cada tramo: entre 5 y 20 segundos, empieza y termina en frase completa. Entre 2 y 5 tramos en total.
 - Sumados no pueden pasar el 45% de la nota.
 - Elegí lo más fuerte, gracioso o importante. Nada de pases técnicos ("poneme a…", "en unos minutos lo vamos a escuchar").
@@ -238,7 +243,14 @@ Devolvé SOLO JSON:
 
 def tramos(fr, pl, referente, total):
     nombre = nombre_lindo(referente)
-    tx = "\n".join("%d [%.1f-%.1f] %s" % (f["i"], f["a"], f["b"], f["texto"]) for f in fr)
+    def cam(f):
+        d = max(0.01, f["b"] - f["a"])
+        solo = sum(max(0, min(f["b"], p["b"]) - max(f["a"], p["a"])) for p in pl if p["referente"] and p["personas"] <= 1)
+        con = sum(max(0, min(f["b"], p["b"]) - max(f["a"], p["a"])) for p in pl if p["referente"] and p["personas"] > 1)
+        return "sí" if solo / d >= 0.6 else ("con otros" if (solo + con) / d >= 0.6 else "no")
+    for f in fr:
+        f["cam"] = cam(f)
+    tx = "\n".join("%d [%.1f-%.1f] CAM=%s · %s" % (f["i"], f["a"], f["b"], f["cam"], f["texto"]) for f in fr)
     tp = "\n".join("[%.1f-%.1f] referente=%s solo=%s personas=%d tipo=%s · %s" % (p["a"], p["b"], p["referente"], p["solo"],
                                                                                 p["personas"], p["tipo"], p["describe"]) for p in pl)
     r = gemini_json([{"text": PEDIDO_TRAMOS.format(nombre=nombre, nombre_mayus=nombre.upper(), frases=tx, planos=tp)}])
@@ -246,6 +258,13 @@ def tramos(fr, pl, referente, total):
     for t in r.get("tramos", []):
         a, b = int(t["desde_frase"]), int(t["hasta_frase"])
         if not (0 <= a <= b < len(fr)):
+            continue
+        while a <= b and fr[a].get("cam") == "no":
+            a += 1
+        while b >= a and fr[b].get("cam") == "no":
+            b -= 1
+        if a > b or any(f.get("cam") == "no" for f in fr[a:b + 1]):
+            log("Mapa: descarto tramo de frases %s-%s (tiene frases sin %s en cámara)" % (t["desde_frase"], t["hasta_frase"], nombre))
             continue
         ta, tb = fr[a]["a"] - 0.08, fr[b]["b"] + 0.15
         # filtro grueso con los planos (la verificación fina, cuadro por cuadro, es verificar_tramos)
