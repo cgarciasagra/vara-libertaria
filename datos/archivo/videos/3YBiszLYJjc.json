@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Editorial de Viviana Canosa en La Nación +, 23 de noviembre de 2023, criticando duramente al gobierno saliente y a opositores.",
+ "dichos": [
+  {
+   "persona": "viviana-canosa",
+   "t": 4,
+   "dur": 10,
+   "texto": "Cuenta regresiva, sí, faltan 18 días para que se vayan y ojalá no vuelvan más.",
+   "tema": "Cuenta regresiva fin de gobierno",
+   "tipo": "prediccion",
+   "dato": "18 días",
+   "por_que_sirve": "Muestra el tono de desprecio y urgencia con el que el programa celebraba la salida del gobierno de Alberto Fernández.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "viviana-canosa",
+   "t": 110,
+   "dur": 18,
+   "texto": "El modelo económico del presidente electo, Milei: 'A partir del 10 no se gasta más de lo que se recauda'.",
+   "tema": "Déficit cero de Milei",
+   "tipo": "promesa",
+   "dato": "No gastar más de lo recaudado",
+   "por_que_sirve": "La promesa central de Milei repetida por Canosa al inicio de su gestión.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 153,
+   "dur": 16,
+   "texto": "Es la primera vez en la historia de la humanidad de un presidente liberal libertario...",
+   "tema": "Presidente liberal libertario único",
+   "tipo": "definicion",
+   "dato": "Primera vez en la historia",
+   "por_que_sirve": "El orgullo con el que Milei se define como un espécimen histórico único.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "viviana-canosa",
+   "t": 321,
+   "dur": 8,
+   "texto": "El piso de inflación previsto para el año 2024 no baja del 200%.",
+   "tema": "Inflación 2024",
+   "tipo": "prediccion",
+   "dato": "200% de inflación",
+   "por_que_sirve": "Permite contrastar las proyecciones catastróficas que hacían los medios sobre el futuro económico.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "viviana-canosa",
+   "t": 521,
+   "dur": 10,
+   "texto": "Cómo ganó la opción que dice que donde hay una necesidad NO hay un derecho...",
+   "tema": "Crítica a frase social",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "Expone el choque ideológico profundo entre el liberalismo y la asistencia estatal.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 900,
+   "dur": 10,
+   "texto": "El peor ministro de economía de la historia y además deja una herencia que va a ser muy difícil de revertir.",
+   "tema": "Balance de gestión Massa",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "La condena lapidaria a la gestión económica de Sergio Massa tras la derrota electoral.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "3YBiszLYJjc",
+ "persona": "viviana-canosa",
+ "titulo": "Traidores; el editorial de Viviana Canosa",
+ "canal": "LA NACION",
+ "fecha": "2023-11-23",
+ "vistas": 173574,
+ "dur": 2293,
+ "url": "https://www.youtube.com/watch?v=3YBiszLYJjc",
+ "analizado": "2026-12-15T21:46:38-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

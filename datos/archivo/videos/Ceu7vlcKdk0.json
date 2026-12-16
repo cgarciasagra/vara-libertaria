@@ -1,0 +1,103 @@
+{
+ "habla": true,
+ "contexto": "Editorial de Viviana Canosa en +Viviana (LN+, 07/03/2023), analizando la crisis de seguridad en Rosario y los dichos del gobierno.",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 201,
+   "dur": 15,
+   "texto": "he dispuesto el refuerzo de las fuerzas federales hasta alcanzar en esta etapa los 1.400 efectivos disponibles para la ciudad de Rosario",
+   "dato": "1400 efectivos federales",
+   "tema": "seguridad en Rosario",
+   "tipo": "promesa",
+   "por_que_sirve": "Prometió efectivos que nunca frenaron el narcotráfico y la violencia siguió escalando en Rosario.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 236,
+   "dur": 18,
+   "texto": "he decidido que el ejército argentino a través de su compañía de ingenieros participe en la urbanización de barrios populares",
+   "tema": "ejército en urbanización",
+   "tipo": "promesa",
+   "por_que_sirve": "Usar al ejército para urbanización en lugar de combatir el narcotráfico muestra la inacción del gobierno.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 898,
+   "dur": 15,
+   "texto": "Hay una gran diferencia entre narco y transa. Y el tipo al que le desvalijaron la casa hoy, solo vendía unas bolsitas para darle de comer a la familia.",
+   "tema": "diferencia entre narco y transa",
+   "tipo": "definicion",
+   "por_que_sirve": "Justificar la venta menuda de drogas como un medio de subsistencia familiar generó rechazo absoluto.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 2103,
+   "dur": 18,
+   "texto": "Cristina puede ser candidata y debe ser candidata, porque es la única que puede generar ilusión en un pueblo que está desilusionado",
+   "tema": "candidatura de Cristina",
+   "tipo": "prediccion",
+   "por_que_sirve": "Insistir con la candidatura de Cristina a pesar de sus condenas judiciales y el rechazo social.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 2119,
+   "dur": 15,
+   "texto": "¿Qué es romper la proscripción? Es hacer que Casación y la Corte no se banquen convalidar ese juicio payasesco",
+   "tema": "proscripción y justicia",
+   "tipo": "acusacion",
+   "por_que_sirve": "Descalificar a la justicia llamando 'payasesco' a un fallo condenatorio firme contra la vicepresidenta.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 2496,
+   "dur": 15,
+   "texto": "Yo quiero un presidente que se anime a declarar la guerra al narcotráfico y que apoye un programa que se transforme en política de estado",
+   "tema": "guerra al narcotráfico",
+   "tipo": "promesa",
+   "por_que_sirve": "Massa prometiendo mano dura contra el narcotráfico cuando formaba parte de un gobierno inactivo en seguridad.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "viviana-canosa",
+   "t": 312,
+   "dur": 8,
+   "tipo": "enojo",
+   "que_pasa": "Canosa se toma la cabeza y se lamenta diciendo que se durmió con Alberto Fernández.",
+   "por_que_da_gracia": "El gesto de desesperación absoluta ante un discurso oficialista es perfecto para memes de hartazgo.",
+   "fuerza": 5
+  },
+  {
+   "persona": "roberto-navarro",
+   "t": 2122,
+   "dur": 4,
+   "tipo": "enojo",
+   "que_pasa": "Navarro agita las manos indignado hablando de la justicia y la proscripción con corbata floja.",
+   "por_que_da_gracia": "La gestualidad exagerada y la bronca desmedida en radio resultan graciosas fuera de contexto.",
+   "fuerza": 4
+  }
+ ],
+ "id": "Ceu7vlcKdk0",
+ "persona": "viviana-canosa",
+ "titulo": "El programa completo de +Viviana con Viviana Canosa (07/03/2023)",
+ "canal": "LA NACION",
+ "fecha": "2023-03-08",
+ "vistas": 94801,
+ "dur": 3627,
+ "url": "https://www.youtube.com/watch?v=Ceu7vlcKdk0",
+ "analizado": "2026-12-15T21:57:48-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

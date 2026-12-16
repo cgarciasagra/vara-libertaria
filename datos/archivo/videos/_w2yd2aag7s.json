@@ -1,0 +1,108 @@
+{
+ "habla": true,
+ "contexto": "Editorial en el programa +Viviana en LN+ (14/04/2023), sobre la inflación de marzo de 7,7% bajo el gobierno de Alberto Fernández y Sergio Massa.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 549,
+   "dur": 20,
+   "texto": "Tenemos que enfrentar la inflación con determinación porque es la mayor fábrica de pobreza que puede tener cualquier país.",
+   "tema": "inflacion y pobreza",
+   "tipo": "definicion",
+   "dato": "la inflación es la mayor fábrica de pobreza",
+   "por_que_sirve": "Massa definía la inflación como la mayor fábrica de pobreza; meses después asumió como Superministro y la inflación escaló a niveles récord.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 712,
+   "dur": 32,
+   "texto": "en parte de lo descalabro que vivimos en la economía son responsabilidad de Kicillof. Porque Kicillof fue el ministro de economía de todo el segundo mandato de Cristina.",
+   "tema": "responsabilidad de la crisis",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Alberto Fernández culpaba a Kicillof de los descalabros económicos del kirchnerismo, pero luego integraron la misma fórmula presidencial.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 2629,
+   "dur": 45,
+   "texto": "Si usted va a los barrios, no se va a encontrar esas estadísticas. Va a encontrar que el kilo de pan sale entre 40 y 50 pesos, no lo puede pagar la gente.",
+   "tema": "precio de alimentos",
+   "tipo": "acusacion",
+   "dato": "el pan a 40 o 50 pesos",
+   "por_que_sirve": "Kicillof se indignaba con el precio del pan en 2017 bajo Macri, pero en su gestión actual la inflación destruyó aún más el poder adquisitivo.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "horacio-rodriguez-larreta",
+   "t": 3836,
+   "dur": 15,
+   "texto": "en realidad no hay un plan, no hay un plan, no hay un rumbo. Y, eso es lo grave en la Argentina.",
+   "tema": "falta de plan economico",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Larreta criticaba la falta de plan económico del oficialismo, confrontando con las promesas incumplidas de gestión.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 3241,
+   "dur": 7,
+   "texto": "las calles regadas de sangre y de muertos van a producir si tuvieran la posibilidad de llegar a hacer gobierno.",
+   "tema": "amenaza de violencia si gana la oposicion",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Aníbal Fernández pronosticaba violencia y muertos si la oposición ganaba las elecciones, generando repudio generalizado.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "juan-grabois",
+   "t": 3436,
+   "dur": 16,
+   "texto": "estamos dispuestos a dejar nuestra sangre en la calle para que no siga habiendo este hambre en la Argentina.",
+   "tema": "protesta social",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Grabois prometía dejar la sangre en la calle contra el ajuste, frase extrema utilizada para cuestionar la metodología piquetero.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 1785,
+   "dur": 6,
+   "tipo": "tentada",
+   "que_pasa": "Marcelo Tinelli presenta a Sergio Massa en Gran Cuñado 2009 y ambos terminan tentados de risa en el escenario.",
+   "por_que_da_gracia": "Ver a un político serio tentado de risa en un programa de baile y humor desentona totalmente con su rol actual.",
+   "fuerza": 5
+  },
+  {
+   "persona": "anibal-fernandez",
+   "t": 3248,
+   "dur": 10,
+   "tipo": "enojo",
+   "que_pasa": "Aníbal Fernández discute con periodistas y redobla su apuesta sobre las calles con sangre y muertos.",
+   "por_que_da_gracia": "La caradurez y el tono desafiante al defender una frase tan violenta frente a los micrófonos.",
+   "fuerza": 4
+  }
+ ],
+ "id": "_w2yd2aag7s",
+ "persona": "viviana-canosa",
+ "titulo": "El programa completo de +Viviana con Viviana Canosa (14/04/2023)",
+ "canal": "LA NACION",
+ "fecha": "2023-04-15",
+ "vistas": 123565,
+ "dur": 3687,
+ "url": "https://www.youtube.com/watch?v=_w2yd2aag7s",
+ "analizado": "2026-12-15T21:54:44-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

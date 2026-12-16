@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Programa +Viviana en LN+ conducido por Viviana Canosa, editorial con invitados, 01/03/2023",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 216,
+   "dur": 18,
+   "texto": "que no nos llevamos nada, dejamos todo y no nos llevamos nada, salvo el enorme honor que los argentinos nos han dado de gobernar los destinos de la patria.",
+   "tema": "Herencia y honor en el gobierno",
+   "tipo": "defensa",
+   "dato": "Dejan el gobierno sin llevarse nada",
+   "por_que_sirve": "Contrasta con la percepción pública de corrupción y la crisis económica actual.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 441,
+   "dur": 6,
+   "texto": "Voy a ser presidente porque me da asco la corrupción.",
+   "tema": "Candidatura presidencial y corrupción",
+   "tipo": "promesa",
+   "dato": "Quiere ser presidente por asco a la corrupción",
+   "por_que_sirve": "Se usa como archivo ante la gestión económica posterior y las denuncias de corrupción.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 444,
+   "dur": 3,
+   "texto": "Los voy a meter presos, yo no les tengo miedo.",
+   "tema": "Lucha contra la corrupción",
+   "tipo": "promesa",
+   "dato": "Promete meter presos a corruptos",
+   "por_que_sirve": "Frase de campaña desafiante que hoy sirve para contrastar con su rol en el oficialismo.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "andres-larroque",
+   "t": 1111,
+   "dur": 27,
+   "texto": "Si hubiera hecho las cosas de una manera tan clara y tan contundente, hoy ni hubiera existido la mesa del 16 de febrero ni todo este debate. Naturalmente el peronismo hubiera ido por la reelección de Alberto",
+   "tema": "Internas y reelección de Alberto",
+   "tipo": "analisis",
+   "dato": "Críticas a la gestión de Alberto Fernández",
+   "por_que_sirve": "Muestra el fuego cruzado y el descontento interno dentro del Frente de Todos.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-lanata",
+   "t": 2320,
+   "dur": 40,
+   "texto": "Usted se cago en los pobres de la Argentina. Usted los robó en la cara con cinismo y todavía hoy les miente. Usted prostituyó todo lo que tocó",
+   "tema": "Crítica a Cristina Kirchner",
+   "tipo": "insulto",
+   "dato": "Acusaciones de corrupción y cinismo",
+   "por_que_sirve": "Insulto y acusación dura de Lanata que Canosa rescata para su editorial anti-K.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "7Q0tOUc1e_o",
+ "persona": "viviana-canosa",
+ "titulo": "+Viviana, el programa de Viviana Canosa en LN+. Programa completo del 01/03/2023",
+ "canal": "LA NACION",
+ "fecha": "2023-03-01",
+ "vistas": 61173,
+ "dur": 3423,
+ "url": "https://www.youtube.com/watch?v=7Q0tOUc1e_o",
+ "analizado": "2026-12-15T22:04:07-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

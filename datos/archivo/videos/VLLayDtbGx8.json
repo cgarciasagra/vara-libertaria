@@ -1,0 +1,72 @@
+{
+ "habla": true,
+ "contexto": "+Viviana en LN+, editorial en vivo, 16/02/2023",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 7,
+   "dur": 6,
+   "texto": "Pero tampoco vamos a permitir que los desangren todos los meses con la inflación.",
+   "tema": "bajar la inflación",
+   "tipo": "promesa",
+   "dato": "bajar la inflación",
+   "por_que_sirve": "Massa prometió bajar la inflación cuando era opositor y hoy como ministro tiene los peores índices.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 14,
+   "dur": 4,
+   "texto": "Vamos a bajar la inflación para que nuestros jubilados vuelvan a tener un ingreso del que se sientan realmente orgullosos.",
+   "tema": "inflación y jubilados",
+   "tipo": "promesa",
+   "dato": "ingresos para jubilados",
+   "por_que_sirve": "Contrasta con la licuación de jubilaciones bajo su gestión económica actual.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 898,
+   "dur": 5,
+   "texto": "Si realmente los números fueran una inflación del 25 al 26%, el país estallaría por los aires.",
+   "tema": "inflación del 25%",
+   "tipo": "definicion",
+   "dato": "inflación 25-26%",
+   "por_que_sirve": "La inflación superó el 90% y el kirchnerismo sigue gobernando sin que 'vuele por el aire', contradiciendo su propia regla.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "sergio-massa",
+   "t": 7,
+   "dur": 4,
+   "tipo": "frase_absurda",
+   "que_pasa": "Massa en un atril dice que no van a permitir que desangren a la gente con la inflación.",
+   "por_que_da_gracia": "El ministro de economía con 100% de inflación prometiendo lo contrario en el pasado.",
+   "fuerza": 5
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 898,
+   "dur": 4,
+   "tipo": "frase_absurda",
+   "que_pasa": "Cristina asegura que con 25% de inflación el país vuela por el aire.",
+   "por_que_da_gracia": "Aplica perfecto para meme cuando la inflación real triplica esa cifra y siguen en el poder.",
+   "fuerza": 5
+  }
+ ],
+ "id": "VLLayDtbGx8",
+ "persona": "viviana-canosa",
+ "titulo": "+Viviana: el programa completo de Viviana Canosa (16/02/2023)",
+ "canal": "LA NACION",
+ "fecha": "2023-02-17",
+ "vistas": 127784,
+ "dur": 3623,
+ "url": "https://www.youtube.com/watch?v=VLLayDtbGx8",
+ "analizado": "2026-12-15T21:54:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

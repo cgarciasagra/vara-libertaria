@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Editorial de Viviana Canosa en +Viviana (LN+), analizando la actualidad política con archivo y placas de opinión (6/3/2023).",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 6,
+   "dur": 5,
+   "texto": "yo soy presidente, con el presidente hablo todos los días",
+   "tema": "frecuencia de diálogo presidencial",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la interna expuesta por ministros que no le atienden el telêcutefono.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 1421,
+   "dur": 8,
+   "texto": "la inflación se iría por encima del 600% y la cantidad de pobres no tenés forma de multiplicarlo por cinco",
+   "tema": "proyección inflacionaria e indiciaria",
+   "tipo": "prediccion",
+   "dato": "Inflación > 600%",
+   "por_que_sirve": "Magnifica catastróficamente los indicadores sobre una eventual gestión opositora.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 1461,
+   "dur": 5,
+   "texto": "los pasivos remunerados del Banco Central, que se llaman Leliq, hoy están en un nivel respecto a la base monetaria que es peor",
+   "tema": "crisis de pasivos remunerados",
+   "tipo": "dato",
+   "dato": "Pasivos Leliq superan base monetaria de 1989",
+   "por_que_sirve": "Utiliza terminología técnica muy compleja para asustar al televidente sobre la bomba monetaria.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 1481,
+   "dur": 5,
+   "texto": "estallán, estallá mucho peor de lo que uno espera",
+   "tema": "estallido de crisis económica",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Profetiza un colapso inminente de la economía bajo el argumento del 'tiempo del creador'.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "javier-milei",
+   "t": 1561,
+   "dur": 5,
+   "texto": "licuaron el gasto público atacando a los jubilados... reventaron el Banco Nación",
+   "tema": "licuación del gasto y vaciamiento de bancos",
+   "tipo": "acusacion",
+   "dato": "70% de bancos en Títulos Públicos/BCRA",
+   "por_que_sirve": "Acusa al oficialismo de destruir las jubilaciones y las entidades financieras estatales.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 618,
+   "dur": 3,
+   "tipo": "tentada",
+   "que_pasa": "Alberto Fernández se ríe de sus propias palabras sobre el diálogo con ministros rebeldes.",
+   "por_que_sirve": "La risa irónica en medio de una crisis institucional es perfecta para memes.",
+   "fuerza": 5
+  }
+ ],
+ "id": "FjZ5kXEyaFQ",
+ "persona": "viviana-canosa",
+ "titulo": "Canosa en LN+. Programa completo del 6/3/2023",
+ "canal": "LA NACION",
+ "fecha": "2023-02-07",
+ "vistas": 256958,
+ "dur": 3570,
+ "url": "https://www.youtube.com/watch?v=FjZ5kXEyaFQ",
+ "analizado": "2026-12-15T21:44:23-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

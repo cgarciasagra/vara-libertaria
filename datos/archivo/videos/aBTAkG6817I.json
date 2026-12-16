@@ -1,0 +1,63 @@
+{
+ "habla": true,
+ "contexto": "Programa televisivo de LA NACION con Jonatan Viale y Viviana Canosa en la previa electoral de 2023.",
+ "dichos": [
+  {
+   "persona": "sergio-massa",
+   "t": 253,
+   "dur": 4,
+   "texto": "Tan cerca, depende de Dios y de la gente.",
+   "tema": "Elecciones y expectativas",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Muestra a un candidato apelando a la fe y la voluntad popular ante un escenario incierto.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 324,
+   "dur": 5,
+   "texto": "Siempre hay una expresión del peronismo y una expresión de oposición en el proceso electoral.",
+   "tema": "Análisis político electoral",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Define la grieta como motor de la política argentina.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 333,
+   "dur": 2,
+   "texto": "No contesto escenarios que no existen.",
+   "tema": "Escenarios electorales hipotéticos",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Evasión típica de candidato acorralado por preguntas difíciles.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "viviana-canosa",
+   "t": 409,
+   "dur": 4,
+   "tipo": "enojo",
+   "que_pasa": "Viviana Canosa se indigna y critica duramente a los periodistas que chupan las medias a los políticos.",
+   "por_que_da_gracia": "La vehemencia y el insulto inesperado en horario central generan un contraste cómico.",
+   "fuerza": 4
+  }
+ ],
+ "id": "aBTAkG6817I",
+ "persona": "viviana-canosa",
+ "titulo": "Últimas 24 horas de la campaña presidencial; Jonatan Viale y Viviana Canosa.",
+ "canal": "LA NACION",
+ "fecha": "2023-10-19",
+ "vistas": 152080,
+ "dur": 1110,
+ "url": "https://www.youtube.com/watch?v=aBTAkG6817I",
+ "analizado": "2026-12-15T21:53:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,120 @@
+{
+ "habla": true,
+ "contexto": "Editorial de Viviana Canosa en su programa +Viviana por LN+, analizando la situación económica y política con fuertes críticas al gobierno de Alberto Fernández y al kirchnerismo, con la participación como invitado de Javier Milei en estudio (marzo de 2023).",
+ "dichos": [
+  {
+   "persona": "viviana-canosa",
+   "t": 19,
+   "dur": 9,
+   "texto": "Al señor presidente de la Nación, doctor Alberto Ángel Fernández, le realizaron los estudios correspondientes, evidenciándose una hernia de disco lumbar.",
+   "tema": "Salud presidencial",
+   "tipo": "dato",
+   "dato": "Hernia de disco lumbar de Alberto Fernández",
+   "por_que_sirve": "Muestra cómo desde los medios se cubría la salud del presidente mientras el país se hundía.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "viviana-canosa",
+   "t": 105,
+   "dur": 12,
+   "texto": "El presidente Alberto Fernández definitivamente está quebrado, pero pensaba que le dedicaron, este, le dijeron reposo. ¿Y yo pensaba? Más reposo aún con un 6,6% de inflación, hernia de disco.",
+   "tema": "Inflación y reposo presidencial",
+   "tipo": "acusacion",
+   "dato": "6,6% de inflación mensual",
+   "por_que_sirve": "Contrasta el reposo del presidente con la crisis económica galopante.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 242,
+   "dur": 25,
+   "texto": "En una Argentina que hace cuatro años que está cruzada por desgracia tras desgracia, en algún caso local, en algún caso internacional...",
+   "tema": "Herencia y crisis",
+   "tipo": "defensa",
+   "dato": "4 años de crisis",
+   "por_que_sirve": "Sirve para mostrar cómo Massa le echa la culpa a la herencia y a factores externos, repitiendo el relato oficialista.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "sergio-massa",
+   "t": 298,
+   "dur": 12,
+   "texto": "Después vino la pandemia, la guerra, la sequía, la gripe aviar, hoy caída de bancos internacionales.",
+   "tema": "Excusas de la crisis",
+   "tipo": "dato",
+   "dato": "Pandemia, guerra, sequía, gripe aviar",
+   "por_que_sirve": "La clásica letanía de excusas del gobierno kirchnerista ante cada indicador económico desastroso.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "viviana-canosa",
+   "t": 420,
+   "dur": 15,
+   "texto": "Hoy conocimos el índice de inflación del mes de febrero, 6,6. 102,5 la interanual, la más alta desde la salida de la hiperinflación en septiembre del 91.",
+   "tema": "Inflación récord",
+   "tipo": "dato",
+   "dato": "Inflación mensual 6,6%, interanual 102,5%",
+   "por_que_sirve": "Deja en evidencia los catastróficos números económicos de la gestión que Canosa critica ferozmente.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 1634,
+   "dur": 42,
+   "texto": "Parece mentira muchas veces que Stras, la persecución del partido judicial, el hostigamiento mediático, constante, metódico, pensado y diseñado... haya compañeros y compañeras que están más interesados en ganarle a Cristina que en sacar el país adelante.",
+   "tema": "Persecución judicial y interna",
+   "tipo": "acusacion",
+   "dato": "Hostigamiento mediático y judicial a CFK",
+   "por_que_sirve": "Máximo Kirchner victimizándose y señalando internas mientras el país se incendia.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "jorge-ferraresi",
+   "t": 3638,
+   "dur": 28,
+   "texto": "Sergio asumió un día antes de que nos vayamos en helicóptero. El gobierno estaba sin reservas en el Banco Central, con una corrida cambiaria fuerte, con un aumento de precios importante...",
+   "tema": "Asunción de Massa y riesgo de caída",
+   "tipo": "defensa",
+   "dato": "Gobierno sin reservas y corrida cambiaria",
+   "por_que_sirve": "Una confesión brutal de un intendente K reconociendo que estaban al borde del colapso institucional antes de que asuma Massa.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "dady-brieva",
+   "t": 730,
+   "dur": 7,
+   "tipo": "frase_absurda",
+   "que_pasa": "Dady Brieva canta en un estudio de grabación una canción militante peronista muy bizarra.",
+   "por_que_da_gracia": "La letra y la interpretación desentonan totalmente con la gravedad de la crisis, generando un cringe absoluto.",
+   "fuerza": 5
+  },
+  {
+   "persona": "maximo-kirchner",
+   "t": 1705,
+   "dur": 6,
+   "tipo": "enojo",
+   "que_pasa": "Máximo Kirchner grita exaltado agitando el brazo en un acto en Avellaneda.",
+   "por_que_da_gracia": "El contraste entre el tono dramático de sus acusaciones y la puesta en escena kisch resulta sumamente memeable.",
+   "fuerza": 4
+  }
+ ],
+ "id": "ifUzE3vcdW0",
+ "persona": "viviana-canosa",
+ "titulo": "K-K-reando. El editorial de Viviana Canosa.",
+ "canal": "LA NACION",
+ "fecha": "2023-03-15",
+ "vistas": 232689,
+ "dur": 2231,
+ "url": "https://www.youtube.com/watch?v=ifUzE3vcdW0",
+ "analizado": "2026-12-15T21:44:56-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

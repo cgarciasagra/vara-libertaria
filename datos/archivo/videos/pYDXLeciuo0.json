@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "+Viviana con Viviana Canosa en LN+ (12/05/2023), editoriales sobre la inflación y la política",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 244,
+   "dur": 12,
+   "texto": "nosotros tenemos un problema muy serio con la inflación, muy difícil de manejar. Yo voy a dar un solo dato, en el mes de abril tuvimos una corrida...",
+   "tema": "inflación",
+   "tipo": "definicion",
+   "dato": "corrida en abril",
+   "por_que_sirve": "Admite que no puede manejar la inflación justo cuando INDEC da 8,4%",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 312,
+   "dur": 11,
+   "texto": "Esa subida de precios opera en la cabeza de la gente como que se va a haber una... todo toda la suba del dólar va a repercutir en precios",
+   "tema": "inflación psicológica",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Inventa el concepto de 'inflación psicológica', culpando a la cabeza de la gente",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 643,
+   "dur": 13,
+   "texto": "Y todo es más difícil, además, estamos en un país que, para mal o para bien, no lo sé, sabe convivir con la inflación",
+   "tema": "convivir con la inflación",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Dice que los argentinos 'sabemos convivir con la inflación' como algo natural",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 1548,
+   "dur": 15,
+   "texto": "Sí, eh... no, bueno, eh sí, eh sí hay posibilidades, eso tiene que ver con que a nosotros por ley los pasos los tenemos que hacer en conjunto con con la nación",
+   "tema": "desdoblar elecciones",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Titubea y admite que puede desdoblar las elecciones en la provincia",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 1543,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Kicillof se toca la cabeza, duda y se ríe nervioso al hablar de desdoblar elecciones.",
+   "por_que_da_gracia": "La incomodidad y las muletillas constantes antes de responder.",
+   "fuerza": 3
+  }
+ ],
+ "id": "pYDXLeciuo0",
+ "persona": "viviana-canosa",
+ "titulo": "El programa completo de +Viviana con Viviana Canosa (12/05/2023)",
+ "canal": "LA NACION",
+ "fecha": "2023-05-13",
+ "vistas": 80189,
+ "dur": 3653,
+ "url": "https://www.youtube.com/watch?v=pYDXLeciuo0",
+ "analizado": "2026-12-15T22:01:31-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
