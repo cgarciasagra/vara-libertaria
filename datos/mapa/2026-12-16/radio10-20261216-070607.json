@@ -1,0 +1,64 @@
+{
+"id": "radio10-20261216-070607",
+"fecha": "2026-12-16T07:06:07-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 06:59",
+"resumen": "En Radio 10, el conductor y su equipo repasan mensajes de oyentes, analizan la baja inflación del 1,5% de noviembre destacando los aumentos en servicios, y discuten sobre internas en La Libertad Avanza y el calendario de pagos a jubilados.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"la doctora Bárbara Jarodoski (columnista de jubilados)"
+],
+"argumentos": [
+{
+"tesis": "La inflación bajó considerablemente en noviembre pero se cuestiona su sostenibilidad.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"inflación del mes de noviembre del 1,5%",
+"inflación de alimentos fue del 0,1%",
+"servicios aumentaron casi el doble"
+]
+}
+],
+"momentos": [
+{
+"inicio": "05:23",
+"fin": "05:33",
+"quien": "un columnista",
+"cita": "1,5% es el dato que salió a festejar con bombos y plastillos el gobierno, la inflación del mes de noviembre, del mes pasado.",
+"tipo": "dato",
+"tema": "inflación de noviembre al 1,5%",
+"por_que_explota": "Reconoce al aire que la inflación bajó al 1,5%, un logro clave del gobierno de Milei que descoloca la narrativa opositora habitual.",
+"respuesta_posible": "¡Exacto! La baja de la inflación demuestra que el rumbo económico del Gobierno funciona a pesar del relato opositor.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 323.0,
+"fin_s": 333.0,
+"clip": "clip-radio10-20261216-0706-0"
+},
+{
+"inicio": "07:19",
+"fin": "07:52",
+"quien": "un columnista",
+"cita": "En las tensiones de la libertad avanza, las internas de la libertad avanza se trasladaron en el día de ayer a la Comisión Bicameral de Seguimiento de Asuntos de Inteligencia.",
+"tipo": "dato",
+"tema": "internas en La Libertad Avanza",
+"por_que_explota": "Busca instalar divisiones y conflictos internos dentro del oficialismo en el Congreso.",
+"respuesta_posible": "Las discusiones internas son propias de un espacio político dinámico que debate ideas para transformar el país.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 439.0,
+"fin_s": 472.0,
+"clip": "clip-radio10-20261216-0706-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
