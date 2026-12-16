@@ -1,0 +1,97 @@
+{
+"id": "rivadavia-20261216-170102",
+"fecha": "2026-12-16T17:01:02-03:00",
+"programa": "Pan y circo (Jonatan Viale)",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "Jonatan Viale",
+"cuando": "el 16/12 a las 16:55",
+"resumen": "El programa repasa temas de actualidad política, centrándose en el feudalismo de Gildo Insfrán en Formosa, la resistencia a la reelección indefinida de intendentes bonaerenses, y muestra recortes de tensiones televisivas en canales opositores por la economía y el INDEC.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una columnista"
+],
+"argumentos": [
+{
+"tesis": "Las provincias feudales y los intentos de reelección indefinida destruyen la república.",
+"quien": "el columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Gildo Insfrán lleva 44 años en el poder en Formosa",
+"La Corte Suprema intervino ante la falta de límites a las reelecciones"
+]
+}
+],
+"momentos": [
+{
+"inicio": "04:12",
+"fin": "04:25",
+"quien": "un columnista",
+"cita": "Fran lleva 44 años. Sí, la empendejo, digamos, en tal menos de horno. 44 años lleva en el Poder. Formosa, hasta el 2025 tenía reelección indefinida. La corte en 2024 le puso un límite",
+"tipo": "dato",
+"tema": "Los 44 años de Gildo Insfrán",
+"por_que_explota": "Expone de manera cruda el sistema feudal y perpetuo en Formosa, generando rechazo absoluto hacia los privilegios de los gobernantes provinciales eternos.",
+"respuesta_posible": "El kirchnerismo critica los republicanos pero defiende dictaduras internas como la de Formosa.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 252.0,
+"fin_s": 265.0,
+"clip": "clip-rivadavia-20261216-1701-0"
+},
+{
+"inicio": "13:28",
+"fin": "13:30",
+"quien": "un columnista",
+"cita": "No, no me trates de pelotudo.",
+"tipo": "pelea",
+"tema": "Discusión subida de tono en C5N",
+"por_que_explota": "Muestra el nivel de agresión y nerviosismo al aire en medios afines al kirchnerismo cuando discuten sobre datos económicos y estadísticas.",
+"respuesta_posible": "Los operadores k pierden los estribos cuando la realidad económica no coincide con su relato.",
+"nota": 9,
+"linea": 10,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 808.0,
+"fin_s": 810.0,
+"clip": "clip-rivadavia-20261216-1701-1"
+},
+{
+"inicio": "05:49",
+"fin": "06:03",
+"quien": "un columnista",
+"cita": "¿Sabe cuántas veces pasé desde Fórmosa de la Argentina a Paraguay? Por Clorinda. 90 pasos ilegales ahí. Yo pasaba atrás de un pallet hacia Argentina, Paraguay, Argentina, Paraguay, así",
+"tipo": "confesion",
+"tema": "Pasos ilegales y porosidad en Formosa",
+"por_que_explota": "Revela la informalidad total y el contrabando tolerado en la frontera formoseña, mostrando la falta de control estatal.",
+"respuesta_posible": "La frontera colador de Formosa demuestra cómo operan los feudos kirchneristas al margen de la ley.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 349.0,
+"fin_s": 363.0,
+"clip": "clip-rivadavia-20261216-1701-2"
+},
+{
+"inicio": "08:11",
+"fin": "08:44",
+"quien": "un columnista",
+"cita": "yo le recomendaría, no soy quien para recomendar señoras presidentes, pero si usted es presidente es un black comarcio litario y ni siquiera puede tratar la reforma que habilita a todos los intendentes la elección indefinida debería cambiar de método",
+"tipo": "chicana",
+"tema": "Interna peronista por la reelección",
+"por_que_explota": "Muestra las peleas internas del peronismo bonaerense y cómo operan los aprietes políticos entre los propios dirigentes.",
+"respuesta_posible": "Se pelean por sus privilegios y cargos mientras la provincia está fundida.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 491.0,
+"fin_s": 524.0,
+"clip": "clip-rivadavia-20261216-1701-3"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
