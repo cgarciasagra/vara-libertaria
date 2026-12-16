@@ -325,7 +325,7 @@ Devolvé SOLO una lista JSON: [{{"i": <n>, "referente": true|false, "caja": [ymi
 "otros": cantidad de otras personas visibles}}]"""
 
 
-def verificar_tramos(info, fuente, referente, carpeta):
+def verificar_tramos(info, fuente, referente, carpeta, pl=()):
     """Mira 3 cuadros DENTRO de cada tramo elegido: si el referente no está en todos, el tramo se recorta o se descarta.
     Las cajas de esos cuadros dan el recorte exacto de su cara (más preciso que el del plano)."""
     foto = glob.glob(os.path.join(FOTOS, referente + ".*"))[0]
@@ -353,24 +353,21 @@ def verificar_tramos(info, fuente, referente, carpeta):
         vs = [(tt, res.get(n)) for n, kk, tt, _ in cuadros if kk == k]
         if all(v is None for _, v in vs):
             nuevos.append(t); continue
-        # se recorta a la parte donde se lo ve (bordes con transiciones o planos de otros afuera)
-        marcas = [(tt, bool(v and v.get("referente"))) for tt, v in vs]
-        mejor, cur = [], []
-        for tt, ok in marcas:
-            if ok:
-                cur.append(tt)
-            else:
-                if len(cur) > len(mejor):
-                    mejor = cur
-                cur = []
-        if len(cur) > len(mejor):
-            mejor = cur
-        if len(mejor) < 2:
+        # se lo ve si Gemini lo reconoce en ese cuadro O el mapa de planos dice que está (un cuadro suelto puede fallar);
+        # solo se recortan los BORDES (transiciones), nunca el medio del tramo
+        def en_mapa(tt):
+            return any(p["a"] <= tt < p["b"] and p["referente"] for p in pl)
+        marcas = [(tt, bool(v and v.get("referente")) or en_mapa(tt)) for tt, v in vs]
+        while marcas and not marcas[0][1]:
+            marcas.pop(0)
+        while marcas and not marcas[-1][1]:
+            marcas.pop()
+        if len(marcas) < 2:
             log("Verificación: descarto el tramo %.1f-%.1f (no se lo ve)" % (t["desde"], t["hasta"])); continue
-        paso = (t["hasta"] - t["desde"]) / max(1, len(marcas))
-        va, vb = mejor[0] - paso * 0.6, mejor[-1] + paso * 0.6
+        paso = (t["hasta"] - t["desde"]) / max(1, len(vs))
+        va, vb = marcas[0][0] - paso * 0.6, marcas[-1][0] + paso * 0.6
         fr = info.get("frases", [])
-        dentro = [f for f in fr if f["a"] >= max(t["desde"], va) - 0.3 and f["b"] <= min(t["hasta"], vb) + 0.3]
+        dentro = [f for f in fr if f["a"] >= max(t["desde"], va) - 0.5 and f["b"] <= min(t["hasta"], vb) + 0.5]
         if not dentro or dentro[-1]["b"] - dentro[0]["a"] < 4.5:
             log("Verificación: descarto el tramo %.1f-%.1f (se lo ve muy poco)" % (t["desde"], t["hasta"])); continue
         if dentro[0]["a"] - 0.08 > t["desde"] + 0.3 or dentro[-1]["b"] + 0.15 < t["hasta"] - 0.3:
@@ -927,7 +924,7 @@ def main(ruta_pedido):
     json.dump(pl, open(os.path.join(carpeta, "planos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     info = tramos(fr, pl, pedido["referente"], total)
     info = verificar_voz(info, fuente, pedido["referente"], carpeta)
-    info = verificar_tramos(info, fuente, pedido["referente"], carpeta)
+    info = verificar_tramos(info, fuente, pedido["referente"], carpeta, pl)
     if not info["tramos"]:
         raise RuntimeError("no hay tramos del referente en cámara: no se arma")
     g = guion(info, pl, pedido["referente"], pedido)
