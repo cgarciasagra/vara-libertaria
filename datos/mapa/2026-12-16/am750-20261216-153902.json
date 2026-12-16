@@ -1,0 +1,63 @@
+{
+"id": "am750-20261216-153902",
+"fecha": "2026-12-16T15:39:02-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 15:36",
+"resumen": "En el programa se analiza la compra de cientos de miles de hectáreas al sur de Mendoza por parte de fondos vinculados a magnates tecnológicos como Peter Thiel. La entrevista a la investigadora Valeria de Croce advierte sobre una supuesta pérdida de soberanía y recursos naturales.",
+"hablantes": [
+"el conductor Nora Beiraz",
+"el columnista David Cufre",
+"la entrevistada Valeria de Croce"
+],
+"argumentos": [
+{
+"tesis": "La compra de tierras por parte de fondos extranjeros es una pérdida de soberanía y un acto de coloniaje.",
+"quien": "Valeria de Croce",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Más de 330.000 hectáreas al sur de Mendoza",
+"Acuerdo de minerales críticos de febrero"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:21",
+"fin": "16:47",
+"quien": "Valeria de Croce",
+"cita": "Yo creo que si uno revisa más allá del histrionismo del presidente y de distintas situaciones que se dan en torno a su histrionismo, lo que viene sucediendo con la legislación, uno lo que encuentra ya no es como advirtió Cristina Fernández de Kirchner con el RIGI, el Estatuto Legal del Coloniaje, sino más bien una arquitectura legal que habilita el Coloniaje.",
+"tipo": "exageracion",
+"tema": "Soberanía nacional y leyes de inversión",
+"por_que_explota": "Inserta el relato K clásico de la 'pérdida de soberanía' y el 'coloniaje' para asustar con las inversiones extranjeras y el gobierno de Milei.",
+"respuesta_posible": "Inversión y propiedad privada traen trabajo y desarrollo, no 'coloniaje'. Dejen de proscribir el progreso.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 981.0,
+"fin_s": 1007.0,
+"clip": "clip-am750-20261216-1539-0"
+},
+{
+"inicio": "18:48",
+"fin": "19:12",
+"quien": "Valeria de Croce",
+"cita": "O sea, ahora tienen por todos lados. Y para dar vuelta a esto, ¿qué hace falta una revolución? Una revolución grande. No. No. No, ni siquiera. Porque después, por ejemplo, cuando fue la estatización de aguas argentinas o de aerolíneas, después te hacen juicio en el ciudad y te tenés que pagar. O sea, no solo lo...",
+"tipo": "indignacion",
+"tema": "Juicios internacionales y estatizaciones",
+"por_que_explota": "Muestra la desesperación de los opositores ante los fallos judiciales internacionales que castigan las expropiaciones populistas.",
+"respuesta_posible": "Claro, los juicios se pagan porque robar y expropiar sale caro. Háganse cargo de los desastres que hicieron.",
+"nota": 7,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1128.0,
+"fin_s": 1152.0,
+"clip": "clip-am750-20261216-1539-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
