@@ -1,0 +1,89 @@
+{
+"id": "rivadavia-mediodia-20261216-133225",
+"fecha": "2026-12-16T13:32:25-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 13:27",
+"resumen": "Entrevista a Agostina Villaggi sobre el inminente fallo de la Corte Suprema contra la reelección indefinida de Gildo Insfrán y la persecución política en Formosa. Luego, análisis económico sobre el swap de 20.000 millones de dólares con EE.UU., la baja del riesgo país a 899 puntos y el respaldo financiero del Tesoro estadounidense a la gestión de Caputo y Milei.",
+"hablantes": [
+"Cristina Pérez (conductora)",
+"Agostina Villaggi (diputada provincial y presidenta de la UCR Formosa)",
+"Agustín Antonetti (columnista/analista)"
+],
+"argumentos": [
+{
+"tesis": "El acuerdo financiero entre Caputo y el Tesoro norteamericano fortalece las reservas y desploma el riesgo país argentino.",
+"quien": "Agustín Antonetti",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Swap por 20.000 millones de dólares",
+"Riesgo país en 899 puntos con caída superior al 5%"
+]
+},
+{
+"tesis": "El régimen de Gildo Insfrán en Formosa es ilegítimo y persigue económicamente a cualquier dirigente opositor.",
+"quien": "Agostina Villaggi",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Gobernador con ocho mandatos consecutivos en el cargo",
+"Embargo de sueldos y ocupación de campos a opositores como Francisco Paoltroni"
+]
+}
+],
+"momentos": [
+{
+"inicio": "13:15",
+"fin": "13:50",
+"quien": "Agustín Antonetti",
+"cita": "el impacto como decíamos ya es inmediato riesgo país 899 puntos en este momento cae un poquitito más del 5% las acciones tranquilas por ahora pero bueno es una confirmación de la ayuda financiera de los Estados Unidos que se había puesto en duda por la derrota de los republicanos en las elecciones de medio término pero bueno que ahora quedan totalmente ratificadas y ya disponibles para que la Argentina enfrente el crucial año electoral con una billetera muy, muy engordada.",
+"tipo": "dato",
+"tema": "Swap de EE.UU. y desplome del riesgo país",
+"por_que_explota": "Muestra el respaldo total de EE.UU. al plan económico de Milei y Caputo, derrumbando el riesgo país abajo de los 900 puntos y desmintiendo el relato opositor del aislamiento internacional.",
+"respuesta_posible": "El mercado y el Tesoro de EE.UU. le dan la espalda al kirchnerismo: Caputo y Milei consiguen respaldo récord y desploman el riesgo país.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 795.0,
+"fin_s": 830.0,
+"clip": "clip-rivadavia-mediodia-20261216-1332-0"
+},
+{
+"inicio": "11:06",
+"fin": "11:33",
+"quien": "el columnista y Cristina Pérez",
+"cita": "acá está al revés, los bonos que vencen en el 28 y en el 29 y en el 30 son los que rinden más, ¿por qué? porque la incertidumbre del mercado está en qué va a pasar con esos pagos de la deuda que tiene comprometido en Argentina si hay un eventual cambio de gobierno. No sé qué los preocupa si es toda gente muy sensata. Exactamente. Gildo, Massa, Kicillof, Máximo Kirchner. Máximo, Cris.",
+"tipo": "chicana",
+"tema": "El pánico del mercado al regreso del kirchnerismo",
+"por_que_explota": "Deja en evidencia con ironía brutal que lo único que temen los mercados y los inversores es que vuelva a gobernar el kirchnerismo (Kicillof, Massa, Cristina o Insfrán).",
+"respuesta_posible": "Clarito: el único riesgo financiero que tiene la Argentina es que vuelvan los que la fundieron.",
+"nota": 8,
+"linea": 9,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 666.0,
+"fin_s": 693.0,
+"clip": "clip-rivadavia-mediodia-20261216-1332-1"
+},
+{
+"inicio": "01:33",
+"fin": "02:18",
+"quien": "Cristina Pérez y Agostina Villaggi",
+"cita": "Ayer el senador Francisco Paoltroni me dijo que como consecuencia de su militancia política opositora a Insfrán tuvo que cerrar sus empresas, le ocuparon los campos, le embargaron el sueldo. ¿En tu vida tuvo consecuencias la militancia política opositora a Insfrán? Sí, tiene consecuencias claramente siempre, hay consecuencias hacia uno y hacia la familia por sobre todas las cosas y siempre es con la fuente de trabajo, con la cuestión laboral, ahí es donde ellos tratan de perjudicar constantemente a la familia y a quien hace oposición, pero bueno, no hay que claudicar, no hay que bajar los brazos",
+"tipo": "indignacion",
+"tema": "Persecución y aprietes del feudo de Insfrán",
+"por_que_explota": "Expone las prácticas feudales y mafiosas del gobernador kirchnerista Insfrán contra quienes se atreven a hacerle oposición en Formosa.",
+"respuesta_posible": "La tiranía de Insfrán tiene los días contados: aprietes, despidos y violencia contra todo el que no se arrodille.",
+"nota": 8,
+"linea": 8,
+"cruce": true,
+"se_entiende_solo": true,
+"inicio_s": 93.0,
+"fin_s": 138.0,
+"clip": "clip-rivadavia-mediodia-20261216-1332-2"
+}
+],
+"modelo": "gemini-3.7-flash"
+}
