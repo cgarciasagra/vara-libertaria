@@ -1,0 +1,63 @@
+{
+ "habla": true,
+ "contexto": "El diario de Leuco, LN+, Viviana Canosa y Alfredo Leuco, noviembre de 2023 tras el balotaje.",
+ "dichos": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 34,
+   "dur": 12,
+   "texto": "¿De qué tiene miedo? Si nunca te pasó nada, hermano. ¿De dónde te tenemos miedo?",
+   "tema": "desafío a la oposición",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "La frase de Cristina desafiando y diciendo 'de qué tienen miedo' contrasta fuertemente con la asunción de Milei como presidente al que ella misma proclamó.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 843,
+   "dur": 6,
+   "texto": "Todo depende como él lo maneje. Una hiperinflación no es lo que estamos viviendo, es otra cosa.",
+   "tema": "inflación y gestión",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Alberto Fernández responsabilizando a Milei de una posible hiperinflación antes de irse, cuando su propio gobierno acumuló 140% de inflación.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 898,
+   "dur": 28,
+   "texto": "Tenemos un problema con la inflación. Negar esto es una sonsera. Es una necedad. Tenemos un problema con la inflación. Nos costó mucho ordenar la inflación, máxime cuando el dólar se volvió una carencia y llevó los precios por las nubes.",
+   "tema": "crisis inflacionaria",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Alberto reconociendo el fracaso económico de su gestión y culpando al dólar, un clásico autoengaño K.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 34,
+   "dur": 6,
+   "tipo": "frase_absurda",
+   "que_pasa": "Cristina grita al micrófono '¿De qué tienen miedo? Si nunca te pasó nada, hermano'.",
+   "por_que_da_gracia": "Usa un tono matón y coloquial en una asamblea legislativa solemne.",
+   "fuerza": 4
+  }
+ ],
+ "id": "wxD_0DTEHKU",
+ "persona": "viviana-canosa",
+ "titulo": "Cristina Kirchner proclamó a Milei como presidente; el pase entre Alfredo Leuco y Viviana Canosa",
+ "canal": "LA NACION",
+ "fecha": "2023-11-30",
+ "vistas": 53117,
+ "dur": 986,
+ "url": "https://www.youtube.com/watch?v=wxD_0DTEHKU",
+ "analizado": "2026-12-15T22:48:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

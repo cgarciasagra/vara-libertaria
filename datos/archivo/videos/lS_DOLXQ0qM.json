@@ -1,0 +1,75 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Dady Brieva en el programa Malos Pensamientos de Orlando Petinatti en Uruguay (2023).",
+ "dichos": [
+  {
+   "persona": "dady-brieva",
+   "t": 39,
+   "dur": 6,
+   "texto": "Vergüenza es ser ladrón, no robar a otra casa, pero peor es",
+   "tema": "Robar y ser ladrón",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Naturaliza el delito justificando su postura.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 53,
+   "dur": 4,
+   "texto": "Me parece que era una una una cuestión de la época, no no existía",
+   "tema": "Justificación histórica del fascismo",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Intenta justificar al peronismo minimizando su cercanía histórica con regímenes autoritarios.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 107,
+   "dur": 3,
+   "texto": "Era la construcción política de la época.",
+   "tema": "Construcción política",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Insiste en justificar la llegada de nazis a la Argentina como algo propio de la época.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 618,
+   "dur": 10,
+   "texto": "Agradezcan que nos va mal para que ustedes puedan vivir bien, agradezcan que no muerdan el brazo que le da de comer",
+   "tema": "Situación económica y agradecimiento",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Genera repudio por desmerecer la situación económica de los argentinos y atacar a los medios opositores.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "dady-brieva",
+   "t": 624,
+   "dur": 5,
+   "tipo": "tentada",
+   "que_pasa": "Dady Brieva se ríe a carcajadas diciendo 'no muerdan el brazo' en plena entrevista radial.",
+   "por_que_da_gracia": "Se ríe de su propia frase desafortunada sobre el hambre y la pobreza.",
+   "fuerza": 4
+  }
+ ],
+ "id": "lS_DOLXQ0qM",
+ "persona": "dady-brieva",
+ "titulo": "Cancelaron a Dady Brieva en Uruguay por polémicos dichos",
+ "canal": "LA NACION",
+ "fecha": "2023-08-01",
+ "vistas": 492628,
+ "dur": 924,
+ "url": "https://www.youtube.com/watch?v=lS_DOLXQ0qM",
+ "analizado": "2026-12-15T22:48:41-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

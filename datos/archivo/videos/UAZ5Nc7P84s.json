@@ -1,0 +1,162 @@
+{
+ "habla": true,
+ "contexto": "Entrevista a Dady Brieva en el programa 'Malos Pensamientos' conducido por Orlando Petinatti (2023).",
+ "dichos": [
+  {
+   "persona": "dady-brieva",
+   "t": 11,
+   "dur": 4,
+   "texto": "porque subimos el volumen del auricular",
+   "tema": "volumen del auricular",
+   "tipo": "dato",
+   "dato": "subieron el volumen del auricular",
+   "por_que_sirve": "Muestra un problema técnico absurdo al inicio de la entrevista.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 709,
+   "dur": 4,
+   "texto": "yo no soy gobierno",
+   "tema": "no ser gobierno",
+   "tipo": "defensa",
+   "dato": "niega ser parte del gobierno",
+   "por_que_sirve": "Contradice el alineamiento público del artista con el kirchnerismo.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 1955,
+   "dur": 3,
+   "texto": "para mí es el mejor jugador del mundo y",
+   "tema": "mejor jugador del mundo",
+   "tipo": "definicion",
+   "dato": "considera a Maradona el mejor",
+   "por_que_sirve": "Opinión futbolera en medio de una charla política.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 4353,
+   "dur": 2,
+   "texto": "es mujer",
+   "tema": "ser mujer",
+   "tipo": "defensa",
+   "dato": "afirma que Cristina es mujer",
+   "por_que_sirve": "Una obviedad dicha como argumento político defensivo.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 4543,
+   "dur": 4,
+   "texto": "yo soy Peronista y Zabalero me falta que me preñado",
+   "tema": "peronista y sabalero",
+   "tipo": "definicion",
+   "dato": "identidad personal",
+   "por_que_sirve": "Frase bizarra sobre su identidad política y futbolística.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 5606,
+   "dur": 2,
+   "texto": "Me morí",
+   "tema": "muerte",
+   "tipo": "furcio",
+   "dato": "dice 'me morí'",
+   "por_que_sirve": "Furcio gracioso donde se pone en el lugar del muerto.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 18567,
+   "dur": 3,
+   "texto": "Atan Fan",
+   "tema": "banda musical",
+   "tipo": "furcio",
+   "dato": "confunde nombre de banda",
+   "por_que_sirve": "Divertido furcio al nombrar una banda musical clásica.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 28424,
+   "dur": 2,
+   "texto": "el almuerzo en mi Telegram",
+   "tema": "almuerzo en Telegram",
+   "tipo": "absurdo",
+   "dato": "menciona un almuerzo por Telegram",
+   "por_que_sirve": "Confusión tecnológica bizarra típica de la edad.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 41221,
+   "dur": 2,
+   "texto": "Kirknerista",
+   "tema": "kirchnerismo",
+   "tipo": "furcio",
+   "dato": "pronuncia mal la palabra kirchnerista",
+   "por_que_sirve": "Hermoso furcio diciendo 'kirschnerista' con acento raro.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "dady-brieva",
+   "t": 5605,
+   "dur": 3,
+   "tipo": "furcio",
+   "que_pasa": "Dady Brieva dice 'me pasé de todo, me pasó, me pasó de todo... me morí'.",
+   "por_que_da_gracia": "Se confunde en vivo y da por sentado que está muerto.",
+   "fuerza": 5
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 18565,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Dady intenta nombrar a una banda y dice 'Atan Fan' en vez de Uptown Funk.",
+   "por_que_da_gracia": "El inglés rústico y el invento fonético total.",
+   "fuerza": 5
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 28422,
+   "dur": 3,
+   "tipo": "frase_absurda",
+   "que_pasa": "Habla de que 'el almuerzo en mi Telegram' y se pone serio.",
+   "por_que_da_gracia": "Mezcla la comida con una aplicación de mensajería con total naturalidad.",
+   "fuerza": 4
+  },
+  {
+   "persona": "dady-brieva",
+   "t": 41219,
+   "dur": 4,
+   "tipo": "furcio",
+   "que_pasa": "Dady dice 'kirschnerista' recontra trabado y se arma gracioso.",
+   "por_que_da_gracia": "La dificultad insólita para pronunciar la propia ideología.",
+   "fuerza": 5
+  }
+ ],
+ "id": "UAZ5Nc7P84s",
+ "persona": "dady-brieva",
+ "titulo": "Dady Brieva en #LaEntrevista",
+ "canal": "Malos Pensamientos",
+ "fecha": "2023-07-30",
+ "vistas": 55601,
+ "dur": 6504,
+ "url": "https://www.youtube.com/watch?v=UAZ5Nc7P84s",
+ "analizado": "2026-12-15T22:51:55-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
