@@ -1,0 +1,43 @@
+{
+"id": "radio10-20261216-074335",
+"fecha": "2026-12-16T07:43:35-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 07:39",
+"resumen": "El conductor de Radio 10 repasa la muerte de Maximiliano Kruger vinculada a causas de corrupción en el PAMI de Santa Cruz, apuntando contra el gobierno y generando sospechas. Luego, repasa efemérides del 2001 sobre la crisis económica.",
+"hablantes": [
+"el conductor"
+],
+"argumentos": [
+{
+"tesis": "La muerte de Maximiliano Kruger está directamente relacionada con las denuncias de corrupción en el PAMI.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Dos cartas, un video y el teléfono celular"
+]
+}
+],
+"momentos": [
+{
+"inicio": "04:13",
+"fin": "04:25",
+"quien": "el conductor",
+"cita": "porque no es que Maximiliano Kruger salía del PAM y lo atropelló un auto, es una muerte producto de estas denuncias, es a consecuencia de estas denuncias.",
+"tipo": "exageracion",
+"tema": "Muerte de funcionario de PAMI",
+"por_que_explota": "Sugiere un vínculo directo y oscuro entre una muerte y denuncias políticas para golpear al oficialismo.",
+"respuesta_posible": "Tratan de ensuciar una tragedia judicial usando operaciones políticas berretas.",
+"nota": 7,
+"linea": 5,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 253.0,
+"fin_s": 265.0,
+"clip": "clip-radio10-20261216-0743-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
