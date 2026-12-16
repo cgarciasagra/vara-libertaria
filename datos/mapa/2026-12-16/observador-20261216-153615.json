@@ -1,0 +1,64 @@
+{
+"id": "observador-20261216-153615",
+"fecha": "2026-12-16T15:36:15-03:00",
+"programa": "#Majul1079 (Luis Majul)",
+"medio": "El Observador 107.9",
+"bando": "afin",
+"conductor": "Luis Majul",
+"cuando": "el 16/12 a las 15:35",
+"resumen": "En este tramo de El Observador 107.9, el columnista repasa el pedido de procesamiento del fiscal Stornelli contra Carla Vizzotti y Hugo Sigman por la demora en la compra de vacunas de Pfizer durante la pandemia, señalando miles de muertes evitables. Luego, el programa repasa noticias económicas y de actualidad.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una oyente"
+],
+"argumentos": [
+{
+"tesis": "Se demoró deliberadamente la llegada de las vacunas de Pfizer por cuestiones ideológicas y de negocios locales",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"entre 13.000 y 19.000 muertes podrían haberse evitado",
+"causa a cargo del juez Ariel Lijo",
+"pedido de procesamiento del fiscal Stornelli contra Carla Vizzotti y Hugo Sigman"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:14",
+"fin": "10:29",
+"quien": "un columnista",
+"cita": "el dato que tiene la fiscalía, que es para mí el más grave, es que entre 13.000 y 17.000 muertes podrían haberse evitado. Fueron en ese plazo. entre 13.000 y 19.000 muertes podrían haberse evitado.",
+"tipo": "dato",
+"tema": "Miles de muertes evitables por demorar Pfizer",
+"por_que_explota": "Genera furor y bronca contra la gestión kirchnerista al cuantificar el costo en vidas humanas de sus decisiones políticas.",
+"respuesta_posible": "Jugaron con la vida de los argentinos mientras ellos se vacunaban antes en el vacunatorio VIP.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 614.0,
+"fin_s": 629.0,
+"clip": "clip-observador-20261216-1536-0"
+},
+{
+"inicio": "09:50",
+"fin": "10:10",
+"quien": "un columnista",
+"cita": "la sospecha es que se demoró deliberadamente la negociación con Pfizer yo aparte me acuerdo de eso perfectamente para favorecer estos negocios La Sputnik y la AstraZeneca Y s exactamente y la Sinopharm La China Con los socios locales. Mirá, el juez de la causa es Ariel Lijo, que tiene esta causa que es realmente una bomba.",
+"tipo": "dato",
+"tema": "Procesamiento de Vizzotti y Sigman por vacunas",
+"por_que_explota": "Indigna porque expone la priorización de negocios ideológicos y geopolíticos sobre la vida de los ciudadanos durante la pandemia.",
+"respuesta_posible": "El vacunatorio VIP y la preferencia por la Sputnik demostraron que la salud pública era un botín político.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 590.0,
+"fin_s": 610.0,
+"clip": "clip-observador-20261216-1536-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
