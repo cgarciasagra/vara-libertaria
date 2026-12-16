@@ -1092,13 +1092,13 @@ def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
     logo_v = os.path.join(m.tmp, "logo_v.png")
     PO.logo_redondo(130).save(logo_v)
     vsegs = []
-    tarjetas = ("placa", "cartel", "cta", "cierre", "logo", "fecha", "texto")
+    tarjetas = ("placa", "cartel", "cta", "cierre", "logo", "fecha", "texto", "remate")
     for i, x in enumerate(segs):
         k = (meta.get(x) or {}).get("kar")
         tipo = (meta.get(x) or {}).get("tipo") or os.path.basename(x)
         P.W, P.H = VW, VH                      # el karaoke se centra en el ancho del celular
         try:
-            sub_f = original(k[0], k[1], k[2], size=80, y=1290) if k else "null"
+            sub_f = original(k[0], k[1], k[2], size=80, y=1500) if k else "null"   # debajo del pecho (modo pauta) y arriba de los botones
         finally:
             P.W, P.H = W, H
         out = os.path.join(m.tmp, "v%02d.mp4" % i)

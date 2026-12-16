@@ -221,7 +221,7 @@ def elegir_cuadro(video, descripcion, n=8, retrato=False):
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         if retrato:   # placa: foto vertical, la cara arriba al centro con los hombros (en proporciones de un cuadro 16:9)
             bw = (x1 - x0)
-            w = min(1.0, max(0.12, bw * 2.6))
+            w = min(1.0, max(0.12, bw * 2.2))       # angosto: que no entre el compañero de al lado
             h = min(1.0, w * 16 / 9 * 1.35)
             x = max(0.0, min(1 - w, cx - w / 2)); y = max(0.0, min(1 - h, y0 - (y1 - y0) * 0.45))
             return segs[k], (x, y, w, h)
@@ -354,7 +354,13 @@ def recortar_persona(im):
     import numpy as np, cv2
     from rembg import remove, new_session
     if "s" not in _SES:
-        _SES["s"] = new_session("u2net_human_seg")
+        for modelo in ("birefnet-portrait", "isnet-general-use", "u2net_human_seg"):   # el mejor que haya
+            try:
+                _SES["s"] = new_session(modelo)
+                print("recorte: modelo %s" % modelo)
+                break
+            except Exception as e:
+                print("recorte: %s no disponible (%s)" % (modelo, str(e)[:80]))
     rgba = remove(im.convert("RGB"), session=_SES["s"])
     a = np.array(rgba)[:, :, 3]
     m = (a > 100).astype("uint8")
