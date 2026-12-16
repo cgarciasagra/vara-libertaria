@@ -1,0 +1,73 @@
+{
+"id": "rivadavia-mediodia-20261216-130829",
+"fecha": "2026-12-16T13:08:29-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 13:07",
+"resumen": "En este tramo se cubre la tensión en el Congreso por el quórum y las leyes clave del gobierno, un informe sobre las declaraciones del sindicalista Palazzo respecto al paro de la CGT, y una entrevista a la dirigente radical Agostina Villagui sobre la demanda contra la reelección indefinida en Formosa.",
+"hablantes": [
+"Cristina Pérez (conductora)",
+"Pablo Lugano (columnista/cronista en el móvil)",
+"José Luis Palazzo (entrevistado/sindicalista)",
+"Agostina Villagui (entrevistada/diputada UCR Formosa)"
+],
+"argumentos": [
+{
+"tesis": "El paro de la CGT es insuficiente y se esperan medidas más duras contra el país.",
+"quien": "José Luis Palazzo",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"paro de 4 horas propuesto por la central obrera",
+"medida de fuerza el 21 de diciembre"
+]
+},
+{
+"tesis": "La perpetuidad de Gildo Insfrán en Formosa es inconstitucional y contrasta con otros distritos.",
+"quien": "Agostina Villagui",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"un gobernador que lleva ocho mandatos consecutivos en el cargo",
+"reforma de la Constitución Nacional en el 94"
+]
+}
+],
+"momentos": [
+{
+"inicio": "18:42",
+"fin": "19:54",
+"quien": "Agostina Villagui",
+"cita": "En el caso de Formosa es totalmente distinto. Nosotros veníamos de una constitución que permitía una reelección indefinida con un gobernador que lleva ocho mandatos consecutivos en el cargo",
+"tipo": "dato",
+"tema": "Demanda contra la reelección indefinida de Gildo Insfrán",
+"por_que_explota": "Expone el modelo feudal de Gildo Insfrán en Formosa frente a los argumentos ridículos de su defensa.",
+"respuesta_posible": "Insfrán transformó Formosa en su estancia feudal y la justicia tiene que ponerle fin de una vez por todas.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1122.0,
+"fin_s": 1194.0,
+"clip": "clip-rivadavia-mediodia-20261216-1308-0"
+},
+{
+"inicio": "13:10",
+"fin": "13:42",
+"quien": "José Luis Palazzo",
+"cita": "Claro que aspirábamos a una medida de fuerza mucho más contundente y mucho más adelantada en el tiempo, no un día 21 de diciembre. Al menos empieza con eso y esperemos que sea el puntapié inicial de medidas mucho más duras.",
+"tipo": "indignacion",
+"tema": "Paro de la CGT y medidas sindicales",
+"por_que_explota": "Muestra la voracidad de los gremialistas que nunca están conformes con las medidas de fuerza contra el gobierno y buscan complicar las Fiestas.",
+"respuesta_posible": "Los sindicalistas extorsionan siempre, no les importan los argentinos ni las Fiestas, solo quieren voltear al Gobierno.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 790.0,
+"fin_s": 822.0,
+"clip": "clip-rivadavia-mediodia-20261216-1308-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
