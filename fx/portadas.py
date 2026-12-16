@@ -288,7 +288,8 @@ def _cuadro_de(parte, defecto, cat, cat_video):
     (o no hay clip), los otros videos donde aparece."""
     desc = parte.get("expresion") or parte.get("que_se_ve") or defecto
     if parte.get("persona"):
-        desc = "%s — %s" % (parte["persona"], desc)
+        gen = parte.get("genero") or genero_de(parte["persona"])
+        desc = "%s%s — %s" % (parte["persona"], (" (un HOMBRE)" if gen == "hombre" else " (una MUJER)" if gen == "mujer" else ""), desc)
     rutas = []
     if parte.get("clip"):
         try:
@@ -308,27 +309,51 @@ def _cuadro_de(parte, defecto, cat, cat_video):
             continue
         e = e or (1.0, None)
         im = cuadro(r, e[0], e[1])
-        if parte.get("persona") and not es_la_persona(im, parte["persona"]):
+        if parte.get("persona") and not es_la_persona(im, parte["persona"], parte.get("genero")):
             print("portada: el recorte de %s no es esa persona, pruebo otro video" % parte["persona"])
             continue
         return im
     return None
 
 
-def es_la_persona(im, persona):
-    """Control: ¿la persona del centro del recorte es 'persona'? (dueño 15/12: salió la compañera en vez de Duggan)."""
+_GENERO = {}
+
+
+def genero_de(persona):
+    """'hombre' o 'mujer' según el nombre (Gemini, solo texto; se guarda)."""
+    from fx import ia
+    from vl.comun import cfg
+    if persona in _GENERO:
+        return _GENERO[persona]
+    try:
+        j, _ = ia.llamar(cfg(), [{"text": '¿"%s" es un hombre o una mujer? JSON: {"genero": "hombre"|"mujer"}' % persona}],
+                         tipo="texto", temperatura=0, timeout=40)
+        if isinstance(j, list):
+            j = j[0]
+        _GENERO[persona] = j.get("genero")
+    except Exception:
+        _GENERO[persona] = None
+    return _GENERO[persona]
+
+
+def es_la_persona(im, persona, genero=None):
+    """Control (dueño 15/12: salió la compañera en vez de Duggan): la persona del centro del recorte tiene que ser del
+    mismo género que la pedida. Se pregunta qué se VE (hombre o mujer), no si 'es' alguien que la IA no conoce."""
     import base64, io
     from fx import ia
     from vl.comun import cfg
+    genero = genero or genero_de(persona)
+    if genero not in ("hombre", "mujer"):
+        return True
     try:
         b = io.BytesIO(); im.convert("RGB").save(b, "JPEG", quality=85)
         j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
-                                 {"text": ("¿La persona principal, en el centro de esta imagen, puede ser %s? Fijate al menos que coincida "
-                                           "si es hombre o mujer según el nombre y la edad aproximada. JSON: {\"es\": true|false, \"por_que\": \"...\"}") % persona}],
-                              tipo="texto", temperatura=0.1, timeout=60)
+                                 {"text": 'La persona más grande y centrada de esta imagen, ¿es un hombre o una mujer? JSON: {"ve": "hombre"|"mujer"|"nadie"}'}],
+                              tipo="texto", temperatura=0, timeout=60)
         if isinstance(j, list):
             j = j[0]
-        return bool(j.get("es", True))
+        print("es_la_persona: pedida %s (%s), se ve %s" % (persona, genero, j.get("ve")))
+        return j.get("ve") == genero
     except Exception as e:
         print("es_la_persona: %s" % str(e)[:100])
         return True
