@@ -1,0 +1,62 @@
+{
+"id": "radio10-20261216-072246",
+"fecha": "2026-12-16T07:22:46-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 07:19",
+"resumen": "En este tramo de Radio 10, el conductor y sus columnistas repasan la actualidad económica destacando el acuerdo de swap con EE.UU. y el desembolso del FMI, pero intentan minimizar el logro económico instalando dudas y cuestionando la sostenibilidad del plan financiero del gobierno.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El acuerdo financiero con Estados Unidos y el FMI está condicionado y no resuelve los problemas estructurales.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"desembolso de 900 millones de dólares",
+"pago de deuda de más de 4.300 millones de dólares en enero"
+]
+}
+],
+"momentos": [
+{
+"inicio": "06:32",
+"fin": "07:34",
+"quien": "el conductor",
+"cita": "El gobierno sacó a relucir algunos anuncios después de la reunión que mantuvo ayer en Luis Caputo con el secretario del tesoro de los Estados Unidos. Scott Besen anduvo en Miami la comitiva argentina, volvió a pasar la gorra y se llevó, si se quiere, dos declaraciones concretas de parte del secretario del tesoro de los Estados Unidos y una y deja una nueva promesa el ministro de Economía.",
+"tipo": "chicana",
+"tema": "Negociaciones económicas con Estados Unidos y Caputo",
+"por_que_explota": "Minimiza los logros de la gestión de Caputo utilizando términos despectivos como 'pasar la gorra' para restarle seriedad al respaldo financiero internacional.",
+"respuesta_posible": "El gobierno no pasa la gorra, consigue respaldos sólidos porque hay confianza en el plan fiscal y el ordenamiento macroeconómico.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 392.0,
+"fin_s": 454.0,
+"clip": "clip-radio10-20261216-0722-0"
+},
+{
+"inicio": "07:37",
+"fin": "08:14",
+"quien": "el conductor",
+"cita": "Claro, el gobierno ya lo contaba como renovado. Esa es SWAP formaba parte de esa mega bazooka de 125.000 millones de dólares de la que viene hablando el presidente Javier Milay más allá de que esos números luego cuando los peinamos no son tal cosa.",
+"tipo": "contradiccion",
+"tema": "Renovación del swap y dudas sobre los números",
+"por_que_explota": "Busca instalar que los anuncios oficiales son relatos inflados o falsos respecto a los montos y acuerdos alcanzados.",
+"respuesta_posible": "Los datos están confirmados por organismos oficiales y los mercados responden positivamente a la baja del riesgo país.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 457.0,
+"fin_s": 494.0,
+"clip": "clip-radio10-20261216-0722-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
