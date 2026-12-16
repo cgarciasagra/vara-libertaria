@@ -1,0 +1,88 @@
+{
+ "habla": true,
+ "contexto": "Entrevista de formato ping pong al gobernador Axel Kicillof realizada por Gelatina en la provincia de Buenos Aires",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 8,
+   "dur": 4,
+   "texto": "El otro día conté los de este año, 160.",
+   "tema": "Cantidad de mates recibidos",
+   "tipo": "dato",
+   "dato": "160 mates en campaña",
+   "por_que_sirve": "Muestra una cifra insólita y cotidiana de campaña política que sirve para contrastar con problemas de gestión",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 22,
+   "dur": 2,
+   "texto": "No, La Plata, ahora vivo en La Plata.",
+   "tema": "Lugar de residencia",
+   "tipo": "dato",
+   "dato": "Vive en La Plata",
+   "por_que_sirve": "Demuestra la desconexión o las respuestas automáticas sobre el conurbano y los municipios",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 33,
+   "dur": 3,
+   "texto": "Trabajar, macrismo... no pega, no va.",
+   "tema": "Juicio al macrismo",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Frase dogmática y despectiva hacia la oposición que se presta para chicanas de archivo",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 41,
+   "dur": 4,
+   "texto": "No, no, hay que ganar estas elecciones decisivas, se juega muchísimo.",
+   "tema": "Importancia de las elecciones",
+   "tipo": "prediccion",
+   "dato": "",
+   "por_que_sirve": "Refleja la dramatización típica kirchnerista de las elecciones como si fuera el fin del mundo",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 47,
+   "dur": 5,
+   "texto": "Ehhh hola ¿Cómo andás? No, no, ¿qué qué hacemos? ¿Qué hacemos? Ayuda, cada tanto hay que invocarlo a Néstor.",
+   "tema": "Mensaje imaginario a Néstor Kirchner",
+   "tipo": "chicana",
+   "dato": "",
+   "por_que_sirve": "Muestra un diálogo absurdo pidiendo ayuda a Néstor Kirchner con tono cómico y suplicante",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 47,
+   "dur": 6,
+   "tipo": "frase_absurda",
+   "que_pasa": "Kicillof simula hablarle a Néstor Kirchner diciendo 'ehh hola cómo andás, ayuda, cada tanto hay que invocarlo'",
+   "por_que_sirve": "Es desopilante ver a un gobernador admitir que invoca fantasmas políticos pidiendo ayuda",
+   "por_que_da_gracia": "La naturalidad con la que dice que invoca a Néstor para pedir ayuda",
+   "fuerza": 4
+  }
+ ],
+ "id": "gV0Ztj-mq9Y",
+ "persona": "axel-kicillof",
+ "titulo": "PING PONG CON EL GOBERNADOR DE LA PROVINCIA DE BUENOS AIRES AXEL KICILLOF 🚗",
+ "canal": "GELATINA",
+ "fecha": "2023-07-22",
+ "vistas": 365910,
+ "dur": 56,
+ "url": "https://www.youtube.com/watch?v=gV0Ztj-mq9Y",
+ "analizado": "2026-12-16T15:16:20-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

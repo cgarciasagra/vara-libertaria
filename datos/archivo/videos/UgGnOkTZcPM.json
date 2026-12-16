@@ -1,0 +1,93 @@
+{
+ "habla": true,
+ "contexto": "Axel Kicillof abre las sesiones ordinarias bonaerenses en la Legislatura provincial (marzo de 2023).",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 0,
+   "dur": 4,
+   "texto": "En términos de ocupación estamos recuperando lo que se llevaron el neoliberalismo y la pandemia.",
+   "tema": "ocupación y empleo",
+   "tipo": "acusacion",
+   "dato": "recuperación de empleo post neoliberalismo y pandemia",
+   "por_que_sirve": "Le echa la culpa al gobierno anterior y a la pandemia de la situación laboral.",
+   "fuerza": 2,
+   "se_ve": false
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 5,
+   "dur": 17,
+   "texto": "El 2019 el desempleo se ubica... el 19 se ubicaba en el 11,6% en la provincia...",
+   "tema": "desempleo en 2019",
+   "tipo": "dato",
+   "dato": "desempleo del 11,6% en 2019",
+   "por_que_sirve": "Muestra datos de la gestión anterior para comparar con la suya.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 43,
+   "dur": 8,
+   "texto": "La educación es, fue y será una prioridad absoluta durante nuestra gestión.",
+   "tema": "educación como prioridad",
+   "tipo": "defensa",
+   "dato": "prioridad absoluta en educación",
+   "por_que_sirve": "Promesa de gestión y defensa de políticas educativas frente a críticas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 101,
+   "dur": 28,
+   "texto": "El que tiene recursos familiares puede contratar un profesor, si fuera esta su preocupación. Sabemos que el camino no es fácil y se va a necesitar no menos esfuerzo, no regalarle nada a nadie, sino más esfuerzo.",
+   "tema": "esfuerzo y recursos educativos",
+   "tipo": "definicion",
+   "dato": "esfuerzo personal frente a recursos",
+   "por_que_sirve": "Frase sobre el esfuerzo que puede usarse para contrastar con políticas de asistencia.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 6,
+   "dur": 3,
+   "tipo": "trabada",
+   "que_pasa": "Kicillof se acomoda el pelo, duda, se traba al leer y se corrige varias veces.",
+   "por_que_da_gracia": "Muestra la dificultad para leer el discurso sin trabarse y su torpeza corporal.",
+   "fuerza": 4
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 24,
+   "dur": 9,
+   "tipo": "trabada",
+   "que_pasa": "Kicillof se confunde con la cantidad de universidades, se contradice en vivo y se corrige solo diciendo 'no, que ya alcanza, ¿no?'.",
+   "por_que_da_gracia": "El papelón de contradecirse a sí mismo leyendo y dudar en voz alta frente a toda la Legislatura.",
+   "fuerza": 5
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 102,
+   "dur": 6,
+   "tipo": "trabada",
+   "que_pasa": "Kicillof se traba repetidas veces diciendo 'el lugar... perdón... el que tiene recursos... si fuera esta su...' enredándose con las palabras.",
+   "por_que_da_gracia": "Se enrosca tanto en su propia lectura que pierde el hilo y pide perdón en medio de un discurso formal.",
+   "fuerza": 4
+  }
+ ],
+ "id": "UgGnOkTZcPM",
+ "persona": "axel-kicillof",
+ "titulo": "Axel Kicillof hace del ridículo durante el discurso por su falta de capacidad para la lectura.",
+ "canal": "ANDROMEDA",
+ "fecha": "2023-03-14",
+ "vistas": 32002,
+ "dur": 100,
+ "url": "https://www.youtube.com/watch?v=UgGnOkTZcPM",
+ "analizado": "2026-12-16T15:18:18-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Axel Kicillof hablando en un acto político sobre soberanía energética y Vaca Muerta.",
+ "dichos": [
+  {
+   "persona": "axel-kicillof",
+   "t": 0,
+   "dur": 7,
+   "texto": "Necesitamos que la energía juegue para la soberanía nacional.",
+   "tema": "Soberanía energética",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Se puede contraponer con la situación energética actual y las políticas de privatización o desregulación del sector.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "axel-kicillof",
+   "t": 10,
+   "dur": 11,
+   "texto": "No porque apareció petróleo en Vaca Muerta, sino que la vaca estaba muerta antes de que Cristina recuperara YPF.",
+   "tema": "YPF y Vaca Muerta",
+   "tipo": "dato",
+   "dato": "Vaca Muerta antes de YPF",
+   "por_que_sirve": "Contiene un furcio célebre ('la vaca estaba muerta') que confunde el nombre del yacimiento y sirve para ridiculizar el relato económico kirchnerista sobre la estatización.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "axel-kicillof",
+   "t": 12,
+   "dur": 6,
+   "tipo": "furcio",
+   "que_pasa": "Kicillof dice eufórico 'la vaca estaba muerta' en lugar de referirse a Vaca Muerta.",
+   "por_que_da_gracia": "El fallido literal sobre una vaca muerta hablando de hidrocarburos es un clásico involuntario perfecto para el humor político.",
+   "fuerza": 5
+  }
+ ],
+ "id": "beAh1kiWKMw",
+ "persona": "axel-kicillof",
+ "titulo": "Axel Kicillof:  \"La VACA estaba muerta antes que CRISTINA recuperara YPF\" #shortsvideo #shortvideo",
+ "canal": "ACA ESTA!",
+ "fecha": "2023-03-12",
+ "vistas": 53737,
+ "dur": 22,
+ "url": "https://www.youtube.com/watch?v=beAh1kiWKMw",
+ "analizado": "2026-12-16T15:17:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
