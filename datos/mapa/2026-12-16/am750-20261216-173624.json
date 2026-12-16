@@ -1,0 +1,79 @@
+{
+"id": "am750-20261216-173624",
+"fecha": "2026-12-16T17:36:24-03:00",
+"programa": "la tarde de la AM 750",
+"medio": "AM 750",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 17:33",
+"resumen": "Editorial furibundo del conductor contra el gobierno de Javier Milei, criticando la situación económica, la deuda con el FMI, los despidos y amenazando con revisar las cuentas y enviar funcionarios a la cárcel si vuelve el peronismo.",
+"hablantes": [
+"el conductor",
+"un columnista"
+],
+"argumentos": [
+{
+"tesis": "El gobierno actual está destruyendo la economía, generando despidos y aumentando la pobreza mientras busca impunidad.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"32.000 unidades productivas perdidas en tres años",
+"la canasta básica de pobreza está en un millón setecientos mil pesos"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:21",
+"fin": "16:55",
+"quien": "el conductor",
+"cita": "Si ganan el peronismo, lo primero que quiero es que revisemos las cuentas, eh? Que nos sentemos o ganen quien gane, no sé si ganan a la izquierda, ponéle. Acá quiero que llaman al fondo monetario y le digan, papi, nosotros ésta nos la contrajimos, eh? Esta deuda no es nuestra.",
+"tipo": "amenaza",
+"tema": "Desconocimiento de la deuda externa",
+"por_que_explota": "Amenaza institucionalmente con desconocer acuerdos financieros internacionales, generando incertidumbre económica.",
+"respuesta_posible": "La irresponsabilidad fiscal del kirchnerismo nos dejó al borde del abismo; los compromisos se honran.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 981.0,
+"fin_s": 1015.0,
+"clip": "clip-am750-20261216-1736-0"
+},
+{
+"inicio": "00:20",
+"fin": "00:46",
+"quien": "el conductor",
+"cita": "cuando tenés un presidente que se va como siempre, que deja el Senado liberado, porque claro, le tiene miedo, porque es tan cagón que le tiene miedo a Villarroel, deja acá la tía Bullrich armando todo ese entramado que ella quiere, porque quiere ver si el loquito en algún momento se cae y ella puede llegar a ser presidenta de los argentinos.",
+"tipo": "pelea",
+"tema": "Ataque personal al presidente y ministros",
+"por_que_explota": "Insulta directamente al presidente tratándolo de cagón y cuestiona a Patricia Bullrich con tono despectivo.",
+"respuesta_posible": "El conductor enfurecido insulta sin argumentos sólidos, puro relato opositor desesperado.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 20.0,
+"fin_s": 46.0,
+"clip": "clip-am750-20261216-1736-1"
+},
+{
+"inicio": "09:27",
+"fin": "10:04",
+"quien": "el conductor",
+"cita": "Bueno, en un con gobierno tuvo tanto poder como este. Es increíble, pero se alinearon los planetas. Creo que tiene hasta más poder que Macri. Le dejaron todo.",
+"tipo": "indignacion",
+"tema": "Poder acumulado del gobierno actual",
+"por_que_explota": "El propio medio opositor reconoce que el gobierno tiene respaldo y poder, intentando asustar a su audiencia.",
+"respuesta_posible": "Gobernamos con legitimidad democrática y el apoyo de la gente que quiere un cambio real.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 567.0,
+"fin_s": 604.0,
+"clip": "clip-am750-20261216-1736-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
