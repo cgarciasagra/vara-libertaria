@@ -353,9 +353,31 @@ def verificar_tramos(info, fuente, referente, carpeta):
         vs = [(tt, res.get(n)) for n, kk, tt, _ in cuadros if kk == k]
         if all(v is None for _, v in vs):
             nuevos.append(t); continue
-        si = [(tt, v) for tt, v in vs if v and v.get("referente")]
-        if len(si) < max(2, int(0.75 * len(vs))):
+        # se recorta a la parte donde se lo ve (bordes con transiciones o planos de otros afuera)
+        marcas = [(tt, bool(v and v.get("referente"))) for tt, v in vs]
+        mejor, cur = [], []
+        for tt, ok in marcas:
+            if ok:
+                cur.append(tt)
+            else:
+                if len(cur) > len(mejor):
+                    mejor = cur
+                cur = []
+        if len(cur) > len(mejor):
+            mejor = cur
+        if len(mejor) < 2:
             log("Verificación: descarto el tramo %.1f-%.1f (no se lo ve)" % (t["desde"], t["hasta"])); continue
+        paso = (t["hasta"] - t["desde"]) / max(1, len(marcas))
+        va, vb = mejor[0] - paso * 0.6, mejor[-1] + paso * 0.6
+        fr = info.get("frases", [])
+        dentro = [f for f in fr if f["a"] >= max(t["desde"], va) - 0.3 and f["b"] <= min(t["hasta"], vb) + 0.3]
+        if not dentro or dentro[-1]["b"] - dentro[0]["a"] < 4.5:
+            log("Verificación: descarto el tramo %.1f-%.1f (se lo ve muy poco)" % (t["desde"], t["hasta"])); continue
+        if dentro[0]["a"] - 0.08 > t["desde"] + 0.3 or dentro[-1]["b"] + 0.15 < t["hasta"] - 0.3:
+            log("Verificación: tramo %.1f-%.1f recortado a %.1f-%.1f (donde se lo ve)" % (t["desde"], t["hasta"], dentro[0]["a"], dentro[-1]["b"]))
+            t["desde"], t["hasta"] = round(dentro[0]["a"] - 0.08, 2), round(dentro[-1]["b"] + 0.15, 2)
+            t["texto"] = " ".join(f["texto"] for f in dentro)
+        si = [(tt, v) for tt, v in vs if v and v.get("referente") and t["desde"] - 0.5 <= tt <= t["hasta"] + 0.5]
         t["cajas"] = [[round(tt, 2), v.get("caja"), int(v.get("otros") or 0)] for tt, v in si if v.get("caja")]
         nuevos.append(t)
     info["tramos"] = nuevos
@@ -466,6 +488,7 @@ Devolvé SOLO JSON:
    "imagenes": [{{"plano_desde": <seg> }} o {{"toma": "<persona-slug de la lista T>", "gris": true|false}}],
    "placa": null o {{"titulo": "<NOMBRE>", "cuerpo": "<rol tal como se dijo>", "fuente": "<programa y fecha>"}},
    "sello": null o "<1 a 3 palabras, ej. ¿EN SERIO?>"}}],
+ "victimas": ["<nombre completo de CADA víctima de delitos nombrada en la nota (para NO nombrarla)>"],
  "portada": {{"pregunta": "<1 a 3 palabras, amarillo gigante, irónico>", "lineas": ["<línea 2>", "<línea 3>"],
    "sello": "<1 palabra para el sello rojo>", "atras": "<persona-slug de la lista T que va atrás, o vacío>"}}}}
 
@@ -499,7 +522,31 @@ def guion(info, pl, referente, pedido):
                                                  for h in info["huecos_textuales"]], ensure_ascii=False),
                               personas=json.dumps(info.get("personas", []), ensure_ascii=False), planos=tp, formato=leer_formato()[:9000])
     g = gemini_json([{"text": txt}])
+    limpiar_guion(g)
     log("Guion: %d bloques · título: %s" % (len(g.get("bloques", [])), g.get("titulo")))
+    return g
+
+
+VICTIMA = re.compile(r"v[ií]ctima|asesinad|matad|vecin[oa]|jubilad|baleado|herid|muert|fallec", re.I)
+
+
+def limpiar_guion(g):
+    """Regla dura (no depende de que la IA la cumpla): sin nombres de víctimas en la voz ni en placas, y sin placas de víctimas."""
+    nombres = [n.strip() for n in (g.get("victimas") or []) if isinstance(n, str) and len(n.strip()) > 3]
+    for b in g.get("bloques", []):
+        for n in sorted(nombres, key=len, reverse=True):
+            partes = [re.escape(x) for x in n.split() if len(x) > 2]
+            if not partes:
+                continue
+            patron = re.compile(r"\b" + r"\s+".join(partes) + r"\b", re.I)
+            if patron.search(b.get("voz", "")):
+                b["voz"] = patron.sub("un vecino", b["voz"])
+                log("Guion: saqué el nombre de una víctima de la voz")
+        pc = b.get("placa")
+        if pc and (VICTIMA.search(" ".join(str(pc.get(k, "")) for k in ("titulo", "cuerpo"))) or
+                   any(n.split()[-1].lower() in str(pc.get("titulo", "")).lower() for n in nombres if n.split())):
+            b["placa"] = None
+            log("Guion: saqué una placa sobre una víctima")
     return g
 
 
@@ -659,7 +706,7 @@ def bloque_vara(b, br, tomas):
                 lado = max(ymax - ymin, (xmax - xmin) * 9 / 16)
                 zz = max(1.0, min(2.4, 0.55 / max(0.05, lado)))
                 if p.get("tipo") == "foto":         # placas de otros canales: siempre cerca de la cara, sin sus textos
-                    zz = max(zz, 1.9)
+                    zz = min(1.9, max(zz, 1.5))
                     cy = min(cy, 0.5)
                 z0, z1 = (zz, zz * 1.12) if random.random() < 0.5 else (zz * 1.12, zz)
                 x0, x1, y0 = cx - 0.02, cx + 0.02, cy
@@ -680,6 +727,31 @@ def bloque_vara(b, br, tomas):
         else:
             vis = [dict(tipo="negro")]
     d = dict(tipo="vara", voz=b["id"], texto=b["voz"], visual=vis)
+    if b.get("placa"):
+        # la placa va SOLO sobre la imagen de esa persona: un plano del programa que la muestre o su toma de archivo
+        apellido = (str(b["placa"].get("titulo", "")).split() or [""])[-1].lower()
+        suya = None
+        if apellido:
+            pp = [p for p in br if apellido in (p.get("describe") or "").lower()]
+            if pp:
+                p = pp[0]
+                suya = dict(tipo="mov", desde=p["a"] + 0.1, z0=1.5, z1=1.6, x0=0.5, x1=0.5, y0=0.42, peso=1, gris=True)
+                suj = p.get("sujeto")
+                if suj and len(suj) == 4:
+                    suya.update(x0=(suj[1] + suj[3]) / 2000.0, x1=(suj[1] + suj[3]) / 2000.0 + 0.01,
+                                y0=min(0.5, (suj[0] + suj[2]) / 2000.0 / 0.72))
+            else:
+                for per in tomas:
+                    if apellido in per:
+                        suya = dict(tipo="toma", archivo="tomas_hd/%s__%s.mp4" % (per, random.choice(tomas[per])), z0=1.3,
+                                    z1=1.35, x0=0.5, x1=0.5, y0=0.4, y1=0.4, peso=1, gris=(per != "javier-milei"))
+                        break
+        if suya is None:
+            log("Montaje: no hay imagen de '%s': va sin placa (nunca sobre otra cara)" % b["placa"].get("titulo"))
+            b["placa"] = None
+        else:
+            vis.insert(0, suya)
+            d["visual"] = vis[:4]
     if b.get("placa"):
         pc = b["placa"]
         d["placas"] = [dict(titulo=pc.get("titulo", ""), cuerpo=pc.get("cuerpo", ""), fuente=pc.get("fuente", ""),
