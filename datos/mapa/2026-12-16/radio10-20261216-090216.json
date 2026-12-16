@@ -1,0 +1,64 @@
+{
+"id": "radio10-20261216-090216",
+"fecha": "2026-12-16T09:02:16-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 08:58",
+"resumen": "En Radio 10, el conductor entrevista a Pedro Salas sobre la crisis de la fábrica de maquinaria agrícola Pauni y su posible reconversión hacia Vaca Muerta. También hay segmentos de humor y lectura de mensajes de oyentes.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"el entrevistado Pedro Salas",
+"un oyente"
+],
+"argumentos": [
+{
+"tesis": "La política económica y la apertura del gobierno actual provocan la crisis de la industria nacional de maquinaria.",
+"quien": "Pedro Salas",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"aumento del 1.000% el gasoil",
+"crisis de las empresas Pauni, Vasalli y Agro"
+]
+}
+],
+"momentos": [
+{
+"inicio": "16:20",
+"fin": "16:36",
+"quien": "el entrevistado Pedro Salas",
+"cita": "Desgraciadamente es una política errática si le podemos decir así por parte del gobierno nacional de Milei ha hecho que todas las empresas agrícola y de maquinaria hayan estado en crisis.",
+"tipo": "indignacion",
+"tema": "Crítica a la apertura económica y la crisis industrial",
+"por_que_explota": "Apunta directamente contra el modelo económico de Milei afectando a la industria nacional y generando preocupación por el empleo.",
+"respuesta_posible": "La industria debe competir y dejar de vivir de privilegios y proteccionismo eterno a costa del consumidor.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 980.0,
+"fin_s": 996.0,
+"clip": "clip-radio10-20261216-0902-0"
+},
+{
+"inicio": "14:50",
+"fin": "15:07",
+"quien": "el entrevistado Pedro Salas",
+"cita": "Nos encontramos con una hiperinflación de costos donde vos simplemente miras el surtidor, gato, de lo que se gastaba en gasoil hace 3 años exactamente a hoy y vemos que aumentó el 1.000% el gasoil solamente.",
+"tipo": "exageracion",
+"tema": "Aumento desmedido de costos y combustibles",
+"por_que_explota": "Genera indignación en la audiencia opositora al atribuir un 1000% de aumento en el gasoil a la gestión actual.",
+"respuesta_posible": "El gasoil aumentó por la recomposición de precios relativos tras años de un barril criollo ficticio y subsidios insostenibles que pagaba toda la sociedad.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 890.0,
+"fin_s": 907.0,
+"clip": "clip-radio10-20261216-0902-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
