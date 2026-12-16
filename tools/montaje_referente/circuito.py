@@ -847,7 +847,8 @@ def portada(fuente, pl, g, referente, destino):
 
 # ------------------------------------------------------------------ 6. control y mail
 PEDIDO_CONTROL = """Son cuadros de un video de Vara Libertaria, numerados. Reglas: en los tramos con una persona en un estudio
-de TV hablando a cámara tiene que verse SOLO a {nombre} (foto de referencia arriba), nunca a otros panelistas; no se
+de TV hablando a cámara tiene que verse SOLO a {nombre} (foto de referencia arriba), nunca a otros panelistas (las tomas
+de políticos fuera del estudio, en gris o color, son imágenes NUESTRAS y están bien); no se
 tiene que ver el zócalo/franja ROJA del canal abajo (con su logo o titular); OJO: los subtítulos grandes en letras
 blancas/amarillas con borde negro son NUESTROS y están bien, no los marques; tampoco el logo redondo arriba a la izquierda;
 las placas de texto (recuadro negro con título amarillo) no pueden tapar una cara; las caras tienen que verse completas. Devolvé SOLO JSON: {{"ok": true|false, "problemas": ["cuadro N: <qué está mal>"]}}"""
