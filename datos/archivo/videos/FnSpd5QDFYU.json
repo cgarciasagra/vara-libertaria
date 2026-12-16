@@ -1,0 +1,72 @@
+{
+ "habla": true,
+ "contexto": "Recopilación de archivo y actos públicos de Cristina Fernández de Kirchner (La Nación, 2023).",
+ "dichos": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 6,
+   "dur": 2,
+   "texto": "Muy buen día.",
+   "tema": "Saludo matutino",
+   "tipo": "chicana",
+   "dato": null,
+   "por_que_sirve": "Se puede usar como contraste con situaciones caóticas de la economía o críticas al kirchnerismo.",
+   "fuerza": 1,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 16,
+   "dur": 6,
+   "texto": "¿Qué clase de día es hoy?",
+   "tema": "Pregunta retórica en acto",
+   "tipo": "chicana",
+   "dato": null,
+   "por_que_sirve": "Útil para reaccionar irónicamente ante noticias económicas negativas o aumentos de precios.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 27,
+   "dur": 5,
+   "texto": "No se imaginan las ganas que tenía de volver a verlos.",
+   "tema": "Retorno a la escena política",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "Sirve para ironizar sobre su presencia constante en la política o supuestos regresos cíclicos.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "cristina-kirchner",
+   "t": 1,
+   "dur": 3,
+   "tipo": "gesto",
+   "que_pasa": "Cristina Kirchner arranca diciendo 'Hola' de manera informal en un video casero.",
+   "por_que_da_gracia": "El contraste entre su figura solemne y la simulación de un video de TikTok juvenil.",
+   "fuerza": 3
+  },
+  {
+   "persona": "cristina-kirchner",
+   "t": 12,
+   "dur": 2,
+   "tipo": "gesto",
+   "que_pasa": "Saluda con un 'Hola, ¿qué tal?' con tono alegre y festivo.",
+   "por_que_da_gracia": "Se presta para usar como sticker o meme de reacción cortada abruptamente.",
+   "fuerza": 3
+  }
+ ],
+ "id": "FnSpd5QDFYU",
+ "persona": "cristina-kirchner",
+ "titulo": "Cristina Kirchner se abrió una cuenta de TikTok: \"Hola, ¿qué tal?",
+ "canal": "LA NACION",
+ "fecha": "2023-09-25",
+ "vistas": 37500,
+ "dur": 33,
+ "url": "https://www.youtube.com/watch?v=FnSpd5QDFYU",
+ "analizado": "2026-12-16T11:31:39-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
