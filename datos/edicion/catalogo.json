@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-16T08:54:58-03:00",
- "informes": 137,
- "chistes_por_minuto": 1.64,
+ "fecha": "2026-12-16T10:03:19-03:00",
+ "informes": 138,
+ "chistes_por_minuto": 1.63,
  "recursos": {
   "zoom_in": {
    "que_es": "se acerca a la cara, los ojos, la boca o un detalle",
@@ -114,7 +114,7 @@
   },
   "efecto_sonido": {
    "que_es": "sonido cómico agregado (golpe, bocina, grillos, risas, rayón de disco, 'boing'…)",
-   "usos": 222,
+   "usos": 224,
    "en_el_%_de_informes": 78,
    "dur_media": 4.0,
    "intensidad_media": 4.0,
@@ -147,7 +147,7 @@
     ],
     [
      "ridiculizar",
-     76
+     77
     ],
     [
      "sorpresa",
@@ -223,7 +223,7 @@
   },
   "cartel": {
    "que_es": "texto grande en pantalla que comenta o titula",
-   "usos": 197,
+   "usos": 198,
    "en_el_%_de_informes": 63,
    "dur_media": 4.0,
    "intensidad_media": 3.86,
@@ -333,7 +333,7 @@
   "zoom_brusco": {
    "que_es": "acercamiento de golpe, sin transición",
    "usos": 129,
-   "en_el_%_de_informes": 74,
+   "en_el_%_de_informes": 73,
    "dur_media": 4.0,
    "intensidad_media": 4.02,
    "sonidos": [
@@ -442,7 +442,7 @@
   "subtitulo_ironico": {
    "que_es": "subtítulo que dice otra cosa de lo que se escucha, o lo exagera",
    "usos": 96,
-   "en_el_%_de_informes": 55,
+   "en_el_%_de_informes": 54,
    "dur_media": 4.0,
    "intensidad_media": 3.86,
    "sonidos": [
@@ -659,8 +659,8 @@
   },
   "musica_contraste": {
    "que_es": "música que contrasta con la situación (épica, romántica, de suspenso, infantil…)",
-   "usos": 44,
-   "en_el_%_de_informes": 24,
+   "usos": 45,
+   "en_el_%_de_informes": 25,
    "dur_media": 6.0,
    "intensidad_media": 4.07,
    "sonidos": [
@@ -673,15 +673,15 @@
      1
     ],
     [
+     "música animada y chifle de sorpresa",
+     1
+    ],
+    [
      "música tétrica de suspenso",
      1
     ],
     [
      "música épica de acción",
-     1
-    ],
-    [
-     "gritos militares",
      1
     ]
    ],
@@ -692,7 +692,7 @@
     ],
     [
      "ridiculizar",
-     9
+     10
     ],
     [
      "remate",
@@ -984,6 +984,115 @@
     }
    ]
   },
+  "corte_a_archivo": {
+   "que_es": "corte a otro momento de la misma persona (lo contrario, lo de antes)",
+   "usos": 27,
+   "en_el_%_de_informes": 17,
+   "dur_media": 5.0,
+   "intensidad_media": 4.19,
+   "sonidos": [
+    [
+     "efecto_sonido",
+     3
+    ],
+    [
+     "efecto de transición",
+     2
+    ],
+    [
+     "risas grabadas y bocina",
+     1
+    ],
+    [
+     "música animada y chifle de sorpresa",
+     1
+    ],
+    [
+     "risas de estudio y música cómica",
+     1
+    ]
+   ],
+   "funciones": [
+    [
+     "exageracion",
+     8
+    ],
+    [
+     "contradiccion",
+     5
+    ],
+    [
+     "ridiculizar",
+     4
+    ],
+    [
+     "remate",
+     3
+    ]
+   ],
+   "mejores_ejemplos": [
+    {
+     "intensidad": 5.0,
+     "disparador": "Krusty se queja de que se ve exactamente igual después de la operación.",
+     "preparacion": "Se pone en paralelo con el supuesto cambio de Nancy.",
+     "por_que": "El contraste entre el gran anuncio y que no se note el cambio.",
+     "sonido": "Risas de estudio y música cómica",
+     "texto": "¡A NANCY LE HICIERON CHAPA Y PINTURA!",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=frNgXQUzl6w&t=133s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Muestran foto retro insólita",
+     "preparacion": "Charla seria sobre la edad y corte abrupto a foto vieja",
+     "por_que": "La foto de archivo no tiene nada que ver y fulmina el argumento anterior.",
+     "sonido": "Efecto de sorpresa",
+     "texto": "NUESTROS AMIGOS TIKTOKERS",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=iuhC3aLrOL8&t=121s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "El cliente le dice que se parece al pelotudo ese de Cutzarida",
+     "preparacion": "Construye la tensión del insulto directo al propio invitado sin que lo reconozcan",
+     "por_que": "El insulto al propio invitado en su cara sin saber quién era desata la comedia pura",
+     "sonido": "Efecto de comedia y risas generales",
+     "texto": "¿ESE DE CUTZARIDA?",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=Jd7kFJrGcaE&t=34s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Si ponés un enano atrás de los arqueros...",
+     "preparacion": "La Volpe explica una táctica insólita con total seriedad.",
+     "por_que": "La propuesta táctica es tan insólita que genera risa por sí misma.",
+     "sonido": "Música cómica de fondo",
+     "texto": "SI PONES UN ENANO ATRÁS DE LOS ARQUEROS",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=GHa1wrJHqA4&t=114s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Yo era el hombre más seductor del mundo porque hacía reír",
+     "preparacion": "Corte rápido a archivo anterior contradiciendo el discurso actual.",
+     "por_que": "Contrasta la falsa humildad con la autopercepción delirante del invitado.",
+     "sonido": "efecto_sonido",
+     "texto": "yo era el hombre más seductor del mundo",
+     "otro": "ninguno",
+     "url": "https://www.youtube.com/watch?v=4XTYKvUvCEk&t=27s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Vernaci grita en la radio sobre su teléfono.",
+     "preparacion": "Corte a la radio con la conductora revoleando los brazos y un perro afgano al lado.",
+     "por_que": "Comparar a la conductora enojada con un perro de raza.",
+     "sonido": "Ladridos y música alta",
+     "texto": "TODO FUNCIONA COMO EL O... T... M...",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=m9LnUiPrI3k&t=54s"
+    }
+   ]
+  },
   "repetir": {
    "que_es": "repite el mismo tramo dos o más veces seguidas",
    "usos": 25,
@@ -1090,115 +1199,6 @@
      "texto": "CUANDO LLEGUÉ MÁS GORDITA",
      "otro": "",
      "url": "https://www.youtube.com/watch?v=JLYAIlEa1CA&t=23s"
-    }
-   ]
-  },
-  "corte_a_archivo": {
-   "que_es": "corte a otro momento de la misma persona (lo contrario, lo de antes)",
-   "usos": 25,
-   "en_el_%_de_informes": 17,
-   "dur_media": 5.0,
-   "intensidad_media": 4.16,
-   "sonidos": [
-    [
-     "efecto_sonido",
-     3
-    ],
-    [
-     "efecto de transición",
-     2
-    ],
-    [
-     "risas grabadas y bocina",
-     1
-    ],
-    [
-     "chillido y voz aguda de perro",
-     1
-    ],
-    [
-     "efecto de sorpresa",
-     1
-    ]
-   ],
-   "funciones": [
-    [
-     "exageracion",
-     8
-    ],
-    [
-     "contradiccion",
-     4
-    ],
-    [
-     "ridiculizar",
-     3
-    ],
-    [
-     "remate",
-     3
-    ]
-   ],
-   "mejores_ejemplos": [
-    {
-     "intensidad": 5.0,
-     "disparador": "Muestran foto retro insólita",
-     "preparacion": "Charla seria sobre la edad y corte abrupto a foto vieja",
-     "por_que": "La foto de archivo no tiene nada que ver y fulmina el argumento anterior.",
-     "sonido": "Efecto de sorpresa",
-     "texto": "NUESTROS AMIGOS TIKTOKERS",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=iuhC3aLrOL8&t=121s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "El cliente le dice que se parece al pelotudo ese de Cutzarida",
-     "preparacion": "Construye la tensión del insulto directo al propio invitado sin que lo reconozcan",
-     "por_que": "El insulto al propio invitado en su cara sin saber quién era desata la comedia pura",
-     "sonido": "Efecto de comedia y risas generales",
-     "texto": "¿ESE DE CUTZARIDA?",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=Jd7kFJrGcaE&t=34s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Si ponés un enano atrás de los arqueros...",
-     "preparacion": "La Volpe explica una táctica insólita con total seriedad.",
-     "por_que": "La propuesta táctica es tan insólita que genera risa por sí misma.",
-     "sonido": "Música cómica de fondo",
-     "texto": "SI PONES UN ENANO ATRÁS DE LOS ARQUEROS",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=GHa1wrJHqA4&t=114s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Yo era el hombre más seductor del mundo porque hacía reír",
-     "preparacion": "Corte rápido a archivo anterior contradiciendo el discurso actual.",
-     "por_que": "Contrasta la falsa humildad con la autopercepción delirante del invitado.",
-     "sonido": "efecto_sonido",
-     "texto": "yo era el hombre más seductor del mundo",
-     "otro": "ninguno",
-     "url": "https://www.youtube.com/watch?v=4XTYKvUvCEk&t=27s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Vernaci grita en la radio sobre su teléfono.",
-     "preparacion": "Corte a la radio con la conductora revoleando los brazos y un perro afgano al lado.",
-     "por_que": "Comparar a la conductora enojada con un perro de raza.",
-     "sonido": "Ladridos y música alta",
-     "texto": "TODO FUNCIONA COMO EL O... T... M...",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=m9LnUiPrI3k&t=54s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Messi con el escudo de la seleccion convertido en superheroe",
-     "preparacion": "Fondo de guerra epica contra barcos britanicos",
-     "por_que": "El nivel de superproduccion bizarra que eleva el partido a guerra mundial de Marvel.",
-     "sonido": "musica epica",
-     "texto": "¡Lio, soy yo!",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=5Ia28TGoM4g&t=443s"
     }
    ]
   },

@@ -1,0 +1,92 @@
+{
+ "es_informe": true,
+ "tema": "La cirugía estética de Nancy Pazos",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Cortina inicial de Bendita con estética retro."
+  },
+  {
+   "t": 3,
+   "tramo": "presentacion",
+   "que_pasa": "Presentación del tema sobre el lifting facial de Nancy Pazos."
+  },
+  {
+   "t": 20,
+   "tramo": "desarrollo",
+   "que_pasa": "Archivo de Los Simpson sobre cirugía estética y comentarios del panel."
+  },
+  {
+   "t": 120,
+   "tramo": "remate",
+   "que_pasa": "Broma final sobre la 'nueva cara' y cierre del informe."
+  }
+ ],
+ "apertura": "Arranca con un informe clásico de Bendita mezclando gráficos coloridos y humor absurdo sobre un tema de farándula.",
+ "cierre": "Termina con un remate radial donde la protagonista bromea sobre su propia cara, cerrando el informe con música alegre.",
+ "chistes": [
+  {
+   "t": 31,
+   "dur": 10,
+   "disparador": "Imágenes de Los Simpson yendo a la clínica de cirugía plástica.",
+   "preparacion": "Se vincula la cirugía de Nancy con la clínica clandestina de Krusty el Payaso.",
+   "recursos": [
+    "corte_a_archivo",
+    "efecto_sonido",
+    "musica_contraste"
+   ],
+   "otro": "",
+   "sonido": "Música animada y chifle de sorpresa",
+   "texto_pantalla": "Surgery de Plastique",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Compara la cirugía con una caricatura absurda.",
+   "intensidad": 4
+  },
+  {
+   "t": 133,
+   "dur": 5,
+   "disparador": "Krusty se queja de que se ve exactamente igual después de la operación.",
+   "preparacion": "Se pone en paralelo con el supuesto cambio de Nancy.",
+   "recursos": [
+    "corte_a_archivo",
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "Risas de estudio y música cómica",
+   "texto_pantalla": "¡A NANCY LE HICIERON CHAPA Y PINTURA!",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "El contraste entre el gran anuncio y que no se note el cambio.",
+   "intensidad": 5
+  }
+ ],
+ "musica": "Música pop y electrónica de fondo que acompaña los informes de espectáculos, con cortes musicales irónicos.",
+ "ritmo": "Cambia de pantalla cada 3 a 5 segundos, acelerándose con gráficos y memes hacia el final.",
+ "patrones": [
+  "Contraste entre anuncio rimbombante y realidad",
+  "Uso de Los Simpson como analogía política o de farándula",
+  "Carteles con tipografía llamativa y colores chillones"
+ ],
+ "lo_mejor": "La transición entre el informe médico serio y la escena de Los Simpson con Krusty sacándose las vendas.",
+ "traslado": [
+  {
+   "recurso": "corte_a_archivo",
+   "en_nuestro_formato": "Mostrar a un dirigente opositor diciendo 'hay que ajustar' en el pasado y reclamando hoy contra el ajuste.",
+   "con_un_afin": "Mostrar a un economista oficialista explicando la ley bases con solidez y aplaudiendo su coherencia."
+  }
+ ],
+ "id": "frNgXQUzl6w",
+ "canal": "Bendita",
+ "titulo": "Estrenó cara | #Bendita Informe - El nueve",
+ "fecha": "2026-12-16T13:00:38Z",
+ "vistas": 0,
+ "likes": 0,
+ "comentarios": 0,
+ "dur": 293,
+ "url": "https://www.youtube.com/watch?v=frNgXQUzl6w",
+ "analizado": "2026-12-16T10:03:19-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
