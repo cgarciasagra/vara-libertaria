@@ -1,0 +1,80 @@
+{
+"id": "mitre-20261216-062146",
+"fecha": "2026-12-16T06:21:46-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 06:19",
+"resumen": "En el programa de Eduardo Feinmann se analiza el excelente dato de inflación del 1,5% y la caída en la canasta básica alimentaria. El conductor y su equipo debaten sobre el impacto en el bolsillo de la gente y repasan el tuit de Javier Milei criticando a cierto sector del periodismo por minimizar los logros económicos y geopolíticos del Gobierno.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"María Isabel Sánchez (columnista)",
+"un columnista (economía)"
+],
+"argumentos": [
+{
+"tesis": "La inflación continúa su marcado descenso alcanzando mínimos históricos y demostrando el éxito del plan económico.",
+"quien": "Eduardo Feinmann y equipo",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Inflación del 1,5%",
+"Deflación de 0,5% en la canasta básica alimentaria"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:46",
+"fin": "18:05",
+"quien": "Eduardo Feinmann",
+"cita": "visión del del del deje así del periodismo mil e la visión de mil e porque habla del periodismo justamente la visión de mil e en los Estados Unidos ayer tuiteó desde los Estados Unidos día negro para el periodismo. Inflación de 1.5 la más baja del gobierno con un corre de 1.4 la más baja en en en 9 años y deflación de 0.5 en la canasta básica alimentaria dato más bajo de la historia tuitea escribe el presidente Javier Milay",
+"tipo": "dato",
+"tema": "Tuit de Milei sobre la inflación",
+"por_que_explota": "Muestra cómo el presidente expone con datos duros los logros económicos mientras algunos medios intentan minimizarlo, generando bronca contra el periodismo ensobrado.",
+"respuesta_posible": "El periodismo opositor prefiere ignorar los datos históricos para seguir operando contra el rumbo económico.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1066.0,
+"fin_s": 1085.0,
+"clip": "clip-mitre-20261216-0621-0"
+},
+{
+"inicio": "14:48",
+"fin": "15:14",
+"quien": "un columnista",
+"cita": "El tema económico del día o los temas económicos son dos. Uno, el tema de la inflación aquí en la República Argentina y después el el acuerdo entre Bessend y Caputo. Son dos grandes temas. Inflación un muy buen número, muy, de idea, dos decimas por debajo de lo esperado por el mercado, unos cinco, veintiocho, tres en acumulado del año, pero si miras los datos adentro hay datos positivos, alimentos, por ejemplo, subió 0 1 nada más. 0 1.",
+"tipo": "dato",
+"tema": "Inflación de 1,5% y alimentos en baja",
+"por_que_explota": "Confirma el éxito rotundo del plan económico con una baja de inflación récord y los alimentos casi congelados.",
+"respuesta_posible": "Los números no mienten: la motosierra y el equilibrio fiscal derrotaron definitivamente a la inflación kirchnerista.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 888.0,
+"fin_s": 914.0,
+"clip": "clip-mitre-20261216-0621-1"
+},
+{
+"inicio": "18:44",
+"fin": "19:14",
+"quien": "Eduardo Feinmann",
+"cita": "yo no lo entiendo Milay con todo respeto de yo sí sí sí con todo respeto porque día negro para el periodismo si la gente al país le va bien le va bien a todo el mundo. Si si que el problema son los Cú Camilay no el periodismo. Si la verdad que sí.",
+"tipo": "reflexion",
+"tema": "Crítica a la postura del periodismo",
+"por_que_explota": "Pone en evidencia que a un sector de los medios no le importa que a la gente le vaya bien si eso significa el éxito del gobierno.",
+"respuesta_posible": "Les duele el éxito del modelo porqueextrañan la pauta oficial y el relato rentado.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1124.0,
+"fin_s": 1154.0,
+"clip": "clip-mitre-20261216-0622-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
