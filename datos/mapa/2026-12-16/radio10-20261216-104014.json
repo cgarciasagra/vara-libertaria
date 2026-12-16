@@ -1,0 +1,84 @@
+{
+"id": "radio10-20261216-104014",
+"fecha": "2026-12-16T10:40:14-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 10:37",
+"resumen": "Editorial de Radio 10 cargada de críticas contra la política económica e internacional del gobierno de Javier Milei, cuestionando los datos del INDEC, la recesión y la gira presidencial en EE.UU., seguido por un reporte legislativo sobre la sesión en Diputados.",
+"hablantes": [
+"el conductor",
+"Rosario (columnista)"
+],
+"argumentos": [
+{
+"tesis": "La baja de la inflación es mentira y está sostenida sobre una recesión salvaje.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"inflación de 1,5"
+]
+},
+{
+"tesis": "La política exterior del gobierno está ideologizada y perjudica los intereses comerciales.",
+"quien": "el conductor",
+"postura": "en_contra_gobierno",
+"datos_citados": []
+}
+],
+"momentos": [
+{
+"inicio": "07:51",
+"fin": "08:29",
+"quien": "el conductor",
+"cita": "un comunista dice te quiero comprar todo tus hojas no porque eso es un surdo de mierda yo te digo hay que ir y prender fuera a casa de gobierno y después necesito recate y hoy qué lindos que son necesito tu sopa porque realmente el caso que un problema mental chico",
+"tipo": "exageracion",
+"tema": "Crítica grotesca a la política exterior con China",
+"por_que_explota": "Insulta directamente la postura ideológica del gobierno y exagera la relación diplomática con exabruptos inusuales al aire.",
+"respuesta_posible": "El pragmatismo comercial no quita convicciones; se comercia con el mundo entero sin resignar soberanía moral.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 471.0,
+"fin_s": 509.0,
+"clip": "clip-radio10-20261216-1040-0"
+},
+{
+"inicio": "11:27",
+"fin": "11:47",
+"quien": "el conductor",
+"cita": "todo es una mentira en este gobierno desde el otro día que me he oído cuenta que el pelo de milen también es una mentira y este es la metáfora perfecta esta es la metáfora de que todo en milen es la canción de valera le ench tu vida siempre ha sido una mentira",
+"tipo": "chicana",
+"tema": "Ataque personal absurdo al físico del Presidente",
+"por_que_explota": "Mezcla la gestión política con ataques personales insólitos sobre el peinado del Presidente, generando rechazo y risa por lo bizarro.",
+"respuesta_posible": "Cuando no tienen argumentos para discutir la baja de inflación o el riesgo país, recurren al insulto personal.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 687.0,
+"fin_s": 707.0,
+"clip": "clip-radio10-20261216-1040-1"
+},
+{
+"inicio": "00:00",
+"fin": "00:44",
+"quien": "el conductor",
+"cita": "es un promedio lo que da el INDEC y el promedio depende con qué lo promedies si vos promedias con consumos de hace 20 años y no promedias con los consumos que hoy tiene la gente le están mintiendo la gente.",
+"tipo": "indignacion",
+"tema": "Cuestionamiento opositor a la veracidad del INDEC",
+"por_que_explota": "Intenta instalar que las cifras oficiales de inflación son mentira y compara la gestión actual con métodos del pasado para generar desconfianza.",
+"respuesta_posible": "El INDEC recuperó absoluta transparencia técnica y credibilidad internacional desde el primer día de gestión.",
+"nota": 7,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 0.0,
+"fin_s": 44.0,
+"clip": "clip-radio10-20261216-1040-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
