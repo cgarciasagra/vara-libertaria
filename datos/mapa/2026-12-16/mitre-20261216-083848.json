@@ -1,0 +1,80 @@
+{
+"id": "mitre-20261216-083848",
+"fecha": "2026-12-16T08:38:48-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 08:36",
+"resumen": "Eduardo Feinmann y su equipo repasan temas económicos, la inflación a la baja, el apoyo del Tesoro de EE.UU. y una entrevista al presidente de la DAIA sobre cánticos antisemitas en el Congreso. También mencionan el régimen educativo en la provincia de Buenos Aires y una parodia internacional sobre el fútbol argentino.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Mauro Bernstein (entrevistado, presidente de la DAIA)",
+"Un columnista de economía",
+"Un columnista de deportes"
+],
+"argumentos": [
+{
+"tesis": "Negar la existencia y autodeterminación del Estado de Israel es un acto claro de antisemitismo.",
+"quien": "Mauro Bernstein",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"criticar Israel no es antisemitismo, pero negar la autodeterminación del estado sí lo es"
+]
+}
+],
+"momentos": [
+{
+"inicio": "10:32",
+"fin": "10:36",
+"quien": "Eduardo Feinmann",
+"cita": "esto es considerado un acto de antisemitismo y anti-judío",
+"tipo": "indignacion",
+"tema": "Cánticos antisemitas en el Congreso",
+"por_que_explota": "Genera repudio y condena directa contra grupos de izquierda que importan conflictos bélicos y promueven consignas antisemitas en la casa del pueblo.",
+"respuesta_posible": "Expulsión inmediata y condena social firme a estos grupos que usan el Congreso para sembrar odio.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 632.0,
+"fin_s": 636.0,
+"clip": "clip-mitre-20261216-0838-0"
+},
+{
+"inicio": "17:21",
+"fin": "17:32",
+"quien": "el conductor",
+"cita": "y la repitencia en la secundaria bonarense, un balance del régimen académico que eliminó la repitencia tradicional, repere el acaso de alumnos que adeduan hasta 17 materias",
+"tipo": "dato",
+"tema": "Eliminación de la repitencia en Buenos Aires",
+"por_que_explota": "Indigna ver cómo destruyen el nivel educativo permitiendo pasar de año con hasta 17 materias adeudadas.",
+"respuesta_posible": "Kicillof destruye la educación pública igualando para abajo.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1041.0,
+"fin_s": 1052.0,
+"clip": "clip-mitre-20261216-0838-1"
+},
+{
+"inicio": "14:45",
+"fin": "15:05",
+"quien": "Eduardo Feinmann",
+"cita": "en Formosa esa salió la oración a Gildo y Franca, dice Gildo que estás en la gobernación santificado sea tu nombre",
+"tipo": "humor",
+"tema": "Parodia y crítica al régimen de Gildo Insfrán",
+"por_que_explota": "Ironiza sobre el culto a la personalidad y el autoritarismo feudal en Formosa con una versión burlona del Padre Nuestro.",
+"respuesta_posible": "El feudalismo formoseño expuesto en su máxima expresión ridícula.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 885.0,
+"fin_s": 905.0,
+"clip": "clip-mitre-20261216-0839-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
