@@ -1,6 +1,6 @@
 # Lo que aprendió Vara Libertaria
 
-_Actualizado: 15/12/2026 22:48_
+_Actualizado: 16/12/2026 00:25_
 
 **Reels publicados:** 15 · **Reels por día ahora:** 3
 
@@ -11,7 +11,7 @@ _Actualizado: 15/12/2026 22:48_
 | gremios | 1 | 50% |
 | kirchnerismo | 6 | 43% |
 | politica | 7 | 40% |
-| economia | 9 | 39% |
+| economia | 9 | 40% |
 
 ## Tono
 
@@ -30,7 +30,7 @@ _Actualizado: 15/12/2026 22:48_
 | mientras_tanto | 3 | 56% |
 | pregunta_incomoda | 3 | 48% |
 | te_acordas | 8 | 48% |
-| dato_shock | 5 | 36% |
+| dato_shock | 5 | 37% |
 | spoiler | 4 | 29% |
 
 ## Cierre
@@ -48,7 +48,7 @@ _Actualizado: 15/12/2026 22:48_
 |---|---|---|
 | largo | 7 | 62% |
 | corto | 9 | 47% |
-| medio | 12 | 36% |
+| medio | 12 | 37% |
 | extendido | 15 | 35% |
 
 ## Horarios
