@@ -92,8 +92,15 @@ def videos(ids):
 
 
 def subidas(c, n=50):
-    j = yt("playlistItems", part="contentDetails", playlistId=c["uploads"], maxResults=n)
-    return videos([it["contentDetails"]["videoId"] for it in j.get("items", [])])
+    ids, tok = [], None
+    while len(ids) < n:
+        j = yt("playlistItems", part="contentDetails", playlistId=c["uploads"], maxResults=min(50, n - len(ids)),
+               **({"pageToken": tok} if tok else {}))
+        ids += [it["contentDetails"]["videoId"] for it in j.get("items", [])]
+        tok = j.get("nextPageToken")
+        if not tok:
+            break
+    return videos(ids)
 
 
 # ------------------------------------------------------------------ Prioridad 1 · Milei
@@ -146,6 +153,9 @@ def titulares():
 
 
 # ------------------------------------------------------------------ Prioridad 2 · Vía B referentes
+RECIENTES_REF = []   # todos los videos de los canales de referentes de las últimas 72 hs (para buscar quién habló de cada tema)
+
+
 def via_b():
     out = []
     for handle, quien in CANALES_REFERENTES.items():
@@ -153,7 +163,10 @@ def via_b():
             c = canal(handle)
             if not c:
                 log("Vía B: no encontré el canal", handle); continue
-            vs = subidas(c, 50)
+            vs = subidas(c, 150)
+            for v in vs:
+                if v["horas"] <= 72 and v["dur"] >= 60:
+                    RECIENTES_REF.append(dict(v, origen=quien))
             viejos = [v["vistas"] for v in vs if v["horas"] > 24]
             media = statistics.median(viejos) if viejos else 0
             for v in vs:
@@ -188,14 +201,19 @@ PRIORIDAD 2 · Vía B: videos de los canales de referentes que superan clarament
 nada de policiales sueltos, deportes, espectáculos o internacionales sin relación con Argentina).
 
 Para cada opción decí quién es el PROTAGONISTA que va a hablar en cámara y si es Milei, referente/oficialista u opositor
-(eso define cómo se arma el video). Si una opción de la Vía A no tiene todavía un video con alguien hablando del tema,
-indicá "falta video" (el sistema lo buscará después).
+(eso define cómo se arma el video).
+Para CADA opción de la Vía A buscá en "Videos recientes de los canales de referentes" los que tratan ESE MISMO tema (leé
+los títulos con cuidado: mismo hecho, no uno parecido). Elegí el mejor como fuente (preferí uno donde hable un referente
+—Majul, Trebucq, Feinmann, Rossi, Laje, Viale, Fantino— o el protagonista del hecho entrevistado) y poné en "referentes"
+TODOS los que encontraste, con canal, título corto y vistas. Si no hay ninguno, fuente "falta video" y referentes "ninguno".
+Para las opciones de prioridad 1 y Vía B, en "referentes" poné si algún canal de referentes ya trató ese tema, o "ninguno".
 Además, para cada opción, si el canal de referencia (Agarrá la Pala) ya hizo un video del mismo tema, poné cuál y sus vistas.
 
 Devolvé SOLO JSON:
 {{"opciones": [{{"n": <1..>, "prioridad": "1" | "2A" | "2B", "tema": "<titular corto>",
   "protagonista": "<quién habla en cámara>", "tipo": "milei" | "referente" | "oficialista" | "opositor",
   "fuente": "<url del video, o 'falta video'>", "motivo": "<por qué: evento y fecha / en N diarios: cuáles / X veces la media>",
+  "referentes": "<qué referente/canal habló del tema: canal · título corto · vistas, separados por ' / '; o 'ninguno'>",
   "agarra_la_pala": "<título y vistas, o 'no lo hizo'>"}}]}}
 Máximo 10 opciones, primero TODAS las de prioridad 1, después las mejores de prioridad 2.
 
@@ -203,6 +221,7 @@ DATOS
 P1 · Videos de Milei (48 hs): {p1}
 P2-A · Titulares por diario: {via_a}
 P2-B · Videos de referentes sobre su media: {via_b}
+Videos recientes de los canales de referentes (72 hs): {recientes}
 Canal de referencia (Agarrá la Pala, 72 hs): {termo}"""
 
 
@@ -214,6 +233,8 @@ def armar_lista(p1, via_a, vb, termo):
                         p1=json.dumps(corto(p1, ("origen",)), ensure_ascii=False),
                         via_a=json.dumps({d: [t["titulo"] for t in ts] for d, ts in via_a.items()}, ensure_ascii=False),
                         via_b=json.dumps(corto(vb, ("origen", "veces_media", "media_canal")), ensure_ascii=False),
+                        recientes=json.dumps([{"titulo": v["titulo"], "canal": v["origen"], "url": v["url"], "vistas": v["vistas"],
+                                               "horas": v["horas"]} for v in RECIENTES_REF], ensure_ascii=False),
                         termo=json.dumps([{"titulo": v["titulo"], "vistas": v["vistas"], "horas": v["horas"]} for v in termo], ensure_ascii=False))
     for k in range(3):
         try:
@@ -233,13 +254,13 @@ def mail(opciones):
     nombre_p = {"1": "🟢 P1 · Milei", "2A": "🔵 P2 · Diarios", "2B": "🟣 P2 · Referentes"}
     t = ["**Temas para elegir** (%s)" % dt.datetime.now().strftime("%d/%m %H:%M"), "",
          "Respondé este mail **solo con el número** del tema (por ejemplo: `3`). Hasta que respondas, no se baja ni se arma nada.", "",
-         "| # | Prioridad | Tema | Protagonista | Motivo | Agarrá la Pala |", "|---|---|---|---|---|---|"]
+         "| # | Prioridad | Tema | Protagonista | Motivo | Qué referente habló | Agarrá la Pala |", "|---|---|---|---|---|---|---|"]
     for o in opciones:
         fuente = o.get("fuente") or ""
         tema = "[%s](%s)" % (o.get("tema", ""), fuente) if fuente.startswith("http") else "%s (%s)" % (o.get("tema", ""), fuente)
-        t.append("| **%s** | %s | %s | %s (%s) | %s | %s |" % (o.get("n"), nombre_p.get(str(o.get("prioridad")), o.get("prioridad")), tema,
+        t.append("| **%s** | %s | %s | %s (%s) | %s | %s | %s |" % (o.get("n"), nombre_p.get(str(o.get("prioridad")), o.get("prioridad")), tema,
                                                             o.get("protagonista", ""), o.get("tipo", ""), o.get("motivo", ""),
-                                                            o.get("agarra_la_pala", "")))
+                                                            o.get("referentes", "ninguno"), o.get("agarra_la_pala", "")))
     t += ["", "<details><summary>Registro de la búsqueda</summary>", "", "```"] + LOG[-60:] + ["```", "</details>"]
     try:
         github._req("POST", "/repos/%s/labels" % github.repo(), json={"name": "temas", "color": "0e8a16"})
@@ -260,6 +281,7 @@ def main():
     opciones = armar_lista(p1, via_a, vb, termo)
     os.makedirs(SALIDA, exist_ok=True)
     marca = dt.datetime.now().strftime("%Y-%m-%d_%H%M")
+    log("Videos recientes de referentes revisados: %d" % len(RECIENTES_REF))
     json.dump({"opciones": opciones, "p1": p1, "via_a": via_a, "via_b": vb, "termometro": termo, "registro": LOG},
               open(os.path.join(SALIDA, "temas_%s.json" % marca), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not opciones:
