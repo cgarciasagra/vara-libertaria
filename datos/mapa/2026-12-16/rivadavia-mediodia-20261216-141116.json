@@ -1,0 +1,64 @@
+{
+"id": "rivadavia-mediodia-20261216-141116",
+"fecha": "2026-12-16T14:11:16-03:00",
+"programa": "el mediodía de Rivadavia",
+"medio": "Radio Rivadavia",
+"bando": "afin",
+"conductor": "",
+"cuando": "el 16/12 a las 14:07",
+"resumen": "En este tramo de Cristina sin vueltas, se analiza la situación internacional con la llegada de tropas de élite estadounidenses a Guantánamo y se repasan los graves problemas de organización y altos costos en el fútbol argentino bajo la gestión de Chiqui Tapia.",
+"hablantes": [
+"Cristina Pérez (conductora)",
+"Agustina Antonetti (columnista internacional)",
+"Juanma (columnista deportivo)",
+"Alfredo Sainz / columnista (invitado)"
+],
+"argumentos": [
+{
+"tesis": "El fútbol argentino está atravesado por la desprolijidad, la anomia y precios abusivos para los hinchas.",
+"quien": "Juanma",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"126.000 pesos una entrada",
+"Aumento del 700% en el valor de las entradas en dos años"
+]
+}
+],
+"momentos": [
+{
+"inicio": "09:54",
+"fin": "10:06",
+"quien": "un columnista",
+"cita": "Y esta particularidad que muestra de cuerpo entero lo que es el fútbol argentino de Tapia, River jugó dos finales o va a jugar dos finales con la del sábado ante Belgrano y las dos las va a jugar en Córdoba.",
+"tipo": "chicana",
+"tema": "Desprolijidades y beneficios en el fútbol argentino",
+"por_que_explota": "Expone la falta de neutralidad y los manejos poco claros del Chiqui Tapia en la AFA, indignando a los hinchas de todo el país por los privilegios evidentes.",
+"respuesta_posible": "El modelo de las SAD terminaría con estos manejos oscuros y el amiguismo en la AFA.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 594.0,
+"fin_s": 606.0,
+"clip": "clip-rivadavia-mediodia-20261216-1411-0"
+},
+{
+"inicio": "11:01",
+"fin": "11:13",
+"quien": "un columnista",
+"cita": "Totalmente, de hecho, el precio de las entradas si un socio de Belgrano de River quiere ir a la cancha del Sao, tiene que desembolsar 120.000, 126.000 pesos con el cargo de servicio.",
+"tipo": "dato",
+"tema": "Precios exorbitantes de entradas de fútbol",
+"por_que_explota": "Muestra cómo ir a la cancha se convirtió en un lujo inalcanzable para el laburante mientras la AFA recauda millones.",
+"respuesta_posible": "Una vez más la casta del fútbol vacía los bolsillos de la gente mientras manejan presupuestos millonarios sin rendir cuentas.",
+"nota": 8,
+"linea": 7,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 661.0,
+"fin_s": 673.0,
+"clip": "clip-rivadavia-mediodia-20261216-1411-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
