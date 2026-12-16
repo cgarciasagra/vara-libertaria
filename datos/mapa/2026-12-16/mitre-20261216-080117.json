@@ -1,0 +1,80 @@
+{
+"id": "mitre-20261216-080117",
+"fecha": "2026-12-16T08:01:17-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 07:57",
+"resumen": "En el programa se habla de la crisis de seguridad en la provincia de Buenos Aires tras la denuncia de productores rurales de Lincoln, quienes afirman que hay un solo patrullero para cubrir 475.000 hectáreas sin respuesta del gobierno de Kicillof.",
+"hablantes": [
+"el conductor (Eduardo Feinmann)",
+"un columnista",
+"el entrevistado (Alberto Walbert, productor agropecuario)"
+],
+"argumentos": [
+{
+"tesis": "La provincia de Buenos Aires no brinda seguridad ni recursos adecuados a los productores rurales.",
+"quien": "Alberto Walbert",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"un solo patrullero para recorrer 475.000 hectáreas",
+"casos de abigeato, carneadas e ingresos ilegales"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:18",
+"fin": "17:21",
+"quien": "el conductor",
+"cita": "Un solo patrullero, esto es en Lincoln, fue presentado una carta a esta línea, Alberto Walbert",
+"tipo": "dato",
+"tema": "Inseguridad rural en Lincoln",
+"por_que_explota": "Expone el abandono y la falta de gestión en materia de seguridad en la provincia de Buenos Aires bajo la gestión de Axel Kicillof, indignando a los contribuyentes.",
+"respuesta_posible": "Kicillof gasta en propaganda y plata para los amigos mientras los productores rurales quedan totalmente desprotegidos.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1038.0,
+"fin_s": 1041.0,
+"clip": "clip-mitre-20261216-0801-0"
+},
+{
+"inicio": "19:27",
+"fin": "19:31",
+"quien": "el entrevistado",
+"cita": "un solo patrullero para recorrer 475.000 hectáreas es una tarea imposible.",
+"tipo": "dato",
+"tema": "Falta de patrulleros rurales",
+"por_que_explota": "Muestra la precariedad extrema de la policía en territorio bonaerense, generando bronca contra la ineficiencia provincial.",
+"respuesta_posible": "Un papelón la provincia de Buenos Aires: millones de impuestos y un solo patrullero para medio millón de hectáreas.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1167.0,
+"fin_s": 1171.0,
+"clip": "clip-mitre-20261216-0801-1"
+},
+{
+"inicio": "19:35",
+"fin": "19:39",
+"quien": "el conductor",
+"cita": "Bueno, y respuesta del ministro y del gobernador, Cero.",
+"tipo": "indignacion",
+"tema": "Ausencia de respuesta oficial",
+"por_que_explota": "Destaca la total desidia y el desinterés de las autoridades provinciales frente a los reclamos del campo.",
+"respuesta_posible": "El kirchnerismo gobernador prefiere mirar para otro lado mientras al campo le roban y lo destrozan.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1175.0,
+"fin_s": 1179.0,
+"clip": "clip-mitre-20261216-0801-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
