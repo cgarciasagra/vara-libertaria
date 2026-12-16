@@ -115,7 +115,7 @@ def video_base(seg, fuente, offset, destino, d):
         fa = seg["fondo"] - offset
         ancho = seg.get("ancho_ventana", 1240)
         alto = int(ancho * 9 / 16)
-        fc = ("[1:v]crop=iw:ih*0.78:0:0,scale=%d:%d,boxblur=18:2,eq=brightness=-0.18:saturation=0.4,fps=%d[bg];"
+        fc = ("[1:v]crop=iw:ih*0.72:0:0,scale=%d:%d,boxblur=18:2,eq=brightness=-0.18:saturation=0.4,fps=%d[bg];"
               "[0:v]crop=iw*%.4f:iw*%.4f*9/16:iw*%.4f:ih*%.4f,scale=%d:%d:flags=lanczos,unsharp=5:5:0.5,"
               "pad=iw+16:ih+16:8:8:color=0xFFD400,fps=%d[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-40,setsar=1,format=yuv420p"
               % (W, H, FPS, w, w, x, y, ancho, alto, FPS))
@@ -132,7 +132,7 @@ def video_base(seg, fuente, offset, destino, d):
         a = seg["desde"] - offset
         cx = seg.get("cx", 0.5)          # centro horizontal del recorte (0-1), para ponchar a Majul
         zoom = seg.get("zoom", 1.0)      # 1.0 = recorte que saca el zócalo; >1 acerca más
-        ch = 0.78 / zoom                 # alto del recorte (fracción) → saca la franja roja de abajo
+        ch = 0.72 / zoom                 # alto del recorte (fracción) → saca la franja roja de abajo
         cw = ch                          # misma proporción 16:9
         vf = ("crop=iw*%.4f:ih*%.4f:max(0\\,min(iw-iw*%.4f\\,iw*%.4f-iw*%.4f/2)):ih*%.4f,scale=%d:%d,setsar=1,fps=%d%s"
               % (cw, ch, cw, cx, cw, seg.get("cy", 0.0), W, H, FPS, vf_gris))
@@ -149,7 +149,7 @@ def video_base(seg, fuente, offset, destino, d):
         Z = "(%f+(%f-%f)*%s)" % (z0, z1, z0, ease)
         X = "(%f+(%f-%f)*%s)" % (x0, x1, x0, ease)
         Y = "(%f+(%f-%f)*%s)" % (y0, y1, y0, ease)
-        vf = ("crop=iw:ih*0.78:0:0,scale=%d:%d,setsar=1,fps=%d,"
+        vf = ("crop=iw:ih*0.72:0:0,scale=%d:%d,setsar=1,fps=%d,"
               "zoompan=z='%s':x='max(0\\,min(iw-iw/zoom\\,iw*%s-iw/zoom/2))':y='max(0\\,min(ih-ih/zoom\\,ih*%s-ih/zoom/2))':d=1:s=%dx%d:fps=%d%s"
               % (W, H, FPS, Z, X, Y, W, H, FPS, vf_gris))
         sh(["ffmpeg", "-v", "error", "-y", "-ss", "%.3f" % a, "-t", "%.3f" % d, "-i", fuente, "-vf", vf,

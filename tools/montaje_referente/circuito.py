@@ -285,6 +285,7 @@ def tramos(fr, pl, referente, total):
         mas = max(elegidos, key=lambda t: t["hasta"] - t["desde"])
         elegidos.remove(mas); tot -= mas["hasta"] - mas["desde"]
     r["tramos"] = elegidos
+    r["frases"] = fr
     log("Tramos propuestos de %s: %s" % (nombre, ", ".join("%.1f-%.1f" % (t["desde"], t["hasta"]) for t in elegidos)))
     return r
 
@@ -352,8 +353,13 @@ def tomas_disponibles():
 PEDIDO_GUION = """Sos el guionista de Vara Libertaria (humor político oficialista, argentino, voseo, chicana con datos).
 Reglas del formato (resumen; el detalle abajo):
 - Escribimos SOLO los tramos nuestros: lo que pasa entre los tramos del conductor, contado con nuestras palabras.
-- Cada bloque: 2 o 3 frases, 25 a 45 palabras, filoso, con el dato concreto que se dijo. Sin insultos. Sin inventar datos:
-  solo lo que está en los resúmenes. Si se habla de víctimas de delitos: tono serio, sin chicana, sin nombres de víctimas.
+- UN bloque por cada hueco (en orden) y al final el remate. Cada bloque: 2 o 3 frases, 30 a 50 palabras, filoso y
+  gracioso: chicana, contraste o ironía, nunca tono de noticiero. Primero se entiende qué dijo el otro (en nuestras
+  palabras), después el golpe. Sin insultos.
+- DATOS: SOLO los que están en la TRANSCRIPCIÓN TEXTUAL de ese hueco, copiados exactos (lugares, cifras, cargos). Si un
+  dato no está claro en la transcripción, no lo pongas. Nunca mezcles lugares o hechos entre sí.
+- Víctimas de delitos: tono serio, sin chicana y SIN NOMBRES de víctimas (ni nombre ni apellido). Menores: nunca.
+- Nuestra voz tiene que durar MÁS que los tramos del conductor (él no puede pasar el 45% del video).
 - Cuando aparece por primera vez una persona importante, una placa "quién es" con el rol TAL COMO SE DIJO en la nota.
 - Último bloque: remate corto (máx. 25 palabras). NUNCA decir "Vara Libertaria", "suscribite" ni nada de cierre de canal.
 - Para cada bloque elegí imágenes que acompañen lo que se dice, de esta lista:
@@ -364,7 +370,7 @@ Reglas del formato (resumen; el detalle abajo):
 Tema: {tema}
 Conductor: {nombre}
 Tramos del conductor (van tal cual): {tramos}
-Huecos a contar (en orden): {huecos}
+Huecos a contar (en orden), con la TRANSCRIPCIÓN TEXTUAL de cada uno: {huecos}
 Personas nombradas: {personas}
 Planos disponibles para imágenes: {planos}
 
@@ -381,14 +387,30 @@ FORMATO COMPLETO:
 {formato}"""
 
 
+def huecos_textuales(info):
+    """Lo que se dice ENTRE los tramos del conductor, textual (para que el guion no invente ni cambie datos)."""
+    fr, tr = info.get("frases", []), info["tramos"]
+    bordes = [0.0] + sum([[t["desde"], t["hasta"]] for t in tr], []) + [1e9]
+    out = []
+    for k in range(len(tr) + 1):
+        a, b = bordes[2 * k], bordes[2 * k + 1]
+        txt = " ".join(f["texto"] for f in fr if f["a"] >= a - 0.2 and f["b"] <= b + 0.2)
+        if len(txt.split()) >= 6:
+            out.append({"antes_del_tramo": k, "transcripcion": txt[:2500]})
+    return out
+
+
 def guion(info, pl, referente, pedido):
     nombre = nombre_lindo(referente)
+    info["huecos_textuales"] = huecos_textuales(info)
     planos_br = [p for p in pl if p["tipo"] != "estudio" and not p["referente"]]
     tp = "\n".join("[%.1f-%.1f] %s · %s" % (p["a"], p["b"], p["tipo"], p["describe"]) for p in planos_br) or "(ninguno)"
     tomas = ", ".join("%s (%s)" % (k, "/".join(sorted(set(x.split("-")[0] for x in v)))) for k, v in tomas_disponibles().items())
     txt = PEDIDO_GUION.format(tomas=tomas, tema=pedido.get("tema") or info.get("tema"), nombre=nombre,
                               tramos=json.dumps([{"n": i, "texto": t["texto"]} for i, t in enumerate(info["tramos"])], ensure_ascii=False),
-                              huecos=json.dumps(info.get("huecos", []), ensure_ascii=False),
+                              huecos=json.dumps([dict(h, resumen=next((x.get("resumen") for x in info.get("huecos", [])
+                                                                          if int(x.get("antes_del_tramo", -1)) == h["antes_del_tramo"]), ""))
+                                                 for h in info["huecos_textuales"]], ensure_ascii=False),
                               personas=json.dumps(info.get("personas", []), ensure_ascii=False), planos=tp, formato=leer_formato()[:9000])
     g = gemini_json([{"text": txt}])
     log("Guion: %d bloques · título: %s" % (len(g.get("bloques", [])), g.get("titulo")))
@@ -448,16 +470,19 @@ def voces(g, carpeta):
 
 
 # ------------------------------------------------------------------ 4. guion de montaje
-def rect_de(p):
-    """Recorte 16:9 alrededor de la cara (caja 0-1000): cabeza y hombros, sin el tercio de abajo (zócalos)."""
+def rect_de(p, otros=0):
+    """Recorte 16:9 alrededor de la cara (caja 0-1000): cabeza y hombros, sin el borde de abajo (zócalos).
+    Si hay otras personas en cuadro, el recorte se cierra sobre él (que no entre el panelista de al lado)."""
     c = p.get("caja")
     if not c or len(c) != 4:
         return None
     ymin, xmin, ymax, xmax = [v / 1000.0 for v in c]
     fh, cx = max(0.02, ymax - ymin), (xmin + xmax) / 2
-    w = min(0.74, max(0.30, fh * 3.4))
+    w = min(0.70, max(0.30, fh * 3.4))
+    if otros:
+        w = min(w, max(0.30, fh * 2.6), 0.40)
     x = min(max(0.0, cx - w / 2), 1 - w)
-    y = min(max(0.0, ymin - 0.55 * fh), max(0.0, 0.76 - w))
+    y = min(max(0.0, ymin - 0.55 * fh), max(0.0, 0.70 - w))
     return [round(x, 3), round(y, 3), round(w, 3)], (fh < 0.085)
 
 
@@ -467,7 +492,7 @@ def bloque_referente(t, pl, fondo_t):
         cortes, ventana = [], False
         cajas = t["cajas"]
         for j, (tt, caja, otros) in enumerate(cajas):
-            r = rect_de({"caja": caja})
+            r = rect_de({"caja": caja}, otros)
             if not r:
                 continue
             rect, chico = r
@@ -491,7 +516,7 @@ def bloque_referente(t, pl, fondo_t):
     for p in pl:
         if p["b"] <= t["desde"] or p["a"] >= t["hasta"]:
             continue
-        r = rect_de(p) if p["referente"] else None
+        r = rect_de(p, max(0, p.get("personas", 1) - 1)) if p["referente"] else None
         if r is None:
             r = (cortes[-1][1], False) if cortes else ([0.13, 0.0, 0.74], False)
         rect, chico = r
@@ -539,7 +564,7 @@ def bloque_vara(b, br, tomas):
             suj = p.get("sujeto")
             if suj and len(suj) == 4:     # el movimiento se centra en lo principal (no en el gráfico o el zócalo)
                 ymin, xmin, ymax, xmax = [v / 1000.0 for v in suj]
-                cx, cy = (xmin + xmax) / 2, min(0.7, (ymin + ymax) / 2) / 0.78
+                cx, cy = (xmin + xmax) / 2, min(0.66, (ymin + ymax) / 2) / 0.72
                 lado = max(ymax - ymin, (xmax - xmin) * 9 / 16)
                 zz = max(1.0, min(2.4, 0.55 / max(0.05, lado)))
                 z0, z1 = (zz, zz * 1.12) if random.random() < 0.5 else (zz * 1.12, zz)
@@ -679,7 +704,11 @@ def mail(pedido, g, info, video, port, ctrl, total_ref, total):
     from fx.aprobacion import _subir
     if not github.activo():
         log("Mail: sin GITHUB_TOKEN"); return None
-    uv, up = _subir(video), _subir(port)
+    pid = pedido.get("id") or "nota"
+    v2, p2 = os.path.join(os.path.dirname(video), "%s-video.mp4" % pid), os.path.join(os.path.dirname(port), "%s-portada.jpg" % pid)
+    import shutil
+    shutil.copy(video, v2); shutil.copy(port, p2)
+    uv, up = _subir(v2), _subir(p2)
     t = ["**%s**" % g.get("titulo", pedido.get("tema", "")), "",
          "🎬 [Ver el video (%d:%02d)](%s)" % (int(dur(video)) // 60, int(dur(video)) % 60, uv), "",
          "![portada](%s)" % up if up else "", "",
