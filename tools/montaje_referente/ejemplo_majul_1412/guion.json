@@ -1,0 +1,512 @@
+[
+ {
+  "tipo": "majul",
+  "desde": 883.05,
+  "hasta": 891.9,
+  "rect": [
+   0.338,
+   0.02,
+   0.322
+  ],
+  "ventana": true,
+  "fondo": 905.0,
+  "texto": "Quiero presentarte esto. Ya empezó la campaña de Axel presidente, ya empezaron los carteles con su candidatura, porque ni siquiera son frontales."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v0",
+  "resaltar": "CALLE",
+  "visual": [
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/kicillof__hablando-o561081.mp4",
+    "z0": 1.25,
+    "z1": 1.35,
+    "x0": 0.36,
+    "x1": 0.34,
+    "y0": 0.42,
+    "y1": 0.42,
+    "peso": 3,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": null,
+    "desde": 903.0,
+    "z0": 2.2,
+    "z1": 1.0,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.5,
+    "y1": 0.5,
+    "peso": 1.4,
+    "gris": true
+   }
+  ],
+  "placas": [
+   {
+    "titulo": "Axel Kicillof",
+    "cuerpo": "Gobernador de la provincia de Buenos Aires desde el 10 de diciembre de 2019.",
+    "fuente": "registro oficial de mandatos (Wikipedia)",
+    "desde": 0.0,
+    "hasta": 0.62,
+    "lado": "izq"
+   }
+  ],
+  "texto": "Axel Kicillof, gobernador bonaerense desde 2019, jura que no está en campaña. Pero mirá lo que apareció en la calle."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v1",
+  "resaltar": "SOLOS",
+  "visual": [
+   {
+    "tipo": "mov",
+    "src": null,
+    "desde": 907.0,
+    "z0": 1.35,
+    "z1": 1.35,
+    "x0": 0.25,
+    "x1": 0.75,
+    "y0": 0.45,
+    "y1": 0.45,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": null,
+    "desde": 915.0,
+    "z0": 2.4,
+    "z1": 2.0,
+    "x0": 0.35,
+    "x1": 0.4,
+    "y0": 0.55,
+    "y1": 0.55,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/kicillof__serio-o400ab0.mp4",
+    "z0": 1.15,
+    "z1": 1.0,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": null,
+    "desde": 930.0,
+    "z0": 1.0,
+    "z1": 1.9,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 1.2,
+    "gris": true
+   }
+  ],
+  "placas": [
+   {
+    "titulo": "Firma: Renacer Peronista",
+    "cuerpo": "Los afiches \"Axel Presidente\" aparecieron en La Plata, el conurbano y la Ciudad. La Gobernación dice que no organizó ni financió la pegatina.",
+    "fuente": "ANDigital, 14/12/2026",
+    "desde": 0.22,
+    "hasta": 0.54,
+    "lado": "izq"
+   }
+  ],
+  "sellos": [
+   {
+    "texto": "SE PEGARON SOLOS",
+    "desde": 0.84,
+    "hasta": 1.0
+   }
+  ],
+  "texto": "Contexto: los carteles aparecieron por toda la Capital. Firma: Renacer Peronista, con el escudito del PJ. Y la gobernación aclara que no los organizó ni los pagó. O sea… se pegaron solos."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v2",
+  "resaltar": "JEFA",
+  "visual": [
+   {
+    "tipo": "mov",
+    "src": null,
+    "desde": 918.0,
+    "z0": 1.6,
+    "z1": 1.6,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.3,
+    "y1": 0.7,
+    "peso": 1,
+    "gris": true
+   },
+   {
+    "tipo": "foto",
+    "archivo": "tools/montaje_referente/ejemplo_majul_1412/cuadros/cristina.png",
+    "z0": 1.0,
+    "z1": 1.06,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.5,
+    "y1": 0.5,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "foto",
+    "archivo": "tools/montaje_referente/ejemplo_majul_1412/cuadros/alberto.png",
+    "z0": 1.0,
+    "z1": 1.06,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.5,
+    "y1": 0.5,
+    "peso": 1,
+    "gris": true
+   },
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/kicillof__pensativo-ob97e5e.mp4",
+    "z0": 1.0,
+    "z1": 1.2,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 1.2,
+    "gris": true
+   },
+   {
+    "tipo": "foto",
+    "archivo": "tools/montaje_referente/ejemplo_majul_1412/cuadros/cristina_balcon.png",
+    "z0": 1.06,
+    "z1": 1.0,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.5,
+    "y1": 0.5,
+    "peso": 1.2,
+    "gris": true
+   }
+  ],
+  "sellos": [
+   {
+    "texto": "DÉJÀ VU",
+    "desde": 0.3,
+    "hasta": 0.5
+   }
+  ],
+  "texto": "Y la interna está que arde. Para la panelista es un déjà vu: Cristina eligiendo candidato a dedo, como con Alberto. Axel quiere pasar por debajo del radar… pero sin la bendición de la jefa, no hay afiche que alcance."
+ },
+ {
+  "tipo": "majul",
+  "desde": 1030.7,
+  "hasta": 1038.4,
+  "rect": [
+   0.0,
+   0.02,
+   0.55
+  ],
+  "src": "hd",
+  "texto": "¿Estás viendo otro canal si me decís eso, no? Bueno, pero si tienen, se propone una alternativa. A ver qué dijo Carli Bianco."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v3",
+  "resaltar": "IGNORANTE",
+  "visual": [
+   {
+    "tipo": "mov",
+    "src": "hd",
+    "desde": 1040.0,
+    "z0": 2.0,
+    "z1": 2.1,
+    "x0": 0.66,
+    "x1": 0.66,
+    "y0": 0.46,
+    "y1": 0.46,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": "hd",
+    "desde": 1048.0,
+    "z0": 2.1,
+    "z1": 2.1,
+    "x0": 0.7,
+    "x1": 0.62,
+    "y0": 0.48,
+    "y1": 0.48,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/javier-milei__sonriendo-o8408f2.mp4",
+    "z0": 1.0,
+    "z1": 1.15,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 1.2,
+    "gris": false
+   },
+   {
+    "tipo": "mov",
+    "src": "hd",
+    "desde": 1060.0,
+    "z0": 2.2,
+    "z1": 1.9,
+    "x0": 0.66,
+    "x1": 0.66,
+    "y0": 0.48,
+    "y1": 0.48,
+    "peso": 2,
+    "gris": true
+   }
+  ],
+  "placas": [
+   {
+    "titulo": "Carlos \"Carli\" Bianco",
+    "cuerpo": "Ministro de Gobierno de la provincia de Buenos Aires. Uno de los funcionarios más cercanos a Kicillof.",
+    "fuente": "LN+ e Infobae, 14/12/2026",
+    "desde": 0.0,
+    "hasta": 0.27,
+    "lado": "izq"
+   }
+  ],
+  "sellos": [
+   {
+    "texto": "¿EN SERIO?",
+    "desde": 0.55,
+    "hasta": 0.72
+   }
+  ],
+  "texto": "Y entra el funcionario estrella, Carli Bianco. Le pide a Milei que mande a su ministra, que ellos le dicen dónde hace falta. De paso le dice burro e ignorante. Y jura que bajaron los índices: que de baño de sangre, nada."
+ },
+ {
+  "tipo": "majul",
+  "desde": 1071.2,
+  "hasta": 1078.65,
+  "rect": [
+   0.14,
+   0.0,
+   0.72
+  ],
+  "src": "hd",
+  "texto": "Perdón. La provincia de Buenos Aires está detonada y es un baño de sangre. No importa quién lo diga, de izquierda o derecha, todos los días pasan cosas."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v4",
+  "visual": [
+   {
+    "tipo": "negro"
+   }
+  ],
+  "placas": [
+   {
+    "titulo": "Esta semana en el conurbano",
+    "cuerpo": "Monte Chingolo: asesinan a una jubilada de 81 años en su casa. José C. Paz: balean a un chico para robarle la bicicleta. González Catán: asesinan a un vecino.",
+    "fuente": "Gustavo Carabajal en LN+, 14/12/2026",
+    "desde": 0.0,
+    "hasta": 1.0
+   }
+  ],
+  "texto": "Los casos de esta semana: una jubilada de 81 años asesinada dentro de su casa en Monte Chingolo. Un chico baleado en la cabeza en José C. Paz para robarle la bicicleta. Otro vecino asesinado en González Catán. Todo en los barrios más humildes."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v5",
+  "resaltar": "DECRETO",
+  "visual": [
+   {
+    "tipo": "mov",
+    "src": "hd",
+    "desde": 1156.0,
+    "z0": 1.5,
+    "z1": 1.7,
+    "x0": 0.36,
+    "x1": 0.38,
+    "y0": 0.42,
+    "y1": 0.4,
+    "peso": 2,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": "hd",
+    "desde": 1172.0,
+    "z0": 1.8,
+    "z1": 1.8,
+    "x0": 0.38,
+    "x1": 0.6,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 1.3,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": "hd",
+    "desde": 1188.0,
+    "z0": 2.4,
+    "z1": 2.8,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.36,
+    "y1": 0.36,
+    "peso": 1,
+    "gris": true
+   }
+  ],
+  "placas": [
+   {
+    "titulo": "La propuesta de Bianco",
+    "cuerpo": "Llevar el salario mínimo a $500.000 por decreto.",
+    "fuente": "Carlos Bianco en Gelatina; Milei le respondió el 8/12",
+    "desde": 0.12,
+    "hasta": 0.42,
+    "lado": "izq"
+   }
+  ],
+  "sellos": [
+   {
+    "texto": "¿POR DECRETO?",
+    "desde": 0.62,
+    "hasta": 0.8
+   }
+  ],
+  "texto": "Pero Bianco tiene la solución: subir el salario mínimo a quinientos mil pesos… por decreto. Dice que le llovieron críticas por izquierda y por derecha. Y que eso… lo divirtió."
+ },
+ {
+  "tipo": "majul",
+  "desde": 1203.9,
+  "hasta": 1215.22,
+  "planos": [
+   [
+    1206.44,
+    [
+     0.14,
+     0.0,
+     0.72
+    ]
+   ],
+   [
+    1215.22,
+    [
+     0.0,
+     0.02,
+     0.55
+    ]
+   ]
+  ],
+  "src": "hd",
+  "texto": "O sea, ahora dijo: primero, salario por decreto. Dijo: no, no, mínimamente. Y yo supongo que la gente le va a decir: dale. No lo quiero, Axel presidente; te quiero a vos, Carli Bianco."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v6",
+  "resaltar": "FINLANDIA",
+  "visual": [
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/javier-milei__sonriendo-ob6fe8e.mp4",
+    "z0": 1.0,
+    "z1": 1.2,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 2,
+    "gris": false
+   },
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/javier-milei__hablando-oa57948.mp4",
+    "z0": 1.3,
+    "z1": 1.3,
+    "x0": 0.66,
+    "x1": 0.64,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 2,
+    "gris": false
+   }
+  ],
+  "placas": [
+   {
+    "titulo": "Papá Noel no existe",
+    "cuerpo": "El salario sube cuando hay más producción y más productividad, no por decreto.",
+    "fuente": "Damián Di Pace en LN+, 14/12/2026",
+    "desde": 0.53,
+    "hasta": 0.9,
+    "lado": "der"
+   }
+  ],
+  "texto": "Damián Di Pace se lo explica fácil: si se arregla por decreto, ¿por qué quinientos mil? Pongan doce millones y mañana somos Finlandia. Papá Noel no existe: el salario sube cuando hay más producción. Y el senador Agustín Coto lo resume: esto es el adelanto de la campaña, con Bianco de vocero."
+ },
+ {
+  "tipo": "vara",
+  "voz": "v7",
+  "resaltar": "CANDIDATO",
+  "visual": [
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/kicillof__hablando-o6fbc6a.mp4",
+    "z0": 1.0,
+    "z1": 1.2,
+    "x0": 0.55,
+    "x1": 0.55,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 1,
+    "gris": true
+   },
+   {
+    "tipo": "mov",
+    "src": null,
+    "desde": 925.0,
+    "z0": 1.0,
+    "z1": 1.6,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.5,
+    "y1": 0.5,
+    "peso": 1,
+    "gris": true
+   },
+   {
+    "tipo": "toma",
+    "archivo": "tomas_hd/javier-milei__riendo-o93d87e.mp4",
+    "z0": 1.3,
+    "z1": 1.0,
+    "x0": 0.5,
+    "x1": 0.5,
+    "y0": 0.4,
+    "y1": 0.4,
+    "peso": 1,
+    "gris": false
+   }
+  ],
+  "sellos": [
+   {
+    "texto": "NO ES CANDIDATO (?)",
+    "desde": 0.05,
+    "hasta": 0.35
+   }
+  ],
+  "texto": "Resumen: Axel no es candidato. Pero ya tiene carteles, ya tiene vocero… y ya tiene la primera medida: aumentar sueldos por decreto. Esto es Vara Libertaria. Suscribite y pasáselo al cuñado."
+ }
+]

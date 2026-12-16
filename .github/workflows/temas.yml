@@ -1,0 +1,56 @@
+name: Etapa 1 · Temas para elegir
+# 16/12 (dueño): hoja de ruta (datos/sala/hoja_de_ruta.md). Busca temas (P1 Milei, P2 diarios y referentes sobre su media)
+# y manda la lista por mail. FRENO: no baja ni arma nada. Cuando el dueño responde con el número, lo anota.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 10 * * *"   # 07:47 Argentina
+    - cron: "47 15 * * *"   # 12:47 Argentina
+    - cron: "47 20 * * *"   # 17:47 Argentina
+  issue_comment:
+    types: [created]
+concurrency: { group: "temas", cancel-in-progress: false }
+jobs:
+  buscar:
+    if: github.event_name != 'issue_comment'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write, issues: write }
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Buscar temas y mandar la lista
+        run: python tools/etapa1_temas.py
+      - name: Guardar la lista
+        if: always()
+        run: |
+          git config user.name "vara-bot"; git config user.email "vara-bot@users.noreply.github.com"
+          git add datos/temas/ && git commit -q -m "Etapa 1: lista de temas" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+  eleccion:
+    if: github.event_name == 'issue_comment' && contains(github.event.issue.labels.*.name, 'temas')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: write, issues: write }
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Anotar la elección del dueño
+        run: python tools/etapa1_eleccion.py
+      - name: Guardar
+        run: |
+          git config user.name "vara-bot"; git config user.email "vara-bot@users.noreply.github.com"
+          git add datos/temas/ && git commit -q -m "Etapa 1: el dueño eligió el tema" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
