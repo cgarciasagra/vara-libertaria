@@ -41,13 +41,12 @@ CANALES_REFERENTES = {
 # Vía C · opositores (handle → nombre para buscarlo si el @ no existe)
 CANALES_OPOSITORES = {
     "@c5n": "C5N",
-    "@Argentina12": "Argentina 12",
     "@pagina12": "Página/12",
-    "@CFKArgentina": "Cristina Fernández de Kirchner",
-    "@Kicillofok": "Axel Kicillof",
 }
+# (16/12: @Argentina12, @CFKArgentina y @Kicillofok apuntaban a canales equivocados; a los opositores se los encuentra por búsqueda)
 # Radar de demanda: búsquedas de videos políticos que más vistas juntan en Argentina (36 hs)
-BUSQUEDAS_DEMANDA = ["Milei", "Kicillof", "Cristina Kirchner", "kirchnerismo", "peronismo", "Caputo economía"]
+BUSQUEDAS_DEMANDA = ["Milei", "Caputo economía", "Kicillof", "Cristina Kirchner", "kirchnerismo", "peronismo", "Grabois",
+                     "Carlos Bianco", "Mayra Mendoza", "Massa"]
 TERMOMETRO = "@AgarraLaPala"                 # canal de referencia: si ya lo hizo y con cuántas vistas
 DIARIOS = {
     "Clarín": ["https://www.clarin.com/rss/politica/"],
@@ -184,8 +183,8 @@ def escanear(canales, etiqueta, guardar, horas_guardar):
             for v in vs:
                 if v["horas"] <= horas_guardar:
                     guardar.append(dict(v, origen=quien))
-            viejos = [v["vistas"] for v in vs if v["horas"] > 48]
-            normal = (statistics.median(viejos) / 48.0) if viejos else 0      # vistas por hora de un video típico en sus 2 primeros días
+            viejos = [v["vistas"] / min(v["horas"], 48.0) for v in vs if v["horas"] > 24]
+            normal = statistics.median(viejos) if viejos else 0           # vistas por hora de un video típico del canal      # vistas por hora de un video típico en sus 2 primeros días
             n = 0
             for v in vs:
                 if v["horas"] <= 36 and normal:
@@ -262,7 +261,9 @@ original). Si Agarrá la Pala ya lo hizo y le fue bien, el tema está PROBADO: i
 
 ÁNGULO EN UNA LÍNEA: "dijo: <frase o postura del protagonista, según el título del clip> · dato: <qué dato verificable lo
 contradice o lo refuerza> · remate: <chicana corta>". El dato es una PROPUESTA: si no estás seguro de un número escribí
-"(a verificar)"; nunca lo inventes. Nada de nombres de víctimas ni de menores.
+"(a verificar)"; nunca lo inventes. PROHIBIDO poner un número que no esté en los DATOS de abajo sin "(a verificar)".
+Nada de nombres de víctimas ni de menores. "demanda": explicá en palabras dónde vuela (canales, diarios); los números de
+vistas los pone el sistema, no los escribas vos.
 
 Devolvé SOLO JSON:
 {{"opciones": [{{"n": <1..5>, "prioridad": "1" | "2C" | "2B" | "2A", "tema": "<titular corto>",
@@ -300,11 +301,39 @@ def armar_lista(d):
             r = portadas._gemini_vision([{"text": txt}], cfg(), k)
             i = min(x for x in (r.find("{"), r.find("[")) if x >= 0)
             ops = json.JSONDecoder().raw_decode(r[i:])[0].get("opciones", [])
-            return [o for o in ops if str(o.get("fuente", "")).startswith("http")][:5]
+            return [controlar(o, txt) for o in ops if str(o.get("fuente", "")).startswith("http")][:5]
         except Exception as e:
             log("Lista: Gemini intento %d: %s" % (k + 1, str(e)[:150]))
             time.sleep(5)
     return []
+
+
+TODOS = {}   # id de video → datos reales (para poner los números del clip desde el sistema, no desde Gemini)
+
+
+def controlar(o, txt):
+    """Números reales del clip desde YouTube y marca de 'a verificar' en cualquier número que Gemini no sacó de los datos."""
+    m = re.search(r"v=([\w-]{11})", o.get("fuente", ""))
+    v = TODOS.get(m.group(1)) if m else None
+    if not v and m:
+        try:
+            v = (videos([m.group(1)]) or [None])[0]
+        except Exception:
+            v = None
+    if v:
+        o["clip"] = "%s · %s vistas en %s hs (%s por hora)" % (v["canal"], format(v["vistas"], ",").replace(",", "."),
+                                                               int(v["horas"]), format(int(v["vistas"] / max(v["horas"], 2.0)), ",").replace(",", "."))
+    limpio = re.sub(r"\D", "", txt)
+    for campo in ("angulo", "demanda"):
+        val = o.get(campo, "")
+        dudosos = [n for n in re.findall(r"\d[\d.,]*", val) if len(re.sub(r"\D", "", n)) >= 2 and re.sub(r"\D", "", n) not in limpio]
+        if campo == "demanda" and dudosos:
+            frases = re.split(r"(?<=[.;])\s+", val)
+            val = " ".join(f for f in frases if not any(n in f for n in dudosos)).strip() or "ver números del clip"
+        elif dudosos and "verificar" not in val:
+            val += " ⚠️ (números a verificar: %s)" % ", ".join(dudosos)
+        o[campo] = val
+    return o
 
 
 def mail(opciones):
@@ -318,6 +347,7 @@ def mail(opciones):
         o = {k: (v.replace("|", "–") if isinstance(v, str) else v) for k, v in o.items()}
         t += ["### %s · %s · [%s](%s)" % (o.get("n"), nombre_p.get(str(o.get("prioridad")), o.get("prioridad")), o.get("tema", ""), o.get("fuente", "")),
               "- **Protagonista:** %s (%s)" % (o.get("protagonista", ""), o.get("tipo", "")),
+              "- **Clip:** %s" % o.get("clip", "sin datos"),
               "- **Ángulo Vara:** %s" % o.get("angulo", ""),
               "- **Por qué ahora:** %s" % o.get("demanda", ""),
               "- **Referentes:** %s" % o.get("referentes", "ninguno"),
@@ -340,6 +370,9 @@ def main():
          "opo": escanear(CANALES_OPOSITORES, "Vía C", RECIENTES_OPO, 48) if hay else [],
          "ref": escanear(CANALES_REFERENTES, "Vía B", RECIENTES_REF, 72) if hay else [],
          "via_a": titulares(), "termo": termometro() if hay else [], "nuestro": nuestro_canal() if hay else []}
+    for grupo in (d["p1"], d["demanda"], d["opo"], d["ref"], RECIENTES_OPO, RECIENTES_REF):
+        for v in grupo:
+            TODOS.setdefault(v["id"], v)
     log("Revisados: %d de referentes · %d de opositores" % (len(RECIENTES_REF), len(RECIENTES_OPO)))
     opciones = armar_lista(d)
     os.makedirs(SALIDA, exist_ok=True)
