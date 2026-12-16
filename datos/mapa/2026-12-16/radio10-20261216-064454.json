@@ -1,0 +1,47 @@
+{
+"id": "radio10-20261216-064454",
+"fecha": "2026-12-16T06:44:54-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 06:39",
+"resumen": "En este tramo de Radio 10 se leen mensajes de oyentes sobre el aumento de precios y la situación económica, se mencionan estadísticas negativas sobre empleo y se repasan títulos de la actualidad con tono crítico hacia la gestión nacional.",
+"hablantes": [
+"el conductor",
+"un columnista",
+"una oyente",
+"un oyente"
+],
+"argumentos": [
+{
+"tesis": "Las políticas económicas del gobierno actual están destruyendo el empleo registrado y el aparato productivo.",
+"quien": "un columnista",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Más de 7500 puestos de trabajo en el sector privado nada más se perdieron",
+"acumula casi 400.000 en la era milaria"
+]
+}
+],
+"momentos": [
+{
+"inicio": "01:31",
+"fin": "01:50",
+"quien": "un columnista",
+"cita": "Volvió, volvió gato a caer el empleo registrado en Argentina. No para la sangría gato. Son meses y meses consecutivos de desplome. Más de 7500 puestos de trabajo en el sector privado nada más se perdieron y acumula casi, casi, casi, casi 400.000 en la era milaria.",
+"tipo": "dato",
+"tema": "Caída del empleo registrado",
+"por_que_explota": "Genera alarma y alarma social al atribuir una pérdida masiva de puestos de trabajo directamente al gobierno de Milei.",
+"respuesta_posible": "Es la depuración lógica de una economía que sale del colapso estatal y destruye empleo público ficticio mientras se reordena el sector privado.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 91.0,
+"fin_s": 110.0,
+"clip": "clip-radio10-20261216-0644-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
