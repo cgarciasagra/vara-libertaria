@@ -1,0 +1,62 @@
+{
+"id": "radio10-20261216-112037",
+"fecha": "2026-12-16T11:20:37-03:00",
+"programa": "la mañana de Radio 10",
+"medio": "Radio 10",
+"bando": "opositor",
+"conductor": "",
+"cuando": "el 16/12 a las 11:17",
+"resumen": "Pablo Dugan entrevista al diputado opositor Guillermo Michel sobre la política exterior, el Mercosur y los anuncios económicos, criticando duramente el alineamiento internacional del gobierno y el impacto en la industria y el agro.",
+"hablantes": [
+"Pablo Dugan (conductor)",
+"Guillermo Michel (entrevistado)"
+],
+"argumentos": [
+{
+"tesis": "El alineamiento internacional y los acuerdos del gobierno destruyen la industria y el Mercosur",
+"quien": "Guillermo Michel",
+"postura": "en_contra_gobierno",
+"datos_citados": [
+"Argentina le debe más al fondo que un país en guerra como Ucrania",
+"El principal destino del trigo argentino es Brasil y los acuerdos bilaterales afectan al agro"
+]
+}
+],
+"momentos": [
+{
+"inicio": "17:34",
+"fin": "18:00",
+"quien": "Guillermo Michel",
+"cita": "Esto es lo que la gente tiene que tener en claro que la peor privatización de este gobierno no es la de las empresas, es la privatización del servicio jurídico y del servicio externo de la Argentina.",
+"tipo": "chicana",
+"tema": "Crítica a la política exterior y soberanía",
+"por_que_explota": "Ataca el núcleo del relato libertario sobre la soberanía y el alineamiento internacional, sugiriendo que se ceden decisiones a potencias extranjeras.",
+"respuesta_posible": "Es exactamente al revés: recuperamos libertad comercial y relaciones serias con el mundo libre en lugar de aislarnos con socios ineficientes.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 1054.0,
+"fin_s": 1080.0,
+"clip": "clip-radio10-20261216-1120-0"
+},
+{
+"inicio": "16:21",
+"fin": "16:50",
+"quien": "Guillermo Michel",
+"cita": "Le debemos el 10% del PBI. La Argentina se lo debemos al fondo. Si queremos ver otro país con una situación de endeudamiento similar tenemos que ir a un país con un conflicto bélico como Ucrania que no llega al 6%. Argentina le debe más al fondo que un país en guerra",
+"tipo": "dato",
+"tema": "Deuda externa con el FMI",
+"por_que_explota": "Genera indignación en la audiencia opositora al comparar la deuda argentina con un país en guerra, buscando responsabilizar a la gestión actual y anterior por el endeudamiento.",
+"respuesta_posible": "La deuda con el FMI fue tomada por los gobiernos anteriores; esta administración está ordenando las cuentas y bajando el riesgo país sin caer en default.",
+"nota": 7,
+"linea": 8,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 981.0,
+"fin_s": 1010.0,
+"clip": "clip-radio10-20261216-1120-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
