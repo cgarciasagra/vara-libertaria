@@ -87,7 +87,7 @@ def videos(ids):
             pub = dt.datetime.fromisoformat(it["snippet"]["publishedAt"].replace("Z", "+00:00"))
             out.append({"id": it["id"], "url": "https://www.youtube.com/watch?v=" + it["id"], "titulo": it["snippet"]["title"],
                         "canal": it["snippet"]["channelTitle"], "vistas": int(it["statistics"].get("viewCount", 0)),
-                        "horas": round((AHORA - pub).total_seconds() / 3600, 1), "dur": duracion_s(it["contentDetails"]["duration"])})
+                        "horas": round((AHORA - pub).total_seconds() / 3600, 1), "dur": duracion_s(it.get("contentDetails", {}).get("duration") or "PT0S")})
     return out
 
 
