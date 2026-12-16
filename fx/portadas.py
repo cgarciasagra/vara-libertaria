@@ -289,7 +289,8 @@ def _cuadro_de(parte, defecto, cat, cat_video):
     desc = parte.get("expresion") or parte.get("que_se_ve") or defecto
     if parte.get("persona"):
         gen = parte.get("genero") or genero_de(parte["persona"])
-        desc = "%s%s — %s" % (parte["persona"], (" (un HOMBRE)" if gen == "hombre" else " (una MUJER)" if gen == "mujer" else ""), desc)
+        desc = "%s%s, la persona que está HABLANDO en el clip (no su compañero/a de al lado) — %s" % (
+            parte["persona"], (" (un HOMBRE)" if gen == "hombre" else " (una MUJER)" if gen == "mujer" else ""), desc)
     rutas = []
     if parte.get("clip"):
         try:
@@ -309,7 +310,14 @@ def _cuadro_de(parte, defecto, cat, cat_video):
             continue
         e = e or (1.0, None)
         im = cuadro(r, e[0], e[1])
-        if parte.get("persona") and not es_la_persona(im, parte["persona"], parte.get("genero")):
+        prueba = im
+        if parte.get("retrato"):
+            try:   # se controla lo que va a quedar en la portada: el recorte sin fondo
+                rec = recortar_persona(im)
+                prueba = Image.new("RGB", rec.size, (255, 255, 255)); prueba.paste(rec, (0, 0), rec)
+            except Exception as ex:
+                print("control recorte: %s" % str(ex)[:100])
+        if parte.get("persona") and not es_la_persona(prueba, parte["persona"], parte.get("genero")):
             print("portada: el recorte de %s no es esa persona, pruebo otro video" % parte["persona"])
             continue
         return im
