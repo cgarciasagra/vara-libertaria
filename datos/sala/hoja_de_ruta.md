@@ -2,6 +2,14 @@ Acá tenés la **hoja de ruta completa y definitiva**, ya integrada con la regla
 
 ---
 
+> ## ✅ ACLARACIÓN DEL DUEÑO (16/12/2026 09:37) — MANDA SOBRE LO DE ABAJO
+> **Son VIDEOS LARGOS (horizontales), no reels: es lo que sirve para monetizar. La duración no importa.**
+> Estructura: el protagonista habla en cámara → nosotros le buscamos el sentido a lo que dijo y lo comentamos
+> (si es Milei / referente / oficialista: lo apoyamos y sumamos datos; si es opositor: lo refutamos con datos y chicana) →
+> vuelve a hablar en cámara, dice otra cosa → se obra igual → y así hasta terminar todo lo que dijo.
+> **No se miden las palabras**: cada comentario dura lo que haga falta para explicar y pegar (queda sin efecto el límite de
+> 30-50 palabras por bloque y no hay tope de duración). Se recorre el clip COMPLETO del protagonista, no un recorte.
+
 # HOJA DE RUTA DE PRODUCCIÓN — VARA LIBERTARIA (SISTEMA GENÉRICO)
 
 Claude: descartá la lógica enredada, los cortes forzados y el estilo genérico de portada del circuito anterior. A partir de ahora, el flujo de trabajo para detectar temas, guionar, diseñar portadas y montar videos sigue **estrictamente** esta hoja de ruta en 5 etapas, sin excepciones ni bloqueos que rompan el orden.
@@ -48,7 +56,7 @@ Una vez que yo elijo el tema, el armado por tramos alternados aplica una de esta
 ## ETAPA 3 · REGLAS DE GUION Y RITMO (Cero ladrillos)
 
 * **Tono:** Humor político oficialista, argentino (voseo), estilo streamer: ágil, filoso, irónico, con datos verificables de la fuente. Nunca tono de noticiero ni enciclopédico.
-* **Estructura de nuestros tramos:** Breves y punzantes (2 a 3 frases por bloque, ~30-50 palabras). Primero se deja en claro qué pasó o qué dijo el otro (parafraseado con nuestras palabras) y enseguida entra el golpe/dato/chicana.
+* **Estructura de nuestros tramos:** ~~Breves (30-50 palabras)~~ → SIN LÍMITE de palabras (aclaración 16/12): lo que haga falta. Primero se deja en claro qué pasó o qué dijo el otro (parafraseado con nuestras palabras) y enseguida entra el golpe/dato/chicana.
 * **Balance de tiempos:** Los tramos del protagonista original son cortes limpios y completos (sin cortar frases a la mitad), y la suma de nuestros tramos debe superar el tiempo del clip ajeno para asegurar valor agregado real.
 * **Globitos de pensamiento:** Usarlos de forma inteligente y puntual en pantalla para rematar una ironía o pensamiento oculto, sin abusar en cada escena.
 * **Cierre:** Remate final corto y contundente (máx. 25 palabras) + animación de cierre con nuestro logo. Prohibido decir *"suscribite"* o pedir likes.

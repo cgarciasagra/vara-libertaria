@@ -245,6 +245,11 @@ def nuestro_canal():
 PEDIDO = """Sos el editor de Vara Libertaria (canal argentino de humor político oficialista, pro Milei: chicana + datos
 verificables contra el kirchnerismo). Hoy es {hoy}. Armá la LISTA DE TEMAS para que el dueño elija. MÁXIMO 5 OPCIONES.
 
+SON VIDEOS LARGOS (horizontales, para monetizar), NO reels: el protagonista habla en cámara, nosotros comentamos/apoyamos/
+refutamos cada cosa que dice, vuelve a hablar, y así hasta el final. Por eso el clip ideal es LARGO y con MUCHO del
+protagonista hablando: discurso completo, entrevista, editorial, conferencia, programa (5 minutos o más; mejor 10-60).
+Un recorte de 1 minuto sirve poco: si existe la versión completa del mismo hecho, elegí la completa ("dur" en segundos).
+
 Un tema sirve SOLO si cumple las tres cosas:
  1. DEMANDA: hay hambre en YouTube ahora (videos del tema juntando vistas por hora rápido, sobre todo en el radar de demanda
     y en canales parecidos al nuestro). Que salga en varios diarios es confirmación, no razón suficiente.
@@ -288,7 +293,7 @@ Nuestro canal, últimos videos con vistas (qué nos funcionó; dale más peso a 
 def armar_lista(d):
     from vl import portadas
     from vl.comun import cfg
-    c = lambda vs, extra=(): json.dumps([{k: v[k] for k in ("titulo", "canal", "origen", "url", "vistas", "horas") + tuple(extra) if k in v}
+    c = lambda vs, extra=(): json.dumps([{k: v[k] for k in ("titulo", "canal", "origen", "url", "vistas", "horas", "dur") + tuple(extra) if k in v}
                                          for v in vs], ensure_ascii=False)
     txt = PEDIDO.format(hoy=dt.datetime.now().strftime("%d/%m/%Y %H:%M"), p1=c(d["p1"]), demanda=c(d["demanda"], ("vistas_hora",)),
                         opo=c(d["opo"], ("vistas_hora", "veces_ritmo")), opo_todos=c(RECIENTES_OPO),
@@ -321,7 +326,8 @@ def controlar(o, txt):
         except Exception:
             v = None
     if v:
-        o["clip"] = "%s · %s vistas en %s hs (%s por hora)" % (v["canal"], format(v["vistas"], ",").replace(",", "."),
+        o["clip"] = "%s · dura %d:%02d · %s vistas en %s hs (%s por hora)" % (v["canal"], v["dur"] // 60, v["dur"] % 60,
+                                                               format(v["vistas"], ",").replace(",", "."),
                                                                int(v["horas"]), format(int(v["vistas"] / max(v["horas"], 2.0)), ",").replace(",", "."))
     norm = lambda n: re.sub(r"\D", "", n).lstrip("0")
     limpio = {norm(n) for n in re.findall(r"\d[\d.,]*\d|\d", txt)}   # números que SÍ están en los datos
