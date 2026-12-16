@@ -204,7 +204,9 @@ def elegir_cuadro(video, descripcion, n=8, retrato=False):
         partes += [{"text": "Cuadro %d (segundo %.1f):" % (k, t)},
                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(tmp, "rb").read()).decode()}}]
         segs.append(t)
-    partes.append({"text": ("Elegí el cuadro que mejor muestra: %s. Para una portada: expresión fuerte y clara, cara visible, sin "
+    partes.append({"text": ("Si se nombra a una persona: primero deducí por su nombre si es HOMBRE o MUJER y marcá SOLO a esa "
+                            "persona (si hay otras al lado, como su compañero/a de programa, NO). "
+                            "Elegí el cuadro que mejor muestra: %s. Para una portada: expresión fuerte y clara, cara visible, sin "
                             "nada tapándola. Si la persona o la cosa pedida NO aparece en ningún cuadro, devolvé {\"cuadro\": -1}. Marcá la caja de ESA persona (cabeza y hombros) o de la cosa que se ve, en el formato "
                             "box_2d de siempre: [ymin, xmin, ymax, xmax] normalizado a 0-1000. "
                             'JSON: {"cuadro": <n>, "box_2d": [ymin, xmin, ymax, xmax]}') % descripcion})
@@ -305,8 +307,31 @@ def _cuadro_de(parte, defecto, cat, cat_video):
             print("portada: %s no aparece en %s, busco en otro video" % (parte.get("persona") or desc[:30], os.path.basename(r)))
             continue
         e = e or (1.0, None)
-        return cuadro(r, e[0], e[1])
+        im = cuadro(r, e[0], e[1])
+        if parte.get("persona") and not es_la_persona(im, parte["persona"]):
+            print("portada: el recorte de %s no es esa persona, pruebo otro video" % parte["persona"])
+            continue
+        return im
     return None
+
+
+def es_la_persona(im, persona):
+    """Control: ¿la persona del centro del recorte es 'persona'? (dueño 15/12: salió la compañera en vez de Duggan)."""
+    import base64, io
+    from fx import ia
+    from vl.comun import cfg
+    try:
+        b = io.BytesIO(); im.convert("RGB").save(b, "JPEG", quality=85)
+        j, _ = ia.llamar(cfg(), [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
+                                 {"text": ("¿La persona principal, en el centro de esta imagen, puede ser %s? Fijate al menos que coincida "
+                                           "si es hombre o mujer según el nombre y la edad aproximada. JSON: {\"es\": true|false, \"por_que\": \"...\"}") % persona}],
+                              tipo="texto", temperatura=0.1, timeout=60)
+        if isinstance(j, list):
+            j = j[0]
+        return bool(j.get("es", True))
+    except Exception as e:
+        print("es_la_persona: %s" % str(e)[:100])
+        return True
 
 
 def portadas_del_video(carpeta, nombre, mini, cat_video, cat=None):

@@ -1112,7 +1112,7 @@ def armar_vertical(esc, nombre, salida, portada=None, tope=75.0):
         if es_tarjeta:
             # placas, carteles y cierre: pensados en 16:9 → entran enteros, sobre su propio fondo desenfocado
             base = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=30:2,eq=brightness=-0.3[bg];"
-                    "[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2" % (VW, VH, VW, VH))
+                    "[b]crop=iw*0.86:ih*0.86,scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2" % (VW, VH, VW, VH))
             fc = base + ("" if cierre else "," + titulo_f) + ",%s[v1];%s,setsar=1,fps=%d[v]" % (
                 sub_f, "[v1]null" if cierre else "[v1][1:v]overlay=34:34", FPS)
         else:
