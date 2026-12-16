@@ -1,0 +1,64 @@
+{
+"id": "mitre-20261216-070318",
+"fecha": "2026-12-16T07:03:18-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 06:58",
+"resumen": "Eduardo Feinmann y su equipo repasan temas de actualidad, destacando un durísimo dictamen fiscal contra la gestión de Alberto Fernández por la compra de vacunas COVID-19 que habría evitablemente causado miles de muertes. También discuten sobre la situación judicial de Cristina Kirchner y cuestionan con ironía la doble vara de Lula en el G20.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Willy Kohan (columnista de economía)",
+"Gaby (columnista de judiciales)",
+"Juan Dillon (columnista internacional)"
+],
+"argumentos": [
+{
+"tesis": "La gestión de las vacunas COVID en el gobierno anterior implicó negociados oscuros y muertes evitables.",
+"quien": "Eduardo Feinmann",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"Entre 13 mil y 17 mil muertes podrían haberse evitado",
+"Dictamen del fiscal federal Carlos Stornelli pidiendo el procesamiento de Carla Vizzotti, Cecilia Nicolini, Hugo Sigman y otros"
+]
+}
+],
+"momentos": [
+{
+"inicio": "07:11",
+"fin": "08:18",
+"quien": "el conductor",
+"cita": "El dato más estremecedor del dictamen de Tornel... es que entre 13 mil y 17 mil muertes podrían haberse evitado. Impresionante ese dato... un delito para mí de lesa humanidad. Ojalá que vayan a fondo contra Bixotti, Sigmán y compañía",
+"tipo": "indignacion",
+"tema": "Vacunas COVID y corrupción kirchnerista",
+"por_que_explota": "Genera profunda indignación en los seguidores del gobierno al exponer la negligencia y corrupción del kirchnerismo durante la pandemia que costó miles de vidas.",
+"respuesta_posible": "La justicia tiene que caerles con todo el peso de la ley por negociados criminales con la salud de los argentinos.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 431.0,
+"fin_s": 498.0,
+"clip": "clip-mitre-20261216-0703-0"
+},
+{
+"inicio": "12:43",
+"fin": "13:02",
+"quien": "el conductor",
+"cita": "Una vergüenza a lo de Brasil, lo de Lula. Una vergüenza, un caradura, un caradura, doble vara, el tipo dice no, quieren destruir el Mercosur, el tipo lo primero que hace el G20 es hacer un acuerdo fuera del Mercosur, con México y con Canadá. Cara dura, cara dura.",
+"tipo": "chicana",
+"tema": "Hipocresía de Lula en el G20",
+"por_que_explota": "Indigna a la base liberal ver el doble discurso de los líderes socialistas de la región que critican pero hacen negocios por fuera de las reglas.",
+"respuesta_posible": "Lula habla de integración pero boicotea los acuerdos regionales cuando no le convienen.",
+"nota": 9,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 763.0,
+"fin_s": 782.0,
+"clip": "clip-mitre-20261216-0703-1"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
