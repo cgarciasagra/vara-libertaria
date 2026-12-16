@@ -1,120 +1,11 @@
 {
- "fecha": "2026-12-16T10:03:19-03:00",
- "informes": 138,
- "chistes_por_minuto": 1.63,
+ "fecha": "2026-12-16T11:05:04-03:00",
+ "informes": 139,
+ "chistes_por_minuto": 1.64,
  "recursos": {
-  "zoom_in": {
-   "que_es": "se acerca a la cara, los ojos, la boca o un detalle",
-   "usos": 224,
-   "en_el_%_de_informes": 88,
-   "dur_media": 4.0,
-   "intensidad_media": 3.9,
-   "sonidos": [
-    [
-     "ninguno",
-     9
-    ],
-    [
-     "risas de fondo",
-     7
-    ],
-    [
-     "efecto de comedia",
-     6
-    ],
-    [
-     "efecto de sorpresa",
-     5
-    ],
-    [
-     "voz en estudio",
-     5
-    ]
-   ],
-   "funciones": [
-    [
-     "ridiculizar",
-     76
-    ],
-    [
-     "exageracion",
-     73
-    ],
-    [
-     "sorpresa",
-     27
-    ],
-    [
-     "contradiccion",
-     19
-    ]
-   ],
-   "mejores_ejemplos": [
-    {
-     "intensidad": 5.0,
-     "disparador": "Darío confiesa 'Yo soy virgen'.",
-     "preparacion": "El panel lo acorrala preguntándole sobre su vida amorosa y sexual.",
-     "por_que": "La revelación inesperada descoloca a todo el estudio.",
-     "sonido": "Risas del estudio",
-     "texto": "YO SOY VIRGEN",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=VyMDbOo5siI&t=111s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "De Paul mostrando su cartera en video exclusivo",
-     "preparacion": "Zoom a los accesorios y cremas dentro de la cartera",
-     "por_que": "Burla sobre los productos de cuidado personal masculinos.",
-     "sonido": "Sonido de sorpresa",
-     "texto": "TINI Y DE PAUL",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=ki4saiVRBeg&t=202s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Pagani grita no digas pavada mamita",
-     "preparacion": "Pagani discute a los gritos gesticulando con las manos",
-     "por_que": "Enmarca una frase bizarra de pelea televisiva con recurso gráfico de historieta",
-     "sonido": "efecto de impacto",
-     "texto": "¡MAMITA!",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=thLvNAUQU0k&t=49s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Horacio le dice un secreto al oído a la conductora",
-     "preparacion": "La conductora se acerca para que Horacio le diga su opinión sin filtro",
-     "por_que": "Contrasta la seriedad del programa con una sugerencia totalmente desubicada y violenta dicha al oído.",
-     "sonido": "murmullos y risas de fondo",
-     "texto": "LA TIENEN QUE CAGAR BIEN A TROMPADAS",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=zB31poXLGVY&t=31s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Primer plano de un enano de jardín sonriente",
-     "preparacion": "Cormillot cuenta la historia familiar de los enanos",
-     "por_que": "Trata a un simple adorno de jardín como si fuera una película de terror",
-     "sonido": "Música tétrica de suspenso",
-     "texto": "¿QUÉ ESCONDE DETRÁS?",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=5YtAGAQp44Y&t=218s"
-    },
-    {
-     "intensidad": 5.0,
-     "disparador": "Exclamación sobre dejar ganar dos copas seguidas",
-     "preparacion": "Primer plano gesticulando con indignación",
-     "por_que": "Pretende analizar una conspiración global de manera simplista",
-     "sonido": "Efecto de asombro",
-     "texto": "¿A nosotros?",
-     "otro": "",
-     "url": "https://www.youtube.com/watch?v=VkHu5o9ZlxU&t=36s"
-    }
-   ]
-  },
   "efecto_sonido": {
    "que_es": "sonido cómico agregado (golpe, bocina, grillos, risas, rayón de disco, 'boing'…)",
-   "usos": 224,
+   "usos": 226,
    "en_el_%_de_informes": 78,
    "dur_media": 4.0,
    "intensidad_media": 4.0,
@@ -142,12 +33,12 @@
    ],
    "funciones": [
     [
-     "exageracion",
+     "ridiculizar",
      78
     ],
     [
-     "ridiculizar",
-     77
+     "exageracion",
+     78
     ],
     [
      "sorpresa",
@@ -221,9 +112,118 @@
     }
    ]
   },
+  "zoom_in": {
+   "que_es": "se acerca a la cara, los ojos, la boca o un detalle",
+   "usos": 225,
+   "en_el_%_de_informes": 88,
+   "dur_media": 4.0,
+   "intensidad_media": 3.9,
+   "sonidos": [
+    [
+     "ninguno",
+     9
+    ],
+    [
+     "risas de fondo",
+     7
+    ],
+    [
+     "efecto de comedia",
+     6
+    ],
+    [
+     "efecto de sorpresa",
+     5
+    ],
+    [
+     "voz en estudio",
+     5
+    ]
+   ],
+   "funciones": [
+    [
+     "ridiculizar",
+     76
+    ],
+    [
+     "exageracion",
+     74
+    ],
+    [
+     "sorpresa",
+     27
+    ],
+    [
+     "contradiccion",
+     19
+    ]
+   ],
+   "mejores_ejemplos": [
+    {
+     "intensidad": 5.0,
+     "disparador": "Darío confiesa 'Yo soy virgen'.",
+     "preparacion": "El panel lo acorrala preguntándole sobre su vida amorosa y sexual.",
+     "por_que": "La revelación inesperada descoloca a todo el estudio.",
+     "sonido": "Risas del estudio",
+     "texto": "YO SOY VIRGEN",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=VyMDbOo5siI&t=111s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "De Paul mostrando su cartera en video exclusivo",
+     "preparacion": "Zoom a los accesorios y cremas dentro de la cartera",
+     "por_que": "Burla sobre los productos de cuidado personal masculinos.",
+     "sonido": "Sonido de sorpresa",
+     "texto": "TINI Y DE PAUL",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=ki4saiVRBeg&t=202s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Pagani grita no digas pavada mamita",
+     "preparacion": "Pagani discute a los gritos gesticulando con las manos",
+     "por_que": "Enmarca una frase bizarra de pelea televisiva con recurso gráfico de historieta",
+     "sonido": "efecto de impacto",
+     "texto": "¡MAMITA!",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=thLvNAUQU0k&t=49s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Horacio le dice un secreto al oído a la conductora",
+     "preparacion": "La conductora se acerca para que Horacio le diga su opinión sin filtro",
+     "por_que": "Contrasta la seriedad del programa con una sugerencia totalmente desubicada y violenta dicha al oído.",
+     "sonido": "murmullos y risas de fondo",
+     "texto": "LA TIENEN QUE CAGAR BIEN A TROMPADAS",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=zB31poXLGVY&t=31s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Primer plano de un enano de jardín sonriente",
+     "preparacion": "Cormillot cuenta la historia familiar de los enanos",
+     "por_que": "Trata a un simple adorno de jardín como si fuera una película de terror",
+     "sonido": "Música tétrica de suspenso",
+     "texto": "¿QUÉ ESCONDE DETRÁS?",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=5YtAGAQp44Y&t=218s"
+    },
+    {
+     "intensidad": 5.0,
+     "disparador": "Exclamación sobre dejar ganar dos copas seguidas",
+     "preparacion": "Primer plano gesticulando con indignación",
+     "por_que": "Pretende analizar una conspiración global de manera simplista",
+     "sonido": "Efecto de asombro",
+     "texto": "¿A nosotros?",
+     "otro": "",
+     "url": "https://www.youtube.com/watch?v=VkHu5o9ZlxU&t=36s"
+    }
+   ]
+  },
   "cartel": {
    "que_es": "texto grande en pantalla que comenta o titula",
-   "usos": 198,
+   "usos": 202,
    "en_el_%_de_informes": 63,
    "dur_media": 4.0,
    "intensidad_media": 3.86,
@@ -252,11 +252,11 @@
    "funciones": [
     [
      "ridiculizar",
-     70
+     72
     ],
     [
      "exageracion",
-     67
+     68
     ],
     [
      "sorpresa",
@@ -332,7 +332,7 @@
   },
   "zoom_brusco": {
    "que_es": "acercamiento de golpe, sin transición",
-   "usos": 129,
+   "usos": 130,
    "en_el_%_de_informes": 73,
    "dur_media": 4.0,
    "intensidad_media": 4.02,
@@ -361,7 +361,7 @@
    "funciones": [
     [
      "ridiculizar",
-     48
+     49
     ],
     [
      "exageracion",
@@ -441,10 +441,10 @@
   },
   "subtitulo_ironico": {
    "que_es": "subtítulo que dice otra cosa de lo que se escucha, o lo exagera",
-   "usos": 96,
-   "en_el_%_de_informes": 54,
+   "usos": 97,
+   "en_el_%_de_informes": 55,
    "dur_media": 4.0,
-   "intensidad_media": 3.86,
+   "intensidad_media": 3.87,
    "sonidos": [
     [
      "ninguno",
@@ -474,7 +474,7 @@
     ],
     [
      "exageracion",
-     27
+     28
     ],
     [
      "contradiccion",
@@ -660,7 +660,7 @@
   "musica_contraste": {
    "que_es": "música que contrasta con la situación (épica, romántica, de suspenso, infantil…)",
    "usos": 45,
-   "en_el_%_de_informes": 25,
+   "en_el_%_de_informes": 24,
    "dur_media": 6.0,
    "intensidad_media": 4.07,
    "sonidos": [
@@ -769,7 +769,7 @@
   "corte_a_reaccion": {
    "que_es": "corte a la cara de otra persona que reacciona",
    "usos": 41,
-   "en_el_%_de_informes": 25,
+   "en_el_%_de_informes": 24,
    "dur_media": 5.0,
    "intensidad_media": 4.0,
    "sonidos": [
@@ -878,7 +878,7 @@
   "rebobinar": {
    "que_es": "vuelve atrás la imagen (y el sonido) para repetir algo",
    "usos": 40,
-   "en_el_%_de_informes": 25,
+   "en_el_%_de_informes": 24,
    "dur_media": 5.5,
    "intensidad_media": 4.35,
    "sonidos": [
@@ -2082,7 +2082,7 @@
   ],
   [
    "cartel + zoom_brusco",
-   36
+   37
   ],
   [
    "cartel + zoom_in",
@@ -2090,7 +2090,7 @@
   ],
   [
    "cartel + efecto_sonido",
-   24
+   26
   ],
   [
    "efecto_sonido + zoom_brusco",
@@ -2196,13 +2196,13 @@
   ]
  ],
  "aperturas": [
-  "Arranca con cortina musical y animación rápida de la ciudad de Bendita para captar la atención de inmediato.",
   "Arranca con la cortina clásica y una placa titulada 'Luis Ventura liquidó a Damián Rojo', lo que genera intriga inmediata sobre la pelea en APTRA.",
   "Arranca con un paneo de los panelistas discutiendo sobre el avion privado, enganchando rapido con un tema de dinero y ostentacion.",
   "Arranca con un clip de presentacion de la conductora y un gag visual que anticipa el ridiculo del protagonista, generando intriga inmediata.",
   "arranca con un corte directo a una declaracion tajante sobre la forma de trabajar en equipo, enganchando con la polemica imediata.",
   "Arranca con animación en 3D de una ciudad y la cortina clásica del programa para enganchar al espectador con un formato de parodia y humor.",
   "Arranca con un graph llamativo de 'PRONTO' y música cómica para enganchar rápido al espectador con el bizarro tema.",
+  "Arranca con un montaje simulando la tapa de una revista con los panelistas y música alegre, enganchando de inmediato con el resumen del día.",
   "arranca con la presentacion del conductor y la imagen del invitado en pantalla gigante, generando intriga inmediata sobre la polemica",
   "Arranca con animacion colorida y musica arriba para enganchar rapido.",
   "Arranca con un zoom digital acelerado y titulos llamativos que enganchan al espectador con el tono comico.",
@@ -2210,13 +2210,13 @@
   "Arranca directo con la panelista en primer plano gesticulando con mucha bronca y subtitulo gigante, engancha por el tono de pelea."
  ],
  "cierres": [
-  "Termina con aplausos en el estudio y chistes cruzados entre el conductor y los panelistas.",
   "Cierra con una broma telefónica en vivo donde confunden a Damián Rojo con Demian, culminando en risas y entrega de dinero simbólico en el piso.",
   "Termina con un comentario comico sobre el ventilador prendido y las contradicciones de los invitados al mundial.",
   "Termina con un debate express en el piso y el remate de la conductora cerrando el informe con ironia.",
   "termina con una risa generalizada y un cierre ironico sobre la mala onda de los participantes.",
   "Termina con la cortina musical y una transición rápida que remata el informe con una animación juguetona.",
   "Cierra con una recopilación rápida de las opiniones del panel y un chiste visual final sobre el parecido.",
+  "Termina con la despedida coral del panel bailando y saludando a cámara, consolidando el clima festivo.",
   "termina con risas generales del panel tras un remate musical bizarro sobre el personaje principal del informe",
   "Cierra con agradecimiento general del panel y gritos de festejo.",
   "Termina con musica alegre de banda y festejo tribunero, cerrando el informe con un tono festivo.",
@@ -2358,12 +2358,6 @@
   "cartel + zoom_brusco": [
    {
     "recurso": "cartel + zoom_brusco",
-    "uso": "Usarlo cuando un dirigente opositor da una cifra económica ridícula, congelando su cara con un cartel gigante que diga 'FANTASÍA K'.",
-    "afin": "Usarlo para destacar un dato positivo de la economía actual con gráficos limpios y música triunfal.",
-    "de": "https://www.youtube.com/watch?v=yyYYxkdC_7k"
-   },
-   {
-    "recurso": "cartel + zoom_brusco",
     "uso": "Se usa para remarcar una contradicción de un dirigente opositor sobre la inflación o los precios, mostrando su incongruencia con un cartel gigante.",
     "afin": "Se usa un archivo de un ministro o funcionario propio defendiendo una medida económica para darle la razón y respaldar su gestión con gráficos claros.",
     "de": "https://www.youtube.com/watch?v=VxTga8kBd1M"
@@ -2379,6 +2373,12 @@
     "uso": "Se usa para remarcar una contradiccion de un dirigente opositor que decia una cosa en 2023 y hace lo contrario ahora, con cartel gigante y efecto de sonido.",
     "afin": "Cuando habla un legislador oficialista defendiendo la ley, se usa zoom limpio y cartel de apoyo sin efectos de burla para darle entidad y razon.",
     "de": "https://www.youtube.com/watch?v=iLrs-8SWKd8"
+   },
+   {
+    "recurso": "cartel + zoom_brusco",
+    "uso": "Se usa cuando un dirigente opositor dice que la economía está fantástica pero en el pasado hizo todo lo opuesto.",
+    "afin": "Se usa con un ministro propio para destacar un logro económico con gráficos y música épica.",
+    "de": "https://www.youtube.com/watch?v=xtt9V7AOjtQ"
    }
   ],
   "zoom_brusco + cartel + archivo": [

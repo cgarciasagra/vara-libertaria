@@ -1,0 +1,140 @@
+{
+ "es_informe": true,
+ "tema": "Resumen de Bendita con humor y archivo",
+ "estructura": [
+  {
+   "t": 0,
+   "tramo": "apertura",
+   "que_pasa": "Presentacion del programa con tapa animada estilo revista"
+  },
+  {
+   "t": 6,
+   "tramo": "desarrollo",
+   "que_pasa": "Debate sobre Horacio Pagani como invitado de honor"
+  },
+  {
+   "t": 35,
+   "tramo": "desarrollo",
+   "que_pasa": "Horacio Pagani cuenta una anecdota del cuento del tio"
+  },
+  {
+   "t": 54,
+   "tramo": "desarrollo",
+   "que_pasa": "Comentarios sobre Nancy Pazos y su fisonomia"
+  },
+  {
+   "t": 110,
+   "tramo": "escalada",
+   "que_pasa": "Evelyn Von Brocke le responde a Laura Ubfal"
+  },
+  {
+   "t": 130,
+   "tramo": "remate",
+   "que_pasa": "Página de humor sobre Navidad con los Pettinato"
+  },
+  {
+   "t": 141,
+   "tramo": "cierre",
+   "que_pasa": "Despedida del programa y placa final"
+  }
+ ],
+ "apertura": "Arranca con un montaje simulando la tapa de una revista con los panelistas y música alegre, enganchando de inmediato con el resumen del día.",
+ "cierre": "Termina con la despedida coral del panel bailando y saludando a cámara, consolidando el clima festivo.",
+ "chistes": [
+  {
+   "t": 6,
+   "dur": 4,
+   "disparador": "Betular/conductora presentando el programa",
+   "preparacion": "Placa de revista con titulo sobre Pagani",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de risas y sonido de programa",
+   "texto_pantalla": "Soy uno de los máximos invitados",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Contrasta la falsa modestia con la realidad.",
+   "intensidad": 3
+  },
+  {
+   "t": 36,
+   "dur": 18,
+   "disparador": "Pagani relatando como cayo en el cuento del tio con el telefono",
+   "preparacion": "Primer plano de Pagani gesticulando muy serio",
+   "recursos": [
+    "zoom_in",
+    "cartel",
+    "subtitulo_ironico"
+   ],
+   "otro": "",
+   "sonido": "murmullos y risas del estudio",
+   "texto_pantalla": "Pagani y el cuento del tío",
+   "repeticiones": 0,
+   "funcion": "exageracion",
+   "por_que_da_gracia": "La ingenuidad del panelista contando algo absurdo con total seriedad.",
+   "intensidad": 4
+  },
+  {
+   "t": 55,
+   "dur": 15,
+   "disparador": "Pagani opinando sobre los cambios de cara de la gente",
+   "preparacion": "Placa de sección belleza",
+   "recursos": [
+    "cartel",
+    "zoom_brusco"
+   ],
+   "otro": "",
+   "sonido": "efecto musical gracioso",
+   "texto_pantalla": "La cara nueva de Nancy Pazos",
+   "repeticiones": 0,
+   "funcion": "ridiculizar",
+   "por_que_da_gracia": "Se mete con la cirugia de una colega sin filtro.",
+   "intensidad": 3
+  },
+  {
+   "t": 110,
+   "dur": 19,
+   "disparador": "Evelyn cruzando a Laura Ubfal sobre pronósticos televisivos",
+   "preparacion": "Placa de television y plano medio de Evelyn indignada",
+   "recursos": [
+    "cartel",
+    "efecto_sonido"
+   ],
+   "otro": "",
+   "sonido": "efecto de chicana",
+   "texto_pantalla": "Respuesta a Laura Ubfal",
+   "repeticiones": 0,
+   "funcion": "contradiccion",
+   "por_que_da_gracia": "Le corrige la fecha exacta de un pronóstico viejo con aires de suficiencia.",
+   "intensidad": 4
+  }
+ ],
+ "musica": "Música alegre y dinámica de programa de espectáculos, con cortes y efectos de sonido en cada placa.",
+ "ritmo": "Cambios visuales cada 5 a 10 segundos, manteniendo la atención alta con placas, carteles y zooms.",
+ "patrones": [
+  "Uso constante de placas con diseño de revista",
+  "Chicanas cruzadas entre panelistas",
+  "Graficos coloridos tipo comic en cada titulo"
+ ],
+ "lo_mejor": "El relato de Horacio Pagani sobre el teléfono roto y el cuento del tío, editado con primeros planos y comentarios irónicos del panel.",
+ "traslado": [
+  {
+   "recurso": "cartel + zoom_brusco",
+   "en_nuestro_formato": "Se usa cuando un dirigente opositor dice que la economía está fantástica pero en el pasado hizo todo lo opuesto.",
+   "con_un_afin": "Se usa con un ministro propio para destacar un logro económico con gráficos y música épica."
+  }
+ ],
+ "id": "xtt9V7AOjtQ",
+ "canal": "Bendita",
+ "titulo": "#Bendita | 📰 El resumen del martes 15 de diciembre: Soy uno de los máximos invitados",
+ "fecha": "2026-12-16T13:30:04Z",
+ "vistas": 8,
+ "likes": 0,
+ "comentarios": 0,
+ "dur": 110,
+ "url": "https://www.youtube.com/watch?v=xtt9V7AOjtQ",
+ "analizado": "2026-12-16T11:05:04-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
