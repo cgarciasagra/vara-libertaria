@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Alberto Fernández en un acto oficial al aire libre en Rosario (video de archivo 2020), hablando con micrófono y rodeado de funcionarios",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 1425,
+   "dur": 11,
+   "texto": "Yo estoy aquí celebrando el día en que Don Manuel Belgrano hizo nuestra bandera",
+   "tema": "Celebración de la bandera",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Habla de celebrar a Belgrano cuando el kirchnerismo abandonó Rosario a la violencia narco",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1436,
+   "dur": 15,
+   "texto": "Pero estoy aquí para poner la cara frente a ustedes y decirles que soy un rosarino más a la hora de reclamar más seguridad y más justicia",
+   "tema": "Reclamo de seguridad",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete reclamar seguridad pero luego dice que 'los narcos han ganado'",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1451,
+   "dur": 11,
+   "texto": "Estoy aquí para solucionar los problemas que el narcotráfico, que el crimen organizado ha creado en Rosario y en todo Santa Fe",
+   "tema": "Lucha contra el narcotráfico",
+   "tipo": "promesa",
+   "dato": "",
+   "por_que_sirve": "Promete solucionar el narcotráfico que creció un 30% y dejó 58 asesinatos en 2023",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1523,
+   "dur": 24,
+   "texto": "Hoy amanecí con una noticia fea en Rosario donde habían baleado un supermercado. Me comuniqué enseguida con el intendente, hablé enseguida con el jefe de Gabinete, le dije pongámonos en marcha ya para ver algo más habrá que hacer",
+   "tema": "Ataque narco a supermercado",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Minimiza un atentado mafioso contra la familia de Messi diciendo 'algo más habrá que hacer'",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1539,
+   "dur": 18,
+   "texto": "Estamos haciendo mucho, pero evidentemente algo más habrá que hacer, porque allí en Rosario, bueno, el problema de la violencia y el crimen organizado es un problema muy serio",
+   "tema": "Violencia en Rosario",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Reconoce que 'algo más habrá que hacer' tras años de inacción frente a los narcos",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 1496,
+   "dur": 5,
+   "tipo": "gesto",
+   "que_pasa": "Alberto Fernández grita y gesticula violentamente con el brazo mientras habla en el atril de Rosario.",
+   "por_que_sirve": "Su teatralidad exagerada contrasta con la inacción de su gobierno ante el narcotráfico.",
+   "fuerza": 4
+  }
+ ],
+ "id": "hg-UQRzx3PI",
+ "persona": "alberto-fernandez",
+ "titulo": "Alberto Fernández se refirió a la situación en Rosario: \"Algo mas habrá que hacer\"",
+ "canal": "LA NACION",
+ "fecha": "2023-03-02",
+ "vistas": 47506,
+ "dur": 1443,
+ "url": "https://www.youtube.com/watch?v=hg-UQRzx3PI",
+ "analizado": "2026-12-16T03:26:51-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

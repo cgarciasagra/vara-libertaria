@@ -1,0 +1,39 @@
+{
+ "habla": true,
+ "contexto": "Conferencia de prensa de Alberto Fernández y Lula da Silva en la Casa Rosada, Buenos Aires.",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 0,
+   "dur": 5,
+   "texto": "Yo no tengo ninguna noticia hasta acá de que el presidente Chávez no venga, pero no sé qué hará.",
+   "tema": "Ausencia de Hugo Chávez",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "Confunde a Hugo Chávez (fallecido en 2013) con Nicolás Maduro, demostrando un claro lapsus histórico.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 0,
+   "dur": 5,
+   "tipo": "furcio",
+   "que_pasa": "Alberto Fernández dice 'presidente Chávez' al referirse al mandatario venezolano.",
+   "por_que_da_gracia": "Lapsus insólito al nombrar a un presidente fallecido años atrás.",
+   "fuerza": 5
+  }
+ ],
+ "id": "Yi2ATIgy-7I",
+ "persona": "alberto-fernandez",
+ "titulo": "El furcio de Alberto Fernández: quiso nombrar a Maduro, pero habló del \"presidente Chávez\"",
+ "canal": "LA NACION",
+ "fecha": "2023-01-24",
+ "vistas": 20336,
+ "dur": 11,
+ "url": "https://www.youtube.com/watch?v=Yi2ATIgy-7I",
+ "analizado": "2026-12-16T03:27:43-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

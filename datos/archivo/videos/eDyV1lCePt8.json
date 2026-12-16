@@ -1,0 +1,123 @@
+{
+ "habla": true,
+ "contexto": "Alberto Fernández en un acto oficial con micrófono en mano frente a un auditorio (2023).",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 1,
+   "dur": 3,
+   "texto": "nos tocaron 4 años espantosos de la humanidad para para votar",
+   "tema": "cuatro años espantosos para votar",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "confunde gobernar con votar en medio de una crítica a su propia gestión.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 4,
+   "dur": 3,
+   "texto": "espantosos para para gobernar perdón",
+   "tema": "cuatro años espantosos para gobernar",
+   "tipo": "furcio",
+   "dato": null,
+   "por_que_sirve": "se corrige en vivo admitiendo que fueron cuatro años espantosos para gobernar.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 13,
+   "dur": 4,
+   "texto": "la casta verdaderamente protegida por los que dicen estar contra la casta",
+   "tema": "la casta econónomica protegida",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "acusa a la oposición de proteger a la casta económica que posterga al país.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 18,
+   "dur": 10,
+   "texto": "es la casta económica Argentina que posterga el desarrollo del país para seguir concentrando el ingreso y la riqueza en unos pocos",
+   "tema": "la casta economica concentra la riqueza",
+   "tipo": "acusacion",
+   "dato": null,
+   "por_que_sirve": "discurso contra los concentradores de riqueza emitido desde el gobierno.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 31,
+   "dur": 6,
+   "texto": "nunca caímos en el error para que se privilegien nuestros primos en la obra pública",
+   "tema": "privilegios a primos en obra publica",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "se defiende de favoritismos familiares contrastando con gestiones anteriores.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 37,
+   "dur": 8,
+   "texto": "para que nuestros hermanos se hagan millonarios nunca caímos en el error para que nuestros hermanos blanqueen la plata que le robaron al estado",
+   "tema": "familiares enriquecidos y blanqueo",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "niega corrupción y blanqueo de allegados en su administración.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 46,
+   "dur": 9,
+   "texto": "la Argentina ha empezado un camino en situaciones muy adversas por la deuda por la pandemia por la guerra por la sequía",
+   "tema": "adversidades de la gestion",
+   "tipo": "defensa",
+   "dato": null,
+   "por_que_sirve": "enumera todas las excusas macroeconómicas y globales de su mandato.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 54,
+   "dur": 6,
+   "texto": "nosotros llevamos 35 meses consecutivos creando empleo registrado",
+   "tema": "creacion de empleo registrado",
+   "tipo": "dato",
+   "dato": "35 meses consecutivos de empleo registrado",
+   "por_que_sirve": "muestra indicadores positivos de empleo en medio de la crisis inflacionaria.",
+   "fuerza": 3,
+   "se_ve": false
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 1,
+   "dur": 3,
+   "tipo": "furcio",
+   "que_pasa": "dice '4 años espantosos de la humanidad para votar' en vez de gobernar.",
+   "por_que_da_gracia": "el fallido electoral en un discurso oficial resulta tragicómico.",
+   "fuerza": 5
+  }
+ ],
+ "id": "eDyV1lCePt8",
+ "persona": "alberto-fernandez",
+ "titulo": "Nuevo furcio de Alberto Fernández: “4 años espantosos para votar”",
+ "canal": "Política Argentina",
+ "fecha": "2023-09-05",
+ "vistas": 11814,
+ "dur": 60,
+ "url": "https://www.youtube.com/watch?v=eDyV1lCePt8",
+ "analizado": "2026-12-16T03:28:05-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

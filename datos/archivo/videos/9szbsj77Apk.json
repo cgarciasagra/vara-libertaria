@@ -1,0 +1,51 @@
+{
+ "habla": true,
+ "contexto": "Alberto Fernández en un acto oficial del gobierno, 2023.",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 2,
+   "dur": 15,
+   "texto": "a mandar al interior del país infraestructura tecnológica... todas las máquinas, todas las este... ¿cómo se dicen? las máquinas que sirven para la atención médica",
+   "tema": "maquinaria de salud",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Muestra la dificultad para encontrar la palabra adecuada al referirse a equipos médicos.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 18,
+   "dur": 10,
+   "texto": "los equipamientos médicos... pucha, no me sale la... nos meten a todos los... ¿cómo se llama cuando te meten por el...?",
+   "tema": "equipo médico y bloqueo mental",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Queda en evidencia en vivo sin poder terminar la frase ni recordar el término correcto.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 18,
+   "dur": 9,
+   "tipo": "furcio",
+   "que_pasa": "Alberto Fernández se traba intentando decir equipamiento médico y termina diciendo una frase inconclusa.",
+   "por_que_da_gracia": "El momento de confusión y el titubeo en vivo resultan sumamente bizarros.",
+   "fuerza": 5
+  }
+ ],
+ "id": "9szbsj77Apk",
+ "persona": "alberto-fernandez",
+ "titulo": "Nuevo furcio de Alberto Fernández: “Es ese que te meten por el…”",
+ "canal": "Política Argentina",
+ "fecha": "2023-06-09",
+ "vistas": 327,
+ "dur": 28,
+ "url": "https://www.youtube.com/watch?v=9szbsj77Apk",
+ "analizado": "2026-12-16T03:29:24-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

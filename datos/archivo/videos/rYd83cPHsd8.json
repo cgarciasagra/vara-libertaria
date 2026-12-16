@@ -1,0 +1,87 @@
+{
+ "habla": true,
+ "contexto": "Alberto Fernández habla en una entrevista y en un acto oficial junto a Lula Da Silva",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 210,
+   "dur": 15,
+   "texto": "Lamentablemente los argentinos somos casi expertos en proyectar el futuro con la inflación. Pero es una experiencia que no le deseo que alguien más la tenga.",
+   "tema": "Expertos en proyectar inflación",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "Demuestra que la inflación es un problema histórico reconocido por él mismo pero sin solución durante su gestión.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 220,
+   "dur": 10,
+   "texto": "Lo que tenemos que hacer es erradicar la lógica inflacionaria de la Argentina. Gran parte de la inflación argentina es una inflación que los economistas llaman inflación autoconstruida.",
+   "tema": "Inflación autoconstruida",
+   "tipo": "definicion",
+   "dato": "",
+   "por_que_sirve": "La frase de 'inflación autoconstruida' o en la cabeza de la gente generó repudio y burlas porque culpaba a los ciudadanos.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 512,
+   "dur": 8,
+   "texto": "Yo no tengo ninguna noticia hasta acá de que el presidente Chávez no venga, pero no sé si querrá...",
+   "tema": "Confusión con el presidente Chávez",
+   "tipo": "furcio",
+   "dato": "",
+   "por_que_sirve": "Confunde a Hugo Chávez (fallecido en 2013) con Nicolás Maduro, siendo un furcio imperdonable en política exterior.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1027,
+   "dur": 18,
+   "texto": "Siento que hoy cuando Argentina y Brasil cumpliendo 100 años de relaciones diplomáticas estamos dando inicio a otra etapa...",
+   "tema": "Relaciones diplomáticas Argentina y Brasil",
+   "tipo": "defensa",
+   "dato": "100 años de relaciones",
+   "por_que_sirve": "Muestra el discurso protocolar frente a Lula que luego contrasta con las polémicas internas.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 1051,
+   "dur": 7,
+   "texto": "Por Brasil pasó Bolsonaro y por Argentina pasó Macri. Y los desafíos que tenemos son muy parecidos.",
+   "tema": "Pasó Bolsonaro y pasó Macri",
+   "tipo": "acusacion",
+   "dato": "",
+   "por_que_sirve": "Compara a sus opositores locales y regionales para polarizar.",
+   "fuerza": 4,
+   "se_ve": true
+  }
+ ],
+ "memes": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 512,
+   "dur": 6,
+   "tipo": "furcio",
+   "que_pasa": "Alberto Fernández en un atril dice 'el presidente Chávez no venga' en lugar de Maduro.",
+   "por_que_gracia": "Confunde un presidente fallecido hace años con uno actual en plena conferencia oficial.",
+   "fuerza": 5
+  }
+ ],
+ "id": "rYd83cPHsd8",
+ "persona": "alberto-fernandez",
+ "titulo": "El furcio de Alberto Fernández: quiso nombrar a Maduro, pero habló del \"presidente Chávez\"",
+ "canal": "LA NACION",
+ "fecha": "2023-01-24",
+ "vistas": 151939,
+ "dur": 893,
+ "url": "https://www.youtube.com/watch?v=rYd83cPHsd8",
+ "analizado": "2026-12-16T03:23:49-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

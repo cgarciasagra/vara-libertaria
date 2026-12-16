@@ -1,0 +1,77 @@
+{
+ "habla": true,
+ "contexto": "Acto político en Berazategui, Alberto Fernández defiende su gestión económica frente a militantes.",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 8,
+   "dur": 6,
+   "texto": "Hemos cometido errores porque, como bien dice Juanjo, todos somos susceptibles de equivocarnos y de cometer errores",
+   "tema": "Admisión de errores de gestión",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Demuestra la típica autocrítica discursiva antes de justificar la crisis.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 16,
+   "dur": 3,
+   "texto": "Nunca fueron en perjuicio de la gente",
+   "tema": "Impacto de los errores económicos",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Contrasta con la alta inflación y pobreza sufrida durante su mandato.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 19,
+   "dur": 4,
+   "texto": "Los errores que cometimos fueron de buena fe, fueron honestamente cometidos",
+   "tema": "Honestidad de los errores",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Minimiza las pésimas decisiones económicas apelando a la buena intención.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 35,
+   "dur": 5,
+   "texto": "La Argentina en los dos últimos años, su economía creció casi el más del 16%",
+   "tema": "Crecimiento del PBI",
+   "tipo": "dato",
+   "dato": "Crecimiento superior al 16% en dos años",
+   "por_que_sirve": "La cifra choca de frente con la pérdida de poder adquisitivo y el estancamiento real.",
+   "fuerza": 4,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 42,
+   "dur": 7,
+   "texto": "En el segundo país del mundo que más ha crecido en los dos últimos años, solo China nos supera en crecimiento económico",
+   "tema": "Ranking mundial de crecimiento",
+   "tipo": "prediccion",
+   "dato": "Segundo país del mundo con mayor crecimiento",
+   "por_que_sirve": "Una frase hyper criticada y convertida en meme por la desconexión con la realidad inflacionaria.",
+   "fuerza": 5,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "PCGoG1ok24Q",
+ "persona": "alberto-fernandez",
+ "titulo": "Alberto Fernández: \"Solo China nos supera en crecimiento económico\"",
+ "canal": "LA NACION",
+ "fecha": "2023-02-10",
+ "vistas": 155436,
+ "dur": 622,
+ "url": "https://www.youtube.com/watch?v=PCGoG1ok24Q",
+ "analizado": "2026-12-16T03:23:17-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}

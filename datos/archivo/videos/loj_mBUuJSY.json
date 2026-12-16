@@ -1,0 +1,89 @@
+{
+ "habla": true,
+ "contexto": "Alberto Fernández da un discurso de despedida ante empleados en la Casa Rosada en diciembre de 2023, emitido en Neura Media.",
+ "dichos": [
+  {
+   "persona": "alberto-fernandez",
+   "t": 204,
+   "dur": 7,
+   "texto": "fueron cuatro años muy difíciles, que no se los voy a explicar a ustedes.",
+   "tema": "balance de gobierno",
+   "tipo": "defensa",
+   "dato": "cuatro años de gestión",
+   "por_que_sirve": "Minimiza la crisis económica y social de su gestión atribuyéndola solo a factores externos.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 403,
+   "dur": 8,
+   "texto": "Pero en todo momento estuvieron, en todo momento trabajaron, en todo momento hicieron lo que debíamos hacer por este país.",
+   "tema": "elogio a los trabajadores",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Intenta ensalzar el trabajo de los empleados públicos cuando el país sufrió indicadores socioeconómicos desastrosos.",
+   "fuerza": 2,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 637,
+   "dur": 5,
+   "texto": "Me voy con la tranquilidad de que estamos dejando un país que está funcionando.",
+   "tema": "estado del país",
+   "tipo": "defensa",
+   "dato": "",
+   "por_que_sirve": "Contrasta fuertemente con la hiperinflación y la pobreza récord al momento de dejar el poder.",
+   "fuerza": 5,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 727,
+   "dur": 15,
+   "texto": "el que me sucede no tiene que recibir un país que al año siguiente tiene que pagar 19.000 millones de dólares y al otro 18.000 como el que me tocó a mí.",
+   "tema": "deuda externa y pagos",
+   "tipo": "dato",
+   "dato": "19.000 y 18.000 millones de dólares",
+   "por_que_sirve": "Oculta el aumento de la deuda propia y la emisión monetaria histórica durante su administración.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 736,
+   "dur": 7,
+   "texto": "El que me sucede no tiene que recibir 10 puntos de desocupación, recibe la tasa de desempleo más baja en muchos años.",
+   "tema": "desocupación",
+   "tipo": "dato",
+   "dato": "tasa de desocupación más baja",
+   "por_que_sirve": "Usa la estadística de empleo formal manteniendo la precariedad y los salarios pulverizados.",
+   "fuerza": 3,
+   "se_ve": true
+  },
+  {
+   "persona": "alberto-fernandez",
+   "t": 804,
+   "dur": 4,
+   "texto": "Va a recibir 7.000 obras públicas hechas en el país, nuevas.",
+   "tema": "obra pública",
+   "tipo": "dato",
+   "dato": "7.000 obras públicas",
+   "por_que_sirve": "Muchas obras quedaron inconclusas o paralizadas al final de su mandato.",
+   "fuerza": 3,
+   "se_ve": true
+  }
+ ],
+ "memes": [],
+ "id": "loj_mBUuJSY",
+ "persona": "alberto-fernandez",
+ "titulo": "FANTINO ANIQUILA a ALBERTO FERNÁNDEZ tras DISCURSO DESPEDIDA: \"Es un hijo de P***\"",
+ "canal": "Mate con Mote",
+ "fecha": "2023-12-07",
+ "vistas": 111311,
+ "dur": 836,
+ "url": "https://www.youtube.com/watch?v=loj_mBUuJSY",
+ "analizado": "2026-12-16T03:24:27-03:00",
+ "modelo": "gemini-3.5-flash-lite"
+}
