@@ -1,0 +1,79 @@
+{
+"id": "mitre-20261216-064142",
+"fecha": "2026-12-16T06:41:42-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 06:39",
+"resumen": "Eduardo Feinmann y su equipo analizan la baja de la inflación en noviembre, el respaldo financiero de Estados Unidos tras la reunión entre Luis Caputo y Scott Bessent, y la importancia de la alianza con la administración Trump de cara a 2027.",
+"hablantes": [
+"Eduardo Feinmann (conductor)",
+"Un columnista (panelista económico)"
+],
+"argumentos": [
+{
+"tesis": "El gobierno de Estados Unidos ratificó su respaldo total al plan económico de Javier Milei y a la estabilidad de la Argentina.",
+"quien": "un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"La administración Trump sigue plenamente comprometida",
+"Renovación de la línea de swap"
+]
+}
+],
+"momentos": [
+{
+"inicio": "08:40",
+"fin": "09:24",
+"quien": "un columnista",
+"cita": "Otra frase también de la textual que aparece en el comunicado es la administración Trump sigue plenamente comprometida. A mí me parece que esa es una definición política que es la definición política más fuerte del mensaje, ¿no?",
+"tipo": "dato",
+"tema": "Respaldo político total de Trump a Milei",
+"por_que_explota": "Neutraliza el relato kirchnerista que afirmaba que Argentina se quedaría sin apoyo internacional.",
+"respuesta_posible": "Lta kirchneristas: el mundo avala el rumbo económico de Milei.",
+"nota": 10,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 520.0,
+"fin_s": 564.0,
+"clip": "clip-mitre-20261216-0641-0"
+},
+{
+"inicio": "09:43",
+"fin": "10:06",
+"quien": "un columnista",
+"cita": "Y me da la sensación también que Washington lo que quiere transmitir son tres mensajes, ¿no? Uno que a mi ley, que mi ley conserva total respaldo de Trump. Total... Total respaldo de Trump, ¿no? El otro mensaje me parece que es a los mercados, ¿no? Que Estados Unidos sigue involucrado.",
+"tipo": "dato",
+"tema": "Mensajes claros de Washington hacia Argentina",
+"por_que_explota": "Confirma la solidez del vínculo bilateral y da previsibilidad económica frente a la especulación opositora.",
+"respuesta_posible": "La alianza estratégica con Estados Unidos es más fuerte que nunca.",
+"nota": 9,
+"linea": 10,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 583.0,
+"fin_s": 606.0,
+"clip": "clip-mitre-20261216-0641-1"
+},
+{
+"inicio": "07:43",
+"fin": "08:19",
+"quien": "un columnista",
+"cita": "A mí me da la sensación que Besant acaba de darle a mi ley un respaldo político contundente y una cobertura financiera preventiva, ¿no? Como ocurrió el año pasado, ¿no?",
+"tipo": "dato",
+"tema": "Respaldo contundente y cobertura financiera",
+"por_que_explota": "Pone en valor el blindaje financiero preventivo que otorga Estados Unidos al gobierno.",
+"respuesta_posible": "Tenemos respaldo financiero internacional garantizado para evitar corridas.",
+"nota": 8,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 463.0,
+"fin_s": 499.0,
+"clip": "clip-mitre-20261216-0642-2"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
