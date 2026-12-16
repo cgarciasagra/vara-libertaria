@@ -1,0 +1,45 @@
+{
+"id": "mitre-20261216-100242",
+"fecha": "2026-12-16T10:02:42-03:00",
+"programa": "Alguien tiene que decirlo (Eduardo Feinmann)",
+"medio": "Radio Mitre",
+"bando": "afin",
+"conductor": "Eduardo Feinmann",
+"cuando": "el 16/12 a las 09:59",
+"resumen": "En este tramo del programa se repasan brevemente los precios de los bonos argentinos tras el apoyo financiero en Miami y la caída del riesgo país, además de anuncios comerciales y un repaso de fútbol internacional.",
+"hablantes": [
+"el conductor Eduardo Feinmann",
+"un columnista económico"
+],
+"argumentos": [
+{
+"tesis": "Los bonos argentinos suben y el riesgo país baja tras el apoyo financiero internacional.",
+"quien": "un columnista",
+"postura": "a_favor_gobierno",
+"datos_citados": [
+"suba del 05% en bonos",
+"el riesgo país cayó cerca de 3%"
+]
+}
+],
+"momentos": [
+{
+"inicio": "00:32",
+"fin": "01:01",
+"quien": "un columnista",
+"cita": "Bueno Eduardo, precios de los bonos argentinos. En estos momentos, después de lo sucedido ayer en Miami, con el apoyo de Scott Wesson, están ligeramente para arriba. Tan el orden del 05% para arriba. Por ejemplo, el bono que vencen el 29, también a medida que vas a extender los plazos y se mantiene el porcentaje. Suba 05%. Gran parte ya se había descontado durante el día de ayer de la suba. Por eso el riesgo ayer cayó cerca de 3%.",
+"tipo": "dato",
+"tema": "Suba de bonos y caída del riesgo país",
+"por_que_explota": "Muestra datos positivos de la economía y la baja del riesgo país, sirviendo para destacar la confianza en los mercados financieros del gobierno.",
+"respuesta_posible": "El mercado convalida el rumbo económico y la baja del riesgo país es imparable.",
+"nota": 7,
+"linea": 9,
+"cruce": false,
+"se_entiende_solo": true,
+"inicio_s": 32.0,
+"fin_s": 61.0,
+"clip": "clip-mitre-20261216-1002-0"
+}
+],
+"modelo": "gemini-3.5-flash-lite"
+}
