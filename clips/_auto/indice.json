@@ -101466,10 +101466,10 @@
   "radio_id": "rivadavia-mediodia",
   "falta_video": true,
   "aire": "2026-12-16T13:00:57-03:00",
-  "video_intentos": 2,
+  "video_intentos": 3,
   "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T14:29:21-03:00"
+  "video_motivo": "error: ERROR: [youtube:tab] @RadioRivadaviaAM630: This channel does not have a streams tab\n",
+  "video_revisado": "2026-12-17T23:24:31-03:00"
  },
  "clip-rivadavia-mediodia-20261216-1332-0": {
   "archivo": "clips/_auto/clip-rivadavia-mediodia-20261216-1332-0.mp3",
@@ -109019,10 +109019,10 @@
   "radio_id": "rivadavia",
   "falta_video": true,
   "aire": "2026-12-16T15:29:40-03:00",
-  "video_intentos": 1,
+  "video_intentos": 2,
   "video_estado": "buscando",
-  "video_motivo": "el audio no coincidió en ningún video de ese horario",
-  "video_revisado": "2026-12-16T16:24:52-03:00"
+  "video_motivo": "error: ERROR: [youtube:tab] @RadioRivadaviaAM630: This channel does not have a streams tab\n",
+  "video_revisado": "2026-12-17T23:23:49-03:00"
  },
  "clip-rivadavia-20261216-1542-2": {
   "archivo": "clips/_auto/clip-rivadavia-20261216-1542-2.mp3",
@@ -114639,8 +114639,9 @@
   "falta_video": true,
   "aire": "2026-12-16T16:49:15-03:00",
   "video_estado": "buscando",
-  "video_motivo": "no está en la grabación de la PC; YouTube en descanso, se busca después",
-  "video_revisado": "2026-12-16T17:25:03-03:00"
+  "video_motivo": "error: ERROR: [youtube:tab] @RadioRivadaviaAM630: This channel does not have a streams tab\n",
+  "video_revisado": "2026-12-17T23:24:07-03:00",
+  "video_intentos": 1
  },
  "clip-rivadavia-20261216-1701-2": {
   "archivo": "clips/_auto/clip-rivadavia-20261216-1701-2.mp3",
